@@ -176,7 +176,7 @@
         const odd = dayOfYear % 2 === 1;
         const pair = (a, b) => (odd ? [b, a] : [a, b]);
         if (selectedLevel === 'b1-b2') return pair('B1', 'B2');
-        if (selectedLevel === 'c1-c2') return pair('C1', 'C2');
+        if (selectedLevel === 'c1') return ['C1'];
         if (slot === 'word' || slot === 'verb' || slot === 'verb-prep') return selectedLevel === 'a2' ? ['A2'] : pair('A0', 'A1');
         return ['A2'];
     }
@@ -184,7 +184,8 @@
     // Choose one level's card from a calendar day; falls back to the nearest level the language has.
     function pickCalendarCard(day, selectedLevel, dayOfYear, slot) {
         if (!day || typeof day !== 'object') return null;
-        const available = Object.keys(day).filter(l => day[l] && day[l].word);
+        const ceiling = selectedLevel === 'c1' ? CALENDAR_LEVELS.indexOf('C1') : CALENDAR_LEVELS.length - 1;
+        const available = Object.keys(day).filter(l => day[l] && day[l].word && CALENDAR_LEVELS.indexOf(l) <= ceiling);
         if (!available.length) return null;
         const prefs = calendarLevelPreference(selectedLevel, dayOfYear, slot);
         const hit = prefs.find(l => available.includes(l));
@@ -349,24 +350,24 @@
             'a0-a1': [{ prompt: "Introduce yourself: say your name, where you are from, and what languages you are learning.", level: 'A0-A1' }],
             'a2': [{ prompt: "Describe your typical morning routine and what helps you wake up smoothly.", level: 'A2' }],
             'b1-b2': [{ prompt: "How has modern technology transformed how you stay in touch with friends and family?", level: 'B1-B2' }],
-            'c1-c2': [{ prompt: "To what extent does speaking multiple languages alter an individual's worldview or cognitive perception?", level: 'C1-C2' }]
+            'c1': [{ prompt: "To what extent does speaking multiple languages alter an individual's worldview or cognitive perception?", level: 'C1' }]
         },
         writing: {
             'a0-a1': [{ prompt: "Write 3-4 simple sentences about what you do every morning.", level: 'A0-A1' }],
             'a2': [{ prompt: "Write a short paragraph describing your ideal relaxing day from morning to evening.", level: 'A2' }],
             'b1-b2': [{ prompt: "Write a short reflective paragraph on a personal goal you set this year and your progress.", level: 'B1-B2' }],
-            'c1-c2': [{ prompt: "Write a persuasive opinion piece on whether public transit should be free in major urban centers.", level: 'C1-C2' }]
+            'c1': [{ prompt: "Write a persuasive opinion piece on whether public transit should be free in major urban centers.", level: 'C1' }]
         }
     };
 
-    const BAND_ORDER = ['a0-a1', 'a2', 'b1-b2', 'c1-c2'];
-    const LEVEL_LABELS = { 'a0-a1': 'A0-A1', 'a2': 'A2', 'b1-b2': 'B1-B2', 'c1-c2': 'C1-C2' };
+    const BAND_ORDER = ['a0-a1', 'a2', 'b1-b2', 'c1'];
+    const LEVEL_LABELS = { 'a0-a1': 'A0-A1', 'a2': 'A2', 'b1-b2': 'B1-B2', 'c1': 'C1' };
     // Fallback copy of window.COSY_LANGUAGE_LEVELS in js/data/languages.js. Sibling repos
     // embed this file without the registry, so the ceiling must travel with the component.
     const LEVELS_BY_LANG = {
-        en: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
-        fr: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
-        ru: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
+        en: ['a0-a1', 'a2', 'b1-b2', 'c1'],
+        fr: ['a0-a1', 'a2', 'b1-b2', 'c1'],
+        ru: ['a0-a1', 'a2', 'b1-b2', 'c1'],
         it: ['a0-a1', 'a2', 'b1-b2'],
         el: ['a0-a1', 'a2', 'b1-b2'],
         de: ['a0-a1', 'a2'],
@@ -380,20 +381,27 @@
         br: ['a0-a1', 'a2']
     };
 
+    function normalizeBand(band) {
+        return band === 'c1-c2' || band === 'c2' ? 'c1' : band;
+    }
+
     function levelsForLanguage(lang, override) {
         if (override) {
-            const requested = String(override).split(',').map((x) => x.trim().toLowerCase()).filter((x) => BAND_ORDER.includes(x));
+            const requested = String(override).split(',').map((x) => x.trim().toLowerCase()).map(normalizeBand).filter((x) => BAND_ORDER.includes(x));
             if (requested.length) return BAND_ORDER.filter((band) => requested.includes(band));
         }
         const map = (typeof window !== 'undefined' && window.COSY_LANGUAGE_LEVELS) || LEVELS_BY_LANG;
         const list = map[String(lang || '').toLowerCase()];
-        return Array.isArray(list) && list.length ? BAND_ORDER.filter((band) => list.includes(band)) : BAND_ORDER.slice();
+        if (!Array.isArray(list) || !list.length) return BAND_ORDER.slice();
+        const normalized = list.map(normalizeBand);
+        return BAND_ORDER.filter((band) => normalized.includes(band));
     }
 
     // A level chosen in one language may be above another language's ceiling. Keep the
     // learner at the nearest available band instead of showing an empty prompt.
     function clampLevel(level, allowed) {
         const bands = Array.isArray(allowed) && allowed.length ? allowed : BAND_ORDER;
+        level = normalizeBand(level);
         if (bands.includes(level)) return level;
         const target = BAND_ORDER.indexOf(level);
         if (target === -1) return bands[0];
@@ -409,7 +417,7 @@
         if (band === 'a0-a1') return lvl.includes('a0') || lvl.includes('a1');
         if (band === 'a2') return lvl.includes('a2') && !lvl.includes('b2');
         if (band === 'b1-b2') return lvl.includes('b1') || lvl.includes('b2');
-        if (band === 'c1-c2') return lvl.includes('c1') || lvl.includes('c2');
+        if (band === 'c1') return lvl.includes('c1');
         return false;
     }
 
@@ -448,7 +456,7 @@
         };
 
         // Explicitly age-appropriate first, then neutral wording, then material for other ages as a last
-        // resort. Age comes before level inside each tier on purpose: a young learner who picks C1-C2 is
+        // resort. Age comes before level inside each tier on purpose: a young learner who picks C1 is
         // better served a B1-B2 card about school than an adult-only card about compulsory voting, because a
         // level measures language, not maturity.
         const passes = [

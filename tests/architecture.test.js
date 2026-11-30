@@ -29,7 +29,7 @@ const TOKENS = path.join(ROOT, 'shared', 'css', 'tokens.css');
 
 // Not documents: the Google verification token and the meta-refresh stubs.
 const NOT_A_PAGE = [/^google[0-9a-f]+\.html$/];
-const REDIRECT_STUB = [/^courses\/exam\.html$/, /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/];
+const REDIRECT_STUB = [/^courses\/exam\.html$/, /^languages\/fr\/marathon\/c2\.html$/, /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/];
 // Printed issues ship without the nav: they are artefacts, not site pages.
 const NO_NAV = [/^print-studio\/monthly-zine-issue-1\.html$/];
 

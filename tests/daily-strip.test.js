@@ -240,7 +240,7 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
         assert.deepEqual(Array.from(pref('a2', 11)), ['A2']);
         assert.deepEqual(Array.from(pref('b1-b2', 10)), ['B1', 'B2']);
         assert.deepEqual(Array.from(pref('b1-b2', 11)), ['B2', 'B1']);
-        assert.deepEqual(Array.from(pref('c1-c2', 10)), ['C1', 'C2']);
+        assert.deepEqual(Array.from(pref('c1', 10)), ['C1']);
     });
 
     await t.test('pickCalendarCard prefers the band, else the nearest available level, else null', () => {
@@ -250,9 +250,9 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
         assert.equal(pick(day, 'b1-b2', 10).level, 'B1');
         // B2 preferred on odd days but absent: falls to B1
         assert.equal(pick(day, 'b1-b2', 11).level, 'B1');
-        assert.equal(pick(day, 'c1-c2', 10).card.word, 'Bone of contention');
+        assert.equal(pick(day, 'c1', 10).card.word, 'Bone of contention');
         // language with only A2 and B1 (e.g. Italian) and a C band selected: nearest is B1
-        assert.equal(pick({ A2: day.A2, B1: day.B1 }, 'c1-c2', 10).level, 'B1');
+        assert.equal(pick({ A2: day.A2, B1: day.B1 }, 'c1', 10).level, 'B1');
         assert.equal(pick({}, 'a2', 10), null);
         assert.equal(pick(null, 'a2', 10), null);
     });
@@ -294,9 +294,9 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
 });
 
 test('Daily Strip CEFR level task differentiation', async (t) => {
-    await t.test('tasks differ meaningfully across A0-A1, A2, B1-B2, and C1-C2', () => {
+    await t.test('tasks differ meaningfully across A0-A1, A2, B1-B2, and C1', () => {
         const { helpers } = setupTestEnvironment();
-        const levels = ['a0-a1', 'a2', 'b1-b2', 'c1-c2'];
+        const levels = ['a0-a1', 'a2', 'b1-b2', 'c1'];
 
         for (const cat of ['speaking', 'writing']) {
             const promptsByLevel = levels.map(lvl => {
@@ -323,7 +323,7 @@ test('Daily Strip CEFR level task differentiation', async (t) => {
         assert.equal(helpers.pickItemForLevel(items, 'a0-a1', 0).prompt, 'Starter task');
         assert.equal(helpers.pickItemForLevel(items, 'a2', 0).prompt, 'Elementary task');
         assert.equal(helpers.pickItemForLevel(items, 'b1-b2', 0).prompt, 'Intermediate task');
-        assert.equal(helpers.pickItemForLevel(items, 'c1-c2', 0).prompt, 'Advanced task');
+        assert.equal(helpers.pickItemForLevel(items, 'c1', 0).prompt, 'Advanced task');
     });
 });
 
@@ -341,7 +341,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         assert.deepEqual(pref('a0-a1', 11), ['A1', 'A0']);
         assert.deepEqual(pref('a2', 10), ['A2']);
         assert.deepEqual(pref('b1-b2', 11), ['B2', 'B1']);
-        assert.deepEqual(pref('c1-c2', 10), ['C1', 'C2']);
+        assert.deepEqual(pref('c1', 10), ['C1']);
         // idioms are unchanged: they start at A2
         assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 10, 'idiom')), ['A2']);
         assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 10)), ['A2']);
@@ -499,8 +499,8 @@ test('Daily Strip phrasal-verb-of-the-day tab', async (t) => {
         assert.deepEqual(pref('b1-b2', 11), ['B2', 'B1']);
         // English publishes A2-C1: C2 is absent, so the C band always lands on C1
         const day = { A2: card, B1: card, B2: card, C1: { ...card, word: 'weigh in on' } };
-        assert.equal(helpers.pickCalendarCard(day, 'c1-c2', 10, 'phrasal-verb').level, 'C1');
-        assert.equal(helpers.pickCalendarCard(day, 'c1-c2', 11, 'phrasal-verb').level, 'C1');
+        assert.equal(helpers.pickCalendarCard(day, 'c1', 10, 'phrasal-verb').level, 'C1');
+        assert.equal(helpers.pickCalendarCard(day, 'c1', 11, 'phrasal-verb').level, 'C1');
     });
 
     await t.test('data-slots can request the tab and the strip loads calendar/phrasal-verb', async () => {
@@ -692,7 +692,7 @@ test('Daily Strip verb of the day and verb + preposition tabs', async (t) => {
             assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 10, slot)), ['A0', 'A1']);
             assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 11, slot)), ['A1', 'A0']);
             assert.deepEqual(Array.from(helpers.calendarLevelPreference('a2', 10, slot)), ['A2']);
-            assert.deepEqual(Array.from(helpers.calendarLevelPreference('c1-c2', 11, slot)), ['C2', 'C1']);
+            assert.deepEqual(Array.from(helpers.calendarLevelPreference('c1', 11, slot)), ['C1']);
         }
     });
 
@@ -737,7 +737,7 @@ test('Daily Strip reads prompts and facts from data files, not from tables or gl
         for (let d = 0; d < 6; d++) assert.equal(helpers.pickItemForLevel(items, 'b1-b2', d).prompt, 'curated B1-B2');
         // no curated entry for the band: every matching entry takes part
         const seen = new Set();
-        for (let d = 0; d < 6; d++) seen.add(helpers.pickItemForLevel(items, 'c1-c2', d).prompt);
+        for (let d = 0; d < 6; d++) seen.add(helpers.pickItemForLevel(items, 'c1', d).prompt);
         assert.deepEqual(Array.from(seen), ['loose B2-C1']);
     });
 
@@ -887,7 +887,7 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
     });
 
     await t.test('no CEFR band guide is rendered for any band', async () => {
-        for (const level of ['a0-a1', 'a2', 'b1-b2', 'c1-c2']) {
+        for (const level of ['a0-a1', 'a2', 'b1-b2', 'c1']) {
             const { comp, nodes } = mountStrip(speaking);
             await new Promise(r => setTimeout(r, 30));
             comp.selectedLevel = level;
@@ -1034,7 +1034,7 @@ test('Daily Strip general-course cards: activity instead of exam, and audience f
         const { comp, nodes } = mountWith(mixed, { 'data-audience': 'young' });
         await new Promise(r => setTimeout(r, 30));
         assert.equal(comp.audience, 'young');
-        comp.selectedLevel = 'c1-c2';
+        comp.selectedLevel = 'c1';
         await comp.loadAllCategories();
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
@@ -1044,7 +1044,7 @@ test('Daily Strip general-course cards: activity instead of exam, and audience f
     await t.test('data-audience still serves the same card to an audience that suits it', async () => {
         const { comp, nodes } = mountWith(mixed, { 'data-audience': 'senior' });
         await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'c1-c2';
+        comp.selectedLevel = 'c1';
         await comp.loadAllCategories();
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
@@ -1083,7 +1083,7 @@ test('Daily Strip general-course cards: activity instead of exam, and audience f
     await t.test('the band guide describes the card actually shown, not the requested band', async () => {
         const { comp, nodes } = mountWith(mixed, { 'data-audience': 'young' });
         await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'c1-c2';
+        comp.selectedLevel = 'c1';
         await comp.loadAllCategories();
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
@@ -1160,7 +1160,7 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
     ];
 
     await t.test('no writing band guide is rendered for any band', async () => {
-        for (const level of ['a0-a1', 'a2', 'b1-b2', 'c1-c2']) {
+        for (const level of ['a0-a1', 'a2', 'b1-b2', 'c1']) {
             const { comp, nodes } = mountWriting(writing);
             await new Promise(r => setTimeout(r, 30));
             comp.selectedLevel = level;
@@ -1209,10 +1209,10 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
         assert.ok(html.includes('10-25 words'), 'the word target stays');
     });
 
-    await t.test('B1-B2 and C1-C2 writing keep the word target and time limit', async () => {
+    await t.test('B1-B2 and C1 writing keep the word target and time limit', async () => {
         for (const [level, exam, minutes, words] of [
             ['b1-b2', 'Cambridge B2 First', '40 min', '140-190 words'],
-            ['c1-c2', 'Cambridge C1 Advanced', '45 min', '220-260 words']
+            ['c1', 'Cambridge C1 Advanced', '45 min', '220-260 words']
         ]) {
             const { comp, nodes } = mountWriting(writing);
             await new Promise(r => setTimeout(r, 30));
@@ -1517,19 +1517,19 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
     });
 
     await t.test('maps the roadmap to bands', () => {
-        assert.deepEqual(bands('en'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
-        assert.deepEqual(bands('fr'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
-        assert.deepEqual(bands('ru'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
+        assert.deepEqual(bands('en'), ['a0-a1', 'a2', 'b1-b2', 'c1']);
+        assert.deepEqual(bands('fr'), ['a0-a1', 'a2', 'b1-b2', 'c1']);
+        assert.deepEqual(bands('ru'), ['a0-a1', 'a2', 'b1-b2', 'c1']);
         assert.deepEqual(bands('it'), ['a0-a1', 'a2', 'b1-b2']);
         assert.deepEqual(bands('el'), ['a0-a1', 'a2', 'b1-b2']);
         for (const lang of ['de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br']) {
             assert.deepEqual(bands(lang), ['a0-a1', 'a2'], `${lang} stays at A0-A2`);
         }
-        assert.deepEqual(bands('xx'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2'], 'unknown hosts keep every band');
+        assert.deepEqual(bands('xx'), ['a0-a1', 'a2', 'b1-b2', 'c1'], 'unknown hosts keep every band');
     });
 
     await t.test('clamps a level chosen in a richer language to the nearest available band', () => {
-        assert.equal(helpers.clampLevel('c1-c2', bands('de')), 'a2');
+        assert.equal(helpers.clampLevel('c1', bands('de')), 'a2');
         assert.equal(helpers.clampLevel('b1-b2', bands('de')), 'a2');
         assert.equal(helpers.clampLevel('b1-b2', bands('it')), 'b1-b2');
         assert.equal(helpers.clampLevel('a2', bands('en')), 'a2');
@@ -1537,7 +1537,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
 
     await t.test('data-levels can widen a mount for a host with more content', () => {
         assert.deepEqual(bands('de', 'a0-a1,a2,b1-b2'), ['a0-a1', 'a2', 'b1-b2']);
-        assert.deepEqual(bands('de', 'c1-c2,nonsense'), ['c1-c2']);
+        assert.deepEqual(bands('de', 'c1-c2,nonsense'), ['c1']);
     });
 
     function mountLevel(lang, attrsExtra = {}) {
@@ -1568,7 +1568,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
     await t.test('German renders only A0-A1 and A2, with a note about the ceiling', async () => {
         const { comp, nodes } = mountLevel('de');
         await new Promise(r => setTimeout(r, 40));
-        comp.selectedLevel = 'c1-c2';
+        comp.selectedLevel = 'c1';
         comp.clampLevelToLanguage();
         await comp.loadAllCategories();
         comp.renderContent();
@@ -1577,18 +1577,18 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
         assert.ok(html.includes('data-level="a0-a1"'));
         assert.ok(html.includes('data-level="a2"'));
         assert.ok(!html.includes('data-level="b1-b2"'));
-        assert.ok(!html.includes('data-level="c1-c2"'));
+        assert.ok(!html.includes('data-level="c1"'));
         assert.ok(html.includes('daily-strip-levels-note'));
     });
 
     await t.test('English keeps every band and shows no ceiling note', async () => {
         const { comp, nodes } = mountLevel('en');
         await new Promise(r => setTimeout(r, 40));
-        comp.selectedLevel = 'c1-c2';
+        comp.selectedLevel = 'c1';
         await comp.loadAllCategories();
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(html.includes('data-level="c1-c2"'));
+        assert.ok(html.includes('data-level="c1"'));
         assert.ok(!html.includes('daily-strip-levels-note'));
     });
 
@@ -1599,7 +1599,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
         assert.ok(html.includes('data-level="b1-b2"'));
-        assert.ok(!html.includes('data-level="c1-c2"'));
+        assert.ok(!html.includes('data-level="c1"'));
     });
 });
 

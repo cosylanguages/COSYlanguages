@@ -563,9 +563,10 @@ curated card with fewer or more than three. The bank is translated into all 14
 languages.
 
 **Planned level ceiling.** `window.COSY_LANGUAGE_LEVELS` in
-`js/data/languages.js` is the roadmap: `en`, `fr` and `ru` offer A0-C2,
+`js/data/languages.js` is the roadmap: `en`, `fr` and `ru` offer A0-C1,
 `it` and `el` offer A0-B2, and the other nine languages offer A0-A1 and A2 until
-lessons start. The
+lessons start. The highest strip band is `c1`, so a C2 button is never shown; the
+COSYpractice data may still tag the top band `C1-C2`, and the `c1` band reads it. The
 strip renders only the available level buttons, clamps a level chosen in a richer
 language to the nearest available band, and prints `strip_levels_limited`
 ("This language currently offers A0-A1 · A2."). A host with more content can

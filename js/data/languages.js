@@ -51,13 +51,13 @@ window.COSY_LEVELS = [
 // Planned teaching levels per language, in the daily strip's band order. The strip reads
 // the same map from window.COSY_LANGUAGE_LEVELS when it is present, so a sibling repo that
 // loads only js/daily-strip.js still gets the fallback copy inside that file.
-//   en/fr/ru: A0-C2
+//   en/fr/ru: A0-C1
 //   it/el:    A0-B2
 //   others:   A0-A1 and A2 until lessons start
 window.COSY_LANGUAGE_LEVELS = {
-    en: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
-    fr: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
-    ru: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
+    en: ['a0-a1', 'a2', 'b1-b2', 'c1'],
+    fr: ['a0-a1', 'a2', 'b1-b2', 'c1'],
+    ru: ['a0-a1', 'a2', 'b1-b2', 'c1'],
     it: ['a0-a1', 'a2', 'b1-b2'],
     el: ['a0-a1', 'a2', 'b1-b2'],
     de: ['a0-a1', 'a2'],
