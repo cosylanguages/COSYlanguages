@@ -15,13 +15,12 @@ Each entry has a stable `id` (`<lang>:fact:<n>`), a `fact`, and a `topic`. Topic
 
 The facts were written to be accurate and genuinely interesting: script and alphabet history,
 etymology and word origins, grammar quirks, literature and its major figures, language policy and
-institutions, and each language's place in the world. See `TODO.md` for the native-speaker review
-that should still confirm every fact in its own language.
+institutions, and each language's place in the world. A native-speaker review should still confirm
+every fact in its own language before the files are treated as final copy (see `TODO.md`).
 
 - **Consumer:** the daily strip (`js/daily-strip.js`), which reads
-  `https://cosylanguages.github.io/COSYlanguages/data/daily/<lang>/facts.json`.
-  Until 2026-11 these files lived in COSYdata (`daily/<lang>/facts.json`); the strip still falls
-  back to that location.
+  `https://cosylanguages.github.io/COSYlanguages/data/daily/<lang>/facts.json`. The hub owns these
+  facts; the strip has no local fallback copy.
 - Speaking and writing prompts live in COSYpractice (`data/daily/`); idioms and words are generated
   from the dictionary in COSYdata.
 
@@ -39,8 +38,8 @@ entry can also carry the exam brief:
   "prep_seconds": 60, "speak_seconds": 120, "follow_ups": ["Was it difficult at the beginning?"] }
 ```
 
-The strip renders `exam`, `part` and `task` as chips, `prep_seconds` / `speak_seconds` as "Prep 1 min /
-Speak 2 min", and `follow_ups` as a short list. `part`
-names the real speaking part of that exam, so the chip reads like "IELTS · Part 2 · Long turn (cue card)".
+The strip paints the speaking timer and the `follow_ups` list. The prompt itself carries the task,
+so `exam`, `part`, `task` and `prep_seconds` stay in the data but are not rendered as chips.
+`part` still names the real speaking part of that exam (for example "Part 2 · Long turn (cue card)").
 All fields are optional at render time, so prompts without them still render. Schema and validation live
 in COSYpractice (`data/daily/README.md`, `scripts/validate-daily-prompts.js`).

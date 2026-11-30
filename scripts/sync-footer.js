@@ -43,7 +43,7 @@ function renderFooter(relative) {
 
 const FOOTER = /<footer\b[\s\S]*?<\/footer>/;
 // A page carries the standard footer when that footer links the course hub.
-// Minimal footers (print artefacts, marathon levels, the login page) do not.
+// Minimal footers (print artefacts and the login page) do not.
 const STANDARD = /href="(?:\.\.\/)*courses\/index\.html"/;
 
 function main() {

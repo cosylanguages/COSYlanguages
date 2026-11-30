@@ -18,6 +18,8 @@
       this.activeNodes = [];
       this.selectedNodeId = null;
       this.hoveredNodeId = null;
+      this.reduceMotion = typeof window.matchMedia === 'function'
+        && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
       this.currentHeatmapMode = 'default';
       this.currentEpochFilter = 2000;
@@ -78,6 +80,8 @@
       this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
       this.renderer.setSize(width, height);
       this.renderer.shadowMap.enabled = true;
+      this.renderer.domElement.setAttribute('role', 'img');
+      this.renderer.domElement.setAttribute('aria-label', 'Interactive 3D language family tree. Use the tabs for a text view.');
       this.container.appendChild(this.renderer.domElement);
 
       if (window.THREE.OrbitControls) {
@@ -483,7 +487,7 @@
     animate() {
       requestAnimationFrame(() => this.animate());
 
-      if (this.particleGroup) {
+      if (this.particleGroup && !this.reduceMotion) {
         this.particleGroup.rotation.y += 0.0003;
       }
 

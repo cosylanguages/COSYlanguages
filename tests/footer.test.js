@@ -33,13 +33,16 @@ const PAGES = htmlFiles().sort();
 
 // Not documents: the Google site-verification token and meta-refresh stubs.
 const NOT_A_PAGE = [/^google[0-9a-f]+\.html$/];
-const REDIRECT_STUB = [/^courses\/exam\.html$/, /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/];
+const REDIRECT_STUB = [
+    /^courses\/exam\.html$/,
+    /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/,
+    /^print-studio\/monthly-zine-issue-1\.html$/,
+    /^languages\/fr\/marathon(?:-prononciation\.html|\/.*\.html)$/,
+];
 
 // Print artefacts and single-purpose documents ship a deliberately short footer.
 const MINIMAL_FOOTER = [
     /^print-studio\//,
-    /^languages\/fr\/marathon\//,
-    /^languages\/fr\/marathon-prononciation\.html$/,
     /^login\.html$/,
 ];
 

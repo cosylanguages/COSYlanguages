@@ -12,7 +12,7 @@
   <meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Explore interactive 3D language family trees, phylogenetic hypotheses (Nostratic, Eurasiatic, Borean), grammar matrix, sound shifts, and transfer insights.">
 <meta property="og:image" content="https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png">
-<link rel="icon" href="../images/logos/cosylanguages.png">
+<link rel="icon" href="../images/logos/cosylanguages-192.png">
 <link rel="manifest" href="../manifest.json">
 <meta name="theme-color" content="#FAF7F2">
 
@@ -27,8 +27,8 @@
 <link rel="canonical" href="https://cosylanguages.github.io/COSYlanguages/comparative/">
 
 <!-- Three.js Libraries for 3D Tree Renderer -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js" integrity="sha384-wagZhIFgY4hD+7awjQjR4e2E294y6J2HSnd8eTNc15ZubTeQeVRZwhQJ+W6hnBsf" crossorigin="anonymous" defer></script>
 
 <style>
   /* Extended Atlas Layout & Canvas Styling */
@@ -942,7 +942,7 @@
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="fb-logo">
-        <img src="../images/logos/cosylanguages.png" alt="COSYlanguages logo" loading="lazy" decoding="async" width="38" height="38">
+        <img src="../images/logos/cosylanguages-192.png" alt="COSYlanguages logo" loading="lazy" decoding="async" width="38" height="38">
         <span class="fb-name">COSYlanguages</span>
       </div>
       <p data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>
@@ -1294,7 +1294,7 @@
       renderDailyInsights();
 
       // Initialize 3D Engine
-      if (window.LanguageTree3D) {
+      if (window.THREE && window.LanguageTree3D) {
         tree3DInstance = new window.LanguageTree3D('tree-3d-canvas-container', {
           onNodeSelect: handle3DNodeSelect,
           onNodeHover: handle3DNodeHover

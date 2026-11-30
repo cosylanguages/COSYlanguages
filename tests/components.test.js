@@ -84,7 +84,7 @@ const CORE = [
     'btn-primary', 'btn-secondary', 'btn-soft', 'btn-ghost',
     'nav-links', 'nav-cta', 'nav-login', 'mobile-nav-item',
     'hero', 'course-card', 'tool-card', 'calc-card',
-    'sd-breadcrumbs', 'sd-jump-link', 'wa-fab', 'site-footer',
+    'sd-breadcrumbs', 'sd-jump-link', 'wa-fab',
     'cc-icon', 'cc-title', 'cc-desc',
 ];
 

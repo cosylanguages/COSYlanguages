@@ -19,7 +19,7 @@ const ROOT = path.join(__dirname, '..');
 const IGNORED = new Set(['.git', 'node_modules', '.github', 'tests', 'docs', 'partials']);
 
 // Pages whose body copy is deliberately in a language other than the interface:
-// language hubs teach their own language, marathon levels are French material.
+// language hubs teach their own language.
 const CONTENT_PAGES = [/^languages\/(?!.*\/(?:index|grammar|vocabulary|curriculum)\.html)[a-z-]+\//, /^print-studio\//];
 
 const SKIP_TAGS = new Set(['script', 'style', 'code', 'pre', 'kbd', 'samp', 'svg', 'math', 'template', 'noscript']);

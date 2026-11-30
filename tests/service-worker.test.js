@@ -52,3 +52,31 @@ test('every shell entry exists on disk', () => {
         assert.ok(fs.existsSync(file), `${entry} is listed in the shell but does not exist`);
     }
 });
+
+test('install discovers assets from shell pages instead of naming product files', () => {
+    assert.match(SW, /cachePageAssets\s*\(/, 'sw.js must discover page assets at install');
+    assert.doesNotMatch(SW, /(?:comparative|courses|print-studio|languages)\/[^'"]+\.(?:css|js)/,
+        'sw.js must not hardcode a product asset path');
+});
+
+test('the shell carries every kernel CSS and JS asset its pages load', () => {
+    const products = ['about/', 'comparative/', 'courses/', 'print-studio/', 'languages/'];
+    const missing = [];
+    for (const entry of SHELL) {
+        if (entry === './' || !entry.endsWith('.html')) continue;
+        const page = entry.replace(/^\.\//, '');
+        const html = fs.readFileSync(path.join(ROOT, page), 'utf8');
+        const assets = [...html.matchAll(/(?:href|src)="([^"]+)"/g)]
+            .map(m => m[1].split(/[?#]/)[0])
+            .filter(src => src && !/^(?:https?:|#|mailto:|tel:|data:)/.test(src));
+        for (const src of assets) {
+            if (!/\.(?:css|js)$/.test(src)) continue;
+            const resolved = path.posix.normalize(path.posix.join(path.posix.dirname(page), src));
+            // Product assets are added at install by cachePageAssets(); kernel
+            // assets must be listed here so they exist before any page is opened.
+            if (products.some(dir => resolved.startsWith(dir))) continue;
+            if (!shellPaths.has(resolved)) missing.push(`${page} -> ${resolved}`);
+        }
+    }
+    assert.deepEqual(missing, [], `shell pages need kernel assets the offline cache does not list:\n${missing.join('\n')}`);
+});

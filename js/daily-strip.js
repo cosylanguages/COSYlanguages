@@ -538,8 +538,11 @@
     }
 
     function parseDailyItem(item) {
-        if (!item) return { text: t('strip_no_content', 'No content available today.'), translation: '', meta: '', raw: null };
-        if (typeof item === 'string') return { text: item, translation: '', meta: '', raw: null };
+        if (!item) return {
+            text: t('strip_no_content', 'No content available today.'),
+            translation: '', meta: '', raw: null, audience: [], followUps: []
+        };
+        if (typeof item === 'string') return { text: item, translation: '', meta: '', raw: null, audience: [], followUps: [] };
         const text = item.prompt || item.fact || item.idiom || item.text || item.question || item.phrase || '';
         const translation = item.translation || item.real_meaning || item.meaning || item.explanation || item.ru || item.en || '';
         return {
@@ -914,7 +917,10 @@
                 const panel = this.container.querySelector(`#${this.uniqueId}_panel_${tab.id}`);
                 if (!panel) return;
 
-                const item = this.categoryData[tab.id] || { text: t('strip_content_unavailable', 'Content unavailable.'), translation: '', meta: '' };
+                const item = this.categoryData[tab.id] || {
+                    text: t('strip_content_unavailable', 'Content unavailable.'),
+                    translation: '', meta: '', raw: null, audience: [], followUps: []
+                };
                 const chrome = this.chrome();
                 const hasTranslation = Boolean(item.translation);
                 // Published word levels can be narrower than the selected band; say so instead of silently

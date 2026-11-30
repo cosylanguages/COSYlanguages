@@ -6,6 +6,7 @@ root files: [README](../README.md), [CONTRIBUTING](../CONTRIBUTING.md),
 
 | Document | What it covers |
 |---|---|
+| [CONTENT_OWNERSHIP.md](CONTENT_OWNERSHIP.md) | Product boundaries: what COSYlanguages keeps, samples or links to, and how content moves |
 | [ECOSYSTEM_ARCHITECTURE.md](ECOSYSTEM_ARCHITECTURE.md) | How the COSYlanguages repositories fit together and where each owns its content |
 | [PLACEMENT.md](PLACEMENT.md) | The placement assessment system: adaptive engine, scoring, reporting |
 | [MAGAZINE_SPEC.md](MAGAZINE_SPEC.md) | COSYmagazine content and editorial architecture specification |

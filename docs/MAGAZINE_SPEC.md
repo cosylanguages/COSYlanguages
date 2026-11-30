@@ -72,7 +72,7 @@ Every COSYmagazine edition contains a curated selection from the following 10 ed
   - *Words (14 Languages)*: "Stop Translating! 10 Reusable Sentence Frames That Let You Speak From Day One" across all 14 languages.
   - *Grammar Desk*: "My Top 5 Favourite English Grammar Rules for Intermediate Learners".
   - *Saturday Mistakes (Episode 1)*: 5 Common Mistakes & Natural Fixes published across EN, FR, IT, RU, EL.
-  - *Print Studio Zine Issue #1*: October 2026 Gazette featuring Cinema Club session highlights (*A Quiet Place*, *About Time*, *16 Wishes*).
+  - *Printable sampler*: generated from this issue by the Print Studio zine compiler. The retired hardcoded sample route redirects to the October issue catalog; the magazine remains the only editorial copy.
 
 ### Issue 4 (Vol. 2026.11): *November Academia*
 - **Theme**: Tense timelines, creative writing sparks, and language neuroplasticity.

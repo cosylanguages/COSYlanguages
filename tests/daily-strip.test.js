@@ -848,6 +848,11 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
         assert.equal(junk.prepSeconds, 0);
         assert.equal(junk.speakSeconds, 0);
         assert.deepEqual(Array.from(junk.followUps), ['ok?']);
+
+        // A failed fetch renders the empty state, not a TypeError on followUps.length.
+        const empty = helpers.parseDailyItem(null);
+        assert.deepEqual(Array.from(empty.followUps), []);
+        assert.deepEqual(Array.from(empty.audience), []);
     });
 
     await t.test('the B1-B2 speaking panel shows the prompt, the speaking timer and the follow-ups', async () => {

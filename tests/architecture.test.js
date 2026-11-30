@@ -29,9 +29,12 @@ const TOKENS = path.join(ROOT, 'shared', 'css', 'tokens.css');
 
 // Not documents: the Google verification token and the meta-refresh stubs.
 const NOT_A_PAGE = [/^google[0-9a-f]+\.html$/];
-const REDIRECT_STUB = [/^courses\/exam\.html$/, /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/];
-// Printed issues ship without the nav: they are artefacts, not site pages.
-const NO_NAV = [/^print-studio\/monthly-zine-issue-1\.html$/];
+const REDIRECT_STUB = [
+    /^courses\/exam\.html$/,
+    /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/,
+    /^print-studio\/monthly-zine-issue-1\.html$/,
+    /^languages\/fr\/marathon(?:-prononciation\.html|\/.*\.html)$/,
+];
 
 function walk(dir, found = []) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -85,7 +88,7 @@ test('every page loads the shell: tokens, nav engine, one footer', () => {
         if (!isPage(name)) continue;
         const source = fs.readFileSync(file, 'utf8');
         if (!/href="[^"]*(?:shared\/css\/|css\/)tokens\.css"/.test(source)) problems.push(`${name}: no tokens.css`);
-        if (!NO_NAV.some(pattern => pattern.test(name)) && !/src="[^"]*js\/core\/engine\.js"/.test(source)) {
+        if (!/src="[^"]*js\/core\/engine\.js"/.test(source)) {
             problems.push(`${name}: no nav engine`);
         }
         const footers = source.match(/<footer\b/g) || [];

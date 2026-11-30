@@ -9,7 +9,7 @@
 
 ## Executive Summary
 
-`COSYlanguages` serves as the public, free front door to the interconnected COSYlanguages ecosystem—a suite of 9 specialized repositories providing language learning resources, practice games, reference dictionaries, event management, and paid platform tools.
+`COSYlanguages` serves as the public, free front door to the interconnected COSYlanguages ecosystem—a suite of specialized repositories providing language learning resources, practice games, reference dictionaries, event management, and paid platform tools.
 
 As a static frontend application deployed via GitHub Pages, `COSYlanguages` achieves exceptional performance and zero-cost scaling. However, as the ecosystem expanded, shared responsibilities—such as cross-domain navigation, single sign-on (SSO), internationalization (i18n), design tokens, and linguistic data fetching—were implemented across individual repositories using copied scripts, duplicated configurations, and client-side access control.
 
@@ -60,7 +60,7 @@ This audit evaluates:
 ## 2. Redundancies & Overlapping Components Across Repositories
 
 ### 2.1 Route & Environment Configuration (`js/core/config.js`)
-- **Issue**: `js/core/config.js` defines centralized environment detection (`detectEnvironment`) and production/dev/preview route maps for all 9 repositories.
+- **Issue**: `js/core/config.js` defines centralized environment detection (`detectEnvironment`) and production/dev/preview route maps for the ecosystem repositories.
 - **Duplication Risk**: Because repositories are standalone static sites without npm/bundler dependencies, `config.js` is duplicated across `COSYlanguages`, `COSYmanuals`, `COSYevents`, `COSYgames`, and `COSYtools`.
 - **Impact**: Any change in ecosystem URLs or preview environments requires updating and committing `config.js` across multiple distinct Git repositories.
 
@@ -112,7 +112,7 @@ This audit evaluates:
 ### 3.3 JWT Storage in LocalStorage
 - **Finding**: `cosy-auth` and `cosy_user` are saved in `window.localStorage`.
 - **Risk Assessment**: **Low/Standard for SPAs**. Vulnerable to Cross-Site Scripting (XSS) if third-party scripts are injected.
-- **Mitigation**: `COSYlanguages` currently avoids third-party tracking or ad scripts, uses self-hosted fonts, and enforces SRI (Subresource Integrity) on CDN scripts (`@supabase/supabase-js`).
+- **Mitigation**: `COSYlanguages` currently avoids third-party tracking or ad scripts, uses self-hosted fonts, and enforces SRI (Subresource Integrity) on every CDN script (`@supabase/supabase-js` on login and the two Three.js files on the Comparative Atlas).
 
 ### 3.4 Separation of Client and Server Logic
 - **Status**: **Strictly Separated**. `COSYlanguages` operates entirely as a static presentation and routing gateway. It contains zero server-side node logic or secret environment variables.
@@ -122,7 +122,7 @@ This audit evaluates:
 ## 4. Architectural & Structural Recommendations
 
 ### Recommendation 1: Publish `@cosylanguages/core` ESM Bundle
-To eliminate redundant JavaScript and CSS copies across the 9 ecosystem repositories, extract core assets into a single shared npm package or GitHub Release CDN bundle:
+To eliminate redundant JavaScript and CSS copies across the ecosystem repositories, extract core assets into a single shared npm package or GitHub Release CDN bundle:
 - **Module Contents**:
   - `config.js` (Ecosystem routes & environment resolution)
   - `auth-sso.js` (Supabase SSO initialization)

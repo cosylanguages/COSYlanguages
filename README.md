@@ -59,10 +59,11 @@ Every daily element stays in the repository that owns it; the pages link out to 
 
 ## Documentation
 Long-form specs and audits live in [`docs/`](docs/README.md): ecosystem architecture,
-the placement system, the COSYmagazine editorial spec, and privacy notes.
+the placement system, the COSYmagazine editorial spec, and privacy notes. The
+product-boundary map is [`docs/CONTENT_OWNERSHIP.md`](docs/CONTENT_OWNERSHIP.md).
 
 ## Notes
 - Fully free for visitors. Supabase is only loaded on `login.html`.
-- Fonts are self-hosted (Fraunces, Literata, Commissioner); no third-party requests.
+- Fonts are self-hosted (Fraunces, Literata, Commissioner). The only third-party runtime scripts are Three.js on the Comparative Atlas and Supabase on the login page.
 
 © 2020–2026 COSYlanguages. All rights reserved.

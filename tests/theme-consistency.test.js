@@ -29,12 +29,20 @@ function walk(dir, ext, out = []) {
 const htmlFiles = walk(ROOT, '.html');
 const cssFiles = walk(ROOT, '.css');
 
+const REDIRECT_STUB = [
+    /^courses\/exam\.html$/,
+    /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/,
+    /^print-studio\/monthly-zine-issue-1\.html$/,
+    /^languages\/fr\/marathon(?:-prononciation\.html|\/.*\.html)$/,
+];
+
 test('every page loads the shared theme module before first paint', () => {
     const missing = [];
     for (const file of htmlFiles) {
         const rel = path.relative(ROOT, file);
         // Google's verification stub is a plain text file, not a page.
         if (rel === 'google43a10f426eb2253d.html') continue;
+        if (REDIRECT_STUB.some(pattern => pattern.test(rel.split(path.sep).join('/')))) continue;
         const html = fs.readFileSync(file, 'utf8');
         if (!html.includes('cosy-theme.js')) missing.push(rel);
     }

@@ -75,8 +75,18 @@ fetches it at runtime; it never stores a second copy.
 | Vocabulary, word lists, verbs, idioms, daily word/verb/idiom | COSYdata | `COSY.loadLanguageData()` → `COSYdata/vocabulary/<lang>/index.json` (no local fallback) |
 | Curriculum units, lessons, level syllabi, course-type schema | COSYplatform | `COSY.loadCurriculum()` → `COSYplatform/curriculums/<lang>/general/<LEVEL>.json` |
 | Grammar points, morphology, manuals | COSYmanuals | `shared/js/grammar-embed.js`, link-outs |
+| French pronunciation marathon, A0–C2 | COSYmanuals | `marathons/pronunciation-bootcamp/`; gateway routes are redirect stubs |
 | Speaking/writing prompts, drills, daily practice | COSYpractice | `data/daily/<lang>/*.json` is a *cache* of COSYpractice output; edit the source repo |
 | Cultural spotlights, club reviews | COSYevents | `shared/js/daily-spotlights.js`, `shared/js/club-reviews.js` |
+| Speaking clubs, schedules, hosts, signup, reviews, club safety | COSYevents | One teaser and a link; no operational copy |
+| Articles, podcast, issues, zine and editorial archive | COSYmagazine | One teaser card and language-hub links |
+| Print generators, cards, boardgames, boxes and zine templates | COSYstudio | `print-studio/` is the temporary home |
+
+The full product boundary map is [docs/CONTENT_OWNERSHIP.md](docs/CONTENT_OWNERSHIP.md).
+It defines the gateway as a front door: a **teaser** (title, one-line description,
+link) may live here, but owned content may not. Schedules, host bios, article
+bodies, lesson bodies, answer keys, vocabulary lists and full course bodies stay
+with their owning repository.
 
 The `languages/<code>/vocabulary.html` and `curriculum.html` pages are link hubs, not
 data pages: they must point at the owning repository instead of rendering local lists.
@@ -153,11 +163,11 @@ every internal `#fragment` must name an id on its target page.
 `tests/architecture.test.js` is the guard for the shell contract (see "Shell
 contract" below).
 `npm run audit:css` (`scripts/audit-css-usage.js`) reports CSS classes that no
-page, script or data file mentions — 33 today, and all 33 are deliberate: 12 are
+page, script or data file mentions — 34 today, and all 34 are deliberate: 12 are
 selectors in the print stylesheet's hide list (`#cosy-nav`, `.mobile-nav`, the
 `.wa-fab` and the manual/audio widgets that must vanish on paper), 13 live in
 `css/audience.css` (`.audience-only-*` / `.audience-hide-*` are the contract
-content authors use to target an audience), and 8 are `base.css` utilities and
+content authors use to target an audience), and 9 are `base.css` utilities and
 legacy theme classes. `.btn-tertiary` is reserved by `docs/COMPONENTS.md` inside the
 skipped shared component layer. Treat the
 report as a question, not a verdict: classes built at runtime (`'we-g' + index`) or
@@ -183,11 +193,15 @@ must not appear anywhere: not in prose, not in `<title>`/meta, not in the UI
 dictionaries. Cases settled so far:
 
 - Self-references use "COSYlanguages": `COSYlanguages Ecosystem`, `COSYlanguages
-  Placement Assessment`, `COSYlanguages Gazette & Community Zine`.
+  Placement Assessment`. Editorial issues use "COSYmagazine"; the retired sample
+  zine title is not reintroduced.
 - Gamification labels use the short form: `CL Points`, "10 CL points for each
   correct answer".
-- Sub-site names (`COSYdata`, `COSYtools`, `COSYmagazine`, `COSYEnglish`,
-  `COSYfrançais`, …) are identifiers, not the bare word, and stay.
+- Sub-site names (`COSYdata`, `COSYtools`, `COSYmagazine`, `COSYevents`,
+  `COSYplatform`, `COSYpractice`, `COSYmanuals`, `COSYgames`, `COSYstudio`,
+  `COSYworld`) are identifiers, not the bare word, and stay. They are not
+  translated: write `COSYevents`, not "Cosy Events" or "Événements Cosy".
+  "Cosy" may still be an ordinary adjective in prose, never a product name.
 - Code identifiers stay too: `window.COSY`, `COSY.*` calls in `onclick`
   attributes, `COSY_I18N`, DOM ids/classes (`cosy-nav`, `cosy-theme-btn`),
   storage keys (`cosy.theme`, `cosy_last_language`), the file names
@@ -236,11 +250,6 @@ and `::selection` all resolve to the signal tier. Fills use `--cosy-fill-signal`
 wired, fills readable, tier consumed, no page hardcodes the brand hexes. Do not
 "fix" the dark ink to white.
 
-`css/components.css` owns `.site-footer`, the short footer for single-purpose
-documents (marathon levels, print hubs). It is token-only and follows the theme. A
-page must never paint its own footer colour inline — that is how the eight marathon
-footers drifted to orange, red, purple and near-black.
-
 ## Product identity: form, not hue
 
 `shared/css/tokens.css` also carries an opt-in identity layer, because siblings
@@ -278,8 +287,8 @@ or `languages/<code>/`; everything else (`css/`, `js/`, `shared/`, `images/`,
 `data/`, `fonts/`) is the *kernel*. Five rules:
 
 1. Every real page loads the shell: a tokens stylesheet, `js/core/engine.js`, and
-   exactly one `<footer>`. Redirect stubs, the Google verification token and
-   `print-studio/monthly-zine-issue-1.html` are exempt.
+   exactly one `<footer>`. Redirect stubs and the Google verification token are
+   exempt.
 2. A `<footer>` tag carries no colour (`var()` fallbacks are tokens, so allowed).
 3. No product references another product's `css/`, `js/` or `data/`; the kernel
    never references a product. Linking another product's *page* is fine — that is
@@ -323,8 +332,8 @@ deleting both.
 ## Component layer (`docs/COMPONENTS.md`)
 
 `css/components.css` is the kernel's public component layer: buttons, nav, cards,
-badges, inputs, floating buttons, toasts, the sticky-directory header and
-`.site-footer`. Every page loads it, so it is the most expensive CSS in the repo.
+badges, inputs, floating buttons, toasts and the sticky-directory header. Every
+page loads it, so it is the most expensive CSS in the repo.
 Keep it for shared primitives only.
 
 Product-owned styles live with the product and are loaded by the product's own

@@ -9,7 +9,7 @@
     <meta name="color-scheme" content="light">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>8-Page Pocket Zine Compiler — COSYlanguages</title>
-    <link rel="icon" href="../images/logos/cosylanguages.png">
+    <link rel="icon" href="../images/logos/cosylanguages-192.png">
 <link rel="stylesheet" href="../css/tokens.css">
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/components.css">
@@ -212,12 +212,15 @@
     </select>
 
     <select id="sel-topic" aria-label="Topic" onchange="loadCategoryData()" class="styled-sel print-select-compact">
-        <option value="adjectives">🏷️ Adjectives</option>
-        <option value="verbs">🏃 Verbs</option>
-        <option value="vocabulary">📖 General Vocab</option>
-        <option value="locations">🗺️ Locations</option>
-        <option value="people">👥 People</option>
-        <option value="dishes">🍕 Dishes &amp; Food</option>    </select>
+        <option value="animals">🐶 Animals</option>
+        <option value="family">👨‍👩‍👧 Family</option>
+        <option value="food">🍲 Food</option>
+        <option value="colors">🎨 Colors</option>
+        <option value="travel">✈️ Travel</option>
+        <option value="weather">🌦️ Weather</option>
+        <option value="work">💼 Work</option>
+        <option value="emotions">😊 Emotions</option>
+    </select>
 
     <button type="button" onclick="window.print()" class="btn-print" data-accent="honey">🖨️ Print Pocket Zine</button>
 </div>
@@ -333,7 +336,7 @@
                 contentHtml = `
                     <div class="zine-panel zine-cover ${p.rotation}">
                         <div class="zine-content">
-                            <img src="../images/logos/cosylanguages.png" class="zine-logo-img" alt="logo" width="140" height="140" decoding="async">
+                            <img src="../images/logos/cosylanguages-192.png" class="zine-logo-img" alt="logo" width="140" height="140" decoding="async">
                             <div class="zine-cover-title">${p.title}</div>
                             <div class="zine-cover-subtitle">${p.subtitle}</div>
                         </div>

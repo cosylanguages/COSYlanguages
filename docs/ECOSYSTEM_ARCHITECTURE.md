@@ -1,6 +1,6 @@
 # COSYlanguages Ecosystem Architecture & Modularization Roadmap
 
-This document tracks the architecture for the **COSYlanguages** ecosystem. It is a living map of current companion repositories and proposed extractions; proposed destinations are not implemented until their repositories and replacement routes exist.
+This document tracks the architecture for the **COSYlanguages** ecosystem. It is a living map of current companion repositories and proposed extractions; proposed destinations are not implemented until their repositories and replacement routes exist. The per-content boundary rules are in [CONTENT_OWNERSHIP.md](CONTENT_OWNERSHIP.md).
 
 ---
 
@@ -19,7 +19,7 @@ The project has already begun extracting specialized sub-products into standalon
 3. **[COSYgames](https://github.com/cosylanguages/COSYgames):**
    - **Role:** Interactive practice minigames hub (22+ games) for online/offline classroom teaching and self-study.
 
-5. **[COSYtools](https://github.com/cosylanguages/COSYtools):**
+4. **[COSYtools](https://github.com/cosylanguages/COSYtools):**
    - **Role:** Offline-first linguistic encyclopedia and reference tools (gender, case systems, verb conjugations, prepositions).
    - **Features:** 12 specialized tools across 5 languages:
      - *Verb Conjugators:* `fr-conjugeur`, `it-coniugatore`, `ru-spryazhenie`, `el-klisi-rimaton`
@@ -53,16 +53,16 @@ COSYevents and COSYgames already exist as companion repositories. The remaining 
 * **Migration Status:** Companion repository exists and is linked from the public hub. No `COSYgames/` source or `games/` page tree is present in this checkout; retain only intentional shared integrations.
 
 ### Candidate 3: Proposed `COSYstudio`
-* **What it is:** The pedagogical print studio and physical resource builder (`print-studio/`, including `print-boardgame.html`, `print-cards.html`, `print-grammar.html`, `print-zine.html`, and `print-box.html`). The previously proposed `apps/print-studio/` and root-level `print-*.html` paths do not exist.
+* **What it is:** The pedagogical print studio and physical resource builder (`print-studio/`, including `print-boardgame.html`, `print-cards.html`, `print-zine.html` and `print-box.html`). The old `monthly-zine-issue-1.html` route is now a redirect to the October 2026 COSYmagazine issue catalog; the print-zine generator stays here. The previously proposed `apps/print-studio/` and root-level `print-*.html` paths do not exist.
 * **Why extract to a separate repo:** A standalone web app for teachers and self-learners to generate, customize, and print physical learning zines, flashcard boxes, boardgames, and PDF grammar cheatsheets.
 
 ### Candidate 4: Proposed `COSYcourses`
 * **What it is:** A possible future home for the course entry pages currently under `courses/`. The proposed `apps/premium-courses/` and root `curriculum/` paths are absent, so this checkout does not currently demonstrate a separate syllabus application to move.
 * **Why extract to a separate repo:** Reassess after the course product boundary, curriculum source, and live destinations are agreed; do not bulk-move the current public course pages on this proposal alone.
 
-### Candidate 5: Proposed `COSYclassroom`
-* **What it is:** The live classroom presentation and screen sync tool at `apps/classroom-sync/index.html`; the previously proposed root `classroom-sync.html` does not exist.
-* **Why extract to a separate repo:** A dedicated presentation utility for teachers projecting interactive lessons onto smartboards or sharing screens during live classes.
+### Candidate 5: `COSYclassroom` (not present)
+* **What it is:** A proposed classroom presentation and screen-sync tool. This checkout has no `apps/classroom-sync/index.html` and no root `classroom-sync.html`, so there is no local footprint to migrate.
+* **Why extract to a separate repo:** A dedicated presentation utility for teachers projecting interactive lessons onto smartboards or sharing screens during live classes, once that tool exists.
 
 ---
 

@@ -409,7 +409,7 @@ function navFree () {
 
     return `
       <a class="nav-logo" href="${homeHref}" aria-label="${t('home_aria', 'COSYlanguages Home')}">
-        <img src="${logoPrefix}images/logos/cosylanguages.png" alt="COSYlanguages logo" onerror="this.style.display='none'">
+        <img src="${logoPrefix}images/logos/cosylanguages-192.png" alt="COSYlanguages logo" width="30" height="30" decoding="async" onerror="this.style.display='none'">
         <span>COSYlanguages</span>
       </a>
       <ul class="nav-links" role="menubar">

@@ -38,7 +38,6 @@ page or script in this repo.
 | `.cc-icon` | Course-card icon | `css/components.css` | home, language hubs |
 | `.cc-title` | Course-card title | `css/components.css` | home, language hubs |
 | `.cc-desc` | Course-card description | `css/components.css` | home, language hubs |
-| `.site-footer` | Short footer for single-purpose documents | `css/components.css` | marathon and print pages |
 
 ## Cross-repo hooks
 
