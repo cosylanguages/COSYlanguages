@@ -57,7 +57,8 @@ Each product owns its stylesheet and loads it itself, after the kernel.
 |---|---|---|
 | Comparative Atlas | `comparative/atlas.css` | `.comp-*`, `.family-badge*`, `.insight-card*`, `.observations-panel*`, `.transfer-tip*` |
 | Comparative Atlas | `comparative/word-explorer.css` | `.we-*` |
-| Coming Soon | `languages/coming-soon.css` | `.coming-soon-cta-*`, `.lang-card*` |
+| Coming Soon | `languages/coming-soon.css` | `.coming-soon-cta-*`, `.lang-card*`, `.cs-taster*` |
+| About / community | `about/info.css` | `.info-*` layout for method, teachers, clubs and teens |
 | Courses | `courses/course-roadmaps.css` | course roadmap layout |
 | Print Studio | `print-studio/print.css` | print artefacts |
 

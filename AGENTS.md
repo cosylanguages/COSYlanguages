@@ -92,6 +92,31 @@ The `languages/<code>/vocabulary.html` and `curriculum.html` pages are link hubs
 data pages: they must point at the owning repository instead of rendering local lists.
 A missing fetch means "no data yet", never "fall back to a local copy".
 
+## About / community pages (`about/`)
+
+`about/` is a product: `index.html` is the story, and `method.html`, `teachers.html`,
+`clubs.html` and `teens.html` are the human layer the ecosystem review asked for.
+They share `about/info.css` (product-owned, token-only) and the standard shell. Body
+copy is English until translated; only shared chrome and the footer carry
+`data-translate-key`.
+
+- `method.html` explains monolingual immersion, what happens when a learner is stuck,
+  and what a first lesson looks like. Keep it concrete; it is the page that answers
+  "but how will I understand anything?".
+- `teachers.html` profiles the founder honestly and says the wider team is growing.
+  Do not invent teacher names, portraits or quotes; add a profile when a real teacher
+  joins.
+- `clubs.html` describes the club format, levels, safety rules and how to join. The
+  live calendar stays in COSYevents; this page is the welcome, not the schedule.
+- `teens.html` is the 13–17 pathway. The public site is 16+, so under-16 learners join
+  through a parent or guardian; keep that boundary consistent with `privacy.html`.
+
+The footer's Project column links all four, so every page carries the route. The
+coming-soon cards also carry a first taste (greeting, script, three phrases) from
+`window.COSY_LANGUAGE_TASTERS` in `js/data/languages.js`; the card links the owning
+manual, magazine, practice and world pages instead of stopping at a notify form.
+Tests: `tests/coming-soon.test.js` and the shell/a11y/link suites.
+
 ## Placement quiz (`placement-quiz.html`, `js/placement/`)
 
 Account-free CEFR check with five skill threads (grammar, vocabulary, reading,

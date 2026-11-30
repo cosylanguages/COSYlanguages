@@ -280,6 +280,7 @@
     "footerHome": "Retour à l'accueil 🏡"
   },
   "home": {
+    "method": "Notre méthode",
     "findLevel": "Trouvez votre niveau",
     "pricing": "Tarifs",
     "reviews": "Avis",

@@ -280,6 +280,7 @@
     "footerHome": "Return Home 🏡"
   },
   "home": {
+    "method": "How we teach",
     "findLevel": "Find your level",
     "pricing": "Pricing",
     "reviews": "Reviews",

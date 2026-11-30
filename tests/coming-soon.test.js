@@ -44,6 +44,32 @@ test('upcoming languages are listed once, outside the taught set', () => {
     }
 });
 
+test('every upcoming language has a first taste, not only a waiting list', () => {
+    const registry = loadRegistry();
+    const tasters = registry.COSY_LANGUAGE_TASTERS || {};
+    for (const lang of Array.from(registry.COSY_COMING_SOON_LANGUAGES)) {
+        const taster = tasters[lang.code];
+        assert.ok(taster, `${lang.code} needs a taster`);
+        assert.ok(taster.greeting && taster.greetingGloss, `${lang.code} needs a greeting and gloss`);
+        assert.ok(taster.script && taster.scriptNote, `${lang.code} needs a script note`);
+        assert.ok(taster.note, `${lang.code} needs a short note`);
+        assert.equal(taster.phrases.length, 3, `${lang.code} needs three phrases`);
+        for (const phrase of taster.phrases) {
+            assert.ok(phrase.text && phrase.gloss, `${lang.code} phrase needs text and gloss`);
+        }
+    }
+});
+
+test('the coming-soon page renders the first taste and links the owning products', () => {
+    const page = fs.readFileSync(path.join(root, 'languages/coming-soon.html'), 'utf8');
+    assert.match(page, /window\.COSY_LANGUAGE_TASTERS/);
+    assert.match(page, /class="cs-taster"/);
+    assert.match(page, /COSYmanuals\/manuals\/\$\{encodeURIComponent\(l\.code\)\}/);
+    assert.match(page, /COSYmagazine\/top-10-verbs-part-3-/);
+    assert.match(page, /COSYpractice\/\?lang=/);
+    assert.match(page, /COSYworld\//);
+});
+
 test('the taught registry still drives the language picker', () => {
     const registry = loadRegistry();
     const codes = (list) => Array.from(list, l => l.code);

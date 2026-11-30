@@ -9,6 +9,15 @@ The review is based on the repositories in this workspace, the public indexes of
 sibling sites, and the audits that already exist. Where a number is quoted, it comes from a
 test, an audit or a public JSON file; the date is November 2026.
 
+> **Implemented since this review:** the gateway now has `about/method.html`,
+> `about/teachers.html`, `about/clubs.html` and `about/teens.html`; the nine
+> coming-soon cards carry a first taste (greeting, script and three phrases) and
+> link the owning manual, magazine, practice and world pages; the footer and the
+> home hero link the new pages; the general, spoken and exam course pages now
+> include teenagers and point to the teen pathway; and the six course pages carry
+> `Course` structured data. The wider items below — the five A1 courses, the club
+> calendar, the retrieval contract and the public/paid boundary — are still open.
+
 ---
 
 ## 1. Executive summary

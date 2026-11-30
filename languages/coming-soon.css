@@ -58,3 +58,56 @@
 
 .cs-empty { grid-column: 1 / -1; max-width: 38rem; margin: 0 auto; text-align: center; color: var(--ink-muted); }
 .cs-empty a { color: var(--cosy-signal-ink); font-weight: 700; text-decoration: underline; }
+
+/* First taste: a greeting, the script and three phrases, so a card is a doorway
+   rather than a waiting room. The links point at the owning product. */
+.lang-card-soon .cs-taster {
+  width: 100%;
+  margin-top: .7rem;
+  padding-top: .7rem;
+  border-top: 1px solid var(--border);
+  text-align: left;
+}
+.lang-card-soon .cs-greeting {
+  margin: 0 0 .25rem;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--cosy-color-ink);
+}
+.lang-card-soon .cs-greeting .cs-gloss {
+  font-family: var(--font-sans);
+  font-size: .78rem;
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+.lang-card-soon .cs-script,
+.lang-card-soon .cs-taste-note {
+  margin: 0 0 .45rem;
+  font-size: .78rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+.lang-card-soon .cs-phrases {
+  margin: 0 0 .6rem;
+  padding-left: 1.1rem;
+  font-size: .82rem;
+  line-height: 1.5;
+  color: var(--cosy-color-ink);
+}
+.lang-card-soon .cs-phrases li { margin-bottom: .2rem; }
+.lang-card-soon .cs-phrases span {
+  color: var(--ink-muted);
+  font-size: .76rem;
+}
+.lang-card-soon .cs-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem .7rem;
+  font-size: .76rem;
+  font-weight: 700;
+}
+.lang-card-soon .cs-links a {
+  color: var(--cosy-signal-ink);
+  text-decoration: underline;
+}

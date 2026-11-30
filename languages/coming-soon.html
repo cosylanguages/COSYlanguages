@@ -100,6 +100,10 @@
     <div class="footer-links-col">
       <h2><span data-translate-key="footer_h5_project">Project</span></h2>
       <a href="../about/index.html" data-translate-key="footer_about">Our Story 🏡</a>
+      <a href="../about/method.html" data-translate-key="footer_method">Our Method 🌿</a>
+      <a href="../about/teachers.html" data-translate-key="footer_teachers">Teachers 👩‍🏫</a>
+      <a href="../about/clubs.html" data-translate-key="footer_clubs">Speaking Clubs 🗣️</a>
+      <a href="../about/teens.html" data-translate-key="footer_teens">For Teens 🎒</a>
       <a href="../privacy.html" data-translate-key="footer_privacy">Privacy &amp; Safety 🛡️</a>
     </div>
     <div class="footer-links-col">
@@ -126,6 +130,31 @@
         .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 
+      const taster = (l) => {
+        const t = (window.COSY_LANGUAGE_TASTERS || {})[l.code];
+        if (!t) return '';
+        const code = escapeHTML(l.code);
+        const manual = `https://cosylanguages.github.io/COSYmanuals/manuals/${encodeURIComponent(l.code)}/index.html`;
+        const magazine = `https://cosylanguages.github.io/COSYmagazine/top-10-verbs-part-3-${encodeURIComponent(l.code)}.html`;
+        const practice = `https://cosylanguages.github.io/COSYpractice/?lang=${encodeURIComponent(l.code)}`;
+        const phrases = (t.phrases || []).map(p =>
+          `<li><span lang="${code}">${escapeHTML(p.text)}</span> <span lang="en">${escapeHTML(p.gloss)}</span></li>`
+        ).join('');
+        return `
+          <div class="cs-taster">
+            <p class="cs-greeting"><span lang="${code}">${escapeHTML(t.greeting)}</span> <span class="cs-gloss" lang="en">${escapeHTML(t.greetingGloss)}</span></p>
+            <p class="cs-script"><strong data-translate-key="coming_script">Script</strong>: ${escapeHTML(t.script)}. ${escapeHTML(t.scriptNote)}</p>
+            <p class="cs-taste-note">${escapeHTML(t.note)}</p>
+            <ul class="cs-phrases">${phrases}</ul>
+            <div class="cs-links">
+              <a href="${manual}" target="_blank" rel="noopener noreferrer" data-translate-key="coming_manual">Manual</a>
+              <a href="${magazine}" target="_blank" rel="noopener noreferrer" data-translate-key="coming_magazine">Magazine</a>
+              <a href="${practice}" target="_blank" rel="noopener noreferrer" data-translate-key="coming_practice">Practice</a>
+              <a href="https://cosylanguages.github.io/COSYworld/" target="_blank" rel="noopener noreferrer" data-translate-key="coming_world">Explore</a>
+            </div>
+          </div>`;
+      };
+
       const render = () => {
         const coming = window.COSY_COMING_SOON_LANGUAGES || [];
         if (!coming.length) {
@@ -140,10 +169,10 @@
         grid.innerHTML = coming.map(l => `
           <article class="lang-card-soon">
             <div class="sc-badge" aria-hidden="true">${escapeHTML((l.code || '').toUpperCase().slice(0, 2))}</div>
-            <div class="ls-name" lang="${escapeHTML(l.code)}">${l.icon ? l.icon + ' ' : ''}${escapeHTML(l.native || l.name)}</div>
+            <div class="ls-name" lang="${escapeHTML(l.code)}">${escapeHTML(l.native || l.name)}</div>
             <div class="cs-en" lang="en">${escapeHTML(l.name)}</div>
             <p class="cs-note" data-translate-key="coming_lessons_note">Lessons in preparation</p>
-            ${l.hasFreeVocabulary ? `<a class="cs-vocab-link" href="https://cosylanguages.github.io/COSYpractice/?lang=${encodeURIComponent(l.code)}" data-translate-key="coming_vocab">Free vocabulary available →</a>` : ''}
+            ${taster(l) || (l.hasFreeVocabulary ? `<a class="cs-vocab-link" href="https://cosylanguages.github.io/COSYpractice/?lang=${encodeURIComponent(l.code)}" data-translate-key="coming_vocab">Free vocabulary available →</a>` : '')}
             <div class="lead-capture">
               <input type="email" placeholder="Email me" data-translate-placeholder="coming_notify_placeholder" class="lead-email" aria-label="Email address for updates" data-translate-aria-label="coming_notify_input_aria">
               <button type="button" class="lead-submit" onclick="captureLead('${escapeHTML(l.code)}', this)" aria-label="Notify me" data-translate-aria-label="coming_notify_button_aria">🔔</button>

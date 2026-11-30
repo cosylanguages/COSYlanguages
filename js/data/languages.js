@@ -39,6 +39,102 @@ window.COSY_UPCOMING_LANGUAGES = [
   { code: 'br', name: 'Breton',     native: 'Brezhoneg',  status: 'coming_soon', icon: '',     family: 'celtic',   hasFreeVocabulary: true }
 ];
 
+// A first taste for each language that does not have lessons yet. The page builds
+// the manual, magazine, practice and world links from the code; only the language
+// itself lives here, so a taster can be edited without touching markup.
+window.COSY_LANGUAGE_TASTERS = {
+  de: {
+    greeting: 'Hallo!', greetingGloss: 'Hello!',
+    script: 'Latin alphabet', scriptNote: 'Nouns take a capital letter.',
+    note: 'Spoken in Germany, Austria, Switzerland, Luxembourg and beyond.',
+    phrases: [
+      { text: 'Guten Tag!', gloss: 'Good day!' },
+      { text: 'Danke schön.', gloss: 'Thank you very much.' },
+      { text: 'Wie heißt du?', gloss: 'What is your name?' }
+    ]
+  },
+  es: {
+    greeting: '¡Hola!', greetingGloss: 'Hello!',
+    script: 'Latin alphabet', scriptNote: 'Questions open with ¿ and exclamations with ¡.',
+    note: 'Spoken in Spain and most of Latin America, with many regional voices.',
+    phrases: [
+      { text: 'Buenos días.', gloss: 'Good morning.' },
+      { text: 'Gracias.', gloss: 'Thank you.' },
+      { text: '¿Cómo te llamas?', gloss: 'What is your name?' }
+    ]
+  },
+  pt: {
+    greeting: 'Olá!', greetingGloss: 'Hello!',
+    script: 'Latin alphabet', scriptNote: 'Nasal vowels are written with ã and õ.',
+    note: 'Spoken in Portugal, Brazil, Angola, Mozambique and beyond.',
+    phrases: [
+      { text: 'Bom dia.', gloss: 'Good morning.' },
+      { text: 'Obrigado / Obrigada.', gloss: 'Thank you (said by a man / a woman).' },
+      { text: 'Como te chamas?', gloss: 'What is your name?' }
+    ]
+  },
+  hy: {
+    greeting: 'Բարև', greetingGloss: 'Hello!',
+    script: 'Armenian alphabet', scriptNote: '39 letters, created in 405 CE.',
+    note: 'An independent branch of Indo-European, with its own alphabet.',
+    phrases: [
+      { text: 'Շնորհակալություն', gloss: 'Thank you.' },
+      { text: 'Խնդրում եմ', gloss: 'Please.' },
+      { text: 'Ինչպե՞ս ես', gloss: 'How are you?' }
+    ]
+  },
+  ka: {
+    greeting: 'გამარჯობა', greetingGloss: 'Hello!',
+    script: 'Mkhedruli script', scriptNote: 'It has no capital letters.',
+    note: 'A Kartvelian language with its own ancient script.',
+    phrases: [
+      { text: 'მადლობა', gloss: 'Thank you.' },
+      { text: 'გთხოვ', gloss: 'Please.' },
+      { text: 'როგორ ხარ?', gloss: 'How are you?' }
+    ]
+  },
+  tt: {
+    greeting: 'Сәлам!', greetingGloss: 'Hello!',
+    script: 'Cyrillic', scriptNote: 'Six extra letters: ә, ө, ү, җ, ң, һ.',
+    note: 'A Turkic language of Tatarstan and the Volga region.',
+    phrases: [
+      { text: 'Рәхмәт', gloss: 'Thank you.' },
+      { text: 'Зинһар', gloss: 'Please.' },
+      { text: 'Хәлләр ничек?', gloss: 'How are you?' }
+    ]
+  },
+  ba: {
+    greeting: 'Сәләм!', greetingGloss: 'Hello!',
+    script: 'Cyrillic', scriptNote: 'Bashkir letters include ә, ө, ү, ҫ, ҙ, ҡ, ғ, ң, һ.',
+    note: 'A Turkic language of Bashkortostan, close to Tatar.',
+    phrases: [
+      { text: 'Рәхмәт', gloss: 'Thank you.' },
+      { text: 'Зинһар', gloss: 'Please.' },
+      { text: 'Хәлдәр нисек?', gloss: 'How are you?' }
+    ]
+  },
+  cv: {
+    greeting: 'Салам!', greetingGloss: 'Hello!',
+    script: 'Cyrillic', scriptNote: 'Chuvash letters include ӑ, ӗ, ҫ and ӳ.',
+    note: 'A Turkic language of Chuvashia with a distinctive sound system.',
+    phrases: [
+      { text: 'Тавтапуҫ', gloss: 'Thank you.' },
+      { text: 'Тархасшӑн', gloss: 'Please.' },
+      { text: 'Мӗнле пурӑнатӑн?', gloss: 'How are you?' }
+    ]
+  },
+  br: {
+    greeting: 'Demat!', greetingGloss: 'Hello!',
+    script: 'Latin alphabet', scriptNote: 'The digraph c’h is a single sound.',
+    note: 'A Celtic language of Brittany, with a growing school and music scene.',
+    phrases: [
+      { text: 'Trugarez', gloss: 'Thank you.' },
+      { text: 'Mar plij', gloss: 'Please.' },
+      { text: 'Penaos emaout?', gloss: 'How are you?' }
+    ]
+  }
+};
+
 window.COSY_LEVELS = [
     { id: 'starter',           name: 'Starter (A1)',           short: 'A1' },
     { id: 'elementary',        name: 'Elementary (A2)',        short: 'A2' },
