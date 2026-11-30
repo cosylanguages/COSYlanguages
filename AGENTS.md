@@ -544,6 +544,42 @@ audience fit first and level distance second, so age beats level: a young learne
 who picks C1-C2 gets a B1-B2 card rather than an adult-only one.
 `data-track="general"|"exam"` narrows to one track.
 
+The Speaking and Writing tabs render their own audience switcher
+("Everyone / Children / Teens / Adults / Seniors") above the level filter. It
+writes the same `cosy_audience_preference` key, hides itself when a host pins
+`data-audience`, and prints `strip_audience_fallback` when the nearest card is
+tagged for another age. A0-A1 and A2 cards are deliberately age-neutral, so all
+four audiences are covered there in every language; B1-B2 carries school-and-
+stories cards for `young`/`teen` in all 14 languages; C1-C2 has no `young` card
+by design. Keys `strip_audience*` live in all five UI dictionaries.
+
+Every curated speaking **and writing** card carries exactly three `follow_ups`.
+They are the self-practice conversation, not a literal examiner script. The first
+ones are hand-written per card; the rest come from
+`COSYpractice/data/daily/_question-bank.json` via
+`scripts/apply-daily-followups.js`, which is idempotent. The validator rejects a
+curated card with fewer or more than three. The bank is translated into all 14
+languages.
+
+**Planned level ceiling.** `window.COSY_LANGUAGE_LEVELS` in
+`js/data/languages.js` is the roadmap: `en`, `fr` and `ru` offer A0-C2,
+`it` and `el` offer A0-B2, and the other nine languages offer A0-A1 and A2 until
+lessons start. The
+strip renders only the available level buttons, clamps a level chosen in a richer
+language to the nearest available band, and prints `strip_levels_limited`
+("This language currently offers A0-A1 · A2."). A host with more content can
+override one mount with `data-levels="a0-a1,a2,b1-b2"`. The same map is copied
+into `js/daily-strip.js` because sibling repos embed that file without the
+registry. Tests: `tests/daily-strip.test.js` (level ceiling suite).
+
+**Prompts must be answerable alone.** The strip supplies no image, audio, chart,
+reading passage, link, teacher or partner. A card may ask about the learner's own
+room, photo, town or an imagined scene, but must not say "look at this photograph",
+"read the passage", "listen to the lecture", "compare these two pictures", "refer to
+the given texts" or "talk to your partner". More than a hundred such prompts were rewritten in
+all 14 languages, IELTS Task 1 charts now state their figures in the prompt, and the
+audit is in `COSYpractice/docs/DAILY_PROMPTS_AUDIT.md`.
+
 Speaking cards show only the speaking timer; the preparation timer is no longer
 rendered at any band. Validator: `node scripts/validate-daily-prompts.js`
 in COSYpractice. Tests: `tests/daily-strip.test.js` here.
@@ -557,11 +593,12 @@ tracks and the same `audience` rules. Writing cards carry their own scaffolding:
 - `word_min` / `word_max` – the word target, shown as "140-190 words".
 - `write_minutes` – the time limit, shown as "40 min".
 - `checklist` – 2–3 self-check points, kept in the data but no longer rendered.
+- `follow_ups` – exactly three questions shown after the draft.
 
-Writing cards render only the word target and the time limit. The exam name, part
-label, task, genre and checklist stay in the data but are no longer painted,
-because the prompt carries the task. They never show the speaking-only fields
-(`prep_seconds`, `speak_seconds`, `follow_ups`).
+Writing cards render the word target, the time limit and the follow-up questions.
+The exam name, part label, task, genre and checklist stay in the data but are no
+longer painted, because the prompt carries the task. They never show the
+speaking-only fields (`prep_seconds`, `speak_seconds`).
 
 A0-A1 writing is deliberately stripped back: it keeps the word target but hides the
 `write_minutes` chip.
@@ -573,7 +610,9 @@ on every curated card, and all twelve writing activities used per language. New
 ids are `<lang>:writing:x<n>` (exam) and `wx<n>`/`gx<n>` (general), clear of the
 legacy `1..10`, `c1..cN` and `g1..gN` ids. Authoring rules of thumb: exams at each
 band follow IELTS, TOEFL, Cambridge, DELF/DALF, Goethe, DELE and ТРКИ task
-shapes; general cards name a real-life writing situation, not an exam.
+shapes; general cards name a real-life writing situation, not an exam. The
+`wy0`/`wy1` ids are the age-neutral A0-A1 replacement and the B1-B2
+school-magazine review added in the 2026-11 audit.
 
 ## Band guide file (localized control labels, `data/daily/<lang>/band-guide.json`)
 

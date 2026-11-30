@@ -208,6 +208,12 @@
     letter-spacing: 0.05em;
 }
 
+.daily-strip-levels-note {
+    flex-basis: 100%;
+    font-size: 0.75rem;
+    color: var(--cosy-color-ink-muted, #6B7280);
+}
+
 .daily-strip-level-btn {
     padding: 0.25rem 0.65rem;
     font-size: 0.8rem;
@@ -230,6 +236,55 @@
     background-color: var(--cosy-color-sage, #416B49);
     color: var(--cosy-on-brand);
     border-color: var(--cosy-color-sage-dark, #375742);
+}
+
+/* Audience switcher: same pill rhythm as the level filter, but the selected age uses
+   the signal-soft / signal-ink pair so the two filters never look like one control. */
+.daily-strip-audience-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.daily-strip-audience-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--cosy-color-sage-dark, #375742);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.daily-strip-audience-btn {
+    padding: 0.25rem 0.65rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border-radius: var(--cosy-radius-full, 100px);
+    border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.2));
+    background-color: var(--cosy-color-warm-white, #FFFEFB);
+    color: var(--cosy-color-ink-soft, #4A4A4A);
+    cursor: pointer;
+    transition: all var(--cosy-transition-fast, 0.15s ease);
+}
+
+.daily-strip-audience-btn:hover {
+    background-color: var(--cosy-signal-soft);
+    border-color: var(--cosy-signal-deep);
+    color: var(--cosy-signal-ink);
+}
+
+.daily-strip-audience-btn.active {
+    background-color: var(--cosy-signal-soft);
+    color: var(--cosy-signal-ink);
+    border-color: var(--cosy-signal-deep);
+}
+
+.daily-strip-audience-note {
+    margin: 0.35rem 0 0;
+    font-size: 0.8rem;
+    font-style: italic;
+    color: var(--cosy-color-ink-soft, #4A4A4A);
 }
 
 /* Panels */
@@ -544,6 +599,31 @@ body.theme-dark .daily-strip-level-btn.active {
     color: var(--cosy-on-brand);
 }
 
+html[data-theme="dark"] .daily-strip-audience-label,
+body.theme-dark .daily-strip-audience-label {
+    color: var(--cosy-signal-ink);
+}
+
+html[data-theme="dark"] .daily-strip-audience-btn,
+body.theme-dark .daily-strip-audience-btn {
+    background-color: var(--cosy-color-sage-mist);
+    border-color: var(--cosy-color-border);
+    color: var(--cosy-color-ink-soft);
+}
+
+html[data-theme="dark"] .daily-strip-audience-btn:hover,
+body.theme-dark .daily-strip-audience-btn:hover {
+    background-color: var(--cosy-color-surface-raised);
+    color: var(--cosy-color-ink);
+}
+
+html[data-theme="dark"] .daily-strip-audience-btn.active,
+body.theme-dark .daily-strip-audience-btn.active {
+    background-color: var(--cosy-signal-deep);
+    border-color: var(--cosy-signal-ink);
+    color: var(--cosy-on-brand);
+}
+
 html[data-theme="dark"] .daily-strip-panel,
 body.theme-dark .daily-strip-panel {
     background: #141A15;
@@ -753,7 +833,8 @@ body.theme-dark .daily-strip-reveal-btn:hover {
     line-height: 1.45;
 }
 
-.daily-strip-level-bar {
+.daily-strip-level-bar,
+.daily-strip-audience-bar {
     padding: 0.2rem;
     width: fit-content;
     max-width: 100%;
@@ -762,11 +843,13 @@ body.theme-dark .daily-strip-reveal-btn:hover {
     gap: 0.15rem;
 }
 
-.daily-strip-level-label {
+.daily-strip-level-label,
+.daily-strip-audience-label {
     padding: 0 0.5rem 0 0.6rem;
 }
 
-.daily-strip-level-btn {
+.daily-strip-level-btn,
+.daily-strip-audience-btn {
     border-color: transparent;
     background: transparent;
 }
@@ -799,8 +882,10 @@ body.theme-dark .daily-strip-container {
 
 html[data-theme="dark"] .daily-strip-tabs,
 html[data-theme="dark"] .daily-strip-level-bar,
+html[data-theme="dark"] .daily-strip-audience-bar,
 body.theme-dark .daily-strip-tabs,
-body.theme-dark .daily-strip-level-bar {
+body.theme-dark .daily-strip-level-bar,
+body.theme-dark .daily-strip-audience-bar {
     background: rgba(0, 0, 0, 0.3);
     border-color: rgba(255, 255, 255, 0.08);
 }
@@ -844,6 +929,7 @@ body.theme-dark .daily-strip-panel {
         padding: 0.4rem 0.25rem;
         border-radius: 14px;
     }
-    .daily-strip-level-bar { border-radius: 18px; }
+    .daily-strip-level-bar,
+    .daily-strip-audience-bar { border-radius: 18px; }
     .daily-strip-prompt { font-size: 1.15rem; }
 }

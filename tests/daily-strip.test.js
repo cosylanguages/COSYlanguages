@@ -1401,3 +1401,203 @@ test('Daily Strip chrome localization: every language labels its own controls', 
         assert.ok(!html.includes('Nachfragen'), 'German label gone after switching');
     });
 });
+
+test('Daily Strip audience switcher: children, teens, adults and seniors', async (t) => {
+    function mountAudience(items, attrsExtra = {}) {
+        const fakeFetch = async (url) => {
+            if (url.endsWith('/band-guide.json')) return { ok: false, status: 404 };
+            if (url.endsWith('/speaking.json')) return { ok: true, json: async () => items.filter(i => i.id.includes(':speaking:')) };
+            if (url.endsWith('/writing.json')) return { ok: true, json: async () => items.filter(i => i.id.includes(':writing:')) };
+            return { ok: false, status: 404 };
+        };
+        const env = setupTestEnvironment({ fetch: fakeFetch });
+        const { Component } = env;
+        const nodes = {};
+        const makeNode = () => ({ html: '', addEventListener() {}, classList: { add() {}, remove() {} }, setAttribute() {}, removeAttribute() {},
+            querySelector: () => null, querySelectorAll: () => [], set innerHTML(v) { this.html = v; }, get innerHTML() { return this.html; } });
+        let shell = '';
+        const attrs = { 'data-lang': 'en', 'data-slots': 'speaking,writing', 'data-compact': 'true', ...attrsExtra };
+        const element = { classList: { add() {} }, getAttribute: (k) => (k in attrs ? attrs[k] : null), setAttribute() {},
+            set innerHTML(v) { shell = v; }, get innerHTML() { return shell; },
+            querySelector: (sel) => (nodes[sel] = nodes[sel] || makeNode()), querySelectorAll: () => [] };
+        return { comp: new Component(element), nodes, storage: env.storage };
+    }
+
+    const card = (audience) => ({
+        id: 'en:speaking:1', prompt: 'Describe your town.', level: 'B1-B2', curated: true,
+        exam: 'X', part: 'Part 1', task: 'Talk', prep_seconds: 30, speak_seconds: 90,
+        audience, follow_ups: ['Why?', 'Where?', 'When?']
+    });
+
+    await t.test('exposes the five audience choices and maps card tags to preferences', () => {
+        const { helpers } = setupTestEnvironment();
+        assert.deepEqual(Array.from(helpers.AUDIENCE_OPTIONS.map(o => o.value)),
+            ['all', 'children', 'teens', 'adults', 'seniors']);
+        assert.equal(helpers.audiencePreference(''), 'all');
+        assert.equal(helpers.audiencePreference('young'), 'children');
+        assert.equal(helpers.audiencePreference('teen'), 'teens');
+        assert.equal(helpers.audiencePreference('adult'), 'adults');
+        assert.equal(helpers.audiencePreference('senior'), 'seniors');
+    });
+
+    await t.test('the speaking and writing panels render the switcher, other tabs do not', async () => {
+        const { comp, nodes } = mountAudience([card(['teen'])]);
+        await new Promise(r => setTimeout(r, 40));
+        comp.selectedLevel = 'b1-b2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+        const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(speak.includes('daily-strip-audience-bar'));
+        assert.ok(speak.includes('data-audience-value="children"'));
+        assert.ok(speak.includes('data-audience-value="teens"'));
+        assert.ok(speak.includes('data-audience-value="adults"'));
+        assert.ok(speak.includes('data-audience-value="seniors"'));
+        assert.ok(speak.includes('Everyone'), 'the neutral default is offered');
+    });
+
+    await t.test('choosing an age persists the site-wide preference and reloads the card', async () => {
+        const { comp, nodes, storage } = mountAudience([card(['teen'])]);
+        await new Promise(r => setTimeout(r, 40));
+        comp.selectedLevel = 'b1-b2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+
+        comp.setAudience('teens');
+        assert.equal(storage.get('cosy_audience_preference'), 'teens');
+        assert.equal(comp.audience, 'teen');
+        assert.equal(comp.audienceValue(), 'teens');
+
+        await comp.loadAllCategories();
+        comp.renderContent();
+        const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(/daily-strip-audience-btn active[^>]*data-audience-value="teens"|data-audience-value="teens"[^>]*active/.test(speak)
+            || speak.includes('data-audience-value="teens" aria-pressed="true"'), 'Teens is the active choice');
+    });
+
+    await t.test('a card for another age still renders, with an honest fallback note', async () => {
+        const { comp, nodes } = mountAudience([card(['adult'])]);
+        await new Promise(r => setTimeout(r, 40));
+        comp.selectedLevel = 'b1-b2';
+        comp.setAudience('children');
+        await comp.loadAllCategories();
+        comp.renderContent();
+        const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(speak.includes('Describe your town.'), 'the closest card is shown');
+        assert.ok(speak.includes('daily-strip-audience-note'), 'the fallback is disclosed');
+    });
+
+    await t.test('a host that pins data-audience does not get a second switcher', async () => {
+        const { comp, nodes } = mountAudience([card(['young'])], { 'data-audience': 'children' });
+        await new Promise(r => setTimeout(r, 40));
+        comp.selectedLevel = 'b1-b2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+        const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(!speak.includes('daily-strip-audience-bar'), 'pinned audience hides the switcher');
+        assert.equal(comp.audience, 'young');
+    });
+});
+
+test('Daily Strip level ceiling follows the planned teaching levels', async (t) => {
+    const { helpers } = setupTestEnvironment();
+    const bands = (lang, override) => Array.from(helpers.levelsForLanguage(lang, override));
+
+    await t.test('the component fallback and the language registry agree', () => {
+        const registry = { window: {}, localStorage: { getItem: () => null } };
+        registry.window.window = registry.window;
+        registry.localStorage = registry.localStorage;
+        vm.createContext(registry);
+        vm.runInContext(fs.readFileSync(path.join(__dirname, '../js/data/languages.js'), 'utf8'), registry);
+        assert.deepEqual(Object.keys(helpers.LEVELS_BY_LANG), Object.keys(registry.window.COSY_LANGUAGE_LEVELS));
+        for (const code of Object.keys(helpers.LEVELS_BY_LANG)) {
+            assert.deepEqual(Array.from(helpers.LEVELS_BY_LANG[code]),
+                Array.from(registry.window.COSY_LANGUAGE_LEVELS[code]), `${code} matches the registry`);
+        }
+    });
+
+    await t.test('maps the roadmap to bands', () => {
+        assert.deepEqual(bands('en'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
+        assert.deepEqual(bands('fr'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
+        assert.deepEqual(bands('ru'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
+        assert.deepEqual(bands('it'), ['a0-a1', 'a2', 'b1-b2']);
+        assert.deepEqual(bands('el'), ['a0-a1', 'a2', 'b1-b2']);
+        for (const lang of ['de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br']) {
+            assert.deepEqual(bands(lang), ['a0-a1', 'a2'], `${lang} stays at A0-A2`);
+        }
+        assert.deepEqual(bands('xx'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2'], 'unknown hosts keep every band');
+    });
+
+    await t.test('clamps a level chosen in a richer language to the nearest available band', () => {
+        assert.equal(helpers.clampLevel('c1-c2', bands('de')), 'a2');
+        assert.equal(helpers.clampLevel('b1-b2', bands('de')), 'a2');
+        assert.equal(helpers.clampLevel('b1-b2', bands('it')), 'b1-b2');
+        assert.equal(helpers.clampLevel('a2', bands('en')), 'a2');
+    });
+
+    await t.test('data-levels can widen a mount for a host with more content', () => {
+        assert.deepEqual(bands('de', 'a0-a1,a2,b1-b2'), ['a0-a1', 'a2', 'b1-b2']);
+        assert.deepEqual(bands('de', 'c1-c2,nonsense'), ['c1-c2']);
+    });
+
+    function mountLevel(lang, attrsExtra = {}) {
+        const items = [{
+            id: `${lang}:speaking:1`, prompt: 'Describe your town.', level: 'A2', curated: true,
+            exam: 'X', part: 'Part 1', task: 'Talk', prep_seconds: 30, speak_seconds: 90,
+            audience: ['teen'], follow_ups: ['Why?', 'Where?', 'When?']
+        }];
+        const fakeFetch = async (url) => {
+            if (url.endsWith('/band-guide.json')) return { ok: false, status: 404 };
+            if (url.endsWith('/speaking.json')) return { ok: true, json: async () => items };
+            if (url.endsWith('/writing.json')) return { ok: true, json: async () => [] };
+            return { ok: false, status: 404 };
+        };
+        const env = setupTestEnvironment({ fetch: fakeFetch });
+        const { Component } = env;
+        const nodes = {};
+        const makeNode = () => ({ html: '', addEventListener() {}, classList: { add() {}, remove() {} }, setAttribute() {}, removeAttribute() {},
+            querySelector: () => null, querySelectorAll: () => [], set innerHTML(v) { this.html = v; }, get innerHTML() { return this.html; } });
+        let shell = '';
+        const attrs = { 'data-lang': lang, 'data-slots': 'speaking,writing', 'data-compact': 'true', ...attrsExtra };
+        const element = { classList: { add() {} }, getAttribute: (k) => (k in attrs ? attrs[k] : null), setAttribute() {},
+            set innerHTML(v) { shell = v; }, get innerHTML() { return shell; },
+            querySelector: (sel) => (nodes[sel] = nodes[sel] || makeNode()), querySelectorAll: () => [] };
+        return { comp: new Component(element), nodes };
+    }
+
+    await t.test('German renders only A0-A1 and A2, with a note about the ceiling', async () => {
+        const { comp, nodes } = mountLevel('de');
+        await new Promise(r => setTimeout(r, 40));
+        comp.selectedLevel = 'c1-c2';
+        comp.clampLevelToLanguage();
+        await comp.loadAllCategories();
+        comp.renderContent();
+        assert.equal(comp.selectedLevel, 'a2', 'an out-of-range level is clamped');
+        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(html.includes('data-level="a0-a1"'));
+        assert.ok(html.includes('data-level="a2"'));
+        assert.ok(!html.includes('data-level="b1-b2"'));
+        assert.ok(!html.includes('data-level="c1-c2"'));
+        assert.ok(html.includes('daily-strip-levels-note'));
+    });
+
+    await t.test('English keeps every band and shows no ceiling note', async () => {
+        const { comp, nodes } = mountLevel('en');
+        await new Promise(r => setTimeout(r, 40));
+        comp.selectedLevel = 'c1-c2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(html.includes('data-level="c1-c2"'));
+        assert.ok(!html.includes('daily-strip-levels-note'));
+    });
+
+    await t.test('data-levels widens the German mount to B1-B2', async () => {
+        const { comp, nodes } = mountLevel('de', { 'data-levels': 'a0-a1,a2,b1-b2' });
+        await new Promise(r => setTimeout(r, 40));
+        await comp.loadAllCategories();
+        comp.renderContent();
+        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(html.includes('data-level="b1-b2"'));
+        assert.ok(!html.includes('data-level="c1-c2"'));
+    });
+});

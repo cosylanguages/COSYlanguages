@@ -1571,6 +1571,15 @@
   "strip_common_mistake": "Errore comune",
   "strip_nearest_level": "Livello disponibile più vicino: {level}",
   "strip_level_filter": "Filtro livello QCER",
+  "strip_levels_limited": "Questa lingua offre attualmente {levels}.",
+  "strip_audience": "Per:",
+  "strip_audience_filter": "Filtro per età",
+  "strip_audience_all": "Tutti",
+  "strip_audience_children": "Bambini",
+  "strip_audience_teens": "Adolescenti",
+  "strip_audience_adults": "Adulti",
+  "strip_audience_seniors": "Anziani",
+  "strip_audience_fallback": "Non c'è ancora una scheda per questa età a questo livello: ecco la più vicina.",
   "strip_activity_brainstorm": "💡 Brainstorming",
   "strip_activity_analyse": "🔍 Analizza",
   "strip_activity_describe": "🎨 Descrivi",
@@ -1762,6 +1771,6 @@
   "back_to_top": "Torna su",
   "section_nav": "Navigazione per sezione",
   "coming_hero_sub": "Queste lingue stanno arrivando. I nostri insegnanti le stanno già studiando: le lezioni aprono appena un insegnante è pronto.",
-  "coming_lessons_note": "Lezioni in preparazione",
+  "coming_lessons_note": "Lezioni A0-A2 in preparazione",
   "coming_vocab": "Vocabolario gratuito disponibile →"
 }
