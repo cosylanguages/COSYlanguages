@@ -157,6 +157,31 @@ test('every translation hook in page markup exists in all five dictionaries', ()
     }
 });
 
+function nestedValue(dictionary, key) {
+    let current = dictionary;
+    for (const part of key.split('.')) {
+        if (!current || typeof current !== 'object' || !(part in current)) return undefined;
+        current = current[part];
+    }
+    return typeof current === 'string' ? current : undefined;
+}
+
+test('every data-i18n hook exists in all five chrome dictionaries', () => {
+    const chrome = Object.fromEntries(UI_LANGS.map(lang => [
+        lang,
+        JSON.parse(fs.readFileSync(path.join(ROOT, 'js', 'i18n', `${lang}.json`), 'utf8')),
+    ]));
+    for (const page of htmlPages(ROOT)) {
+        const markup = fs.readFileSync(page, 'utf8');
+        for (const match of markup.matchAll(/data-i18n="([^"]+)"/g)) {
+            for (const lang of UI_LANGS) {
+                assert.ok(nestedValue(chrome[lang], match[1]),
+                    `${path.relative(ROOT, page)} asks data-i18n="${match[1]}" missing from js/i18n/${lang}.json`);
+            }
+        }
+    }
+});
+
 test('every window.t key in page markup exists in all five dictionaries', () => {
     for (const page of htmlPages(ROOT)) {
         const markup = fs.readFileSync(page, 'utf8');
