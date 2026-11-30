@@ -246,6 +246,10 @@
 <script>
     window.vocabularyData = window.vocabularyData || {};
 
+    function printT(key, fallback) {
+        return (window.t && window.t(key)) || fallback;
+    }
+
     let currentZineWords = [
         { word: "tall", emoji: "🦒", definitions: [{ text: "Of greater than average height." }] },
         { word: "short", emoji: "📏", definitions: [{ text: "Of less than average height or length." }] },
@@ -259,7 +263,6 @@
         const lang = document.getElementById('sel-lang').value;
         const level = document.getElementById('sel-level').value;
         const topic = document.getElementById('sel-topic').value;
-        const scriptId = 'zine-vocab-script';
 
         try {
             // COSYdata stores vocabulary under vocabulary/<lang>/<level>/<topic>.json;
@@ -280,18 +283,18 @@
                     currentZineWords = finalList.slice(0, 6);
                 } else {
                     currentZineWords = [
-                        { word: "Category empty", emoji: "⚠️", definitions: ["No vocabulary entries found for this category in COSYdata."] }
+                        { word: printT('print_category_empty_title', 'Category empty'), emoji: "⚠️", definitions: [printT('print_category_empty_desc', 'No vocabulary entries found for this category in COSYdata.')] }
                     ];
                 }
             } else {
                 currentZineWords = [
-                    { word: "Data not available", emoji: "⚠️", definitions: [`Category '${topic}' is not yet available in COSYdata for ${lang.toUpperCase()}.`] }
+                    { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_unavailable_desc', "Category '{topic}' is not yet available in COSYdata for {lang}.").replace('{topic}', topic).replace('{lang}', lang.toUpperCase())] }
                 ];
             }
         } catch (err) {
             console.warn('[COSYdata] Error loading category data from COSYdata:', err);
             currentZineWords = [
-                { word: "Data not available", emoji: "⚠️", definitions: ["Unable to load data from COSYdata endpoint."] }
+                { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_load_error', 'Unable to load data from COSYdata endpoint.')] }
             ];
         }
         renderZine();
@@ -304,20 +307,20 @@
 
         const topicName = document.getElementById('sel-topic').options[document.getElementById('sel-topic').selectedIndex].text;
         const levelName = document.getElementById('sel-level').options[document.getElementById('sel-level').selectedIndex].text;
-        const uiText = (key, fallback) => (window.t && window.t(key)) || fallback;
+        const uiText = printT;
         const pageLabel = n => uiText('zine_page_word', 'Page {n}').replace('{n}', n);
 
         // If less than 6 words, pad to 6
         const listToRender = [...currentZineWords];
         while (listToRender.length < 6) {
-            listToRender.push({ word: "---", emoji: "📖", definitions: [{ text: "Add more words!" }] });
+            listToRender.push({ word: "---", emoji: "📖", definitions: [{ text: printT('print_blank_card', 'Add more words!') }] });
         }
 
         const panels = [
             // Panel 1: Page 8 (Back Cover)
             { type: 'back', text: uiText('zine_back_cover', 'Page 8 (Back Cover)'), title: uiText('zine_diary_title', 'My COSYlanguages Diary'), desc: uiText('zine_diary_desc', 'Write down your progress in this booklet.'), rotation: 'upside-down' },
             // Panel 2: Page 1 (Front Cover)
-            { type: 'cover', text: uiText('zine_front_cover', 'Page 1 (Front Cover)'), title: uiText('zine_dictionary', 'Pocket Dictionary'), subtitle: `${topicName} (${levelName})`, rotation: 'upside-down' },
+            { type: 'cover', text: uiText('zine_front_cover', 'Page 1 (Front Cover)'), title: uiText('zine_dictionary', 'Pocket Dictionary'), subtitle: `${topicName} · ${levelName}`, rotation: 'upside-down' },
             // Panel 3: Page 2 (Word 1)
             { type: 'word', text: pageLabel(2), word: listToRender[0], rotation: 'upside-down' },
             // Panel 4: Page 7 (Word 6)
@@ -356,7 +359,7 @@
                     </div>
                 `;
             } else {
-                const w = p.word || { word: "---", emoji: "📖", definitions: [{ text: "No word loaded." }] };
+                const w = p.word || { word: '---', emoji: '📖', definitions: [{ text: printT('print_no_word', 'No word loaded.') }] };
                 const defText = (typeof w.definition === 'string' && w.definition) || ((w.definitions && w.definitions[0]) ? (w.definitions[0].text || (typeof w.definitions[0] === 'string' ? w.definitions[0] : '')) : '');
                 contentHtml = `
                     <div class="zine-panel ${p.rotation}">

@@ -116,6 +116,12 @@ test('the grid renders six rows and follows the interface language', () => {
     assert.strictEqual(elements['lhb-link'].href, 'languages/it/');
 });
 
+test('the price calculator withdraws group lessons for languages without them', () => {
+    const ui = fs.readFileSync(path.join(ROOT, 'js/core/ui.js'), 'utf8');
+    assert.match(ui, /groupLessons !== false/);
+    assert.match(ui, /groupOption\.hidden = !groupAvailable/);
+});
+
 test('the price calculator rebuilds when the interface language lands or changes', () => {
     const ui = fs.readFileSync(path.join(ROOT, 'js/core/ui.js'), 'utf8');
     assert.match(ui, /calc_single_lesson/);

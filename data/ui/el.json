@@ -1856,5 +1856,14 @@
   "zine_dictionary": "Λεξικό τσέπης",
   "zine_diary_title": "Το ημερολόγιό μου COSYlanguages",
   "zine_diary_desc": "Σημειώστε την πρόοδό σας σε αυτό το βιβλιαράκι.",
-  "board_card": "ΠΑΙΧΝΙΔΙ COSYlanguages • ΚΑΡΤΑ {n}"
+  "board_card": "ΠΑΙΧΝΙΔΙ COSYlanguages • ΚΑΡΤΑ {n}",
+  "print_card_def": "Ορισμός",
+  "print_blank_card": "Εκτυπώστε δικές σας λέξεις!",
+  "print_no_word": "Δεν φορτώθηκε λέξη.",
+  "print_category_empty_title": "Κενή κατηγορία",
+  "print_category_empty_desc": "Δεν βρέθηκαν λέξεις για αυτή την κατηγορία στο COSYdata.",
+  "print_data_unavailable_title": "Τα δεδομένα δεν είναι διαθέσιμα",
+  "print_data_unavailable_desc": "Η κατηγορία «{topic}» δεν είναι ακόμη διαθέσιμη στο COSYdata για {lang}.",
+  "print_data_load_error": "Δεν ήταν δυνατή η φόρτωση δεδομένων από το COSYdata.",
+  "print_notebook_parse_error": "Σφάλμα κατά την ανάλυση του αρχείου Notebook JSON!"
 }

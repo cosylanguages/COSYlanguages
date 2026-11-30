@@ -11,7 +11,7 @@
  * - Only same-origin GET requests are handled. Sibling sites (COSYmagazine, COSYpractice, ...)
  *   run their own service workers.
  */
-const CACHE_NAME = 'cosy-hub-v10';
+const CACHE_NAME = 'cosy-hub-v11';
 
 const SHELL = [
   './',
@@ -29,6 +29,11 @@ const SHELL = [
   './courses/professional.html',
   './courses/relocation.html',
   './comparative/index.html',
+  './print-studio/index.html',
+  './print-studio/print-cards.html',
+  './print-studio/print-zine.html',
+  './print-studio/print-box.html',
+  './print-studio/print-boardgame.html',
   './languages/en/index.html',
   './languages/fr/index.html',
   './languages/it/index.html',

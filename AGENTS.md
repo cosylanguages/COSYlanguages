@@ -351,8 +351,10 @@ page, after the kernel:
 COSYstudio; the pages stay here only until COSYstudio publishes a real print surface
 (see `docs/CONTENT_OWNERSHIP.md`). The stylesheet row above covers print layout only.
 Print Studio chrome is translated with `print.*` keys in `js/i18n/<lang>.json`; labels
-that are generated at render time (zine covers, page numbers, card footers) read
-`window.t()` against `data/ui/<lang>.json` and re-render on `cosyI18nReady`.
+generated at render time (zine covers, page numbers, card footers, definition labels
+and data-error cards) read flat `print_*` keys from `data/ui/<lang>.json` through
+`window.t()` and re-render on `cosyI18nReady`. The five pages are in the `sw.js`
+SHELL so the print tools work offline; bump `CACHE_NAME` when that shell changes.
 
 `css/lang-pages.css` is the kernel stylesheet for the five language hubs and owns
 their course cards (`.course-card-*`, `.cc-btn`, `.cc-level`). The card content

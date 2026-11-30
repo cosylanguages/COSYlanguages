@@ -1,6 +1,6 @@
 # COSYlanguages 🌿
 
-The free, cosy front door to the COSYlanguages ecosystem: language hubs (English, French, Italian, Russian, Greek and more), the course catalogue, a placement quiz, a price calculator and the comparative Atlas.
+The free, cosy front door to the COSYlanguages ecosystem: language hubs (English, French, Italian, Russian, Greek and more), the course catalogue, a placement quiz, a price calculator, the comparative Atlas and the printable Print Studio.
 
 Static site, no backend, no build step. Open `index.html` or serve the folder with any static server.
 
@@ -22,7 +22,7 @@ Static site, no backend, no build step. Open `index.html` or serve the folder wi
 Ecosystem URLs are defined once, in `js/core/config.js`.
 
 ## Structure
-- `index.html`, `courses/`, `languages/<code>/`, `about/`, `comparative/` – pages
+- `index.html`, `courses/`, `languages/<code>/`, `about/`, `comparative/`, `print-studio/` – pages
 - `css/` – design tokens, base styles, `modern.css` (the cosy design layer), self-hosted `fonts/`
 - `data/ui/<lang>.json` – interface translations (`data-translate-key`)
 - `js/core/` – config, nav/engine, i18n, UI behaviour

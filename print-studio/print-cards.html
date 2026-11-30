@@ -237,6 +237,10 @@
 </script>
 
 <script>
+    function printT(key, fallback) {
+        return (window.t && window.t(key)) || fallback;
+    }
+
     let currentCards = [
         { word: "cat", emoji: "🐱", definitions: ["A small domesticated carnivorous mammal with soft fur, a short snout, and retractile claws."], examples: ["The cat slept peacefully on the sunny windowsill."] },
         { word: "dog", emoji: "🐶", definitions: ["A domesticated carnivorous mammal that typically has a long snout, an acute sense of smell, and a barking voice."], examples: ["My dog loves running after tennis balls in the park."] },
@@ -261,7 +265,7 @@
                 }
                 renderCards();
             } catch (err) {
-                alert("Error parsing Notebook JSON!");
+                alert(printT('print_notebook_parse_error', 'Error parsing Notebook JSON!'));
             }
         };
         reader.readAsText(file);
@@ -292,18 +296,18 @@
                     currentCards = finalList.slice(0, 6);
                 } else {
                     currentCards = [
-                        { word: "Category empty", emoji: "⚠️", definitions: ["No vocabulary entries found for this category in COSYdata."] }
+                        { word: printT('print_category_empty_title', 'Category empty'), emoji: "⚠️", definitions: [printT('print_category_empty_desc', 'No vocabulary entries found for this category in COSYdata.')] }
                     ];
                 }
             } else {
                 currentCards = [
-                    { word: "Data not available", emoji: "⚠️", definitions: [`Category '${topic}' is not yet available in COSYdata for ${lang.toUpperCase()}.`] }
+                    { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_unavailable_desc', "Category '{topic}' is not yet available in COSYdata for {lang}.").replace('{topic}', topic).replace('{lang}', lang.toUpperCase())] }
                 ];
             }
         } catch (err) {
             console.warn('[COSYdata] Error loading category data from COSYdata:', err);
             currentCards = [
-                { word: "Data not available", emoji: "⚠️", definitions: ["Unable to load data from COSYdata endpoint."] }
+                { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_load_error', 'Unable to load data from COSYdata endpoint.')] }
             ];
         }
 
@@ -350,6 +354,7 @@
                 return;
             }
 
+            const defLabel = printT('print_card_def', 'Definition');
             const defText = typeof card.definition === 'string'
                 ? card.definition
                 : (card.definitions && typeof card.definitions[0] === 'string'
@@ -362,7 +367,7 @@
 
             backsGrid.innerHTML += `
                 <div class="leitner-card-back">
-                    <div class="leitner-def"><strong>Def:</strong> ${defText}</div>
+                    <div class="leitner-def"><strong>${defLabel}:</strong> ${defText}</div>
                     <div class="leitner-examples">
                         ${examples.map(ex => `<div class="leitner-ex">"${ex}"</div>`).join('')}
                     </div>
@@ -375,6 +380,8 @@
     window.onload = () => {
         loadCategoryData();
     };
+
+    document.addEventListener('cosyI18nReady', () => renderCards());
 </script>
 
 

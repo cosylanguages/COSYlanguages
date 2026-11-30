@@ -692,7 +692,22 @@
         if (!langEl || !typeEl || !durEl || !packEl || !curEl) return;
 
         const lang = langEl.value || 'en';
-        const type = typeEl.value || 'general';
+        let type = typeEl.value || 'general';
+
+        // Group lessons are not offered for every language (Greek currently has
+        // no group track), so the option follows the language registry instead
+        // of letting the calculator quote a course that cannot be booked.
+        const groupOption = typeEl.querySelector('option[value="group"]');
+        if (groupOption) {
+            const langEntry = (window.COSY_LANGUAGES || []).find(l => l.code === lang);
+            const groupAvailable = !langEntry || langEntry.groupLessons !== false;
+            groupOption.hidden = !groupAvailable;
+            groupOption.disabled = !groupAvailable;
+            if (!groupAvailable && type === 'group') {
+                type = 'general';
+                typeEl.value = 'general';
+            }
+        }
 
         // Only offer the durations each course page actually lists
         // (keep in sync with "Durations offered" in courses/*.html).

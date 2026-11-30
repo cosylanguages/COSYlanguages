@@ -45,6 +45,18 @@ test('the shell carries every same-origin script the placement page loads', () =
     }
 });
 
+test('the shell carries the printable generators for offline use', () => {
+    for (const page of [
+        'print-studio/index.html',
+        'print-studio/print-cards.html',
+        'print-studio/print-zine.html',
+        'print-studio/print-box.html',
+        'print-studio/print-boardgame.html'
+    ]) {
+        assert.ok(shellPaths.has(page), `${page} is missing from the offline shell`);
+    }
+});
+
 test('every shell entry exists on disk', () => {
     for (const entry of SHELL) {
         if (entry === './') continue;

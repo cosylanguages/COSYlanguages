@@ -341,6 +341,10 @@
 <script>
     window.vocabularyData = window.vocabularyData || {};
 
+    function printT(key, fallback) {
+        return (window.t && window.t(key)) || fallback;
+    }
+
     let currentCards = [
         { word: "tall", emoji: "🦒", definitions: [{ text: "Of greater than average height.", examples: ["He is very tall."] }] },
         { word: "short", emoji: "📏", definitions: [{ text: "Of less than average height or length.", examples: ["The pencil is short."] }] },
@@ -360,7 +364,6 @@
         const lang = document.getElementById('sel-lang').value;
         const level = document.getElementById('sel-level').value;
         const topic = document.getElementById('sel-topic').value;
-        const scriptId = 'boardgame-vocab-script';
 
         try {
             // COSYdata stores vocabulary under vocabulary/<lang>/<level>/<topic>.json;
@@ -381,18 +384,18 @@
                     currentCards = finalList.slice(0, 12);
                 } else {
                     currentCards = [
-                        { word: "Category empty", emoji: "⚠️", definitions: ["No vocabulary entries found for this category in COSYdata."] }
+                        { word: printT('print_category_empty_title', 'Category empty'), emoji: "⚠️", definitions: [printT('print_category_empty_desc', 'No vocabulary entries found for this category in COSYdata.')] }
                     ];
                 }
             } else {
                 currentCards = [
-                    { word: "Data not available", emoji: "⚠️", definitions: [`Category '${topic}' is not yet available in COSYdata for ${lang.toUpperCase()}.`] }
+                    { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_unavailable_desc', "Category '{topic}' is not yet available in COSYdata for {lang}.").replace('{topic}', topic).replace('{lang}', lang.toUpperCase())] }
                 ];
             }
         } catch (err) {
             console.warn('[COSYdata] Error loading category data from COSYdata:', err);
             currentCards = [
-                { word: "Data not available", emoji: "⚠️", definitions: ["Unable to load data from COSYdata endpoint."] }
+                { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_load_error', 'Unable to load data from COSYdata endpoint.')] }
             ];
         }
         renderCards();
@@ -405,11 +408,11 @@
 
         const cardsToRender = [...currentCards];
         while (cardsToRender.length < 12) {
-            cardsToRender.push({ word: "---", emoji: "🎲", definitions: [{ text: "Print custom words!" }] });
+            cardsToRender.push({ word: "---", emoji: "🎲", definitions: [{ text: printT('print_blank_card', 'Print custom words!') }] });
         }
 
         const pageSet = cardsToRender.slice(0, 12);
-        const cardLabel = (window.t && window.t('board_card')) || 'COSYlanguages BOARDGAME • CARD {n}';
+        const cardLabel = printT('board_card', 'COSYlanguages BOARDGAME • CARD {n}');
 
         pageSet.forEach((card, idx) => {
             const wordText = card.word || '---';

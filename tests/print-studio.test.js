@@ -43,6 +43,28 @@ test('the boardgame reloads when language or level changes', () => {
     }
 });
 
+test('every runtime Print Studio label exists in all five UI dictionaries', () => {
+    const dictionaries = Object.fromEntries(['en', 'fr', 'it', 'ru', 'el'].map(lang => [
+        lang,
+        JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'ui', `${lang}.json`), 'utf8'))
+    ]));
+    const keys = new Set();
+    for (const page of PAGES) {
+        const html = fs.readFileSync(path.join(ROOT, 'print-studio', page), 'utf8');
+        if (html.includes('printT(')) {
+            assert.match(html, /function printT\(key, fallback\)/, `${page} uses printT without defining it`);
+        }
+        for (const match of html.matchAll(/(?:printT|uiText)\('([^']+)'/g)) keys.add(match[1]);
+    }
+    assert.ok(keys.size > 0, 'print pages must resolve generated labels through the dictionary');
+    for (const [lang, dict] of Object.entries(dictionaries)) {
+        for (const key of keys) {
+            assert.equal(typeof dict[key], 'string', `${lang}.json is missing ${key}`);
+            assert.ok(dict[key].trim(), `${lang}.json has an empty ${key}`);
+        }
+    }
+});
+
 test('the Print Studio hub links every generator', () => {
     const html = fs.readFileSync(path.join(ROOT, 'print-studio', 'index.html'), 'utf8');
     for (const page of ['print-cards.html', 'print-box.html', 'print-boardgame.html', 'print-zine.html']) {

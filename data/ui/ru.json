@@ -1847,5 +1847,14 @@
   "zine_dictionary": "Карманный словарь",
   "zine_diary_title": "Мой дневник COSYlanguages",
   "zine_diary_desc": "Записывайте свой прогресс в этой книжке.",
-  "board_card": "ИГРА COSYlanguages • КАРТА {n}"
+  "board_card": "ИГРА COSYlanguages • КАРТА {n}",
+  "print_card_def": "Определение",
+  "print_blank_card": "Напечатайте свои слова!",
+  "print_no_word": "Слово не загружено.",
+  "print_category_empty_title": "Категория пуста",
+  "print_category_empty_desc": "В этой категории нет словарных статей в COSYdata.",
+  "print_data_unavailable_title": "Данные недоступны",
+  "print_data_unavailable_desc": "Категория «{topic}» пока недоступна в COSYdata для языка {lang}.",
+  "print_data_load_error": "Не удалось загрузить данные из COSYdata.",
+  "print_notebook_parse_error": "Ошибка чтения файла Notebook JSON!"
 }

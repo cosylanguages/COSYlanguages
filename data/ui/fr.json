@@ -1856,5 +1856,14 @@
   "zine_dictionary": "Dictionnaire de poche",
   "zine_diary_title": "Mon journal COSYlanguages",
   "zine_diary_desc": "Notez vos progrès dans ce livret.",
-  "board_card": "JEU COSYlanguages • CARTE {n}"
+  "board_card": "JEU COSYlanguages • CARTE {n}",
+  "print_card_def": "Définition",
+  "print_blank_card": "Imprimez vos propres mots !",
+  "print_no_word": "Aucun mot chargé.",
+  "print_category_empty_title": "Catégorie vide",
+  "print_category_empty_desc": "Aucune entrée de vocabulaire trouvée pour cette catégorie dans COSYdata.",
+  "print_data_unavailable_title": "Données indisponibles",
+  "print_data_unavailable_desc": "La catégorie « {topic} » n'est pas encore disponible dans COSYdata pour {lang}.",
+  "print_data_load_error": "Impossible de charger les données depuis COSYdata.",
+  "print_notebook_parse_error": "Erreur lors de la lecture du fichier Notebook JSON !"
 }

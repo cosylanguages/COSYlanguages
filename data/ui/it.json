@@ -1847,5 +1847,14 @@
   "zine_dictionary": "Dizionario tascabile",
   "zine_diary_title": "Il mio diario COSYlanguages",
   "zine_diary_desc": "Annota i tuoi progressi in questo libretto.",
-  "board_card": "GIOCO COSYlanguages • CARTA {n}"
+  "board_card": "GIOCO COSYlanguages • CARTA {n}",
+  "print_card_def": "Definizione",
+  "print_blank_card": "Stampa parole personalizzate!",
+  "print_no_word": "Nessuna parola caricata.",
+  "print_category_empty_title": "Categoria vuota",
+  "print_category_empty_desc": "Nessuna voce di vocabolario trovata per questa categoria in COSYdata.",
+  "print_data_unavailable_title": "Dati non disponibili",
+  "print_data_unavailable_desc": "La categoria «{topic}» non è ancora disponibile in COSYdata per {lang}.",
+  "print_data_load_error": "Impossibile caricare i dati da COSYdata.",
+  "print_notebook_parse_error": "Errore durante l'analisi del file Notebook JSON!"
 }
