@@ -48,6 +48,36 @@ window.COSY_LEVELS = [
     { id: 'proficiency',       name: 'Proficiency (C2)',       short: 'C2' }
 ];
 
+// Planned teaching levels per language, in the daily strip's band order. The strip reads
+// the same map from window.COSY_LANGUAGE_LEVELS when it is present, so a sibling repo that
+// loads only js/daily-strip.js still gets the fallback copy inside that file.
+//   en/fr/ru: A0-C2
+//   it/el:    A0-B2
+//   others:   A0-A1 and A2 until lessons start
+window.COSY_LANGUAGE_LEVELS = {
+    en: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
+    fr: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
+    ru: ['a0-a1', 'a2', 'b1-b2', 'c1-c2'],
+    it: ['a0-a1', 'a2', 'b1-b2'],
+    el: ['a0-a1', 'a2', 'b1-b2'],
+    de: ['a0-a1', 'a2'],
+    es: ['a0-a1', 'a2'],
+    pt: ['a0-a1', 'a2'],
+    hy: ['a0-a1', 'a2'],
+    ka: ['a0-a1', 'a2'],
+    tt: ['a0-a1', 'a2'],
+    ba: ['a0-a1', 'a2'],
+    cv: ['a0-a1', 'a2'],
+    br: ['a0-a1', 'a2']
+};
+
+window.getLanguageLevels = function(code) {
+    return (window.COSY_LANGUAGE_LEVELS || {})[String(code || '').toLowerCase()] || [];
+};
+
+window.COSY_LANGUAGES.forEach(function(l) { l.levels = window.getLanguageLevels(l.code); });
+window.COSY_UPCOMING_LANGUAGES.forEach(function(l) { l.levels = window.getLanguageLevels(l.code); });
+
 window.FAMILY_MAP = window.COSY_LANGUAGES.reduce((acc, l) => {
     acc[l.code] = l.family;
     return acc;

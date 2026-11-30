@@ -1579,6 +1579,15 @@
   "strip_common_mistake": "Common mistake",
   "strip_nearest_level": "Nearest available level: {level}",
   "strip_level_filter": "CEFR Level Filter",
+  "strip_levels_limited": "This language currently offers {levels}.",
+  "strip_audience": "For:",
+  "strip_audience_filter": "Audience filter",
+  "strip_audience_all": "Everyone",
+  "strip_audience_children": "Children",
+  "strip_audience_teens": "Teens",
+  "strip_audience_adults": "Adults",
+  "strip_audience_seniors": "Seniors",
+  "strip_audience_fallback": "No card for this age at this level yet, so this is the closest match.",
   "strip_activity_brainstorm": "💡 Brainstorm",
   "strip_activity_analyse": "🔍 Analyse",
   "strip_activity_describe": "🎨 Describe",
@@ -1770,6 +1779,6 @@
   "back_to_top": "Back to top",
   "section_nav": "Section navigation",
   "coming_hero_sub": "These languages are on the way. Our teachers are already learning them, so lessons open as soon as a teacher is ready.",
-  "coming_lessons_note": "Lessons in preparation",
+  "coming_lessons_note": "A0-A2 lessons in preparation",
   "coming_vocab": "Free vocabulary available →"
 }

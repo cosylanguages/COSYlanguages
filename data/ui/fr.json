@@ -1580,6 +1580,15 @@
   "strip_common_mistake": "Erreur fréquente",
   "strip_nearest_level": "Niveau disponible le plus proche : {level}",
   "strip_level_filter": "Filtre de niveau CECRL",
+  "strip_levels_limited": "Cette langue propose actuellement {levels}.",
+  "strip_audience": "Pour :",
+  "strip_audience_filter": "Filtre d'âge",
+  "strip_audience_all": "Tout le monde",
+  "strip_audience_children": "Enfants",
+  "strip_audience_teens": "Adolescents",
+  "strip_audience_adults": "Adultes",
+  "strip_audience_seniors": "Seniors",
+  "strip_audience_fallback": "Pas encore de carte pour cet âge à ce niveau : voici la plus proche.",
   "strip_activity_brainstorm": "💡 Remue-méninges",
   "strip_activity_analyse": "🔍 Analyser",
   "strip_activity_describe": "🎨 Décrire",
@@ -1771,6 +1780,6 @@
   "back_to_top": "Haut de page",
   "section_nav": "Navigation par section",
   "coming_hero_sub": "Ces langues arrivent bientôt. Nos professeurs les apprennent déjà : les cours ouvrent dès qu'un professeur est prêt.",
-  "coming_lessons_note": "Cours en préparation",
+  "coming_lessons_note": "Cours A0-A2 en préparation",
   "coming_vocab": "Vocabulaire gratuit disponible →"
 }

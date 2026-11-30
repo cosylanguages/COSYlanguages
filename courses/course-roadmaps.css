@@ -201,12 +201,23 @@ html[data-theme="dark"] .decision-side-card.alternative {
   z-index: 2;
 }
 
+.timeline-step-marker--band {
+  width: 54px;
+  border-radius: 22px;
+  font-size: 0.78rem;
+}
+
 @media (max-width: 640px) {
   .timeline-step-marker {
     left: 4px;
     width: 36px;
     height: 36px;
     font-size: 0.85rem;
+  }
+
+  .timeline-step-marker--band {
+    width: 44px;
+    font-size: 0.68rem;
   }
 }
 
@@ -372,4 +383,53 @@ html[data-theme="dark"] .card-breakdown-box,
 body.theme-dark .timeline-card-header,
 body.theme-dark .card-breakdown-box {
   border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Current level coverage table */
+.level-coverage-scroll {
+  overflow-x: auto;
+}
+
+.level-coverage-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.level-coverage-table th,
+.level-coverage-table td {
+  padding: 0.7rem 0.8rem;
+  border-bottom: 1px solid var(--border, #E2D9D2);
+  text-align: left;
+  vertical-align: top;
+}
+
+.level-coverage-table thead th {
+  color: var(--ink);
+  font-weight: 700;
+  background: var(--cosy-color-cream, #FAF7F2);
+}
+
+.level-coverage-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.level-coverage-table tbody th {
+  font-weight: 600;
+}
+
+html[data-theme="dark"] .level-coverage-table thead th,
+body.theme-dark .level-coverage-table thead th {
+  background: var(--cosy-color-surface, #1C1917);
+}
+
+@media (max-width: 640px) {
+  .level-coverage-table {
+    font-size: 0.88rem;
+  }
+
+  .level-coverage-table th,
+  .level-coverage-table td {
+    padding: 0.55rem 0.6rem;
+  }
 }

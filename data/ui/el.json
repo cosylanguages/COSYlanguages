@@ -1580,6 +1580,15 @@
   "strip_common_mistake": "Σύνηθες λάθος",
   "strip_nearest_level": "Πλησιέστερο διαθέσιμο επίπεδο: {level}",
   "strip_level_filter": "Φίλτρο επιπέδου CEFR",
+  "strip_levels_limited": "Αυτή η γλώσσα προσφέρει προς το παρόν {levels}.",
+  "strip_audience": "Για:",
+  "strip_audience_filter": "Φίλτρο ηλικίας",
+  "strip_audience_all": "Όλοι",
+  "strip_audience_children": "Παιδιά",
+  "strip_audience_teens": "Έφηβοι",
+  "strip_audience_adults": "Ενήλικες",
+  "strip_audience_seniors": "Ηλικιωμένοι",
+  "strip_audience_fallback": "Δεν υπάρχει ακόμη κάρτα για αυτή την ηλικία σε αυτό το επίπεδο· εμφανίζεται η πλησιέστερη.",
   "strip_activity_brainstorm": "💡 Καταιγισμός ιδεών",
   "strip_activity_analyse": "🔍 Ανάλυση",
   "strip_activity_describe": "🎨 Περιγραφή",
@@ -1771,6 +1780,6 @@
   "back_to_top": "Επιστροφή στην κορυφή",
   "section_nav": "Πλοήγηση ενοτήτων",
   "coming_hero_sub": "Αυτές οι γλώσσες έρχονται. Οι καθηγητές μας τις μαθαίνουν ήδη, οπότε τα μαθήματα ανοίγουν μόλις είναι έτοιμος ένας καθηγητής.",
-  "coming_lessons_note": "Μαθήματα υπό προετοιμασία",
+  "coming_lessons_note": "Μαθήματα A0-A2 υπό προετοιμασία",
   "coming_vocab": "Δωρεάν λεξιλόγιο διαθέσιμο →"
 }
