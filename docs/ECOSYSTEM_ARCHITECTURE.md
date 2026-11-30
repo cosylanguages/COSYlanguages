@@ -88,7 +88,7 @@ Once standalone sub-products are extracted into their own repositories, **`COSYl
 * **Language Portal Hubs (`languages/{iso}/index.html`):** Dedicated entry points for each language featuring daily word/verb cards, speaking and writing prompts, a fun fact, and topic roadmaps.
 
 ### 4. Open Language Data Standard & Cross-Reference Index
-* Retains `data/index/{lang}_index.json` search indexes that cross-reference grammar topics, vocabulary items, and exercises across the entire ecosystem.
+* Cross-references grammar topics, vocabulary and exercises through the owning repositories (`COSYmanuals`, `COSYdata`, `COSYpractice`); this repo keeps no local search index.
 
 ---
 

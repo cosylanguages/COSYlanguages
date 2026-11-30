@@ -148,7 +148,8 @@ node --test tests/word-explorer.test.js
 
 `tests/html-links.test.js` is the static guard for the published pages: every relative
 `href`/`src` must resolve on disk, every `target="_blank"` anchor must carry
-`rel="noopener noreferrer"`, and every `sitemap.xml` `<loc>` must map to a real file.
+`rel="noopener noreferrer"`, every `sitemap.xml` `<loc>` must map to a real file, and
+every internal `#fragment` must name an id on its target page.
 `tests/architecture.test.js` is the guard for the shell contract (see "Shell
 contract" below).
 `npm run audit:css` (`scripts/audit-css-usage.js`) reports CSS classes that no

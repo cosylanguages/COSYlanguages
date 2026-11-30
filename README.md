@@ -41,12 +41,12 @@ Every daily element stays in the repository that owns it; the pages link out to 
 - `js/daily-strip.js` + `css/daily-strip.css` – the hub daily strip. It reads the fact file above and
   pulls word, verb, verb + preposition and idiom data from COSYdata and prompts from COSYpractice,
   rotating by day of year.
-  The speaking and writing tabs show exam/part/task chips, prep and speak timings and a
-  follow-up list; panel labels ("Level:", "Prep", "Follow-up questions", …) are localized
-  per language through `data/daily/<lang>/band-guide.json` (14 languages), falling back to
-  the English labels in `js/daily-strip.js`.
-  Writing cards add exam/part/task/genre chips, a word target, a time limit and a
-  self-check list. Mount it with `<div data-daily-strip data-lang="en">`;
+  The speaking tab shows the speaking timer and follow-up questions; the writing tab shows
+  the word target, time limit and follow-ups. Exam, part, task, genre and checklist fields
+  stay in the data but are not painted. Panel labels ("Level:", "Speak", "Follow-up
+  questions", …) come from `data/ui/<lang>.json` first, then from
+  `data/daily/<lang>/band-guide.json` (14 languages), and finally from the English labels
+  in `js/daily-strip.js`. Mount it with `<div data-daily-strip data-lang="en">`;
   `data-track="exam|general"` filters the prompts and `data-audience` picks the age tier.
   `data-slots="word,verb,verb-prep,idiom,speaking,writing,fact"` selects and orders the tabs;
   the language pages show every slot that language publishes. `data-recall="true"` starts

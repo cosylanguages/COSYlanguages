@@ -3,9 +3,9 @@
  * Static integrity checks for the published HTML.
  *
  * The site has no build step, so a broken relative path or a missing rel attribute ships
- * straight to GitHub Pages. These tests walk the files on disk and fail on the three
+ * straight to GitHub Pages. These tests walk the files on disk and fail on the four
  * defects that have actually reached production: dead local links, target="_blank"
- * without rel, and sitemap entries that no longer exist.
+ * without rel, sitemap entries that no longer exist, and fragments with no matching id.
  */
 
 const test = require('node:test');
@@ -29,6 +29,11 @@ function htmlFiles(dir = ROOT, found = []) {
 }
 
 const PAGES = htmlFiles();
+
+const PAGE_IDS = new Map(PAGES.map((file) => [
+    file,
+    new Set([...fs.readFileSync(file, 'utf8').matchAll(/\bid=["']([^"']+)["']/g)].map((match) => match[1]))
+]));
 
 function isLocalReference(url) {
     if (!url) return false;
@@ -85,4 +90,26 @@ test('every sitemap URL points at a file that exists', () => {
         if (!fs.existsSync(candidate)) missing.push(loc);
     }
     assert.deepEqual(missing, [], 'sitemap entries without a file');
+});
+
+test('every internal fragment names an id on its target page', () => {
+    const missing = [];
+    for (const file of PAGES) {
+        const source = fs.readFileSync(file, 'utf8');
+        for (const match of source.matchAll(/href="([^"]+)"/g)) {
+            const url = match[1];
+            if (!isLocalReference(url) || !url.includes('#')) continue;
+            const [target, rawFragment] = url.split('#');
+            if (!rawFragment) continue;
+            const resolved = target
+                ? path.resolve(path.dirname(file), target.split('?')[0])
+                : file;
+            if (!PAGE_IDS.has(resolved)) continue;
+            const fragment = decodeURIComponent(rawFragment);
+            if (!PAGE_IDS.get(resolved).has(fragment)) {
+                missing.push(`${path.relative(ROOT, file)} -> ${url}`);
+            }
+        }
+    }
+    assert.deepEqual(missing, [], 'fragments without a matching id');
 });
