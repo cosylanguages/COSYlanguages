@@ -178,6 +178,22 @@
     "page_x_of_y": "Page {current} of {total}",
     "script_teleprompter": "📜 Script Teleprompter"
   },
+  "print": {
+    "title": "Make something you can hold",
+    "lead": "Paper is a quiet, friendly way to practise together. Print a set of cards, fold a pocket zine, build a Leitner box, or play a conversation board game on the kitchen table.",
+    "cardsTitle": "Leitner flashcards",
+    "cardsDesc": "Choose a vocabulary topic and print front-and-back cards for spaced repetition.",
+    "cardsCta": "Make flashcards →",
+    "boxTitle": "Paper flashcard box",
+    "boxDesc": "Cut and fold a three-part box that keeps your Leitner cards organised.",
+    "boxCta": "Build the box →",
+    "boardTitle": "Conversation board game",
+    "boardDesc": "Print a board of speaking prompts for a club, a class or a family evening.",
+    "boardCta": "Print the board →",
+    "zineTitle": "Pocket zine",
+    "zineDesc": "Fold one A4 sheet into an eight-page mini booklet of words and prompts.",
+    "zineCta": "Fold a zine →"
+  },
   "home": {
     "findLevel": "Find your level",
     "pricing": "Pricing",
@@ -190,7 +206,7 @@
     "magDesc": "Magazine-style articles, audio podcast episodes and flipbook issues about learning languages.",
     "magCta": "Read Articles & Guides →",
     "magPodcast": "🎙️ Listen to Podcast →",
-    "printCta": "🖨️ Printable flashcards →",
+    "printCta": "🖨️ Printable study tools →",
     "eventsH2": "Speaking clubs & live events",
     "eventsP": "Speaking clubs, film nights, and live community gatherings to practice together.",
     "calcTitle": "🧮 Interactive Price Calculator",

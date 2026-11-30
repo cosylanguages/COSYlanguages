@@ -178,6 +178,22 @@
   "long_reads": {
     "description": "Leggiamo e discutiamo micro-capitoli di straordinari libri di saggistica, audiolibri e podcast lunghi. Esplora idee profonde, analizza i capitoli ed espandi i tuoi limiti conversazionali."
   },
+  "print": {
+    "title": "Crea qualcosa che puoi tenere in mano",
+    "lead": "La carta è un modo tranquillo e amichevole per esercitarsi insieme. Stampa un mazzo di carte, piega un mini-zine, costruisci una scatola Leitner o gioca a un gioco da tavolo di conversazione.",
+    "cardsTitle": "Flashcard Leitner",
+    "cardsDesc": "Scegli un tema di vocabolario e stampa carte fronte-retro per la ripetizione dilazionata.",
+    "cardsCta": "Crea le flashcard →",
+    "boxTitle": "Scatola per flashcard in carta",
+    "boxDesc": "Taglia e piega una scatola in tre parti per tenere ordinate le tue carte Leitner.",
+    "boxCta": "Costruisci la scatola →",
+    "boardTitle": "Gioco da tavolo di conversazione",
+    "boardDesc": "Stampa un tabellone di spunti di conversazione per un club, una classe o una serata in famiglia.",
+    "boardCta": "Stampa il tabellone →",
+    "zineTitle": "Mini-zine tascabile",
+    "zineDesc": "Piega un foglio A4 in un libretto di otto pagine con parole e spunti.",
+    "zineCta": "Piega uno zine →"
+  },
   "home": {
     "findLevel": "Trova il tuo livello",
     "pricing": "Prezzi",
@@ -190,7 +206,7 @@
     "magDesc": "Articoli in stile rivista, episodi podcast e numeri sfogliabili sull'apprendimento delle lingue.",
     "magCta": "Leggi articoli e guide →",
     "magPodcast": "🎙️ Ascolta il podcast →",
-    "printCta": "🖨️ Flashcard stampabili →",
+    "printCta": "🖨️ Strumenti di studio stampabili →",
     "eventsH2": "Club di conversazione ed eventi",
     "eventsP": "Club di conversazione, serate cinema e incontri della community per esercitarsi insieme.",
     "calcTitle": "🧮 Calcolatore di prezzo interattivo",
