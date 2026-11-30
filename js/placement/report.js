@@ -67,6 +67,28 @@
     return tr(entry.code, entry.text, params);
   }
 
+  function feedbackList(items) {
+    return (items || [])
+      .map(item => `<li style="margin-bottom: 0.35rem;">${diagnosticLine(item)}</li>`)
+      .join('');
+  }
+
+  function writingFeedbackBlock(feedback) {
+    if (!feedback || !feedback.items || !feedback.items.summary) return '';
+    const items = feedback.items;
+    const worked = feedbackList(items.strengths);
+    const improve = feedbackList([].concat(items.errorExamples || [], items.improvementAdvice || []));
+    return `
+          <div style="margin: 2rem 0; background: var(--sage-light); border: 2px solid var(--border); padding: 1.5rem; border-radius: 12px;">
+            <h2 style="font-family: var(--font-serif); color: var(--sage-dark); font-size: 1.4rem; margin-bottom: 0.75rem;">
+              ${tr('report.writingHeading', '✍️ Writing Feedback')}
+            </h2>
+            <p style="color: var(--ink-soft); margin-bottom: 0.75rem;">${diagnosticLine(items.summary)}</p>
+            ${worked ? `<div style="margin-bottom: 0.5rem;"><strong>${tr('report.writingWorked', 'What worked')}</strong><ul style="line-height: 1.6; color: var(--ink-soft); padding-left: 1.25rem;">${worked}</ul></div>` : ''}
+            ${improve ? `<div><strong>${tr('report.writingImprove', 'What to improve')}</strong><ul style="line-height: 1.6; color: var(--ink-soft); padding-left: 1.25rem;">${improve}</ul></div>` : ''}
+          </div>`;
+  }
+
   class PlacementReport {
     /**
      * Generate HTML printable report markup
@@ -149,6 +171,8 @@
       `;
       }).join('');
 
+      const writingFeedbackHtml = writingFeedbackBlock(skills.writing && skills.writing.feedback);
+
       return `
         <div class="report-wrapper" style="padding: 1rem;">
           <div style="text-align: center; margin-bottom: 2rem;">
@@ -180,6 +204,8 @@
           </div>
 
           ${gapNoticeHtml}
+
+          ${writingFeedbackHtml}
 
           <div style="margin: 2rem 0;">
             <h2 style="font-family: var(--font-serif); color: var(--sage-dark); font-size: 1.4rem; margin-bottom: 0.75rem;">

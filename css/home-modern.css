@@ -406,6 +406,16 @@ html[data-theme="dark"] .page-home .course-row-professional { --track: #7C8FD6; 
 }
 .page-home .calc-summary-action { color: var(--cosy-ink-sage); font-weight: 600; }
 .page-home .calc-card-embedded { border-top: 1px solid var(--border); background: transparent; box-shadow: none; }
+.page-home .calc-save-badge {
+  display: inline-block;
+  background: var(--cosy-signal-deep);
+  color: var(--cosy-color-cream);
+  font-weight: 800;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  margin-right: 0.4rem;
+}
 
 /* ── Reviews ──────────────────────────────────────────────────── */
 .page-home .reviews-share-cta-wrap { margin: 0 0 1.5rem; text-align: left; }

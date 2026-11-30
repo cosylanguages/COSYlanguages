@@ -336,6 +336,7 @@
     window.updateMobileNav = function() {
       const mobileNav = document.querySelector('.mobile-nav');
       if (!mobileNav) return;
+      mobileNav.setAttribute('aria-label', uiLabel('quick_nav', 'Quick navigation'));
 
       const getNavHref = (window.COSY && typeof window.COSY.getNavHref === 'function')
           ? window.COSY.getNavHref
@@ -424,6 +425,12 @@
     const contactText = (key, fallback) => {
         const raw = (typeof window.t === 'function' ? window.t(key) : '') || fallback;
         return String(raw).replace(/[:：]\s*$/, '').trim();
+    };
+
+    const uiLabel = (key, fallback, vars) => {
+        const raw = (typeof window.t === 'function' ? window.t(key) : '') || fallback;
+        return String(raw).replace(/\{(\w+)\}/g, (match, name) =>
+            vars && Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : match);
     };
 
     const escapeContact = (value) => String(value).replace(/[&<>"']/g, (ch) => ({
@@ -592,7 +599,7 @@
         if (!document.querySelector('.mobile-nav')) {
             const nav = document.createElement('nav');
             nav.className = 'mobile-nav';
-            nav.setAttribute('aria-label', 'Quick navigation');
+            nav.setAttribute('aria-label', uiLabel('quick_nav', 'Quick navigation'));
             document.body.appendChild(nav);
         }
         window.updateMobileNav();
@@ -632,8 +639,8 @@
     /* "Notify me" forms on upcoming-language pages.
        There is no backend, so we open the visitor's mail app with a ready-made message
        instead of pretending to store the address. */
-    window.captureLead = function(lang) {
-        const trigger = (window.event && window.event.target) || document.activeElement;
+    window.captureLead = function(lang, triggerEl) {
+        const trigger = triggerEl || (window.event && window.event.target) || document.activeElement;
         const container = trigger && trigger.closest
             ? (trigger.closest('.lang-card-soon') || trigger.closest('.start-strip') || trigger.parentElement)
             : null;
@@ -643,13 +650,35 @@
             if (input) { input.focus(); input.setAttribute('aria-invalid', 'true'); }
             return;
         }
-        const subject = encodeURIComponent('Notify me when ' + lang + ' opens');
-        const body = encodeURIComponent(
-            'Hello COSYlanguages,\n\nPlease let me know when ' + lang + ' lessons open.\nMy email: ' + email + '\n'
-        );
+        // The card passes a language code; show the name in the reader's own
+        // interface language, so a French visitor reads "français", not "French".
+        let langName = lang;
+        if (/^[a-z]{2,3}$/i.test(lang)) {
+            try {
+                langName = new Intl.DisplayNames([document.documentElement.lang || 'en'], { type: 'language' }).of(lang) || lang;
+            } catch (e) {
+                langName = lang;
+            }
+            langName = langName.charAt(0).toUpperCase() + langName.slice(1);
+        }
+        const fill = (template, fallback) => String(
+            (typeof window.t === 'function' && window.t(template)) || fallback
+        ).replace(/\{lang\}/g, langName).replace(/\{email\}/g, email);
+        const subject = encodeURIComponent(fill('coming_notify_subject', 'Notify me when {lang} opens'));
+        const body = encodeURIComponent(fill(
+            'coming_notify_body',
+            'Hello COSYlanguages,\n\nPlease let me know when {lang} lessons open.\nMy email: {email}\n'
+        ));
         window.location.href = 'mailto:cosylanguages@gmail.com?subject=' + subject + '&body=' + body;
         const holder = container && (container.querySelector('.lead-capture') || container);
-        if (holder) holder.innerHTML = '<span role="status">Your mail app is opening ✉️ Just press send.</span>';
+        if (holder) {
+            const status = document.createElement('span');
+            status.setAttribute('role', 'status');
+            status.textContent = (typeof window.t === 'function' && window.t('coming_notify_status')) ||
+                'Your mail app is opening ✉️ Just press send.';
+            holder.innerHTML = '';
+            holder.appendChild(status);
+        }
     };
 
     /* ─── PRICE CALCULATOR ENGINE ──────────────────────────────── */
@@ -725,7 +754,19 @@
             RUB: { symbol: '₽', rate: 98.0 }
         };
         const FX_RATES_AS_OF = '2026-11';
-        const fxNote = cur === 'EUR' ? '' : ` (rates as of ${FX_RATES_AS_OF})`;
+        const fxDate = (() => {
+            try {
+                return new Intl.DateTimeFormat(document.documentElement.lang || 'en', {
+                    year: 'numeric',
+                    month: 'short'
+                }).format(new Date(FX_RATES_AS_OF + '-01T00:00:00'));
+            } catch (e) {
+                return FX_RATES_AS_OF;
+            }
+        })();
+        const fxNote = cur === 'EUR'
+            ? ''
+            : uiLabel('calc_fx_note', ' (rates as of {date})', { date: fxDate });
 
         const currObj = CURRENCY_MAP[cur] || CURRENCY_MAP.EUR;
         const totalConverted = Math.round(totalPriceEUR * currObj.rate);
@@ -742,43 +783,82 @@
 
         if (detailEl) {
             if (packCount > 1) {
-                detailEl.textContent = `${packCount} lessons × ${currObj.symbol}${perLessonConverted}/lesson${fxNote}`;
+                detailEl.textContent = uiLabel('calc_pack_detail', 'Pack of {count}: {price}/lesson{note}', {
+                    count: packCount,
+                    price: `${currObj.symbol}${perLessonConverted}`,
+                    note: fxNote
+                });
             } else {
-                detailEl.textContent = `1 single lesson (${dur} min)`;
+                detailEl.textContent = uiLabel('calc_single_lesson', '1 single lesson ({dur} min)', { dur });
             }
         }
 
         if (noteEl) {
             if (discount > 0) {
                 const savingsAmount = ((singleLessonBase * packCount) - totalPriceEUR) * currObj.rate;
-                noteEl.innerHTML = `<span style="display:inline-block; background:var(--sage-dark, #2b3e30); color:#fff; font-weight:800; padding:0.2rem 0.5rem; border-radius:4px; font-size:0.85rem; margin-right:0.4rem;">SAVE ${Math.round(discount * 100)}% OFF</span> Save ${currObj.symbol}${Math.round(savingsAmount)} with package pricing!`;
+                noteEl.textContent = '';
+                const badge = document.createElement('span');
+                badge.className = 'calc-save-badge';
+                badge.textContent = uiLabel('calc_save_badge', 'SAVE {percent}% OFF', {
+                    percent: Math.round(discount * 100)
+                });
+                noteEl.appendChild(badge);
+                noteEl.appendChild(document.createTextNode(' ' + uiLabel(
+                    'calc_save_note',
+                    'Save {amount} with package pricing!',
+                    { amount: `${currObj.symbol}${Math.round(savingsAmount)}` }
+                )));
             } else {
-                noteEl.textContent = `Standard rate. Save 5% from 8 lessons, 10% from 16, 15% from 32.`;
+                noteEl.textContent = uiLabel(
+                    'calc_standard_note',
+                    'Standard rate. Save 5% from 8 lessons, 10% from 16, 15% from 32.'
+                );
             }
         }
 
         if (ctaEl) {
             const courseNames = {
-                general: 'General Course',
-                spoken: 'Spoken Course',
-                exam: 'Exam Preparation',
-                travelling: 'Travelling Course',
-                professional: 'Professional Course',
-                relocation: 'Relocation Course',
-                group: 'Group Lessons'
+                general: uiLabel('course_name_general', 'General Course'),
+                spoken: uiLabel('course_name_spoken', 'Spoken Course'),
+                exam: uiLabel('course_name_exam', 'Exam Preparation'),
+                travelling: uiLabel('course_name_travelling', 'Travelling Course'),
+                professional: uiLabel('course_name_professional', 'Professional Course'),
+                relocation: uiLabel('course_name_relocation', 'Relocation Course'),
+                group: uiLabel('course_name_group', 'Group Lessons')
             };
-            const langNames = { en: 'English', fr: 'French', it: 'Italian', ru: 'Russian', el: 'Greek' };
-            const cName = courseNames[type] || 'Course';
-            const lName = langNames[lang] || lang.toUpperCase();
+            const cName = courseNames[type] || courseNames.general;
+            let lName = lang.toUpperCase();
+            try {
+                const localized = new Intl.DisplayNames([document.documentElement.lang || 'en'], { type: 'language' }).of(lang);
+                if (localized) lName = localized.charAt(0).toUpperCase() + localized.slice(1);
+            } catch (e) {
+                // Engines without Intl.DisplayNames keep the code.
+            }
 
-            const msg = encodeURIComponent(
-                `Hi! I'd like to book ${packCount} ${dur}-minute ${cName} lesson(s) in ${lName} (${currObj.symbol}${totalConverted}).`
-            );
+            const msg = encodeURIComponent(uiLabel(
+                'calc_cta_message',
+                "Hi! I'd like to book {course} lessons in {language}: {count} × {duration} minutes ({price}).",
+                {
+                    count: packCount,
+                    duration: dur,
+                    course: cName,
+                    language: lName,
+                    price: `${currObj.symbol}${totalConverted}`
+                }
+            ));
             ctaEl.href = `https://wa.me/330766784195?text=${msg}`;
         }
     };
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => { init(); calcPrice(); });
     else { init(); calcPrice(); }
+
+    // The calculator's output is built in JS, so it must be rebuilt when the
+    // interface language lands or changes; otherwise the labels stay English.
+    const refreshCalculator = () => {
+        if (document.getElementById('calc-total')) calcPrice();
+    };
+    document.addEventListener('cosyI18nReady', refreshCalculator);
+    document.addEventListener('cosyLanguageChanged', refreshCalculator);
 
 })();

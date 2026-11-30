@@ -116,7 +116,7 @@
 
 <nav id="cosy-nav" aria-label="Main navigation" data-translate-aria-label="course_main_nav"></nav>
 
-<main id="main-content" class="course-detail-wrap">
+<main id="main-content" class="course-detail-wrap" tabindex="-1">
   <!-- Breadcrumb -->
   <div class="course-breadcrumb">
     <a href="../index.html"><span data-translate-key="course_breadcrumb_home">Home</span></a> / <a href="index.html"><span data-translate-key="course_breadcrumb_courses">Courses</span></a> / <span><span data-translate-key="course_name_general">General Course</span></span>
@@ -623,31 +623,44 @@
     const lang = (params.get('lang') || '').toLowerCase();
     const level = (params.get('level') || '').toUpperCase();
     if (!lang && !level) return;
-    const registry = window.COSY_LANGUAGES || [];
-    const entry = registry.find(l => l.code === lang);
-    // The registry only covers the five taught languages; a placement in any other
-    // language still deserves a readable name instead of a bare code.
-    let name = entry ? entry.name : '';
-    if (!name && lang) {
-      try {
-        name = new Intl.DisplayNames([document.documentElement.lang || 'en'], { type: 'language' }).of(lang) || '';
-      } catch (e) {
-        name = '';
-      }
-      if (name) name = name.charAt(0).toUpperCase() + name.slice(1);
-      else name = lang.toUpperCase();
-    }
+
     const cta = document.getElementById('course-enrol-cta');
-    if (cta && (name || level)) {
-      const detail = [name, level].filter(Boolean).join(', level ');
-      cta.href = 'https://wa.me/330766784195?text=' + encodeURIComponent(
-        `Hi! My placement result says ${detail}. I'd like to enroll in the General Course.`
-      );
-    }
     const note = document.getElementById('placement-handoff');
-    if (note && (name || level)) {
-      note.hidden = false;
-      note.textContent = `🎯 From your placement: ${[name, level].filter(Boolean).join(' · ')} — tell us the result and we will book the matching module.`;
+    if ((cta || note) && (lang || level)) {
+      const render = () => {
+        // Resolve the language name at render time: the i18n engine sets
+        // <html lang> after this script runs, and a name read here once would
+        // stay in the page's static language forever.
+        let name = '';
+        if (lang) {
+          try {
+            name = new Intl.DisplayNames([document.documentElement.lang || 'en'], { type: 'language' }).of(lang) || '';
+          } catch (e) {
+            name = '';
+          }
+          if (!name) {
+            const entry = (window.COSY_LANGUAGES || []).find(l => l.code === lang);
+            name = entry ? entry.name : lang.toUpperCase();
+          }
+          name = name.charAt(0).toUpperCase() + name.slice(1);
+        }
+        const detail = [name, level].filter(Boolean).join(' · ');
+
+        if (cta) {
+          const fallback = `Hi! My placement result says ${detail}. I'd like to enroll in the General Course.`;
+          const template = (typeof window.t === 'function' && window.t('course_placement_whatsapp')) || fallback;
+          cta.href = 'https://wa.me/330766784195?text=' + encodeURIComponent(template.replace(/\{detail\}/g, detail));
+        }
+        if (note) {
+          const fallback = `🎯 From your placement: ${detail} — tell us the result and we will book the matching module.`;
+          const template = (typeof window.t === 'function' && window.t('course_placement_handoff')) || fallback;
+          note.hidden = false;
+          note.textContent = template.replace(/\{detail\}/g, detail);
+        }
+      };
+      render();
+      document.addEventListener('cosyI18nReady', render);
+      document.addEventListener('cosyLanguageChanged', render);
     }
   })();
 </script>

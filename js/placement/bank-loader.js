@@ -50,7 +50,12 @@
       script.async = true;
       script.onload = function () {
         if (alreadyLoaded(key)) resolve();
-        else reject(new Error(FILES[key] + ' loaded without defining its bank'));
+        else {
+          // A failed script must not poison the cache of promises: a retry
+          // after the network recovers should fetch again.
+          delete pending[key];
+          reject(new Error(FILES[key] + ' loaded without defining its bank'));
+        }
       };
       script.onerror = function () {
         delete pending[key];

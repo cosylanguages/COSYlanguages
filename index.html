@@ -72,6 +72,8 @@
 </head>
 <body class="page-home">
 
+<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'"><span data-translate-key="skip_to_content">Skip to main content</span></a>
+
 <a href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20COSYlanguages." class="wa-fab" aria-label="Chat on WhatsApp" data-i18n-aria-label="aria.whatsappContact">💬</a>
 
 <nav id="cosy-nav" aria-label="Main navigation" data-i18n-aria-label="aria.mainNav"></nav>
@@ -94,7 +96,7 @@
   </div>
 </header>
 
-<main class="page page-journey-container">
+<main class="page page-journey-container" id="main-content" tabindex="-1">
 
 
 
@@ -313,7 +315,7 @@
         </div>
         <a id="calc-cta" href="https://wa.me/330766784195" class="btn-primary" data-translate-key="calc_cta_book" data-i18n="button.bookNow">Book now →</a>
       </div>
-      <p class="calc-note" data-translate-key="calc_footer_note">For group lessons and events, <a href="https://wa.me/330766784195">contact us directly</a>.</p>
+      <p class="calc-note"><span data-translate-key="calc_footer_note">For group lessons, offline sessions and events,</span> <a href="https://wa.me/330766784195" data-translate-key="calc_footer_link">contact us directly</a>.</p>
     </div>
   </details>
 </section>
@@ -492,81 +494,76 @@
 
 <script>
   // Interactive Language & Course Hub Controller
-  const LANG_COURSES_DATA = {
-    en: {
-      name: 'English',
-      flag: '🇬🇧',
-      levels: 'Levels A0 → C2',
-      pageUrl: 'languages/en/',
-      desc: 'Levels A0 to C2. Available across all 6 course formats (1-to-1 & Groups).',
-      courses: [
-        { type: 'general', title: 'General Course', icon: '📖', desc: 'The complete journey: all four skills growing together. Structured, progressive, built around your real adult life.', url: 'courses/general.html' },
-        { type: 'spoken', title: 'Spoken Course', icon: '🗣️', desc: 'Experience real conversation with your teacher in 15 or 30 minute focused sessions.', url: 'courses/spoken.html' },
-        { type: 'exam', title: 'Exam Preparation', icon: '📝', desc: 'Authentic tasks, exact exam conditions. Focus on oral component for IELTS & Cambridge.', url: 'courses/exam-preparation.html' },
-        { type: 'travelling', title: 'Travelling Course', icon: '✈️', desc: 'Master essential real-world communication for travel: booking, directions, emergencies, and local culture.', url: 'courses/travelling.html' },
-        { type: 'professional', title: 'Professional Course', icon: '💼', desc: 'Elevate your career with targeted language skills for interviews, negotiations, business presentations, and networking.', url: 'courses/professional.html' },
-        { type: 'relocation', title: 'Relocation Course', icon: '🏡', desc: 'Navigate housing, administration, healthcare, local services, and social integration in your new home country.', url: 'courses/relocation.html' }
-      ]
+  // Course names and descriptions come from data/ui/<lang>.json, so the grid
+  // follows the interface language instead of pinning English.
+  const COURSE_META = {
+    general: {
+      icon: '📖', url: 'courses/general.html',
+      nameKey: 'course_name_general', descKey: 'course_general_desc',
+      fallbackName: 'General Course',
+      fallbackDesc: 'The complete journey — all four skills growing together. Structured, progressive, built around your real adult life.'
     },
-    fr: {
-      name: 'Français',
-      flag: '🇫🇷',
-      levels: 'Levels A0 → C2',
-      pageUrl: 'languages/fr/',
-      desc: 'Levels A0 to C2. Available across all 6 course formats (1-to-1 & Groups).',
-      courses: [
-        { type: 'general', title: 'General Course', icon: '📖', desc: 'Master French syntax, grammar and conversational ease across levels A0 to C2.', url: 'courses/general.html' },
-        { type: 'spoken', title: 'Spoken Course', icon: '🗣️', desc: 'Focused 15/30-minute oral fluency workouts with experienced Francophone teachers.', url: 'courses/spoken.html' },
-        { type: 'exam', title: 'Exam Preparation', icon: '📝', desc: 'DELF & DALF (A1–C2) exam prep under authentic trial conditions.', url: 'courses/exam-preparation.html' },
-        { type: 'travelling', title: 'Travelling Course', icon: '✈️', desc: 'Practical French for travel: cafes, transport, navigation and cultural etiquette.', url: 'courses/travelling.html' },
-        { type: 'professional', title: 'Professional Course', icon: '💼', desc: 'Business French for corporate, diplomatic, and international work environments.', url: 'courses/professional.html' },
-        { type: 'relocation', title: 'Relocation Course', icon: '🏡', desc: 'Settling in France, Belgium, Canada or Switzerland: prefecture, administrative tasks and daily living.', url: 'courses/relocation.html' }
-      ]
+    spoken: {
+      icon: '🗣️', url: 'courses/spoken.html',
+      nameKey: 'course_name_spoken', descKey: 'course_spoken_desc',
+      fallbackName: 'Spoken Course',
+      fallbackDesc: 'No grammar tables. No worksheets. Just you, your teacher and a real conversation in 15 or 30 minute sessions.'
     },
-    ru: {
-      name: 'Русский',
-      flag: '🇷🇺',
-      levels: 'Levels A0 → C2',
-      pageUrl: 'languages/ru/',
-      desc: 'Levels A0 to C2. Available across all 6 course formats (1-to-1 & Groups).',
-      courses: [
-        { type: 'general', title: 'General Course', icon: '📖', desc: 'Comprehensive Russian language course: grammar system, cases, reading & speaking.', url: 'courses/general.html' },
-        { type: 'spoken', title: 'Spoken Course', icon: '🗣️', desc: 'Natural spoken Russian dialogue training free from rigid worksheets.', url: 'courses/spoken.html' },
-        { type: 'exam', title: 'Exam Preparation', icon: '📝', desc: 'TORFL (ТРКИ) A1–C2 preparation for university admission and certification.', url: 'courses/exam-preparation.html' },
-        { type: 'travelling', title: 'Travelling Course', icon: '✈️', desc: 'Essential Russian for travel across Eastern Europe and Central Asia.', url: 'courses/travelling.html' },
-        { type: 'professional', title: 'Professional Course', icon: '💼', desc: 'Professional Russian for business communication, tech, trade and negotiations.', url: 'courses/professional.html' },
-        { type: 'relocation', title: 'Relocation Course', icon: '🏡', desc: 'Practical guidance for housing, registration, banking and local daily life.', url: 'courses/relocation.html' }
-      ]
+    exam: {
+      icon: '📝', url: 'courses/exam-preparation.html',
+      nameKey: 'course_name_exam', descKey: 'course_exam_desc',
+      fallbackName: 'Exam Preparation Course',
+      fallbackDesc: 'Authentic tasks, exact exam conditions. Focus on the oral component where it matters most.'
     },
-    it: {
-      name: 'Italiano',
-      flag: '🇮🇹',
-      levels: 'Levels A0 → B2',
-      pageUrl: 'languages/it/',
-      desc: 'Levels A0 to B2. Speak Italian from your very first session.',
-      courses: [
-        { type: 'general', title: 'General Course', icon: '📖', desc: 'A0-B2 Italian: core vocabulary, essential grammar & sentence structure.', url: 'courses/general.html' },
-        { type: 'spoken', title: 'Spoken Course', icon: '🗣️', desc: '15 or 30-minute spoken Italian dialogue workouts from day one.', url: 'courses/spoken.html' },
-        { type: 'travelling', title: 'Travelling Course', icon: '✈️', desc: 'Italian for travel: ordering espresso, asking directions, hotels & local culture.', url: 'courses/travelling.html' }
-      ]
+    travelling: {
+      icon: '✈️', url: 'courses/travelling.html',
+      nameKey: 'course_name_travelling', descKey: 'course_travelling_desc',
+      fallbackName: 'Travelling Course',
+      fallbackDesc: 'Practical language for real journeys: transport, booking, directions, emergencies and local culture.'
     },
-    el: {
-      name: 'Ελληνικά',
-      flag: '🇬🇷',
-      levels: 'Levels A0 → B2',
-      pageUrl: 'languages/el/',
-      desc: 'Levels A0 to B2. Master the Greek alphabet and basic conversation.',
-      courses: [
-        { type: 'general', title: 'General Course', icon: '📖', desc: 'A0-B2 Greek: reading the alphabet, daily vocabulary & basic grammar.', url: 'courses/general.html' },
-        { type: 'spoken', title: 'Spoken Course', icon: '🗣️', desc: '15/30-min conversation sessions to speak Greek with confidence.', url: 'courses/spoken.html' },
-        { type: 'travelling', title: 'Travelling Course', icon: '✈️', desc: 'Greek for holidays & travel across Greece and Cyprus.', url: 'courses/travelling.html' }
-      ]
+    professional: {
+      icon: '💼', url: 'courses/professional.html',
+      nameKey: 'course_name_professional', descKey: 'course_professional_desc',
+      fallbackName: 'Professional Course',
+      fallbackDesc: 'Targeted language for work: interviews, negotiations, presentations and networking.'
+    },
+    relocation: {
+      icon: '🏡', url: 'courses/relocation.html',
+      nameKey: 'course_name_relocation', descKey: 'course_relocation_desc',
+      fallbackName: 'Relocation Course',
+      fallbackDesc: 'Language for settling in: housing, administration, healthcare, local services and social integration.'
     }
   };
+
+  // Every language offers the same six course formats. The level ceiling is the
+  // only difference, and it matches window.COSY_LANGUAGE_LEVELS.
+  const ALL_COURSES = ['general', 'spoken', 'exam', 'travelling', 'professional', 'relocation'];
+
+  const LANG_COURSES_DATA = {
+    en: { name: 'English', flag: '🇬🇧', levels: 'A0 → C2', exam: 'IELTS · Cambridge', pageUrl: 'languages/en/', courses: ALL_COURSES },
+    fr: { name: 'Français', flag: '🇫🇷', levels: 'A0 → C2', exam: 'DELF · DALF', pageUrl: 'languages/fr/', courses: ALL_COURSES },
+    ru: { name: 'Русский', flag: '🇷🇺', levels: 'A0 → C2', exam: 'TORFL · ТРКИ', pageUrl: 'languages/ru/', courses: ALL_COURSES },
+    it: { name: 'Italiano', flag: '🇮🇹', levels: 'A0 → B2', exam: 'CILS · CELI', pageUrl: 'languages/it/', courses: ALL_COURSES },
+    el: { name: 'Ελληνικά', flag: '🇬🇷', levels: 'A0 → B2', exam: 'Ελληνομάθεια', pageUrl: 'languages/el/', courses: ALL_COURSES }
+  };
+
+  let activeLangCourseTab = 'en';
+
+  function fill(template, vars) {
+    return String(template || '').replace(/\{(\w+)\}/g, (match, name) =>
+      Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : match
+    );
+  }
+
+  function tOr(key, fallback, vars) {
+    const value = (typeof window.t === 'function' && window.t(key)) || fallback;
+    return fill(value, vars || {});
+  }
 
   function switchLangCourseTab(langCode) {
     const data = LANG_COURSES_DATA[langCode];
     if (!data) return;
+    activeLangCourseTab = langCode;
 
     // Update tab UI
     document.querySelectorAll('.lang-tab-btn').forEach(btn => {
@@ -582,26 +579,32 @@
     const linkEl = document.getElementById('lhb-link');
 
     if (flagEl) flagEl.textContent = data.flag;
-    if (titleEl) titleEl.textContent = `${data.name} Courses (${data.levels})`;
-    if (subEl) subEl.textContent = data.desc;
+    if (titleEl) titleEl.textContent = tOr('home_lang_title', `${data.name} · ${data.levels}`, { name: data.name, levels: data.levels });
+    if (subEl) subEl.textContent = tOr('home_lang_desc', `Levels ${data.levels}. All six course formats, 1-to-1 and groups.`, { levels: data.levels });
     if (linkEl) {
       linkEl.href = data.pageUrl;
-      linkEl.textContent = `Explore ${data.name} visual resources & manuals →`;
+      linkEl.textContent = tOr('home_lang_cta', `Explore ${data.name} resources & manuals →`, { name: data.name });
     }
 
     // Update Courses Grid
     const grid = document.getElementById('lang-courses-grid');
     if (grid) {
-      grid.innerHTML = data.courses.map(c => `
-        <a href="${c.url}" class="course-row course-row-${c.type}">
-          <span class="cr-icon" aria-hidden="true">${c.icon}</span>
+      grid.innerHTML = data.courses.map(type => {
+        const course = COURSE_META[type];
+        const baseTitle = tOr(course.nameKey, course.fallbackName);
+        const title = type === 'exam' && data.exam ? `${baseTitle} · ${data.exam}` : baseTitle;
+        const desc = tOr(course.descKey, course.fallbackDesc);
+        return `
+        <a href="${course.url}" class="course-row course-row-${type}">
+          <span class="cr-icon" aria-hidden="true">${course.icon}</span>
           <span class="cr-text">
-            <span class="cr-title">${c.title}</span>
-            <span class="cr-desc">${c.desc}</span>
+            <span class="cr-title">${title}</span>
+            <span class="cr-desc">${desc}</span>
           </span>
           <span class="cr-go" aria-hidden="true"></span>
         </a>
-      `).join('');
+      `;
+      }).join('');
     }
 
     // Optionally sync Calculator language select
@@ -612,9 +615,9 @@
     }
   }
 
-  document.addEventListener('DOMContentLoaded', () => {
-    switchLangCourseTab('en');
-  });
+  document.addEventListener('DOMContentLoaded', () => switchLangCourseTab(activeLangCourseTab));
+  document.addEventListener('cosyI18nReady', () => switchLangCourseTab(activeLangCourseTab));
+  document.addEventListener('cosyLanguageChanged', () => switchLangCourseTab(activeLangCourseTab));
 </script>
 
 <div id="toast"></div>

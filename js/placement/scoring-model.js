@@ -193,6 +193,7 @@
         scoreParams: { band: band },
         evidenceCount: 1,
         rubricScores: item.rubricScores || {},
+        feedback: item.evalFeedback || null,
         isInsufficient: false
       };
     }

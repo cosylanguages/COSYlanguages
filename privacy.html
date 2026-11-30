@@ -124,7 +124,7 @@
 </head>
 <body>
 
-<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'">Skip to main content</a>
+<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'"><span data-translate-key="skip_to_content">Skip to main content</span></a>
 
 <nav id="cosy-nav" aria-label="Main navigation"></nav>
 
@@ -133,7 +133,7 @@
     <p class="hero-sub"><span data-translate-key="privacy_sub">Transparent disclosure of technical storage, service worker caching, and external service requests.</span></p>
 </header>
 
-<main id="main-content" class="privacy-content">
+<main id="main-content" class="privacy-content" tabindex="-1">
 
     <div class="proclamation-box">
         <h2><span data-translate-key="privacy_h_ownership">🌱 Data Ownership</span></h2>
@@ -165,11 +165,12 @@
         <ul>
             <li><code class="storage-key">cosy-streak</code> &amp; <code class="storage-key">practice_streak</code>: Active daily practice streak count, kept in sync with COSYpractice.</li>
             <li><code class="storage-key">cosy-last-practice</code> &amp; <code class="storage-key">dc_last_completed</code>: Date of your last completed practice session and daily challenge.</li>
-            <li><code class="storage-key">cosy_total_points</code>: Total accumulated experience points (XP), read from the value COSYpractice writes.</li>
+            <li><code class="storage-key">cosy_total_points</code>: Total accumulated CL Points, read from the value COSYpractice writes.</li>
             <li><code class="storage-key">cosy.theme</code> &amp; <code class="storage-key">cosy_theme</code>: Dark / light theme choice.</li>
             <li><code class="storage-key">cosy_ui_lang</code>, <code class="storage-key">cosy_last_language</code> &amp; <code class="storage-key">cosy_ui_lang_locked</code>: Interface language choice and language-lock state.</li>
             <li><code class="storage-key">cosy.pinnedLang</code> &amp; <code class="storage-key">cosy.dailyLevel</code>: Pinned language and daily-strip level selection.</li>
             <li><code class="storage-key">cosy_placement_session</code>: In-progress placement-quiz answers.</li>
+            <li><code class="storage-key">cosy.we.*</code>: Word Explorer view preferences (selected language, tab and filter state).</li>
             <li><code class="storage-key">cosy_ecosystem_urls</code>: Local overrides for companion-site URLs.</li>
             <li><code class="storage-key">cosy-auth</code>, <code class="storage-key">cosy_user</code>, <code class="storage-key">cosy_user_role</code> &amp; <code class="storage-key">cosy_user_lang</code> (sign-in only): Supabase session token and the signed-in account's profile, role and language.</li>
             <li><code class="storage-key">cosy_audience_preference</code>, <code class="storage-key">cosy_accessibility_text_scale</code> &amp; <code class="storage-key">cosy_accessibility_reduced_motion</code>: Optional audience mode and accessibility choices (text size, reduced motion). Stored only in this browser; never includes age or identity.</li>
@@ -189,8 +190,8 @@
     </section>
 
     <section class="privacy-section">
-        <h2>Service Worker Caching (`sw.js`)</h2>
-        <p>The site registers a service worker script (`sw.js`) operating under cache name `cosy-hub-v1`. It uses a network-first strategy for HTML, CSS, and JS files, and a cache-first strategy for media assets (images, fonts, audio). This enables offline practice for cached static pages.</p>
+        <h2><span data-translate-key="privacy_h_service_worker">Service Worker Caching (`sw.js`)</span></h2>
+        <p>The site registers a service worker script (`sw.js`) operating under cache name `cosy-hub-v8`. It uses a network-first strategy for HTML, CSS, JS and JSON files, and a cache-first strategy for media assets (images, fonts, audio). This enables offline practice for cached static pages.</p>
     </section>
 
     <section class="privacy-section">
@@ -271,45 +272,76 @@
 <script src="js/core/ui.js" defer></script>
 
 <script>
+    // One list drives both the console and "Clear All Learning Data", so a key
+    // cannot be shown here and then left behind by the clear button.
+    const STORAGE_KEYS = [
+        'cosy_audience_preference',
+        'cosy_accessibility_text_scale',
+        'cosy_accessibility_reduced_motion',
+        'cosy-streak',
+        'practice_streak',
+        'cosy-last-practice',
+        'dc_last_completed',
+        'cosy_total_points',
+        'cosy-points',
+        'cosy-dict',
+        'cosy-mistakes',
+        'selected-speaking-club-level',
+        'cosy.theme',
+        'cosy_theme',
+        'cosy_ui_lang',
+        'cosy_last_language',
+        'cosy_ui_lang_locked',
+        'cosy.pinnedLang',
+        'cosy.dailyLevel',
+        'cosy_placement_session',
+        'cosy_ecosystem_urls',
+        'cosy-auth',
+        'cosy_user',
+        'cosy_user_role',
+        'cosy_user_lang',
+        'supabase.auth.token',
+        'language'
+    ];
+
+    // Shown in the console, but not removed by the learning-data button: a
+    // learner clearing practice history should not be signed out by surprise.
+    const SESSION_KEYS = new Set([
+        'cosy-auth', 'cosy_user', 'cosy_user_role', 'cosy_user_lang', 'supabase.auth.token'
+    ]);
+
+    // Never paint a token or an account email into a page that may be shared
+    // or screen-recorded; the console can still show that the key exists.
+    const SENSITIVE_KEYS = new Set(['cosy-auth', 'cosy_user', 'supabase.auth.token']);
+
+    function allStorageKeys() {
+        const keys = new Set(STORAGE_KEYS);
+        try {
+            for (let i = 0; i < localStorage.length; i++) {
+                const key = localStorage.key(i);
+                if (key && key.indexOf('cosy.we.') === 0) keys.add(key);
+            }
+        } catch (e) { /* storage unavailable */ }
+        return Array.from(keys);
+    }
+
     function refreshStorageConsole() {
         const container = document.getElementById('storage-list');
         container.innerHTML = '';
-        const keys = [
-            'cosy_audience_preference',
-            'cosy_accessibility_text_scale',
-            'cosy_accessibility_reduced_motion',
-            'cosy-streak',
-            'practice_streak',
-            'cosy-last-practice',
-            'dc_last_completed',
-            'cosy_total_points',
-            'cosy.theme',
-            'cosy_theme',
-            'cosy_ui_lang',
-            'cosy_last_language',
-            'cosy_ui_lang_locked',
-            'cosy.pinnedLang',
-            'cosy.dailyLevel',
-            'cosy_placement_session',
-            'cosy_ecosystem_urls',
-            'cosy-auth',
-            'cosy_user',
-            'cosy_user_role',
-            'cosy_user_lang',
-            'supabase.auth.token',
-            'language'
-        ];
         let foundAny = false;
-        keys.forEach(key => {
+        allStorageKeys().forEach(key => {
             const val = localStorage.getItem(key);
             if (val !== null) {
                 foundAny = true;
                 const div = document.createElement('div');
                 div.className = 'storage-item';
-                div.innerHTML = `
-                    <span class="storage-key">${key}</span>
-                    <span class="storage-val">${formatVal(key, val)}</span>
-                `;
+                const keyEl = document.createElement('span');
+                keyEl.className = 'storage-key';
+                keyEl.textContent = key;
+                const valEl = document.createElement('span');
+                valEl.className = 'storage-val';
+                valEl.textContent = formatVal(key, val);
+                div.append(keyEl, valEl);
                 container.appendChild(div);
             }
         });
@@ -318,33 +350,50 @@
         }
     }
 
+    function tFormat(key, fallback, params) {
+        let value = (window.t && window.t(key)) || fallback;
+        Object.keys(params || {}).forEach(name => {
+            value = value.replace(new RegExp('\\{' + name + '\\}', 'g'), params[name]);
+        });
+        return value;
+    }
+
     function formatVal(key, val) {
+        if (SENSITIVE_KEYS.has(key)) {
+            return tFormat('privacy_console_hidden', 'Hidden for your safety');
+        }
         if (key === 'cosy-dict' || key === 'cosy-mistakes') {
             try {
-                const arr = JSON.parse(val);
-                return `${arr.length} saved item(s)`;
+                const parsed = JSON.parse(val);
+                const count = Array.isArray(parsed)
+                    ? parsed.length
+                    : (parsed && typeof parsed === 'object' ? Object.keys(parsed).length : 0);
+                return tFormat('privacy_console_items', '{count} saved item(s)', { count });
             } catch (e) {
-                return 'Invalid JSON';
+                return tFormat('privacy_console_invalid', 'Invalid JSON');
             }
         }
-        if (key === 'cosy-points' || key === 'cosy_total_points') return `${val} XP`;
-        if (key === 'cosy-streak' || key === 'practice_streak') return `${val} day(s)`;
+        if (key === 'cosy-points' || key === 'cosy_total_points') {
+            return tFormat('privacy_console_xp', '{count} CL Points', { count: val });
+        }
+        if (key === 'cosy-streak' || key === 'practice_streak') {
+            return tFormat('privacy_console_days', '{count} day(s)', { count: val });
+        }
         return val;
     }
 
     function clearAllCozyData() {
-        if (confirm('Are you sure you want to delete all saved study data from this browser?')) {
-            const keys = [
-                'cosy-dict', 'cosy-mistakes', 'cosy-streak', 'practice_streak',
-                'cosy-last-practice', 'dc_last_completed', 'cosy_total_points',
-                'cosy-points', 'selected-speaking-club-level'
-            ];
-            keys.forEach(key => localStorage.removeItem(key));
+        if (confirm(tFormat('privacy_console_confirm', 'Delete your practice history, placement progress and saved preferences (theme, language, audience, accessibility) from this browser? You will stay signed in.'))) {
+            allStorageKeys().forEach(key => {
+                if (!SESSION_KEYS.has(key)) localStorage.removeItem(key);
+            });
             refreshStorageConsole();
         }
     }
 
     document.addEventListener('DOMContentLoaded', refreshStorageConsole);
+    document.addEventListener('cosyI18nReady', refreshStorageConsole);
+    document.addEventListener('cosyLanguageChanged', refreshStorageConsole);
 </script>
 </body>
 </html>

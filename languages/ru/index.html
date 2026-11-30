@@ -31,9 +31,9 @@
 </head>
 <body data-lang-theme="ru">
 
-<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'">Перейти к основному содержимому</a>
+<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'"><span data-translate-key="skip_to_content">Перейти к основному содержимому</span></a>
 
-<a href="https://wa.me/330766784195?text=Здравствуйте!%20Я%20хотел%20бы%20узнать%20больше%20об%20уроках%20русского%20языка." class="wa-fab" title="Написать в WhatsApp">💬</a>
+<a href="https://wa.me/330766784195?text=Здравствуйте!%20Я%20хотел%20бы%20узнать%20больше%20об%20уроках%20русского%20языка." class="wa-fab" title="Написать в WhatsApp" aria-label="Написать в WhatsApp">💬</a>
 
 <nav id="cosy-nav" aria-label="Основная навигация"></nav>
 
@@ -82,7 +82,7 @@
 <!-- Daily Strip Component Directly Under Hero -->
 <div data-daily-strip data-lang="ru" data-slots="word,verb,idiom,speaking,writing,fact" data-recall="true"></div>
 
-<main id="main-content">
+<main id="main-content" tabindex="-1" lang="ru">
 
 <!-- Courses Section with Levels & Book Now -->
 <section id="courses" class="home-section">

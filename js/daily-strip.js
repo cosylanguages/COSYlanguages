@@ -1035,7 +1035,7 @@
                         </div>
                         ${toolsUrl ? `
                         <div class="daily-strip-actions-right">
-                            <a href="${toolsUrl}" class="daily-strip-practice-link" title="Open today's verb in the COSYtools Daily page">
+                            <a href="${toolsUrl}" class="daily-strip-practice-link" title="${this.escapeHTML(t('strip_tools_title', 'Open today\'s verb in the COSYtools Daily page'))}">
                                 ${this.escapeHTML(t(tab.toolsKey, tab.toolsLabel))} <span class="daily-strip-ext-icon">↗</span>
                             </a>
                         </div>

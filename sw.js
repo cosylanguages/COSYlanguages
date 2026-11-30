@@ -9,7 +9,7 @@
  * - Only same-origin GET requests are handled. Sibling sites (COSYmagazine, COSYpractice, ...)
  *   run their own service workers.
  */
-const CACHE_NAME = 'cosy-hub-v7';
+const CACHE_NAME = 'cosy-hub-v8';
 
 const SHELL = [
   './',
@@ -50,15 +50,17 @@ const SHELL = [
   './js/daily-strip.js',
   './js/placement/adaptive-engine.js',
   './js/placement/scoring-model.js',
-  './js/placement/question-bank-en.js',
-  './js/placement/question-banks-multilingual.js',
+  './js/placement/bank-loader.js',
+  './js/placement/prompts-multilingual.js',
   './js/placement/prompts-and-rubrics.js',
   './js/placement/writing-evaluator.js',
   './js/placement/audio-recorder.js',
   './js/placement/report.js',
+  './js/placement/strings.js',
   './js/placement/ui.js',
   './css/placement.css',
   './css/daily-strip.css',
+  './shared/js/cosy-theme.js',
   './images/logos/cosylanguages.png',
   './manifest.json'
 ];

@@ -118,3 +118,20 @@ test('heading levels never skip a level', () => {
     }
     assert.deepEqual(problems, [], 'use the next level down instead of skipping one');
 });
+
+test('skip link targets can receive focus', () => {
+    const problems = [];
+    for (const file of PAGES) {
+        const source = fs.readFileSync(file, 'utf8');
+        for (const skip of source.matchAll(/<a\b[^>]*\bhref="#([^"]+)"[^>]*\bclass="[^"]*skip-link[^"]*"[^>]*>/gi)) {
+            const id = skip[1];
+            const targetPattern = new RegExp(`<[^>]*\\bid="${id}"[^>]*>`, 'i');
+            const target = source.match(targetPattern);
+            if (!target) problems.push(`${relative(file)}: skip link target #${id} does not exist`);
+            else if (!/\btabindex\s*=\s*["']-1["']/i.test(target[0])) {
+                problems.push(`${relative(file)}: skip link target #${id} needs tabindex="-1"`);
+            }
+        }
+    }
+    assert.deepEqual(problems, []);
+});

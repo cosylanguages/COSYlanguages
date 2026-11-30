@@ -511,9 +511,9 @@
 </head>
 <body>
 
-<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'">Skip to main content</a>
+<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'"><span data-translate-key="skip_to_content">Skip to main content</span></a>
 
-<a href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20COSYlanguages." class="wa-fab" aria-label="Chat on WhatsApp">💬</a>
+<a href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20COSYlanguages." class="wa-fab" aria-label="Chat on WhatsApp" data-i18n-aria-label="aria.whatsappContact">💬</a>
 
 <nav id="cosy-nav" aria-label="Main navigation"></nav>
 
@@ -575,7 +575,7 @@
   </div>
 </header>
 
-<main class="comp-container page" id="main-content">
+<main class="comp-container page" id="main-content" tabindex="-1">
 
   <!-- Dynamic Daily Insight Card Container at the top -->
   <div id="daily-insight-container"></div>
@@ -1215,9 +1215,36 @@
       atlasDataCache[name] = fetch(ATLAS_DATA[name]).then(res => {
         if (!res.ok) throw new Error(ATLAS_DATA[name] + ' ' + res.status);
         return res.json();
+      }).catch(err => {
+        // A transient failure should be retryable the next time the tab opens.
+        delete atlasDataCache[name];
+        throw err;
       });
     }
     return atlasDataCache[name];
+  }
+
+  function showAtlasLoadError(tabId, retry) {
+    const panel = document.getElementById('panel-' + tabId);
+    if (!panel) return;
+    let box = panel.querySelector('.atlas-data-error');
+    if (!box) {
+      box = document.createElement('div');
+      box.className = 'atlas-data-error';
+      box.setAttribute('role', 'alert');
+      panel.prepend(box);
+    }
+    box.textContent = '';
+    const message = document.createElement('span');
+    message.textContent = 'This panel could not load its data. Please try again.';
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'Try again';
+    button.addEventListener('click', () => {
+      box.remove();
+      retry();
+    });
+    box.append(message, button);
   }
 
   async function ensureViewData(tabId) {
@@ -1244,6 +1271,7 @@
       viewReady.add(tabId);
     } catch (err) {
       console.error('Comparative Atlas: could not load ' + tabId + ' data:', err);
+      showAtlasLoadError(tabId, () => ensureViewData(tabId));
     }
   }
 
@@ -1274,6 +1302,7 @@
       }
     } catch (err) {
       console.error('Failed to initialize Comparative Atlas:', err);
+      showAtlasLoadError('3d-tree', initComparativeAtlas);
     }
   }
 

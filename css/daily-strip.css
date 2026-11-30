@@ -821,6 +821,8 @@ body.theme-dark .daily-strip-reveal-btn:hover {
 
 /* Tabs: segmented control */
 .daily-strip-tabs {
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 0.25rem;
     padding: 0.25rem;
     margin-bottom: 0.9rem;
@@ -830,9 +832,9 @@ body.theme-dark .daily-strip-reveal-btn:hover {
 }
 
 .daily-strip-tab {
-    flex: 1 1 0;
+    flex: 1 1 auto;
     justify-content: center;
-    min-width: 0;
+    min-width: max-content;
     padding: 0.5rem 0.6rem;
     font-size: 0.88rem;
     border: 0;
@@ -938,6 +940,8 @@ body.theme-dark .daily-strip-panel {
         line-height: 1.15;
         text-align: center;
         white-space: normal;
+        flex: 1 1 0;
+        min-width: 0;
         padding: 0.4rem 0.25rem;
         border-radius: 14px;
     }
@@ -952,6 +956,8 @@ body.theme-dark .daily-strip-panel {
         line-height: 1.15;
         text-align: center;
         white-space: normal;
+        flex: 1 1 0;
+        min-width: 0;
         padding: 0.4rem 0.25rem;
         border-radius: 14px;
     }

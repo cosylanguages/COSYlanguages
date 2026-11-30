@@ -234,7 +234,23 @@
             minTargetWords: minWords,
             errorExamples: ['Insufficient length for evaluation.'],
             strengths: [],
-            improvementAdvice: [`Please write complete sentences answering the prompt (at least ${minWords} ${profile.name} words).`]
+            improvementAdvice: [`Please write complete sentences answering the prompt (at least ${minWords} ${profile.name} words).`],
+            items: {
+              summary: {
+                code: 'writing.tooShort',
+                text: 'Submission too short to assess productive writing ability.'
+              },
+              errorExamples: [{
+                code: 'writing.insufficientLength',
+                text: 'Insufficient length for evaluation.'
+              }],
+              strengths: [],
+              improvementAdvice: [{
+                code: 'writing.adviceComplete',
+                params: { min: minWords, name: profile.name },
+                text: `Please write complete sentences answering the prompt (at least ${minWords} ${profile.name} words).`
+              }]
+            }
           }
         };
       }
@@ -324,6 +340,72 @@
       if (avgSentenceLength < 9) advice.push('Combine short sentences into compound and complex structures.');
       if (wordCount < minWords) advice.push(`Aim for at least ${minWords} words to show your full range.`);
 
+      // Codes + params let the report translate the same feedback for every UI
+      // language. The plain strings above stay for older consumers.
+      const feedbackItems = {
+        summary: {
+          code: 'writing.summary',
+          params: { band: estimatedBand, count: wordCount, min: minWords },
+          text: `Demonstrates productive capability aligned with CEFR ${estimatedBand}.`
+        },
+        errorExamples: [],
+        strengths: [],
+        improvementAdvice: []
+      };
+      if (wordCount < minWords) {
+        feedbackItems.errorExamples.push({
+          code: 'writing.lengthShort',
+          params: { count: wordCount, min: minWords },
+          text: `Text length (${wordCount} words) is below the target of ${minWords} words.`
+        });
+      }
+      if (capitalisationErrors > 0) {
+        feedbackItems.errorExamples.push({
+          code: 'writing.capitalisation',
+          params: { count: capitalisationErrors },
+          text: `${capitalisationErrors} sentence(s) start without a capital letter.`
+        });
+      }
+      if (connectorHits >= 2) {
+        feedbackItems.strengths.push({
+          code: 'writing.linkers',
+          params: { count: connectorHits, name: profile.name },
+          text: `Effective linking words (${connectorHits} ${profile.name} connectors detected).`
+        });
+      }
+      if (rootTtr >= 5.4) {
+        feedbackItems.strengths.push({
+          code: 'writing.lexicalRange',
+          text: 'Good lexical range with little word repetition.'
+        });
+      }
+      if (longWordRatio >= 0.18) {
+        feedbackItems.strengths.push({
+          code: 'writing.longWords',
+          text: 'Frequent use of longer, more precise words.'
+        });
+      }
+      if (connectorHits < 2) {
+        feedbackItems.improvementAdvice.push({
+          code: 'writing.adviceLinkers',
+          params: { name: profile.name, examples: profile.connectors.slice(0, 3).join(', ') },
+          text: `Connect ideas with ${profile.name} linkers (for example: ${profile.connectors.slice(0, 3).join(', ')}).`
+        });
+      }
+      if (avgSentenceLength < 9) {
+        feedbackItems.improvementAdvice.push({
+          code: 'writing.adviceSentences',
+          text: 'Combine short sentences into compound and complex structures.'
+        });
+      }
+      if (wordCount < minWords) {
+        feedbackItems.improvementAdvice.push({
+          code: 'writing.adviceLength',
+          params: { min: minWords },
+          text: `Aim for at least ${minWords} words to show your full range.`
+        });
+      }
+
       return {
         estimatedBand,
         numericLevel: overallNumeric,
@@ -350,7 +432,8 @@
           minTargetWords: minWords,
           errorExamples,
           strengths,
-          improvementAdvice: advice
+          improvementAdvice: advice,
+          items: feedbackItems
         }
       };
     }

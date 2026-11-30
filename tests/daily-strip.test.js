@@ -1602,3 +1602,11 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
         assert.ok(!html.includes('data-level="c1-c2"'));
     });
 });
+
+test('the tab bar wraps instead of shrinking labels into each other', () => {
+    const css = fs.readFileSync(path.join(__dirname, '..', 'css', 'daily-strip.css'), 'utf8');
+    assert.match(css, /\.daily-strip-tabs\s*\{[^}]*flex-wrap:\s*wrap/s,
+        'the tab bar must wrap when a language exposes seven tabs');
+    assert.match(css, /\.daily-strip-tab\s*\{[^}]*min-width:\s*max-content/s,
+        'tab labels must keep their intrinsic width so they cannot overlap');
+});

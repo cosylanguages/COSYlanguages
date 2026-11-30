@@ -425,10 +425,10 @@ function navFree () {
           </button>
           ${renderLangPanelHTML()}
         </div>
-        <button type="button" class="theme-toggle-btn cosy-theme-btn" onclick="COSY.toggleTheme()" aria-label="Toggle Theme" style="background:none; border:none; font-size:1.2rem; cursor:pointer; padding:6px; display:inline-flex; align-items:center;">
+        <button type="button" class="theme-toggle-btn cosy-theme-btn" onclick="COSY.toggleTheme()" aria-label="${tt('nav_toggle_theme', 'Toggle dark mode')}" style="background:none; border:none; font-size:1.2rem; cursor:pointer; padding:6px; display:inline-flex; align-items:center;">
             ${isDark ? '☀️' : '🌙'}
         </button>
-        <button class="nav-menu-btn" onclick="COSY.toggleMobileMenu()" aria-label="Toggle Menu" aria-expanded="false" aria-controls="cosy-mobile-menu">☰</button>
+        <button class="nav-menu-btn" onclick="COSY.toggleMobileMenu()" aria-label="${tt('nav_toggle_menu', 'Toggle menu')}" aria-expanded="false" aria-controls="cosy-mobile-menu">☰</button>
       </div>`
 }
 
@@ -707,6 +707,7 @@ function updateMobileNavTranslated() {
         : (key => (key === 'home' ? 'index.html' : key === 'courses' ? 'index.html#courses' : `https://cosylanguages.github.io/COSY${key}/`));
 
     const t = getNavLabel;
+    mobileNav.setAttribute('aria-label', t('quick_nav', 'Quick navigation'));
     const homeHref = getNavHref('home');
     const practiceHref = getNavHref('practice');
     const gamesHref = getNavHref('games');
@@ -856,7 +857,9 @@ const COSY = window.COSY = {
         const toggles = document.querySelectorAll('.theme-toggle-btn, .cosy-theme-btn');
         toggles.forEach(btn => {
             btn.innerHTML = currentTheme === 'dark' ? '☀️' : '🌙';
-            btn.setAttribute('aria-label', currentTheme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+            btn.setAttribute('aria-label', currentTheme === 'dark'
+                ? tt('nav_theme_light_aria', 'Switch to light mode')
+                : tt('nav_theme_dark_aria', 'Switch to dark mode'));
         });
     },
 
@@ -891,7 +894,8 @@ const COSY = window.COSY = {
         }
         this.updateThemeIcons(newTheme);
         if (window.COSY && typeof window.COSY.showToast === 'function') {
-            window.COSY.showToast(`Theme switched to ${newTheme}!`);
+            const dark = newTheme === 'dark';
+            window.COSY.showToast(tt(dark ? 'theme_switched_dark' : 'theme_switched_light', dark ? 'Dark mode on' : 'Light mode on'));
         }
     },
 

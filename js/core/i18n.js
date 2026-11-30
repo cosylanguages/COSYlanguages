@@ -61,7 +61,11 @@
 
     async function fetchJSON(path) {
         try {
-            const response = await fetch(`${path}?v=${Date.now()}`);
+            // No per-load cache-buster: the service worker is network-first for
+            // JSON, so online requests stay fresh while the cached copy still
+            // works offline. A unique query made every page reload re-download
+            // the dictionaries and prevented the offline fallback from finding them.
+            const response = await fetch(path);
             if (!response.ok) return null;
             return await response.json();
         } catch (error) {
@@ -172,6 +176,11 @@
             if (value) el.setAttribute('alt', value);
         });
 
+        document.querySelectorAll('[data-translate-placeholder]').forEach(el => {
+            const value = window.t(el.getAttribute('data-translate-placeholder'));
+            if (value) el.setAttribute('placeholder', value);
+        });
+
         updateFlagPickerUI();
     }
 
@@ -185,10 +194,15 @@
     async function loadLanguage(lang) {
         currentLang = (lang || 'en').toLowerCase();
         if (UI_DATA_LANGS.includes(currentLang)) document.documentElement.lang = currentLang;
-        const [ui, chrome] = await Promise.all([
+        let [ui, chrome] = await Promise.all([
             fetchTranslations(currentLang),
             CHROME_LANGS.includes(currentLang) ? fetchChrome(currentLang) : Promise.resolve({})
         ]);
+        // A failed fetch should not blank the navigation. Keep per-key fallbacks
+        // empty, but fall back to English when the whole dictionary is missing.
+        if (currentLang !== 'en' && (!ui || Object.keys(ui).length === 0)) {
+            ui = await fetchTranslations('en');
+        }
         translations = ui || {};
         chromeTranslations = chrome || {};
         if (Object.keys(chromeFallback).length === 0) {

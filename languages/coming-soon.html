@@ -43,7 +43,7 @@
 </head>
 <body>
 
-<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'">Skip to main content</a>
+<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'"><span data-translate-key="skip_to_content">Skip to main content</span></a>
 
 <nav id="cosy-nav" aria-label="Main navigation"></nav>
 
@@ -57,14 +57,14 @@
     <p class="hero-sub" data-translate-key="coming_hero_sub">These languages are on the way. Our teachers are already learning them, so lessons open as soon as a teacher is ready.</p>
 </header>
 
-<main id="main-content" class="coming-soon-content">
+<main id="main-content" class="coming-soon-content" tabindex="-1">
     <div id="lang-grid-soon" class="lang-grid-soon reveal">
         <!-- Rendered from COSY_COMING_SOON_LANGUAGES in js/data/languages.js -->
     </div>
 
     <section class="coming-soon-cta-sec">
         <h2><span data-translate-key="coming_ask">Don't see your language?</span></h2>
-        <p>We're always looking for contributors and new languages to add. Contact us if you'd like to help!</p>
+        <p data-translate-key="coming_cta_desc">We're always looking for contributors and new languages to add. Contact us if you'd like to help!</p>
         <a href="https://wa.me/330766784195" class="btn-primary coming-soon-cta-btn"><span data-translate-key="coming_cta">Contact us</span></a>
     </section>
 </main>
@@ -132,21 +132,21 @@
           const open = window.COSY_LANGUAGES || [];
           grid.innerHTML = `
             <p class="cs-empty">
-              No new language is scheduled right now. These are already open:
-              ${open.map(l => `<a href="${l.code}/">${escapeHTML(l.native)}</a>`).join(' · ')}
+              <span data-translate-key="coming_empty">No new language is scheduled right now. These are already open:</span>
+              ${open.map(l => `<a href="${l.code}/" lang="${escapeHTML(l.code)}">${escapeHTML(l.native)}</a>`).join(' · ')}
             </p>`;
           return;
         }
         grid.innerHTML = coming.map(l => `
           <article class="lang-card-soon">
             <div class="sc-badge" aria-hidden="true">${escapeHTML((l.code || '').toUpperCase().slice(0, 2))}</div>
-            <div class="ls-name">${l.icon ? l.icon + ' ' : ''}${escapeHTML(l.native || l.name)}</div>
-            <div class="cs-en">${escapeHTML(l.name)}</div>
+            <div class="ls-name" lang="${escapeHTML(l.code)}">${l.icon ? l.icon + ' ' : ''}${escapeHTML(l.native || l.name)}</div>
+            <div class="cs-en" lang="en">${escapeHTML(l.name)}</div>
             <p class="cs-note" data-translate-key="coming_lessons_note">Lessons in preparation</p>
             ${l.hasFreeVocabulary ? `<a class="cs-vocab-link" href="https://cosylanguages.github.io/COSYpractice/?lang=${encodeURIComponent(l.code)}" data-translate-key="coming_vocab">Free vocabulary available →</a>` : ''}
             <div class="lead-capture">
-              <input type="email" placeholder="Email me" class="lead-email" aria-label="Email for ${escapeHTML(l.name)} updates">
-              <button type="button" class="lead-submit" onclick="captureLead('${escapeHTML(l.name)}')" aria-label="Notify me">🔔</button>
+              <input type="email" placeholder="Email me" data-translate-placeholder="coming_notify_placeholder" class="lead-email" aria-label="Email address for updates" data-translate-aria-label="coming_notify_input_aria">
+              <button type="button" class="lead-submit" onclick="captureLead('${escapeHTML(l.code)}', this)" aria-label="Notify me" data-translate-aria-label="coming_notify_button_aria">🔔</button>
             </div>
           </article>`).join('');
         if (window.COSY_I18N && typeof window.COSY_I18N.refresh === 'function') window.COSY_I18N.refresh();

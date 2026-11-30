@@ -67,9 +67,42 @@ test('the coming-soon page renders from the registry', () => {
 test('the teacher note is translated in every interface language', () => {
     for (const lang of UI_LANGS) {
         const dict = JSON.parse(fs.readFileSync(path.join(root, `data/ui/${lang}.json`), 'utf8'));
-        for (const key of ['coming_hero_sub', 'coming_lessons_note', 'coming_vocab']) {
+        for (const key of [
+            'coming_hero_sub', 'coming_lessons_note', 'coming_vocab',
+            'coming_notify_status', 'coming_notify_placeholder',
+            'coming_notify_input_aria', 'coming_notify_button_aria', 'coming_empty',
+            'coming_notify_subject', 'coming_notify_body', 'coming_cta_desc'
+        ]) {
             assert.equal(typeof dict[key], 'string', `${lang}.json is missing ${key}`);
             assert.ok(dict[key].trim().length > 0, `${lang}.json has an empty ${key}`);
         }
     }
+});
+
+test('the notify form labels follow the interface language', () => {
+    const page = fs.readFileSync(path.join(root, 'languages/coming-soon.html'), 'utf8');
+    assert.match(page, /data-translate-placeholder="coming_notify_placeholder"/);
+    assert.match(page, /data-translate-aria-label="coming_notify_input_aria"/);
+    assert.match(page, /data-translate-aria-label="coming_notify_button_aria"/);
+    assert.match(page, /data-translate-key="coming_empty"/);
+    const engine = fs.readFileSync(path.join(root, 'js/core/i18n.js'), 'utf8');
+    assert.match(engine, /data-translate-placeholder/, 'the engine must apply the placeholder hook');
+});
+
+test('the notify status follows the interface language', () => {
+    const ui = fs.readFileSync(path.join(root, 'js/core/ui.js'), 'utf8');
+    assert.match(ui, /coming_notify_status/);
+    assert.match(ui, /coming_notify_subject/);
+    assert.match(ui, /coming_notify_body/);
+    assert.match(ui, /Intl\.DisplayNames/);
+    assert.doesNotMatch(ui, /Your mail app is opening ✉️ Just press send\.<\/span>/);
+});
+
+test('native language names carry their own lang attribute', () => {
+    const page = fs.readFileSync(path.join(root, 'languages/coming-soon.html'), 'utf8');
+    assert.match(page, /<div class="ls-name" lang="\$\{escapeHTML\(l\.code\)\}">/,
+        'a screen reader should not read Deutsch with English pronunciation');
+    assert.match(page, /<a href="\$\{l\.code\}\/" lang="\$\{escapeHTML\(l\.code\)\}">/,
+        'the open-language fallback names need the same treatment');
+    assert.match(page, /<div class="cs-en" lang="en">/, 'the English name stays English');
 });

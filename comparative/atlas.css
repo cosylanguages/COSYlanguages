@@ -634,3 +634,29 @@ body.theme-dark .observations-panel-title {
 .observations-panel-list li:last-child {
   margin-bottom: 0;
 }
+
+/* A failed data fetch must say so in the panel, not only in the console. */
+.atlas-data-error {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0.85rem 1rem;
+  color: var(--cosy-semantic-error);
+  background: var(--cosy-semantic-error-light);
+  border: 1px solid var(--cosy-semantic-error);
+  border-radius: var(--r-md, 12px);
+}
+
+.atlas-data-error button {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--cosy-color-cream);
+  background: var(--cosy-semantic-error);
+  border: 0;
+  border-radius: var(--r-sm, 8px);
+  padding: 0.45rem 0.8rem;
+}

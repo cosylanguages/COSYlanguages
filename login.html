@@ -228,21 +228,21 @@
                     <img src="images/logos/cosylanguages.png" alt="COSYlanguages logo" width="48" height="48" decoding="async" loading="lazy">
                     <span class="fb-name">COSYlanguages</span>
                 </div>
-                <p>Your friendly corner to master new languages and connect with the world. 🌍</p>
+                <p data-translate-key="footer_fb_p">Your friendly corner to master new languages and connect with the world. 🌍</p>
             </div>
             <div class="footer-links-col">
-                <h2>Explore</h2>
-                <a href="index.html#languages">Languages 🌍</a>
-                <a href="https://cosylanguages.github.io/COSYpractice/">Free Practice 💡</a>
+                <h2 data-translate-key="footer_h5_explore">Explore</h2>
+                <a href="index.html#languages" data-translate-key="nav_languages">Languages 🌍</a>
+                <a href="https://cosylanguages.github.io/COSYpractice/" data-translate-key="login_footer_practice">Free Practice 💡</a>
                 <a href="https://cosylanguages.github.io/COSYmagazine/" data-translate-key="footer_magazine">Magazine 📖</a>
             </div>
             <div class="footer-links-col">
-                <h2>Gated Apps</h2>
+                <h2 data-translate-key="login_footer_gated">Gated Apps</h2>
                 <a href="https://cosylanguages.github.io/COSYplatform/">COSYplatform ↗</a>
                 <a href="https://cosylanguages.github.io/COSYmanuals/" data-translate-key="footer_manuals">COSYmanuals ↗</a>
             </div>
         </div>
-        <div class="footer-bottom">© 2020–2026 COSYlanguages — Shared Sign-In Entry Point</div>
+        <div class="footer-bottom" data-translate-key="login_footer_copy">© 2020–2026 COSYlanguages — Shared Sign-In Entry Point</div>
     </footer>
 
     <!-- Supabase JS Client Library -->
@@ -282,6 +282,20 @@
             banner.style.display = 'none';
         }
 
+        function loginText(key, fallback) {
+            return (window.t && window.t(key)) || fallback;
+        }
+
+        function setSubmitLabel(key, fallback) {
+            const span = document.querySelector('#submit-btn [data-translate-key]');
+            if (span) {
+                span.setAttribute('data-translate-key', key);
+                span.textContent = loginText(key, fallback);
+            } else {
+                document.getElementById('submit-btn').textContent = loginText(key, fallback);
+            }
+        }
+
         function getRedirectTarget() {
             const params = new URLSearchParams(window.location.search);
 
@@ -309,18 +323,18 @@
             const submitBtn = document.getElementById('submit-btn');
 
             if (!email || !password) {
-                showAlert('Please enter both your email address and password.');
+                showAlert(loginText('login_error_required', 'Please enter both your email address and password.'));
                 return;
             }
 
             if (!supabaseClient) {
                 console.error('Supabase credentials have not been configured yet or client failed to initialize.', { SUPABASE_URL, SUPABASE_ANON_KEY });
-                showAlert('Sign-in is temporarily unavailable. Please try again later or message us.', 'info');
+                showAlert(loginText('login_error_unavailable', 'Sign-in is temporarily unavailable. Please try again later or message us.'), 'info');
                 return;
             }
 
             submitBtn.disabled = true;
-            submitBtn.textContent = 'Signing in...';
+            setSubmitLabel('login_signing_in', 'Signing in…');
 
             try {
                 const { data: authData, error: authError } = await supabaseClient.auth.signInWithPassword({
@@ -329,9 +343,9 @@
                 });
 
                 if (authError) {
-                    showAlert(authError.message || 'Invalid email or password. Please try again.');
+                    showAlert(loginText('login_error_invalid', 'Invalid email or password. Please try again.'));
                     submitBtn.disabled = false;
-                    submitBtn.textContent = 'Sign In ➔';
+                    setSubmitLabel('login_submit', 'Sign In ➔');
                     return;
                 }
 
@@ -356,7 +370,7 @@
                 localStorage.setItem('cosy_user', JSON.stringify(cosyUser));
                 localStorage.setItem('cosy_user_role', role);
 
-                showAlert(`Sign-in successful! Redirecting to ${targetUrl}...`, 'info');
+                showAlert(loginText('login_success', 'Sign-in successful! Redirecting…'), 'info');
 
                 setTimeout(() => {
                     window.location.href = targetUrl;
@@ -364,9 +378,9 @@
 
             } catch (err) {
                 console.error('Sign-in error:', err);
-                showAlert('An unexpected error occurred during sign-in. Please try again.');
+                showAlert(loginText('login_error_unexpected', 'An unexpected error occurred during sign-in. Please try again.'));
                 submitBtn.disabled = false;
-                submitBtn.textContent = 'Sign In ➔';
+                setSubmitLabel('login_submit', 'Sign In ➔');
             }
         }
 

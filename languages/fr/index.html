@@ -31,9 +31,9 @@
 </head>
 <body data-lang-theme="fr">
 
-<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'">Aller au contenu principal</a>
+<a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'"><span data-translate-key="skip_to_content">Aller au contenu principal</span></a>
 
-<a href="https://wa.me/330766784195?text=Bonjour!%20Je%20souhaite%20en%20savoir%20plus%20sur%20les%20cours%20de%20fran%C3%A7ais." class="wa-fab" title="Chat sur WhatsApp">💬</a>
+<a href="https://wa.me/330766784195?text=Bonjour!%20Je%20souhaite%20en%20savoir%20plus%20sur%20les%20cours%20de%20fran%C3%A7ais." class="wa-fab" title="Chat sur WhatsApp" aria-label="Chat sur WhatsApp">💬</a>
 
 <nav id="cosy-nav" aria-label="Navigation principale"></nav>
 
@@ -82,7 +82,7 @@
 <!-- Daily Strip Component Directly Under Hero -->
 <div data-daily-strip data-lang="fr" data-slots="word,verb,verb-prep,idiom,speaking,writing,fact" data-recall="true"></div>
 
-<main id="main-content">
+<main id="main-content" tabindex="-1" lang="fr">
 
 <!-- Courses Section with Levels & Book Now -->
 <section id="courses" class="home-section">
