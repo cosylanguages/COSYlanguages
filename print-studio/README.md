@@ -10,6 +10,7 @@ route now redirects to the October 2026 **COSYmagazine** issue catalog. The gate
 keeps no editorial copy. See `docs/CONTENT_OWNERSHIP.md`.
 
 ## Consolidated Sub-Applications & Tools
+- `index.html`: Print Studio hub; links every generator.
 - `print-boardgame.html`: Print-and-play conversational board game generator.
 - `print-box.html`: Leitner flashcard box 3D papercraft template builder.
 - `print-cards.html`: Printable Leitner flashcard front/back grid generator.

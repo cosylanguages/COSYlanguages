@@ -43,6 +43,13 @@ test('the boardgame reloads when language or level changes', () => {
     }
 });
 
+test('the Print Studio hub links every generator', () => {
+    const html = fs.readFileSync(path.join(ROOT, 'print-studio', 'index.html'), 'utf8');
+    for (const page of ['print-cards.html', 'print-box.html', 'print-boardgame.html', 'print-zine.html']) {
+        assert.ok(html.includes(`href="${page}"`), `hub does not link ${page}`);
+    }
+});
+
 test('the Print Studio README does not advertise missing pages', () => {
     const readme = fs.readFileSync(path.join(ROOT, 'print-studio', 'README.md'), 'utf8');
     assert.doesNotMatch(readme, /print-grammar\.html/);

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-theme-locked="light">
+<head>
+<script src="../shared/js/cosy-theme.js"></script>
+<script>document.documentElement.setAttribute("data-theme","light");document.documentElement.style.colorScheme="light";document.documentElement.classList.remove("theme-dark");</script>
+    <meta charset="UTF-8">
+    <meta name="color-scheme" content="light">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Print Studio — COSYlanguages</title>
+    <meta name="description" content="Free printable language-learning tools: Leitner flashcards, a paper box, a conversation board game and a pocket zine.">
+    <link rel="canonical" href="https://cosylanguages.github.io/COSYlanguages/print-studio/index.html">
+    <meta property="og:title" content="Print Studio — COSYlanguages">
+    <meta property="og:description" content="Make flashcards, a paper box, a conversation board game or a pocket zine for offline practice.">
+    <meta property="og:url" content="https://cosylanguages.github.io/COSYlanguages/print-studio/index.html">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="../images/logos/cosylanguages-192.png">
+    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/modern.css">
+    <link rel="stylesheet" href="print.css">
+    <script src="../js/data/languages.js" defer></script>
+    <script src="../js/core/engine.js" defer></script>
+    <script src="../js/core/i18n.js" defer></script>
+    <script src="../js/core/ui.js" defer></script>
+    <style>
+        .print-hub {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 2rem;
+        }
+        .print-hub-eyebrow {
+            color: var(--cosy-signal-ink);
+            font-size: .8rem;
+            font-weight: 800;
+            letter-spacing: .08em;
+            text-transform: uppercase;
+        }
+        .print-hub h1 {
+            margin: .4rem 0 .8rem;
+            font-family: var(--font-serif);
+            font-size: clamp(2rem, 5vw, 3rem);
+            line-height: 1.05;
+            color: var(--cosy-color-ink);
+        }
+        .print-hub-lead {
+            max-width: 62ch;
+            margin: 0 0 2rem;
+            color: var(--cosy-color-ink-muted);
+            font-size: 1.05rem;
+            line-height: 1.65;
+        }
+        .print-hub-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem;
+        }
+        .print-hub-card {
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+            padding: 1.4rem;
+            border: 1px solid var(--cosy-color-border);
+            border-radius: var(--cosy-radius-lg);
+            background: var(--cosy-color-surface);
+        }
+        .print-hub-card h2 {
+            margin: 0;
+            font-size: 1.1rem;
+            color: var(--cosy-color-ink);
+        }
+        .print-hub-card p {
+            flex: 1;
+            margin: 0 0 .5rem;
+            color: var(--cosy-color-ink-muted);
+            font-size: .92rem;
+            line-height: 1.55;
+        }
+        .print-hub-card a {
+            align-self: flex-start;
+            color: var(--cosy-signal-ink);
+            font-weight: 800;
+            text-decoration: none;
+        }
+        .print-hub-card a:hover,
+        .print-hub-card a:focus-visible {
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+    </style>
+</head>
+<body>
+<main class="print-hub">
+    <p class="print-hub-eyebrow">COSYlanguages · Print Studio</p>
+    <h1>Make something you can hold</h1>
+    <p class="print-hub-lead">Paper is a quiet, friendly way to practise together. Print a set of cards, fold a pocket zine, build a Leitner box, or play a conversation board game on the kitchen table.</p>
+
+    <div class="print-hub-grid">
+        <section class="print-hub-card">
+            <h2>Leitner flashcards</h2>
+            <p>Choose a vocabulary topic and print front-and-back cards for spaced repetition.</p>
+            <a href="print-cards.html">Make flashcards →</a>
+        </section>
+        <section class="print-hub-card">
+            <h2>Paper flashcard box</h2>
+            <p>Cut and fold a three-part box that keeps your Leitner cards organised.</p>
+            <a href="print-box.html">Build the box →</a>
+        </section>
+        <section class="print-hub-card">
+            <h2>Conversation board game</h2>
+            <p>Print a board of speaking prompts for a club, a class or a family evening.</p>
+            <a href="print-boardgame.html">Print the board →</a>
+        </section>
+        <section class="print-hub-card">
+            <h2>Pocket zine</h2>
+            <p>Fold one A4 sheet into an eight-page mini booklet of words and prompts.</p>
+            <a href="print-zine.html">Fold a zine →</a>
+        </section>
+    </div>
+</main>
+
+<footer class="no-print" style="margin-top: 3rem; border-top: 1px solid var(--border, #e2e8f0); padding: 2rem 1rem; text-align: center; font-size: 0.9rem; color: var(--cosy-color-ink-muted);">
+  <p>© 2020–2026 COSYlanguages · Tactile Print Studio · <a href="../index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;">Return Home 🏡</a></p>
+</footer>
+</body>
+</html>
