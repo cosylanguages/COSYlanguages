@@ -1855,5 +1855,6 @@
   "zine_back_cover": "Page 8 (Couverture arrière)",
   "zine_dictionary": "Dictionnaire de poche",
   "zine_diary_title": "Mon journal COSYlanguages",
-  "zine_diary_desc": "Notez vos progrès dans ce livret."
+  "zine_diary_desc": "Notez vos progrès dans ce livret.",
+  "board_card": "JEU COSYlanguages • CARTE {n}"
 }
