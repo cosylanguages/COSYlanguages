@@ -219,6 +219,14 @@
     "page2Title": "PAGE 2: CARD BACKS (REVERSED COLUMNS)",
     "page2Desc": "Reversed column order so front and back line up perfectly on double-sided print.",
     "allTools": "All print tools",
+    "zineH1": "8-Page Pocket Zine Compiler",
+    "printZine": "🖨️ Print Pocket Zine",
+    "guideTitle": "✂️ Pocket Zine Folding Guide:",
+    "guide1": "Print this sheet in landscape format (landscape option enabled).",
+    "guide2": "Fold the paper in half horizontally, then unfold.",
+    "guide3": "Fold the paper in half vertically, then fold the outer edges to the center crease (8 segments), then unfold.",
+    "guide4": "Cut a slit along the horizontal center line between the two middle segments.",
+    "guide5": "Push the two ends together to pop the slit open, forming a 3D cross, and fold it into an 8-page pocket book!",
     "footerHome": "Return Home 🏡"
   },
   "home": {

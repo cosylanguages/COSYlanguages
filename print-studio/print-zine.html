@@ -191,10 +191,10 @@
   <meta name="twitter:description" content="Learn and practice languages with COSYlanguages. Interactive resources and practice tools.">
 </head>
 <body class="print-preview">
-<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">8-Page Pocket Zine Compiler</h1>
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;" data-i18n="print.zineH1">8-Page Pocket Zine Compiler</h1>
 
 <div class="print-controls">
-    <select id="sel-lang" aria-label="Language" onchange="loadCategoryData()" class="styled-sel print-select-compact">
+    <select id="sel-lang" aria-label="Language" data-i18n-aria-label="print.ariaLanguage" onchange="loadCategoryData()" class="styled-sel print-select-compact">
         <option value="en">🇬🇧 English</option>
         <option value="fr">🇫🇷 Français</option>
         <option value="it">🇮🇹 Italiano</option>
@@ -202,38 +202,38 @@
         <option value="el">🇬🇷 Ελληνικά</option>
     </select>
 
-    <select id="sel-level" aria-label="CEFR level" onchange="loadCategoryData()" class="styled-sel print-select-compact">
-        <option value="A1">Starter (A1)</option>
-        <option value="A2">Elementary (A2)</option>
-        <option value="B1">Intermediate (B1)</option>
-        <option value="B2">Upper-Intermediate (B2)</option>
-        <option value="C1">Advanced (C1)</option>
-        <option value="C2">Proficiency (C2)</option>
+    <select id="sel-level" aria-label="CEFR level" data-i18n-aria-label="print.ariaLevel" onchange="loadCategoryData()" class="styled-sel print-select-compact">
+        <option value="A1" data-i18n="print.levelA1">Starter (A1)</option>
+        <option value="A2" data-i18n="print.levelA2">Elementary (A2)</option>
+        <option value="B1" data-i18n="print.levelB1">Intermediate (B1)</option>
+        <option value="B2" data-i18n="print.levelB2">Upper-Intermediate (B2)</option>
+        <option value="C1" data-i18n="print.levelC1">Advanced (C1)</option>
+        <option value="C2" data-i18n="print.levelC2">Proficiency (C2)</option>
     </select>
 
-    <select id="sel-topic" aria-label="Topic" onchange="loadCategoryData()" class="styled-sel print-select-compact">
-        <option value="animals">🐶 Animals</option>
-        <option value="family">👨‍👩‍👧 Family</option>
-        <option value="food">🍲 Food</option>
-        <option value="colors">🎨 Colors</option>
-        <option value="travel">✈️ Travel</option>
-        <option value="weather">🌦️ Weather</option>
-        <option value="work">💼 Work</option>
-        <option value="emotions">😊 Emotions</option>
+    <select id="sel-topic" aria-label="Topic" data-i18n-aria-label="print.ariaTopic" onchange="loadCategoryData()" class="styled-sel print-select-compact">
+        <option value="animals" data-i18n="print.topicAnimals">🐶 Animals</option>
+        <option value="family" data-i18n="print.topicFamily">👨‍👩‍👧 Family</option>
+        <option value="food" data-i18n="print.topicFood">🍲 Food</option>
+        <option value="colors" data-i18n="print.topicColors">🎨 Colors</option>
+        <option value="travel" data-i18n="print.topicTravel">✈️ Travel</option>
+        <option value="weather" data-i18n="print.topicWeather">🌦️ Weather</option>
+        <option value="work" data-i18n="print.topicWork">💼 Work</option>
+        <option value="emotions" data-i18n="print.topicEmotions">😊 Emotions</option>
     </select>
 
-    <button type="button" onclick="window.print()" class="btn-print" data-accent="honey">🖨️ Print Pocket Zine</button>
+    <button type="button" onclick="window.print()" class="btn-print" data-accent="honey" data-i18n="print.printZine">🖨️ Print Pocket Zine</button>
 </div>
 
 <main class="print-container">
     <div class="folding-guide-banner">
-        <strong>✂️ Pocket Zine Folding Guide:</strong>
+        <strong data-i18n="print.guideTitle">✂️ Pocket Zine Folding Guide:</strong>
         <ol class="print-guide-list">
-            <li>Print this sheet in landscape format (landscape option enabled).</li>
-            <li>Fold the paper in half horizontally, then unfold.</li>
-            <li>Fold the paper in half vertically, then fold the outer edges to the center crease (8 segments), then unfold.</li>
-            <li>Cut a slit along the horizontal center line between the two middle segments.</li>
-            <li>Push the two ends together to pop the slit open, forming a 3D cross, and fold it into an 8-page pocket book!</li>
+            <li data-i18n="print.guide1">Print this sheet in landscape format (landscape option enabled).</li>
+            <li data-i18n="print.guide2">Fold the paper in half horizontally, then unfold.</li>
+            <li data-i18n="print.guide3">Fold the paper in half vertically, then fold the outer edges to the center crease (8 segments), then unfold.</li>
+            <li data-i18n="print.guide4">Cut a slit along the horizontal center line between the two middle segments.</li>
+            <li data-i18n="print.guide5">Push the two ends together to pop the slit open, forming a 3D cross, and fold it into an 8-page pocket book!</li>
         </ol>
     </div>
 
@@ -304,6 +304,8 @@
 
         const topicName = document.getElementById('sel-topic').options[document.getElementById('sel-topic').selectedIndex].text;
         const levelName = document.getElementById('sel-level').options[document.getElementById('sel-level').selectedIndex].text;
+        const uiText = (key, fallback) => (window.t && window.t(key)) || fallback;
+        const pageLabel = n => uiText('zine_page_word', 'Page {n}').replace('{n}', n);
 
         // If less than 6 words, pad to 6
         const listToRender = [...currentZineWords];
@@ -313,21 +315,21 @@
 
         const panels = [
             // Panel 1: Page 8 (Back Cover)
-            { type: 'back', text: 'Page 8 (Back Cover)', title: 'My COSYlanguages Diary', desc: 'Write down your progress in this booklet.', rotation: 'upside-down' },
+            { type: 'back', text: uiText('zine_back_cover', 'Page 8 (Back Cover)'), title: uiText('zine_diary_title', 'My COSYlanguages Diary'), desc: uiText('zine_diary_desc', 'Write down your progress in this booklet.'), rotation: 'upside-down' },
             // Panel 2: Page 1 (Front Cover)
-            { type: 'cover', text: 'Page 1 (Front Cover)', title: 'Pocket Dictionary', subtitle: `${topicName} (${levelName})`, rotation: 'upside-down' },
+            { type: 'cover', text: uiText('zine_front_cover', 'Page 1 (Front Cover)'), title: uiText('zine_dictionary', 'Pocket Dictionary'), subtitle: `${topicName} (${levelName})`, rotation: 'upside-down' },
             // Panel 3: Page 2 (Word 1)
-            { type: 'word', text: 'Page 2', word: listToRender[0], rotation: 'upside-down' },
+            { type: 'word', text: pageLabel(2), word: listToRender[0], rotation: 'upside-down' },
             // Panel 4: Page 7 (Word 6)
-            { type: 'word', text: 'Page 7', word: listToRender[5], rotation: 'upside-down' },
+            { type: 'word', text: pageLabel(7), word: listToRender[5], rotation: 'upside-down' },
             // Panel 5: Page 3 (Word 2)
-            { type: 'word', text: 'Page 3', word: listToRender[1], rotation: 'upright' },
+            { type: 'word', text: pageLabel(3), word: listToRender[1], rotation: 'upright' },
             // Panel 6: Page 4 (Word 3)
-            { type: 'word', text: 'Page 4', word: listToRender[2], rotation: 'upright' },
+            { type: 'word', text: pageLabel(4), word: listToRender[2], rotation: 'upright' },
             // Panel 7: Page 5 (Word 4)
-            { type: 'word', text: 'Page 5', word: listToRender[3], rotation: 'upright' },
+            { type: 'word', text: pageLabel(5), word: listToRender[3], rotation: 'upright' },
             // Panel 8: Page 6 (Word 5)
-            { type: 'word', text: 'Page 6', word: listToRender[4], rotation: 'upright' }
+            { type: 'word', text: pageLabel(6), word: listToRender[4], rotation: 'upright' }
         ];
 
         panels.forEach(p => {
@@ -374,11 +376,13 @@
     window.onload = () => {
         loadCategoryData();
     };
+
+    document.addEventListener('cosyI18nReady', () => renderZine());
 </script>
 
 
 <footer class="no-print" style="margin-top: 3rem; border-top: 1px solid var(--border, #e2e8f0); padding: 2rem 1rem; text-align: center; font-size: 0.9rem; color: var(--cosy-color-ink-muted);">
-  <p>© 2020–2026 COSYlanguages · Tactile Print Studio · <a href="../index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;">Return Home 🏡</a> · <a href="index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;">All print tools</a></p>
+  <p>© 2020–2026 COSYlanguages · Tactile Print Studio · <a href="../index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;" data-i18n="print.footerHome">Return Home 🏡</a> · <a href="index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;" data-i18n="print.allTools">All print tools</a></p>
 </footer>
 
 </body>

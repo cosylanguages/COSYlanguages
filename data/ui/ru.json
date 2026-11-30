@@ -1840,5 +1840,11 @@
   "coming_notify_input_aria": "E-mail для новостей",
   "coming_notify_button_aria": "Сообщить мне",
   "coming_empty": "Сейчас новых языков не запланировано. Эти уже открыты:",
-  "coming_vocab": "Бесплатный словарь доступен →"
+  "coming_vocab": "Бесплатный словарь доступен →",
+  "zine_page_word": "Страница {n}",
+  "zine_front_cover": "Страница 1 (Передняя обложка)",
+  "zine_back_cover": "Страница 8 (Задняя обложка)",
+  "zine_dictionary": "Карманный словарь",
+  "zine_diary_title": "Мой дневник COSYlanguages",
+  "zine_diary_desc": "Записывайте свой прогресс в этой книжке."
 }

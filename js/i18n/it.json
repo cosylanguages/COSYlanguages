@@ -219,6 +219,14 @@
     "page2Title": "PAGINA 2: RETRO DELLE CARTE (COLONNE INVERTITE)",
     "page2Desc": "L'ordine delle colonne è invertito perché fronte e retro si allineino perfettamente nella stampa fronte-retro.",
     "allTools": "Tutti gli strumenti di stampa",
+    "zineH1": "Compilatore di mini-zine tascabile da 8 pagine",
+    "printZine": "🖨️ Stampa il mini-zine",
+    "guideTitle": "✂️ Guida alla piegatura del mini-zine tascabile:",
+    "guide1": "Stampa questo foglio in formato orizzontale (opzione orizzontale attiva).",
+    "guide2": "Piega il foglio a metà in orizzontale, poi aprilo.",
+    "guide3": "Piega il foglio a metà in verticale, poi piega i bordi esterni verso la piega centrale (8 segmenti), poi aprilo.",
+    "guide4": "Taglia una fessura lungo la linea centrale orizzontale tra i due segmenti centrali.",
+    "guide5": "Spingi le due estremità l’una verso l’altra per aprire la fessura a croce 3D, poi piegala in un libretto tascabile da 8 pagine!",
     "footerHome": "Torna alla home 🏡"
   },
   "home": {

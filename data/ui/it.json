@@ -1840,5 +1840,11 @@
   "coming_notify_input_aria": "Indirizzo email per le novità",
   "coming_notify_button_aria": "Avvisami",
   "coming_empty": "Nessuna nuova lingua è in programma al momento. Queste sono già aperte:",
-  "coming_vocab": "Vocabolario gratuito disponibile →"
+  "coming_vocab": "Vocabolario gratuito disponibile →",
+  "zine_page_word": "Pagina {n}",
+  "zine_front_cover": "Pagina 1 (Copertina anteriore)",
+  "zine_back_cover": "Pagina 8 (Copertina posteriore)",
+  "zine_dictionary": "Dizionario tascabile",
+  "zine_diary_title": "Il mio diario COSYlanguages",
+  "zine_diary_desc": "Annota i tuoi progressi in questo libretto."
 }

@@ -1849,5 +1849,11 @@
   "coming_notify_input_aria": "Διεύθυνση email για νέα",
   "coming_notify_button_aria": "Ειδοποιήστε με",
   "coming_empty": "Δεν έχει προγραμματιστεί νέα γλώσσα αυτή τη στιγμή. Αυτές είναι ήδη ανοιχτές:",
-  "coming_vocab": "Δωρεάν λεξιλόγιο διαθέσιμο →"
+  "coming_vocab": "Δωρεάν λεξιλόγιο διαθέσιμο →",
+  "zine_page_word": "Σελίδα {n}",
+  "zine_front_cover": "Σελίδα 1 (Μπροστινό εξώφυλλο)",
+  "zine_back_cover": "Σελίδα 8 (Πίσω εξώφυλλο)",
+  "zine_dictionary": "Λεξικό τσέπης",
+  "zine_diary_title": "Το ημερολόγιό μου COSYlanguages",
+  "zine_diary_desc": "Σημειώστε την πρόοδό σας σε αυτό το βιβλιαράκι."
 }

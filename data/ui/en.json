@@ -1849,5 +1849,12 @@
   "coming_notify_input_aria": "Email address for updates",
   "coming_notify_button_aria": "Notify me",
   "coming_empty": "No new language is scheduled right now. These are already open:",
-  "coming_vocab": "Free vocabulary available →"
+  "coming_vocab": "Free vocabulary available →",
+  "zine_page_word": "Page {n}",
+  "zine_front_cover": "Page 1 (Front Cover)",
+  "zine_back_cover": "Page 8 (Back Cover)",
+  "zine_dictionary": "Pocket Dictionary",
+  "zine_diary_title": "My COSYlanguages Diary",
+  "zine_diary_desc": "Write down your progress in this booklet."
 }
+

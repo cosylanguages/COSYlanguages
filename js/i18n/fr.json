@@ -219,6 +219,14 @@
     "page2Title": "PAGE 2 : VERSO DES CARTES (COLONNES INVERSÉES)",
     "page2Desc": "L'ordre des colonnes est inversé pour que le recto et le verso s'alignent parfaitement en impression recto-verso.",
     "allTools": "Tous les outils d'impression",
+    "zineH1": "Compilateur de mini-zine de poche 8 pages",
+    "printZine": "🖨️ Imprimer le mini-zine",
+    "guideTitle": "✂️ Guide de pliage du mini-zine de poche :",
+    "guide1": "Imprimez cette feuille au format paysage (option paysage activée).",
+    "guide2": "Pliez la feuille en deux horizontalement, puis dépliez-la.",
+    "guide3": "Pliez la feuille en deux verticalement, puis rabattez les bords extérieurs vers le pli central (8 segments), puis dépliez.",
+    "guide4": "Coupez une fente le long de la ligne médiane horizontale entre les deux segments du milieu.",
+    "guide5": "Poussez les deux extrémités l'une vers l'autre pour ouvrir la fente en croix 3D, puis pliez-la en un livret de poche de 8 pages !",
     "footerHome": "Retour à l'accueil 🏡"
   },
   "home": {
