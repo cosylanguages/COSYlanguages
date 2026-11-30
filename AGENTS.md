@@ -153,12 +153,13 @@ every internal `#fragment` must name an id on its target page.
 `tests/architecture.test.js` is the guard for the shell contract (see "Shell
 contract" below).
 `npm run audit:css` (`scripts/audit-css-usage.js`) reports CSS classes that no
-page, script or data file mentions — 34 today, and all 34 are deliberate: 12 are
+page, script or data file mentions — 33 today, and all 33 are deliberate: 12 are
 selectors in the print stylesheet's hide list (`#cosy-nav`, `.mobile-nav`, the
 `.wa-fab` and the manual/audio widgets that must vanish on paper), 13 live in
 `css/audience.css` (`.audience-only-*` / `.audience-hide-*` are the contract
-content authors use to target an audience), 8 are `base.css` utilities and legacy
-theme classes, and `.btn-tertiary` is reserved by `docs/COMPONENTS.md`. Treat the
+content authors use to target an audience), and 8 are `base.css` utilities and
+legacy theme classes. `.btn-tertiary` is reserved by `docs/COMPONENTS.md` inside the
+skipped shared component layer. Treat the
 report as a question, not a verdict: classes built at runtime (`'we-g' + index`) or
 used by a sibling repo through a shared stylesheet look dead. `css/portal.css` went
 this way once `placement-quiz.html` turned out to link it without using a rule. `tests/a11y.test.js` is the static accessibility guard: every
