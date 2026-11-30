@@ -122,24 +122,24 @@
 <body class="print-preview">
 
 <div class="print-controls">
-    <button type="button" onclick="window.print()" class="btn-print">🖨️ Print Spaced Repetition Box Template</button>
+    <button type="button" onclick="window.print()" class="btn-print" data-i18n="print.printBox">🖨️ Print Spaced Repetition Box Template</button>
 </div>
 
 <main class="print-container">
     <div class="blueprint-title">
-        <h1>Cardboard Leitner Box Blueprint 📦</h1>
-        <p class="print-guide-subtitle">Assemble your physical Leitner System spaced-repetition box at home.</p>
+        <h1 data-i18n="print.boxH1">Cardboard Leitner Box Blueprint 📦</h1>
+        <p class="print-guide-subtitle" data-i18n="print.boxSubtitle">Assemble your physical Leitner System spaced-repetition box at home.</p>
     </div>
 
     <div class="instructions">
-        <strong>✂️ Assembly &amp; Spaced Repetition Instructions:</strong>
+        <strong data-i18n="print.assembleTitle">✂️ Assembly &amp; Spaced Repetition Instructions:</strong>
         <ol class="print-guide-list">
-            <li>Print this sheet on heavy A4 paper, cardstock, or glue the printed paper to a thin cereal/cardboard box.</li>
-            <li>Cut along the solid thick black lines (including the horizontal card compartment slots).</li>
-            <li>Score and fold along all dashed lines.</li>
-            <li>Fold up the sides and glue the outer flaps to form an elongated study organizer.</li>
-            <li>Insert the 5 labeled dividers into the numbered compartment slots to form 5 compartments (Boxes 1-5).</li>
-            <li><strong>How to play:</strong> All new Leitner flashcards start in Box 1. Study them daily: correct answers move up a box (e.g. 1 &rarr; 2), incorrect answers fall back to Box 1 immediately. Box 1 studied daily, Box 2 every other day, Box 3 weekly, Box 4 bi-weekly, Box 5 monthly. Reach master fluency!</li>
+            <li data-i18n="print.assemble1">Print this sheet on heavy A4 paper, cardstock, or glue the printed paper to a thin cereal/cardboard box.</li>
+            <li data-i18n="print.assemble2">Cut along the solid thick black lines (including the horizontal card compartment slots).</li>
+            <li data-i18n="print.assemble3">Score and fold along all dashed lines.</li>
+            <li data-i18n="print.assemble4">Fold up the sides and glue the outer flaps to form an elongated study organizer.</li>
+            <li data-i18n="print.assemble5">Insert the 5 labeled dividers into the numbered compartment slots to form 5 compartments (Boxes 1-5).</li>
+            <li><strong data-i18n="print.assembleHowTo">How to play:</strong> <span data-i18n="print.assemble6">All new Leitner flashcards start in Box 1. Study them daily: correct answers move up a box (e.g. 1 &rarr; 2), incorrect answers fall back to Box 1 immediately. Box 1 studied daily, Box 2 every other day, Box 3 weekly, Box 4 bi-weekly, Box 5 monthly. Reach master fluency!</span></li>
         </ol>
     </div>
 
@@ -153,11 +153,11 @@
 
                 <!-- Back Side Flap -->
                 <path d="M 150 100 L 50 150 L 50 300 L 150 350 Z" />
-                <text x="80" y="230" font-weight="bold" fill="#666" transform="rotate(-90 80 230)">GLUE FLAP (BACK)</text>
+                <text x="80" y="230" font-weight="bold" fill="#666" transform="rotate(-90 80 230)" data-i18n="print.svgGlueBack">GLUE FLAP (BACK)</text>
 
                 <!-- Front Side Flap -->
                 <path d="M 600 100 L 700 150 L 700 300 L 600 350 Z" />
-                <text x="660" y="230" font-weight="bold" fill="#666" transform="rotate(90 660 230)">GLUE FLAP (FRONT)</text>
+                <text x="660" y="230" font-weight="bold" fill="#666" transform="rotate(90 660 230)" data-i18n="print.svgGlueFront">GLUE FLAP (FRONT)</text>
 
                 <!-- Labeled Main Dividers Lines (Dashed fold lines) -->
                 <line x1="240" y1="100" x2="240" y2="350" stroke-dasharray="5,5" />
@@ -168,20 +168,20 @@
 
             <!-- Labeled Compartments Inside the Main Chassis -->
             <g id="box-labels" font-family="sans-serif" font-weight="bold" font-size="16" fill="var(--sage-deep, #3d5a45)" text-anchor="middle">
-                <text x="195" y="225">BOX 1</text>
-                <text x="195" y="250" font-size="11" fill="#666">Every Day</text>
+                <text x="195" y="225" data-i18n="print.svgBox1">BOX 1</text>
+                <text x="195" y="250" font-size="11" fill="#666" data-i18n="print.svgEveryDay">Every Day</text>
 
-                <text x="285" y="225">BOX 2</text>
-                <text x="285" y="250" font-size="11" fill="#666">Every 2 Days</text>
+                <text x="285" y="225" data-i18n="print.svgBox2">BOX 2</text>
+                <text x="285" y="250" font-size="11" fill="#666" data-i18n="print.svgEvery2Days">Every 2 Days</text>
 
-                <text x="375" y="225">BOX 3</text>
-                <text x="375" y="250" font-size="11" fill="#666">Every Week</text>
+                <text x="375" y="225" data-i18n="print.svgBox3">BOX 3</text>
+                <text x="375" y="250" font-size="11" fill="#666" data-i18n="print.svgEveryWeek">Every Week</text>
 
-                <text x="465" y="225">BOX 4</text>
-                <text x="465" y="250" font-size="11" fill="#666">Every 2 Weeks</text>
+                <text x="465" y="225" data-i18n="print.svgBox4">BOX 4</text>
+                <text x="465" y="250" font-size="11" fill="#666" data-i18n="print.svgEvery2Weeks">Every 2 Weeks</text>
 
-                <text x="555" y="225">BOX 5</text>
-                <text x="555" y="250" font-size="11" fill="#666">Every Month</text>
+                <text x="555" y="225" data-i18n="print.svgBox5">BOX 5</text>
+                <text x="555" y="250" font-size="11" fill="#666" data-i18n="print.svgEveryMonth">Every Month</text>
             </g>
 
             <!-- Card slot indicator line markers -->
@@ -196,10 +196,10 @@
             <g stroke="#333" stroke-width="1.5" fill="none">
                 <!-- Folding blueprint indicators on bottom margin -->
                 <path d="M 200 400 L 250 400 M 225 385 L 225 415" stroke-dasharray="5,5" />
-                <text x="260" y="405" font-size="12" fill="#333" font-family="sans-serif">Dashed: FOLD LINE</text>
+                <text x="260" y="405" font-size="12" fill="#333" font-family="sans-serif" data-i18n="print.svgFoldLegend">Dashed: FOLD LINE</text>
 
                 <line x1="450" y1="400" x2="500" y2="400" />
-                <text x="510" y="405" font-size="12" fill="#333" font-family="sans-serif">Solid: CUT LINE</text>
+                <text x="510" y="405" font-size="12" fill="#333" font-family="sans-serif" data-i18n="print.svgCutLegend">Solid: CUT LINE</text>
             </g>
         </svg>
     </div>
@@ -211,7 +211,7 @@
 <script src="../js/core/ui.js" defer></script>
 
 <footer class="no-print" style="margin-top: 3rem; border-top: 1px solid var(--border, #e2e8f0); padding: 2rem 1rem; text-align: center; font-size: 0.9rem; color: var(--cosy-color-ink-muted);">
-  <p>© 2020–2026 COSYlanguages · Tactile Print Studio · <a href="../index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;">Return Home 🏡</a> · <a href="index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;">All print tools</a></p>
+  <p>© 2020–2026 COSYlanguages · Tactile Print Studio · <a href="../index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;" data-i18n="print.footerHome">Return Home 🏡</a> · <a href="index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;" data-i18n="print.allTools">All print tools</a></p>
 </footer>
 
 </body>
