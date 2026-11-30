@@ -185,6 +185,10 @@ node --test tests/word-explorer.test.js
 `href`/`src` must resolve on disk, every `target="_blank"` anchor must carry
 `rel="noopener noreferrer"`, every `sitemap.xml` `<loc>` must map to a real file, and
 every internal `#fragment` must name an id on its target page.
+`tests/metadata.test.js` guards indexable metadata: every page without `noindex`
+has a non-empty `<title>` and meta description, and neither is shared with another
+page. Redirect stubs and the Google verification token are skipped. The seven French
+marathon stubs once shared one description, so a preview described every level.
 `tests/architecture.test.js` is the guard for the shell contract (see "Shell
 contract" below).
 `npm run audit:css` (`scripts/audit-css-usage.js`) reports CSS classes that no
