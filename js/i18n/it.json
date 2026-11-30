@@ -192,7 +192,8 @@
     "boardCta": "Stampa il tabellone →",
     "zineTitle": "Mini-zine tascabile",
     "zineDesc": "Piega un foglio A4 in un libretto di otto pagine con parole e spunti.",
-    "zineCta": "Piega uno zine →"
+    "zineCta": "Piega uno zine →",
+    "footerHome": "Torna alla home 🏡"
   },
   "home": {
     "findLevel": "Trova il tuo livello",

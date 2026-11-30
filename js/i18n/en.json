@@ -192,7 +192,8 @@
     "boardCta": "Print the board →",
     "zineTitle": "Pocket zine",
     "zineDesc": "Fold one A4 sheet into an eight-page mini booklet of words and prompts.",
-    "zineCta": "Fold a zine →"
+    "zineCta": "Fold a zine →",
+    "footerHome": "Return Home 🏡"
   },
   "home": {
     "findLevel": "Find your level",

@@ -192,7 +192,8 @@
     "boardCta": "Imprimer le plateau →",
     "zineTitle": "Mini-zine de poche",
     "zineDesc": "Pliez une feuille A4 en un petit livret de huit pages de mots et de sujets.",
-    "zineCta": "Plier un zine →"
+    "zineCta": "Plier un zine →",
+    "footerHome": "Retour à l'accueil 🏡"
   },
   "home": {
     "findLevel": "Trouvez votre niveau",
