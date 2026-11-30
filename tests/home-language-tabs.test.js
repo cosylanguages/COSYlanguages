@@ -80,7 +80,7 @@ test('home level ceilings follow window.COSY_LANGUAGE_LEVELS', () => {
 
     for (const [lang, data] of Object.entries(hub.LANG_COURSES_DATA)) {
         const bands = levels[lang] || [];
-        const expected = bands.includes('c1') ? 'A0 → C1' : bands.includes('b1-b2') ? 'A0 → B2' : 'A0 → A2';
+        const expected = bands.includes('c1-c2') ? 'A0 → C2' : bands.includes('b1-b2') ? 'A0 → B2' : 'A0 → A2';
         assert.strictEqual(data.levels, expected, `${lang} ceiling`);
     }
 });

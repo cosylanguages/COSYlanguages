@@ -33,7 +33,7 @@ const PAGES = htmlFiles().sort();
 
 // Not documents: the Google site-verification token and meta-refresh stubs.
 const NOT_A_PAGE = [/^google[0-9a-f]+\.html$/];
-const REDIRECT_STUB = [/^courses\/exam\.html$/, /^languages\/fr\/marathon\/c2\.html$/, /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/];
+const REDIRECT_STUB = [/^courses\/exam\.html$/, /^languages\/(?:en|fr|it|el|ru|de|es|pt)\.html$/];
 
 // Print artefacts and single-purpose documents ship a deliberately short footer.
 const MINIMAL_FOOTER = [
