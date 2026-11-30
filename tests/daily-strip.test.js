@@ -1448,10 +1448,12 @@ test('Daily Strip audience switcher: children, teens, adults and seniors', async
         comp.renderContent();
         const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
         assert.ok(speak.includes('daily-strip-audience-bar'));
-        assert.ok(speak.includes('data-audience-value="children"'));
-        assert.ok(speak.includes('data-audience-value="teens"'));
-        assert.ok(speak.includes('data-audience-value="adults"'));
-        assert.ok(speak.includes('data-audience-value="seniors"'));
+        assert.ok(speak.includes('daily-strip-audience-select'));
+        assert.ok(speak.includes('value="all" selected'), 'the neutral default is selected');
+        assert.ok(speak.includes('value="children"'));
+        assert.ok(speak.includes('value="teens"'));
+        assert.ok(speak.includes('value="adults"'));
+        assert.ok(speak.includes('value="seniors"'));
         assert.ok(speak.includes('Everyone'), 'the neutral default is offered');
     });
 
@@ -1470,8 +1472,7 @@ test('Daily Strip audience switcher: children, teens, adults and seniors', async
         await comp.loadAllCategories();
         comp.renderContent();
         const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(/daily-strip-audience-btn active[^>]*data-audience-value="teens"|data-audience-value="teens"[^>]*active/.test(speak)
-            || speak.includes('data-audience-value="teens" aria-pressed="true"'), 'Teens is the active choice');
+        assert.ok(speak.includes('value="teens" selected'), 'Teens is the active choice');
     });
 
     await t.test('a card for another age still renders, with an honest fallback note', async () => {

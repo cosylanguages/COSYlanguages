@@ -951,12 +951,17 @@
                 const showAudienceBar = (tab.id === 'speaking' || tab.id === 'writing')
                     && !AUDIENCE_ALIASES[pinnedAudience];
                 const activeAudience = this.audienceValue();
+                const audienceSelectId = `${this.uniqueId}_audience_${tab.id}`;
                 const audienceBarHTML = showAudienceBar ? `
                     <div class="daily-strip-audience-bar" role="group" aria-label="${this.escapeHTML(t('strip_audience_filter', 'Audience filter'))}">
-                        <span class="daily-strip-audience-label">${this.escapeHTML(t('strip_audience', 'For:'))}</span>
-                        ${AUDIENCE_OPTIONS.map((option) => `
-                            <button type="button" class="daily-strip-audience-btn ${activeAudience === option.value ? 'active' : ''}" data-audience-value="${option.value}" aria-pressed="${activeAudience === option.value ? 'true' : 'false'}">${this.escapeHTML(t(option.labelKey, option.label))}</button>
-                        `).join('')}
+                        <label class="daily-strip-audience-label" for="${audienceSelectId}">${this.escapeHTML(t('strip_audience', 'For:'))}</label>
+                        <span class="daily-strip-audience-control">
+                            <select id="${audienceSelectId}" class="daily-strip-audience-select" data-audience-select aria-label="${this.escapeHTML(t('strip_audience_filter', 'Audience filter'))}">
+                                ${AUDIENCE_OPTIONS.map((option) => `
+                                    <option value="${option.value}"${activeAudience === option.value ? ' selected' : ''}>${this.escapeHTML(t(option.labelKey, option.label))}</option>
+                                `).join('')}
+                            </select>
+                        </span>
                     </div>
                 ` : '';
 
@@ -1015,8 +1020,7 @@
                     : '';
 
                 panel.innerHTML = `
-                    ${audienceBarHTML}
-                    ${levelBarHTML}
+                    ${audienceBarHTML || levelBarHTML ? `<div class="daily-strip-filters">${audienceBarHTML}${levelBarHTML}</div>` : ''}
                     ${chipsHTML}
                     <div class="daily-strip-content-main">
                         <p class="daily-strip-prompt">${item.emoji ? `<span class="daily-strip-emoji" aria-hidden="true">${this.escapeHTML(item.emoji)}</span> ` : ''}${this.escapeHTML(item.text)}</p>
@@ -1057,18 +1061,19 @@
                     });
                 }
 
-                // Bind audience buttons: the same key as the site-wide audience engine, so the
+                // Bind the audience select: the same key as the site-wide audience engine, so the
                 // choice follows the visitor to the rest of the site.
                 if (showAudienceBar) {
-                    panel.querySelectorAll('.daily-strip-audience-btn').forEach(btn => {
-                        btn.addEventListener('click', async (e) => {
-                            const newAudience = e.target.getAttribute('data-audience-value');
+                    const audienceSelect = panel.querySelector('.daily-strip-audience-select');
+                    if (audienceSelect) {
+                        audienceSelect.addEventListener('change', async (e) => {
+                            const newAudience = e.target.value;
                             if (!newAudience || newAudience === this.audienceValue()) return;
                             this.setAudience(newAudience);
                             await this.loadAllCategories();
                             this.renderContent();
                         });
-                    });
+                    }
                 }
 
                 // Bind translation toggle button

@@ -544,8 +544,9 @@ audience fit first and level distance second, so age beats level: a young learne
 who picks C1-C2 gets a B1-B2 card rather than an adult-only one.
 `data-track="general"|"exam"` narrows to one track.
 
-The Speaking and Writing tabs render their own audience switcher
-("Everyone / Children / Teens / Adults / Seniors") above the level filter. It
+The Speaking and Writing tabs render a compact audience select
+("Everyone / Children / Teens / Adults / Seniors") beside the level filter.
+"Everyone" is the neutral default; a previously chosen age is remembered. It
 writes the same `cosy_audience_preference` key, hides itself when a host pins
 `data-audience`, and prints `strip_audience_fallback` when the nearest card is
 tagged for another age. A0-A1 and A2 cards are deliberately age-neutral, so all
