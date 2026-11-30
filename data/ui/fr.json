@@ -614,6 +614,7 @@
   "pin_step_android": "<strong>Sur Android :</strong> Appuyez sur le bouton menu <span style=\"font-size:1.2rem\">⋮</span>, puis appuyez sur <strong>\"Ajouter à l'écran d'accueil\"</strong> ou <strong>\"Installer l'application\"</strong>.",
   "pin_step_ios": "<strong>Sur iPhone :</strong> Appuyez sur le bouton Partager <span style=\"font-size:1.2rem\">⎋</span>, puis faites défiler vers le bas et appuyez su <strong>\"Sur l'écran d'accueil\"</strong>.",
   "pin_title": "Ajouter à l'écran d'accueil",
+  "pin_home_desc": "Ajoutez COSYlanguages pour un accès instantané.",
   "placeholder_conversation": "Tapez votre réponse ici...",
   "placeholder_loading": "Chargement...",
   "placeholder_type_here": "Tapez ici...",

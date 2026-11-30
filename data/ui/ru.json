@@ -605,6 +605,7 @@
   "pin_step_android": "<strong>На Android:</strong> Нажмите кнопку меню <span style=\"font-size:1.2rem\">⋮</span>, затем выберите <strong>«Добавить на гл. экран»</strong> или <strong>«Установить приложение»</strong>.",
   "pin_step_ios": "<strong>На iPhone:</strong> Нажмите кнопку <span style=\"font-size:1.2rem\">⎋</span> «Поделиться», прокрутите вниз и выберите <strong>«На экран „Домой“»</strong>.",
   "pin_title": "Добавить на главный экран",
+  "pin_home_desc": "Добавьте COSYlanguages для мгновенного доступа.",
   "placeholder_conversation": "Введите ваш ответ здесь...",
   "placeholder_loading": "Загрузка...",
   "placeholder_type_here": "Пишите здесь...",

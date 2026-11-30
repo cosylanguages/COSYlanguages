@@ -157,6 +157,18 @@ test('every translation hook in page markup exists in all five dictionaries', ()
     }
 });
 
+test('every window.t key in page markup exists in all five dictionaries', () => {
+    for (const page of htmlPages(ROOT)) {
+        const markup = fs.readFileSync(page, 'utf8');
+        for (const match of markup.matchAll(/window\.t\s*\(\s*'([a-z][a-z0-9_.-]*)'/g)) {
+            for (const lang of UI_LANGS) {
+                assert.ok(dictionaries[lang][match[1]],
+                    `${path.relative(ROOT, page)} asks window.t('${match[1]}') missing from ${lang}.json`);
+            }
+        }
+    }
+});
+
 test('every nav label resolves through nav_<key> or <key>', () => {
     const engine = fs.readFileSync(path.join(ROOT, 'js', 'core', 'engine.js'), 'utf8');
     const literals = new Set([...engine.matchAll(/(?<![\w.])t\(\s*'([a-z][a-z0-9_.-]*)'/g)].map(m => m[1]));

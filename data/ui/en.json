@@ -620,6 +620,7 @@
   "pin_step_android": "<strong>On Android:</strong> Tap the <span style=\"font-size:1.2rem\">⋮</span> menu button, then tap <strong>\"Add to Home Screen\"</strong> or <strong>\"Install App\"</strong>.",
   "pin_step_ios": "<strong>On iPhone:</strong> Tap the <span style=\"font-size:1.2rem\">⎋</span> Share button, then scroll down and tap <strong>\"Add to Home Screen\"</strong>.",
   "pin_title": "Add to Home Screen",
+  "pin_home_desc": "Add COSYlanguages for instant access.",
   "placeholder_conversation": "Type your response here...",
   "placeholder_loading": "Loading...",
   "placeholder_type_here": "Type here...",

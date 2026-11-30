@@ -549,6 +549,7 @@
   "pin_step_android": "<strong>Σε Android:</strong> Πατήστε το κουμπί μενού <span style=\"font-size:1.2rem\">⋮</span>, μετά πατήστε <strong>\"Προσθήκη στην αρχική οθόνη\"</strong> ή <strong>\"Εγκατάσταση εφαρμογής\"</strong>.",
   "pin_step_ios": "<strong>Σε iPhone:</strong> Πατήστε το κουμπί <span style=\"font-size:1.2rem\">⎋</span> Κοινή χρήση, μετά σύρετε προς τα κάτω και πατήστε <strong>\"Προσθήκη στην οθόνη αφετηρίας\"</strong>.",
   "pin_title": "Προσθήκη στην Αρχική Οθόνη",
+  "pin_home_desc": "Προσθέστε το COSYlanguages για άμεση πρόσβαση.",
   "placeholder_conversation": "Πληκτρολογήστε την απάντησή σας εδώ...",
   "placeholder_loading": "Φόρτωση...",
   "placeholder_type_here": "Πληκτρολογήστε εδώ...",
