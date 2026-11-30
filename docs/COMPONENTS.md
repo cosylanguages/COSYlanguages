@@ -61,6 +61,13 @@ Each product owns its stylesheet and loads it itself, after the kernel.
 | Courses | `courses/course-roadmaps.css` | course roadmap layout |
 | Print Studio | `print-studio/print.css` | print artefacts |
 
+`print-studio/` is a product in this repository but its generator content is owned by
+COSYstudio; the pages stay here only until COSYstudio publishes a real print surface
+(see `docs/CONTENT_OWNERSHIP.md`). The stylesheet row above covers print layout only.
+Print Studio chrome is translated with `print.*` keys in `js/i18n/<lang>.json`; labels
+that are generated at render time (zine covers, page numbers, card footers) read
+`window.t()` against `data/ui/<lang>.json` and re-render on `cosyI18nReady`.
+
 `css/lang-pages.css` is the kernel stylesheet for the five language hubs. It owns
 the language-hub course cards (`.course-card-*`, `.cc-btn`, `.cc-level`) because
 five products share them. The card content (`.cc-icon`, `.cc-title`, `.cc-desc`,
