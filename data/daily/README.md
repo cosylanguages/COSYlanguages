@@ -16,7 +16,7 @@ Each entry has a stable `id` (`<lang>:fact:<n>`), a `fact`, and a `topic`. Topic
 The facts were written to be accurate and genuinely interesting: script and alphabet history,
 etymology and word origins, grammar quirks, literature and its major figures, language policy and
 institutions, and each language's place in the world. A native-speaker review should still confirm
-every fact in its own language before the files are treated as final copy (see `TODO.md`).
+every fact in its own language before the files are treated as final copy.
 
 - **Consumer:** the daily strip (`js/daily-strip.js`), which reads
   `https://cosylanguages.github.io/COSYlanguages/data/daily/<lang>/facts.json`. The hub owns these

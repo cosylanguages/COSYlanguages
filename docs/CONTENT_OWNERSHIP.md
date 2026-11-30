@@ -144,8 +144,8 @@ No stock portraits, no faces of minors, and no photo required for a profile.
 
 ## Boundary decisions and exceptions
 
-These items are known exceptions. Items 1 and 2 are settled; items 3–6 remain
-open, so do not expand them.
+These items are known exceptions. Items 1–3 and 6 are settled; items 4–5 are
+deliberately parked. Do not expand any of them.
 
 1. **`print-studio/monthly-zine-issue-1.html`** now redirects to the October
    2026 COSYmagazine issue catalog. The hardcoded article excerpt and event cards
@@ -157,16 +157,23 @@ open, so do not expand them.
    links the manuals hub directly from `languages/fr/pronunciation.html`. The
    manuals repository is public (2026-11-16 decision), so this is not a gate; the
    interactive engine lives with the marathon and must not be recreated here.
-3. **`courses/exam-preparation.html`** renders the DELF/DALF theme bank from
-   COSYpractice. A public overview and sample are fine here; full lesson plans,
-   answer keys and teacher notes belong to COSYplatform or COSYmanuals.
-4. **`print-studio/`** is a teacher-resource product. Target owner: COSYstudio.
-   Until that repository is ready, keep it here and do not add new content that
-   belongs to another product.
-5. **`comparative/`** may later move to COSYtools, but it is a gateway identity
-   asset today. Keep it until a move has a clear SEO and navigation plan.
-6. **`login.html`** is a thin shared entry point. Authentication, sessions and
-   account data belong to COSYplatform; the gateway keeps only the entry page.
+3. **`courses/exam-preparation.html` stays a public landing page and theme catalogue.**
+   It fetches the DELF/DALF themes and method notes from COSYpractice, but it does
+   not contain lesson plans, answer keys or teacher notes. Keep the source
+   catalogue and `js/exam-themes.js`; do not add model answers, marked scripts or
+   teacher-only material here. A future full course belongs to COSYplatform or
+   COSYmanuals and links back to this overview.
+4. **`print-studio/` is parked in the gateway, not reassigned.** COSYstudio's
+   public repository is a TypeScript content-OS specification and library, not a
+   static print host. Moving these pages there now would make a package repo
+   serve GitHub Pages. Keep the product here until COSYstudio publishes a real
+   print surface; do not add content owned by COSYmagazine or COSYtools.
+5. **`comparative/` stays a gateway identity asset.** COSYtools is a reference
+   engine, not a host for the 3D atlas, and a move needs redirects, sitemap and
+   navigation planning. Parked until that plan exists.
+6. **`login.html` stays a thin shared entry point.** Authentication, sessions and
+   account data belong to COSYplatform; the gateway keeps only the sign-in form,
+   the Supabase handoff and the redirect. No account management lives here.
 
 ## Moving content safely
 
