@@ -170,10 +170,10 @@
   <meta name="twitter:description" content="Learn and practice languages with COSYlanguages. Interactive resources and practice tools.">
 </head>
 <body class="print-preview">
-<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;">Printable Leitner Cards Generator</h1>
+<h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;" data-i18n="print.cardsH1">Printable Leitner Cards Generator</h1>
 
 <div class="print-controls">
-    <select id="sel-lang" aria-label="Language" onchange="loadCategoryData()" class="styled-sel print-select-compact">
+    <select id="sel-lang" aria-label="Language" data-i18n-aria-label="print.ariaLanguage" onchange="loadCategoryData()" class="styled-sel print-select-compact">
         <option value="en">🇬🇧 English</option>
         <option value="fr">🇫🇷 Français</option>
         <option value="it">🇮🇹 Italiano</option>
@@ -181,38 +181,38 @@
         <option value="el">🇬🇷 Ελληνικά</option>
     </select>
 
-    <select id="sel-level" aria-label="CEFR level" onchange="loadCategoryData()" class="styled-sel print-select-compact">
-        <option value="A1">Starter (A1)</option>
-        <option value="A2">Elementary (A2)</option>
-        <option value="B1">Intermediate (B1)</option>
-        <option value="B2">Upper-Intermediate (B2)</option>
-        <option value="C1">Advanced (C1)</option>
-        <option value="C2">Proficiency (C2)</option>
+    <select id="sel-level" aria-label="CEFR level" data-i18n-aria-label="print.ariaLevel" onchange="loadCategoryData()" class="styled-sel print-select-compact">
+        <option value="A1" data-i18n="print.levelA1">Starter (A1)</option>
+        <option value="A2" data-i18n="print.levelA2">Elementary (A2)</option>
+        <option value="B1" data-i18n="print.levelB1">Intermediate (B1)</option>
+        <option value="B2" data-i18n="print.levelB2">Upper-Intermediate (B2)</option>
+        <option value="C1" data-i18n="print.levelC1">Advanced (C1)</option>
+        <option value="C2" data-i18n="print.levelC2">Proficiency (C2)</option>
     </select>
 
-    <select id="sel-topic" aria-label="Topic" onchange="loadCategoryData()" class="styled-sel print-select-compact">
-        <option value="animals">🐶 Animals</option>
-        <option value="family">👨‍👩‍👧 Family</option>
-        <option value="food">🍲 Food</option>
-        <option value="colors">🎨 Colors</option>
-        <option value="travel">✈️ Travel</option>
-        <option value="weather">🌦️ Weather</option>
-        <option value="work">💼 Work</option>
-        <option value="emotions">😊 Emotions</option>
+    <select id="sel-topic" aria-label="Topic" data-i18n-aria-label="print.ariaTopic" onchange="loadCategoryData()" class="styled-sel print-select-compact">
+        <option value="animals" data-i18n="print.topicAnimals">🐶 Animals</option>
+        <option value="family" data-i18n="print.topicFamily">👨‍👩‍👧 Family</option>
+        <option value="food" data-i18n="print.topicFood">🍲 Food</option>
+        <option value="colors" data-i18n="print.topicColors">🎨 Colors</option>
+        <option value="travel" data-i18n="print.topicTravel">✈️ Travel</option>
+        <option value="weather" data-i18n="print.topicWeather">🌦️ Weather</option>
+        <option value="work" data-i18n="print.topicWork">💼 Work</option>
+        <option value="emotions" data-i18n="print.topicEmotions">😊 Emotions</option>
     </select>
 
-    <button type="button" onclick="document.getElementById('file-input').click()" class="btn-action btn-action-sm">📂 Load JSON File</button>
-    <input type="file" id="file-input" aria-label="Load JSON file" style="display: none;" onchange="handleFileUpload(event)">
+    <button type="button" onclick="document.getElementById('file-input').click()" class="btn-action btn-action-sm" data-i18n="print.loadFile">📂 Load JSON File</button>
+    <input type="file" id="file-input" aria-label="Load JSON file" data-i18n-aria-label="print.ariaLoadFile" style="display: none;" onchange="handleFileUpload(event)">
 
-    <button type="button" onclick="window.print()" class="btn-print" data-accent="honey">🖨️ Print study cards</button>
+    <button type="button" onclick="window.print()" class="btn-print" data-accent="honey" data-i18n="print.printCards">🖨️ Print study cards</button>
 </div>
 
 <main class="print-container">
     <!-- FRONT OF CARDS -->
     <div class="page-break">
         <div class="section-header">
-            <h2>PAGE 1: CARD FRONTS</h2>
-            <p>Cut along the dashed lines. When printing double-sided, align with Page 2.</p>
+            <h2 data-i18n="print.page1Title">PAGE 1: CARD FRONTS</h2>
+            <p data-i18n="print.page1Desc">Cut along the dashed lines. When printing double-sided, align with Page 2.</p>
         </div>
         <div class="card-grid" id="fronts-grid">
             <!-- Fronts loaded dynamically -->
@@ -222,8 +222,8 @@
     <!-- BACK OF CARDS -->
     <div>
         <div class="section-header">
-            <h2>PAGE 2: CARD BACKS (REVERSED COLUMNS)</h2>
-            <p>Reversed column order so front and back line up perfectly on double-sided print.</p>
+            <h2 data-i18n="print.page2Title">PAGE 2: CARD BACKS (REVERSED COLUMNS)</h2>
+            <p data-i18n="print.page2Desc">Reversed column order so front and back line up perfectly on double-sided print.</p>
         </div>
         <div class="card-grid" id="backs-grid">
             <!-- Backs loaded dynamically -->
@@ -379,7 +379,7 @@
 
 
 <footer class="no-print" style="margin-top: 3rem; border-top: 1px solid var(--border, #e2e8f0); padding: 2rem 1rem; text-align: center; font-size: 0.9rem; color: var(--cosy-color-ink-muted);">
-  <p>© 2020–2026 COSYlanguages · Tactile Print Studio · <a href="../index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;">Return Home 🏡</a> · <a href="index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;">All print tools</a></p>
+  <p>© 2020–2026 COSYlanguages · Tactile Print Studio · <a href="../index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;" data-i18n="print.footerHome">Return Home 🏡</a> · <a href="index.html" style="color: var(--sage-deep, #3d5a45); font-weight: bold;" data-i18n="print.allTools">All print tools</a></p>
 </footer>
 
 </body>
