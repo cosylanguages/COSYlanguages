@@ -986,3 +986,7 @@ footer {
 .mp-cozy-callout h3,
 .mnemonic-box h3 { font-size: 1rem; }
 .beginner-notice h2 { font-size: 1rem; }
+
+@media (max-width: 360px) {
+  .media-grid { grid-template-columns: minmax(0, 1fr); }
+}

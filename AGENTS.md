@@ -773,6 +773,10 @@ Grammar points also have an offline edition: `manuals/<lang>/print/full.html`
   `init()` in `js/core/ui.js` — no HTML page contains it, so a grep of `*.html` says
   it is dead when it is not). `CSS` for the bottom bar lives in `css/mobile.css` and
   `css/components.css`.
+- At 360px and below the header compacts (`#cosy-nav` gap 4px, logo text 0.82rem,
+  `.nav-right` gap 2px) so the menu button survives a 320px viewport. Language hubs
+  also drop `.media-grid` to one column. The bottom bar uses `nav.events` ("Clubs"),
+  deliberately shorter than the drawer's `nav_events` ("Clubs & events").
 - The language panel (`.cosy-lang-panel`) is rendered once. Names come from
   `langDisplayName()`, which prefers `Intl.DisplayNames` in the interface language and
   falls back to the registry name; `refreshLanguagePanelNames()` patches them on

@@ -868,3 +868,15 @@ body.theme-dark .cosy-scroll-progress-bar {
   background: var(--sage-dark, #86efac);
 }
 
+/* Keep the header inside a 320px viewport: the logo text and control gaps
+   otherwise push the menu button past the right edge. */
+@media (max-width: 360px) {
+  #cosy-nav {
+    padding-left: 0.3rem !important;
+    padding-right: 0.3rem !important;
+    gap: 4px !important;
+  }
+  #cosy-nav .nav-logo { gap: 6px; }
+  #cosy-nav .nav-logo span { font-size: 0.82rem !important; }
+  #cosy-nav .nav-right { gap: 2px !important; }
+}
