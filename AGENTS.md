@@ -542,7 +542,10 @@ footer injection only, which now lives in `js/core/i18n.js`.
   under-16 rule with the teen page. Sign-in is "Sign in", not an authentication
   entry point: most of the site needs no account, and the form says only who the
   account is for. The 404 page says the page is not here and suggests that the
-  link may be old or the address may have a typo.
+  link may be old or the address may have a typo. The placement feature is
+  called a check everywhere the visitor sees it: nav, footer, course buttons,
+  page title and about-page links. "Quiz" and "assessment" stay in the file name
+  `placement-quiz.html`, the storage key and code comments, not in public copy.
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and

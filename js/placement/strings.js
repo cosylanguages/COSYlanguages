@@ -1,5 +1,5 @@
 /**
- * COSYlanguages - Placement Assessment UI Strings
+ * COSYlanguages - Placement Check UI Strings
  *
  * The quiz renders its chrome from JavaScript, and it must be readable before
  * the async interface dictionaries resolve, so its strings live here rather than
@@ -20,9 +20,9 @@
 }(typeof self !== 'undefined' ? self : this, function () {
 
   const en = {
-    'page.docTitle': "Placement Assessment — COSYlanguages",
+    'page.docTitle': "Placement check - COSYlanguages",
     'page.badge': "📝 A friendly check, not an exam",
-    'page.title': "COSYlanguages Placement Assessment 🌿",
+    'page.title': "COSYlanguages placement check 🌿",
     'page.subtitle': "A gentle, adaptive check of <strong>grammar</strong>, <strong>vocabulary</strong>, <strong>reading</strong>, <strong>writing</strong> and <strong>speaking</strong>. It starts where you are and changes as you answer, from A0 to C2.",
 
     'resume.title': "🔄 You have a check in progress",
@@ -159,9 +159,9 @@
   };
 
   const fr = {
-    'page.docTitle': "Test de positionnement — COSYlanguages",
+    'page.docTitle': "Bilan de niveau - COSYlanguages",
     'page.badge': "📝 Un bilan amical, pas un examen",
-    'page.title': "Test de positionnement COSYlanguages 🌿",
+    'page.title': "Bilan de niveau COSYlanguages 🌿",
     'page.subtitle': "Un bilan doux et adaptatif de la <strong>grammaire</strong>, du <strong>vocabulaire</strong>, de la <strong>lecture</strong>, de l'<strong>écriture</strong> et de l'<strong>oral</strong>. Il part de votre niveau et s'ajuste au fil de vos réponses, de A0 à C2.",
 
     'resume.title': "🔄 Un bilan est en cours",
@@ -298,9 +298,9 @@
   };
 
   const it = {
-    'page.docTitle': "Test di posizionamento — COSYlanguages",
+    'page.docTitle': "Controllo di livello - COSYlanguages",
     'page.badge': "📝 Un controllo amichevole, non un esame",
-    'page.title': "Valutazione di posizionamento COSYlanguages 🌿",
+    'page.title': "Controllo di livello COSYlanguages 🌿",
     'page.subtitle': "Un controllo delicato e adattivo di <strong>grammatica</strong>, <strong>vocabolario</strong>, <strong>lettura</strong>, <strong>scrittura</strong> e <strong>parlato</strong>. Parte da dove sei e cambia mentre rispondi, da A0 a C2.",
 
     'resume.title': "🔄 Un controllo è in corso",
@@ -437,9 +437,9 @@
   };
 
   const ru = {
-    'page.docTitle': "Тест на определение уровня — COSYlanguages",
+    'page.docTitle': "Проверка уровня - COSYlanguages",
     'page.badge': "📝 Дружеская проверка, а не экзамен",
-    'page.title': "Тест на определение уровня COSYlanguages 🌿",
+    'page.title': "Проверка уровня COSYlanguages 🌿",
     'page.subtitle': "Мягкая адаптивная проверка <strong>грамматики</strong>, <strong>словарного запаса</strong>, <strong>чтения</strong>, <strong>письма</strong> и <strong>речи</strong>. Она начинается с вашего уровня и меняется по ходу ответов, от A0 до C2.",
 
     'resume.title': "🔄 Проверка не закончена",
@@ -576,9 +576,9 @@
   };
 
   const el = {
-    'page.docTitle': "Τεστ κατάταξης — COSYlanguages",
+    'page.docTitle': "Δοκιμή επιπέδου - COSYlanguages",
     'page.badge': "📝 Μια φιλική δοκιμή, όχι εξέταση",
-    'page.title': "Αξιολόγηση επιπέδου COSYlanguages 🌿",
+    'page.title': "Δοκιμή επιπέδου COSYlanguages 🌿",
     'page.subtitle': "Μια απαλή, προσαρμοστική ματιά στη <strong>γραμματική</strong>, το <strong>λεξιλόγιο</strong>, την <strong>ανάγνωση</strong>, τη <strong>γραφή</strong> και τον <strong>προφορικό λόγο</strong>. Ξεκινά από εκεί που είστε και αλλάζει καθώς απαντάτε, από A0 έως C2.",
 
     'resume.title': "🔄 Μια δοκιμή είναι σε εξέλιξη",

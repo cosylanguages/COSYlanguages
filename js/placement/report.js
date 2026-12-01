@@ -1,5 +1,5 @@
 /**
- * COSYlanguages - Placement Assessment Report Generator
+ * COSYlanguages - Placement Check Report Generator
  * Builds clean HTML printable reports and exports.
  */
 

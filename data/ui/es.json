@@ -1045,7 +1045,7 @@
   "footer_all_courses": "All Courses 📖",
   "footer_manuals": "Manuales y materiales",
   "footer_grammar_atlas": "Grammar Atlas 🌐",
-  "footer_placement_quiz": "Placement Quiz 📝",
+  "footer_placement_quiz": "Placement check 📝",
   "footer_magazine": "Magazine 📖",
   "footer_events": "Clubs & events 🎉",
   "footer_tools": "Reference Engines 🔎",
@@ -1059,5 +1059,5 @@
   "footer_h5_project": "Project",
   "notfound_title": "Page Not Found",
   "notfound_desc": "We couldn't find the page you're looking for. Let's get you back to learning!",
-  "nav_placement_quiz": "Placement Quiz 📝"
+  "nav_placement_quiz": "Placement check 📝"
 }
