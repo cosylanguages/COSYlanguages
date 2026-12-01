@@ -531,7 +531,9 @@ footer injection only, which now lives in `js/core/i18n.js`.
   "Maestro", and the games card describes the range without a fixed count or a
   list of COSYgames titles. The about pages say "people who moved abroad", not
   "expats", and describe the method as the lesson happening in the language
-  rather than "monolingual immersion" or a "special method".
+  rather than "monolingual immersion" or a "special method". The teen page
+  states the ages plainly (13–17), says that under-16 learners join through a
+  guardian, and avoids flippant lines about circuses or discount codes.
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and
