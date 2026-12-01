@@ -574,10 +574,13 @@ footer injection only, which now lives in `js/core/i18n.js`.
   questions", not "inventory", "rubric drills", "operational proficiency" or
   "strategic remediation". Say "CEFR levels", not "the CEFR framework"; "course
   areas", not "tracks"; "what examiners look for", not "the rubric"; "real past
-  papers", not "authentic papers". Page titles and course names are sentence case
-  ("General language course", "Exam preparation course"), including the WhatsApp
-  message text. The static text inside a `data-translate-key` element must match
-  the dictionary value, because that fallback is what a no-JS reader sees.
+  papers", not "authentic papers". The exam page says "What examiners mark" and
+  "What we practise", not "Examiner Rubric", "Key Demands" or "Strategy"; its part
+  headings are `h3` inside the section, so they share one size and stay under the
+  `h2`. Page titles and course names are sentence case ("General language course",
+  "Exam preparation course"), including the WhatsApp message text. The static text
+  inside a `data-translate-key` element must match the dictionary value, because
+  that fallback is what a no-JS reader sees.
 - The same rule covers the chrome pages — `privacy.html`, `about/index.html`,
   `login.html`, `placement-quiz.html`, `404.html`, `languages/coming-soon.html`: page
   titles, headings, labels, buttons and the storage-console controls are keyed
