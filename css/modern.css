@@ -148,7 +148,6 @@ html[data-theme="dark"] .sd-jump-link:hover,html[data-theme="dark"] .sd-jump-lin
 
 /* Dark mode: tokens that pages reference with light fallbacks (so cards no longer stay cream under light text) */
 html[data-theme="dark"], body.theme-dark {
-  --paper-bg: #1a241d;
   --surface: var(--cosy-color-surface);
   --surface-color: var(--cosy-color-surface);
   --card-bg: var(--cosy-color-surface);

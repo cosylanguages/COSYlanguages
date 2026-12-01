@@ -97,6 +97,13 @@ deliberately; never add a second copy.
 | `.fpill` | Filter pill |
 | `.modal-overlay` | Modal backdrop |
 | `.search-input` | Search field |
+| `.hero-tag` | Eyebrow tag on a hero, tinted by audience mode |
+| `.hero-h1` | Senior-mode hero heading hook |
+| `.adult-goal-chip` | Goal chip shown in adult mode |
+| `.adult-time-estimate` | Time estimate shown in adult mode |
+| `.teen-speed-chip` | Pace chip shown in teen mode |
+| `.text-center` | Text-alignment utility |
+| `.full-width` | Full-width utility |
 
 ## Rules
 

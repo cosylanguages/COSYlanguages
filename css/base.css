@@ -66,17 +66,6 @@ p {
     margin: 0;
 }
 
-/* ── Theme Overrides ────────────────────────────────── */
-body.theme-paper {
-    background: var(--paper-bg);
-    color: var(--paper-txt);
-}
-
-body.theme-contrast {
-    background: var(--contrast-bg);
-    color: var(--contrast-txt);
-}
-
 /* Utility visibility classes */
 .hidden { display: none !important; }
 .text-center { text-align: center !important; }
@@ -92,13 +81,7 @@ body.theme-contrast {
 }
 
 /* Specific focus styling for cards and pills and larger buttons */
-.qs-card:focus-visible, .lang-pill:focus-visible, .cat-pill:focus-visible {
-    outline: 3px solid var(--cosy-signal-ink);
-    outline-offset: 3px;
-    border-radius: var(--r-lg);
-}
-
-.mc-opt:focus-visible, .tf-btn:focus-visible, .btn-start:focus-visible, .btn-primary:focus-visible, .btn-secondary:focus-visible, .wheel-btn:focus-visible {
+.mc-opt:focus-visible, .btn-start:focus-visible, .btn-primary:focus-visible, .btn-secondary:focus-visible {
     outline: 3px solid var(--cosy-signal-ink);
     outline-offset: 3px;
     border-radius: 100px;

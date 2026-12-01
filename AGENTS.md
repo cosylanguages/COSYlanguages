@@ -192,13 +192,15 @@ marathon stubs once shared one description, so a preview described every level.
 `tests/architecture.test.js` is the guard for the shell contract (see "Shell
 contract" below).
 `npm run audit:css` (`scripts/audit-css-usage.js`) reports CSS classes that no
-page, script or data file mentions — 34 today, and all 34 are deliberate: 12 are
+page, script or data file mentions — 27 today, and all 27 are deliberate: 12 are
 selectors in the print stylesheet's hide list (`#cosy-nav`, `.mobile-nav`, the
 `.wa-fab` and the manual/audio widgets that must vanish on paper), 13 live in
-`css/audience.css` (`.audience-only-*` / `.audience-hide-*` are the contract
-content authors use to target an audience), and 9 are `base.css` utilities and
-legacy theme classes. `.btn-tertiary` is reserved by `docs/COMPONENTS.md` inside the
-skipped shared component layer. Treat the
+`css/audience.css` (the `.audience-only-*` / `.audience-hide-*` visibility contract
+plus the reserved presentation hooks now listed in `docs/COMPONENTS.md`), and 2 are
+the `.text-center` / `.full-width` utilities. `.btn-tertiary` is reserved by
+`docs/COMPONENTS.md` inside the skipped shared component layer. The old
+`theme-paper` / `theme-contrast` blocks and five focus hooks for classes no page
+defines were deleted, which is why the count fell from 34. Treat the
 report as a question, not a verdict: classes built at runtime (`'we-g' + index`) or
 used by a sibling repo through a shared stylesheet look dead. `css/portal.css` went
 this way once `placement-quiz.html` turned out to link it without using a rule. `tests/a11y.test.js` is the static accessibility guard: every
