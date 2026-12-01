@@ -516,6 +516,9 @@ footer injection only, which now lives in `js/core/i18n.js`.
   Use "Legal", not "Juridical". The homepage Course catalog JSON-LD must point at
   `courses/*.html`, not COSYplatform; `tests/metadata.test.js` resolves every
   catalog URL on disk and every JSON-LD `url`/`@id` that points into this repo.
+  The course-selection headings read "Is the … Course right for you?", not
+  "Course Selection Compass", and the copy avoids "cohort", "coaching",
+  "executive" and impossible CEFR promises ("flawless", "effortless", "perfect").
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and
