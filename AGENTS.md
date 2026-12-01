@@ -215,6 +215,15 @@ Other repos in the org have their own runners (`npm test` in `COSYplatform`,
 `COSYworld`/`COSYmanuals`). Supabase/RLS tests require the Supabase CLI + Docker
 and only run in CI.
 
+## Voice
+
+Learner-facing copy is calm, friendly and non-competitive. It is a journey, not a
+test: prefer "learn", "practise", "build confidence" and "handle" over "master",
+"mastery", "rigorous", "engineered" or "high stakes". "Mastery" survives only as the
+CEFR C2 level label ("Mastery"), and "Master's" only in degree names. The footer
+tagline and the home hero subtitle both read "learn new languages"; do not let one
+drift back to "master".
+
 ## Brand rule
 
 The project is **COSYlanguages** (or **CL** in tight UI labels). The bare word "COSY"
