@@ -572,9 +572,12 @@ footer injection only, which now lives in `js/core/i18n.js`.
   logo `alt` lives in that footer, so it is deliberately not hooked. Course body
   copy uses the same voice: "grammar", "vocabulary", "what you can do", "common
   questions", not "inventory", "rubric drills", "operational proficiency" or
-  "strategic remediation". The static text inside a `data-translate-key` element
-  must match the dictionary value, because that fallback is what a no-JS reader
-  sees.
+  "strategic remediation". Say "CEFR levels", not "the CEFR framework"; "course
+  areas", not "tracks"; "what examiners look for", not "the rubric"; "real past
+  papers", not "authentic papers". Page titles and course names are sentence case
+  ("General language course", "Exam preparation course"), including the WhatsApp
+  message text. The static text inside a `data-translate-key` element must match
+  the dictionary value, because that fallback is what a no-JS reader sees.
 - The same rule covers the chrome pages — `privacy.html`, `about/index.html`,
   `login.html`, `placement-quiz.html`, `404.html`, `languages/coming-soon.html`: page
   titles, headings, labels, buttons and the storage-console controls are keyed
