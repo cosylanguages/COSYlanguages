@@ -68,8 +68,8 @@ because those pages do not exist; only the free vocabulary is reachable. The lin
 ## Community page (`about/community.html`)
 
 The human layer the gateway was missing. Learner voices reuse the public reviews
-already on the homepage; the club section is a composite of club evenings and says
-so; the word of the week is one accurate word with an example; the language-family
+already on the homepage; the club section is a blend of club evenings and says so;
+the word of the week is one accurate word with an example; the language-family
 card is editorial and should be refreshed monthly. It is linked from the homepage,
 every footer (`footer_community`) and the clubs page. Tests:
 `tests/community.test.js`. The five language hubs also carry `Course` JSON-LD with
@@ -110,9 +110,10 @@ They share `about/info.css` (product-owned, token-only) and the standard shell. 
 copy is English until translated; only shared chrome and the footer carry
 `data-translate-key`.
 
-- `method.html` explains monolingual immersion, what happens when a learner is stuck,
-  and what a first lesson looks like. Keep it concrete; it is the page that answers
-  "but how will I understand anything?".
+- `method.html` explains why the lesson happens in the language from the start, what
+  happens when a learner is stuck, and what a first lesson looks like. Keep it concrete;
+  it is the page that answers "but how will I understand anything?". Avoid the old
+  "monolingual immersion" and "metalinguistic awareness" vocabulary in public copy.
 - `teachers.html` profiles the founder honestly and says the wider team is growing.
   Do not invent teacher names, portraits or quotes; add a profile when a real teacher
   joins.
