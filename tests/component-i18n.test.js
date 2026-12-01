@@ -301,3 +301,11 @@ test('the daily verb tooltip is localised', () => {
     const strip = fs.readFileSync(path.join(ROOT, 'js', 'daily-strip.js'), 'utf8');
     assert.match(strip, /t\('strip_tools_title'/, 'the COSYtools tooltip must use the dictionary');
 });
+
+test('the five UI dictionaries stay at exact key parity', () => {
+    const reference = Object.keys(dictionaries.en).sort();
+    for (const lang of UI_LANGS) {
+        assert.deepEqual(Object.keys(dictionaries[lang]).sort(), reference,
+            `${lang}.json does not match en.json`);
+    }
+});
