@@ -506,6 +506,13 @@ footer injection only, which now lives in `js/core/i18n.js`.
   fails on any skip, so when promoting a card title, move its CSS size rule with
   it (`.mc-body h3`, `.card-breakdown-box h3`, `.mp-cozy-callout h3`, …) instead
   of leaving an `h4` under an `h2`.
+- **Course body copy is plain teacher speech.** `tests/content-voice.test.js` now
+  scans the course index and all six course pages for the marketing phrases that
+  used to run through them: `high-intensity`, `psychological speaking barrier`,
+  `career confidence`, `conquer official`, `oral diagnostic`, `score optimization`,
+  `idiomatic fluidity` and `Juridical`. Use "Legal", not "Juridical". The homepage
+  Course catalog JSON-LD must point at `courses/*.html`, not COSYplatform;
+  `tests/metadata.test.js` resolves every catalog URL on disk.
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and

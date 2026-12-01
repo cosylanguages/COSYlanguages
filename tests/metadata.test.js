@@ -71,3 +71,17 @@ test('titles and descriptions are unique across indexable pages', () => {
         }
     }
 });
+
+test('the homepage Course catalog points at real course pages', () => {
+    const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+    const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+        .map((match) => JSON.parse(match[1]));
+    const organisation = blocks.find((block) => block['@type'] === 'EducationalOrganization');
+    assert.ok(organisation, 'homepage has no EducationalOrganization JSON-LD');
+    const prefix = 'https://cosylanguages.github.io/COSYlanguages/';
+    for (const course of organisation.hasOfferCatalog.itemListElement) {
+        assert.ok(course.url.startsWith(prefix), `${course.name} points outside this repo: ${course.url}`);
+        const relative = course.url.slice(prefix.length);
+        assert.ok(fs.existsSync(path.join(ROOT, relative)), `${course.name} points at missing ${relative}`);
+    }
+});

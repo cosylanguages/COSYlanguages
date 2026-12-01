@@ -15,8 +15,13 @@ const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
 
 const COPY_FILES = [
     'index.html',
+    'courses/index.html',
     'courses/general.html',
     'courses/spoken.html',
+    'courses/exam-preparation.html',
+    'courses/travelling.html',
+    'courses/professional.html',
+    'courses/relocation.html',
     'languages/en/index.html',
     'languages/fr/index.html',
     'languages/it/index.html',
@@ -38,7 +43,15 @@ const BANNED = [
     /adult students/i,
     /Master conjugation/i,
     /🔒 Student Manual/,
-    /Manual for students/
+    /Manual for students/,
+    /high-intensity/i,
+    /psychological speaking barrier/i,
+    /career confidence/i,
+    /conquer official/i,
+    /oral diagnostic/i,
+    /score optimization/i,
+    /idiomatic fluidity/i,
+    /Juridical/i
 ];
 
 test('public copy does not use mastery or level-brand language', () => {
