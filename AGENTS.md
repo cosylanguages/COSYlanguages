@@ -962,7 +962,12 @@ do not invent sub-brands: titles read "<local learning phrase> · COSYlanguages"
 eyebrow reads "Welcome to COSYlanguages · <Endonym>", and review attributions read
 "COSYlanguages <Endonym>". The old `COSYfrançais` / `COSYitaliano` / `COSYEnglish` /
 `COSYελληνικά` labels and the machine-translated `ТАКОЙрусский` are gone — do not
-reintroduce that pattern when adding a language.
+reintroduce that pattern when adding a language. The five hubs are
+near-copies: keep the course cards, level ceilings and exam names in step. Greek
+prepares for Ellinomatheia, not ΚΠΓ, and every hub addresses adults and teenagers.
+Hero lines describe the range (A0 to C2 or B2) without promising fluency,
+mastery or "exact exam conditions"; card copy says what happens in lessons, not
+what the learner is guaranteed to become.
 
 ## Reference pages under `languages/<code>/`
 
