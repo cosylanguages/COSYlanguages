@@ -3,8 +3,9 @@
  * Unit tests for the shared ecosystem strip (js/ecosystem-strip.js).
  *
  * The strip is the top "🌐 COSYlanguages Ecosystem" bar on every COSYlanguages site except the COSYlanguages hub.
- * These tests assert the canonical link set and order, that the host's own site is left out, and
- * that the member-only links (COSYplatform, COSYmanuals) appear only for signed-in visitors.
+ * These tests assert the canonical link set and order, that the host's own site is left out,
+ * that COSYmanuals is public, and that the member-only COSYplatform link appears only for
+ * signed-in visitors.
  */
 
 const test = require('node:test');
@@ -100,8 +101,8 @@ function load(hostEl, storage = {}, lang = 'en', opts = {}) {
     return { api: context.window.COSY_EcosystemStrip, document, docEl, store, window };
 }
 
-const PUBLIC_KEYS = ['languages', 'events', 'data', 'tools', 'practice', 'games', 'magazine'];
-const MEMBER_KEYS = ['platform', 'manuals'];
+const PUBLIC_KEYS = ['languages', 'events', 'data', 'tools', 'practice', 'games', 'magazine', 'manuals'];
+const MEMBER_KEYS = ['platform'];
 
 function liveSession() {
     return JSON.stringify({ access_token: 'token', refresh_token: 'refresh', expires_at: Math.floor(Date.now() / 1000) + 3600 });
@@ -119,7 +120,7 @@ test('Ecosystem Strip Suite', async (t) => {
         load(host);
         const links = linksOf(host.innerHTML);
         const labels = links.map((l) => l.label.replace(/ [^\s]+$/, '')); // drop trailing emoji
-        assert.deepEqual(labels, ['COSYlanguages', 'COSYevents', 'COSYdata', 'COSYtools', 'COSYpractice', 'COSYgames', 'COSYmagazine']);
+        assert.deepEqual(labels, ['COSYlanguages', 'COSYevents', 'COSYdata', 'COSYtools', 'COSYpractice', 'COSYgames', 'COSYmagazine', 'COSYmanuals']);
     });
 
     await t.test('2. The host\'s own site is left out', () => {
@@ -141,20 +142,20 @@ test('Ecosystem Strip Suite', async (t) => {
         }
     });
 
-    await t.test('4. Signed-out visitors do not see platform or manuals', () => {
+    await t.test('4. Signed-out visitors see manuals but not platform', () => {
         const host = makeHost('events');
         load(host, {});
         const labels = linksOf(host.innerHTML).map((l) => l.label);
         assert.ok(!labels.some((l) => l.includes('COSYplatform')));
-        assert.ok(!labels.some((l) => l.includes('COSYmanuals')));
+        assert.ok(labels.some((l) => l.includes('COSYmanuals')), 'manuals are public');
     });
 
-    await t.test('5. Signed-in visitors also see platform and manuals', () => {
+    await t.test('5. Signed-in visitors also see platform', () => {
         const host = makeHost('events');
         load(host, { 'cosy-auth': liveSession() });
         const labels = linksOf(host.innerHTML).map((l) => l.label);
         assert.ok(labels.some((l) => l.includes('COSYplatform')), 'platform link shown when signed in');
-        assert.ok(labels.some((l) => l.includes('COSYmanuals')), 'manuals link shown when signed in');
+        assert.ok(labels.some((l) => l.includes('COSYmanuals')), 'manuals link stays public');
         assert.equal(linksOf(host.innerHTML).length, PUBLIC_KEYS.length + MEMBER_KEYS.length - 1);
     });
 

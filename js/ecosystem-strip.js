@@ -10,8 +10,8 @@
  *   <div data-ecosystem-strip data-self="events"></div>
  *   <script src="https://cosylanguages.github.io/COSYlanguages/js/ecosystem-strip.js" defer></script>
  *
- * `data-self` (languages|events|data|tools|practice|games|platform|manuals|studio) removes the host's
- * own link. COSYplatform and COSYmanuals are shown only to signed-in visitors; the session is read
+ * `data-self` (languages|events|data|tools|practice|games|magazine|manuals|platform|studio) removes the
+ * host's own link. Only COSYplatform is gated; the session is read
  * from the shared Supabase storage key "cosy-auth" (same key every COSYlanguages site writes), and the bar
  * updates live when the visitor signs in or out in another tab.
  *
@@ -34,13 +34,13 @@
         { key: 'tools',     label: 'COSYtools',     icon: '🔎', url: BASE + 'COSYtools/' },
         { key: 'practice',  label: 'COSYpractice',  icon: '🗣️', url: BASE + 'COSYpractice/' },
         { key: 'games',     label: 'COSYgames',     icon: '🎮', url: BASE + 'COSYgames/' },
-        { key: 'magazine',  label: 'COSYmagazine',  icon: '📰', url: BASE + 'COSYmagazine/' }
+        { key: 'magazine',  label: 'COSYmagazine',  icon: '📰', url: BASE + 'COSYmagazine/' },
+        { key: 'manuals',   label: 'COSYmanuals',   icon: '📖', url: BASE + 'COSYmanuals/' }
     ];
 
     // Gated / account areas, revealed only to signed-in visitors.
     var MEMBER_DESTINATIONS = [
-        { key: 'platform', label: 'COSYplatform', icon: '🧑‍🏫', url: BASE + 'COSYplatform/' },
-        { key: 'manuals',  label: 'COSYmanuals',  icon: '📖', url: BASE + 'COSYmanuals/' }
+        { key: 'platform', label: 'COSYplatform', icon: '🧑‍🏫', url: BASE + 'COSYplatform/' }
     ];
 
     var AUTH_STORAGE_KEY = 'cosy-auth';

@@ -1,0 +1,76 @@
+/**
+ * tests/content-voice.test.js
+ * The public copy should welcome adults and teenagers, describe level in CEFR
+ * terms, and avoid mastery language. Interface dictionaries also must not carry
+ * vocabulary topic labels: those belong to COSYdata.
+ */
+
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.join(__dirname, '..');
+const read = (file) => fs.readFileSync(path.join(root, file), 'utf8');
+
+const COPY_FILES = [
+    'index.html',
+    'courses/general.html',
+    'courses/spoken.html',
+    'languages/en/index.html',
+    'languages/fr/index.html',
+    'languages/it/index.html',
+    'languages/ru/index.html',
+    'languages/el/index.html',
+    'login.html',
+    'js/core/engine.js',
+    'data/ui/en.json',
+    'data/ui/fr.json',
+    'data/ui/it.json',
+    'data/ui/ru.json',
+    'data/ui/el.json'
+];
+
+const BANNED = [
+    /Baby level/i,
+    /Professor level/i,
+    /real adult life/i,
+    /adult students/i,
+    /Master conjugation/i,
+    /🔒 Student Manual/,
+    /Manual for students/
+];
+
+test('public copy does not use mastery or level-brand language', () => {
+    const hits = [];
+    for (const file of COPY_FILES) {
+        const source = read(file);
+        for (const pattern of BANNED) {
+            if (pattern.test(source)) hits.push(`${file}: ${pattern}`);
+        }
+    }
+    assert.deepEqual(hits, []);
+});
+
+test('the five UI dictionaries share one key set', () => {
+    const langs = ['en', 'fr', 'it', 'ru', 'el'];
+    const keys = Object.fromEntries(langs.map((lang) => [lang, Object.keys(JSON.parse(read(`data/ui/${lang}.json`)))]));
+    for (const lang of langs.slice(1)) {
+        assert.deepEqual(keys[lang].sort(), keys.en.sort(), `${lang} keys differ from en`);
+    }
+});
+
+test('UI dictionaries contain no vocabulary topic keys', () => {
+    const themeUiKeys = new Set(['theme_switched_dark', 'theme_switched_light']);
+    for (const file of fs.readdirSync(path.join(root, 'data/ui')).filter((name) => name.endsWith('.json'))) {
+        const dictionary = JSON.parse(read(`data/ui/${file}`));
+        const stray = Object.keys(dictionary).filter((key) => key.startsWith('theme_') && !themeUiKeys.has(key));
+        assert.deepEqual(stray, [], `${file} carries vocabulary topic keys`);
+    }
+});
+
+test('the French interface-language lock notice is translated', () => {
+    const fr = JSON.parse(read('js/i18n/fr.json'));
+    assert.match(fr.lang_locked_notice, /verrouillée/);
+    assert.match(fr.lang_unlocked_notice, /déverrouillée/);
+});

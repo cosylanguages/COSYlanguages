@@ -42,7 +42,7 @@ COSYevents and COSYgames already exist as companion repositories. The remaining 
     │               │                │                │               │
 ┌───▼───────────┐ ┌─▼─────────────┐ ┌▼──────────────┐ ┌▼─────────────┐ ┌▼─────────────┐
 │   COSYevents  │ │   COSYgames   │ │   COSYstudio   │ │ COSYcourses │ │COSYclassroom│
-│ (Clubs/Nights)│ │(Minigames App)│ │(Print Studio) │ │(Course Path)│ │(Teacher Sync)│
+│ (Clubs/Nights)│ │(Minigames App)│ │ (Content OS)  │ │(Course Path)│ │(Teacher Sync)│
 └───────────────┘ └───────────────┘ └───────────────┘ └─────────────┘ └─────────────┘
 ```
 
@@ -52,9 +52,10 @@ COSYevents and COSYgames already exist as companion repositories. The remaining 
 ### 2. `COSYgames` (`github.com/cosylanguages/COSYgames`)
 * **Migration Status:** Companion repository exists and is linked from the public hub. No `COSYgames/` source or `games/` page tree is present in this checkout; retain only intentional shared integrations.
 
-### Candidate 3: Proposed `COSYstudio`
-* **What it is:** The pedagogical print studio and physical resource builder (`print-studio/`, including `print-boardgame.html`, `print-cards.html`, `print-zine.html` and `print-box.html`). The old `monthly-zine-issue-1.html` route is now a redirect to the October 2026 COSYmagazine issue catalog; the print-zine generator stays here. The previously proposed `apps/print-studio/` and root-level `print-*.html` paths do not exist.
-* **Why extract to a separate repo:** A standalone web app for teachers and self-learners to generate, customize, and print physical learning zines, flashcard boxes, boardgames, and PDF grammar cheatsheets.
+### 3. `COSYstudio` (exists; print surface not extracted)
+* **What it is today:** A public TypeScript content-OS specification and library. It is not a static print host.
+* **Print tools:** The pedagogical print studio and physical resource builder remain in `print-studio/` (`print-boardgame.html`, `print-cards.html`, `print-zine.html`, `print-box.html`). The old `monthly-zine-issue-1.html` route redirects to the October 2026 COSYmagazine issue catalog. The previously proposed `apps/print-studio/` and root-level `print-*.html` paths do not exist.
+* **Why not move the pages yet:** Moving `print-studio/` into a package repository would make it serve GitHub Pages. Keep the product here until COSYstudio publishes a real print surface; see `docs/CONTENT_OWNERSHIP.md`.
 
 ### Candidate 4: Proposed `COSYcourses`
 * **What it is:** A possible future home for the course entry pages currently under `courses/`. The proposed `apps/premium-courses/` and root `curriculum/` paths are absent, so this checkout does not currently demonstrate a separate syllabus application to move.
@@ -73,12 +74,16 @@ Once standalone sub-products are extracted into their own repositories, **`COSYl
 ### 1. Unified Multi-Product Ecosystem Gateway
 * **Central Directory & Hub:** Serves as the landing portal introducing the COSYlanguages philosophy ("Slow-Tech", privacy-first, zero translation fallback).
 * **Ecosystem Navigator Bar:** A header component providing quick access across all COSYlanguages web apps:
-  - 🌐 **COSYlanguages:** Core Hub & CEFR Textbooks
-  - 🛠️ **COSYtools:** Conjugators, Gender & Regime Reference
-  - 🗣️ **COSYevents:** Speaking Clubs & Multimedia Nights
-  - 🎮 **COSYgames:** Practice Minigames Hub
-  - 🖨️ **COSYstudio:** Printable Zines & Flashcard Studio
-  - 📚 **COSYcourses:** Structured Syllabus Pathways
+  - 🌐 **COSYlanguages:** Core hub, courses and CEFR textbooks
+  - 🎉 **COSYevents:** Speaking clubs and multimedia nights
+  - 📊 **COSYdata:** Vocabulary and machine-readable data
+  - 🔎 **COSYtools:** Dictionaries, conjugation, gender and case
+  - 🗣️ **COSYpractice:** Daily speaking and writing practice
+  - 🎮 **COSYgames:** Practice minigames hub
+  - 📰 **COSYmagazine:** Articles, guides and podcast
+  - 📖 **COSYmanuals:** Grammar manuals and textbooks (public)
+  - 🧑‍🏫 **COSYplatform:** Courses, classroom and student accounts (members)
+  - 🖨️ **Print Studio:** Printable zines and flashcards, parked in this gateway
 
 ### 2. Companion Textbooks Entry
 * Interactive textbooks are hosted by the separate COSYmanuals repository, not in a local `manuals/` directory here. COSYlanguages should maintain clear links to the manuals available for the ecosystem's 14 registered languages.

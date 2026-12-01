@@ -3,14 +3,6 @@
  * Master single-source-of-truth language registry for COSYlanguages.
  */
 
-window.TRANSLATION_MAP = {
-    'en': 'js/data/germanic/en/translations.js',
-    'fr': 'js/data/romance/fr/translations.js',
-    'it': 'js/data/romance/it/translations.js',
-    'ru': 'js/data/slavic/ru/translations.js',
-    'el': 'js/data/hellenic/el/translations.js'
-};
-
 // Master language registry (5 official languages).
 // status: 'active' (lessons offered)
 // groupLessons: true (group lessons offered in en, fr, it, ru)
@@ -268,5 +260,3 @@ Object.defineProperty(window, 'COSY_COMING_SOON_LANGUAGES', {
     configurable: true,
     enumerable: true
 });
-
-window.COSY_LANGUAGES_WITH_DATA = window.COSY_LANGUAGES.filter(l => l.hasFreeVocabulary || l.has_data);

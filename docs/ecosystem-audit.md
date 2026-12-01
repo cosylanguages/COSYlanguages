@@ -78,7 +78,7 @@ This audit evaluates:
   template's English default as the last resort.
 
 ### 2.4 Design System & Token Duplication
-- **Issue**: Design tokens (colors, typography, radii, shadows) reside in `css/tokens.css` and base layout styles in `css/base.css`, `css/components.css`, and `css/shared-nav.css`.
+- **Issue**: Design tokens (colors, typography, radii, shadows) reside in `shared/css/tokens.css` and base layout styles in `css/base.css`, `css/components.css`, and `css/shared-nav.css`.
 - **Impact**: Sub-apps (`COSYgames`, `COSYtools`, `COSYevents`) host independent copies of `tokens.css`. Changes to brand colors (e.g., `--sage`, `--cream`) risk visual drifting if external repos aren't synchronized.
 
 ---
@@ -94,25 +94,15 @@ This audit evaluates:
 - **Prerequisite**: Data security **must** be enforced at the database level via Supabase **Row Level Security (RLS)** policies on tables (`profiles`, `enrollments`, `courses`).
 - **Recommendation**: Ensure RLS is strictly enabled on all tables in Supabase so that possession of the public anon key does not grant unauthorized write or read access to private student data.
 
-### 3.2 Client-Side Access Control & Role Masking
-- **Finding**: In `js/core/config.js`, the function `isManualsAuthorized()` checks whether a user is an admin or authorized reader:
-  ```javascript
-  function isManualsAuthorized(authContext) {
-    if (typeof window !== "undefined") {
-      const role = localStorage.getItem("cosy_user_role");
-      if (role === "admin") return true;
-    }
-    return false;
-  }
-  ```
-- **Risk Assessment**: **Medium (Client-side Gatekeeping)**.
-  - Since GitHub Pages is a static host, client-side role checks in `localStorage` can be easily bypassed by modifying `localStorage.setItem('cosy_user_role', 'admin')` in browser dev tools.
-- **Mitigation**: `COSYmanuals` and `COSYplatform` must not rely solely on `config.js` or `localStorage` to guard sensitive content. Gated content must either be decrypted on the client using authenticated Supabase JWTs or served via authenticated edge workers/functions.
+### 3.2 Client-Side Access Control & Role Masking (resolved for manuals)
+- **Finding (historical)**: `js/core/config.js` carried an `isManualsAuthorized()` helper that read `cosy_user_role` from `localStorage` and nulled the manuals URL for everyone else. The manuals became public on 2026-11-16, so the helper and the URL mask are gone. COSYmanuals is now listed publicly in the ecosystem strip, the mega-menu, the Comparative Atlas and the Greek hub.
+- **Risk Assessment**: **Medium for COSYplatform only**. GitHub Pages is a static host, so client-side role checks can be bypassed by editing `localStorage` in browser dev tools.
+- **Mitigation**: `COSYplatform` must not rely on `config.js` or `localStorage` to guard sensitive content. Gated content must either be decrypted on the client using authenticated Supabase JWTs or served via authenticated edge workers/functions. The gateway's sign-in page is only an entry point, not an access control layer.
 
 ### 3.3 JWT Storage in LocalStorage
 - **Finding**: `cosy-auth` and `cosy_user` are saved in `window.localStorage`.
 - **Risk Assessment**: **Low/Standard for SPAs**. Vulnerable to Cross-Site Scripting (XSS) if third-party scripts are injected.
-- **Mitigation**: `COSYlanguages` currently avoids third-party tracking or ad scripts, uses self-hosted fonts, and enforces SRI (Subresource Integrity) on every CDN script (`@supabase/supabase-js` on login and the two Three.js files on the Comparative Atlas).
+- **Mitigation**: `COSYlanguages` currently avoids third-party tracking or ad scripts, uses self-hosted fonts, and enforces SRI (Subresource Integrity) on the CDN scripts (`@supabase/supabase-js` on login and Three.js on the Comparative Atlas).
 
 ### 3.4 Separation of Client and Server Logic
 - **Status**: **Strictly Separated**. `COSYlanguages` operates entirely as a static presentation and routing gateway. It contains zero server-side node logic or secret environment variables.

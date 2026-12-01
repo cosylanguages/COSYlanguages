@@ -1,13 +1,13 @@
-# COSYlanguages Print Studio Staging Area
+# COSYlanguages Print Studio
 
-This directory (`print-studio/`) serves as the consolidated staging area for all pedagogical print tools, flashcard generators, pocket zines, box models, and boardgame builders in the COSYlanguages ecosystem.
+This directory (`print-studio/`) holds the pedagogical print tools, flashcard generators, pocket zines, box models and board-game builders.
 
-## Migration Notice
-Per **DUP-003** in `docs/ecosystem-audit.md` and `docs/ECOSYSTEM_ARCHITECTURE.md`, the print tools in this directory are staged for migration into a dedicated standalone repository: **COSYstudio** (`https://github.com/cosylanguages/COSYstudio`).
+## Ownership
+Print Studio is deliberately parked in the gateway. COSYstudio's public repository is a TypeScript content-OS specification and library, not a static print host, so moving these pages there would make a package repository serve GitHub Pages. See `docs/CONTENT_OWNERSHIP.md` for the decision and the conditions for a future move.
 
 The editorial issue is a different product: the old `monthly-zine-issue-1.html`
-route now redirects to the October 2026 **COSYmagazine** issue catalog. The gateway
-keeps no editorial copy. See `docs/CONTENT_OWNERSHIP.md`.
+route redirects to the October 2026 **COSYmagazine** issue catalog. The gateway
+keeps no editorial copy.
 
 ## Consolidated Sub-Applications & Tools
 - `index.html`: Print Studio hub; links every generator.

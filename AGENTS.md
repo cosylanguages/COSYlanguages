@@ -717,9 +717,11 @@ COSYlanguages hub. Sibling repos load it cross-origin and mount it with
 `<div data-ecosystem-strip data-self="events">`; `data-self` (the repo's key) drops
 the host's own link, `data-lang` localises the brand. The public links, in
 canonical order, are COSYlanguages · COSYevents · COSYdata · COSYtools ·
-COSYpractice · COSYgames; COSYplatform and COSYmanuals are appended only for
-signed-in visitors (shared Supabase key `cosy-auth`). Do not hand-write the bar in
-a sibling repo — mount this component instead. Tests: `tests/ecosystem-strip.test.js`.
+COSYpractice · COSYgames · COSYmagazine · COSYmanuals; only COSYplatform is
+appended for signed-in visitors (shared Supabase key `cosy-auth`). COSYmanuals
+became public on 2026-11-16, so do not re-gate it in the strip, the mega-menu,
+`config.js` or page copy. Do not hand-write the bar in a sibling repo — mount this
+component instead. Tests: `tests/ecosystem-strip.test.js`, `tests/manual-access.test.js`.
 
 ### Chrome rendered by JavaScript
 

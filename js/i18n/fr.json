@@ -176,8 +176,8 @@
     "page_x_of_y": "Page {current} sur {total}",
     "script_teleprompter": "📜 Téléprompteur"
   },
-  "lang_locked_notice": "🔒 Device language locked! Interface language is fixed.",
-  "lang_unlocked_notice": "🔓 Device language unlocked! You can now switch languages.",
+  "lang_locked_notice": "🔒 Langue de l’interface verrouillée ! Elle ne changera plus automatiquement.",
+  "lang_unlocked_notice": "🔓 Langue de l’interface déverrouillée ! Vous pouvez maintenant changer de langue.",
   "print": {
     "title": "Créez quelque chose que l'on peut tenir",
     "lead": "Le papier est une façon calme et conviviale de pratiquer ensemble. Imprimez des cartes, pliez un mini-zine, construisez une boîte Leitner ou jouez à un jeu de conversation autour de la table.",

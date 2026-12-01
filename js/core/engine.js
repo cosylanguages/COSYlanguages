@@ -170,10 +170,17 @@ const COSY_ECOSYSTEM_MENU = [
                 href: 'https://cosylanguages.github.io/COSYdata/'
             },
             {
+                key: 'manuals',
+                title: 'Manuals',
+                icon: '📚',
+                promise: 'Grammar manuals, textbooks and guides',
+                href: 'https://cosylanguages.github.io/COSYmanuals/'
+            },
+            {
                 key: 'tools',
                 title: 'Verb & Preposition Library',
                 icon: '🔎',
-                promise: 'Master conjugation & preposition patterns',
+                promise: 'Practise conjugation & preposition patterns',
                 href: 'https://cosylanguages.github.io/COSYtools/'
             },
             {
@@ -201,15 +208,7 @@ const COSY_ECOSYSTEM_MENU = [
                 title: 'Student Platform',
                 icon: '🎓',
                 promise: 'Your personal course dashboard',
-                href: 'login.html?redirect=https://cosylanguages.github.io/COSYplatform/&note=This%20area%20is%20for%20enrolled%20students.&v=20261125-1',
-                isGated: true
-            },
-            {
-                key: 'manuals',
-                title: 'Manuals',
-                icon: '📚',
-                promise: 'Full lesson materials & guides',
-                href: 'login.html?redirect=https://cosylanguages.github.io/COSYmanuals/&note=This%20area%20is%20for%20enrolled%20students.&v=20261125-1',
+                href: 'login.html?redirect=https://cosylanguages.github.io/COSYplatform/&note=This%20area%20is%20for%20enrolled%20students%2C%20teachers%20and%20the%20founder.&v=20261130-1',
                 isGated: true
             }
         ]
@@ -779,6 +778,7 @@ function ensureSSOLoaded() {
     if (onLoginPage && !window.supabase && !document.querySelector('script[src*="supabase-js"]')) {
         const sbScript = document.createElement('script');
         sbScript.src = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1';
+        sbScript.integrity = 'sha384-YieCqqg9gQufX7+5HcFvCEg/n3KUEdl8/Jb+A6J0npf1mB740VayvwKjTrtCeUoy';
         sbScript.crossOrigin = 'anonymous';
         sbScript.onload = loadSSO;
         document.head.appendChild(sbScript);

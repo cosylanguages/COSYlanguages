@@ -1,5 +1,13 @@
 # Ecosystem review, November 2026
 
+> **Status, 2026-11-30.** Several gateway gaps named below are now closed:
+> `about/method.html`, `about/teachers.html`, `about/clubs.html`, `about/teens.html`
+> exist, and the Coming Soon page carries a nine-language taster. COSYmanuals is public in the ecosystem
+> strip, the mega-menu, `config.js`, the Comparative Atlas and the Greek hub. The
+> remaining gateway gaps are the flag-based language identity, the missing
+> community/learner-voices page, the teen pricing/safeguarding detail, and JSON-LD
+> coverage outside the course, about and home pages.
+
 A product, content and philosophy review of the COSYlanguages ecosystem. It is written
 for the people who build and teach in it, not as a scorecard. The question behind every
 section is the same: does this help a nervous adult or teenager open their mouth in a new
@@ -39,16 +47,18 @@ What is thin is the part the philosophy depends on:
 2. **Speaking clubs are called a main product, but the public calendar contains one event,
    in English, with sessions dated May 2025.** A visitor who clicks "Speaking clubs & live
    events" finds a stale shelf, not a community.
-3. **Teenagers are welcomed in the philosophy and excluded by the course copy.** The about
-   page says adults and teenagers are welcome; the general and spoken course pages say
-   "adult learners" and "designed for adults". The curriculum schema has an
-   `ageAdaptation` field, but it reaches 506 English lessons and zero decks.
-4. **Monolingual immersion is a badge, not an explained method.** The about page carries
-   "Monolingual Immersion" at the top and never explains how a lesson works when the
-   learner does not understand a word.
-5. **Teachers are invisible.** The homepage says "teachers who love what they teach", but
-   there is no teacher page, no teacher voice note, no language-learning story. Six reviews
-   carry the entire human proof, and all six come from one teacher's students.
+3. **Teenagers were welcomed in the philosophy and excluded by the course copy.** The about
+   page said adults and teenagers are welcome; the general and spoken course pages said
+   "adult learners" and "designed for adults". The course copy has been corrected and
+   `about/teens.html` now exists. The curriculum schema has an `ageAdaptation` field, but
+   it still reaches 506 English lessons and zero decks.
+4. **Monolingual immersion was a badge without an explained method.** The about page
+   carried "Monolingual Immersion" at the top and did not explain how a lesson works when
+   the learner does not understand a word. `about/method.html` now explains it.
+5. **Teachers were invisible.** The homepage said "teachers who love what they teach", but
+   there was no teacher page, no teacher voice note, no language-learning story.
+   `about/teachers.html` now carries the founder story and the shared teaching standards;
+   individual voice notes remain the next step.
 6. **The magazine is strong but lopsided.** 78 of 126 posts are "Words" listicles; the
    "Learner Voices & Community" desk has zero posts.
 7. **The platform has 36 written-but-unbuilt courses and 23 placeholder manifest entries.**
@@ -123,31 +133,32 @@ It is fast, accessible and well tested.
 
 **What is missing.**
 
-- **Nine languages have no hub.** German, Spanish, Portuguese, Armenian, Georgian, Tatar,
-  Bashkir, Chuvash and Breton exist only on `languages/coming-soon.html`. The card shows a
-  code badge, native name, "Lessons in preparation", a free-vocabulary link and an email
-  box. That is a dead end for a language lover.
-- **The coming-soon card is not a taster.** The ecosystem already has, for every one of
+- **Nine languages had no hub.** German, Spanish, Portuguese, Armenian, Georgian, Tatar,
+  Bashkir, Chuvash and Breton exist only on `languages/coming-soon.html`. At review time
+  the card showed a code badge, native name, "Lessons in preparation", a free-vocabulary
+  link and an email box. It is still not a full hub, but the page now carries a taster.
+- **The coming-soon card is now a taster.** The ecosystem already has, for every one of
   those nine languages, vocabulary in COSYdata, grammar and vocabulary pages in
-  COSYmanuals, magazine posts, and usually a game and a COSYworld language. A taster page
-  could show a greeting, the alphabet or script, three phrases, one sound, one grammar
-  quirk and links to the manual, magazine and practice. That would turn nine dead ends
-  into nine doorways without building a course.
+  COSYmanuals, magazine posts, and usually a game and a COSYworld language. The card now
+  shows a greeting, the script note and three phrases; the next step is to link each
+  taster to the manual, magazine and practice. That would turn nine dead ends into nine
+  doorways without building a course.
 - **The homepage is a sales page, not a community page.** It leads with price, course
   types and "40% of every session is speaking". The philosophy, the teachers, the clubs,
   the learner stories and the free tools are below the fold or absent.
-- **Teachers are invisible.** There is no "Meet the teachers" page. Six reviews mention
-  James; a visitor cannot see who else teaches, what languages they love, or how they
-  teach. A teacher page with a short voice note, a favourite word, a language-learning
-  story and availability would do more for trust than another testimonial carousel.
-- **No method page.** The about page has a "Monolingual Immersion" badge but no
-  explanation. A `method.html` should answer: Why no translation? What happens when I am
-  stuck? How do pictures, gestures, cognates, synonyms and circumlocution work? How is
-  this like learning as a child, and how is it adapted for adults and teens? What does a
-  first lesson look like?
-- **No teen pathway.** The course pages describe adults. There is no teen course, no
-  parent/guardian page, no safeguarding note, no teen club, no teen rate. The curriculum
-  schema already has `ageAdaptation` with `teens`, so the content model is ready.
+- **Teachers were invisible; a page now exists.** `about/teachers.html` explains who
+  teaches, what they share and how to join the team. The next step is a short voice note
+  or favourite word per teacher; the page is honest that additional profiles will be
+  added as the team grows.
+- **The method page now exists.** `about/method.html` answers: Why no translation? What
+  happens when I am stuck? How do pictures, gestures, cognates, synonyms and
+  circumlocution work? How is this like learning as a child, and how is it adapted for
+  adults and teens? What does a first lesson look like?
+- **The teen pathway now exists in part.** `about/teens.html` explains courses, separate
+  teen clubs and what parents and guardians need to know, and the course pages now name
+  adults and teens. There is still no teen-specific course page, teen rate or published
+  safeguarding policy; the curriculum schema already has `ageAdaptation` with `teens`, so
+  the content model is ready.
 - **Flags are inconsistent and sometimes essentialist.** Five active languages have
   national flags; four upcoming languages have no icon; the code badge is the only
   consistent element. A language is not a country: English is not only the UK, Spanish is

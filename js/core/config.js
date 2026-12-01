@@ -84,36 +84,9 @@
   }
 
   /**
-   * Check whether current user is authorized to view restricted COSYmanuals endpoints.
-   * @param {Object} [authContext]
-   * @returns {boolean}
-   */
-  function isManualsAuthorized(authContext) {
-    if (authContext) {
-      return authContext.isAdmin === true;
-    }
-
-    if (typeof window !== "undefined") {
-      try {
-        if (window.COSY_USER && window.COSY_USER.role === "admin") {
-          return true;
-        }
-        const role = window.localStorage ? window.localStorage.getItem("cosy_user_role") : null;
-        if (role === "admin") {
-          return true;
-        }
-      } catch (e) {
-        // Fail safely on storage access errors
-      }
-    }
-
-    return false;
-  }
-
-  /**
    * Resolve all ecosystem base URLs for given env and context.
    * @param {Object} [options]
-   * @returns {Object} Map of repo keys to base URLs (or null for unauthorized restricted repos)
+   * @returns {Object} Map of repo keys to base URLs
    */
   function getEcosystemConfig(options) {
     options = options || {};
@@ -161,11 +134,6 @@
         result[key] = null;
       }
     });
-
-    // Security check: Restricted COSYmanuals access check
-    if (!options.allowRestricted && !isManualsAuthorized(options.auth)) {
-      result.COSYmanuals = null;
-    }
 
     return result;
   }
@@ -246,7 +214,6 @@
     DEV_URLS,
     PREVIEW_URLS,
     detectEnvironment,
-    isManualsAuthorized,
     getEcosystemConfig,
     getRepoUrl,
     joinRoute,

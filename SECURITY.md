@@ -24,11 +24,11 @@ To protect our open-source ecosystem, the following security standards must be s
 
 ### B. Branch Protections & Access Control
 *   **Protected `main` Branch:** Direct pushes to the `main` branch should be restricted. All code changes must proceed through Pull Requests (PRs).
-*   **Mandatory Status Checks:** Configure PR rules to require the unit tests in `tests/` (`node --test tests/placement.test.js tests/daily-strip.test.js`) and HTML validation (`npx html-validate '**/*.html'`) to pass before changes can be merged.
+*   **Mandatory Status Checks:** Configure PR rules to require the full unit suite (`npm test`, which runs `node --test tests/*.test.js`) and the CSS audit (`npm run audit:css`) to pass before changes can be merged.
 *   **Least Privilege Access:** Collaborator permissions must follow the principle of least privilege. Administrative keys and credentials must be restricted to project leads only.
 
 ### C. Dependency Hygiene
-*   **Vulnerability Scanning:** The site itself has no runtime dependencies and no `package.json`; the only third-party code is loaded from CDNs at runtime (Supabase, Three.js, qrcode.js). Keep that set minimal and pinned, and review it whenever a page adds a new CDN `<script>`.
+*   **Vulnerability Scanning:** The site has no runtime npm dependencies; `package.json` only defines local test and audit scripts. Third-party code is loaded from CDNs at runtime (Supabase and Three.js, both with SRI). Keep that set minimal and pinned, and review it whenever a page adds a new CDN `<script>`.
 *   **Keep the Site Static:** Keep production scripts entirely vanilla and static. Do not introduce a bundled framework or build toolchain for the public pages.
 
 ---

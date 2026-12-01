@@ -1,8 +1,8 @@
 # COSYlanguages 🌿
 
-The free, cosy front door to the COSYlanguages ecosystem: language hubs (English, French, Italian, Russian, Greek and more), the course catalogue, a placement quiz, a price calculator, the comparative Atlas and the printable Print Studio.
+The cosy public front door to the COSYlanguages ecosystem: language hubs (English, French, Italian, Russian, Greek and more), the course catalogue, a placement quiz, a price calculator, the comparative Atlas and the printable Print Studio.
 
-Static site, no backend, no build step. Open `index.html` or serve the folder with any static server.
+Static site, no backend, no visitor-facing build step. Serve the folder with any static server (for example `python3 -m http.server`); opening `index.html` directly limits fetch-based data and the service worker.
 
 **Live:** https://cosylanguages.github.io/COSYlanguages/
 
@@ -11,19 +11,20 @@ Static site, no backend, no build step. Open `index.html` or serve the folder wi
 |---|---|
 | [COSYpractice](https://github.com/cosylanguages/COSYpractice) | Free daily practice exercises |
 | [COSYmagazine](https://github.com/cosylanguages/COSYmagazine) | COSYmagazine: articles, guides, podcast |
-| [COSYtools](https://github.com/cosylanguages/COSYtools) | Reference engines: dictionaries, verbs, grammar atlas |
+| [COSYtools](https://github.com/cosylanguages/COSYtools) | Reference engines: dictionaries, conjugation, gender and case; the Comparative Atlas still lives here |
 | [COSYgames](https://github.com/cosylanguages/COSYgames) | Language games |
 | [COSYevents](https://github.com/cosylanguages/COSYevents) | Speaking clubs and live events |
-| [COSYplatform](https://github.com/cosylanguages/COSYplatform) | Paid courses (students) |
-| [COSYmanuals](https://github.com/cosylanguages/COSYmanuals) | Course manuals (students) |
+| [COSYworld](https://github.com/cosylanguages/COSYworld) | Dialogue-engine language game |
+| [COSYplatform](https://github.com/cosylanguages/COSYplatform) | Courses, classroom and student accounts |
+| [COSYmanuals](https://github.com/cosylanguages/COSYmanuals) | Grammar manuals and textbooks (public) |
 | [COSYdata](https://github.com/cosylanguages/COSYdata) | Shared linguistic data |
-| [COSYstudio](https://github.com/cosylanguages/COSYstudio) | Printable study tools (staged from `print-studio/`) |
+| [COSYstudio](https://github.com/cosylanguages/COSYstudio) | Content OS specification; print tools remain in `print-studio/` |
 
 Ecosystem URLs are defined once, in `js/core/config.js`.
 
 ## Structure
 - `index.html`, `courses/`, `languages/<code>/`, `about/`, `comparative/`, `print-studio/` – pages
-- `css/` – design tokens, base styles, `modern.css` (the cosy design layer), self-hosted `fonts/`
+- `css/` – design tokens, base and component styles, `modern.css` plus the home-only `home-modern.css`, self-hosted `fonts/`
 - `data/ui/<lang>.json` – interface translations (`data-translate-key`)
 - `js/core/` – config, nav/engine, i18n, UI behaviour
 - `sw.js` – offline shell (best-effort precache)
@@ -63,7 +64,7 @@ the placement system, the COSYmagazine editorial spec, and privacy notes. The
 product-boundary map is [`docs/CONTENT_OWNERSHIP.md`](docs/CONTENT_OWNERSHIP.md).
 
 ## Notes
-- Fully free for visitors. Supabase is only loaded on `login.html`.
+- The gateway is free to browse; lessons and COSYplatform courses are paid. Supabase is loaded only on `login.html`.
 - Fonts are self-hosted (Fraunces, Literata, Commissioner). The only third-party runtime scripts are Three.js on the Comparative Atlas and Supabase on the login page.
 
 © 2020–2026 COSYlanguages. All rights reserved.
