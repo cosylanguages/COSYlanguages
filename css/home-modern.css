@@ -67,6 +67,28 @@ body.theme-dark.page-home {
   margin: 0 0 1.75rem;
 }
 
+.page-home .community-teaser-quote {
+  max-width: 52ch;
+  margin: 0 0 1.25rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--lamp, #F3C969);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.page-home .community-teaser-quote cite {
+  display: block;
+  margin-top: 0.4rem;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.8rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
 .page-home .hero-method {
   max-width: 46ch;
   margin: -1rem 0 1.5rem;

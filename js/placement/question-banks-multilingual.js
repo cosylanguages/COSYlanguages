@@ -115,7 +115,7 @@ const MULTILINGUAL_QUESTION_BANKS = {
       "band": "A1",
       "difficulty": 2.0,
       "type": "multiple_choice",
-      "question": "J'habite ___ Paris, une très belle ville. 🇫🇷",
+      "question": "J'habite ___ Paris, une très belle ville.",
       "options": [
         "à",
         "en",

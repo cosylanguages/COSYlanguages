@@ -94,3 +94,8 @@ test('the badge is a documented kernel component', () => {
     assert.match(css, /^\.lang-code \{/m, 'components.css has no .lang-code rule');
     assert.match(docs, /^\| `\.lang-code` \|/m, 'COMPONENTS.md does not document .lang-code');
 });
+
+test('placement questions ask about language, not country flags', () => {
+    const bank = fs.readFileSync(path.join(ROOT, 'js', 'placement', 'question-banks-multilingual.js'), 'utf8');
+    assert.ok(!FLAG.test(bank), 'a placement question still uses a national flag');
+});

@@ -197,7 +197,8 @@ It is fast, accessible and well tested.
 5. Nine taster pages under `languages/<code>/` — greeting, script, three phrases, one
    sound, one grammar quirk, one magazine story, one manual page, one practice link.
 6. ✅ `about/community.html` — learner voices from the published reviews, a composite
-   club note, and a word of the week. Linked from the homepage, footer and clubs page.
+   club note, a word of the week and a language family of the month. Linked from the
+   homepage, footer and clubs page.
 7. JSON-LD on course, event, article and teacher pages. ✅ Course pages, the five
    language hubs (`Course` + `inLanguage`), the clubs page (`Service`) and the teachers
    page (`Person`). Individual dated `Event` records remain with COSYevents.

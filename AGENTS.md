@@ -69,8 +69,9 @@ because those pages do not exist; only the free vocabulary is reachable. The lin
 
 The human layer the gateway was missing. Learner voices reuse the public reviews
 already on the homepage; the club section is a composite of club evenings and says
-so; the word of the week is one accurate word with an example. It is linked from
-the homepage, every footer (`footer_community`) and the clubs page. Tests:
+so; the word of the week is one accurate word with an example; the language-family
+card is editorial and should be refreshed monthly. It is linked from the homepage,
+every footer (`footer_community`) and the clubs page. Tests:
 `tests/community.test.js`. The five language hubs also carry `Course` JSON-LD with
 `inLanguage`, guarded by `tests/language-hubs.test.js`.
 
