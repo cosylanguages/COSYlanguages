@@ -520,7 +520,9 @@ footer injection only, which now lives in `js/core/i18n.js`.
   "Course Selection Compass", and the copy avoids "cohort", "coaching",
   "executive" and impossible CEFR promises ("flawless", "effortless", "perfect").
   The Spoken page makes no neuro-linguistic claims, and the Travelling page
-  avoids "zero anxiety", "faux-pas" and "fast-track survival" framing.
+  avoids "zero anxiety", "faux-pas" and "fast-track survival" framing. The
+  Relocation page is about housing, appointments, health, school and neighbours,
+  not "expats", "bureaucracy" or "social integration".
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and

@@ -129,7 +129,18 @@ const BANNED = [
     /bogged down/i,
     /grammar theory/i,
     /executive negotiation/i,
-    /unexpected mishaps/i
+    /unexpected mishaps/i,
+    /Expat/i,
+    /Social Integration/i,
+    /Practical Competencies/i,
+    /Bureaucracy/i,
+    /Neighborhood/i,
+    /Vital Wellbeing/i,
+    /Thriving Locally/i,
+    /translation coordinators/i,
+    /social isolation/i,
+    /administrative jargon/i,
+    /Pillars of/i
 ];
 
 test('public copy does not use mastery or level-brand language', () => {
