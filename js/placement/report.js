@@ -125,7 +125,7 @@
           </div>
           <div class="skill-card-band">${band}</div>
           <div style="font-size: 0.9rem; color: var(--ink-soft); margin-top: 0.4rem;">
-            ${tr('report.evidence', 'Based on: {text} · {n} item/task', { text: scoreText(item), n: item.evidenceCount || 0 })}
+            ${tr('report.evidence', 'Based on: {text} · {n} item(s)', { text: scoreText(item), n: item.evidenceCount || 0 })}
           </div>
         </div>
       `;
@@ -177,7 +177,7 @@
         <div class="report-wrapper" style="padding: 1rem;">
           <div style="text-align: center; margin-bottom: 2rem;">
             <h1 style="font-family: var(--font-serif); color: var(--sage-dark); font-size: 2rem; margin-bottom: 0.25rem;">
-              ${tr('report.title', 'COSYlanguages Assessment Report 🌿')}
+              ${tr('report.title', 'COSYlanguages check report 🌿')}
             </h1>
             <div style="font-size: 0.95rem; color: var(--ink-soft);">
               ${tr('report.meta', 'Date: {date} | Language: {lang} | Purpose: {purpose}', {

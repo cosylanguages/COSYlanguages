@@ -177,7 +177,7 @@ describe('Placement page wiring', () => {
     global.window = {};
     try {
       const html = Report.generateReportHTML(data);
-      assert.ok(html.includes('COSYlanguages Assessment Report'));
+      assert.ok(html.includes('COSYlanguages check report'));
       assert.ok(html.includes('Confidence:'));
     } finally {
       global.window = previous;

@@ -177,6 +177,12 @@ Invariants that were broken before and must not regress:
   `code` + `params` (`scoreCode`, `diag.*`, `rec.*`), keeping the English `text`
   fields for other consumers. Unknown language codes fall back to English.
   Tests: `tests/placement-i18n.test.js`.
+- **The chrome is a friendly check, not an assessment.** "Adaptive" is internal;
+  learners see a check that changes as they answer. "Rubric" becomes "What we
+  looked at", "band estimate" becomes "level estimate", "lexical range" becomes
+  "range of vocabulary", "productive writing ability" becomes "your writing".
+  The English table and the fallbacks in `report.js` must say the same thing, or
+  a missing string table reverts to the old voice.
 
 ## Hybrid section (retired)
 
@@ -515,6 +521,9 @@ footer injection only, which now lives in `js/core/i18n.js`.
 ## Conventions
 
 - Keep changes additive and minimal; do not delete existing functionality.
+- Privacy copy spells storage keys and domains as `<code>…</code>`, never as
+  Markdown backticks: this site has no Markdown step, so a backtick renders
+  literally. The same applies to any page copy that quotes an identifier.
 - **Heading levels follow the outline.** A page has one `h1`; section headings are
   `h2`; card titles are `h3`; footer column titles are `h2`. `tests/a11y.test.js`
   fails on any skip, so when promoting a card title, move its CSS size rule with

@@ -149,13 +149,13 @@
         <h2><span data-translate-key="privacy_h_third">Where your browser connects</span></h2>
         <p>The fonts (Fraunces, Literata and Commissioner) are served from this site, so reading a page does not send your address to Google or another font provider. When you open or follow links on COSYlanguages, your browser can contact these external domains:</p>
         <ul>
-            <li><strong>WhatsApp (`wa.me`):</strong> Contact links for questions and course bookings.</li>
-            <li><strong>Telegram (`t.me`):</strong> Public channel and direct message contact links.</li>
-            <li><strong>COSYlanguages Ecosystem Repositories (`cosylanguages.github.io`):</strong> Links and data fetches to companion ecosystem sites including COSYtools, COSYgames, COSYevents, COSYmanuals, COSYdata, and COSYplatform.</li>
-            <li><strong>Supabase (`iajkejcmoykubthlwfra.supabase.co`, sign-in only):</strong> The sign-in page sends the submitted email and password to Supabase Auth. After sign-in, it requests the account's `role` from the `profiles` table. The Supabase client can persist an authentication session in browser storage.</li>
-            <li><strong>jsDelivr (`cdn.jsdelivr.net`):</strong> Delivers the Supabase JavaScript client on the sign-in page, and the Three.js OrbitControls add-on on the comparative page.</li>
-            <li><strong>cdnjs (`cdnjs.cloudflare.com`):</strong> Delivers the Three.js library used by the comparative Atlas page.</li>
-            <li><strong>Outbound content links:</strong> The language hubs and resource lists link out to third-party sites such as dictionaries (WordReference, Collins, Larousse, Treccani, Forvo), streaming and radio (Radio Garden, TV Garden, ARTE, BBC, PBS, RaiPlay), and shopping or property marketplaces. These are ordinary links: your browser contacts those domains only if you click them, and each site then applies its own privacy policy.</li>
+            <li><strong>WhatsApp (<code>wa.me</code>):</strong> Contact links for questions and course bookings.</li>
+            <li><strong>Telegram (<code>t.me</code>):</strong> Public channel and direct message contact links.</li>
+            <li><strong>COSYlanguages ecosystem repositories (<code>cosylanguages.github.io</code>):</strong> Links and data fetches to companion ecosystem sites including COSYtools, COSYgames, COSYevents, COSYmanuals, COSYdata, and COSYplatform.</li>
+            <li><strong>Supabase (<code>iajkejcmoykubthlwfra.supabase.co</code>, sign-in only):</strong> The sign-in page sends the submitted email and password to Supabase Auth. After sign-in, it requests the account's <code>role</code> from the <code>profiles</code> table. The Supabase client can keep your sign-in in browser storage.</li>
+            <li><strong>jsDelivr (<code>cdn.jsdelivr.net</code>):</strong> Delivers the Supabase JavaScript client on the sign-in page, and the Three.js OrbitControls add-on on the comparative page.</li>
+            <li><strong>cdnjs (<code>cdnjs.cloudflare.com</code>):</strong> Delivers the Three.js library used by the comparative Atlas page.</li>
+            <li><strong>Links to other sites:</strong> The language hubs and resource lists link out to third-party sites such as dictionaries (WordReference, Collins, Larousse, Treccani, Forvo), streaming and radio (Radio Garden, TV Garden, ARTE, BBC, PBS, RaiPlay), and shopping or property marketplaces. These are ordinary links: your browser contacts those domains only if you click them, and each site then applies its own privacy policy.</li>
         </ul>
     </section>
 
@@ -163,17 +163,17 @@
         <h2><span data-translate-key="privacy_h_storage">What this site saves in your browser</span></h2>
         <p>This site saves your learning state in your browser, so it is still there next time. All COSYlanguages sites share the <code>cosylanguages.github.io</code> origin, so companion sites can add their own keys under the same origin. These are the keys this site reads or writes:</p>
         <ul>
-            <li><code class="storage-key">cosy-streak</code> &amp; <code class="storage-key">practice_streak</code>: Active daily practice streak count, kept in sync with COSYpractice.</li>
+            <li><code class="storage-key">cosy-streak</code> &amp; <code class="storage-key">practice_streak</code>: Your daily practice streak, kept in sync with COSYpractice.</li>
             <li><code class="storage-key">cosy-last-practice</code> &amp; <code class="storage-key">dc_last_completed</code>: Date of your last completed practice session and daily challenge.</li>
-            <li><code class="storage-key">cosy_total_points</code>: Total accumulated CL Points, read from the value COSYpractice writes.</li>
+            <li><code class="storage-key">cosy_total_points</code>: Your total CL Points, read from the value COSYpractice writes.</li>
             <li><code class="storage-key">cosy.theme</code> &amp; <code class="storage-key">cosy_theme</code>: Dark / light theme choice.</li>
-            <li><code class="storage-key">cosy_ui_lang</code>, <code class="storage-key">cosy_last_language</code> &amp; <code class="storage-key">cosy_ui_lang_locked</code>: Interface language choice and language-lock state.</li>
-            <li><code class="storage-key">cosy.pinnedLang</code> &amp; <code class="storage-key">cosy.dailyLevel</code>: Pinned language and daily-strip level selection.</li>
-            <li><code class="storage-key">cosy_placement_session</code>: In-progress placement check answers.</li>
-            <li><code class="storage-key">cosy.we.*</code>: Word Explorer view preferences (selected language, tab and filter state).</li>
-            <li><code class="storage-key">cosy_ecosystem_urls</code>: Local overrides for companion-site URLs.</li>
-            <li><code class="storage-key">cosy-auth</code>, <code class="storage-key">cosy_user</code>, <code class="storage-key">cosy_user_role</code> &amp; <code class="storage-key">cosy_user_lang</code> (sign-in only): Supabase session token and the signed-in account's profile, role and language.</li>
-            <li><code class="storage-key">cosy_audience_preference</code>, <code class="storage-key">cosy_accessibility_text_scale</code> &amp; <code class="storage-key">cosy_accessibility_reduced_motion</code>: Optional audience mode and accessibility choices (text size, reduced motion). Stored only in this browser; never includes age or identity.</li>
+            <li><code class="storage-key">cosy_ui_lang</code>, <code class="storage-key">cosy_last_language</code> &amp; <code class="storage-key">cosy_ui_lang_locked</code>: Your interface language and whether it is locked.</li>
+            <li><code class="storage-key">cosy.pinnedLang</code> &amp; <code class="storage-key">cosy.dailyLevel</code>: Your pinned language and daily level.</li>
+            <li><code class="storage-key">cosy_placement_session</code>: Answers from a placement check in progress.</li>
+            <li><code class="storage-key">cosy.we.*</code>: Word Explorer preferences: selected language, tab and filters.</li>
+            <li><code class="storage-key">cosy_ecosystem_urls</code>: Local overrides for companion-site addresses.</li>
+            <li><code class="storage-key">cosy-auth</code>, <code class="storage-key">cosy_user</code>, <code class="storage-key">cosy_user_role</code> &amp; <code class="storage-key">cosy_user_lang</code> (sign-in only): Your Supabase session and the signed-in account's profile, role and language.</li>
+            <li><code class="storage-key">cosy_audience_preference</code>, <code class="storage-key">cosy_accessibility_text_scale</code> &amp; <code class="storage-key">cosy_accessibility_reduced_motion</code>: Your optional audience mode and accessibility choices (text size, reduced motion). Stored only in this browser; never includes age or identity.</li>
         </ul>
         <p>Supabase Auth may also persist a session under <code>supabase.auth.token</code>, and a legacy <code>language</code> key is read for backwards compatibility.</p>
     </section>
@@ -191,12 +191,12 @@
 
     <section class="privacy-section">
         <h2><span data-translate-key="privacy_h_service_worker">Offline caching</span></h2>
-        <p>The site keeps a copy of some pages, scripts, images and audio in your browser, so they still open when you are offline. Pages, styles and data are checked online first, so you see the current version when you are connected. The cache is named `cosy-hub-v12`.</p>
+        <p>The site keeps a copy of some pages, scripts, images and audio in your browser, so they still open when you are offline. Pages, styles and data are checked online first, so you see the current version when you are connected. The cache is named <code>cosy-hub-v12</code>.</p>
     </section>
 
     <section class="privacy-section">
         <h2><span data-translate-key="privacy_h_messaging">Messages to us</span></h2>
-        <p>WhatsApp and Telegram links open services operated by third parties. Messages sent through them may include account identifiers and any personal information the sender chooses to share. We keep messages for as long as you study with us, and use them only to organise and run lessons. Please consult the privacy information of WhatsApp and Telegram, and avoid sharing sensitive personal information in these chats.</p>
+        <p>WhatsApp and Telegram links open services operated by third parties. Messages sent through them may include account identifiers and any personal information the sender chooses to share. We keep messages for as long as you study with us, and use them only to organise and run lessons. Please read WhatsApp's and Telegram's own privacy notices, and avoid sharing sensitive personal information in these chats.</p>
     </section>
 
     <section class="privacy-section">
@@ -351,7 +351,7 @@
             }
         });
         if (!foundAny) {
-            container.innerHTML = `<div class="empty-data-msg"><span data-translate-key="privacy_console_empty">No active learning data found in this browser context.</span></div>`;
+            container.innerHTML = `<div class="empty-data-msg"><span data-translate-key="privacy_console_empty">Nothing is saved in this browser yet.</span></div>`;
         }
     }
 
@@ -375,7 +375,7 @@
                     : (parsed && typeof parsed === 'object' ? Object.keys(parsed).length : 0);
                 return tFormat('privacy_console_items', '{count} saved item(s)', { count });
             } catch (e) {
-                return tFormat('privacy_console_invalid', 'Invalid JSON');
+                return tFormat('privacy_console_invalid', 'Could not read this value');
             }
         }
         if (key === 'cosy-points' || key === 'cosy_total_points') {
