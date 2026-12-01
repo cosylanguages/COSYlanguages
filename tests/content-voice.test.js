@@ -425,6 +425,7 @@ const BANNED = [
     /Outbound content links/,
     /Invalid JSON/,
     /No active learning data/,
+    /Take the quiz/,
     /Decision Matrix/i,
     /survival phrases/i,
     /full operational independence/i,
