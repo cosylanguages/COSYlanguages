@@ -525,6 +525,9 @@ footer injection only, which now lives in `js/core/i18n.js`.
   not "expats", "bureaucracy" or "social integration". The courses index describes
   CEFR levels by what a learner can do (not "pedagogical architecture"), and the
   chooser asks "Which course fits?", not "Course Selection Decision Matrix".
+  English copy writes "one-to-one", never "1-to-1", and the hero says that
+  speaking makes the language feel familiar rather than that it is the only way
+  to become fluent.
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and

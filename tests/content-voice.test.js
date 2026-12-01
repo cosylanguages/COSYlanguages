@@ -78,6 +78,8 @@ const BANNED = [
     /publishable-grade/i,
     /perfect diplomatic tact/i,
     /1-to-1 coaching/i,
+    /1-to-1/,
+    /only way to become fluent/i,
     /Pedagogical Method/i,
     /Bilingual Polish/i,
     /workplace artifacts/i,

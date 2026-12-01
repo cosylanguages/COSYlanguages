@@ -735,7 +735,7 @@
         const packCount = parseInt(packEl.value || '1', 10);
         const cur = curEl.value || 'EUR';
 
-        // Base 60-min rate in EUR for standard 1-to-1 lessons
+        // Base 60-min rate in EUR for standard one-to-one lessons
         let baseRate60 = 24;
         if (type === 'exam' || type === 'professional') {
             baseRate60 = 28;
