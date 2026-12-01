@@ -35,7 +35,7 @@ test('page copy no longer paints manuals as a locked student area', () => {
     assert.doesNotMatch(read('comparative/index.html'), /🔒\s*Student Manual|Manual for students/);
     assert.doesNotMatch(read('languages/el/index.html'), /🔒\s*\(για σπουδαστές\)/);
     assert.doesNotMatch(read('login.html'), /courses and manuals/);
-    assert.match(read('login.html'), /manuals and the blog are free and need no account/);
+    assert.match(read('login.html'), /manuals and the magazine need no account/);
 });
 
 test('the ecosystem strip keeps manuals out of the member-only set', () => {

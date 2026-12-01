@@ -539,7 +539,10 @@ footer injection only, which now lives in `js/core/i18n.js`.
   ahead of your speaking"), not diagnostics, screening or accelerators. The
   privacy page is "Privacy and your data", not data sovereignty: it says what
   stays in the browser, what leaves it and how to clear it, and it aligns the
-  under-16 rule with the teen page.
+  under-16 rule with the teen page. Sign-in is "Sign in", not an authentication
+  entry point: most of the site needs no account, and the form says only who the
+  account is for. The 404 page says the page is not here and suggests that the
+  link may be old or the address may have a typo.
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and
