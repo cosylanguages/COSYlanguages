@@ -33,13 +33,16 @@ const COPY_FILES = [
     'about/community.html',
     'about/clubs.html',
     'about/teens.html',
+    'placement-quiz.html',
     'login.html',
     'js/core/engine.js',
     'data/ui/en.json',
     'data/ui/fr.json',
     'data/ui/it.json',
     'data/ui/ru.json',
-    'data/ui/el.json'
+    'data/ui/el.json',
+    'js/placement/strings.js',
+    'js/placement/report.js'
 ];
 
 const BANNED = [
@@ -98,6 +101,16 @@ const BANNED = [
     /turning the lesson into a circus/i,
     /hidden discount code/i,
     /same method as our adult/i,
+    /CEFR Adaptive Assessment/i,
+    /Screening/i,
+    /5-Skill Diagnostic/i,
+    /Active-Passive/i,
+    /Cognition Accelerator/i,
+    /near-effortless/i,
+    /Masterful/i,
+    /productive confidence/i,
+    /receptive comprehension/i,
+    /bypass internal translation/i,
     /Pedagogical Method/i,
     /Bilingual Polish/i,
     /workplace artifacts/i,

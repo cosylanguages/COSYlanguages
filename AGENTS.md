@@ -533,7 +533,10 @@ footer injection only, which now lives in `js/core/i18n.js`.
   "expats", and describe the method as the lesson happening in the language
   rather than "monolingual immersion" or a "special method". The teen page
   states the ages plainly (13–17), says that under-16 learners join through a
-  guardian, and avoids flippant lines about circuses or discount codes.
+  guardian, and avoids flippant lines about circuses or discount codes. The
+  placement quiz calls itself a check in the visitor's language ("A friendly
+  check, not an exam") and reports plain observations ("Your understanding is
+  ahead of your speaking"), not diagnostics, screening or accelerators.
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and

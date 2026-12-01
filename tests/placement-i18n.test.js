@@ -159,8 +159,8 @@ describe('Placement page wiring', () => {
     const french = withStrings('fr', () => Report.generateReportHTML(data));
     assert.ok(french.includes("Rapport d'évaluation COSYlanguages"), 'French report title missing');
     assert.ok(french.includes('Fiabilité :'), 'French confidence label missing');
-    assert.ok(french.includes('Écart entre compréhension'), 'French gap notice missing');
-    assert.ok(french.includes('Points forts et priorités'), 'French strengths heading missing');
+    assert.ok(french.includes('Vous comprenez mieux que vous ne parlez'), 'French gap notice missing');
+    assert.ok(french.includes('Ce qui va bien'), 'French strengths heading missing');
     assert.ok(!/Overall Recommended Placement|Confidence:|Strength:|Recommended Learning Path/.test(french),
       'English chrome leaked into the French report');
     assert.ok(!/Strongest performance|Primary priority area|Active-Passive Gap:/.test(french),
