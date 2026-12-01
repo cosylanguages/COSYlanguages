@@ -140,7 +140,25 @@ const BANNED = [
     /translation coordinators/i,
     /social isolation/i,
     /administrative jargon/i,
-    /Pillars of/i
+    /Pillars of/i,
+    /near-native/i,
+    /Pedagogical Goal/i,
+    /Pedagogical Architecture/i,
+    /complete journey/i,
+    /exact exam conditions/i,
+    /executive presentations/i,
+    /pedagogical advisor/i,
+    /optimal plan/i,
+    /specialized jargon/i,
+    /Decision Matrix/i,
+    /survival phrases/i,
+    /full operational independence/i,
+    /rhetorical elegance/i,
+    /social integration/i,
+    /digital translation apps/i,
+    /long-term tenancy/i,
+    /personalized assignments/i,
+    /baseline language level/i
 ];
 
 test('public copy does not use mastery or level-brand language', () => {

@@ -522,7 +522,9 @@ footer injection only, which now lives in `js/core/i18n.js`.
   The Spoken page makes no neuro-linguistic claims, and the Travelling page
   avoids "zero anxiety", "faux-pas" and "fast-track survival" framing. The
   Relocation page is about housing, appointments, health, school and neighbours,
-  not "expats", "bureaucracy" or "social integration".
+  not "expats", "bureaucracy" or "social integration". The courses index describes
+  CEFR levels by what a learner can do (not "pedagogical architecture"), and the
+  chooser asks "Which course fits?", not "Course Selection Decision Matrix".
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and
