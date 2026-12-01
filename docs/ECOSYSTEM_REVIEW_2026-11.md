@@ -5,9 +5,10 @@
 > exist, and the Coming Soon page carries a nine-language taster. COSYmanuals is public in the ecosystem
 > strip, the mega-menu, `config.js`, the Comparative Atlas and the Greek hub. Language
 > identity now uses script/code badges instead of national flags across the nav,
-> language tabs, hubs, Atlas, 404 and print selectors. The remaining gateway gaps
-> are the missing community/learner-voices page, the teen pricing/safeguarding
-> detail, and JSON-LD coverage outside the course, about and home pages.
+> language tabs, hubs, Atlas, 404 and print selectors. `about/community.html` now
+> carries learner voices, a club note and a word of the week, and the five language
+> hubs carry `Course` structured data with `inLanguage`. The remaining gateway gaps
+> are the teen pricing/safeguarding detail and JSON-LD coverage for individual events.
 
 A product, content and philosophy review of the COSYlanguages ecosystem. It is written
 for the people who build and teach in it, not as a scorecard. The question behind every
@@ -195,10 +196,11 @@ It is fast, accessible and well tested.
    examples of teen projects.
 5. Nine taster pages under `languages/<code>/` — greeting, script, three phrases, one
    sound, one grammar quirk, one magazine story, one manual page, one practice link.
-6. A `community.html` or a learner-voices section — learner stories with consent,
-   initials/city/level, no photo required; club recaps; "word of the week"; language-family
-   of the month.
-7. JSON-LD on course, event, article and teacher pages.
+6. ✅ `about/community.html` — learner voices from the published reviews, a composite
+   club note, and a word of the week. Linked from the homepage, footer and clubs page.
+7. JSON-LD on course, event, article and teacher pages. ✅ Course pages, the five
+   language hubs (`Course` + `inLanguage`), the clubs page (`Service`) and the teachers
+   page (`Person`). Individual dated `Event` records remain with COSYevents.
 
 **What to delete or rename.**
 

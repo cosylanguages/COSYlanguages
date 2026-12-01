@@ -231,3 +231,91 @@
     overflow-x: auto;
   }
 }
+
+/* Community page: learner voices, a club note and the word of the week. */
+.voice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.voice-card {
+  margin: 0;
+}
+
+.voice-quote {
+  margin: 0 0 1rem;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  line-height: 1.65;
+  color: var(--cosy-color-ink);
+}
+
+.voice-quote::before {
+  content: '“';
+  color: var(--cosy-signal);
+  font-size: 1.4em;
+  line-height: 0;
+}
+
+.voice-quote::after {
+  content: '”';
+  color: var(--cosy-signal);
+  font-size: 1.4em;
+  line-height: 0;
+}
+
+.voice-meta {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--cosy-color-ink-muted);
+}
+
+.word-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.word-term {
+  font-family: var(--font-serif);
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--cosy-signal-ink);
+}
+
+.word-meta {
+  margin: 0 0 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cosy-color-ink-muted);
+}
+
+.word-example {
+  margin: 0.75rem 0 0.25rem;
+  font-style: italic;
+  color: var(--cosy-color-ink);
+}
+
+.word-gloss {
+  margin: 0;
+  color: var(--cosy-color-ink-soft);
+}
+
+@media (max-width: 700px) {
+  .voice-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .word-card {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}

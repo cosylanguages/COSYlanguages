@@ -67,6 +67,14 @@ body.theme-dark.page-home {
   margin: 0 0 1.75rem;
 }
 
+.page-home .hero-method {
+  max-width: 46ch;
+  margin: -1rem 0 1.5rem;
+  color: var(--ink-muted);
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
 .page-home .hero-actions {
   display: flex;
   flex-wrap: wrap;

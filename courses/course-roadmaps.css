@@ -9,6 +9,18 @@
 }
 
 /* ── Hero Enhancement ── */
+.course-method-note {
+  max-width: 70ch;
+  margin: 0 0 1rem;
+  color: var(--cosy-color-ink-soft);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.course-method-note strong {
+  color: var(--cosy-color-ink);
+}
+
 .course-hero-modern {
   position: relative;
   background: linear-gradient(135deg, var(--cosy-color-surface, #FFFDF8) 0%, var(--warm-white, #FAF7F2) 100%);
