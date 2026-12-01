@@ -51,7 +51,14 @@ const BANNED = [
     /oral diagnostic/i,
     /score optimization/i,
     /idiomatic fluidity/i,
-    /Juridical/i
+    /Juridical/i,
+    /Demands, Rigor/i,
+    /psychological and chronological pressure/i,
+    /strategic execution/i,
+    /Diagnostic Writing Evaluation/i,
+    /intensive double sessions/i,
+    /lexical density/i,
+    /syntactic architecture/i
 ];
 
 test('public copy does not use mastery or level-brand language', () => {

@@ -85,3 +85,27 @@ test('the homepage Course catalog points at real course pages', () => {
         assert.ok(fs.existsSync(path.join(ROOT, relative)), `${course.name} points at missing ${relative}`);
     }
 });
+
+test('structured data in this repo parses and points at real files', () => {
+    const prefix = 'https://cosylanguages.github.io/COSYlanguages/';
+    const visit = (value, file) => {
+        if (Array.isArray(value)) return value.forEach((item) => visit(item, file));
+        if (!value || typeof value !== 'object') return;
+        for (const [key, child] of Object.entries(value)) {
+            if ((key === 'url' || key === '@id') && typeof child === 'string' && child.startsWith(prefix)) {
+                const relative = child.slice(prefix.length);
+                assert.ok(fs.existsSync(path.join(ROOT, relative)), `${file}: missing ${relative}`);
+            }
+            visit(child, file);
+        }
+    };
+    for (const file of htmlFiles()) {
+        const html = fs.readFileSync(file, 'utf8');
+        const relative = path.relative(ROOT, file);
+        for (const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+            let block;
+            assert.doesNotThrow(() => { block = JSON.parse(match[1]); }, `${relative}: invalid JSON-LD`);
+            visit(block, relative);
+        }
+    }
+});
