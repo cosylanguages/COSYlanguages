@@ -833,13 +833,13 @@
 
         if (ctaEl) {
             const courseNames = {
-                general: uiLabel('course_name_general', 'General Course'),
-                spoken: uiLabel('course_name_spoken', 'Spoken Course'),
-                exam: uiLabel('course_name_exam', 'Exam Preparation'),
-                travelling: uiLabel('course_name_travelling', 'Travelling Course'),
-                professional: uiLabel('course_name_professional', 'Professional Course'),
-                relocation: uiLabel('course_name_relocation', 'Relocation Course'),
-                group: uiLabel('course_name_group', 'Group Lessons')
+                general: uiLabel('course_name_general', 'General course'),
+                spoken: uiLabel('course_name_spoken', 'Spoken course'),
+                exam: uiLabel('course_name_exam', 'Exam preparation'),
+                travelling: uiLabel('course_name_travelling', 'Travelling course'),
+                professional: uiLabel('course_name_professional', 'Professional course'),
+                relocation: uiLabel('course_name_relocation', 'Relocation course'),
+                group: uiLabel('course_name_group', 'Group lessons')
             };
             const cName = courseNames[type] || courseNames.general;
             let lName = lang.toUpperCase();

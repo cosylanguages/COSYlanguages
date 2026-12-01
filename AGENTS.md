@@ -447,7 +447,7 @@ to the `languages` hub, not to a product named after the file. `product()` in
 ## Footer: one source, rendered at source time
 
 `shared/partials/footer.html` is the standard footer. `scripts/sync-footer.js`
-renders it into the 43 pages that carry it (`{{root}}` becomes the page's depth
+renders it into the 44 pages that carry it (`{{root}}` becomes the page's depth
 prefix, `{{pin}}` is the home page's "Add to home screen" link), and
 `tests/footer.test.js` fails when a page and the partial disagree — so the fix for
 a drifting footer is `npm run sync:footer`, never a hand edit. `npm run check:footer`
@@ -457,6 +457,14 @@ This is deliberately *not* a runtime footer. An earlier `injectCanonicalFooter`
 replaced each page's footer at runtime and silently dropped the six course links;
 the partial keeps the markup in the published HTML, so no-JS readers and crawlers
 still get it, and a page can still be deleted without touching anything else.
+
+Footer labels are sentence case and name the destination, not the machinery:
+"Comparative Atlas", not "Grammar Atlas"; "Reference tools", not "Reference
+engines"; "Our story", not "Our Story". They live in `shared/partials/footer.html`
+and in all thirteen `data/ui/<lang>.json` files, so change both and rerun
+`npm run sync:footer`. The same sentence-case rule covers `course_all` and
+`course_name_*`, which appear in course breadcrumbs, the homepage course grid and
+the price calculator.
 
 The footer is the one place this repo accepts a source-time generator. Do not
 extend the pattern to page bodies: there is no build step, and a partial that
@@ -977,12 +985,14 @@ what the learner is guaranteed to become.
 
 ## Reference pages under `languages/<code>/`
 
-`languages/<lang>/grammar.html` and `vocabulary.html` are five near-copies that differ
-only in hub name, language name and outbound COSYtools links. They are linked from the
-hub's skill cards and are in the sitemap, so keep their copy in the page's own language
-(the nav, strip and footer stay in the visitor's UI language) and keep `<title>` unique
-per language. `?lang=` on outbound sibling links may be upper or lower case — the
-siblings lowercase it before matching.
+`languages/<lang>/grammar.html`, `vocabulary.html` and `pronunciation.html` are
+five near-copies that differ only in hub name, language name and outbound COSYtools
+links. They are linked from the hub's skill cards and are in the sitemap, so keep
+their copy in the page's own language (the nav, strip and footer stay in the
+visitor's UI language) and keep `<title>` unique per language. Back-links name the
+language ("Back to English hub"), never the code ("Back to EN Hub"), and the
+intro copy says "reference tools", not "reference engines". `?lang=` on outbound
+sibling links may be upper or lower case — the siblings lowercase it before matching.
 
 ## Data ownership: no vocabulary in this repo
 

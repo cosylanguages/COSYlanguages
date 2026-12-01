@@ -1,5 +1,5 @@
 /**
- * DELF/DALF theme bank renderer for the Exam Preparation course page.
+ * DELF/DALF theme bank renderer for the Exam preparation course page.
  *
  * Mount with:
  *   <div data-exam-themes="fr"></div>
