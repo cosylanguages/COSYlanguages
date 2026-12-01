@@ -478,6 +478,11 @@ not by moving code.
 second engine that re-fetched and re-applied strings, and it existed for its
 footer injection only, which now lives in `js/core/i18n.js`.
 
+- Homepage copy is written twice: the static text inside a `data-translate-key`
+  or `data-i18n` node is the no-JS fallback, and `data/ui/<lang>.json` or
+  `js/i18n/<lang>.json` is what the runtime paints. Change both, or the rendered
+  page reverts to the old wording. `js/i18n/en.json` is in the content-voice test
+  for this reason.
 - `data/ui/<lang>.json` — flat/nested keys, served to `window.t()` and to
   `[data-translate-key]` nodes (nav and footer templates in `engine.js`). Missing
   keys stay empty on purpose: target-language pages are not back-filled with
