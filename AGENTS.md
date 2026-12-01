@@ -536,7 +536,10 @@ footer injection only, which now lives in `js/core/i18n.js`.
   guardian, and avoids flippant lines about circuses or discount codes. The
   placement quiz calls itself a check in the visitor's language ("A friendly
   check, not an exam") and reports plain observations ("Your understanding is
-  ahead of your speaking"), not diagnostics, screening or accelerators.
+  ahead of your speaking"), not diagnostics, screening or accelerators. The
+  privacy page is "Privacy and your data", not data sovereignty: it says what
+  stays in the browser, what leaves it and how to clear it, and it aligns the
+  under-16 rule with the teen page.
 - **Course pages (`courses/*.html`) are half-translated by design.** Their identity
   (`<title>`, `<h1>`), shared chrome (skip link, breadcrumbs, `Main navigation`,
   pagination `aria-label`, FAQ heading, WhatsApp CTA), every call-to-action button and
