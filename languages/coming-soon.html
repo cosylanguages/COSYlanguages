@@ -168,7 +168,7 @@
         }
         grid.innerHTML = coming.map(l => `
           <article class="lang-card-soon">
-            <div class="sc-badge" aria-hidden="true">${escapeHTML((l.code || '').toUpperCase().slice(0, 2))}</div>
+            <div class="sc-badge" aria-hidden="true">${escapeHTML(l.badge || (l.code || '').toUpperCase().slice(0, 2))}</div>
             <div class="ls-name" lang="${escapeHTML(l.code)}">${escapeHTML(l.native || l.name)}</div>
             <div class="cs-en" lang="en">${escapeHTML(l.name)}</div>
             <p class="cs-note" data-translate-key="coming_lessons_note">Lessons in preparation</p>

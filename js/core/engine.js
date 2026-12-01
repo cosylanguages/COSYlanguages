@@ -341,11 +341,11 @@ function getAvailableLanguages() {
         return window.COSY_LANGUAGES;
     }
     return [
-        { code: 'en', name: 'English', native: 'English', icon: '🇬🇧' },
-        { code: 'fr', name: 'French', native: 'Français', icon: '🇫🇷' },
-        { code: 'it', name: 'Italian', native: 'Italiano', icon: '🇮🇹' },
-        { code: 'ru', name: 'Russian', native: 'Русский', icon: '🇷🇺' },
-        { code: 'el', name: 'Greek', native: 'Ελληνικά', icon: '🇬🇷' }
+        { code: 'en', name: 'English', native: 'English', badge: 'EN' },
+        { code: 'fr', name: 'French', native: 'Français', badge: 'FR' },
+        { code: 'it', name: 'Italian', native: 'Italiano', badge: 'IT' },
+        { code: 'ru', name: 'Russian', native: 'Русский', badge: 'РУ' },
+        { code: 'el', name: 'Greek', native: 'Ελληνικά', badge: 'ΕΛ' }
     ];
 }
 
@@ -373,11 +373,11 @@ function renderLangPanelHTML() {
 
     const rows = languages.map(l => {
         const isPinned = (l.code === currentPinned);
-        const iconDisplay = (l.icon && !l.icon.includes('<')) ? l.icon : (l.flag && !l.flag.includes('<') ? l.flag : '🌐');
+        const iconDisplay = l.badge ? `<span class="lang-code" aria-hidden="true">${l.badge}</span>` : ((l.icon && !l.icon.includes('<')) ? l.icon : (l.flag && !l.flag.includes('<') ? l.flag : '🌐'));
         const displayName = langDisplayName(l);
         return `
           <div class="cosy-lang-row ${isPinned ? 'is-pinned' : ''}" data-lang="${l.code}" onclick="COSY.pinLanguage('${l.code}', event)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){COSY.pinLanguage('${l.code}', event);}">
-            <span class="cosy-lang-flag">${iconDisplay}</span>
+            <span class="cosy-lang-badge">${iconDisplay}</span>
             <span class="cosy-lang-info">
               <span class="cosy-lang-name">${displayName}</span>
               ${l.native && l.native !== displayName ? `<span class="cosy-lang-native">(${l.native})</span>` : ''}
@@ -683,10 +683,10 @@ function mobileMenuHTML (mode) {
          <div class="cosy-mobile-lang-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px;">
            ${langs.map(l => {
               const isPinned = (l.code === pinnedLang);
-              const iconDisplay = (l.icon && !l.icon.includes('<')) ? l.icon : (l.flag && !l.flag.includes('<') ? l.flag : '🌐');
+              const iconDisplay = l.badge ? `<span class="lang-code" aria-hidden="true">${l.badge}</span>` : ((l.icon && !l.icon.includes('<')) ? l.icon : (l.flag && !l.flag.includes('<') ? l.flag : '🌐'));
               return `
               <button type="button" class="cosy-mobile-lang-btn ${isPinned ? 'pinned' : ''}" onclick="COSY.pinLanguage('${l.code}', event)" style="display:flex; align-items:center; justify-content:space-between; padding:8px 10px; border:1px solid var(--border, rgba(74, 107, 80, 0.12)); border-radius:6px; background:${isPinned ? 'var(--sage-mist, #e0eee2)' : 'var(--warm-white, #fff)'}; color:var(--ink, #2a2a2a); font-size:0.82rem; font-weight:600; cursor:pointer; min-height:44px;">
-                <span>${iconDisplay} ${l.code.toUpperCase()}</span>
+                <span>${iconDisplay || l.code.toUpperCase()}</span>
                 <span>📌</span>
               </button>`;
            }).join('')}

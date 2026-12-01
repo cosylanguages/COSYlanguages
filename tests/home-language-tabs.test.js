@@ -23,7 +23,7 @@ const UI_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
 
 function runController(translations = {}) {
     const elements = {
-        'lhb-flag': { textContent: '' },
+        'lhb-code': { textContent: '' },
         'lhb-title': { textContent: '' },
         'lhb-subtitle': { textContent: '' },
         'lhb-link': { href: '', textContent: '' },

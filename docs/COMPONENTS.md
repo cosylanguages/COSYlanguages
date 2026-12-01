@@ -38,6 +38,7 @@ page or script in this repo.
 | `.cc-icon` | Course-card icon | `css/components.css` | home, language hubs |
 | `.cc-title` | Course-card title | `css/components.css` | home, language hubs |
 | `.cc-desc` | Course-card description | `css/components.css` | home, language hubs |
+| `.lang-code` | Script/code badge for a language, never a national flag | `css/components.css` | home, language hubs, 404, comparative, placement |
 
 ## Cross-repo hooks
 

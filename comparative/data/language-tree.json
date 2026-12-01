@@ -414,7 +414,7 @@
       "native_name": "English",
       "type": "language",
       "code": "en",
-      "flag": "🇬🇧",
+      "badge": "EN",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "germanic",
@@ -438,7 +438,7 @@
       "native_name": "Deutsch",
       "type": "language",
       "code": "de",
-      "flag": "🇩🇪",
+      "badge": "DE",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "germanic",
@@ -462,7 +462,7 @@
       "native_name": "Français",
       "type": "language",
       "code": "fr",
-      "flag": "🇫🇷",
+      "badge": "FR",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "romance",
@@ -486,7 +486,7 @@
       "native_name": "Italiano",
       "type": "language",
       "code": "it",
-      "flag": "🇮🇹",
+      "badge": "IT",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "romance",
@@ -510,7 +510,7 @@
       "native_name": "Español",
       "type": "language",
       "code": "es",
-      "flag": "🇪🇸",
+      "badge": "ES",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "romance",
@@ -534,7 +534,7 @@
       "native_name": "Português",
       "type": "language",
       "code": "pt",
-      "flag": "🇵🇹",
+      "badge": "PT",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "romance",
@@ -558,7 +558,7 @@
       "native_name": "Русский",
       "type": "language",
       "code": "ru",
-      "flag": "🇷🇺",
+      "badge": "РУ",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "slavic",
@@ -582,7 +582,7 @@
       "native_name": "Ελληνικά",
       "type": "language",
       "code": "el",
-      "flag": "🇬🇷",
+      "badge": "ΕΛ",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "hellenic",
@@ -606,7 +606,7 @@
       "native_name": "Brezhoneg",
       "type": "language",
       "code": "br",
-      "flag": "🖤",
+      "badge": "BR",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "celtic",
@@ -630,7 +630,7 @@
       "native_name": "Հայերեն",
       "type": "language",
       "code": "hy",
-      "flag": "🇦🇲",
+      "badge": "ՀՅ",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "armenian_branch",
@@ -654,7 +654,7 @@
       "native_name": "ქართული",
       "type": "language",
       "code": "ka",
-      "flag": "🇬🇪",
+      "badge": "ქარ",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "kartvelian",
@@ -678,7 +678,7 @@
       "native_name": "Татарча",
       "type": "language",
       "code": "tt",
-      "flag": "🟢",
+      "badge": "ТТ",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "turkic",
@@ -702,7 +702,7 @@
       "native_name": "Башҡортса",
       "type": "language",
       "code": "ba",
-      "flag": "🔵",
+      "badge": "БА",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "turkic",
@@ -726,7 +726,7 @@
       "native_name": "Чăвашла",
       "type": "language",
       "code": "cv",
-      "flag": "🔴",
+      "badge": "ЧӐ",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "turkic",
@@ -750,7 +750,7 @@
       "native_name": "Suomi",
       "type": "language",
       "code": "fi",
-      "flag": "🇫🇮",
+      "badge": "FI",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "uralic",
@@ -774,7 +774,7 @@
       "native_name": "Magyar",
       "type": "language",
       "code": "hu",
-      "flag": "🇭🇺",
+      "badge": "HU",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "uralic",
@@ -798,7 +798,7 @@
       "native_name": "Türkçe",
       "type": "language",
       "code": "tr",
-      "flag": "🇹🇷",
+      "badge": "TR",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "turkic",
@@ -822,7 +822,7 @@
       "native_name": "普通话",
       "type": "language",
       "code": "zh",
-      "flag": "🇨🇳",
+      "badge": "ZH",
       "hypotheses": ["borean", "consensus"],
       "parents": {
         "borean": "sino_tibetan",
@@ -845,7 +845,7 @@
       "native_name": "العربية",
       "type": "language",
       "code": "ar",
-      "flag": "🇸🇦",
+      "badge": "AR",
       "hypotheses": ["nostratic", "borean", "consensus"],
       "parents": {
         "nostratic": "afroasiatic",

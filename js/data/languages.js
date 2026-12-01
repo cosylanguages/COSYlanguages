@@ -9,26 +9,26 @@
 // hasFreeVocabulary: true
 
 window.COSY_LANGUAGES = [
-  { code: 'en', name: 'English', native: 'English',  status: 'active', icon: '🇬🇧', flag: '🇬🇧', groupLessons: true,  hasFreeVocabulary: true, family: 'germanic', img: 'cosyenglish.png', has_cases: false, has_data: true },
-  { code: 'fr', name: 'French',  native: 'Français', status: 'active', icon: '🇫🇷', flag: '🇫🇷', groupLessons: true,  hasFreeVocabulary: true, family: 'romance',  img: 'cosyfrench.png',  has_cases: false, has_data: true },
-  { code: 'it', name: 'Italian', native: 'Italiano', status: 'active', icon: '🇮🇹', flag: '🇮🇹', groupLessons: true,  hasFreeVocabulary: true, family: 'romance',  img: 'cosyitalian.png', has_cases: false, has_data: true },
-  { code: 'ru', name: 'Russian', native: 'Русский',  status: 'active', icon: '🇷🇺', flag: '🇷🇺', groupLessons: true,  hasFreeVocabulary: true, family: 'slavic',   img: 'cosyrussian.png', has_cases: true,  has_data: true },
-  { code: 'el', name: 'Greek',   native: 'Ελληνικά', status: 'active', icon: '🇬🇷', flag: '🇬🇷', groupLessons: false, hasFreeVocabulary: true, family: 'hellenic', img: 'cosygreek.png',   has_cases: true,  has_data: true }
+  { code: 'en', name: 'English', native: 'English',  status: 'active', badge: 'EN', letter: 'A', groupLessons: true,  hasFreeVocabulary: true, family: 'germanic', img: 'cosyenglish.png', has_cases: false, has_data: true },
+  { code: 'fr', name: 'French',  native: 'Français', status: 'active', badge: 'FR', letter: 'É', groupLessons: true,  hasFreeVocabulary: true, family: 'romance',  img: 'cosyfrench.png',  has_cases: false, has_data: true },
+  { code: 'it', name: 'Italian', native: 'Italiano', status: 'active', badge: 'IT', letter: 'À', groupLessons: true,  hasFreeVocabulary: true, family: 'romance',  img: 'cosyitalian.png', has_cases: false, has_data: true },
+  { code: 'ru', name: 'Russian', native: 'Русский',  status: 'active', badge: 'РУ', letter: 'Я', groupLessons: true,  hasFreeVocabulary: true, family: 'slavic',   img: 'cosyrussian.png', has_cases: true,  has_data: true },
+  { code: 'el', name: 'Greek',   native: 'Ελληνικά', status: 'active', badge: 'ΕΛ', letter: 'Ω', groupLessons: false, hasFreeVocabulary: true, family: 'hellenic', img: 'cosygreek.png',   has_cases: true,  has_data: true }
 ];
 
 // Languages with data and daily content in the ecosystem but no lessons yet.
 // Kept out of COSY_LANGUAGES on purpose: the nav, the language panel and
 // getAvailableLanguages() must keep listing only the languages we teach.
 window.COSY_UPCOMING_LANGUAGES = [
-  { code: 'de', name: 'German',     native: 'Deutsch',    status: 'coming_soon', icon: '🇩🇪', family: 'germanic', hasFreeVocabulary: true },
-  { code: 'es', name: 'Spanish',    native: 'Español',    status: 'coming_soon', icon: '🇪🇸', family: 'romance',  hasFreeVocabulary: true },
-  { code: 'pt', name: 'Portuguese', native: 'Português',  status: 'coming_soon', icon: '🇵🇹', family: 'romance',  hasFreeVocabulary: true },
-  { code: 'hy', name: 'Armenian',   native: 'Հայերեն',    status: 'coming_soon', icon: '🇦🇲', family: 'armenian', hasFreeVocabulary: true },
-  { code: 'ka', name: 'Georgian',   native: 'ქართული',    status: 'coming_soon', icon: '🇬🇪', family: 'kartvelian', hasFreeVocabulary: true },
-  { code: 'tt', name: 'Tatar',      native: 'Татарча',    status: 'coming_soon', icon: '',     family: 'turkic',   hasFreeVocabulary: true },
-  { code: 'ba', name: 'Bashkir',    native: 'Башҡортса',  status: 'coming_soon', icon: '',     family: 'turkic',   hasFreeVocabulary: true },
-  { code: 'cv', name: 'Chuvash',    native: 'Чӑвашла',    status: 'coming_soon', icon: '',     family: 'turkic',   hasFreeVocabulary: true },
-  { code: 'br', name: 'Breton',     native: 'Brezhoneg',  status: 'coming_soon', icon: '',     family: 'celtic',   hasFreeVocabulary: true }
+  { code: 'de', name: 'German',     native: 'Deutsch',    status: 'coming_soon', badge: 'DE', family: 'germanic', hasFreeVocabulary: true },
+  { code: 'es', name: 'Spanish',    native: 'Español',    status: 'coming_soon', badge: 'ES', family: 'romance',  hasFreeVocabulary: true },
+  { code: 'pt', name: 'Portuguese', native: 'Português',  status: 'coming_soon', badge: 'PT', family: 'romance',  hasFreeVocabulary: true },
+  { code: 'hy', name: 'Armenian',   native: 'Հայերեն',    status: 'coming_soon', badge: 'ՀՅ', family: 'armenian', hasFreeVocabulary: true },
+  { code: 'ka', name: 'Georgian',   native: 'ქართული',    status: 'coming_soon', badge: 'ქარ', family: 'kartvelian', hasFreeVocabulary: true },
+  { code: 'tt', name: 'Tatar',      native: 'Татарча',    status: 'coming_soon', badge: 'ТТ', family: 'turkic',   hasFreeVocabulary: true },
+  { code: 'ba', name: 'Bashkir',    native: 'Башҡортса',  status: 'coming_soon', badge: 'БА', family: 'turkic',   hasFreeVocabulary: true },
+  { code: 'cv', name: 'Chuvash',    native: 'Чӑвашла',    status: 'coming_soon', badge: 'ЧӐ', family: 'turkic',   hasFreeVocabulary: true },
+  { code: 'br', name: 'Breton',     native: 'Brezhoneg',  status: 'coming_soon', badge: 'BR', family: 'celtic',   hasFreeVocabulary: true }
 ];
 
 // A first taste for each language that does not have lessons yet. The page builds

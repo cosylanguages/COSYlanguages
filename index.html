@@ -112,27 +112,27 @@
   <!-- Interactive Language Selector Tabs -->
   <div class="lang-selector-tabs" role="tablist" aria-label="Select Target Language" data-i18n-aria-label="aria.selectTargetLanguage">
     <button type="button" class="lang-tab-btn active" data-lang="en" role="tab" aria-selected="true" id="tab-lang-en" onclick="switchLangCourseTab('en')">
-      <span class="lt-flag">🇬🇧</span>
+      <span class="lang-code" aria-hidden="true">EN</span>
       <span class="lt-name">English</span>
       <span class="lt-level">A0 → C2</span>
     </button>
     <button type="button" class="lang-tab-btn" data-lang="fr" role="tab" aria-selected="false" id="tab-lang-fr" onclick="switchLangCourseTab('fr')">
-      <span class="lt-flag">🇫🇷</span>
+      <span class="lang-code" aria-hidden="true">FR</span>
       <span class="lt-name">Français</span>
       <span class="lt-level">A0 → C2</span>
     </button>
     <button type="button" class="lang-tab-btn" data-lang="ru" role="tab" aria-selected="false" id="tab-lang-ru" onclick="switchLangCourseTab('ru')">
-      <span class="lt-flag">🇷🇺</span>
+      <span class="lang-code" aria-hidden="true">РУ</span>
       <span class="lt-name">Русский</span>
       <span class="lt-level">A0 → C2</span>
     </button>
     <button type="button" class="lang-tab-btn" data-lang="it" role="tab" aria-selected="false" id="tab-lang-it" onclick="switchLangCourseTab('it')">
-      <span class="lt-flag">🇮🇹</span>
+      <span class="lang-code" aria-hidden="true">IT</span>
       <span class="lt-name">Italiano</span>
       <span class="lt-level">A0 → B2</span>
     </button>
     <button type="button" class="lang-tab-btn" data-lang="el" role="tab" aria-selected="false" id="tab-lang-el" onclick="switchLangCourseTab('el')">
-      <span class="lt-flag">🇬🇷</span>
+      <span class="lang-code" aria-hidden="true">ΕΛ</span>
       <span class="lt-name">Ελληνικά</span>
       <span class="lt-level">A0 → B2</span>
     </button>
@@ -141,7 +141,7 @@
   <!-- Dynamic Active Language Overview Banner -->
   <div class="lang-hub-banner" id="lang-hub-banner">
     <div class="lhb-info">
-      <span class="lhb-flag" id="lhb-flag">🇬🇧</span>
+      <span class="lang-code lhb-code" id="lhb-code" aria-hidden="true">EN</span>
       <div>
         <div class="lhb-title" id="lhb-title">English Courses</div>
         <div class="lhb-subtitle" id="lhb-subtitle">Levels A0 to C2. Available in all 6 course formats (1-to-1 &amp; Groups).</div>
@@ -177,11 +177,11 @@
       <h3 data-translate-key="tool_practice_title">Language Practice</h3>
       <p data-translate-key="tool_practice_desc">Bite-sized vocabulary, grammar, and speaking exercises with daily streaks and CL points.</p>
       <div class="tool-pills">
-        <span class="tool-pill" data-translate-key="english">🇬🇧 English</span>
-        <span class="tool-pill" data-translate-key="french">🇫🇷 Français</span>
-        <span class="tool-pill" data-translate-key="italian">🇮🇹 Italiano</span>
-        <span class="tool-pill" data-translate-key="russian">🇷🇺 Русский</span>
-        <span class="tool-pill" data-translate-key="greek">🇬🇷 Ελληνικά</span>
+        <span class="tool-pill" data-translate-key="english">English</span>
+        <span class="tool-pill" data-translate-key="french">Français</span>
+        <span class="tool-pill" data-translate-key="italian">Italiano</span>
+        <span class="tool-pill" data-translate-key="russian">Русский</span>
+        <span class="tool-pill" data-translate-key="greek">Ελληνικά</span>
       </div>
       <div class="tool-card-actions">
         <a href="https://cosylanguages.github.io/COSYpractice/" class="btn-secondary btn-sm" data-translate-key="tool_practice_cta" data-i18n="button.tryFreePractice">Try free practice →</a>
@@ -255,11 +255,11 @@
           <div class="calc-chip-item">
             <span class="chip-lbl" id="lbl-calc-lang" data-i18n="home.lblLanguage">Language:</span>
             <select id="calc-lang" aria-labelledby="lbl-calc-lang" onchange="calcPrice()" class="calc-chip-select">
-              <option value="en" data-translate-key="english">English 🇬🇧</option>
-              <option value="fr" data-translate-key="french">Français 🇫🇷</option>
-              <option value="it" data-translate-key="italian">Italiano 🇮🇹</option>
-              <option value="ru" data-translate-key="russian">Русский 🇷🇺</option>
-              <option value="el" data-translate-key="greek">Ελληνικά 🇬🇷</option>
+              <option value="en" data-translate-key="english">English</option>
+              <option value="fr" data-translate-key="french">Français</option>
+              <option value="it" data-translate-key="italian">Italiano</option>
+              <option value="ru" data-translate-key="russian">Русский</option>
+              <option value="el" data-translate-key="greek">Ελληνικά</option>
             </select>
           </div>
 
@@ -546,11 +546,11 @@
   const ALL_COURSES = ['general', 'spoken', 'exam', 'travelling', 'professional', 'relocation'];
 
   const LANG_COURSES_DATA = {
-    en: { name: 'English', flag: '🇬🇧', levels: 'A0 → C2', exam: 'IELTS · Cambridge', pageUrl: 'languages/en/', courses: ALL_COURSES },
-    fr: { name: 'Français', flag: '🇫🇷', levels: 'A0 → C2', exam: 'DELF · DALF', pageUrl: 'languages/fr/', courses: ALL_COURSES },
-    ru: { name: 'Русский', flag: '🇷🇺', levels: 'A0 → C2', exam: 'TORFL · ТРКИ', pageUrl: 'languages/ru/', courses: ALL_COURSES },
-    it: { name: 'Italiano', flag: '🇮🇹', levels: 'A0 → B2', exam: 'CILS · CELI', pageUrl: 'languages/it/', courses: ALL_COURSES },
-    el: { name: 'Ελληνικά', flag: '🇬🇷', levels: 'A0 → B2', exam: 'Ελληνομάθεια', pageUrl: 'languages/el/', courses: ALL_COURSES }
+    en: { name: 'English', badge: 'EN', levels: 'A0 → C2', exam: 'IELTS · Cambridge', pageUrl: 'languages/en/', courses: ALL_COURSES },
+    fr: { name: 'Français', badge: 'FR', levels: 'A0 → C2', exam: 'DELF · DALF', pageUrl: 'languages/fr/', courses: ALL_COURSES },
+    ru: { name: 'Русский', badge: 'РУ', levels: 'A0 → C2', exam: 'TORFL · ТРКИ', pageUrl: 'languages/ru/', courses: ALL_COURSES },
+    it: { name: 'Italiano', badge: 'IT', levels: 'A0 → B2', exam: 'CILS · CELI', pageUrl: 'languages/it/', courses: ALL_COURSES },
+    el: { name: 'Ελληνικά', badge: 'ΕΛ', levels: 'A0 → B2', exam: 'Ελληνομάθεια', pageUrl: 'languages/el/', courses: ALL_COURSES }
   };
 
   let activeLangCourseTab = 'en';
@@ -579,12 +579,12 @@
     });
 
     // Update Banner
-    const flagEl = document.getElementById('lhb-flag');
+    const codeEl = document.getElementById('lhb-code');
     const titleEl = document.getElementById('lhb-title');
     const subEl = document.getElementById('lhb-subtitle');
     const linkEl = document.getElementById('lhb-link');
 
-    if (flagEl) flagEl.textContent = data.flag;
+    if (codeEl) codeEl.textContent = data.badge;
     if (titleEl) titleEl.textContent = tOr('home_lang_title', `${data.name} · ${data.levels}`, { name: data.name, levels: data.levels });
     if (subEl) subEl.textContent = tOr('home_lang_desc', `Levels ${data.levels}. All six course formats, 1-to-1; group options where available.`, { levels: data.levels });
     if (linkEl) {

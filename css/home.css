@@ -220,9 +220,8 @@
   box-shadow: 0 4px 12px rgba(35, 56, 39, 0.25);
 }
 
-.lang-tab-btn .lt-flag {
-  font-size: 1.2rem;
-  line-height: 1;
+.lang-tab-btn .lang-code {
+  font-size: .78rem;
 }
 
 .lang-tab-btn .lt-level {
@@ -259,9 +258,8 @@
   gap: 1rem;
 }
 
-.lhb-flag {
-  font-size: 2.2rem;
-  line-height: 1;
+.lhb-code {
+  font-size: 1rem;
 }
 
 .lhb-title {

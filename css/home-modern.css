@@ -235,7 +235,7 @@ html[data-theme="dark"] .page-home .hero-inner .daily-strip-container {
   cursor: pointer;
   transform: none;
 }
-.page-home .lang-tab-btn .lt-flag { font-size: 1.25rem; }
+.page-home .lang-tab-btn .lang-code { font-size: .78rem; }
 .page-home .lang-tab-btn .lt-level { font-size: 0.8rem; font-weight: 500; color: var(--ink-muted); }
 .page-home .lang-tab-btn:hover { border-color: var(--sage); background: var(--paper); }
 .page-home .lang-tab-btn.active {
@@ -260,7 +260,7 @@ html[data-theme="dark"] .page-home .hero-inner .daily-strip-container {
   margin: 0 0 1.25rem;
 }
 .page-home .lhb-info { display: flex; align-items: center; gap: 0.85rem; }
-.page-home .lhb-flag { font-size: 1.9rem; }
+.page-home .lhb-code { font-size: 1rem; }
 .page-home .lhb-title { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 560; color: var(--ink); }
 .page-home .lhb-subtitle { color: var(--ink-muted); font-size: 0.98rem; }
 .page-home .lhb-cta {

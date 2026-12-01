@@ -3,10 +3,11 @@
 > **Status, 2026-11-30.** Several gateway gaps named below are now closed:
 > `about/method.html`, `about/teachers.html`, `about/clubs.html`, `about/teens.html`
 > exist, and the Coming Soon page carries a nine-language taster. COSYmanuals is public in the ecosystem
-> strip, the mega-menu, `config.js`, the Comparative Atlas and the Greek hub. The
-> remaining gateway gaps are the flag-based language identity, the missing
-> community/learner-voices page, the teen pricing/safeguarding detail, and JSON-LD
-> coverage outside the course, about and home pages.
+> strip, the mega-menu, `config.js`, the Comparative Atlas and the Greek hub. Language
+> identity now uses script/code badges instead of national flags across the nav,
+> language tabs, hubs, Atlas, 404 and print selectors. The remaining gateway gaps
+> are the missing community/learner-voices page, the teen pricing/safeguarding
+> detail, and JSON-LD coverage outside the course, about and home pages.
 
 A product, content and philosophy review of the COSYlanguages ecosystem. It is written
 for the people who build and teach in it, not as a scorecard. The question behind every

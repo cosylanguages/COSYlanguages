@@ -31,12 +31,12 @@
   --accent-ink: #1a3f5c;
 }
 
-.hero[data-flag] {
+.hero[data-letter] {
   position: relative;
   overflow: hidden;
 }
 
-.hero[data-flag]::before {
+.hero[data-letter]::before {
   content: '';
   position: absolute;
   top: 0;

@@ -77,13 +77,21 @@ main#main-content {
   border: 2px solid var(--border);
   color: var(--ink);
   border-radius: 12px;
-  padding: 1rem;
+  padding: 1rem .6rem;
   text-align: center;
   cursor: pointer;
   font-weight: 800;
   transition: all 0.2s ease;
   font-size: 1.1rem;
   min-height: 48px;
+}
+
+.lang-option[data-lang="el"] { font-size: .95rem; }
+
+.lang-option .lang-code {
+  min-width: 0;
+  padding: .2em .3em;
+  font-size: .62em;
 }
 
 .lang-option:hover {

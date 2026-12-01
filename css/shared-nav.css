@@ -744,7 +744,7 @@ body.theme-dark .cosy-lang-row.is-pinned {
   background: #233426;
 }
 
-.cosy-lang-flag {
+.cosy-lang-badge {
   font-size: 1.1rem;
   margin-right: 8px;
   display: inline-flex;

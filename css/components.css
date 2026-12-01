@@ -1478,6 +1478,22 @@ body.theme-dark .cosy-dot-tooltip {
   align-items: center;
   justify-content: center;
 }
+.lang-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.2em;
+  padding: .28em .45em;
+  border-radius: .45em;
+  background: var(--cosy-signal-soft);
+  color: var(--cosy-signal-ink);
+  font-family: var(--font-sans);
+  font-size: .72em;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: .04em;
+  vertical-align: middle;
+}
 .badge-lang-tag {
   font-size: 0.6rem;
   background: var(--teal-light);

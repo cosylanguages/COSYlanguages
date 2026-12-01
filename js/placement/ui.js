@@ -138,11 +138,11 @@
       <div class="onboarding-card">
         <h2 class="onboarding-section-title">${t('ob.step1')}</h2>
         <div class="lang-grid" id="onboarding-lang-grid">
-          <div class="lang-option ${selectedLanguage === 'en' ? 'selected' : ''}" data-lang="en">🇬🇧 ${langName('en')}</div>
-          <div class="lang-option ${selectedLanguage === 'fr' ? 'selected' : ''}" data-lang="fr">🇫🇷 ${langName('fr')}</div>
-          <div class="lang-option ${selectedLanguage === 'it' ? 'selected' : ''}" data-lang="it">🇮🇹 ${langName('it')}</div>
-          <div class="lang-option ${selectedLanguage === 'ru' ? 'selected' : ''}" data-lang="ru">🇷🇺 ${langName('ru')}</div>
-          <div class="lang-option ${selectedLanguage === 'el' ? 'selected' : ''}" data-lang="el">🇬🇷 ${langName('el')}</div>
+          <div class="lang-option ${selectedLanguage === 'en' ? 'selected' : ''}" data-lang="en"><span class="lang-code" aria-hidden="true">EN</span> ${langName('en')}</div>
+          <div class="lang-option ${selectedLanguage === 'fr' ? 'selected' : ''}" data-lang="fr"><span class="lang-code" aria-hidden="true">FR</span> ${langName('fr')}</div>
+          <div class="lang-option ${selectedLanguage === 'it' ? 'selected' : ''}" data-lang="it"><span class="lang-code" aria-hidden="true">IT</span> ${langName('it')}</div>
+          <div class="lang-option ${selectedLanguage === 'ru' ? 'selected' : ''}" data-lang="ru"><span class="lang-code" aria-hidden="true">РУ</span> ${langName('ru')}</div>
+          <div class="lang-option ${selectedLanguage === 'el' ? 'selected' : ''}" data-lang="el"><span class="lang-code" aria-hidden="true">ΕΛ</span> ${langName('el')}</div>
         </div>
 
         <h2 class="onboarding-section-title" style="margin-top: 1.5rem;">${t('ob.step2')}</h2>

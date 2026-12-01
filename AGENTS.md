@@ -191,6 +191,7 @@ page. Redirect stubs and the Google verification token are skipped. The seven Fr
 marathon stubs once shared one description, so a preview described every level.
 `tests/architecture.test.js` is the guard for the shell contract (see "Shell
 contract" below).
+`tests/language-identity.test.js` guards the badge-not-flag rule.
 `npm run audit:css` (`scripts/audit-css-usage.js`) reports CSS classes that no
 page, script or data file mentions — 25 today, and all 25 are deliberate: 12 are
 selectors in the print stylesheet's hide list (`#cosy-nav`, `.mobile-nav`, the
@@ -249,6 +250,16 @@ dictionaries. Cases settled so far:
 
 Renaming a code identifier is a separate, breaking change: sibling repositories
 call `window.COSY` and read the `cosy.*` storage keys.
+
+## Language identity: badges, not flags
+
+A language is not a country. Language identity uses the shared `.lang-code`
+badge (`EN`, `FR`, `РУ`, `ΕΛ`, `ՀՅ`, `ქარ`, `ТТ`, `БА`, `ЧӐ`, `BR`) or a script
+letter, never a national flag. The rule covers the registry, nav, homepage tabs
+and banner, language hubs, 404 buttons, exam headings, placement picker, UI
+dictionaries, print selectors and the Comparative Atlas tree. Country references
+may keep their flags: the UK broadcaster card, the country tabs and the country
+names in `data/ui/<lang>.json`. `tests/language-identity.test.js` guards it.
 
 ## Colour tiers: paper, signal, level
 

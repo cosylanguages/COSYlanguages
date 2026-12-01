@@ -627,7 +627,7 @@
       <div id="node-inspector" class="node-inspector-card">
         <div class="inspector-header">
           <div class="inspector-title">
-            <span id="insp-flag">🌐</span>
+            <span id="insp-badge">🌐</span>
             <span id="insp-name">Language Name</span>
           </div>
           <button type="button" onclick="closeNodeInspector()" style="background:none; border:none; color:var(--cosy-on-brand); cursor:pointer; font-size:1.2rem;">&times;</button>
@@ -1193,11 +1193,11 @@
 
   const CORE_LANGS = new Set(['en', 'fr', 'it', 'ru', 'el']);
 
-  const FLAG_MAP = {
-    en: '🇬🇧', fr: '🇫🇷', it: '🇮🇹', ru: '🇷🇺', el: '🇬🇷',
-    es: '🇪🇸', de: '🇩🇪', pt: '🇵🇹', hy: '🇦🇲', ka: '🇬🇪',
-    tt: '🟢', ba: '🔵', br: '🖤', cv: '🔴', fi: '🇫🇮',
-    hu: '🇭🇺', tr: '🇹🇷', zh: '🇨🇳', ar: '🇸🇦'
+  const BADGE_MAP = {
+    en: 'EN', fr: 'FR', it: 'IT', ru: 'РУ', el: 'ΕΛ',
+    es: 'ES', de: 'DE', pt: 'PT', hy: 'ՀՅ', ka: 'ქარ',
+    tt: 'ТТ', ba: 'БА', br: 'BR', cv: 'ЧӐ', fi: 'FI',
+    hu: 'HU', tr: 'TR', zh: 'ZH', ar: 'AR'
   };
 
   // The 3D tree is the landing view, so only its data plus the daily insight
@@ -1334,7 +1334,7 @@
     const card = document.getElementById('node-inspector');
     card.style.display = 'block';
 
-    document.getElementById('insp-flag').textContent = node.flag || (node.type.includes('root') ? '👑' : '🌳');
+    document.getElementById('insp-badge').textContent = node.badge || (node.type.includes('root') ? '👑' : '🌳');
     document.getElementById('insp-name').textContent = node.name;
     document.getElementById('insp-type').textContent = node.type.replace('_', ' ');
     document.getElementById('insp-status').textContent = node.cosy_status || 'ancestry';
@@ -1372,7 +1372,7 @@
     tooltip.style.display = 'block';
     tooltip.style.left = (event.clientX + 15) + 'px';
     tooltip.style.top = (event.clientY + 15) + 'px';
-    tooltip.innerHTML = `<strong>${node.flag || '🌳'} ${node.name}</strong> <span style="opacity:0.75; font-size:0.75rem;">(${node.type})</span>`;
+    tooltip.innerHTML = `<strong>${node.badge || '🌳'} ${node.name}</strong> <span style="opacity:0.75; font-size:0.75rem;">(${node.type})</span>`;
   }
 
   function closeNodeInspector() {
@@ -1589,7 +1589,7 @@
     nodes.forEach(n => {
       const optA = document.createElement('option');
       optA.value = n.id;
-      optA.textContent = `${n.flag || '🌳'} ${n.name} (${n.type})`;
+      optA.textContent = `${n.badge || '🌳'} ${n.name} (${n.type})`;
 
       const optB = optA.cloneNode(true);
       selectA.appendChild(optA);
@@ -1703,13 +1703,13 @@
 
     const buildNodeHtml = (node) => {
       const children = activeNodes.filter(n => n.parents[activeHypothesis] === node.id);
-      const flag = node.flag || (node.type.includes('root') ? '👑' : '🌳');
+      const badge = node.badge || (node.type.includes('root') ? '👑' : '🌳');
 
       return `
         <div class="taxonomy-node-item">
           <div class="taxonomy-node-header" onclick="toggleTaxonomyNode(this)">
             <span>${children.length > 0 ? '▼' : '•'}</span>
-            <span>${flag} ${node.name}</span>
+            <span>${badge} ${node.name}</span>
             <small style="opacity:0.7; font-size:0.75rem;">(${node.type})</small>
           </div>
           ${children.length > 0 ? `
@@ -1753,7 +1753,7 @@
     languageMeta.forEach(l => {
       const opt = document.createElement('option');
       opt.value = l.code;
-      opt.textContent = `${FLAG_MAP[l.code] || '🌐'} ${l.name_en} (${l.name_native})`;
+      opt.textContent = `${BADGE_MAP[l.code] || '🌐'} ${l.name_en} (${l.name_native})`;
       select.appendChild(opt);
     });
   }
@@ -1775,7 +1775,7 @@
         return `
           <div class="comp-transfer-card">
             <div class="comp-transfer-card-header">
-              <span>${FLAG_MAP[note.known_language] || '🌐'} Knowing ${knownName} → ${FLAG_MAP[note.target_language] || '🌐'} Learning ${targetName}:</span>
+              <span>${BADGE_MAP[note.known_language] || '🌐'} Knowing ${knownName} → ${BADGE_MAP[note.target_language] || '🌐'} Learning ${targetName}:</span>
             </div>
             <div class="comp-transfer-card-body">
               ${note.note}
@@ -1789,7 +1789,7 @@
     const knownLang = languageMeta.find(l => l.code === knownCode);
     const matchingNotes = transferNotes.filter(n => n.known_language === knownCode);
 
-    tipsTitle.innerHTML = `💡 Transfer Insights when you know ${FLAG_MAP[knownCode] || ''} ${knownLang ? knownLang.name_en : knownCode}`;
+    tipsTitle.innerHTML = `💡 Transfer Insights when you know ${BADGE_MAP[knownCode] || ''} ${knownLang ? knownLang.name_en : knownCode}`;
 
     if (matchingNotes.length === 0) {
       tipsList.innerHTML = `<div style="grid-column: 1 / -1; color: var(--ink-soft); font-style: italic;">No specific transfer notes cataloged for this language yet.</div>`;
@@ -1799,12 +1799,12 @@
     tipsList.innerHTML = matchingNotes.map(note => {
       const targetLang = languageMeta.find(l => l.code === note.target_language);
       const targetName = targetLang ? targetLang.name_en : note.target_language.toUpperCase();
-      const targetFlag = FLAG_MAP[note.target_language] || '🌐';
+      const targetBadge = BADGE_MAP[note.target_language] || '🌐';
 
       return `
         <div class="comp-transfer-card">
           <div class="comp-transfer-card-header">
-            <span>→ ${targetFlag} Learning ${targetName}:</span>
+            <span>→ ${targetBadge} Learning ${targetName}:</span>
           </div>
           <div class="comp-transfer-card-body">
             ${note.note}
@@ -1869,7 +1869,7 @@
         <div class="comp-lang-chips-grid">
           ${langs.map(l => `
             <div class="comp-lang-chip ${selectedLangCodes.has(l.code) ? 'selected' : ''}" onclick="toggleLang('${l.code}')">
-              <span>${FLAG_MAP[l.code] || '🌐'}</span>
+              <span>${BADGE_MAP[l.code] || '🌐'}</span>
               <span>${l.name_en}</span>
               ${getFamilyBadgeHtml(l.family)}
               ${CORE_LANGS.has(l.code) ? '' : '<small style="opacity:0.75; font-size:0.7rem; margin-left:0.2rem;">(Coming soon)</small>'}
@@ -1946,7 +1946,7 @@
         <th scope="col" class="col-feature">Grammar Feature</th>
         ${selectedLangs.map(l => `
           <th scope="col" class="col-lang" title="${l.name_en} (${l.name_native}) - ${l.family || ''}">
-            <div>${FLAG_MAP[l.code] || '🌐'}</div>
+            <div>${BADGE_MAP[l.code] || '🌐'}</div>
             <div style="font-size: 0.78rem; font-weight: 800; color: var(--sage-deep); text-transform: uppercase;">${l.code}${CORE_LANGS.has(l.code) ? '' : ' 🌱'}</div>
             <div style="margin-top: 0.15rem;">${getFamilyBadgeHtml(l.family)}</div>
             ${CORE_LANGS.has(l.code) ? '' : '<div style="font-size: 0.65rem; color: var(--ink-soft); font-weight: normal;">Coming soon</div>'}
