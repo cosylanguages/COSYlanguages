@@ -167,26 +167,7 @@ html[data-audience="seniors"] .sec-p {
 }
 
 
-/* ── 4. Independent Accessibility Settings ── */
-
-/* Text Scaling Multipliers */
-html[data-text-scale="1.15"] {
-    font-size: 115%;
-}
-
-html[data-text-scale="1.25"] {
-    font-size: 125%;
-}
-
-html[data-text-scale="1.40"] {
-    font-size: 140%;
-}
-
-/* Reduced Motion Override */
-html[data-reduced-motion="true"] *,
-html[data-reduced-motion="true"] *::before,
-html[data-reduced-motion="true"] *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-}
+/* ── 4. Independent Accessibility Settings ──
+   Text scaling and reduced motion are kernel rules in css/modern.css and are
+   booted by shared/js/cosy-theme.js. They used to live here, which made the
+   preferences work only on pages that loaded this homepage stylesheet. */

@@ -6,6 +6,7 @@
  *   cosylanguages.github.io origin, so they share localStorage and the choice follows the visitor.
  * - Older keys (cosy_theme, ce-theme) are read as a fallback and kept in step so pages that still use them agree.
  * - Sets <html data-theme="light|dark"> plus the legacy .theme-dark class, and keeps other tabs in sync.
+ * - Also applies the independent accessibility keys (text scale, reduced motion) before first paint.
  * - Any element with [data-cosy-theme-toggle] (or #cosy-theme-toggle) becomes the toggle.
  *
  * Load it in <head>, without defer, so the right theme is on the page before first paint.
@@ -14,8 +15,12 @@
   'use strict';
   var KEY = 'cosy.theme';
   var LEGACY = ['cosy_theme', 'ce-theme'];
+  var TEXT_SCALE_KEY = 'cosy_accessibility_text_scale';
+  var REDUCED_MOTION_KEY = 'cosy_accessibility_reduced_motion';
+  var TEXT_SCALES = ['1.0', '1.15', '1.25', '1.40'];
   var root = document.documentElement;
   var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  var motionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 
   function read(key) {
     try { var v = localStorage.getItem(key); return v === 'dark' || v === 'light' ? v : null; } catch (e) { return null; }
@@ -26,6 +31,22 @@
     return v;
   }
   function current() { return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
+
+  function readValue(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+
+  // These keys belong to js/core/audience.js, but that file is homepage-only.
+  // The theme engine is the one script every page loads before paint.
+  function applyAccessibility() {
+    var scale = readValue(TEXT_SCALE_KEY);
+    if (TEXT_SCALES.indexOf(scale) !== -1) root.setAttribute('data-text-scale', scale);
+    else root.removeAttribute('data-text-scale');
+
+    var motion = readValue(REDUCED_MOTION_KEY);
+    var reduced = motion === 'true' || (motion !== 'false' && motionMq && motionMq.matches);
+    root.setAttribute('data-reduced-motion', reduced ? 'true' : 'false');
+  }
 
   function paintToggles(theme) {
     var dark = theme === 'dark';
@@ -72,9 +93,11 @@
     apply(theme);
   }
 
+  applyAccessibility();
   apply(stored() || (mq && mq.matches ? 'dark' : 'light'));
 
   document.addEventListener('DOMContentLoaded', function () {
+    applyAccessibility();
     apply(current());
   });
   document.addEventListener('click', function (e) {
@@ -85,9 +108,13 @@
   });
   window.addEventListener('storage', function (e) {
     if (e.key === KEY && (e.newValue === 'dark' || e.newValue === 'light')) apply(e.newValue);
+    if (e.key === TEXT_SCALE_KEY || e.key === REDUCED_MOTION_KEY) applyAccessibility();
   });
   if (mq && mq.addEventListener) {
     mq.addEventListener('change', function (e) { if (!stored()) apply(e.matches ? 'dark' : 'light'); });
+  }
+  if (motionMq && motionMq.addEventListener) {
+    motionMq.addEventListener('change', applyAccessibility);
   }
 
   window.CosyTheme = { get: current, set: set, toggle: function () { set(current() === 'dark' ? 'light' : 'dark'); } };

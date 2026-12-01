@@ -182,3 +182,27 @@ html[data-theme="dark"] body:not(.page-home) header.hero:not([data-flag]) {
 .footer-bottom { color: inherit; opacity: .8; }
 html[data-theme="dark"] .about-breadcrumb a, html[data-theme="dark"] .breadcrumb a, html[data-theme="dark"] .course-breadcrumb a { color: #9fd3aa; }
 html[data-theme="dark"] .about-section h3, html[data-theme="dark"] .value-card h3, html[data-theme="dark"] .contact-card h3 { color: #b6dcbe; }
+
+/* Accessibility preferences are booted by shared/js/cosy-theme.js, which
+   every page loads before first paint. modern.css is the global layer every
+   page also loads, including the language hubs that skip base.css. */
+html[data-text-scale="1.15"] {
+    font-size: 115%;
+}
+
+html[data-text-scale="1.25"] {
+    font-size: 125%;
+}
+
+html[data-text-scale="1.40"] {
+    font-size: 140%;
+}
+
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+

@@ -192,13 +192,13 @@ marathon stubs once shared one description, so a preview described every level.
 `tests/architecture.test.js` is the guard for the shell contract (see "Shell
 contract" below).
 `npm run audit:css` (`scripts/audit-css-usage.js`) reports CSS classes that no
-page, script or data file mentions — 27 today, and all 27 are deliberate: 12 are
+page, script or data file mentions — 25 today, and all 25 are deliberate: 12 are
 selectors in the print stylesheet's hide list (`#cosy-nav`, `.mobile-nav`, the
-`.wa-fab` and the manual/audio widgets that must vanish on paper), 13 live in
+`.wa-fab` and the manual/audio widgets that must vanish on paper), and 13 live in
 `css/audience.css` (the `.audience-only-*` / `.audience-hide-*` visibility contract
-plus the reserved presentation hooks now listed in `docs/COMPONENTS.md`), and 2 are
-the `.text-center` / `.full-width` utilities. `.btn-tertiary` is reserved by
-`docs/COMPONENTS.md` inside the skipped shared component layer. The old
+plus the reserved presentation hooks listed in `docs/COMPONENTS.md`). The
+`.text-center` / `.full-width` utilities and `.btn-tertiary` are also reserved in
+`docs/COMPONENTS.md`, inside the skipped shared component layer. The old
 `theme-paper` / `theme-contrast` blocks and five focus hooks for classes no page
 defines were deleted, which is why the count fell from 34. Treat the
 report as a question, not a verdict: classes built at runtime (`'we-g' + index`) or
@@ -790,6 +790,20 @@ Comparative Atlas hero (`comparative/index.html`, whose gradient fell back to
 dark theme, because `--sage-deep` / `--sage-dark` flip to light and would otherwise
 leave a light chip on the dark panel. `tests/theme-consistency.test.js` guards the
 general rule.
+
+### Accessibility preferences
+
+`shared/js/cosy-theme.js` runs in every page head before paint, so it also applies
+`cosy_accessibility_text_scale` and `cosy_accessibility_reduced_motion` as
+`<html data-text-scale>` / `data-reduced-motion`. The matching rules live in
+`css/modern.css`, the global layer every page loads (the language hubs skip
+`css/base.css`, so that file cannot own a site-wide rule). They used to live in
+`css/audience.css`, which only the homepage loads, so a visitor's text size or
+motion choice silently stopped at the homepage. `js/core/audience.js` remains the
+homepage API and writes the same two keys; `tests/accessibility-boot.test.js`
+covers the kernel path, and `tests/audience.test.js` covers the API. There is
+still no site-wide control for these two settings — only the daily strip's
+audience select writes the audience key, not text size or motion.
 
 ### Contact chooser (WhatsApp or Telegram)
 
