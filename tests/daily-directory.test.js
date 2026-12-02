@@ -45,7 +45,7 @@ test('Daily Directory Suite', async (t) => {
     await t.test('1. Directory covers every owning repository', () => {
         const dir = load();
         const repos = dir.destinations().map(d => d.repo);
-        for (const repo of ['COSYdata', 'COSYpractice', 'COSYlanguages', 'COSYevents', 'COSYtools']) {
+        for (const repo of ['COSYdata', 'COSYpractice', 'COSYlanguages', 'COSYevents', 'COSYtools', 'COSYplatform']) {
             assert.ok(repos.includes(repo), `directory should include ${repo}`);
         }
     });
@@ -75,7 +75,7 @@ test('Daily Directory Suite', async (t) => {
         load(host);
         assert.ok(host.innerHTML.includes('daily-directory-card'), 'directory rendered into the host');
         assert.ok(host.innerHTML.includes('daily-directory-badge'), 'the host\'s own card shows a badge');
-        assert.equal((host.innerHTML.match(/daily-directory-link/g) || []).length, 4, 'the four other repositories get links');
+        assert.equal((host.innerHTML.match(/daily-directory-link/g) || []).length, 5, 'the five other repositories get links');
         assert.ok(host.innerHTML.includes('https://cosylanguages.github.io/COSYpractice/'), 'links out to COSYpractice');
         assert.ok(!host.innerHTML.includes('>Open COSYdata<'), 'the host does not link out to itself');
     });
@@ -103,7 +103,7 @@ test('Daily Directory compact mode (embedded under the hub strip)', async (t) =>
         const host = fakeNode({ 'data-self': 'languages', 'data-lang': 'en', 'data-compact': 'true' });
         load(host);
         assert.ok(host.innerHTML.includes('daily-directory--compact'));
-        assert.equal((host.innerHTML.match(/daily-directory-chip"/g) || []).length, 4, 'four other owners');
+        assert.equal((host.innerHTML.match(/daily-directory-chip"/g) || []).length, 5, 'five other owners');
         assert.ok(!host.innerHTML.includes('daily-directory-card'), 'no full cards');
         assert.ok(!host.innerHTML.includes('/COSYlanguages/'), 'does not link to itself');
         assert.ok(host.innerHTML.includes('Word of the Day'), 'tooltip lists what each owner publishes');
@@ -150,7 +150,7 @@ test('Daily Directory registry adoption', async (t) => {
     await t.test('falls back to the built-in list when fetch is unavailable', () => {
         const host = fakeNode({ 'data-self': 'languages', 'data-lang': 'en' });
         const dir = load(host);
-        assert.equal(dir.destinations().length, 5, 'built-in list still renders');
+        assert.equal(dir.destinations().length, 6, 'built-in list still renders');
         assert.ok(host.innerHTML.includes('Vocabulary of the Day'));
     });
 });

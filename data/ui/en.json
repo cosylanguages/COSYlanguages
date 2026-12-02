@@ -1459,5 +1459,21 @@
   "print_notebook_parse_error": "Error parsing Notebook JSON!",
   "theme_switched_dark": "Dark mode on",
   "theme_switched_light": "Light mode on",
-  "login_notice_body": "Practice tools, games, the placement check, manuals and the magazine need no account. Sign in is only for students and teachers using COSYplatform."
+  "login_notice_body": "Practice tools, games, the placement check, manuals and the magazine need no account. Sign in is only for students and teachers using COSYplatform.",
+  "strip_tab_tongue_twister": "Tongue Twister",
+  "strip_tools_phrasal": "🔗 Drill it in COSYtools",
+  "strip_listen": "Listen",
+  "strip_card_done": "Done",
+  "strip_card_mark_done": "Mark done",
+  "strip_next": "Next",
+  "strip_all_daily": "All daily",
+  "strip_all_daily_title": "Open the unified daily board",
+  "strip_daily_pass_title": "Your daily pass: {done} of {total} cards done",
+  "strip_open_practice": "Practice in COSYpractice",
+  "strip_open_languages": "Explore COSYlanguages",
+  "strip_open_platform": "Open COSYplatform",
+  "strip_open_data": "Open COSYdata",
+  "strip_open_tools": "Drill it in COSYtools",
+  "strip_sounds": "Sounds",
+  "strip_tip": "Tip"
 }
