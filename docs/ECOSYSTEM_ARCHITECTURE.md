@@ -73,7 +73,9 @@ Once standalone sub-products are extracted into their own repositories, **`COSYl
 
 ### 1. Unified Multi-Product Ecosystem Gateway
 * **Central Directory & Hub:** Serves as the landing portal introducing the COSYlanguages philosophy ("Slow-Tech", privacy-first, zero translation fallback).
-* **Ecosystem Navigator Bar:** A header component providing quick access across all COSYlanguages web apps:
+* **Ecosystem Navigator:** Two complementary surfaces share one destination list:
+  - **Hub mega-menu:** Hover or focus the COSYlanguages wordmark to open the grouped map (Learn & explore, Live & play, Your space). It is the hub's primary ecosystem surface.
+  - **Sibling dock:** Every companion site mounts a small fixed bottom-right **🌐 Ecosystem** launcher. It stays out of the page flow, opens on hover, focus, click or tap, becomes a bottom sheet on small screens, and includes the shared theme toggle when the page opts in with `data-theme-toggle`. The host's own site is removed from its own list.
   - 🌐 **COSYlanguages:** Core hub, courses and CEFR textbooks
   - 🎉 **COSYevents:** Speaking clubs and multimedia nights
   - 📊 **COSYdata:** Vocabulary and machine-readable data
@@ -82,6 +84,7 @@ Once standalone sub-products are extracted into their own repositories, **`COSYl
   - 🎮 **COSYgames:** Practice minigames hub
   - 📰 **COSYmagazine:** Articles, guides and podcast
   - 📖 **COSYmanuals:** Grammar manuals and textbooks (public)
+  - 🧭 **COSYworld:** Open-world language adventures
   - 🧑‍🏫 **COSYplatform:** Courses, classroom and student accounts (members)
   - 🖨️ **Print Studio:** Printable zines and flashcards, parked in this gateway
 

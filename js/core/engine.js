@@ -223,6 +223,13 @@ const COSY_ECOSYSTEM_MENU = [
                 icon: '🎉',
                 promise: 'Speaking clubs & live workshops',
                 hrefKey: 'events'
+            },
+            {
+                key: 'world',
+                title: 'COSYworld',
+                icon: '🧭',
+                promise: 'An open world for language adventures',
+                href: 'https://cosylanguages.github.io/COSYworld/'
             }
         ]
     }
