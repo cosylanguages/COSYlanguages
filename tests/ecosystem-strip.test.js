@@ -5,7 +5,8 @@
  * The dock is the compact "🌐 Ecosystem" launcher in the bottom-right corner of every
  * COSYlanguages site except the hub. These tests assert the canonical link set and order,
  * that the host's own site is left out, that COSYmanuals is public, that COSYworld is part
- * of the map, and that the member-only COSYplatform link appears only for signed-in visitors.
+ * of the map, and that the reserved student/teacher tier stays visible but locked until the
+ * visitor signs in.
  */
 
 const test = require('node:test');
@@ -80,6 +81,8 @@ function load(hostEl, storage = {}, lang = 'en', opts = {}) {
         },
         querySelectorAll(sel) {
             if (sel === '[data-ecosystem-strip]') return hostEl ? [hostEl] : [];
+            if (sel === '[data-ecosystem-links]') return opts.globalLinks ? [opts.globalLinks] : [];
+            if (sel === '[data-ecosystem-tools]') return opts.globalTools ? [opts.globalTools] : [];
             return opts.controls || [];
         },
         addEventListener() {}
@@ -102,7 +105,7 @@ function load(hostEl, storage = {}, lang = 'en', opts = {}) {
 }
 
 const PUBLIC_KEYS = ['languages', 'data', 'tools', 'practice', 'manuals', 'events', 'games', 'magazine', 'world'];
-const MEMBER_KEYS = ['platform'];
+const MEMBER_KEYS = ['platform', 'live-classroom'];
 
 function liveSession() {
     return JSON.stringify({ access_token: 'token', refresh_token: 'refresh', expires_at: Math.floor(Date.now() / 1000) + 3600 });
@@ -115,17 +118,19 @@ function cardsOf(html) {
         const attrs = m[1];
         return {
             url: (attrs.match(/href="([^"]+)"/) || [])[1],
-            key: (attrs.match(/data-key="([^"]+)"/) || [])[1]
+            key: (attrs.match(/data-key="([^"]+)"/) || [])[1],
+            locked: /data-locked="true"/.test(attrs)
         };
     });
 }
 
 test('Ecosystem Dock Suite', async (t) => {
 
-    await t.test('1. Canonical public set, in order, for a signed-out visitor', () => {
+    await t.test('1. Canonical free and member set, in order, for a signed-out visitor', () => {
         const host = makeHost('studio'); // not a public site, so nothing is filtered out
         load(host);
-        assert.deepEqual(cardsOf(host.innerHTML).map((c) => c.key), PUBLIC_KEYS);
+        assert.deepEqual(cardsOf(host.innerHTML).map((c) => c.key), PUBLIC_KEYS.concat(MEMBER_KEYS));
+        assert.ok(cardsOf(host.innerHTML).filter((c) => c.key === 'platform')[0].locked, 'member cards start locked');
     });
 
     await t.test('2. The host\'s own site is left out', () => {
@@ -133,8 +138,8 @@ test('Ecosystem Dock Suite', async (t) => {
             const host = makeHost(self);
             load(host);
             const keys = cardsOf(host.innerHTML).map((c) => c.key);
-            assert.deepEqual(keys, PUBLIC_KEYS.filter((k) => k !== self), `${self}: own link must be removed`);
-            assert.equal(keys.length, PUBLIC_KEYS.length - 1);
+            assert.deepEqual(keys, PUBLIC_KEYS.filter((k) => k !== self).concat(MEMBER_KEYS), `${self}: own link must be removed`);
+            assert.equal(keys.length, PUBLIC_KEYS.length + MEMBER_KEYS.length - 1);
         }
     });
 
@@ -146,20 +151,27 @@ test('Ecosystem Dock Suite', async (t) => {
         }
     });
 
-    await t.test('4. Signed-out visitors see manuals and world but not platform', () => {
+    await t.test('4. Signed-out visitors see both tiers, with member cards locked', () => {
         const host = makeHost('events');
         load(host, {});
-        const keys = cardsOf(host.innerHTML).map((c) => c.key);
-        assert.ok(!keys.includes('platform'));
-        assert.ok(keys.includes('manuals'), 'manuals are public');
-        assert.ok(keys.includes('world'), 'COSYworld is part of the map');
+        const cards = cardsOf(host.innerHTML);
+        const platform = cards.find((c) => c.key === 'platform');
+        assert.ok(platform, 'the reserved tier stays visible');
+        assert.ok(platform.locked, 'the reserved tier is locked while signed out');
+        assert.match(platform.url, /login\.html\?redirect=/, 'locked cards lead to sign-in');
+        assert.ok(cards.some((c) => c.key === 'manuals'), 'manuals are public');
+        assert.ok(cards.some((c) => c.key === 'world'), 'COSYworld is part of the map');
+        assert.ok(host.innerHTML.includes('Students &amp; teachers'), 'the reserved tier is labelled');
     });
 
-    await t.test('5. Signed-in visitors also see platform', () => {
+    await t.test('5. Signed-in visitors see the member tier unlocked', () => {
         const host = makeHost('events');
         load(host, { 'cosy-auth': liveSession() });
-        const keys = cardsOf(host.innerHTML).map((c) => c.key);
+        const cards = cardsOf(host.innerHTML);
+        const keys = cards.map((c) => c.key);
         assert.ok(keys.includes('platform'), 'platform link shown when signed in');
+        assert.ok(keys.includes('live-classroom'), 'live classroom link shown when signed in');
+        assert.ok(!cards.find((c) => c.key === 'platform').locked, 'platform is unlocked');
         assert.ok(keys.includes('manuals'), 'manuals link stays public');
         assert.equal(keys.length, PUBLIC_KEYS.length + MEMBER_KEYS.length - 1);
     });
@@ -168,11 +180,11 @@ test('Ecosystem Dock Suite', async (t) => {
         const expired = JSON.stringify({ access_token: 't', expires_at: Math.floor(Date.now() / 1000) - 10 });
         const host = makeHost('events');
         load(host, { 'cosy-auth': expired });
-        assert.ok(!cardsOf(host.innerHTML).some((c) => c.key === 'platform'));
+        assert.ok(cardsOf(host.innerHTML).find((c) => c.key === 'platform').locked);
 
         const host2 = makeHost('events');
         load(host2, { 'cosy-auth': '{not json' });
-        assert.ok(!cardsOf(host2.innerHTML).some((c) => c.key === 'platform'));
+        assert.ok(cardsOf(host2.innerHTML).find((c) => c.key === 'platform').locked);
     });
 
     await t.test('7. Renders the dock, the panel and the branded container', () => {
@@ -296,4 +308,25 @@ test('Ecosystem Dock Suite', async (t) => {
         assert.deepEqual(slot._kids, [], 'no extra toggle is appended');
         assert.equal(own._attrs['aria-pressed'], 'true', 'the existing control is driven');
     });
+    await t.test('16. A host top bar gets one trigger, not four quick links', () => {
+        const nav = {
+            _html: '',
+            _attrs: { 'data-ecosystem-links': '' },
+            hasAttribute(k) { return k in this._attrs; },
+            getAttribute(k) { return k in this._attrs ? this._attrs[k] : null; },
+            setAttribute(k, v) { this._attrs[k] = v; },
+            get innerHTML() { return this._html; },
+            set innerHTML(v) { this._html = v; }
+        };
+        const host = makeHost('events');
+        load(host, {}, 'en', {
+            globalLinks: nav,
+            querySelector: (sel) => (sel === '[data-ecosystem-trigger]' && nav._html.includes('data-ecosystem-trigger') ? nav : null)
+        });
+        assert.ok(nav._html.includes('data-ecosystem-trigger'), 'the top bar receives the trigger');
+        assert.ok(nav._html.includes('Ecosystem'), 'the trigger is labelled');
+        assert.equal((nav._html.match(/<a /g) || []).length, 0, 'no duplicate quick links');
+        assert.ok(host._classes.includes('has-topbar-trigger'), 'the dock yields to the top bar');
+    });
+
 });

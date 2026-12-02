@@ -808,17 +808,37 @@ no-English-leak, fallback, language switch).
 
 ## Ecosystem strip (shared, top of every site)
 
-`js/ecosystem-strip.js` + `css/ecosystem-strip.css` render the one-line
-"🌐 COSYlanguages Ecosystem" bar that sits at the very top of every COSYlanguages site except the
-COSYlanguages hub. Sibling repos load it cross-origin and mount it with
-`<div data-ecosystem-strip data-self="events">`; `data-self` (the repo's key) drops
-the host's own link, `data-lang` localises the brand. The public links, in
-canonical order, are COSYlanguages · COSYevents · COSYdata · COSYtools ·
-COSYpractice · COSYgames · COSYmagazine · COSYmanuals; only COSYplatform is
-appended for signed-in visitors (shared Supabase key `cosy-auth`). COSYmanuals
-became public on 2026-11-16, so do not re-gate it in the strip, the mega-menu,
-`config.js` or page copy. Do not hand-write the bar in a sibling repo — mount this
-component instead. Tests: `tests/ecosystem-strip.test.js`, `tests/manual-access.test.js`.
+`js/ecosystem-strip.js` + `css/ecosystem-strip.css` render the shared
+"🌐 Ecosystem" surface for every COSYlanguages site except the hub. Sibling repos
+load it cross-origin and mount it with `<div data-ecosystem-strip data-self="events">`;
+`data-self` (the repo's key) drops the host's own link and `data-lang` localises
+the chrome. The map has two visible tiers:
+
+- **Free & open:** COSYlanguages · COSYdata · COSYtools · COSYpractice ·
+  COSYmanuals · COSYevents · COSYgames · COSYmagazine · COSYworld.
+- **Students & teachers:** COSYplatform (hub/workspace) and the COSYevents live
+  classroom. Both stay visible to signed-out visitors as locked cards that lead to
+  sign-in; they unlock from the shared Supabase key `cosy-auth`. Role checks remain
+  on the destination pages, never in the strip.
+
+A host with a top bar renders one `[data-ecosystem-links]` placeholder. The strip
+fills it with a single Ecosystem trigger and hides the bottom-right dock on desktop;
+on mobile the trigger is hidden and the dock becomes the bottom sheet. Do not add
+four quick links beside the trigger: that recreates the old duplicate navigation.
+Pages without a top bar keep the dock. COSYmanuals became public on 2026-11-16, so
+do not re-gate it in the strip, the mega-menu, `config.js` or page copy. Do not
+hand-write the bar in a sibling repo — mount this component instead. Tests:
+`tests/ecosystem-strip.test.js`, `tests/manual-access.test.js`.
+
+### Favicon contract
+
+Every indexable page links one square brand icon: a 192 px PNG or an SVG. Keep
+`rel="icon"` local to the repo; never point it at a 1500 px master logo, a raw
+`raw.githubusercontent.com` URL, or a cross-repo file. Pages that already ship an
+`apple-touch-icon` reuse the same asset. Templates that generate pages must carry
+the same tag, otherwise the next build reintroduces the oversized icon. The shared
+family mark lives at `images/logos/cosylanguages-192.png`; product-specific marks
+use their own 192 px export.
 
 ### Chrome rendered by JavaScript
 
