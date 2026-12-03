@@ -188,6 +188,8 @@ test('Daily Strip & COSYpractice Collaboration Suite', async (t) => {
         assert.ok(!renderedHTML.includes('XP'), 'Daily practice shell should not contain any XP references');
         assert.ok(!renderedHTML.includes('daily-strip-points-badge'), 'Points badge should not be present');
         assert.ok(!renderedHTML.includes('daily-strip-challenge-xp'), 'Challenge XP pill should not be present');
+        assert.ok(!renderedHTML.includes('daily-strip-challenge-pill'), 'Daily Challenge pill should not be present');
+        assert.ok(!renderedHTML.includes('COSYpractice Daily Challenge'), 'Challenge topic should not be present');
         assert.ok(renderedHTML.includes('day streak'), 'Day streak display should be preserved');
         assert.ok(renderedHTML.includes('Mark done today'), 'Done button should have clean text without XP');
     });
@@ -402,7 +404,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         assert.ok(shell.includes('Daily vocabulary'), 'custom title');
         assert.ok(shell.includes('Word of the Day') && shell.includes('Phrasal Verb of the Day'), 'requested tabs');
         assert.ok(!shell.includes('Speaking Prompt') && !shell.includes('Fun Fact') && !shell.includes('nonsense'), 'unrequested tabs are absent');
-        assert.ok(!shell.includes('daily-strip-challenge-pill') && !shell.includes('Mark done today') && !shell.includes('day streak'), 'compact hides the Practice widgets');
+        assert.ok(!shell.includes('Mark done today') && !shell.includes('day streak'), 'compact hides the Practice widgets');
         assert.equal(comp.activeTab, 'word', 'first requested tab is active');
 
         const wordPanel = nodes[`#${comp.uniqueId}_panel_word`];

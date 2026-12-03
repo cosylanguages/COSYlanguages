@@ -645,8 +645,6 @@
         renderShell() {
             const currentStreak = getUnifiedStreak();
             const isDoneToday = isPracticeDoneToday();
-            const todaySchedule = getTodaySchedule();
-            const challengeUrl = `${COSY_PRACTICE_BASE}#daily-challenge`;
             const doneCount = this.tabs.filter(tab => isTabDone(tab.id)).length;
             const progressPct = this.tabs.length ? Math.round((doneCount / this.tabs.length) * 100) : 0;
 
@@ -667,10 +665,6 @@
                             </svg>
                             <span class="daily-strip-progress-text">${doneCount}/${this.tabs.length}</span>
                         </div>
-                        <a href="${challengeUrl}" class="daily-strip-challenge-pill" title="${this.escapeHTML(t('strip_challenge_title', 'COSYpractice Daily Challenge: {topic}').replace('{topic}', this.scheduleLabel(todaySchedule)))}">
-                            <span class="daily-strip-challenge-icon">${todaySchedule.icon}</span>
-                            <span class="daily-strip-challenge-text">${this.escapeHTML(t('strip_today', 'Today:'))} <strong>${this.escapeHTML(this.scheduleLabel(todaySchedule))}</strong></span>
-                        </a>
                         <div class="daily-strip-streak" title="${this.escapeHTML(t('strip_streak_title', 'Your current practice streak across COSYpractice and COSYlanguages'))}">
                             🔥 <span class="daily-strip-streak-count">${currentStreak}</span> ${this.escapeHTML(t('strip_streak_days', 'day streak'))}
                         </div>
@@ -850,14 +844,10 @@
             this.bandGuide = await fetchBandGuide(this.lang);
         }
 
-        // Tab and schedule labels are resolved at render time, not at module load: the
-        // i18n engine fills the dictionary asynchronously, after this file is parsed.
+        // Tab labels are resolved at render time, not at module load: the i18n engine
+        // fills the dictionary asynchronously, after this file is parsed.
         tabLabel(tab) {
             return tab.labelKey ? t(tab.labelKey, tab.label) : tab.label;
-        }
-
-        scheduleLabel(schedule) {
-            return schedule.labelKey ? t(schedule.labelKey, schedule.label) : schedule.label;
         }
 
         activityLabel(map, prefix, key) {
@@ -1221,20 +1211,6 @@
                 } else {
                     doneBtn.classList.remove('completed');
                     doneBtn.textContent = t('strip_mark_done', 'Mark done today');
-                }
-            }
-
-            const challengePill = this.container.querySelector('.daily-strip-challenge-pill');
-            if (challengePill) {
-                const todaySchedule = getTodaySchedule();
-                const dcLast = localStorage.getItem('dc_last_completed');
-                const todayStr = getTodayKey();
-                if (dcLast === todayStr) {
-                    challengePill.classList.add('completed');
-                    challengePill.innerHTML = `
-                        <span class="daily-strip-challenge-icon">✓</span>
-                        <span class="daily-strip-challenge-text">${this.escapeHTML(t('strip_today', 'Today:'))} <strong>${this.escapeHTML(this.scheduleLabel(todaySchedule))}</strong> ${this.escapeHTML(t('strip_completed', 'completed'))}</span>
-                    `;
                 }
             }
         }

@@ -108,40 +108,6 @@
     letter-spacing: 0.02em;
 }
 
-/* COSYpractice Daily Challenge Banner / Pill */
-.daily-strip-challenge-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    background: var(--cosy-color-coral-light);
-    color: var(--cosy-ink-coral);
-    border: 1px solid color-mix(in srgb, var(--cosy-ink-coral) 40%, transparent);
-    padding: 0.35rem 0.75rem;
-    border-radius: var(--cosy-radius-full, 100px);
-    font-size: 0.82rem;
-    font-weight: 700;
-    text-decoration: none;
-    transition: all var(--cosy-transition-fast, 0.15s ease);
-}
-
-.daily-strip-challenge-pill:hover {
-    background: color-mix(in srgb, var(--cosy-ink-coral) 16%, var(--cosy-color-surface));
-    border-color: var(--cosy-ink-coral);
-    transform: translateY(-1px);
-    box-shadow: 0 2px 6px rgba(234, 88, 12, 0.15);
-}
-
-.daily-strip-challenge-pill.completed {
-    background: var(--cosy-color-green-light);
-    color: var(--cosy-ink-green);
-    border-color: color-mix(in srgb, var(--cosy-ink-green) 40%, transparent);
-}
-
-.daily-strip-challenge-icon {
-    font-size: 0.95rem;
-    line-height: 1;
-}
-
 .daily-strip-streak {
     display: inline-flex;
     align-items: center;
@@ -182,8 +148,7 @@
     border-color: var(--cosy-color-sage-dark, #375742);
 }
 
-.daily-strip-done-btn:focus-visible,
-.daily-strip-challenge-pill:focus-visible {
+.daily-strip-done-btn:focus-visible {
     outline: none;
     box-shadow: var(--focus-ring, 0 0 0 3px rgba(65, 107, 73, 0.4));
 }
@@ -549,8 +514,7 @@
     .daily-strip-done-btn,
     .daily-strip-tab,
     .daily-strip-toggle-translation-btn,
-    .daily-strip-practice-link,
-    .daily-strip-challenge-pill {
+    .daily-strip-practice-link {
         transition: none !important;
         transform: none !important;
     }
@@ -807,7 +771,6 @@ body.theme-dark .daily-strip-reveal-btn:hover {
     gap: 0.45rem;
 }
 
-.daily-strip-challenge-pill,
 .daily-strip-streak,
 .daily-strip-done-btn {
     padding: 0.28rem 0.65rem;
