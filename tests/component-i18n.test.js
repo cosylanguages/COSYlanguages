@@ -288,15 +288,6 @@ test('the theme toast follows the interface language', () => {
         'the toast must resolve through the dictionary, not a template literal');
 });
 
-test('the daily verb tooltip is localised', () => {
-    for (const lang of UI_LANGS) {
-        assert.equal(typeof dictionaries[lang].strip_tools_title, 'string', `${lang}.json is missing strip_tools_title`);
-        assert.ok(dictionaries[lang].strip_tools_title.trim(), `${lang}.json has an empty strip_tools_title`);
-    }
-    const strip = fs.readFileSync(path.join(ROOT, 'js', 'daily-strip.js'), 'utf8');
-    assert.match(strip, /t\('strip_tools_title'/, 'the COSYtools tooltip must use the dictionary');
-});
-
 test('the five UI dictionaries stay at exact key parity', () => {
     const reference = Object.keys(dictionaries.en).sort();
     for (const lang of UI_LANGS) {

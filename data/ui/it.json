@@ -1126,9 +1126,6 @@
   "strip_tab_phrasal_verb": "Phrasal verb del giorno",
   "strip_tab_verb": "Verbo del giorno",
   "strip_tab_verb_prep": "Verbo + preposizione",
-  "strip_tools_conjugate": "🛠️ Coniugalo in COSYtools",
-  "strip_tools_preposition": "🎯 Indovina la preposizione in COSYtools",
-  "strip_tools_title": "Apri il verbo di oggi nella pagina Daily di COSYtools",
   "strip_show_answer": "Mostra risposta",
   "strip_hide_answer": "Nascondi risposta",
   "strip_show_translation": "Mostra traduzione",
@@ -1430,7 +1427,6 @@
   "theme_switched_light": "Modalità chiara attiva",
   "login_notice_body": "Gli strumenti di pratica, i giochi, il test di livello, i manuali e la rivista non richiedono un account. L'accesso serve solo a studenti e insegnanti che usano COSYplatform.",
   "strip_tab_tongue_twister": "Scioglilingua",
-  "strip_tools_phrasal": "🔗 Esercitalo in COSYtools",
   "strip_listen": "Ascolta",
   "strip_card_done": "Fatto",
   "strip_card_mark_done": "Segna fatto",
@@ -1438,9 +1434,6 @@
   "strip_all_daily": "Tutto il quotidiano",
   "strip_all_daily_title": "Apri la bacheca quotidiana unificata",
   "strip_daily_pass_title": "Il tuo pass quotidiano: {done} di {total} schede fatte",
-  "strip_open_platform": "Apri COSYplatform",
-  "strip_open_data": "Apri COSYdata",
-  "strip_open_tools": "Esercita in COSYtools",
   "strip_sounds": "Suoni",
   "strip_tip": "Consiglio"
 }

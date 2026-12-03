@@ -1126,9 +1126,6 @@
   "strip_tab_phrasal_verb": "Фразовый глагол дня",
   "strip_tab_verb": "Глагол дня",
   "strip_tab_verb_prep": "Глагол + предлог",
-  "strip_tools_conjugate": "🛠️ Спряжение в COSYtools",
-  "strip_tools_preposition": "🎯 Угадайте предлог в COSYtools",
-  "strip_tools_title": "Открыть глагол дня на странице Daily в COSYtools",
   "strip_show_answer": "Показать ответ",
   "strip_hide_answer": "Скрыть ответ",
   "strip_show_translation": "Показать перевод",
@@ -1430,7 +1427,6 @@
   "theme_switched_light": "Светлая тема включена",
   "login_notice_body": "Инструменты практики, игры, проверка уровня, учебники и журнал не требуют аккаунта. Вход нужен только ученикам и преподавателям COSYplatform.",
   "strip_tab_tongue_twister": "Скороговорка",
-  "strip_tools_phrasal": "🔗 Отработайте в COSYtools",
   "strip_listen": "Слушать",
   "strip_card_done": "Готово",
   "strip_card_mark_done": "Отметить",
@@ -1438,9 +1434,6 @@
   "strip_all_daily": "Всё ежедневное",
   "strip_all_daily_title": "Открыть единую ежедневную доску",
   "strip_daily_pass_title": "Ваш дневной прогресс: {done} из {total} карточек",
-  "strip_open_platform": "Открыть COSYplatform",
-  "strip_open_data": "Открыть COSYdata",
-  "strip_open_tools": "Отработать в COSYtools",
   "strip_sounds": "Звуки",
   "strip_tip": "Совет"
 }

@@ -1135,9 +1135,6 @@
   "strip_tab_phrasal_verb": "Phrasal verb της ημέρας",
   "strip_tab_verb": "Ρήμα της ημέρας",
   "strip_tab_verb_prep": "Ρήμα + πρόθεση",
-  "strip_tools_conjugate": "🛠️ Κλίση στο COSYtools",
-  "strip_tools_preposition": "🎯 Μάντεψε την πρόθεση στο COSYtools",
-  "strip_tools_title": "Άνοιγμα του σημερινού ρήματος στη σελίδα Daily του COSYtools",
   "strip_show_answer": "Εμφάνιση απάντησης",
   "strip_hide_answer": "Απόκρυψη απάντησης",
   "strip_show_translation": "Εμφάνιση μετάφρασης",
@@ -1439,7 +1436,6 @@
   "theme_switched_light": "Η φωτεινή λειτουργία ενεργοποιήθηκε",
   "login_notice_body": "Τα εργαλεία εξάσκησης, τα παιχνίδια, η δοκιμή επιπέδου, τα εγχειρίδια και το περιοδικό δεν χρειάζονται λογαριασμό. Η σύνδεση είναι μόνο για μαθητές και δασκάλους που χρησιμοποιούν το COSYplatform.",
   "strip_tab_tongue_twister": "Γλωσσοδέτης",
-  "strip_tools_phrasal": "🔗 Εξασκηθείτε στο COSYtools",
   "strip_listen": "Ακρόαση",
   "strip_card_done": "Έτοιμο",
   "strip_card_mark_done": "Σημείωση",
@@ -1447,9 +1443,6 @@
   "strip_all_daily": "Όλα τα καθημερινά",
   "strip_all_daily_title": "Άνοιγμα του ενιαίου καθημερινού πίνακα",
   "strip_daily_pass_title": "Η καθημερινή σας πρόοδος: {done} από {total} κάρτες",
-  "strip_open_platform": "Άνοιγμα COSYplatform",
-  "strip_open_data": "Άνοιγμα COSYdata",
-  "strip_open_tools": "Εξάσκηση στο COSYtools",
   "strip_sounds": "Ήχοι",
   "strip_tip": "Συμβουλή"
 }

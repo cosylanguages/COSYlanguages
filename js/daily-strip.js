@@ -23,7 +23,6 @@
     const COSY_PLATFORM_DAILY_BASE = 'https://cosylanguages.github.io/COSYplatform/data/daily/';
 
     const COSY_PRACTICE_BASE = 'https://cosylanguages.github.io/COSYpractice/';
-    const COSY_TOOLS_DAILY_URL = 'https://cosylanguages.github.io/COSYtools/practice/daily/';
     const COSY_HUB_DATA_BASE = 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
     const COSY_DAILY_BOARD_URL = 'https://cosylanguages.github.io/COSYlanguages/daily/';
 
@@ -45,10 +44,9 @@
         fact: { id: 'fact', label: 'Fun Fact', labelKey: 'strip_tab_fact', icon: '💡' },
         word: { id: 'word', label: 'Word of the Day', labelKey: 'strip_tab_word', icon: '📖', calendar: 'word' },
         idiom: { id: 'idiom', label: 'Idiom of the Day', labelKey: 'strip_tab_idiom', icon: '💬', calendar: 'idiom' },
-        'phrasal-verb': { id: 'phrasal-verb', label: 'Phrasal Verb of the Day', labelKey: 'strip_tab_phrasal_verb', icon: '🔗', calendar: 'phrasal-verb', toolsLabel: '🔗 Drill it in COSYtools', toolsKey: 'strip_tools_phrasal' },
-        // verbs COSYtools can drill; `toolsLabel` swaps the footer link for one into the COSYtools Daily page
-        verb: { id: 'verb', label: 'Verb of the Day', labelKey: 'strip_tab_verb', icon: '🔤', calendar: 'verb', toolsLabel: '🛠️ Conjugate it in COSYtools', toolsKey: 'strip_tools_conjugate' },
-        'verb-prep': { id: 'verb-prep', label: 'Verb + Preposition', labelKey: 'strip_tab_verb_prep', icon: '🧩', calendar: 'verb-prep', toolsLabel: '🎯 Guess the preposition in COSYtools', toolsKey: 'strip_tools_preposition' },
+        'phrasal-verb': { id: 'phrasal-verb', label: 'Phrasal Verb of the Day', labelKey: 'strip_tab_phrasal_verb', icon: '🔗', calendar: 'phrasal-verb' },
+        verb: { id: 'verb', label: 'Verb of the Day', labelKey: 'strip_tab_verb', icon: '🔤', calendar: 'verb' },
+        'verb-prep': { id: 'verb-prep', label: 'Verb + Preposition', labelKey: 'strip_tab_verb_prep', icon: '🧩', calendar: 'verb-prep' },
         'tongue-twister': { id: 'tongue-twister', label: 'Tongue Twister', labelKey: 'strip_tab_tongue_twister', icon: '👅' }
     };
     const TABS_CONFIG = ['speaking', 'writing', 'fact'].map(id => TAB_REGISTRY[id]);
@@ -912,22 +910,6 @@
             }
         }
 
-        ownerLink(tab) {
-            const lang = encodeURIComponent(this.lang);
-            if (tab.id === 'speaking' || tab.id === 'writing' || tab.id === 'fact') return null;
-            if (tab.id === 'tongue-twister') {
-                return { url: 'https://cosylanguages.github.io/COSYplatform/profile.html', label: t('strip_open_platform', 'Open COSYplatform') };
-            }
-            if (tab.id === 'word' || tab.id === 'idiom') {
-                return { url: 'https://cosylanguages.github.io/COSYdata/', label: t('strip_open_data', 'Open COSYdata') };
-            }
-            return {
-                url: `${COSY_TOOLS_DAILY_URL}?lang=${lang}`,
-                label: t(tab.toolsKey || 'strip_open_tools', tab.toolsLabel || 'Drill it in COSYtools'),
-                title: t('strip_tools_title', 'Open today\'s verb in the COSYtools Daily page')
-            };
-        }
-
         renderContent() {
             this.tabs.forEach(tab => {
                 const panel = this.container.querySelector(`#${this.uniqueId}_panel_${tab.id}`);
@@ -1019,7 +1001,6 @@
                     ? `<button type="button" class="daily-strip-reveal-btn" data-target="${answerId}" aria-expanded="${this.recall ? 'false' : 'true'}" aria-label="${this.escapeHTML(this.recall ? t('strip_show_answer', 'Show answer') : t('strip_hide_answer', 'Hide answer'))}" title="${this.escapeHTML(this.recall ? t('strip_show_answer', 'Show answer') : t('strip_hide_answer', 'Hide answer'))}">${this.recall ? `👁️ ${this.escapeHTML(t('strip_show_answer', 'Show answer'))}` : `🙈 ${this.escapeHTML(t('strip_hide_answer', 'Hide answer'))}`}</button>`
                     : '';
                 const tabDone = isTabDone(tab.id);
-                const owner = this.ownerLink(tab);
                 const speakText = [item.text, item.definition].filter(Boolean).join('. ').slice(0, 500);
 
                 panel.innerHTML = `
@@ -1039,13 +1020,6 @@
                             <button type="button" class="daily-strip-card-done ${tabDone ? 'completed' : ''}" data-done-tab="${tab.id}" aria-pressed="${tabDone}">${tabDone ? `✓ ${this.escapeHTML(t('strip_card_done', 'Done'))}` : `○ ${this.escapeHTML(t('strip_card_mark_done', 'Mark done'))}`}</button>
                             <button type="button" class="daily-strip-next-btn" data-next-tab>${this.escapeHTML(t('strip_next', 'Next'))} →</button>
                         </div>
-                        ${owner ? `
-                        <div class="daily-strip-actions-right">
-                            <a href="${owner.url}" class="daily-strip-practice-link" title="${this.escapeHTML(owner.title || owner.label)}">
-                                ${this.escapeHTML(owner.label)} <span class="daily-strip-ext-icon">↗</span>
-                            </a>
-                        </div>
-                        ` : ''}
                     </div>
                 `;
 

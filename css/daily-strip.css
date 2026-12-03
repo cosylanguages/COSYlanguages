@@ -382,8 +382,7 @@
     border-top: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
 }
 
-.daily-strip-actions-left,
-.daily-strip-actions-right {
+.daily-strip-actions-left {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -473,37 +472,8 @@
     box-shadow: var(--focus-ring, 0 0 0 3px rgba(65, 107, 73, 0.4));
 }
 
-/* Deep link to COSYpractice Hub */
-.daily-strip-practice-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    background: var(--cosy-color-sage, #416B49);
-    color: var(--cosy-on-brand);
-    border: 1px solid var(--cosy-color-sage-dark, #375742);
-    border-radius: var(--cosy-radius-full, 100px);
-    padding: 0.35rem 0.85rem;
-    font-family: inherit;
-    font-size: 0.82rem;
-    font-weight: 700;
-    text-decoration: none;
-    transition: all var(--cosy-transition-fast, 0.15s ease);
-}
-
-.daily-strip-practice-link:hover {
-    background: var(--cosy-color-sage-dark, #375742);
-    transform: translateY(-1px);
-    box-shadow: 0 2px 6px rgba(46, 74, 51, 0.2);
-}
-
-.daily-strip-ext-icon {
-    font-size: 0.85rem;
-    line-height: 1;
-}
-
 .daily-strip-toggle-translation-btn:focus-visible,
-.daily-strip-reveal-btn:focus-visible,
-.daily-strip-practice-link:focus-visible {
+.daily-strip-reveal-btn:focus-visible {
     outline: none;
     box-shadow: var(--focus-ring, 0 0 0 3px rgba(65, 107, 73, 0.4));
 }
@@ -513,8 +483,7 @@
     .daily-strip-container,
     .daily-strip-done-btn,
     .daily-strip-tab,
-    .daily-strip-toggle-translation-btn,
-    .daily-strip-practice-link {
+    .daily-strip-toggle-translation-btn {
         transition: none !important;
         transform: none !important;
     }
@@ -708,14 +677,9 @@ body.theme-dark .daily-strip-reveal-btn:hover {
         flex-direction: column;
         align-items: stretch;
     }
-    .daily-strip-actions-left,
-    .daily-strip-actions-right {
+    .daily-strip-actions-left {
         width: 100%;
         justify-content: space-between;
-    }
-    .daily-strip-practice-link {
-        width: 100%;
-        justify-content: center;
     }
 }
 
@@ -843,14 +807,6 @@ body.theme-dark .daily-strip-reveal-btn:hover {
 
 .daily-strip-level-btn.active {
     background: var(--cosy-color-sage, #416B49);
-}
-
-.daily-strip-practice-link {
-    padding: 0.4rem 0.9rem;
-    border-radius: var(--cosy-radius-full, 100px);
-    font-weight: 800;
-    text-decoration: none;
-    box-shadow: 0 2px 6px rgba(65, 107, 73, 0.3);
 }
 
 @keyframes daily-strip-in {

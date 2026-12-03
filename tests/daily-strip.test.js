@@ -194,29 +194,11 @@ test('Daily Strip & COSYpractice Collaboration Suite', async (t) => {
         assert.ok(renderedHTML.includes('Mark done today'), 'Done button should have clean text without XP');
     });
 
-    await t.test('5b. The strip does not link out from speaking, writing or fact', async () => {
-        const { Component } = setupTestEnvironment();
-        const fakeNode = {
-            addEventListener: () => {},
-            classList: { add: () => {}, remove: () => {} },
-            setAttribute: () => {},
-            removeAttribute: () => {},
-            querySelectorAll: () => [],
-            querySelector: () => null
-        };
-        const element = {
-            classList: { add: () => {} },
-            getAttribute: () => 'en',
-            set innerHTML(v) { this.html = v; },
-            get innerHTML() { return this.html || ''; },
-            querySelector: () => fakeNode,
-            querySelectorAll: () => []
-        };
-        const comp = new Component(element);
-        for (const id of ['speaking', 'writing', 'fact']) {
-            assert.equal(comp.ownerLink({ id }), null, `${id} has no outbound button`);
-        }
-        assert.ok(comp.ownerLink({ id: 'word' }), 'word still points at COSYdata');
+    await t.test('5b. The strip renders no outbound owner buttons', () => {
+        const source = fs.readFileSync(path.join(__dirname, '..', 'js', 'daily-strip.js'), 'utf8');
+        assert.ok(!source.includes('daily-strip-practice-link'), 'no owner link markup');
+        assert.ok(!source.includes('strip_open_'), 'no owner link labels');
+        assert.ok(!source.includes('ownerLink'), 'no owner link helper');
     });
 
     await t.test('6. Today completion check recognises both cosy-last-practice and dc_last_completed', () => {
@@ -723,7 +705,7 @@ test('Daily Strip verb of the day and verb + preposition tabs', async (t) => {
         }
     });
 
-    await t.test('both tabs link into the COSYtools Daily page in the strip language', async () => {
+    await t.test('verb tabs no longer link out to the COSYtools Daily page', async () => {
         const todayKey = (() => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; })();
         const fakeFetch = async (url) => (url.includes('/calendar/verb')
             ? { ok: true, json: async () => ({ days: { [todayKey]: { A0: card, A1: card, A2: card, B1: card, B2: card, C1: card, C2: card } } }) }
@@ -742,9 +724,9 @@ test('Daily Strip verb of the day and verb + preposition tabs', async (t) => {
         assert.ok(shell.includes('Verb of the Day') && shell.includes('Verb + Preposition'));
         const verbPanel = nodes[`#${comp.uniqueId}_panel_verb`].html;
         const prepPanel = nodes[`#${comp.uniqueId}_panel_verb-prep`].html;
-        const link = 'https://cosylanguages.github.io/COSYtools/practice/daily/?lang=fr';
-        assert.ok(verbPanel.includes(link) && verbPanel.includes('Conjugate it in COSYtools'));
-        assert.ok(prepPanel.includes(link) && prepPanel.includes('Guess the preposition in COSYtools'));
+        assert.ok(!verbPanel.includes('https://cosylanguages.github.io/COSYtools/'), 'the verb panel has no COSYtools link');
+        assert.ok(!prepPanel.includes('https://cosylanguages.github.io/COSYtools/'), 'the verb + preposition panel has no COSYtools link');
+        assert.ok(!verbPanel.includes('daily-strip-practice-link') && !prepPanel.includes('daily-strip-practice-link'), 'no owner link markup');
         assert.ok(!verbPanel.includes('Practice in Hub'), 'the hub practice link is gone');
         assert.ok(!verbPanel.includes('daily-strip-audio-btn'), 'the Listen button is gone');
     });

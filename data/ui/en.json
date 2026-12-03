@@ -1135,9 +1135,6 @@
   "strip_tab_phrasal_verb": "Phrasal Verb of the Day",
   "strip_tab_verb": "Verb of the Day",
   "strip_tab_verb_prep": "Verb + Preposition",
-  "strip_tools_conjugate": "🛠️ Conjugate it in COSYtools",
-  "strip_tools_preposition": "🎯 Guess the preposition in COSYtools",
-  "strip_tools_title": "Open today's verb in the COSYtools Daily page",
   "strip_show_answer": "Show answer",
   "strip_hide_answer": "Hide answer",
   "strip_show_translation": "Show Translation",
@@ -1439,7 +1436,6 @@
   "theme_switched_light": "Light mode on",
   "login_notice_body": "Practice tools, games, the placement check, manuals and the magazine need no account. Sign in is only for students and teachers using COSYplatform.",
   "strip_tab_tongue_twister": "Tongue Twister",
-  "strip_tools_phrasal": "🔗 Drill it in COSYtools",
   "strip_listen": "Listen",
   "strip_card_done": "Done",
   "strip_card_mark_done": "Mark done",
@@ -1447,9 +1443,6 @@
   "strip_all_daily": "All daily",
   "strip_all_daily_title": "Open the unified daily board",
   "strip_daily_pass_title": "Your daily pass: {done} of {total} cards done",
-  "strip_open_platform": "Open COSYplatform",
-  "strip_open_data": "Open COSYdata",
-  "strip_open_tools": "Drill it in COSYtools",
   "strip_sounds": "Sounds",
   "strip_tip": "Tip"
 }
