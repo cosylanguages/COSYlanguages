@@ -632,6 +632,13 @@ and descriptions live in `CARD_I18N` (en/fr/it/ru/el) and win over the English t
 the COSYtools registry sends. Keep its `DESTINATIONS` list in step with COSYtools
 `shared/js/daily-feed.js` `DAILY_DESTINATIONS`. Tests: `tests/daily-directory.test.js`.
 
+The homepage hero stacks the daily strip with "Today in the dictionary"
+(`js/today-dictionary.js`), a second strip under a language picker that mounts the
+same COSYdata calendar. Card relations come from the calendar JSON: `antonyms` at
+every level, `synonyms` and `derivatives` from B1. The strip prints them as
+`Derivatives` / `Antonyms` / `Synonyms` in the card meta. A host can name its own
+directory card with `data-directory-self`; the default is `languages`.
+
 ### Speaking tab (curated CEFR prompts + exam brief)
 
 The Speaking tab reads COSYpractice `data/daily/<lang>/speaking.json`. Every one of

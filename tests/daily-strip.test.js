@@ -481,6 +481,20 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         assert.equal(comp.activeTab, 'noun');
         assert.ok(nodes[`#${comp.uniqueId}_panel_noun`].html.includes("l'orage"));
     });
+
+    await t.test('a vocabulary card shows its derivatives, antonyms and synonyms', () => {
+        const card = {
+            id: 'en:immunity:noun', word: 'immunity', pos: 'noun',
+            definition: 'The ability to resist an infection.',
+            example: 'Vaccination builds immunity against the virus.',
+            derivatives: ['immune (adjective)', 'immunize (verb)'],
+            antonyms: ['susceptibility'],
+            synonyms: ['resistance', 'protection']
+        };
+        const { helpers } = setupTestEnvironment();
+        const item = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'B1', card }, 'noun'));
+        assert.equal(item.meta, 'CEFR B1 • noun • Derivatives: immune (adjective), immunize (verb) • Antonyms: susceptibility • Synonyms: resistance, protection • Example: "Vaccination builds immunity against the virus."');
+    });
 });
 
 test('Daily Strip reads each daily file from its single owner', async (t) => {
@@ -552,7 +566,7 @@ test('Daily Strip phrasal-verb-of-the-day tab', async (t) => {
         assert.equal(item.definition, 'To spend money freely on something special.');
         assert.equal(item.emoji, '💸');
         assert.equal(item.fromCalendar, true);
-        assert.equal(item.meta, 'CEFR B1 • /splæʃ aʊt/ • Similar: splurge, spend extravagantly • Example: "We decided to splash out on a luxury suite."');
+        assert.equal(item.meta, 'CEFR B1 • /splæʃ aʊt/ • Synonyms: splurge, spend extravagantly • Example: "We decided to splash out on a luxury suite."');
     });
 
     await t.test('level bands use the idiom mapping: A0-A2 read A2, advanced bands alternate', () => {
