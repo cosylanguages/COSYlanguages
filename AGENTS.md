@@ -699,15 +699,13 @@ audience fit first and level distance second, so age beats level: a young learne
 who picks C1-C2 gets a B1-B2 card rather than an adult-only one.
 `data-track="general"|"exam"` narrows to one track.
 
-The Speaking and Writing tabs render a compact audience select
-("Everyone / Children / Teens / Adults / Seniors") beside the level filter.
-"Everyone" is the neutral default; a previously chosen age is remembered. It
-writes the same `cosy_audience_preference` key, hides itself when a host pins
-`data-audience`, and prints `strip_audience_fallback` when the nearest card is
-tagged for another age. A0-A1 and A2 cards are deliberately age-neutral, so all
-four audiences are covered there in every language; B1-B2 carries school-and-
-stories cards for `young`/`teen` in all 14 languages; C1-C2 has no `young` card
-by design. Keys `strip_audience*` live in all five UI dictionaries.
+The Speaking and Writing tabs do not render an age switcher. The age comes from
+the container's `data-audience` or the site-wide preference, and the strip prints
+`strip_audience_fallback` when the nearest card is tagged for another age. A0-A1
+and A2 cards are deliberately age-neutral, so all four audiences are covered
+there in every language; B1-B2 carries school-and-stories cards for
+`young`/`teen` in all 14 languages; C1-C2 has no `young` card by design. Only
+`strip_audience_fallback` remains in the UI dictionaries.
 
 Every curated speaking **and writing** card carries exactly three `follow_ups`.
 They are the self-practice conversation, not a literal examiner script. The first
@@ -917,8 +915,8 @@ general rule.
 motion choice silently stopped at the homepage. `js/core/audience.js` remains the
 homepage API and writes the same two keys; `tests/accessibility-boot.test.js`
 covers the kernel path, and `tests/audience.test.js` covers the API. There is
-still no site-wide control for these two settings — only the daily strip's
-audience select writes the audience key, not text size or motion.
+still no site-wide control for these two settings, and the daily strip no longer
+renders an audience switcher.
 
 ### Contact chooser (WhatsApp or Telegram)
 

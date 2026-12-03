@@ -1407,7 +1407,7 @@ test('Daily Strip chrome localization: every language labels its own controls', 
     });
 });
 
-test('Daily Strip audience switcher: children, teens, adults and seniors', async (t) => {
+test('Daily Strip audience filtering without a switcher', async (t) => {
     function mountAudience(items, attrsExtra = {}) {
         const fakeFetch = async (url) => {
             if (url.endsWith('/band-guide.json')) return { ok: false, status: 404 };
@@ -1434,10 +1434,8 @@ test('Daily Strip audience switcher: children, teens, adults and seniors', async
         audience, follow_ups: ['Why?', 'Where?', 'When?']
     });
 
-    await t.test('exposes the five audience choices and maps card tags to preferences', () => {
+    await t.test('maps card tags to the site-wide preference values', () => {
         const { helpers } = setupTestEnvironment();
-        assert.deepEqual(Array.from(helpers.AUDIENCE_OPTIONS.map(o => o.value)),
-            ['all', 'children', 'teens', 'adults', 'seniors']);
         assert.equal(helpers.audiencePreference(''), 'all');
         assert.equal(helpers.audiencePreference('young'), 'children');
         assert.equal(helpers.audiencePreference('teen'), 'teens');
@@ -1445,62 +1443,40 @@ test('Daily Strip audience switcher: children, teens, adults and seniors', async
         assert.equal(helpers.audiencePreference('senior'), 'seniors');
     });
 
-    await t.test('the speaking and writing panels render the switcher, other tabs do not', async () => {
+    await t.test('the prompt panels no longer render an audience switcher', async () => {
         const { comp, nodes } = mountAudience([card(['teen'])]);
         await new Promise(r => setTimeout(r, 40));
         comp.selectedLevel = 'b1-b2';
         await comp.loadAllCategories();
         comp.renderContent();
         const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(speak.includes('daily-strip-audience-bar'));
-        assert.ok(speak.includes('daily-strip-audience-select'));
-        assert.ok(speak.includes('value="all" selected'), 'the neutral default is selected');
-        assert.ok(speak.includes('value="children"'));
-        assert.ok(speak.includes('value="teens"'));
-        assert.ok(speak.includes('value="adults"'));
-        assert.ok(speak.includes('value="seniors"'));
-        assert.ok(speak.includes('Everyone'), 'the neutral default is offered');
+        assert.ok(!speak.includes('daily-strip-audience-bar'), 'no age menu');
+        assert.ok(!speak.includes('daily-strip-audience-select'), 'no age select');
+        assert.ok(!speak.includes('Everyone'), 'no neutral option');
+        assert.ok(speak.includes('daily-strip-level-bar'), 'the level filter stays');
     });
 
-    await t.test('choosing an age persists the site-wide preference and reloads the card', async () => {
-        const { comp, nodes, storage } = mountAudience([card(['teen'])]);
+    await t.test('data-audience still picks the card and explains a nearby age', async () => {
+        const { comp, nodes } = mountAudience([card(['adult'])], { 'data-audience': 'children' });
         await new Promise(r => setTimeout(r, 40));
         comp.selectedLevel = 'b1-b2';
         await comp.loadAllCategories();
         comp.renderContent();
-
-        comp.setAudience('teens');
-        assert.equal(storage.get('cosy_audience_preference'), 'teens');
-        assert.equal(comp.audience, 'teen');
-        assert.equal(comp.audienceValue(), 'teens');
-
-        await comp.loadAllCategories();
-        comp.renderContent();
         const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(speak.includes('value="teens" selected'), 'Teens is the active choice');
-    });
-
-    await t.test('a card for another age still renders, with an honest fallback note', async () => {
-        const { comp, nodes } = mountAudience([card(['adult'])]);
-        await new Promise(r => setTimeout(r, 40));
-        comp.selectedLevel = 'b1-b2';
-        comp.setAudience('children');
-        await comp.loadAllCategories();
-        comp.renderContent();
-        const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.equal(comp.audience, 'young');
         assert.ok(speak.includes('Describe your town.'), 'the closest card is shown');
         assert.ok(speak.includes('daily-strip-audience-note'), 'the fallback is disclosed');
     });
 
-    await t.test('a host that pins data-audience does not get a second switcher', async () => {
-        const { comp, nodes } = mountAudience([card(['young'])], { 'data-audience': 'children' });
+    await t.test('a matching data-audience card gets no fallback note', async () => {
+        const { comp, nodes } = mountAudience([card(['teen'])], { 'data-audience': 'teens' });
         await new Promise(r => setTimeout(r, 40));
         comp.selectedLevel = 'b1-b2';
         await comp.loadAllCategories();
         comp.renderContent();
         const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(!speak.includes('daily-strip-audience-bar'), 'pinned audience hides the switcher');
-        assert.equal(comp.audience, 'young');
+        assert.equal(comp.audience, 'teen');
+        assert.ok(!speak.includes('daily-strip-audience-note'));
     });
 });
 

@@ -340,17 +340,6 @@
         seniors: 'senior', senior: 'senior'
     };
 
-    // The switcher's public values match the site-wide preference in js/core/audience.js.
-    // "all" is the neutral default and maps to an empty card audience, which the ranking
-    // treats as suitable for everyone.
-    const AUDIENCE_OPTIONS = [
-        { value: 'all', labelKey: 'strip_audience_all', label: 'Everyone' },
-        { value: 'children', labelKey: 'strip_audience_children', label: 'Children' },
-        { value: 'teens', labelKey: 'strip_audience_teens', label: 'Teens' },
-        { value: 'adults', labelKey: 'strip_audience_adults', label: 'Adults' },
-        { value: 'seniors', labelKey: 'strip_audience_seniors', label: 'Seniors' }
-    ];
-
     function audiencePreference(audience) {
         const map = {
             children: 'children', child: 'children', young: 'children',
@@ -735,7 +724,7 @@
                         </div>
                     `).join('')}
                 </div>
-                ${this.container.getAttribute('data-directory') === 'true' ? '<div class="daily-strip-directory" data-daily-directory data-compact="true" data-self="languages"></div>' : ''}
+                ${this.container.getAttribute('data-directory') === 'true' ? `<div class="daily-strip-directory" data-daily-directory data-compact="true" data-self="languages"${this.container.getAttribute('data-directory-exclude') ? ` data-exclude="${this.escapeHTML(this.container.getAttribute('data-directory-exclude'))}"` : ''}></div>` : ''}
             `;
             this.mountDirectory();
         }
@@ -768,10 +757,8 @@
                 }
             });
 
-            // The site-wide audience engine announces a change. Ignore the event this
-            // component fired itself; its own click handler reloads the prompts.
+            // The site-wide audience engine announces a change; reload the prompts for the new age.
             document.addEventListener('cosyAudienceChanged', () => {
-                if (this._settingAudience) return;
                 const next = resolveAudience(this.container);
                 if (next === this.audience) return;
                 this.audience = next;
@@ -902,26 +889,6 @@
             return this.selectedLevel;
         }
 
-        audienceValue() {
-            return audiencePreference(this.audience);
-        }
-
-        // The switcher writes the same key as the site-wide audience engine, so a choice
-        // made here also updates the audience attributes and any other page that reads it.
-        setAudience(value) {
-            const next = ['all', 'children', 'teens', 'adults', 'seniors'].includes(value) ? value : 'all';
-            // The site-wide engine calls the neutral choice "default"; the switcher calls it "all".
-            const stored = next === 'all' ? 'default' : next;
-            this._settingAudience = true;
-            try {
-                const api = typeof window !== 'undefined' && window.COSY && window.COSY.Audience;
-                if (api && typeof api.setAudience === 'function') api.setAudience(stored);
-                else localStorage.setItem('cosy_audience_preference', stored);
-            } catch (e) { /* storage blocked */ }
-            this.audience = next === 'all' ? '' : (AUDIENCE_ALIASES[next] || '');
-            this._settingAudience = false;
-        }
-
         // Panel chrome (Level:, Prep, Speak, words, Follow-up questions, ...) follows the
         // interface language. The band guide's chrome is written in the language being
         // practised, so it is only a fallback for hosts that embed the strip with no UI
@@ -1029,26 +996,6 @@
                     </div>
                 ` : '';
 
-                // Only the prompt tabs have age-tagged content. A host that pins data-audience
-                // has already chosen the audience, so the switcher is not shown there.
-                const pinnedAudience = (this.container.getAttribute('data-audience') || '').toLowerCase();
-                const showAudienceBar = (tab.id === 'speaking' || tab.id === 'writing')
-                    && !AUDIENCE_ALIASES[pinnedAudience];
-                const activeAudience = this.audienceValue();
-                const audienceSelectId = `${this.uniqueId}_audience_${tab.id}`;
-                const audienceBarHTML = showAudienceBar ? `
-                    <div class="daily-strip-audience-bar" role="group" aria-label="${this.escapeHTML(t('strip_audience_filter', 'Audience filter'))}">
-                        <label class="daily-strip-audience-label" for="${audienceSelectId}">${this.escapeHTML(t('strip_audience', 'For:'))}</label>
-                        <span class="daily-strip-audience-control">
-                            <select id="${audienceSelectId}" class="daily-strip-audience-select" data-audience-select aria-label="${this.escapeHTML(t('strip_audience_filter', 'Audience filter'))}">
-                                ${AUDIENCE_OPTIONS.map((option) => `
-                                    <option value="${option.value}"${activeAudience === option.value ? ' selected' : ''}>${this.escapeHTML(t(option.labelKey, option.label))}</option>
-                                `).join('')}
-                            </select>
-                        </span>
-                    </div>
-                ` : '';
-
                 // Writing keeps the word target and the time limit; speaking keeps the speaking
                 // timer. The prompt carries the task, so exam, part, task and genre are not chips.
                 const chips = [];
@@ -1080,7 +1027,9 @@
                 ` : '';
 
                 const isVocab = Boolean(tab.calendar);
-                const audienceFallback = showAudienceBar && this.audience
+                // The age is chosen outside the strip (data-audience or the site-wide preference),
+                // so say when the nearest card is tagged for a different age.
+                const audienceFallback = this.audience
                     && item.audience.length && !item.audience.includes(this.audience)
                     ? t('strip_audience_fallback', 'No card for this age at this level yet, so this is the closest match.')
                     : '';
@@ -1107,7 +1056,7 @@
                 const speakText = [item.text, item.definition].filter(Boolean).join('. ').slice(0, 500);
 
                 panel.innerHTML = `
-                    ${audienceBarHTML || levelBarHTML ? `<div class="daily-strip-filters">${audienceBarHTML}${levelBarHTML}</div>` : ''}
+                    ${levelBarHTML ? `<div class="daily-strip-filters">${levelBarHTML}</div>` : ''}
                     ${chipsHTML}
                     <div class="daily-strip-content-main">
                         <p class="daily-strip-prompt">${item.emoji ? `<span class="daily-strip-emoji" aria-hidden="true">${this.escapeHTML(item.emoji)}</span> ` : ''}${this.escapeHTML(item.text)}</p>
@@ -1149,21 +1098,6 @@
                             }
                         });
                     });
-                }
-
-                // Bind the audience select: the same key as the site-wide audience engine, so the
-                // choice follows the visitor to the rest of the site.
-                if (showAudienceBar) {
-                    const audienceSelect = panel.querySelector('.daily-strip-audience-select');
-                    if (audienceSelect) {
-                        audienceSelect.addEventListener('change', async (e) => {
-                            const newAudience = e.target.value;
-                            if (!newAudience || newAudience === this.audienceValue()) return;
-                            this.setAudience(newAudience);
-                            await this.loadAllCategories();
-                            this.renderContent();
-                        });
-                    }
                 }
 
                 // Bind translation toggle button
@@ -1392,7 +1326,6 @@
         getLocalFallback,
         formatDuration,
         DAILY_SCHEDULE,
-        AUDIENCE_OPTIONS,
         AUDIENCE_ALIASES,
         audiencePreference,
         resolveAudience,

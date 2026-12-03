@@ -114,6 +114,12 @@ test('Daily Directory compact mode (embedded under the hub strip)', async (t) =>
         load(host);
         assert.ok(host.innerHTML.includes('Plus de quotidiens dans COSYlanguages'));
     });
+    await t.test('data-exclude hides a destination from the compact line', () => {
+        const host = fakeNode({ 'data-self': 'languages', 'data-lang': 'en', 'data-compact': 'true', 'data-exclude': 'platform' });
+        load(host);
+        assert.equal((host.innerHTML.match(/daily-directory-chip"/g) || []).length, 4, 'the excluded owner is not a chip');
+        assert.ok(!host.innerHTML.includes('COSYplatform'), 'no link to the excluded repository');
+    });
     await t.test('renderCompact works for the strip even without the attribute', () => {
         const dir = load();
         const host = fakeNode({ 'data-self': 'languages', 'data-lang': 'en' });

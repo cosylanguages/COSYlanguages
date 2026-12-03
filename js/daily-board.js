@@ -25,7 +25,6 @@
     var DEFAULT_ELEMENTS = [
         'speaking', 'writing',
         'word', 'idiom', 'verb', 'verb-prep', 'phrasal-verb',
-        'tongue-twister',
         'fact', 'celebration', 'science', 'music', 'film',
         'conjugation-drill', 'preposition-drill'
     ];
@@ -33,7 +32,6 @@
     var GROUPS = [
         { id: 'speak', icon: '🗣️', title: 'Speak & write', ids: ['speaking', 'writing'] },
         { id: 'words', icon: '📖', title: 'Words & structures', ids: ['word', 'idiom', 'verb', 'verb-prep', 'phrasal-verb'] },
-        { id: 'pronounce', icon: '👅', title: 'Pronunciation', ids: ['tongue-twister'] },
         { id: 'culture', icon: '🎉', title: 'Culture & play', ids: ['fact', 'celebration', 'science', 'music', 'film'] },
         { id: 'drills', icon: '🛠️', title: 'Drills', ids: ['conjugation-drill', 'preposition-drill'] }
     ];
