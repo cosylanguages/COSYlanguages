@@ -266,7 +266,7 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
         assert.equal(pick(null, 'a2', 10), null);
     });
 
-    await t.test('fetchCalendarDay returns the day, caches the month, and remembers a missing calendar', async () => {
+    await t.test('fetchCalendarDay returns the day, caches the month, and retries a missing calendar', async () => {
         const calls = [];
         const fakeFetch = async (url) => {
             calls.push(url);
@@ -275,7 +275,7 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
             }
             return { ok: false, status: 404 };
         };
-        const { helpers } = setupTestEnvironment({ fetch: fakeFetch });
+        const { helpers, storage } = setupTestEnvironment({ fetch: fakeFetch });
 
         const got = await helpers.fetchCalendarDay('en', 'idiom', '2026-11-10');
         assert.equal(got.B1.word, 'Piece of cake');
@@ -285,8 +285,23 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
 
         assert.equal(await helpers.fetchCalendarDay('el', 'idiom', '2026-11-10'), null);
         assert.equal(await helpers.fetchCalendarDay('el', 'idiom', '2026-11-10'), null);
-        assert.equal(calls.length, 2, 'a 404 is remembered for the session');
+        assert.equal(calls.length, 2, 'a 404 is not re-requested on the same page');
+        assert.equal(storage.has('cosy_daily_cal_el_idiom_2026-11'), false,
+            'a missing calendar is not persisted, so a reload can retry it');
         assert.equal(await helpers.fetchCalendarDay('en', 'idiom', '2030-01-01'), null);
+
+        // A {missing:true} entry cached by an older version must heal when the file exists.
+        const retryCalls = [];
+        const retry = setupTestEnvironment({
+            fetch: async (url) => {
+                retryCalls.push(url);
+                return { ok: true, json: async () => ({ month: '2026-11', days: { '2026-11-10': day } }) };
+            }
+        });
+        retry.storage.set('cosy_daily_cal_el_idiom_2026-11', JSON.stringify({ missing: true }));
+        const healed = await retry.helpers.fetchCalendarDay('el', 'idiom', '2026-11-10');
+        assert.equal(healed.B1.word, 'Piece of cake');
+        assert.equal(retryCalls.length, 1, 'a stale missing entry is refetched');
     });
 
     await t.test('a calendar card renders its definition, literal meaning and example', () => {
