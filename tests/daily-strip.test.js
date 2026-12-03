@@ -1687,3 +1687,18 @@ test('the tab bar wraps instead of shrinking labels into each other', () => {
     assert.match(css, /\.daily-strip-tab\s*\{[^}]*min-width:\s*max-content/s,
         'tab labels must keep their intrinsic width so they cannot overlap');
 });
+
+test('the homepage daily language picker switches the strip in place', () => {
+    const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+    assert.equal((html.match(/data-daily-strip/g) || []).length, 1,
+        'the hero must mount one daily strip, not a second copy');
+    assert.match(html, /id="today-daily-picker"/);
+    assert.doesNotMatch(html, /id="today-daily-strip"/);
+    assert.match(html, /js\/daily-language-picker\.js/);
+    assert.doesNotMatch(html, /js\/today-dictionary\.js/);
+
+    const picker = fs.readFileSync(path.join(__dirname, '..', 'js', 'daily-language-picker.js'), 'utf8');
+    assert.match(picker, /setLang\(/);
+    assert.match(picker, /cosy\.dailyLang/);
+    assert.doesNotMatch(picker, /new window\.COSY_DailyStrip/);
+});

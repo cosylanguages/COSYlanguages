@@ -159,17 +159,23 @@ html[data-theme="dark"] .page-home .hero-inner .daily-strip-container {
   gap: 1rem;
   min-width: 0;
 }
-.today-dictionary { min-width: 0; }
-.today-dictionary[hidden] { display: none; }
-.today-dictionary-title {
-  margin: 0 0 0.6rem;
+.today-daily {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.85rem;
+  margin: 0 0 0.75rem;
+  min-width: 0;
+}
+.today-daily-title {
+  margin: 0;
   font-family: var(--cosy-font-serif, Georgia, serif);
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--ink-muted);
 }
-.today-dictionary-picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 0.6rem; }
-.today-dictionary-picker button {
+.today-daily-picker { display: flex; flex-wrap: wrap; gap: 8px; }
+.today-daily-picker button {
   font: inherit;
   font-size: 0.86rem;
   font-weight: 600;
@@ -180,12 +186,11 @@ html[data-theme="dark"] .page-home .hero-inner .daily-strip-container {
   background: var(--paper, #FFFEFB);
   color: var(--ink);
 }
-.today-dictionary-picker button[aria-pressed="true"] {
+.today-daily-picker button[aria-pressed="true"] {
   background: var(--cosy-fill-signal);
   border-color: transparent;
   color: var(--cosy-on-signal);
 }
-.today-dictionary .daily-strip-container { margin: 0; max-width: none; }
 
 /* Everything on this page reads left to right from one edge, on every screen size. */
 .page-home .hero, .page-home .hero-copy, .page-home .hero h1, .page-home .hero-sub,

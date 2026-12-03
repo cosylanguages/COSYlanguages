@@ -95,12 +95,11 @@
     </div>
 
     <div class="hero-daily-column">
-      <div data-daily-strip data-slots="speaking,writing,fact" data-directory="true" data-directory-exclude="platform"></div>
-      <aside class="today-dictionary" id="today-dictionary" aria-labelledby="today-dictionary-title" hidden>
-        <h2 class="today-dictionary-title" id="today-dictionary-title" data-translate-key="today_dictionary_title">Today in the dictionary</h2>
-        <div class="today-dictionary-picker" id="today-dictionary-picker" role="group" aria-label="Language" data-translate-aria-label="today_dictionary_language"></div>
-        <div id="today-dictionary-strip"></div>
+      <aside class="today-daily" id="today-daily" aria-labelledby="today-daily-title">
+        <h2 class="today-daily-title" id="today-daily-title" data-translate-key="today_dictionary_title">Today in the daily</h2>
+        <div class="today-daily-picker" id="today-daily-picker" role="group" aria-label="Language" data-translate-aria-label="today_dictionary_language"></div>
       </aside>
+      <div data-daily-strip data-slots="speaking,writing,fact" data-directory="true" data-directory-exclude="platform"></div>
     </div>
   </div>
 </header>
@@ -518,7 +517,7 @@
 <script src="js/core/audience.js" defer></script>
 <script src="js/daily-strip.js" defer></script>
 <script src="js/daily-directory.js" defer></script>
-<script src="js/today-dictionary.js" defer></script>
+<script src="js/daily-language-picker.js" defer></script>
 
 <script>
   // Interactive Language & Course Hub Controller
