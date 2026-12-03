@@ -1762,3 +1762,16 @@ test('the homepage daily language picker switches the strip in place', () => {
     assert.match(picker, /cosy\.dailyLang/);
     assert.doesNotMatch(picker, /new window\.COSY_DailyStrip/);
 });
+
+test('the gateway does not publish a tongue twister tab', () => {
+    const { helpers } = setupTestEnvironment();
+    assert.ok(!Object.prototype.hasOwnProperty.call(helpers.DAILY_SOURCES, 'tongue-twister'),
+        'no daily source should fetch tongue twisters');
+    for (const lang of ['en', 'fr', 'it', 'ru', 'el']) {
+        const dict = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'ui', `${lang}.json`), 'utf8'));
+        assert.ok(!Object.prototype.hasOwnProperty.call(dict, 'strip_tab_tongue_twister'),
+            `${lang} should not label a tongue twister tab`);
+    }
+    const de = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'daily', 'de', 'strip-ui.json'), 'utf8'));
+    assert.ok(!Object.prototype.hasOwnProperty.call(de, 'strip_tab_tongue_twister'));
+});

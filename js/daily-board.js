@@ -29,6 +29,9 @@
         'conjugation-drill', 'preposition-drill'
     ];
 
+    // Tongue twisters stay in COSYplatform; the gateway never renders one.
+    var HIDDEN_ELEMENTS = ['tongue-twister'];
+
     var GROUPS = [
         { id: 'speak', icon: '🗣️', title: 'Speak & write', ids: ['speaking', 'writing'] },
         { id: 'words', icon: '📖', title: 'Words & structures', ids: ['word', 'idiom', 'verb', 'verb-prep', 'phrasal-verb'] },
@@ -41,7 +44,7 @@
         COSYdata: 'https://cosylanguages.github.io/COSYdata/',
         COSYpractice: 'https://cosylanguages.github.io/COSYpractice/#daily-challenge',
         COSYevents: 'https://cosylanguages.github.io/COSYevents/',
-        COSYtools: 'https://cosylanguages.github.io/COSYtools/practice/daily/',
+        COSYtools: 'https://cosylanguages.github.io/COSYtools/#daily',
         COSYplatform: 'https://cosylanguages.github.io/COSYplatform/profile.html'
     };
 
@@ -323,7 +326,9 @@
             state.manifest = manifest;
             refreshSelects(host, state);
             var wanted = state.elements.length ? state.elements : DEFAULT_ELEMENTS;
-            var selected = manifest.elements.filter(function (e) { return wanted.indexOf(e.id) !== -1; });
+            var selected = manifest.elements.filter(function (e) {
+                return wanted.indexOf(e.id) !== -1 && HIDDEN_ELEMENTS.indexOf(e.id) === -1;
+            });
             return Promise.all(selected.map(function (element) {
                 return engine.resolve(element, {
                     lang: state.lang, band: state.band, date: state.dateKey

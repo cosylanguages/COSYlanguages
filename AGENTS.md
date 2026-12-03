@@ -617,7 +617,7 @@ daily content into another repo — link out instead.
 | Speaking and writing prompts, Daily Challenge | COSYpractice | `data/daily/<lang>/speaking.json`, `writing.json`, `hub.js` |
 | Fun fact + hub daily strip | COSYlanguages | `data/daily/<lang>/facts.json`, `js/daily-strip.js` |
 | Cultural spotlights (holiday, science, music, film & TV) | COSYevents | `shared/js/daily-spotlights.js`, rotated by the `daily-spotlights` workflow |
-| Daily drills (conjugation, prepositions) | COSYtools | `practice/daily/`, `shared/js/daily-feed.js` |
+| Daily drills (conjugation, prepositions) | COSYtools | `index.html#daily`, `shared/js/daily-feed.js` |
 
 The shared directory that links all of these together is `js/daily-directory.js` +
 `css/daily-directory.css` in this repo. Sibling repos load it cross-origin (like
@@ -631,7 +631,7 @@ engine sets to the interface language, and it re-renders on `cosyI18nReady` and
 together. Card titles and descriptions live in `CARD_I18N` (en/fr/it/ru/el) and
 win over the English titles the COSYtools registry sends. Keep its `DESTINATIONS`
 list in step with COSYtools `shared/js/daily-feed.js` `DAILY_DESTINATIONS`, except
-for COSYplatform: the gateway does not advertise the tongue-twister surface, so the
+for COSYplatform: the gateway does not advertise a tongue-twister surface, so the
 `platform` destination is absent and `HIDDEN_DESTINATIONS` drops it even when the
 registry sends it. Tests: `tests/daily-directory.test.js`.
 
