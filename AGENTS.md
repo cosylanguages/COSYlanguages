@@ -749,14 +749,13 @@ tracks and the same `audience` rules. Writing cards carry their own scaffolding:
 - `checklist` – 2–3 self-check points, kept in the data but no longer rendered.
 - `follow_ups` – exactly three questions shown after the draft.
 
-Writing cards render the word target, the time limit and the follow-up questions.
-The exam name, part label, task, genre and checklist stay in the data but are no
-longer painted, because the prompt carries the task. They never show the
-speaking-only fields (`prep_seconds`, `speak_seconds`).
+Writing cards show only the word target and the time limit, plus the follow-up
+questions after the draft. The exam name, part label, task, genre, activity and
+checklist stay in the data but are not painted, because the prompt carries the
+task. They never show the speaking-only fields (`prep_seconds`, `speak_seconds`).
 
-A0-A1 writing is deliberately stripped back: it keeps the word target but hides the
-`write_minutes` chip.
-B1-B2 and C1-C2 keep the time limit. Tests: `tests/daily-strip.test.js`.
+Every band, including A0-A1, shows the `write_minutes` chip. Tests:
+`tests/daily-strip.test.js`.
 
 Coverage floor, enforced by `node scripts/test-writing-coverage.js`: **≥6 curated
 exam cards and ≥4 general cards per CEFR band per language**, complete scaffolding
@@ -848,8 +847,8 @@ from a template literal alone:
   `getNavLabel`. `COSY_ECOSYSTEM_MENU` keys derive `eco_<key>_title` /
   `eco_<key>_promise`, groups derive `eco_group_<accentKey>`.
 - `js/daily-strip.js` uses `t(key, englishFallback)`; tab labels carry `labelKey`,
-  activity chips derive `strip_activity_<key>` and `strip_writing_activity_<key>`,
-  parts of speech derive `pos_<value>`.
+  speaking activity chips derive `strip_activity_<key>`, parts of speech derive
+  `pos_<value>`.
 - Keys live in `data/ui/<lang>.json` for all five UI languages (`el`, `en`, `fr`,
   `it`, `ru`); a missing key would blank the label in that language.
 

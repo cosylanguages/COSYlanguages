@@ -1183,7 +1183,7 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
         }
     });
 
-    await t.test('a general writing card shows its activity chip and no exam chip', async () => {
+    await t.test('a general writing card shows only the word target and the time limit', async () => {
         const { comp, nodes } = mountWriting(writing);
         await new Promise(r => setTimeout(r, 30));
         comp.selectedLevel = 'a2';
@@ -1191,13 +1191,15 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
         comp.renderContent();
 
         const html = nodes[`#${comp.uniqueId}_panel_writing`].html;
-        assert.ok(html.includes('🎨 Describe'), 'activity chip uses the writing label');
-        assert.ok(!html.includes('daily-strip-chip-exam'), 'no exam chip on a general card');
+        assert.ok(!html.includes('🎨 Describe'), 'no activity chip on a general card');
+        assert.ok(!html.includes('daily-strip-chip-activity'), 'no activity chip');
+        assert.ok(!html.includes('daily-strip-chip-exam'), 'no exam chip');
         assert.ok(html.includes('40-70 words'), 'word target from the card');
         assert.ok(html.includes('15 min'), 'time limit from the card');
+        assert.equal((html.match(/<span class="daily-strip-chip">/g) || []).length, 2, 'only two chips');
     });
 
-    await t.test('A0-A1 writing drops the time limit', async () => {
+    await t.test('A0-A1 writing keeps the word target and the time limit', async () => {
         const { comp, nodes } = mountWriting(writing);
         await new Promise(r => setTimeout(r, 30));
         comp.selectedLevel = 'a0-a1';
@@ -1208,7 +1210,8 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
         assert.ok(html.includes('Write four sentences about your family.'), 'the prompt still renders');
         assert.ok(!html.includes('Cambridge Pre A1 Starters'), 'no exam chip');
         assert.ok(!html.includes('Reading &amp; Writing') && !html.includes('Reading & Writing'), 'no part chip');
-        assert.ok(!html.includes('10 min'), 'no time limit chip');
+        assert.ok(html.includes('10 min'), 'the time limit stays');
+        assert.ok(!html.includes('daily-strip-chip-activity'), 'no activity chip');
         assert.ok(!html.includes('Before you finish, check'), 'no self-check list');
         assert.ok(!html.includes('Short sentences'), 'no task or genre chip');
         assert.ok(html.includes('10-25 words'), 'the word target stays');
@@ -1228,6 +1231,7 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
             const html = nodes[`#${comp.uniqueId}_panel_writing`].html;
             assert.ok(!html.includes(exam), `${level}: no exam chip`);
             assert.ok(!html.includes('Writing Part 1'), `${level}: no part chip`);
+            assert.ok(!html.includes('daily-strip-chip-activity'), `${level}: no activity chip`);
             assert.ok(html.includes(minutes), `${level}: time limit`);
             assert.ok(html.includes(words), `${level}: word target`);
             assert.ok(!html.includes('Before you finish, check'), `${level}: no self-check list`);

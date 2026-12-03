@@ -55,13 +55,8 @@ function generatedKeys() {
     const engine = fs.readFileSync(path.join(ROOT, 'js', 'core', 'engine.js'), 'utf8');
     const keys = [];
 
-    for (const [name, prefix] of [
-        ['ACTIVITY_LABELS', 'strip_activity_'],
-        ['WRITING_ACTIVITY_LABELS', 'strip_writing_activity_'],
-    ]) {
-        const map = block(strip, `const ${name} = {`, '\n    };');
-        for (const match of map.matchAll(/^\s*'?([a-z-]+)'?:/gm)) keys.push(prefix + match[1]);
-    }
+    const activityMap = block(strip, 'const ACTIVITY_LABELS = {', '\n    };');
+    for (const match of activityMap.matchAll(/^\s*'?([a-z-]+)'?:/gm)) keys.push('strip_activity_' + match[1]);
 
     const menu = block(engine, 'const COSY_ECOSYSTEM_MENU = [', '\n];');
     for (const match of menu.matchAll(/key: '([a-z-]+)'/g)) {

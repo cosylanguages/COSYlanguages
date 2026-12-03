@@ -299,22 +299,6 @@
     }
 
 
-    // General-course writing cards carry an activity key; the chip shows a readable label for it.
-    const WRITING_ACTIVITY_LABELS = {
-        describe: '🎨 Describe',
-        narrate: '📖 Tell a story',
-        inform: '📰 Inform',
-        persuade: '⚖️ Persuade',
-        explain: '🔍 Explain',
-        instruct: '🧭 Give instructions',
-        summarise: '🗂️ Summarise',
-        review: '⭐ Review',
-        'personal-message': '✉️ Personal message',
-        'formal-message': '📧 Formal message',
-        'creative-writing': '✨ Creative writing',
-        journal: '📔 Journal'
-    };
-
     // General-course speaking cards carry an activity key; the chip shows a readable label for it.
     const ACTIVITY_LABELS = {
         brainstorm: '💡 Brainstorm',
@@ -996,16 +980,14 @@
                     </div>
                 ` : '';
 
-                // Writing keeps the word target and the time limit; speaking keeps the speaking
-                // timer. The prompt carries the task, so exam, part, task and genre are not chips.
+                // Writing shows only the word target and the time limit; speaking keeps the
+                // speaking timer. The prompt carries the task, so exam, part, task and genre
+                // are not chips.
                 const chips = [];
                 const isSpeaking = tab.id === 'speaking';
                 const isWriting = tab.id === 'writing';
-                // A0-A1 writing drops the time limit and the self-check list.
-                const isBeginnerWriting = isWriting && levelInBand(item.level, 'a0-a1');
                 // General-course cards practise the skill for its own sake: show the activity instead of an exam.
                 if (isSpeaking && !item.exam && item.activity) chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${this.escapeHTML(this.activityLabel(ACTIVITY_LABELS, 'strip_activity_', item.activity))}</span>`);
-                if (isWriting && !item.exam && item.activity) chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${this.escapeHTML(this.activityLabel(WRITING_ACTIVITY_LABELS, 'strip_writing_activity_', item.activity))}</span>`);
                 if (isSpeaking && item.speakSeconds) chips.push(`<span class="daily-strip-chip">🗣️ ${this.escapeHTML(chrome.speak)} ${this.escapeHTML(formatDuration(item.speakSeconds))}</span>`);
                 if (isWriting && (item.wordMin || item.wordMax)) {
                     const target = item.wordMin && item.wordMax
@@ -1013,7 +995,7 @@
                         : `${item.wordMin || item.wordMax}+ ${chrome.words}`;
                     chips.push(`<span class="daily-strip-chip">📝 ${this.escapeHTML(target)}</span>`);
                 }
-                if (isWriting && item.writeMinutes && !isBeginnerWriting) chips.push(`<span class="daily-strip-chip">⏱️ ${this.escapeHTML(item.writeMinutes)} min</span>`);
+                if (isWriting && item.writeMinutes) chips.push(`<span class="daily-strip-chip">⏱️ ${this.escapeHTML(item.writeMinutes)} min</span>`);
                 const chipsHTML = chips.length ? `<div class="daily-strip-chips">${chips.join('')}</div>` : '';
 
                 // Both prompt tabs can carry follow-ups: speaking answers them aloud, writing uses them to extend the draft.
