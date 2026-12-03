@@ -1438,8 +1438,6 @@
   "strip_all_daily": "Всё ежедневное",
   "strip_all_daily_title": "Открыть единую ежедневную доску",
   "strip_daily_pass_title": "Ваш дневной прогресс: {done} из {total} карточек",
-  "strip_open_practice": "Практика в COSYpractice",
-  "strip_open_languages": "Открыть COSYlanguages",
   "strip_open_platform": "Открыть COSYplatform",
   "strip_open_data": "Открыть COSYdata",
   "strip_open_tools": "Отработать в COSYtools",

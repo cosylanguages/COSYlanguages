@@ -914,12 +914,7 @@
 
         ownerLink(tab) {
             const lang = encodeURIComponent(this.lang);
-            if (tab.id === 'speaking' || tab.id === 'writing') {
-                return { url: `${COSY_PRACTICE_BASE}#daily-challenge`, label: t('strip_open_practice', 'Practice in COSYpractice') };
-            }
-            if (tab.id === 'fact') {
-                return { url: 'https://cosylanguages.github.io/COSYlanguages/', label: t('strip_open_languages', 'Explore COSYlanguages') };
-            }
+            if (tab.id === 'speaking' || tab.id === 'writing' || tab.id === 'fact') return null;
             if (tab.id === 'tongue-twister') {
                 return { url: 'https://cosylanguages.github.io/COSYplatform/profile.html', label: t('strip_open_platform', 'Open COSYplatform') };
             }

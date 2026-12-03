@@ -1447,8 +1447,6 @@
   "strip_all_daily": "Tout le quotidien",
   "strip_all_daily_title": "Ouvrir le tableau quotidien unifié",
   "strip_daily_pass_title": "Votre passe quotidienne : {done} sur {total} cartes faites",
-  "strip_open_practice": "Pratiquer dans COSYpractice",
-  "strip_open_languages": "Explorer COSYlanguages",
   "strip_open_platform": "Ouvrir COSYplatform",
   "strip_open_data": "Ouvrir COSYdata",
   "strip_open_tools": "Entraîner dans COSYtools",

@@ -1447,8 +1447,6 @@
   "strip_all_daily": "Όλα τα καθημερινά",
   "strip_all_daily_title": "Άνοιγμα του ενιαίου καθημερινού πίνακα",
   "strip_daily_pass_title": "Η καθημερινή σας πρόοδος: {done} από {total} κάρτες",
-  "strip_open_practice": "Εξάσκηση στο COSYpractice",
-  "strip_open_languages": "Εξερεύνηση COSYlanguages",
   "strip_open_platform": "Άνοιγμα COSYplatform",
   "strip_open_data": "Άνοιγμα COSYdata",
   "strip_open_tools": "Εξάσκηση στο COSYtools",

@@ -1447,8 +1447,6 @@
   "strip_all_daily": "All daily",
   "strip_all_daily_title": "Open the unified daily board",
   "strip_daily_pass_title": "Your daily pass: {done} of {total} cards done",
-  "strip_open_practice": "Practice in COSYpractice",
-  "strip_open_languages": "Explore COSYlanguages",
   "strip_open_platform": "Open COSYplatform",
   "strip_open_data": "Open COSYdata",
   "strip_open_tools": "Drill it in COSYtools",

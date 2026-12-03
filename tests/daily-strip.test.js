@@ -194,6 +194,31 @@ test('Daily Strip & COSYpractice Collaboration Suite', async (t) => {
         assert.ok(renderedHTML.includes('Mark done today'), 'Done button should have clean text without XP');
     });
 
+    await t.test('5b. The strip does not link out from speaking, writing or fact', async () => {
+        const { Component } = setupTestEnvironment();
+        const fakeNode = {
+            addEventListener: () => {},
+            classList: { add: () => {}, remove: () => {} },
+            setAttribute: () => {},
+            removeAttribute: () => {},
+            querySelectorAll: () => [],
+            querySelector: () => null
+        };
+        const element = {
+            classList: { add: () => {} },
+            getAttribute: () => 'en',
+            set innerHTML(v) { this.html = v; },
+            get innerHTML() { return this.html || ''; },
+            querySelector: () => fakeNode,
+            querySelectorAll: () => []
+        };
+        const comp = new Component(element);
+        for (const id of ['speaking', 'writing', 'fact']) {
+            assert.equal(comp.ownerLink({ id }), null, `${id} has no outbound button`);
+        }
+        assert.ok(comp.ownerLink({ id: 'word' }), 'word still points at COSYdata');
+    });
+
     await t.test('6. Today completion check recognises both cosy-last-practice and dc_last_completed', () => {
         const { helpers, storage } = setupTestEnvironment();
         const todayStr = helpers.getTodayKey();
