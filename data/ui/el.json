@@ -1445,7 +1445,6 @@
   "strip_listen": "Ακρόαση",
   "strip_card_done": "Έτοιμο",
   "strip_card_mark_done": "Σημείωση",
-  "strip_next": "Επόμενο",
   "strip_all_daily": "Όλα τα καθημερινά",
   "strip_all_daily_title": "Άνοιγμα του ενιαίου καθημερινού πίνακα",
   "strip_daily_pass_title": "Η καθημερινή σας πρόοδος: {done} από {total} κάρτες",

@@ -42,10 +42,10 @@ function load(hostEl, lang = 'en') {
 
 test('Daily Directory Suite', async (t) => {
 
-    await t.test('1. Directory covers every owning repository', () => {
+    await t.test('1. Directory covers every daily surface this gateway links', () => {
         const dir = load();
         const repos = dir.destinations().map(d => d.repo);
-        for (const repo of ['COSYdata', 'COSYpractice', 'COSYlanguages', 'COSYevents', 'COSYtools', 'COSYplatform']) {
+        for (const repo of ['COSYdata', 'COSYpractice', 'COSYlanguages', 'COSYevents', 'COSYtools']) {
             assert.ok(repos.includes(repo), `directory should include ${repo}`);
         }
     });
@@ -75,7 +75,7 @@ test('Daily Directory Suite', async (t) => {
         load(host);
         assert.ok(host.innerHTML.includes('daily-directory-card'), 'directory rendered into the host');
         assert.ok(host.innerHTML.includes('daily-directory-badge'), 'the host\'s own card shows a badge');
-        assert.equal((host.innerHTML.match(/daily-directory-link/g) || []).length, 5, 'the five other repositories get links');
+        assert.equal((host.innerHTML.match(/daily-directory-link/g) || []).length, 4, 'the four other repositories get links');
         assert.ok(host.innerHTML.includes('https://cosylanguages.github.io/COSYpractice/'), 'links out to COSYpractice');
         assert.ok(!host.innerHTML.includes('>Open COSYdata<'), 'the host does not link out to itself');
     });
@@ -103,7 +103,7 @@ test('Daily Directory compact mode (embedded under the hub strip)', async (t) =>
         const host = fakeNode({ 'data-self': 'languages', 'data-lang': 'en', 'data-compact': 'true' });
         load(host);
         assert.ok(host.innerHTML.includes('daily-directory--compact'));
-        assert.equal((host.innerHTML.match(/daily-directory-chip"/g) || []).length, 5, 'five other owners');
+        assert.equal((host.innerHTML.match(/daily-directory-chip"/g) || []).length, 4, 'four other owners');
         assert.ok(!host.innerHTML.includes('daily-directory-card'), 'no full cards');
         assert.ok(!host.innerHTML.includes('/COSYlanguages/'), 'does not link to itself');
         assert.ok(host.innerHTML.includes('Noun of the Day'), 'tooltip lists what each owner publishes');
@@ -115,10 +115,10 @@ test('Daily Directory compact mode (embedded under the hub strip)', async (t) =>
         assert.ok(host.innerHTML.includes('Plus de quotidiens dans COSYlanguages'));
     });
     await t.test('data-exclude hides a destination from the compact line', () => {
-        const host = fakeNode({ 'data-self': 'languages', 'data-lang': 'en', 'data-compact': 'true', 'data-exclude': 'platform' });
+        const host = fakeNode({ 'data-self': 'languages', 'data-lang': 'en', 'data-compact': 'true', 'data-exclude': 'tools' });
         load(host);
-        assert.equal((host.innerHTML.match(/daily-directory-chip"/g) || []).length, 4, 'the excluded owner is not a chip');
-        assert.ok(!host.innerHTML.includes('COSYplatform'), 'no link to the excluded repository');
+        assert.equal((host.innerHTML.match(/daily-directory-chip"/g) || []).length, 3, 'the excluded owner is not a chip');
+        assert.ok(!host.innerHTML.includes('COSYtools'), 'no link to the excluded repository');
     });
     await t.test('renderCompact works for the strip even without the attribute', () => {
         const dir = load();
@@ -138,11 +138,12 @@ test('Daily Directory registry adoption', async (t) => {
             ],
             directory: [
                 { key: 'data', repo: 'COSYdata', icon: '📖', title: 'Vocabulary of the Day', url: 'https://example.test/COSYdata/', description: 'Word and verb of the day.', slots: ['word'] },
-                { key: 'practice', repo: 'COSYpractice', icon: '🗣️', title: 'Speaking & Writing', url: 'https://example.test/COSYpractice/', description: 'Prompts and challenge.', slots: ['speaking', 'unknown-slot'] }
+                { key: 'practice', repo: 'COSYpractice', icon: '🗣️', title: 'Speaking & Writing', url: 'https://example.test/COSYpractice/', description: 'Prompts and challenge.', slots: ['speaking', 'unknown-slot'] },
+                { key: 'platform', repo: 'COSYplatform', icon: '👅', title: 'Tongue Twister & Pronunciation', url: 'https://example.test/COSYplatform/profile.html', description: 'Tongue twister.', slots: ['speaking'] }
             ]
         };
         const hosts = dir.hostsFromManifest(manifest);
-        assert.equal(hosts.length, 2);
+        assert.equal(hosts.length, 2, 'the platform tongue-twister card is hidden');
         assert.equal(hosts[0].slots[0].label, 'Word of the Day');
         assert.equal(hosts[0].slots[0].icon, '📖');
         assert.equal(hosts[1].slots[1].label, 'unknown-slot', 'unresolved ids fall back to the id');
@@ -156,7 +157,7 @@ test('Daily Directory registry adoption', async (t) => {
     await t.test('falls back to the built-in list when fetch is unavailable', () => {
         const host = fakeNode({ 'data-self': 'languages', 'data-lang': 'en' });
         const dir = load(host);
-        assert.equal(dir.destinations().length, 6, 'built-in list still renders');
+        assert.equal(dir.destinations().length, 5, 'built-in list still renders');
         assert.ok(host.innerHTML.includes('Vocabulary of the Day'));
     });
 });

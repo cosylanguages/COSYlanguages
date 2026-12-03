@@ -624,22 +624,31 @@ The shared directory that links all of these together is `js/daily-directory.js`
 `js/daily-strip.js`) and mount it with
 `<div data-daily-directory data-self="data|practice|languages|events|tools">`.
 `data-self` marks the host's own card "You are here"; `data-lang` localises the
-heading. Without `data-lang` the component reads `<html lang>`, which the i18n engine
-now sets to the interface language, and it re-renders on `cosyI18nReady` and
-`cosyLanguageChanged` — the strip used to pin the slot to the language it was
-practising, which left the headings English under a French interface. Card titles
-and descriptions live in `CARD_I18N` (en/fr/it/ru/el) and win over the English titles
-the COSYtools registry sends. Keep its `DESTINATIONS` list in step with COSYtools
-`shared/js/daily-feed.js` `DAILY_DESTINATIONS`. Tests: `tests/daily-directory.test.js`.
+heading. A standalone mount without `data-lang` reads `<html lang>`, which the i18n
+engine sets to the interface language, and it re-renders on `cosyI18nReady` and
+`cosyLanguageChanged`. When the daily strip mounts the directory it pins
+`data-lang` to the language being practised, so the whole daily box switches
+together. Card titles and descriptions live in `CARD_I18N` (en/fr/it/ru/el) and
+win over the English titles the COSYtools registry sends. Keep its `DESTINATIONS`
+list in step with COSYtools `shared/js/daily-feed.js` `DAILY_DESTINATIONS`, except
+for COSYplatform: the gateway does not advertise the tongue-twister surface, so the
+`platform` destination is absent and `HIDDEN_DESTINATIONS` drops it even when the
+registry sends it. Tests: `tests/daily-directory.test.js`.
 
 The homepage hero puts a compact language picker above the daily strip
 (`js/daily-language-picker.js`). It calls the strip's public `setLang()` and
 remembers the choice in `cosy.dailyLang`, so switching the daily language does not
-change the interface language. It never mounts a second strip. Card relations come
-from the calendar JSON: `antonyms` at every level, `synonyms` and `derivatives`
-from B1. The strip prints them as `Derivatives` / `Antonyms` / `Synonyms` in the
-card meta. A host can name its own directory card with `data-directory-self`; the
-default is `languages`.
+change the interface language. It never mounts a second strip. The strip's chrome
+(title, tabs, `Level:`, `Follow-up questions`, `Listen`, `Mark done`, reveal and
+translation buttons, directory heading) follows the language being practised:
+`js/daily-strip.js` fetches `data/ui/<lang>.json` for that language, caches it in
+sessionStorage, and falls back to `data/daily/<lang>/strip-ui.json` (German uses
+this), then to the band-guide `chrome` and the English literals when no dictionary
+exists. There is no `Next` button; the tabs are the navigation.
+Card relations come from the calendar JSON: `antonyms` at every level,
+`synonyms` and `derivatives` from B1. The strip prints them as `Derivatives` /
+`Antonyms` / `Synonyms` in the card meta. A host can name its own directory card
+with `data-directory-self`; the default is `languages`.
 
 ### Speaking tab (curated CEFR prompts + exam brief)
 

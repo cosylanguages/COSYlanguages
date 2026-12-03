@@ -1445,7 +1445,6 @@
   "strip_listen": "Listen",
   "strip_card_done": "Done",
   "strip_card_mark_done": "Mark done",
-  "strip_next": "Next",
   "strip_all_daily": "All daily",
   "strip_all_daily_title": "Open the unified daily board",
   "strip_daily_pass_title": "Your daily pass: {done} of {total} cards done",

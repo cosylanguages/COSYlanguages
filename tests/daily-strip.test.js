@@ -1344,6 +1344,9 @@ test('Daily Strip chrome localization: every language labels its own controls', 
     function mount(lang, items, opts = {}) {
         const guidePath = pathLocal.join(DATA, lang, 'band-guide.json');
         const fakeFetch = async (url) => {
+            if (opts.ui && (url.endsWith(`/data/ui/${lang}.json`) || url.endsWith(`/data/daily/${lang}/strip-ui.json`))) {
+                return { ok: true, json: async () => opts.ui };
+            }
             if (url.endsWith(`/${lang}/band-guide.json`)) {
                 if (opts.breakGuide) return { ok: false, status: 500 };
                 const doc = JSON.parse(fsLocal.readFileSync(guidePath, 'utf8'));
@@ -1445,21 +1448,61 @@ test('Daily Strip chrome localization: every language labels its own controls', 
         assert.ok(html.includes('daily-strip-prompt'), 'the prompt still renders');
     });
 
-    await t.test('the panel chrome follows the interface language, not the guide\'s language', async () => {
-        // English prompts and an English guide, but a French interface: the labels
-        // must read in the visitor's language, not the language being practised.
-        const fr = { strip_level: 'Niveau :', strip_speak: 'Parlez',
-            strip_words: 'mots', strip_follow_ups: 'Questions de suivi' };
-        const { comp, nodes } = mount('en', prompt('en'), { t: (k) => fr[k] || '' });
+    await t.test('the panel chrome follows the daily language, not the interface language', async () => {
+        // The visitor's interface is English, but the strip is practising French:
+        // every control in the card must read in French.
+        const fr = {
+            strip_level: 'Niveau :',
+            strip_follow_ups: 'Questions de suivi',
+            strip_listen: 'Écouter',
+            strip_card_mark_done: 'Marquer fait'
+        };
+        const { comp, nodes } = mount('fr', prompt('fr'), {
+            ui: fr,
+            t: (k) => (k === 'strip_level' ? 'Niveau (interface)' : '')
+        });
         await new Promise(r => setTimeout(r, 40));
         comp.selectedLevel = 'b1-b2';
         await comp.loadAllCategories();
         comp.renderContent();
 
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(html.includes('Niveau :'), 'interface label wins over the guide chrome');
+        assert.ok(html.includes('Niveau :'), 'daily-language label wins over the interface');
         assert.ok(html.includes('Questions de suivi'), 'localised follow-up heading');
+        assert.ok(html.includes('Écouter'), 'localised listen button');
+        assert.ok(html.includes('Marquer fait'), 'localised mark-done button');
+        assert.ok(!html.includes('Niveau (interface)'), 'interface label does not leak');
         assert.ok(!html.includes('Follow-up questions'), 'no English guide label leaks');
+    });
+
+    await t.test('German uses its strip-ui dictionary when the interface has no German dictionary', async () => {
+        const de = JSON.parse(fsLocal.readFileSync(pathLocal.join(DATA, 'de', 'strip-ui.json'), 'utf8'));
+        const { comp, nodes } = mount('de', prompt('de'), { ui: de });
+        await new Promise(r => setTimeout(r, 40));
+        comp.selectedLevel = 'b1-b2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+
+        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(html.includes('Niveau:'), 'German level label');
+        assert.ok(html.includes('Folgefragen'), 'German follow-up heading');
+        assert.ok(html.includes('Anhören'), 'German listen button');
+        assert.ok(html.includes('Als erledigt markieren'), 'German mark-done button');
+        assert.ok(!html.includes('Follow-up questions'), 'no English label leaks');
+    });
+
+    await t.test('the Next button is gone from every tab', async () => {
+        const { comp, nodes } = mount('en', prompt('en'));
+        await new Promise(r => setTimeout(r, 40));
+        comp.selectedLevel = 'b1-b2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+
+        for (const id of ['speaking', 'writing']) {
+            const html = nodes[`#${comp.uniqueId}_panel_${id}`].html;
+            assert.ok(!html.includes('daily-strip-next-btn'), `${id}: no Next button class`);
+            assert.ok(!html.includes('Next'), `${id}: no Next label`);
+        }
     });
 
     await t.test('switching language reloads the chrome labels for the new language', async () => {

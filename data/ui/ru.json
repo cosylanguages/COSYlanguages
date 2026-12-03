@@ -1436,7 +1436,6 @@
   "strip_listen": "Слушать",
   "strip_card_done": "Готово",
   "strip_card_mark_done": "Отметить",
-  "strip_next": "Далее",
   "strip_all_daily": "Всё ежедневное",
   "strip_all_daily_title": "Открыть единую ежедневную доску",
   "strip_daily_pass_title": "Ваш дневной прогресс: {done} из {total} карточек",

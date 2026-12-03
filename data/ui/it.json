@@ -1436,7 +1436,6 @@
   "strip_listen": "Ascolta",
   "strip_card_done": "Fatto",
   "strip_card_mark_done": "Segna fatto",
-  "strip_next": "Avanti",
   "strip_all_daily": "Tutto il quotidiano",
   "strip_all_daily_title": "Apri la bacheca quotidiana unificata",
   "strip_daily_pass_title": "Il tuo pass quotidiano: {done} di {total} schede fatte",

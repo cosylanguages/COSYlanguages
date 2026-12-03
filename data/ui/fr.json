@@ -1445,7 +1445,6 @@
   "strip_listen": "Écouter",
   "strip_card_done": "Fait",
   "strip_card_mark_done": "Marquer fait",
-  "strip_next": "Suivant",
   "strip_all_daily": "Tout le quotidien",
   "strip_all_daily_title": "Ouvrir le tableau quotidien unifié",
   "strip_daily_pass_title": "Votre passe quotidienne : {done} sur {total} cartes faites",
