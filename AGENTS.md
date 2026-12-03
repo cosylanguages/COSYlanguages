@@ -646,8 +646,11 @@ sessionStorage, and falls back to `data/daily/<lang>/strip-ui.json` (German uses
 this), then to the band-guide `chrome` and the English literals when no dictionary
 exists. There is no `Next` button; the tabs are the navigation.
 Card relations come from the calendar JSON: `antonyms` at every level,
-`synonyms` and `derivatives` from B1. The strip prints them as `Derivatives` /
-`Antonyms` / `Synonyms` in the card meta. A host can name its own directory card
+`synonyms` and `derivatives` from B1. The strip renders a compact facts row (CEFR,
+part of speech, IPA, case, pattern), then labelled rows for derivatives, antonyms,
+synonyms, literal meaning, common mistake, sounds and tips, and the example as its
+own quote block. `item.meta` keeps the old flat bullet string for tests and other
+consumers. A host can name its own directory card
 with `data-directory-self`; the default is `languages`.
 
 ### Speaking tab (curated CEFR prompts + exam brief)

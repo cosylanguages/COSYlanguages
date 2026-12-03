@@ -510,6 +510,23 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         const item = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'B1', card }, 'noun'));
         assert.equal(item.meta, 'CEFR B1 • noun • Derivatives: immune (adjective), immunize (verb) • Antonyms: susceptibility • Synonyms: resistance, protection • Example: "Vaccination builds immunity against the virus."');
     });
+
+    await t.test('card metadata is split into facts, details and an example', () => {
+        const card = {
+            id: 'fr:solipsisme:noun', word: 'solipsisme', pos: 'noun',
+            definition: 'La théorie philosophique selon laquelle seule la conscience individuelle existe certainement.',
+            transcription: '/sɔ.lip.sism/',
+            derivatives: ['solipsiste (adjective)'],
+            synonyms: ['subjectivisme extrême', 'égocentrisme ontologique'],
+            example: "Le solipsisme est une position extrême de l'idéalisme subjectif."
+        };
+        const { helpers } = setupTestEnvironment();
+        const parts = helpers.buildMetaParts(helpers.calendarCardToItem({ level: 'C2', card }, 'noun'));
+        assert.deepEqual(Array.from(parts.facts, f => f.value), ['C2', 'noun', '/sɔ.lip.sism/']);
+        assert.deepEqual(Array.from(parts.details, d => d.label), ['Derivatives', 'Synonyms']);
+        assert.equal(parts.details[1].value, 'subjectivisme extrême, égocentrisme ontologique');
+        assert.equal(parts.example, "Le solipsisme est une position extrême de l'idéalisme subjectif.");
+    });
 });
 
 test('Daily Strip reads each daily file from its single owner', async (t) => {
