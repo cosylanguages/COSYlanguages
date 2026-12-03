@@ -43,6 +43,8 @@
         writing: { id: 'writing', label: 'Writing Prompt', labelKey: 'strip_tab_writing', icon: '✍️' },
         fact: { id: 'fact', label: 'Fun Fact', labelKey: 'strip_tab_fact', icon: '💡' },
         word: { id: 'word', label: 'Word of the Day', labelKey: 'strip_tab_word', icon: '📖', calendar: 'word' },
+        noun: { id: 'noun', label: 'Noun of the Day', labelKey: 'strip_tab_noun', icon: '📖', calendar: 'noun' },
+        adjective: { id: 'adjective', label: 'Adjective of the Day', labelKey: 'strip_tab_adjective', icon: '🎨', calendar: 'adjective' },
         idiom: { id: 'idiom', label: 'Idiom of the Day', labelKey: 'strip_tab_idiom', icon: '💬', calendar: 'idiom' },
         'phrasal-verb': { id: 'phrasal-verb', label: 'Phrasal Verb of the Day', labelKey: 'strip_tab_phrasal_verb', icon: '🔗', calendar: 'phrasal-verb' },
         verb: { id: 'verb', label: 'Verb of the Day', labelKey: 'strip_tab_verb', icon: '🔤', calendar: 'verb' },
@@ -214,7 +216,7 @@
         const pair = (a, b) => (odd ? [b, a] : [a, b]);
         if (selectedLevel === 'b1-b2') return pair('B1', 'B2');
         if (selectedLevel === 'c1-c2') return pair('C1', 'C2');
-        if (slot === 'word' || slot === 'verb' || slot === 'verb-prep') return selectedLevel === 'a2' ? ['A2'] : pair('A0', 'A1');
+        if (slot === 'word' || slot === 'noun' || slot === 'adjective' || slot === 'verb' || slot === 'verb-prep') return selectedLevel === 'a2' ? ['A2'] : pair('A0', 'A1');
         return ['A2'];
     }
 
@@ -278,7 +280,7 @@
             review: Boolean(c.review),
             slotLevel: c.slot_level || pick.level
         };
-        if (slot === 'word') {
+        if (slot === 'word' || slot === 'noun' || slot === 'adjective') {
             // "la gare", "l'orage": no space after an elided article
             const article = c.article ? c.article + (/['’]$/.test(c.article) ? '' : ' ') : '';
             item.text = article + c.word;
@@ -886,8 +888,8 @@
                         this.categoryData[config.id] = parseDailyItem(calendarCardToItem(pick, config.calendar));
                         continue;
                     }
-                    if (config.id === 'word') {
-                        // the word tab has no legacy list to fall back on
+                    if (config.id === 'word' || config.id === 'noun' || config.id === 'adjective') {
+                        // these tabs have no legacy list to fall back on
                         this.categoryData[config.id] = parseDailyItem(null);
                         continue;
                     }

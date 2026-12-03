@@ -1131,6 +1131,8 @@
   "strip_tab_writing": "Invite d'expression écrite",
   "strip_tab_fact": "Le saviez-vous ?",
   "strip_tab_word": "Mot du jour",
+  "strip_tab_noun": "Nom du jour",
+  "strip_tab_adjective": "Adjectif du jour",
   "strip_tab_idiom": "Expression du jour",
   "strip_tab_phrasal_verb": "Phrasal verb du jour",
   "strip_tab_verb": "Verbe du jour",

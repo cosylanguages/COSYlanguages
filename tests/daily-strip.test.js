@@ -427,6 +427,60 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         assert.equal(attrs['data-lang'], 'it');
         assert.ok(urls.some(u => u.includes('/it/calendar/word/')), 'setLang reloads from the new language');
     });
+
+    await t.test('noun and adjective cards keep the word shape', () => {
+        const { helpers } = setupTestEnvironment();
+        const noun = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'A0', card: frDay.A0 }, 'noun'));
+        assert.equal(noun.text, "l'orage", 'noun keeps the article');
+        assert.equal(noun.raw.pos, 'noun');
+        assert.ok(noun.meta.includes('noun'), 'part of speech in the meta line');
+        const adjective = { id: 'fr:grand:adjective', word: 'grand', pos: 'adjective', definition: 'Qui a une grande taille.', example: 'Un grand arbre pousse ici.' };
+        const adj = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'A2', card: adjective }, 'adjective'));
+        assert.equal(adj.text, 'grand');
+        assert.equal(adj.raw.pos, 'adjective');
+        assert.ok(adj.meta.includes('adjective'), 'part of speech in the meta line');
+        assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 10, 'noun')), ['A0', 'A1']);
+        assert.deepEqual(Array.from(helpers.calendarLevelPreference('b1-b2', 10, 'adjective')), ['B1', 'B2']);
+    });
+
+    await t.test('a strip can mount noun, adjective, verb and idiom tabs', async () => {
+        const todayKey = (() => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; })();
+        const urls = [];
+        const fakeFetch = async (url) => {
+            urls.push(url);
+            if (url.includes('/fr/calendar/noun/')) return { ok: true, json: async () => ({ days: { [todayKey]: { A0: frDay.A0, A2: frDay.A2 } } }) };
+            if (url.includes('/fr/calendar/adjective/')) return { ok: true, json: async () => ({ days: { [todayKey]: { A2: { id: 'fr:grand:adjective', word: 'grand', pos: 'adjective', definition: 'Qui a une grande taille.', example: 'Un grand arbre pousse ici.' } } } }) };
+            return { ok: false, status: 404 };
+        };
+        const { Component } = setupTestEnvironment({ fetch: fakeFetch });
+        const nodes = {};
+        const makeNode = () => ({
+            html: '', attrs: {}, addEventListener() {}, classList: { add() {}, remove() {} },
+            setAttribute(k, v) { this.attrs[k] = v; }, removeAttribute() {},
+            querySelector: () => null, querySelectorAll: () => [],
+            set innerHTML(v) { this.html = v; }, get innerHTML() { return this.html; }
+        });
+        let shell = '';
+        const attrs = { 'data-lang': 'fr', 'data-slots': 'noun,adjective,verb,idiom', 'data-compact': 'true' };
+        const element = {
+            classList: { add() {} },
+            getAttribute: (k) => (k in attrs ? attrs[k] : null),
+            set innerHTML(v) { shell = v; }, get innerHTML() { return shell; },
+            querySelector: (sel) => (nodes[sel] = nodes[sel] || makeNode()),
+            querySelectorAll: () => []
+        };
+        const comp = new Component(element);
+        await new Promise(r => setTimeout(r, 30));
+
+        for (const label of ['Noun of the Day', 'Adjective of the Day', 'Verb of the Day', 'Idiom of the Day']) {
+            assert.ok(shell.includes(label), `${label} tab`);
+        }
+        assert.ok(!shell.includes('Word of the Day'), 'the generic word tab is not mounted');
+        assert.ok(urls.some(u => u.includes('/fr/calendar/noun/')), 'noun calendar fetched');
+        assert.ok(urls.some(u => u.includes('/fr/calendar/adjective/')), 'adjective calendar fetched');
+        assert.equal(comp.activeTab, 'noun');
+        assert.ok(nodes[`#${comp.uniqueId}_panel_noun`].html.includes("l'orage"));
+    });
 });
 
 test('Daily Strip reads each daily file from its single owner', async (t) => {

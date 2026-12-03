@@ -64,7 +64,7 @@ test('Daily Directory Suite', async (t) => {
         const dir = load();
         const byRepo = Object.fromEntries(dir.destinations().map(d => [d.repo, d]));
         assert.match(byRepo.COSYdata.url, /\/COSYdata\/$/, 'vocabulary points at COSYdata');
-        assert.ok(byRepo.COSYdata.slots.some(s => /Word of the Day/.test(s.label)), 'COSYdata lists Word of the Day');
+        assert.ok(byRepo.COSYdata.slots.some(s => /Noun of the Day/.test(s.label)), 'COSYdata lists Noun of the Day');
         assert.ok(byRepo.COSYpractice.url.includes('#daily-challenge'), 'practice points at the Daily Challenge');
         assert.ok(byRepo.COSYlanguages.slots.some(s => /Fun Fact/.test(s.label)), 'COSYlanguages lists the Fun Fact');
         assert.ok(byRepo.COSYevents.slots.some(s => /Science/.test(s.label)), 'COSYevents lists a science spotlight');
@@ -106,7 +106,7 @@ test('Daily Directory compact mode (embedded under the hub strip)', async (t) =>
         assert.equal((host.innerHTML.match(/daily-directory-chip"/g) || []).length, 5, 'five other owners');
         assert.ok(!host.innerHTML.includes('daily-directory-card'), 'no full cards');
         assert.ok(!host.innerHTML.includes('/COSYlanguages/'), 'does not link to itself');
-        assert.ok(host.innerHTML.includes('Word of the Day'), 'tooltip lists what each owner publishes');
+        assert.ok(host.innerHTML.includes('Noun of the Day'), 'tooltip lists what each owner publishes');
         assert.ok(host.innerHTML.includes('More dailies across COSYlanguages'));
     });
     await t.test('is localised', () => {

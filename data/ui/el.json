@@ -1131,6 +1131,8 @@
   "strip_tab_writing": "Προτροπή γραφής",
   "strip_tab_fact": "Διασκεδαστικό γεγονός",
   "strip_tab_word": "Λέξη της ημέρας",
+  "strip_tab_noun": "Ουσιαστικό της ημέρας",
+  "strip_tab_adjective": "Επίθετο της ημέρας",
   "strip_tab_idiom": "Έκφραση της ημέρας",
   "strip_tab_phrasal_verb": "Phrasal verb της ημέρας",
   "strip_tab_verb": "Ρήμα της ημέρας",
