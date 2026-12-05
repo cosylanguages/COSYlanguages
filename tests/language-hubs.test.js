@@ -41,6 +41,13 @@ for (const lang of LANGS) {
         assert.equal(data.inLanguage, lang);
         assert.equal(data.provider.name, 'COSYlanguages');
         assert.equal(data.hasCourseInstance.courseMode, 'online');
-        assert.ok(data.educationalLevel.length >= 5, `${lang} hub has no level range`);
+        const expected = {
+            en: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+            fr: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+            ru: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'],
+            it: ['A1', 'A2', 'B1'],
+            el: ['A1', 'A2', 'B1']
+        }[lang];
+        assert.deepStrictEqual(data.educationalLevel, expected, `${lang} hub level range`);
     });
 }

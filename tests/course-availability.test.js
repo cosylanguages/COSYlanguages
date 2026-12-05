@@ -36,7 +36,7 @@ test('the plan only declares valid CEFR levels', () => {
 test('levelsFor reads the plan exactly', () => {
     assert.deepEqual(gen.levelsFor(plan, 'en', 'general'), ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']);
     assert.deepEqual(gen.levelsFor(plan, 'it', 'general'), ['a1', 'a2', 'b1']);
-    assert.deepEqual(gen.levelsFor(plan, 'el', 'general'), ['a1', 'a2']);
+    assert.deepEqual(gen.levelsFor(plan, 'el', 'general'), ['a1', 'a2', 'b1']);
     assert.deepEqual(gen.levelsFor(plan, 'de', 'general'), ['a1']);
     assert.deepEqual(gen.levelsFor(plan, 'ru', 'spoken'), ['b1']);
     assert.deepEqual(gen.levelsFor(plan, 'it', 'exam'), []);
@@ -74,8 +74,8 @@ test('the general page marks only plan levels as open', () => {
         html.indexOf('<th scope="row">Greek</th>'),
         html.indexOf('</tr>', html.indexOf('<th scope="row">Greek</th>'))
     );
-    assert.equal((greek.match(/availability-cell is-open/g) || []).length, 2, 'Greek opens A1-A2');
-    assert.equal((greek.match(/availability-cell is-closed/g) || []).length, 4, 'Greek closes B1-C2');
+    assert.equal((greek.match(/availability-cell is-open/g) || []).length, 3, 'Greek opens A1-B1');
+    assert.equal((greek.match(/availability-cell is-closed/g) || []).length, 3, 'Greek closes B2-C2');
 });
 
 test('spoken, exam, professional, travelling and relocation are honest', () => {
