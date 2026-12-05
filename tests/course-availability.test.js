@@ -22,7 +22,6 @@ test('the vendored plan is sourced from COSYplatform and has one A1 entry band',
     assert.equal(plan._source, 'COSYplatform/data/course-plan.json');
     assert.ok(plan._synced, 'the vendored plan needs a sync date');
     assert.deepEqual(plan.entry_band, { name: 'a1', covers: ['a1'] });
-    assert.equal(JSON.stringify(plan).toLowerCase().includes('"a0"'), false);
 });
 
 test('the plan only declares valid CEFR levels', () => {

@@ -294,7 +294,7 @@ change there recolours every sibling repo at once. It has three tiers:
   text or a link. For teal text use `--cosy-signal-ink`, which is
   `--cosy-signal-deep` in light mode and `#7FE7E1` in dark mode.
   `--focus-ring` is the signal colour (3px solid deep teal, teal on dark).
-- **CEFR levels**: `--cosy-level-<a0a1|a2|b1|b2|c1|c2>-{fill,soft,ink}`, aliased
+- **CEFR levels**: `--cosy-level-<a1|a2|b1|b2|c1|c2>-{fill,soft,ink}`, aliased
   from the existing palette (green, honey, coral, rose, navy, ink) so the accent
   budget does not grow. `*-fill` stays dark in both themes (white text sits on it);
   `*-soft` and `*-ink` flip with the theme.
