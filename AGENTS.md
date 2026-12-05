@@ -85,7 +85,7 @@ fetches it at runtime; it never stores a second copy.
 | Vocabulary, word lists, verbs, idioms, daily word/verb/idiom | COSYdata | `COSY.loadLanguageData()` → `COSYdata/vocabulary/<lang>/index.json` (no local fallback) |
 | Curriculum units, lessons, level syllabi, course-type schema | COSYplatform | `COSY.loadCurriculum()` → `COSYplatform/curriculums/<lang>/general/<LEVEL>.json` |
 | Grammar points, morphology, manuals | COSYmanuals | `shared/js/grammar-embed.js`, link-outs |
-| French pronunciation marathon, A0–C2 | COSYmanuals | `marathons/pronunciation-bootcamp/`; gateway routes are redirect stubs |
+| French pronunciation marathon, A1–C2 | COSYmanuals | `marathons/pronunciation-bootcamp/`; gateway routes are redirect stubs |
 | Speaking/writing prompts, drills, daily practice | COSYpractice | `data/daily/<lang>/*.json` is a *cache* of COSYpractice output; edit the source repo |
 | Cultural spotlights, club reviews | COSYevents | `shared/js/daily-spotlights.js`, `shared/js/club-reviews.js` |
 | Speaking clubs, schedules, hosts, signup, reviews, club safety | COSYevents | One teaser and a link; no operational copy |
@@ -657,7 +657,7 @@ with `data-directory-self`; the default is `languages`.
 
 The Speaking tab reads COSYpractice `data/daily/<lang>/speaking.json`. Every one of
 the 14 languages has curated prompts (`"curated": true`) for all four strip bands —
-A0-A1, A2, B1-B2, C1-C2 — modelled on the real speaking part of the exams each
+A1, A2, B1-B2, C1-C2 — modelled on the real speaking part of the exams each
 language is taught for: IELTS, TOEFL iBT, Cambridge, Trinity and ECPE for English;
 DELF/DALF and TCF; CILS and CELI; ТРКИ (ТЭУ/ТБУ/ТРКИ-1–4); Ελληνομάθεια; DELE and
 SIELE; Goethe, ÖSD and telc; CAPLE and Celpe-Bras; the Armenian, Georgian, Tatar,
@@ -722,7 +722,7 @@ who picks C1-C2 gets a B1-B2 card rather than an adult-only one.
 
 The Speaking and Writing tabs do not render an age switcher. The age comes from
 the container's `data-audience` or the site-wide preference, and the strip prints
-`strip_audience_fallback` when the nearest card is tagged for another age. A0-A1
+`strip_audience_fallback` when the nearest card is tagged for another age. A1
 and A2 cards are deliberately age-neutral, so all four audiences are covered
 there in every language; B1-B2 carries school-and-stories cards for
 `young`/`teen` in all 14 languages; C1-C2 has no `young` card by design. Only
@@ -737,13 +737,13 @@ curated card with fewer or more than three. The bank is translated into all 14
 languages.
 
 **Planned level ceiling.** `window.COSY_LANGUAGE_LEVELS` in
-`js/data/languages.js` is the roadmap: `en`, `fr` and `ru` offer A0-C2,
-`it` and `el` offer A0-B2, and the other nine languages offer A0-A1 and A2 until
+`js/data/languages.js` is the roadmap: `en`, `fr` and `ru` offer A1-C2,
+`it` and `el` offer A1-B2, and the other nine languages offer A1 and A2 until
 lessons start. The
 strip renders only the available level buttons, clamps a level chosen in a richer
 language to the nearest available band, and prints `strip_levels_limited`
-("This language currently offers A0-A1 · A2."). A host with more content can
-override one mount with `data-levels="a0-a1,a2,b1-b2"`. The same map is copied
+("This language currently offers A1 · A2."). A host with more content can
+override one mount with `data-levels="a1,a2,b1-b2"`. The same map is copied
 into `js/daily-strip.js` because sibling repos embed that file without the
 registry. Tests: `tests/daily-strip.test.js` (level ceiling suite).
 
@@ -775,7 +775,7 @@ questions after the draft. The exam name, part label, task, genre, activity and
 checklist stay in the data but are not painted, because the prompt carries the
 task. They never show the speaking-only fields (`prep_seconds`, `speak_seconds`).
 
-Every band, including A0-A1, shows the `write_minutes` chip. Tests:
+Every band, including A1, shows the `write_minutes` chip. Tests:
 `tests/daily-strip.test.js`.
 
 Coverage floor, enforced by `node scripts/test-writing-coverage.js`: **≥6 curated
@@ -785,7 +785,7 @@ ids are `<lang>:writing:x<n>` (exam) and `wx<n>`/`gx<n>` (general), clear of the
 legacy `1..10`, `c1..cN` and `g1..gN` ids. Authoring rules of thumb: exams at each
 band follow IELTS, TOEFL, Cambridge, DELF/DALF, Goethe, DELE and ТРКИ task
 shapes; general cards name a real-life writing situation, not an exam. The
-`wy0`/`wy1` ids are the age-neutral A0-A1 replacement and the B1-B2
+`wy0`/`wy1` ids are the age-neutral A1 replacement and the B1-B2
 school-magazine review added in the 2026-11 audit.
 
 ## Band guide file (localized control labels, `data/daily/<lang>/band-guide.json`)
@@ -799,7 +799,7 @@ still consumed:
   "ui":     { "what": "…", "focus": "…", "canDo": "…", "length": "…", "exams": "…" },
   "chrome": { "level": "…", "prep": "…", "speak": "…", "words": "…",
               "followUps": "…", "checklist": "…" },
-  "bands":  { "a0-a1": { "label": "A0-A1 · Уровень выживания",
+  "bands":  { "a1": { "label": "A1 · Уровень выживания",
                          "speaking": { "canDo": "…", "expects": "…", "focus": "…", "exams": "…" },
                          "writing":  { "canDo": "…", "expects": "…", "focus": "…", "exams": "…", "length": "…" } } } }
 ```
@@ -1032,7 +1032,7 @@ eyebrow reads "Welcome to COSYlanguages · <Endonym>", and review attributions r
 reintroduce that pattern when adding a language. The five hubs are
 near-copies: keep the course cards, level ceilings and exam names in step. Greek
 prepares for Ellinomatheia, not ΚΠΓ, and every hub addresses adults and teenagers.
-Hero lines describe the range (A0 to C2 or B2) without promising fluency,
+Hero lines describe the range (A1 to C2 or B2) without promising fluency,
 mastery or "exact exam conditions"; card copy says what happens in lessons, not
 what the learner is guaranteed to become.
 

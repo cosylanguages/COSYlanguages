@@ -80,7 +80,7 @@ test('home level ceilings follow window.COSY_LANGUAGE_LEVELS', () => {
 
     for (const [lang, data] of Object.entries(hub.LANG_COURSES_DATA)) {
         const bands = levels[lang] || [];
-        const expected = bands.includes('c1-c2') ? 'A0 → C2' : bands.includes('b1-b2') ? 'A0 → B2' : 'A0 → A2';
+        const expected = bands.includes('c1-c2') ? 'A1 → C2' : bands.includes('b1-b2') ? 'A1 → B2' : 'A1 → A2';
         assert.strictEqual(data.levels, expected, `${lang} ceiling`);
     }
 });
@@ -110,8 +110,8 @@ test('the grid renders six rows and follows the interface language', () => {
     assert.strictEqual((grid.match(/class="course-row /g) || []).length, 6);
     assert.match(grid, /Cours général/);
     assert.match(grid, /Cours d’installation/);
-    assert.strictEqual(elements['lhb-title'].textContent, 'Italiano · A0 → B2');
-    assert.strictEqual(elements['lhb-subtitle'].textContent, 'Niveaux A0 → B2. Les six formats de cours, en individuel et en groupe.');
+    assert.strictEqual(elements['lhb-title'].textContent, 'Italiano · A1 → B2');
+    assert.strictEqual(elements['lhb-subtitle'].textContent, 'Niveaux A1 → B2. Les six formats de cours, en individuel et en groupe.');
     assert.match(elements['lhb-link'].textContent, /Ressources et manuels pour Italiano/);
     assert.strictEqual(elements['lhb-link'].href, 'languages/it/');
 });

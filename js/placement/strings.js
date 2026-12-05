@@ -23,7 +23,7 @@
     'page.docTitle': "Placement check - COSYlanguages",
     'page.badge': "📝 A friendly check, not an exam",
     'page.title': "COSYlanguages placement check 🌿",
-    'page.subtitle': "A gentle check of <strong>grammar</strong>, <strong>vocabulary</strong>, <strong>reading</strong>, <strong>writing</strong> and <strong>speaking</strong>. It starts where you are and changes as you answer, from A0 to C2.",
+    'page.subtitle': "A gentle check of <strong>grammar</strong>, <strong>vocabulary</strong>, <strong>reading</strong>, <strong>writing</strong> and <strong>speaking</strong>. It starts where you are and changes as you answer, from A1 to C2.",
 
     'resume.title': "🔄 You have a check in progress",
     'resume.text': "You did not finish the last check. Would you like to continue where you stopped?",
@@ -162,7 +162,7 @@
     'page.docTitle': "Bilan de niveau - COSYlanguages",
     'page.badge': "📝 Un bilan amical, pas un examen",
     'page.title': "Bilan de niveau COSYlanguages 🌿",
-    'page.subtitle': "Un bilan doux et adaptatif de la <strong>grammaire</strong>, du <strong>vocabulaire</strong>, de la <strong>lecture</strong>, de l'<strong>écriture</strong> et de l'<strong>oral</strong>. Il part de votre niveau et s'ajuste au fil de vos réponses, de A0 à C2.",
+    'page.subtitle': "Un bilan doux et adaptatif de la <strong>grammaire</strong>, du <strong>vocabulaire</strong>, de la <strong>lecture</strong>, de l'<strong>écriture</strong> et de l'<strong>oral</strong>. Il part de votre niveau et s'ajuste au fil de vos réponses, de A1 à C2.",
 
     'resume.title': "🔄 Un bilan est en cours",
     'resume.text': "Vous n'avez pas terminé le dernier bilan. Voulez-vous reprendre là où vous vous êtes arrêté ?",
@@ -301,7 +301,7 @@
     'page.docTitle': "Controllo di livello - COSYlanguages",
     'page.badge': "📝 Un controllo amichevole, non un esame",
     'page.title': "Controllo di livello COSYlanguages 🌿",
-    'page.subtitle': "Un controllo delicato e adattivo di <strong>grammatica</strong>, <strong>vocabolario</strong>, <strong>lettura</strong>, <strong>scrittura</strong> e <strong>parlato</strong>. Parte da dove sei e cambia mentre rispondi, da A0 a C2.",
+    'page.subtitle': "Un controllo delicato e adattivo di <strong>grammatica</strong>, <strong>vocabolario</strong>, <strong>lettura</strong>, <strong>scrittura</strong> e <strong>parlato</strong>. Parte da dove sei e cambia mentre rispondi, da A1 a C2.",
 
     'resume.title': "🔄 Un controllo è in corso",
     'resume.text': "Non hai finito l'ultimo controllo. Vuoi riprendere da dove ti sei fermato?",
@@ -440,7 +440,7 @@
     'page.docTitle': "Проверка уровня - COSYlanguages",
     'page.badge': "📝 Дружеская проверка, а не экзамен",
     'page.title': "Проверка уровня COSYlanguages 🌿",
-    'page.subtitle': "Мягкая адаптивная проверка <strong>грамматики</strong>, <strong>словарного запаса</strong>, <strong>чтения</strong>, <strong>письма</strong> и <strong>речи</strong>. Она начинается с вашего уровня и меняется по ходу ответов, от A0 до C2.",
+    'page.subtitle': "Мягкая адаптивная проверка <strong>грамматики</strong>, <strong>словарного запаса</strong>, <strong>чтения</strong>, <strong>письма</strong> и <strong>речи</strong>. Она начинается с вашего уровня и меняется по ходу ответов, от A1 до C2.",
 
     'resume.title': "🔄 Проверка не закончена",
     'resume.text': "Вы не закончили прошлую проверку. Хотите продолжить с того места, где остановились?",
@@ -579,7 +579,7 @@
     'page.docTitle': "Δοκιμή επιπέδου - COSYlanguages",
     'page.badge': "📝 Μια φιλική δοκιμή, όχι εξέταση",
     'page.title': "Δοκιμή επιπέδου COSYlanguages 🌿",
-    'page.subtitle': "Μια απαλή, προσαρμοστική ματιά στη <strong>γραμματική</strong>, το <strong>λεξιλόγιο</strong>, την <strong>ανάγνωση</strong>, τη <strong>γραφή</strong> και τον <strong>προφορικό λόγο</strong>. Ξεκινά από εκεί που είστε και αλλάζει καθώς απαντάτε, από A0 έως C2.",
+    'page.subtitle': "Μια απαλή, προσαρμοστική ματιά στη <strong>γραμματική</strong>, το <strong>λεξιλόγιο</strong>, την <strong>ανάγνωση</strong>, τη <strong>γραφή</strong> και τον <strong>προφορικό λόγο</strong>. Ξεκινά από εκεί που είστε και αλλάζει καθώς απαντάτε, από A1 έως C2.",
 
     'resume.title': "🔄 Μια δοκιμή είναι σε εξέλιξη",
     'resume.text': "Δεν ολοκληρώσατε την τελευταία δοκιμή. Θέλετε να συνεχίσετε από εκεί που σταματήσατε;",

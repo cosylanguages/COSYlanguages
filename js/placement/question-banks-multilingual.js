@@ -8,10 +8,10 @@
 const MULTILINGUAL_QUESTION_BANKS = {
   "fr": [
     {
-      "id": "fr_grammar_a0_01",
+      "id": "fr_grammar_a1s_01",
       "skill": "grammar",
       "subskill": "subject_pronouns",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "multiple_choice",
       "question": "___ m'appelle Pierre.",
@@ -29,14 +29,14 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Structures de base A0",
+      "cefrDescriptor": "Structures de base A1",
       "provisional": true
     },
     {
-      "id": "fr_vocab_a0_01",
+      "id": "fr_vocab_a1s_01",
       "skill": "vocabulary",
       "subskill": "greetings",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "multiple_choice",
       "question": "Quelle expression utilise-t-on pour saluer quelqu'un le matin ?",
@@ -54,14 +54,14 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Mots usuels A0",
+      "cefrDescriptor": "Mots usuels A1",
       "provisional": true
     },
     {
-      "id": "fr_read_a0_01",
+      "id": "fr_read_a1s_01",
       "skill": "reading",
       "subskill": "notices",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "reading_passage",
       "passage": "ENTRÉE LIBRE",
@@ -80,7 +80,7 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Panneaux simples A0",
+      "cefrDescriptor": "Panneaux simples A1",
       "provisional": true
     },
     {
@@ -540,26 +540,26 @@ const MULTILINGUAL_QUESTION_BANKS = {
       "provisional": true
     },
     {
-      "id": "fr_grammar_a0_02", "skill": "grammar", "subskill": "interrogatifs", "band": "A0", "difficulty": 1,
+      "id": "fr_grammar_a1s_02", "skill": "grammar", "subskill": "interrogatifs", "band": "A1", "difficulty": 1,
       "type": "multiple_choice", "question": "___ âge as-tu ?", "options": ["Quel", "Quelle", "Quels"], "correctAnswer": 0,
       "explanation": "« Quel » s'accorde avec « âge », nom masculin singulier.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Interrogatifs de base A0", "provisional": true
+      "cefrDescriptor": "Interrogatifs de base A1", "provisional": true
     },
     {
-      "id": "fr_vocab_a0_02", "skill": "vocabulary", "subskill": "nombres", "band": "A0", "difficulty": 1,
+      "id": "fr_vocab_a1s_02", "skill": "vocabulary", "subskill": "nombres", "band": "A1", "difficulty": 1,
       "type": "multiple_choice", "question": "Quel nombre vient juste après sept ?", "options": ["huit", "neuf", "six"], "correctAnswer": 0,
       "explanation": "La suite est : six, sept, huit, neuf.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Nombres usuels A0", "provisional": true
+      "cefrDescriptor": "Nombres usuels A1", "provisional": true
     },
     {
-      "id": "fr_read_a0_02", "skill": "reading", "subskill": "notices", "band": "A0", "difficulty": 1,
+      "id": "fr_read_a1s_02", "skill": "reading", "subskill": "notices", "band": "A1", "difficulty": 1,
       "type": "reading_passage", "passage": "BOULANGERIE — FERMÉ LE LUNDI", "question": "Peut-on acheter du pain le lundi ?",
       "options": ["Non, c'est fermé", "Oui, le matin", "Oui, l'après-midi"], "correctAnswer": 0,
       "explanation": "« Fermé le lundi » indique que la boutique est close ce jour-là.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Panneaux simples A0", "provisional": true
+      "cefrDescriptor": "Panneaux simples A1", "provisional": true
     },
     {
       "id": "fr_grammar_a1_02", "skill": "grammar", "subskill": "articles_definis", "band": "A1", "difficulty": 2,
@@ -709,10 +709,10 @@ const MULTILINGUAL_QUESTION_BANKS = {
   ],
   "it": [
     {
-      "id": "it_grammar_a0_01",
+      "id": "it_grammar_a1s_01",
       "skill": "grammar",
       "subskill": "verb_essere",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "multiple_choice",
       "question": "Io ___ Marco.",
@@ -730,14 +730,14 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Base A0",
+      "cefrDescriptor": "Base A1",
       "provisional": true
     },
     {
-      "id": "it_vocab_a0_01",
+      "id": "it_vocab_a1s_01",
       "skill": "vocabulary",
       "subskill": "greetings",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "multiple_choice",
       "question": "Quale parola si usa per salutare un amico?",
@@ -755,14 +755,14 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Vocabolario A0",
+      "cefrDescriptor": "Vocabolario A1",
       "provisional": true
     },
     {
-      "id": "it_read_a0_01",
+      "id": "it_read_a1s_01",
       "skill": "reading",
       "subskill": "signs",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "reading_passage",
       "passage": "INGRESSO LIBERO",
@@ -781,7 +781,7 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Cartelli A0",
+      "cefrDescriptor": "Cartelli A1",
       "provisional": true
     },
     {
@@ -1241,26 +1241,26 @@ const MULTILINGUAL_QUESTION_BANKS = {
       "provisional": true
     },
     {
-      "id": "it_grammar_a0_02", "skill": "grammar", "subskill": "interrogativi", "band": "A0", "difficulty": 1,
+      "id": "it_grammar_a1s_02", "skill": "grammar", "subskill": "interrogativi", "band": "A1", "difficulty": 1,
       "type": "multiple_choice", "question": "___ è il tuo nome?", "options": ["Quale", "Quali", "Qual"], "correctAnswer": 0,
       "explanation": "« Nome » è singolare: si usa « quale ».",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Interrogativi di base A0", "provisional": true
+      "cefrDescriptor": "Interrogativi di base A1", "provisional": true
     },
     {
-      "id": "it_vocab_a0_02", "skill": "vocabulary", "subskill": "numeri", "band": "A0", "difficulty": 1,
+      "id": "it_vocab_a1s_02", "skill": "vocabulary", "subskill": "numeri", "band": "A1", "difficulty": 1,
       "type": "multiple_choice", "question": "Quale numero viene subito dopo otto?", "options": ["nove", "dieci", "sette"], "correctAnswer": 0,
       "explanation": "La sequenza è: sette, otto, nove, dieci.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Numeri di base A0", "provisional": true
+      "cefrDescriptor": "Numeri di base A1", "provisional": true
     },
     {
-      "id": "it_read_a0_02", "skill": "reading", "subskill": "avvisi", "band": "A0", "difficulty": 1,
+      "id": "it_read_a1s_02", "skill": "reading", "subskill": "avvisi", "band": "A1", "difficulty": 1,
       "type": "reading_passage", "passage": "FARMACIA — CHIUSO LA DOMENICA", "question": "La domenica la farmacia è aperta?",
       "options": ["No, è chiusa", "Sì, solo al mattino", "Sì, tutto il giorno"], "correctAnswer": 0,
       "explanation": "« Chiuso la domenica » significa che è chiusa quel giorno.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Avvisi semplici A0", "provisional": true
+      "cefrDescriptor": "Avvisi semplici A1", "provisional": true
     },
     {
       "id": "it_grammar_a1_02", "skill": "grammar", "subskill": "articoli_determinativi", "band": "A1", "difficulty": 2,
@@ -1408,10 +1408,10 @@ const MULTILINGUAL_QUESTION_BANKS = {
   ],
   "ru": [
     {
-      "id": "ru_grammar_a0_01",
+      "id": "ru_grammar_a1s_01",
       "skill": "grammar",
       "subskill": "basic_verbs",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "multiple_choice",
       "question": "Привет! Меня ___ Анна.",
@@ -1429,14 +1429,14 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Базовые фразы A0",
+      "cefrDescriptor": "Базовые фразы A1",
       "provisional": true
     },
     {
-      "id": "ru_vocab_a0_01",
+      "id": "ru_vocab_a1s_01",
       "skill": "vocabulary",
       "subskill": "common_words",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "multiple_choice",
       "question": "Какое слово выражает благодарность?",
@@ -1454,14 +1454,14 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Словарь A0",
+      "cefrDescriptor": "Словарь A1",
       "provisional": true
     },
     {
-      "id": "ru_read_a0_01",
+      "id": "ru_read_a1s_01",
       "skill": "reading",
       "subskill": "signs",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "reading_passage",
       "passage": "ВХОД СВОБОДНЫЙ",
@@ -1480,7 +1480,7 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Таблички A0",
+      "cefrDescriptor": "Таблички A1",
       "provisional": true
     },
     {
@@ -1940,26 +1940,26 @@ const MULTILINGUAL_QUESTION_BANKS = {
       "provisional": true
     },
     {
-      "id": "ru_grammar_a0_02", "skill": "grammar", "subskill": "вопросы", "band": "A0", "difficulty": 1,
+      "id": "ru_grammar_a1s_02", "skill": "grammar", "subskill": "вопросы", "band": "A1", "difficulty": 1,
       "type": "multiple_choice", "question": "___ тебя зовут?", "options": ["Как", "Кто", "Что"], "correctAnswer": 0,
       "explanation": "Вопрос об имени строится с «как»: «Как тебя зовут?»",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Вопросительные слова A0", "provisional": true
+      "cefrDescriptor": "Вопросительные слова A1", "provisional": true
     },
     {
-      "id": "ru_vocab_a0_02", "skill": "vocabulary", "subskill": "числа", "band": "A0", "difficulty": 1,
+      "id": "ru_vocab_a1s_02", "skill": "vocabulary", "subskill": "числа", "band": "A1", "difficulty": 1,
       "type": "multiple_choice", "question": "Какое число идёт сразу после семи?", "options": ["восемь", "девять", "шесть"], "correctAnswer": 0,
       "explanation": "Ряд такой: шесть, семь, восемь, девять.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Базовые числительные A0", "provisional": true
+      "cefrDescriptor": "Базовые числительные A1", "provisional": true
     },
     {
-      "id": "ru_read_a0_02", "skill": "reading", "subskill": "объявления", "band": "A0", "difficulty": 1,
+      "id": "ru_read_a1s_02", "skill": "reading", "subskill": "объявления", "band": "A1", "difficulty": 1,
       "type": "reading_passage", "passage": "АПТЕКА — ЗАКРЫТО В ВОСКРЕСЕНЬЕ", "question": "Можно ли купить лекарства в воскресенье?",
       "options": ["Нет, аптека закрыта", "Да, утром", "Да, вечером"], "correctAnswer": 0,
       "explanation": "«Закрыто в воскресенье» означает, что аптека не работает.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Простые объявления A0", "provisional": true
+      "cefrDescriptor": "Простые объявления A1", "provisional": true
     },
     {
       "id": "ru_grammar_a1_02", "skill": "grammar", "subskill": "падежи", "band": "A1", "difficulty": 2,
@@ -2109,10 +2109,10 @@ const MULTILINGUAL_QUESTION_BANKS = {
   ],
   "el": [
     {
-      "id": "el_grammar_a0_01",
+      "id": "el_grammar_a1s_01",
       "skill": "grammar",
       "subskill": "verb_be",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "multiple_choice",
       "question": "Γεια σας! Πώς ___ ;",
@@ -2130,14 +2130,14 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Βασικές εκφράσεις A0",
+      "cefrDescriptor": "Βασικές εκφράσεις A1",
       "provisional": true
     },
     {
-      "id": "el_vocab_a0_01",
+      "id": "el_vocab_a1s_01",
       "skill": "vocabulary",
       "subskill": "greetings",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "multiple_choice",
       "question": "Ποια λέξη χρησιμοποιούμε για να ευχαριστήσουμε κάποιον;",
@@ -2155,14 +2155,14 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Λεξιλόγιο A0",
+      "cefrDescriptor": "Λεξιλόγιο A1",
       "provisional": true
     },
     {
-      "id": "el_read_a0_01",
+      "id": "el_read_a1s_01",
       "skill": "reading",
       "subskill": "signs",
-      "band": "A0",
+      "band": "A1",
       "difficulty": 1.0,
       "type": "reading_passage",
       "passage": "ΕΙΣΟΔΟΣ ΕΛΕΥΘΕΡΗ",
@@ -2181,7 +2181,7 @@ const MULTILINGUAL_QUESTION_BANKS = {
         "points": 1,
         "partialPoints": 0
       },
-      "cefrDescriptor": "Πινακίδες A0",
+      "cefrDescriptor": "Πινακίδες A1",
       "provisional": true
     },
     {
@@ -2641,26 +2641,26 @@ const MULTILINGUAL_QUESTION_BANKS = {
       "provisional": true
     },
     {
-      "id": "el_grammar_a0_02", "skill": "grammar", "subskill": "ερωτηματικές", "band": "A0", "difficulty": 1,
+      "id": "el_grammar_a1s_02", "skill": "grammar", "subskill": "ερωτηματικές", "band": "A1", "difficulty": 1,
       "type": "multiple_choice", "question": "___ σε λένε;", "options": ["Πώς", "Ποιος", "Τι"], "correctAnswer": 0,
       "explanation": "Η ερώτηση για το όνομα γίνεται με «πώς»: «Πώς σε λένε;»",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Βασικές ερωτηματικές A0", "provisional": true
+      "cefrDescriptor": "Βασικές ερωτηματικές A1", "provisional": true
     },
     {
-      "id": "el_vocab_a0_02", "skill": "vocabulary", "subskill": "αριθμοί", "band": "A0", "difficulty": 1,
+      "id": "el_vocab_a1s_02", "skill": "vocabulary", "subskill": "αριθμοί", "band": "A1", "difficulty": 1,
       "type": "multiple_choice", "question": "Ποιος αριθμός έρχεται αμέσως μετά το επτά;", "options": ["οκτώ", "εννέα", "έξι"], "correctAnswer": 0,
       "explanation": "Η σειρά είναι: έξι, επτά, οκτώ, εννέα.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Βασικοί αριθμοί A0", "provisional": true
+      "cefrDescriptor": "Βασικοί αριθμοί A1", "provisional": true
     },
     {
-      "id": "el_read_a0_02", "skill": "reading", "subskill": "πινακίδες", "band": "A0", "difficulty": 1,
+      "id": "el_read_a1s_02", "skill": "reading", "subskill": "πινακίδες", "band": "A1", "difficulty": 1,
       "type": "reading_passage", "passage": "ΦΑΡΜΑΚΕΙΟ — ΚΛΕΙΣΤΟ ΤΗΝ ΚΥΡΙΑΚΗ", "question": "Μπορώ να αγοράσω φάρμακα την Κυριακή;",
       "options": ["Όχι, είναι κλειστό", "Ναι, το πρωί", "Ναι, το βράδυ"], "correctAnswer": 0,
       "explanation": "«Κλειστό την Κυριακή» σημαίνει ότι το φαρμακείο δεν λειτουργεί.",
       "scoringRules": { "points": 1, "partialPoints": 0 },
-      "cefrDescriptor": "Απλές πινακίδες A0", "provisional": true
+      "cefrDescriptor": "Απλές πινακίδες A1", "provisional": true
     },
     {
       "id": "el_grammar_a1_02", "skill": "grammar", "subskill": "άρθρα", "band": "A1", "difficulty": 2,

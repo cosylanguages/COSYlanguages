@@ -1,15 +1,15 @@
 /**
- * COSYlanguages - English Question Bank (CEFR A0-C2)
+ * COSYlanguages - English Question Bank (CEFR A1-C2)
  * Comprehensive quality-controlled item bank for Grammar, Vocabulary, and Reading.
  * Total items: 252 items (7 bands x 3 skills x 12 items).
  */
 
 const ENGLISH_QUESTION_BANK = [
   {
-    "id": "en_grammar_a0_01",
+    "id": "en_grammar_a1s_01",
     "skill": "grammar",
     "subskill": "subject_verb_be",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "I ___ a student.",
@@ -31,10 +31,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_02",
+    "id": "en_grammar_a1s_02",
     "skill": "grammar",
     "subskill": "verb_have_has",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "She ___ a book.",
@@ -56,10 +56,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_03",
+    "id": "en_grammar_a1s_03",
     "skill": "grammar",
     "subskill": "subject_verb_be_plural",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "They ___ from Spain.",
@@ -81,10 +81,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_04",
+    "id": "en_grammar_a1s_04",
     "skill": "grammar",
     "subskill": "articles_a_an",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "This is ___ apple.",
@@ -106,10 +106,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_05",
+    "id": "en_grammar_a1s_05",
     "skill": "grammar",
     "subskill": "question_words",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "___ is your name?",
@@ -131,10 +131,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_06",
+    "id": "en_grammar_a1s_06",
     "skill": "grammar",
     "subskill": "prepositions_location",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "We live ___ London.",
@@ -156,10 +156,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_07",
+    "id": "en_grammar_a1s_07",
     "skill": "grammar",
     "subskill": "present_simple_negative",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "He ___ not like coffee.",
@@ -181,10 +181,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_08",
+    "id": "en_grammar_a1s_08",
     "skill": "grammar",
     "subskill": "there_is_are",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "___ two cats in the garden.",
@@ -206,10 +206,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_09",
+    "id": "en_grammar_a1s_09",
     "skill": "grammar",
     "subskill": "possessive_adjectives",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "It is ___ car.",
@@ -231,10 +231,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_10",
+    "id": "en_grammar_a1s_10",
     "skill": "grammar",
     "subskill": "question_auxiliary_do",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "___ you speak English?",
@@ -256,10 +256,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_11",
+    "id": "en_grammar_a1s_11",
     "skill": "grammar",
     "subskill": "articles_singular",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "She is ___ teacher.",
@@ -281,10 +281,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_grammar_a0_12",
+    "id": "en_grammar_a1s_12",
     "skill": "grammar",
     "subskill": "demonstratives_plural",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Look at ___ red cars.",
@@ -306,10 +306,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_01",
+    "id": "en_vocab_a1s_01",
     "skill": "vocabulary",
     "subskill": "colors",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "What color is a banana? \ud83c\udf4c",
@@ -331,10 +331,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_02",
+    "id": "en_vocab_a1s_02",
     "skill": "vocabulary",
     "subskill": "numbers",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Select the number: 5",
@@ -356,10 +356,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_03",
+    "id": "en_vocab_a1s_03",
     "skill": "vocabulary",
     "subskill": "greetings",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Select the greeting used in the morning:",
@@ -381,10 +381,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_04",
+    "id": "en_vocab_a1s_04",
     "skill": "vocabulary",
     "subskill": "professions",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "A person who teaches students is a ___.",
@@ -406,10 +406,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_05",
+    "id": "en_vocab_a1s_05",
     "skill": "vocabulary",
     "subskill": "days_of_week",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Select the day after Monday:",
@@ -431,10 +431,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_06",
+    "id": "en_vocab_a1s_06",
     "skill": "vocabulary",
     "subskill": "animals",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "An animal that barks is a ___.",
@@ -456,10 +456,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_07",
+    "id": "en_vocab_a1s_07",
     "skill": "vocabulary",
     "subskill": "food",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Which one is food?",
@@ -481,10 +481,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_08",
+    "id": "en_vocab_a1s_08",
     "skill": "vocabulary",
     "subskill": "family",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Your mother's sister is your ___.",
@@ -506,10 +506,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_09",
+    "id": "en_vocab_a1s_09",
     "skill": "vocabulary",
     "subskill": "furniture",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Where do you sleep at night?",
@@ -531,10 +531,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_10",
+    "id": "en_vocab_a1s_10",
     "skill": "vocabulary",
     "subskill": "antonyms",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Which word means the opposite of 'big'?",
@@ -556,10 +556,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_11",
+    "id": "en_vocab_a1s_11",
     "skill": "vocabulary",
     "subskill": "clothing",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "You wear these on your feet: ___",
@@ -581,10 +581,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_vocab_a0_12",
+    "id": "en_vocab_a1s_12",
     "skill": "vocabulary",
     "subskill": "body_parts",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "multiple_choice",
     "question": "Select the body part used for seeing:",
@@ -606,10 +606,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_01",
+    "id": "en_read_a1s_01",
     "skill": "reading",
     "subskill": "public_signs",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "BUS STOP - Line 4 to City Center",
@@ -632,10 +632,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_02",
+    "id": "en_read_a1s_02",
     "skill": "reading",
     "subskill": "store_hours",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "OPEN: 9:00 AM - 5:00 PM",
@@ -658,10 +658,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_03",
+    "id": "en_read_a1s_03",
     "skill": "reading",
     "subskill": "personal_profile",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "Name: Anna Smith. Age: 20. Country: Canada.",
@@ -684,10 +684,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_04",
+    "id": "en_read_a1s_04",
     "skill": "reading",
     "subskill": "warning_signs",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "NO SMOKING",
@@ -710,10 +710,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_05",
+    "id": "en_read_a1s_05",
     "skill": "reading",
     "subskill": "menu_reading",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "Menu: Coffee $2, Tea $1.50, Water $1",
@@ -736,10 +736,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_06",
+    "id": "en_read_a1s_06",
     "skill": "reading",
     "subskill": "notices",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "WELCOME TO COSYlanguages HOTEL",
@@ -762,10 +762,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_07",
+    "id": "en_read_a1s_07",
     "skill": "reading",
     "subskill": "ticket_info",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "TICKET PRICE: $5",
@@ -788,10 +788,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_08",
+    "id": "en_read_a1s_08",
     "skill": "reading",
     "subskill": "shop_hours",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "CLOSED ON SUNDAY",
@@ -814,10 +814,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_09",
+    "id": "en_read_a1s_09",
     "skill": "reading",
     "subskill": "door_instruction",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "PULL",
@@ -840,10 +840,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_10",
+    "id": "en_read_a1s_10",
     "skill": "reading",
     "subskill": "building_sign",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "ROOM 101 - LIBRARY",
@@ -866,10 +866,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_11",
+    "id": "en_read_a1s_11",
     "skill": "reading",
     "subskill": "classified_ad",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "FOR SALE: RED BICYCLE - $50",
@@ -892,10 +892,10 @@ const ENGLISH_QUESTION_BANK = [
     "provisional": true
   },
   {
-    "id": "en_read_a0_12",
+    "id": "en_read_a1s_12",
     "skill": "reading",
     "subskill": "transport_sign",
-    "band": "A0",
+    "band": "A1",
     "difficulty": 1.0,
     "type": "reading_passage",
     "passage": "TAXI STAND",

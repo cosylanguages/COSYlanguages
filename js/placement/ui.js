@@ -380,7 +380,7 @@
     `;
   }
 
-  const CEFR_ORDER = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const CEFR_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
   function promptsForKind(kind) {
     const spec = window.COSY_PLACEMENT_PROMPTS_RUBRICS;

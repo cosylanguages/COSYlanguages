@@ -18,7 +18,7 @@ const MAGAZINE = 'https://cosylanguages.github.io/COSYmagazine/issues-catalog.ht
 const MOVED = {
     'print-studio/monthly-zine-issue-1.html': MAGAZINE,
     'languages/fr/marathon-prononciation.html': `${MANUALS}/index.html`,
-    'languages/fr/marathon/a0-a1.html': `${MANUALS}/levels/a0-a1.html`,
+    'languages/fr/marathon/a1.html': `${MANUALS}/levels/a1.html`,
     'languages/fr/marathon/a2.html': `${MANUALS}/levels/a2.html`,
     'languages/fr/marathon/b1.html': `${MANUALS}/levels/b1.html`,
     'languages/fr/marathon/b2.html': `${MANUALS}/levels/b2.html`,

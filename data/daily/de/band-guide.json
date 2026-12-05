@@ -8,8 +8,8 @@
     "exams": "Zertifiziert durch:"
   },
   "bands": {
-    "a0-a1": {
-      "label": "A0-A1 · Grundstufe",
+    "a1": {
+      "label": "A1 · Grundstufe",
       "speaking": {
         "canDo": "Sich selbst und andere vorstellen, einfache Fragen zu Wohnort, Tätigkeit und Besitz stellen und beantworten und einzelne Wendungen sowie sehr kurze Sätze verwenden.",
         "expects": "Kurze Sätze über dich und den Alltag. Antworte in ganzen Sätzen, auch wenn sie einfach sind.",

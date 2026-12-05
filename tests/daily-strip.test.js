@@ -36,7 +36,7 @@ function setupTestEnvironment(extraGlobals = {}) {
         },
         URL: URL,
         COSY_DAILY_SPEAKING: {
-            'en': { 'a0-a1': [{ prompt: 'Say hello in English', translation: 'Привет' }] }
+            'en': { 'a1': [{ prompt: 'Say hello in English', translation: 'Привет' }] }
         },
         COSY_DAILY_WRITING: {},
         COSY_DAILY_FACTS: {},
@@ -245,7 +245,7 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
     await t.test('level bands map to calendar levels; two-level bands alternate by day', () => {
         const { helpers } = setupTestEnvironment();
         const pref = helpers.calendarLevelPreference;
-        assert.deepEqual(Array.from(pref('a0-a1', 10)), ['A2']);
+        assert.deepEqual(Array.from(pref('a1', 10)), ['A2']);
         assert.deepEqual(Array.from(pref('a2', 11)), ['A2']);
         assert.deepEqual(Array.from(pref('b1-b2', 10)), ['B1', 'B2']);
         assert.deepEqual(Array.from(pref('b1-b2', 11)), ['B2', 'B1']);
@@ -318,9 +318,9 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
 });
 
 test('Daily Strip CEFR level task differentiation', async (t) => {
-    await t.test('tasks differ meaningfully across A0-A1, A2, B1-B2, and C1-C2', () => {
+    await t.test('tasks differ meaningfully across A1, A2, B1-B2, and C1-C2', () => {
         const { helpers } = setupTestEnvironment();
-        const levels = ['a0-a1', 'a2', 'b1-b2', 'c1-c2'];
+        const levels = ['a1', 'a2', 'b1-b2', 'c1-c2'];
 
         for (const cat of ['speaking', 'writing']) {
             const promptsByLevel = levels.map(lvl => {
@@ -338,13 +338,13 @@ test('Daily Strip CEFR level task differentiation', async (t) => {
     await t.test('pickItemForLevel correctly filters items by CEFR level', () => {
         const { helpers } = setupTestEnvironment();
         const items = [
-            { prompt: 'Starter task', level: 'A0-A1' },
+            { prompt: 'Starter task', level: 'A1' },
             { prompt: 'Elementary task', level: 'A2' },
             { prompt: 'Intermediate task', level: 'B1-B2' },
             { prompt: 'Advanced task', level: 'C1-C2' }
         ];
 
-        assert.equal(helpers.pickItemForLevel(items, 'a0-a1', 0).prompt, 'Starter task');
+        assert.equal(helpers.pickItemForLevel(items, 'a1', 0).prompt, 'Starter task');
         assert.equal(helpers.pickItemForLevel(items, 'a2', 0).prompt, 'Elementary task');
         assert.equal(helpers.pickItemForLevel(items, 'b1-b2', 0).prompt, 'Intermediate task');
         assert.equal(helpers.pickItemForLevel(items, 'c1-c2', 0).prompt, 'Advanced task');
@@ -353,41 +353,41 @@ test('Daily Strip CEFR level task differentiation', async (t) => {
 
 test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
     const frDay = {
-        A0: { id: 'fr:orage:noun', word: 'orage', pos: 'noun', article: "l'", gender: 'masculine', transcription: '/ɔ.ʁaʒ/',
+        A1: { id: 'fr:orage:noun', word: 'orage', pos: 'noun', article: "l'", gender: 'masculine', transcription: '/ɔ.ʁaʒ/',
               definition: 'Perturbation avec de la pluie et du tonnerre.', example: "Un grand orage a éclaté cette nuit.", emoji: '⛈️' },
         A2: { id: 'fr:gare:noun', word: 'gare', pos: 'noun', article: 'la', definition: "Bâtiment où s'arrêtent les trains.", example: 'Le train arrive à la gare.' }
     };
 
-    await t.test('word level bands: A0 and A1 are separate, two-level bands alternate', () => {
+    await t.test('word level bands: A1 and A1 are separate, two-level bands alternate', () => {
         const { helpers } = setupTestEnvironment();
         const pref = (lvl, d) => Array.from(helpers.calendarLevelPreference(lvl, d, 'word'));
-        assert.deepEqual(pref('a0-a1', 10), ['A0', 'A1']);
-        assert.deepEqual(pref('a0-a1', 11), ['A1', 'A0']);
+        assert.deepEqual(pref('a1', 10), ['A1']);
+        assert.deepEqual(pref('a1', 11), ['A1']);
         assert.deepEqual(pref('a2', 10), ['A2']);
         assert.deepEqual(pref('b1-b2', 11), ['B2', 'B1']);
         assert.deepEqual(pref('c1-c2', 10), ['C1', 'C2']);
         // idioms are unchanged: they start at A2
-        assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 10, 'idiom')), ['A2']);
-        assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 10)), ['A2']);
+        assert.deepEqual(Array.from(helpers.calendarLevelPreference('a1', 10, 'idiom')), ['A2']);
+        assert.deepEqual(Array.from(helpers.calendarLevelPreference('a1', 10)), ['A2']);
     });
 
     await t.test('word pick falls back to the other half of the band, then the nearest published level', () => {
         const { helpers } = setupTestEnvironment();
-        // French publishes A0 and A2 only. A1 preferred on odd days but absent: A0.
-        assert.equal(helpers.pickCalendarCard(frDay, 'a0-a1', 11, 'word').level, 'A0');
+        // French publishes A1 and A2 only. A1 preferred on odd days but absent: A1.
+        assert.equal(helpers.pickCalendarCard(frDay, 'a1', 11, 'word').level, 'A1');
         assert.equal(helpers.pickCalendarCard(frDay, 'a2', 10, 'word').level, 'A2');
-        // B1-B2 is not published: nearest to B1 among A0 and A2 is A2
+        // B1-B2 is not published: nearest to B1 among A1 and A2 is A2
         assert.equal(helpers.pickCalendarCard(frDay, 'b1-b2', 10, 'word').level, 'A2');
     });
 
     await t.test('a word card becomes an item with article, part of speech, IPA and emoji', () => {
         const { helpers } = setupTestEnvironment();
-        const item = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'A0', card: frDay.A0 }, 'word'));
+        const item = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'A1', card: frDay.A1 }, 'word'));
         assert.equal(item.text, "l'orage", 'no space after an elided article');
         assert.equal(item.definition, 'Perturbation avec de la pluie et du tonnerre.');
         assert.equal(item.emoji, '⛈️');
         assert.equal(item.fromCalendar, true);
-        assert.equal(item.meta, 'CEFR A0 • noun • /ɔ.ʁaʒ/ • Example: "Un grand orage a éclaté cette nuit."');
+        assert.equal(item.meta, 'CEFR A1 • noun • /ɔ.ʁaʒ/ • Example: "Un grand orage a éclaté cette nuit."');
         const gare = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'A2', card: frDay.A2 }, 'word'));
         assert.equal(gare.text, 'la gare');
         assert.equal(gare.meta, 'CEFR A2 • noun • Example: "Le train arrive à la gare."');
@@ -434,7 +434,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         assert.ok(wordPanel.html.includes("l'orage"), 'article + word');
         assert.ok(wordPanel.html.includes('daily-strip-emoji'), 'emoji shown');
         assert.ok(wordPanel.html.includes('daily-strip-definition'), 'definition visible by default');
-        assert.ok(wordPanel.html.includes('data-level="a0-a1"'), 'level bar offered for calendar cards');
+        assert.ok(wordPanel.html.includes('data-level="a1"'), 'level bar offered for calendar cards');
         assert.ok(urls.some(u => u.endsWith('/COSYdata/daily/fr/calendar/word/' + todayKey.slice(0, 7) + '.json')));
 
         urls.length = 0;
@@ -445,7 +445,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
 
     await t.test('noun and adjective cards keep the word shape', () => {
         const { helpers } = setupTestEnvironment();
-        const noun = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'A0', card: frDay.A0 }, 'noun'));
+        const noun = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'A1', card: frDay.A1 }, 'noun'));
         assert.equal(noun.text, "l'orage", 'noun keeps the article');
         assert.equal(noun.raw.pos, 'noun');
         assert.ok(noun.meta.includes('noun'), 'part of speech in the meta line');
@@ -454,7 +454,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         assert.equal(adj.text, 'grand');
         assert.equal(adj.raw.pos, 'adjective');
         assert.ok(adj.meta.includes('adjective'), 'part of speech in the meta line');
-        assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 10, 'noun')), ['A0', 'A1']);
+        assert.deepEqual(Array.from(helpers.calendarLevelPreference('a1', 10, 'noun')), ['A1']);
         assert.deepEqual(Array.from(helpers.calendarLevelPreference('b1-b2', 10, 'adjective')), ['B1', 'B2']);
     });
 
@@ -463,7 +463,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         const urls = [];
         const fakeFetch = async (url) => {
             urls.push(url);
-            if (url.includes('/fr/calendar/noun/')) return { ok: true, json: async () => ({ days: { [todayKey]: { A0: frDay.A0, A2: frDay.A2 } } }) };
+            if (url.includes('/fr/calendar/noun/')) return { ok: true, json: async () => ({ days: { [todayKey]: { A1: frDay.A1, A2: frDay.A2 } } }) };
             if (url.includes('/fr/calendar/adjective/')) return { ok: true, json: async () => ({ days: { [todayKey]: { A2: { id: 'fr:grand:adjective', word: 'grand', pos: 'adjective', definition: 'Qui a une grande taille.', example: 'Un grand arbre pousse ici.' } } } }) };
             return { ok: false, status: 404 };
         };
@@ -601,10 +601,10 @@ test('Daily Strip phrasal-verb-of-the-day tab', async (t) => {
         assert.equal(item.meta, 'CEFR B1 • /splæʃ aʊt/ • Synonyms: splurge, spend extravagantly • Example: "We decided to splash out on a luxury suite."');
     });
 
-    await t.test('level bands use the idiom mapping: A0-A2 read A2, advanced bands alternate', () => {
+    await t.test('level bands use the idiom mapping: A1-A2 read A2, advanced bands alternate', () => {
         const { helpers } = setupTestEnvironment();
         const pref = (lvl, d) => Array.from(helpers.calendarLevelPreference(lvl, d, 'phrasal-verb'));
-        assert.deepEqual(pref('a0-a1', 10), ['A2']);
+        assert.deepEqual(pref('a1', 10), ['A2']);
         assert.deepEqual(pref('b1-b2', 11), ['B2', 'B1']);
         // English publishes A2-C1: C2 is absent, so the C band always lands on C1
         const day = { A2: card, B1: card, B2: card, C1: { ...card, word: 'weigh in on' } };
@@ -795,11 +795,11 @@ test('Daily Strip verb of the day and verb + preposition tabs', async (t) => {
         assert.ok(item.meta.includes('Literally: "To have the cockroach"'));
     });
 
-    await t.test('level bands: A0 and A1 are separate for verbs, like words', () => {
+    await t.test('level bands: A1 and A1 are separate for verbs, like words', () => {
         const { helpers } = setupTestEnvironment();
         for (const slot of ['verb', 'verb-prep']) {
-            assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 10, slot)), ['A0', 'A1']);
-            assert.deepEqual(Array.from(helpers.calendarLevelPreference('a0-a1', 11, slot)), ['A1', 'A0']);
+            assert.deepEqual(Array.from(helpers.calendarLevelPreference('a1', 10, slot)), ['A1']);
+            assert.deepEqual(Array.from(helpers.calendarLevelPreference('a1', 11, slot)), ['A1']);
             assert.deepEqual(Array.from(helpers.calendarLevelPreference('a2', 10, slot)), ['A2']);
             assert.deepEqual(Array.from(helpers.calendarLevelPreference('c1-c2', 11, slot)), ['C2', 'C1']);
         }
@@ -808,7 +808,7 @@ test('Daily Strip verb of the day and verb + preposition tabs', async (t) => {
     await t.test('verb tabs no longer link out to the COSYtools Daily page', async () => {
         const todayKey = (() => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; })();
         const fakeFetch = async (url) => (url.includes('/calendar/verb')
-            ? { ok: true, json: async () => ({ days: { [todayKey]: { A0: card, A1: card, A2: card, B1: card, B2: card, C1: card, C2: card } } }) }
+            ? { ok: true, json: async () => ({ days: { [todayKey]: { A1: card, A1: card, A2: card, B1: card, B2: card, C1: card, C2: card } } }) }
             : { ok: false, status: 404 });
         const { Component } = setupTestEnvironment({ fetch: fakeFetch });
         const nodes = {};
@@ -908,7 +908,7 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
           level: 'B1-B2', curated: true, exam: 'IELTS', part: 'Part 2 · Long turn (cue card)', task: 'Cue card talk',
           prep_seconds: 60, speak_seconds: 120, follow_ups: ['Was it difficult at the beginning?', 'Would you recommend it?'] },
         { id: 'en:speaking:c2', prompt: 'Introduce yourself: name, town, work and one hobby.', topic: 'introductions',
-          level: 'A0-A1', curated: true, exam: 'DELF A1', part: 'Part 1 · Entretien dirigé', task: 'Se présenter',
+          level: 'A1', curated: true, exam: 'DELF A1', part: 'Part 1 · Entretien dirigé', task: 'Se présenter',
           prep_seconds: 15, speak_seconds: 45, follow_ups: ['How do you spell your name?'] }
     ];
 
@@ -987,7 +987,7 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
     await t.test('the selected level picks the card and its speaking timer', async () => {
         const { comp, nodes } = mountStrip(speaking);
         await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'a0-a1';
+        comp.selectedLevel = 'a1';
         await comp.loadAllCategories();
         comp.renderContent();
 
@@ -996,12 +996,12 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
         assert.ok(!html.includes('DELF A1'), 'no exam chip');
         assert.ok(!html.includes('Part 1 · Entretien dirigé'), 'no part chip');
         assert.ok(!html.includes('Prep 15s'), 'no preparation timer');
-        assert.ok(html.includes('Speak 45s'), 'A0-A1 keeps the speaking timer');
+        assert.ok(html.includes('Speak 45s'), 'A1 keeps the speaking timer');
         assert.ok(!html.includes('Threshold to Vantage'), 'no other band guide');
     });
 
     await t.test('no CEFR band guide is rendered for any band', async () => {
-        for (const level of ['a0-a1', 'a2', 'b1-b2', 'c1-c2']) {
+        for (const level of ['a1', 'a2', 'b1-b2', 'c1-c2']) {
             const { comp, nodes } = mountStrip(speaking);
             await new Promise(r => setTimeout(r, 30));
             comp.selectedLevel = level;
@@ -1093,7 +1093,7 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
 
 test('Daily Strip general-course cards: activity instead of exam, and audience filtering', async (t) => {
     const mixed = [
-        { id: 'en:speaking:g1', prompt: 'Name ten things in a kitchen. Which do you use every day? What do you do with them?', level: 'A0-A1', curated: true,
+        { id: 'en:speaking:g1', prompt: 'Name ten things in a kitchen. Which do you use every day? What do you do with them?', level: 'A1', curated: true,
           track: 'general', task: 'Name as many as you can', activity: 'brainstorm', audience: ['young', 'teen', 'adult', 'senior'],
           prep_seconds: 10, speak_seconds: 45,
           follow_ups: ['Which one is the most useful?', 'Which one is dangerous for children?', 'What is in your kitchen that is not in mine?'] },
@@ -1134,7 +1134,7 @@ test('Daily Strip general-course cards: activity instead of exam, and audience f
     await t.test('a general card shows its activity chip and no exam chip', async () => {
         const { comp, nodes } = mountWith(mixed);
         await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'a0-a1';
+        comp.selectedLevel = 'a1';
         await comp.loadAllCategories();
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
@@ -1186,7 +1186,7 @@ test('Daily Strip general-course cards: activity instead of exam, and audience f
     await t.test('a general card shows all three follow-up questions', async () => {
         const { comp, nodes } = mountWith(mixed, {});
         await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'a0-a1';
+        comp.selectedLevel = 'a1';
         await comp.loadAllCategories();
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
@@ -1255,7 +1255,7 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
     }
 
     const writing = [
-        { id: 'en:writing:e1', prompt: 'Write four sentences about your family.', level: 'A0-A1', curated: true,
+        { id: 'en:writing:e1', prompt: 'Write four sentences about your family.', level: 'A1', curated: true,
           track: 'exam', exam: 'Cambridge Pre A1 Starters', part: 'Reading & Writing', task: 'Short sentences',
           genre: 'Short sentences', word_min: 10, word_max: 25, write_minutes: 10,
           checklist: ['Every sentence starts with a capital letter.', 'You answered every part of the task.'] },
@@ -1274,7 +1274,7 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
     ];
 
     await t.test('no writing band guide is rendered for any band', async () => {
-        for (const level of ['a0-a1', 'a2', 'b1-b2', 'c1-c2']) {
+        for (const level of ['a1', 'a2', 'b1-b2', 'c1-c2']) {
             const { comp, nodes } = mountWriting(writing);
             await new Promise(r => setTimeout(r, 30));
             comp.selectedLevel = level;
@@ -1308,10 +1308,10 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
         assert.equal((html.match(/<span class="daily-strip-chip">/g) || []).length, 2, 'only two chips');
     });
 
-    await t.test('A0-A1 writing keeps the word target and the time limit', async () => {
+    await t.test('A1 writing keeps the word target and the time limit', async () => {
         const { comp, nodes } = mountWriting(writing);
         await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'a0-a1';
+        comp.selectedLevel = 'a1';
         await comp.loadAllCategories();
         comp.renderContent();
 
@@ -1654,15 +1654,15 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
     });
 
     await t.test('maps the roadmap to bands', () => {
-        assert.deepEqual(bands('en'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
-        assert.deepEqual(bands('fr'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
-        assert.deepEqual(bands('ru'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2']);
-        assert.deepEqual(bands('it'), ['a0-a1', 'a2', 'b1-b2']);
-        assert.deepEqual(bands('el'), ['a0-a1', 'a2', 'b1-b2']);
+        assert.deepEqual(bands('en'), ['a1', 'a2', 'b1-b2', 'c1-c2']);
+        assert.deepEqual(bands('fr'), ['a1', 'a2', 'b1-b2', 'c1-c2']);
+        assert.deepEqual(bands('ru'), ['a1', 'a2', 'b1-b2', 'c1-c2']);
+        assert.deepEqual(bands('it'), ['a1', 'a2', 'b1-b2']);
+        assert.deepEqual(bands('el'), ['a1', 'a2', 'b1-b2']);
         for (const lang of ['de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br']) {
-            assert.deepEqual(bands(lang), ['a0-a1', 'a2'], `${lang} stays at A0-A2`);
+            assert.deepEqual(bands(lang), ['a1', 'a2'], `${lang} stays at A1-A2`);
         }
-        assert.deepEqual(bands('xx'), ['a0-a1', 'a2', 'b1-b2', 'c1-c2'], 'unknown hosts keep every band');
+        assert.deepEqual(bands('xx'), ['a1', 'a2', 'b1-b2', 'c1-c2'], 'unknown hosts keep every band');
     });
 
     await t.test('clamps a level chosen in a richer language to the nearest available band', () => {
@@ -1673,7 +1673,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
     });
 
     await t.test('data-levels can widen a mount for a host with more content', () => {
-        assert.deepEqual(bands('de', 'a0-a1,a2,b1-b2'), ['a0-a1', 'a2', 'b1-b2']);
+        assert.deepEqual(bands('de', 'a1,a2,b1-b2'), ['a1', 'a2', 'b1-b2']);
         assert.deepEqual(bands('de', 'c1-c2,nonsense'), ['c1-c2']);
     });
 
@@ -1702,7 +1702,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
         return { comp: new Component(element), nodes };
     }
 
-    await t.test('German renders only A0-A1 and A2, with a note about the ceiling', async () => {
+    await t.test('German renders only A1 and A2, with a note about the ceiling', async () => {
         const { comp, nodes } = mountLevel('de');
         await new Promise(r => setTimeout(r, 40));
         comp.selectedLevel = 'c1-c2';
@@ -1711,7 +1711,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
         comp.renderContent();
         assert.equal(comp.selectedLevel, 'a2', 'an out-of-range level is clamped');
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(html.includes('data-level="a0-a1"'));
+        assert.ok(html.includes('data-level="a1"'));
         assert.ok(html.includes('data-level="a2"'));
         assert.ok(!html.includes('data-level="b1-b2"'));
         assert.ok(!html.includes('data-level="c1-c2"'));
@@ -1730,7 +1730,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
     });
 
     await t.test('data-levels widens the German mount to B1-B2', async () => {
-        const { comp, nodes } = mountLevel('de', { 'data-levels': 'a0-a1,a2,b1-b2' });
+        const { comp, nodes } = mountLevel('de', { 'data-levels': 'a1,a2,b1-b2' });
         await new Promise(r => setTimeout(r, 40));
         await comp.loadAllCategories();
         comp.renderContent();

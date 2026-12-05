@@ -16,7 +16,7 @@
     writing: {
       fr: [
         {
-          id: 'write_fr_a1', band: 'A1', targetBands: ['A0', 'A1'], language: 'fr', register: 'informal',
+          id: 'write_fr_a1', band: 'A1', targetBands: ['A1'], language: 'fr', register: 'informal',
           title: 'Message de présentation',
           instruction: 'Rédigez un court message pour vous présenter à votre groupe de conversation.',
           prompt: 'Présentez-vous : donnez votre nom, votre ville, votre travail ou vos études, et expliquez pourquoi vous apprenez le français.',
@@ -67,7 +67,7 @@
 
       it: [
         {
-          id: 'write_it_a1', band: 'A1', targetBands: ['A0', 'A1'], language: 'it', register: 'informal',
+          id: 'write_it_a1', band: 'A1', targetBands: ['A1'], language: 'it', register: 'informal',
           title: 'Messaggio di presentazione',
           instruction: 'Scrivi un breve messaggio per presentarti al tuo gruppo di conversazione.',
           prompt: 'Presentati: indica il tuo nome, la tua città, il tuo lavoro o i tuoi studi e spiega perché studi l’italiano.',
@@ -118,7 +118,7 @@
 
       ru: [
         {
-          id: 'write_ru_a1', band: 'A1', targetBands: ['A0', 'A1'], language: 'ru', register: 'informal',
+          id: 'write_ru_a1', band: 'A1', targetBands: ['A1'], language: 'ru', register: 'informal',
           title: 'Сообщение о себе',
           instruction: 'Напишите короткое сообщение, чтобы представиться своей разговорной группе.',
           prompt: 'Расскажите о себе: назовите имя, город, работу или учёбу и объясните, почему вы изучаете русский язык.',
@@ -169,7 +169,7 @@
 
       el: [
         {
-          id: 'write_el_a1', band: 'A1', targetBands: ['A0', 'A1'], language: 'el', register: 'informal',
+          id: 'write_el_a1', band: 'A1', targetBands: ['A1'], language: 'el', register: 'informal',
           title: 'Μήνυμα συστάσεως',
           instruction: 'Γράψε ένα σύντομο μήνυμα για να συστηθείς στην ομάδα συνομιλίας σου.',
           prompt: 'Συστήσου: γράψε το όνομά σου, την πόλη σου, τη δουλειά ή τις σπουδές σου και εξήγησε γιατί μαθαίνεις ελληνικά.',

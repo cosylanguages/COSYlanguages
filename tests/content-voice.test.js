@@ -238,7 +238,7 @@ const BANNED = [
     /objective examiner scoring/i,
     /strategic error remediation/i,
     /robust, long-term foundation/i,
-    /true A0/i,
+    /true A1/i,
     /false-beginner/i,
     /assertively resolve lodging issues/i,
     /authentic untranslated menus/i,

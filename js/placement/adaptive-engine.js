@@ -13,9 +13,9 @@
   }
 }(typeof self !== 'undefined' ? self : this, function () {
 
-  const CEFR_BANDS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-  const BAND_NUMERIC = { 'A0': 1, 'A1': 2, 'A2': 3, 'B1': 4, 'B2': 5, 'C1': 6, 'C2': 7 };
-  const NUMERIC_BAND = { 1: 'A0', 2: 'A1', 3: 'A2', 4: 'B1', 5: 'B2', 6: 'C1', 7: 'C2' };
+  const CEFR_BANDS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const BAND_NUMERIC = { 'A1': 2, 'A2': 3, 'B1': 4, 'B2': 5, 'C1': 6, 'C2': 7 };
+  const NUMERIC_BAND = { 1: 'A1', 2: 'A1', 3: 'A2', 4: 'B1', 5: 'B2', 6: 'C1', 7: 'C2' };
 
   class AdaptiveEngine {
     constructor(questionBanks, options = {}) {

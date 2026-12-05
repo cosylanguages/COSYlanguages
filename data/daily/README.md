@@ -27,7 +27,7 @@ every fact in its own language before the files are treated as final copy.
 ## Speaking prompts in the strip
 
 The Speaking tab reads `COSYpractice/data/daily/<lang>/speaking.json`. Every language has curated
-prompts for all four CEFR bands (`A0-A1`, `A2`, `B1-B2`, `C1-C2`), modelled on the speaking parts of
+prompts for all four CEFR bands (`A1`, `A2`, `B1-B2`, `C1-C2`), modelled on the speaking parts of
 IELTS, TOEFL, DELF/DALF, DELE, Goethe, ТРКИ and the other exams each language is taught for. A curated
 entry can also carry the exam brief:
 

@@ -17,7 +17,7 @@
   }
 }(typeof self !== 'undefined' ? self : this, function () {
 
-  const BANDS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const BANDS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
   const LANGUAGE_PROFILES = {
     en: {
@@ -217,7 +217,7 @@
 
       if (wordCount < 5) {
         return {
-          estimatedBand: 'A0',
+          estimatedBand: 'A1',
           numericLevel: 1.0,
           language,
           rubricScores: {

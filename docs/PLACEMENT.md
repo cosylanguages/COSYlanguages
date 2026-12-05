@@ -25,7 +25,7 @@ The assessment adheres to the Council of Europe's **CEFR Companion Volume** desc
 
 | Band Code | CEFR Descriptor & COSYlanguages Operational Definition |
 |-----------|------------------------------------------------|
-| **A0** | Practical label for learners below/around Pre-A1 (isolated basic words, formulaic recognition). |
+| **A1** | Practical label for learners below/around Pre-A1 (isolated basic words, formulaic recognition). |
 | **A1** | Breakthrough / Beginner (simple phrases, basic needs, concrete daily topics). |
 | **A2** | Waystage / Elementary (routines, simple past, familiar everyday transactions). |
 | **B1** | Threshold / Intermediate (main points, linear narration, connected text, problem explanation). |

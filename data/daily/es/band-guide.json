@@ -8,8 +8,8 @@
     "exams": "Certificado por:"
   },
   "bands": {
-    "a0-a1": {
-      "label": "A0-A1 · Acceso",
+    "a1": {
+      "label": "A1 · Acceso",
       "speaking": {
         "canDo": "Presentarte y presentar a otros, hacer y responder preguntas sencillas sobre dónde vives, qué haces y qué tienes, y usar expresiones aisladas y frases muy cortas.",
         "expects": "Frases cortas sobre ti y la vida diaria. Responde con frases completas, aunque sean sencillas.",

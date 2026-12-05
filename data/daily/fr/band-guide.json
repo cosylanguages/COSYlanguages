@@ -8,8 +8,8 @@
     "exams": "Certifié par :"
   },
   "bands": {
-    "a0-a1": {
-      "label": "A0-A1 · Découverte",
+    "a1": {
+      "label": "A1 · Découverte",
       "speaking": {
         "canDo": "Vous présenter et présenter quelqu'un, poser et répondre à des questions simples sur votre lieu de vie, votre travail et ce que vous possédez, et utiliser des expressions isolées et des phrases très courtes.",
         "expects": "Des phrases courtes sur vous et la vie quotidienne. Répondez par des phrases complètes, même simples.",

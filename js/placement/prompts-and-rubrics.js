@@ -1,15 +1,15 @@
 /**
  * COSYlanguages - Prompts & Rubrics Specifications
- * Task prompts across CEFR bands (A0-C2) for Writing and Speaking,
+ * Task prompts across CEFR bands (A1-C2) for Writing and Speaking,
  * along with analytic rubrics and performance anchors.
  */
 
 const WRITING_PROMPTS = {
   en: [
     {
-      id: "write_en_a0_a1",
+      id: "write_en_a1",
       band: "A1",
-      targetBands: ["A0", "A1"],
+      targetBands: ["A1", "A1"],
       title: "Personal Introduction Message",
       instruction: "Write a short message to introduce yourself to your language group.",
       prompt: "Introduce yourself. State your name, where you live, your job or studies, and why you want to learn English.",

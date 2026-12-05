@@ -10,7 +10,7 @@ COSYmagazine is a monthly speaking-first digital publication and tactile printab
 
 ### Core Guiding Principles:
 1. **Speaking-First from Day One**: Every article answers the question: *"What can the learner say aloud tomorrow?"*
-2. **CELTA & CEFR Grounded**: Content spans CEFR A0 through C1, structured with explicit communicative goals and diagnostic rubrics.
+2. **CELTA & CEFR Grounded**: Content spans CEFR A1 through C1, structured with explicit communicative goals and diagnostic rubrics.
 3. **14-Language Cross-Linguistic Cohesion**: Core high-frequency verbs, sentence frames, and linguistic shifts are mapped directly across all 14 catalog languages:
    - **Indo-European**: English (`en`), French (`fr`), Italian (`it`), Spanish (`es`), Portuguese (`pt`), German (`de`), Russian (`ru`), Greek (`el`), Armenian (`hy`).
    - **Kartvelian**: Georgian (`ka`).
@@ -46,11 +46,11 @@ Every COSYmagazine edition contains a curated selection from the following 10 ed
 
 ### Issue 1 (Vol. 2026.08): *Get Ready for School*
 - **Theme**: Foundations, methodology, and core active verbs.
-- **CEFR Target**: A0–A2 (Starter to Elementary).
+- **CEFR Target**: A1–A2 (Starter to Elementary).
 - **Contents**:
   - *Front Page*: "Welcome to the COSYlanguages Editorial & Learning Corner" & "Why Speaking-First is the Only Way to True Fluency".
   - *Curriculum Reveal*: "How We Built the COSYlanguages Master Curriculum Across 14 Languages".
-  - *Words (14 Languages)*: "Top 10 Essential Verbs for Absolute Beginners (A0–A1)" across EN, FR, IT, RU, EL, DE, ES, PT, HY, KA, TT, BA, BR, CV (*be, have, think, know, like, want, work/study, go, can, eat/drink*).
+  - *Words (14 Languages)*: "Top 10 Essential Verbs for Absolute Beginners (A1)" across EN, FR, IT, RU, EL, DE, ES, PT, HY, KA, TT, BA, BR, CV (*be, have, think, know, like, want, work/study, go, can, eat/drink*).
   - *Podcast Episode #2*: High-frequency verb drill and conversational pronunciation.
 
 ### Issue 2 (Vol. 2026.09): *Me vs Intermediate Plateau*
@@ -66,7 +66,7 @@ Every COSYmagazine edition contains a curated selection from the following 10 ed
 
 ### Issue 3 (Vol. 2026.10): *JY DM's Birthday & His Favs* + *Saturday Mistakes #1*
 - **Theme**: Conversational spontaneity, error therapy, and sentence frames.
-- **CEFR Target**: A0–B2.
+- **CEFR Target**: A1–B2.
 - **Contents**:
   - *COSYtalks / Language Psychology*: "Why Do We Freeze When Conversations Go Off Script?" (multilingual editions in EN, FR, IT, RU, EL).
   - *Words (14 Languages)*: "Stop Translating! 10 Reusable Sentence Frames That Let You Speak From Day One" across all 14 languages.
@@ -93,7 +93,7 @@ Every COSYmagazine edition contains a curated selection from the following 10 ed
 
 ### Issue 6 (Vol. 2027.02): *February Grammar & High Frequency Verbs*
 - **Theme**: Advanced verb collocations, situational dialogue, and spring fluency warmup.
-- **CEFR Target**: A0–B2.
+- **CEFR Target**: A1–B2.
 - **Contents**:
   - *Words (14 Languages)*: "Top 10 Essential Verbs, Part 3" across all 14 languages.
   - *Speaking Club Focus*: Conversational warmups for upcoming semester clubs.

@@ -11,17 +11,18 @@ const WritingEvaluator = require('../js/placement/writing-evaluator.js');
 describe('COSYlanguages Placement Assessment Test Suite', () => {
 
   describe('1. Question Banks & Schema Integrity', () => {
-    test('English Question Bank should contain exactly 252 items across 7 CEFR bands', () => {
+    test('English Question Bank should contain exactly 252 items across 6 CEFR bands', () => {
       assert.strictEqual(Array.isArray(ENGLISH_QUESTION_BANK), true);
       assert.strictEqual(ENGLISH_QUESTION_BANK.length, 252);
 
-      const bands = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+      const bands = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
       const skills = ['grammar', 'vocabulary', 'reading'];
 
       bands.forEach(b => {
         skills.forEach(s => {
           const matching = ENGLISH_QUESTION_BANK.filter(item => item.band === b && item.skill === s);
-          assert.strictEqual(matching.length, 12, `Expected 12 items for ${b} ${s}, found ${matching.length}`);
+          const expected = b === 'A1' ? 24 : 12;
+          assert.strictEqual(matching.length, expected, `Expected ${expected} items for ${b} ${s}, found ${matching.length}`);
         });
       });
     });
@@ -47,13 +48,13 @@ describe('COSYlanguages Placement Assessment Test Suite', () => {
       langs.forEach(lang => {
         const bank = MULTILINGUAL_QUESTION_BANKS[lang];
         assert.ok(Array.isArray(bank), `Multilingual bank for ${lang} must be an array`);
-        assert.ok(bank.length >= 21, `Bank for ${lang} should contain items across bands A0-C2 (found ${bank.length})`);
+        assert.ok(bank.length >= 21, `Bank for ${lang} should contain items across bands A1-C2 (found ${bank.length})`);
 
         bank.forEach(item => {
           assert.ok(item.id, `[${lang}] Item must have an id`);
           assert.ok(item.id.startsWith(`${lang}_`), `[${lang}] ID must start with language code prefix`);
           assert.ok(['grammar', 'vocabulary', 'reading'].includes(item.skill), `[${lang}] Skill must be valid`);
-          assert.ok(['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(item.band), `[${lang}] Band must be a valid CEFR band`);
+          assert.ok(['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(item.band), `[${lang}] Band must be a valid CEFR band`);
           assert.ok(typeof item.difficulty === 'number', `[${lang}] Difficulty must be numeric`);
           assert.ok(item.question, `[${lang}] Item must have question text`);
           assert.ok(Array.isArray(item.options), `[${lang}] Options must be an array`);
@@ -130,7 +131,7 @@ describe('COSYlanguages Placement Assessment Test Suite', () => {
   });
 
   describe('4. Scoring Model & Diagnostic Learner Profiles (Multilingual)', () => {
-    test('Profile 1: Beginner Learner (A1/A0 across all skills)', () => {
+    test('Profile 1: Beginner Learner (A1/A1 across all skills)', () => {
       const beginnerState = {
         language: 'en',
         purpose: 'general',
@@ -243,7 +244,7 @@ describe('COSYlanguages Placement Assessment Test Suite', () => {
     });
   });
   describe('6. Bank Coverage Floor (every band x skill in every language)', () => {
-    const BANDS = ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const BANDS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     const RECEPTIVE = ['grammar', 'vocabulary', 'reading'];
 
     test('each language offers at least two items per band and skill, with matching difficulty', () => {
@@ -254,8 +255,13 @@ describe('COSYlanguages Placement Assessment Test Suite', () => {
             const cell = bank.filter(item => item.band === band && item.skill === skill);
             assert.ok(cell.length >= 2, `[${lang}] ${band}/${skill} holds ${cell.length} item(s); need 2 for adaptivity`);
             cell.forEach(item => {
-              assert.strictEqual(item.difficulty, BANDS.indexOf(band) + 1,
-                `[${lang}] ${item.id} difficulty does not match band ${band}`);
+              if (band === 'A1') {
+                assert.ok([1, 2].includes(item.difficulty),
+                  `[${lang}] ${item.id} difficulty does not match band A1`);
+              } else {
+                assert.strictEqual(item.difficulty, BANDS.indexOf(band) + 2,
+                  `[${lang}] ${item.id} difficulty does not match band ${band}`);
+              }
             });
           });
         });
@@ -342,7 +348,7 @@ describe('COSYlanguages Placement Assessment Test Suite', () => {
     test('padded junk cannot reach the top bands', () => {
       const junk = 'word '.repeat(400);
       const result = WritingEvaluator.evaluateSubmission(junk, { minWords: 100, language: 'en' });
-      assert.ok(['A0', 'A1', 'A2'].includes(result.estimatedBand), `repetition scored ${result.estimatedBand}`);
+      assert.ok(['A1', 'A2'].includes(result.estimatedBand), `repetition scored ${result.estimatedBand}`);
       assert.ok(result.rubricScores.vocabulary_range_precision <= 3);
     });
 

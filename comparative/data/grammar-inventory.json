@@ -3,7 +3,7 @@
     "id": "personal-pronouns",
     "category": "pronouns",
     "title": "Personal Pronouns",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Subject pronouns used to replace specific nouns (e.g., I, you, he, she, it, we, they).",
     "universal": true,
     "languages": [
@@ -35,7 +35,7 @@
     "id": "definite-articles",
     "category": "articles",
     "title": "Definite Articles",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Words used before nouns to indicate specific items (e.g., the, le/la, il/la, der/die/das).",
     "universal": false,
     "languages": [
@@ -61,7 +61,7 @@
     "id": "indefinite-articles",
     "category": "articles",
     "title": "Indefinite Articles",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Words used before nouns to specify non-specific items (e.g., a/an, un/une, ein/eine).",
     "universal": false,
     "languages": [
@@ -103,7 +103,7 @@
     "id": "noun-number-plural",
     "category": "nouns",
     "title": "Noun Plural Formation",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Morphological or syntactic mechanisms to mark plural quantity on nouns.",
     "universal": true,
     "languages": [
@@ -133,7 +133,7 @@
     "id": "present-tense-to-be",
     "category": "verb-to-be",
     "title": "Present Tense Copula (To Be)",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Overt present tense copular verb used to link subjects with predicates or identities.",
     "universal": false,
     "languages": [
@@ -161,7 +161,7 @@
     "id": "present-tense-to-have",
     "category": "verbs",
     "title": "Possession Verb (To Have)",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Dedicated verb expressively denoting possession (e.g., have, avoir, avere, tener, haben).",
     "universal": false,
     "languages": [
@@ -186,7 +186,7 @@
     "id": "basic-negation",
     "category": "negation",
     "title": "Basic Clause Negation",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Particles, adverbs, or affixes used to negate main clauses (e.g., not, ne...pas, non, не, не/μή).",
     "universal": true,
     "languages": [
@@ -214,7 +214,7 @@
     "id": "yes-no-questions",
     "category": "questions",
     "title": "Yes/No Polar Questions",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Structures or rising intonation patterns used to formulate closed questions.",
     "universal": true,
     "languages": [
@@ -240,7 +240,7 @@
     "id": "word-order-svo",
     "category": "word-order",
     "title": "Subject-Verb-Object (SVO) Word Order",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Dominant default word order where the verb appears between subject and object.",
     "universal": false,
     "languages": [
@@ -264,7 +264,7 @@
     "id": "word-order-sov",
     "category": "word-order",
     "title": "Subject-Object-Verb (SOV) Word Order",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Dominant default word order where the verb concludes the clause after subject and object.",
     "universal": false,
     "languages": [
@@ -702,7 +702,7 @@
     "id": "cardinal-numerals-1-10",
     "category": "numerals",
     "title": "Basic Cardinal Numerals (1-10)",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Core counting numbers utilized for quantity identification and basic counting.",
     "universal": true,
     "languages": [
@@ -792,7 +792,7 @@
     "id": "question-words-wh",
     "category": "questions",
     "title": "Interrogative Question Words",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Interrogative pronouns and adverbs used for open information questions (who, what, where, when, why).",
     "universal": true,
     "languages": [
@@ -981,7 +981,7 @@
     "id": "spatial-prepositions",
     "category": "prepositions",
     "title": "Basic Spatial Prepositions",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Preposed adpositions indicating spatial orientation (in, on, at, under, behind, in front of).",
     "universal": false,
     "languages": [
@@ -1083,7 +1083,7 @@
     "id": "coordinating-conjunctions",
     "category": "conjunctions",
     "title": "Coordinating Conjunctions (And, But, Or)",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Core grammatical connectives linking words, phrases, or independent clauses of equal syntactic status.",
     "universal": true,
     "languages": [
@@ -1179,7 +1179,7 @@
     "id": "days-months-time-adverbs",
     "category": "time-expressions",
     "title": "Calendar Units & Basic Temporal Adverbs",
-    "cefr_level": "A0",
+    "cefr_level": "A1",
     "description": "Fundamental expressions for schedule management (days of week, months, today, tomorrow, yesterday).",
     "universal": true,
     "languages": [
