@@ -260,32 +260,38 @@
 
     <div class="hero-stats-row">
       <div class="hero-stat-pill"><span class="icon">🗣️</span> <span data-translate-key="course_stat_speaking">40%+ active speaking</span></div>
-      <div class="hero-stat-pill"><span class="icon">🎓</span> <span data-translate-key="course_stat_levels">CEFR A1 → C2 (EN/FR/RU) · A1 → B2 (IT/EL)</span></div>
+      <div class="hero-stat-pill"><span class="icon">🎓</span> <span data-translate-key="course_stat_levels">CEFR A1 → C2 (EN/FR/RU) · A1 → B1 (IT) · A1 → A2 (EL)</span></div>
       <div class="hero-stat-pill"><span class="icon">🌍</span> <span data-translate-key="course_stat_languages">5 supported languages</span></div>
       <div class="hero-stat-pill"><span class="icon">🎯</span> <span data-translate-key="course_stat_format">One-to-one &amp; small groups</span></div>
     </div>
   </section>
 
   <!-- Current level coverage -->
-  <section class="course-section level-coverage" id="level-coverage" style="background:var(--cosy-color-surface); border: 1px solid var(--border); border-radius: var(--card-radius); padding: 2.5rem; margin-bottom: 3.5rem; box-shadow: var(--card-shadow-sm);">
-    <h2 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--ink); margin-bottom: 0.75rem;">🌍 <span data-translate-key="course_h_coverage">Current Level Coverage</span></h2>
-    <p style="color: var(--ink-soft); line-height: 1.6; margin-bottom: 1.25rem;" data-translate-key="course_coverage_intro">Not every CEFR band is open in every language yet. This is what you can start today:</p>
-    <div class="level-coverage-scroll">
-      <table class="level-coverage-table">
-        <thead>
-          <tr><th scope="col" data-translate-key="course_coverage_language">Language</th><th scope="col" data-translate-key="course_coverage_levels">Levels open now</th><th scope="col" data-translate-key="course_coverage_notes">Notes</th></tr>
-        </thead>
-        <tbody>
-          <tr><th scope="row">English</th><td><strong>A1 → C2</strong></td><td data-translate-key="course_coverage_note_open">C1-C2 open</td></tr>
-          <tr><th scope="row">French</th><td><strong>A1 → C2</strong></td><td data-translate-key="course_coverage_note_open">C1-C2 open</td></tr>
-          <tr><th scope="row">Russian</th><td><strong>A1 → C2</strong></td><td data-translate-key="course_coverage_note_open">C1-C2 open</td></tr>
-          <tr><th scope="row">Italian</th><td><strong>A1 → B2</strong></td><td data-translate-key="course_coverage_note_ceiling">B2 is the current ceiling</td></tr>
-          <tr><th scope="row">Greek</th><td><strong>A1 → B2</strong></td><td data-translate-key="course_coverage_note_ceiling">B2 is the current ceiling</td></tr>
-          <tr><th scope="row">German, Spanish, Portuguese, Armenian, Georgian, Tatar, Bashkir, Chuvash, Breton</th><td><strong>A1 → A2</strong></td><td data-translate-key="course_coverage_note_prep">Lessons in preparation</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
+  <!-- course-availability:start -->
+<section class="course-section level-coverage availability-section" id="level-coverage">
+  <h2>🌍 Course availability at a glance</h2>
+  <p style="color: var(--ink-soft); line-height: 1.6;">Only the combinations shown can be started today. A dash means the course or level is in preparation.</p>
+  <div class="level-coverage-scroll">
+    <table class="level-coverage-table availability-matrix">
+      <caption class="visually-hidden">Course availability by language and course</caption>
+      <thead>
+        <tr><th scope="col">Language</th><th scope="col">General</th><th scope="col">Spoken</th><th scope="col">Exam preparation</th><th scope="col">Professional</th><th scope="col">Travelling</th><th scope="col">Relocation</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">English</th><td class="availability-cell is-open">A1 → C2</td><td class="availability-cell is-open">A1 → C2</td><td class="availability-cell is-open">B1 → C2</td><td class="availability-cell is-open">B1 → C2</td><td class="availability-cell is-open">A1 → B1</td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td></tr>
+        <tr><th scope="row">French</th><td class="availability-cell is-open">A1 → C2</td><td class="availability-cell is-open">A1 → C2</td><td class="availability-cell is-open">B1 → C2</td><td class="availability-cell is-open">B1 → C2</td><td class="availability-cell is-open">A1 → B1</td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td></tr>
+        <tr><th scope="row">Italian</th><td class="availability-cell is-open">A1 → B1</td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td></tr>
+        <tr><th scope="row">Russian</th><td class="availability-cell is-open">A1 → C2</td><td class="availability-cell is-open">B1</td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td></tr>
+        <tr><th scope="row">Greek</th><td class="availability-cell is-open">A1 → A2</td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td></tr>
+        <tr><th scope="row">German</th><td class="availability-cell is-open">A1</td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td></tr>
+        <tr><th scope="row">Spanish</th><td class="availability-cell is-open">A1</td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td></tr>
+        <tr><th scope="row">Portuguese</th><td class="availability-cell is-open">A1</td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td><td class="availability-cell is-closed"><span aria-hidden="true">—</span><span class="visually-hidden">In preparation</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="availability-note">German, Spanish and Portuguese have a General A1 course. Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton have no course yet. Relocation is designed for the five core languages but no group is open yet.</p>
+</section>
+<!-- course-availability:end -->
 
   <!-- CEFR Framework Visual Timeline Section -->
   <section class="course-section" style="background:var(--cosy-color-surface); border: 1px solid var(--border); border-radius: var(--card-radius); padding: 2.5rem; margin-bottom: 3.5rem; box-shadow: var(--card-shadow-sm);">
@@ -482,7 +488,7 @@
         <h2 class="chc-title"><span data-translate-key="course_name_general">General course</span></h2>
         <p class="chc-desc">Balanced work across speaking, listening, reading and writing, with a clear CEFR path from beginner to advanced. Grammar and vocabulary grow through real tasks, not isolated drills.</p>
         <ul class="chc-features">
-          <li>CEFR path from A1 to C2 (B2 for Italian and Greek)</li>
+          <li>CEFR path from A1 to C2 (B1 for Italian, A2 for Greek)</li>
           <li>Grammar in use, not grammar tables alone</li>
           <li>Weekly writing and regular speaking review</li>
           <li>One-to-one or a small group</li>

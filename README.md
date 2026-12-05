@@ -29,6 +29,17 @@ Ecosystem URLs are defined once, in `js/core/config.js`.
 - `js/core/` – config, nav/engine, i18n, UI behaviour
 - `sw.js` – offline shell (best-effort precache)
 
+## Course availability
+The language and level tables on `courses/` are generated from
+`data/course-plan.json`, a vendored copy of COSYplatform's canonical plan. Do not
+edit those tables by hand.
+
+- `npm run sync:course-plan` – refresh the vendored plan from a sibling `COSYplatform` checkout
+- `npm run sync:availability` – re-render the tables on the course pages
+- `npm run check:availability` – fail when a page drifts from the plan
+
+`tests/course-availability.test.js` enforces the same check inside `npm test`.
+
 ## Daily elements
 Every daily element stays in the repository that owns it; the pages link out to each other instead of copying content.
 

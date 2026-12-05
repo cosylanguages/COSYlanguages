@@ -430,6 +430,39 @@ body.theme-dark .card-breakdown-box {
   font-weight: 600;
 }
 
+.availability-matrix td.availability-cell {
+  text-align: center;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.availability-cell.is-open,
+.availability-status.is-open {
+  color: var(--cosy-ink-sage, #416b49);
+}
+
+.availability-cell.is-closed {
+  color: var(--ink-soft, #6b625a);
+  font-weight: 400;
+}
+
+.availability-status {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.availability-status.is-preparing {
+  color: var(--ink-soft, #6b625a);
+  font-weight: 400;
+}
+
+.availability-note {
+  color: var(--ink-soft, #6b625a);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-top: 0.75rem;
+}
+
 html[data-theme="dark"] .level-coverage-table thead th,
 body.theme-dark .level-coverage-table thead th {
   background: var(--cosy-color-surface, #1C1917);

@@ -7,6 +7,9 @@
     "test": "node --test tests/*.test.js",
     "sync:footer": "node scripts/sync-footer.js",
     "check:footer": "node scripts/sync-footer.js --check",
-    "audit:css": "node scripts/audit-css-usage.js"
+    "audit:css": "node scripts/audit-css-usage.js",
+    "sync:course-plan": "node scripts/sync-course-plan.js",
+    "sync:availability": "node scripts/sync-course-availability.js",
+    "check:availability": "node scripts/sync-course-availability.js --check"
   }
 }
