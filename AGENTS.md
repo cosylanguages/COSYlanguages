@@ -104,8 +104,8 @@ A missing fetch means "no data yet", never "fall back to a local copy".
 
 ## About / community pages (`about/`)
 
-`about/` is a product: `index.html` is the story, and `method.html`, `teachers.html`,
-`clubs.html` and `teens.html` are the human layer the ecosystem review asked for.
+`about/` is a product: `index.html` is the story, and `method.html`, `teachers.html`
+and `clubs.html` are the human layer the ecosystem review asked for.
 They share `about/info.css` (product-owned, token-only) and the standard shell. Body
 copy is English until translated; only shared chrome and the footer carry
 `data-translate-key`.
@@ -119,10 +119,7 @@ copy is English until translated; only shared chrome and the footer carry
   joins.
 - `clubs.html` describes the club format, levels, safety rules and how to join. The
   live calendar stays in COSYevents; this page is the welcome, not the schedule.
-- `teens.html` is the 13–17 pathway. The public site is 16+, so under-16 learners join
-  through a parent or guardian; keep that boundary consistent with `privacy.html`.
-
-The footer's Project column links all four, so every page carries the route. The
+The footer's Project column links all three, so every page carries the route. The
 coming-soon cards also carry a first taste (greeting, script, three phrases) from
 `window.COSY_LANGUAGE_TASTERS` in `js/data/languages.js`; the card links the owning
 manual, magazine, practice and world pages instead of stopping at a notify form.
@@ -210,11 +207,10 @@ marathon stubs once shared one description, so a preview described every level.
 contract" below).
 `tests/language-identity.test.js` guards the badge-not-flag rule.
 `npm run audit:css` (`scripts/audit-css-usage.js`) reports CSS classes that no
-page, script or data file mentions — 25 today, and all 25 are deliberate: 12 are
-selectors in the print stylesheet's hide list (`#cosy-nav`, `.mobile-nav`, the
-`.wa-fab` and the manual/audio widgets that must vanish on paper), and 13 live in
-`css/audience.css` (the `.audience-only-*` / `.audience-hide-*` visibility contract
-plus the reserved presentation hooks listed in `docs/COMPONENTS.md`). The
+page, script or data file mentions. Every remaining hit is deliberate: the print
+stylesheet's hide list (`#cosy-nav`, `.mobile-nav`, the `.wa-fab` and the
+manual/audio widgets that must vanish on paper) plus the reserved presentation
+hooks listed in `docs/COMPONENTS.md`. The
 `.text-center` / `.full-width` utilities and `.btn-tertiary` are also reserved in
 `docs/COMPONENTS.md`, inside the skipped shared component layer. The old
 `theme-paper` / `theme-contrast` blocks and five focus hooks for classes no page
@@ -554,15 +550,12 @@ footer injection only, which now lives in `js/core/i18n.js`.
   "Maestro", and the games card describes the range without a fixed count or a
   list of COSYgames titles. The about pages say "people who moved abroad", not
   "expats", and describe the method as the lesson happening in the language
-  rather than "monolingual immersion" or a "special method". The teen page
-  states the ages plainly (13–17), says that under-16 learners join through a
-  guardian, and avoids flippant lines about circuses or discount codes. The
+  rather than "monolingual immersion" or a "special method". The
   placement quiz calls itself a check in the visitor's language ("A friendly
   check, not an exam") and reports plain observations ("Your understanding is
   ahead of your speaking"), not diagnostics, screening or accelerators. The
   privacy page is "Privacy and your data", not data sovereignty: it says what
-  stays in the browser, what leaves it and how to clear it, and it aligns the
-  under-16 rule with the teen page. Sign-in is "Sign in", not an authentication
+  stays in the browser, what leaves it and how to clear it. Sign-in is "Sign in", not an authentication
   entry point: most of the site needs no account, and the form says only who the
   account is for. The 404 page says the page is not here and suggests that the
   link may be old or the address may have a typo. The placement feature is
@@ -712,21 +705,8 @@ cards continue the `c<n>` sequence at the highest number already used.
   (brainstorm, analyse, describe, compare, discuss, narrate, role-play,
   problem-solving, interview, plan, present, identify).
 
-Every curated card also carries `audience` (`young`, `teen`, `adult`, `senior`).
-The strip resolves an audience from the container's `data-audience`, else the
-site-wide `cosy_audience_preference` (`children`/`teens`/`adults`/`seniors`, see
-`js/core/audience.js`), else `<html data-audience>`. It then ranks cards by
-audience fit first and level distance second, so age beats level: a young learner
-who picks C1-C2 gets a B1-B2 card rather than an adult-only one.
-`data-track="general"|"exam"` narrows to one track.
-
-The Speaking and Writing tabs do not render an age switcher. The age comes from
-the container's `data-audience` or the site-wide preference, and the strip prints
-`strip_audience_fallback` when the nearest card is tagged for another age. A1
-and A2 cards are deliberately age-neutral, so all four audiences are covered
-there in every language; B1-B2 carries school-and-stories cards for
-`young`/`teen` in all 14 languages; C1-C2 has no `young` card by design. Only
-`strip_audience_fallback` remains in the UI dictionaries.
+`data-track="general"|"exam"` narrows to one track. Cards are ranked by level
+distance only.
 
 Every curated speaking **and writing** card carries exactly three `follow_ups`.
 They are the self-practice conversation, not a literal examiner script. The first
@@ -762,7 +742,7 @@ in COSYpractice. Tests: `tests/daily-strip.test.js` here.
 ## Daily writing prompts: exam and general tracks
 
 `data/daily/<lang>/writing.json` mirrors the speaking files, with the same two
-tracks and the same `audience` rules. Writing cards carry their own scaffolding:
+tracks. Writing cards carry their own scaffolding:
 
 - `genre` – what the learner is producing ("Formal email", "Essay", "Review").
 - `word_min` / `word_max` – the word target, shown as "140-190 words".
@@ -930,13 +910,8 @@ general rule.
 `cosy_accessibility_text_scale` and `cosy_accessibility_reduced_motion` as
 `<html data-text-scale>` / `data-reduced-motion`. The matching rules live in
 `css/modern.css`, the global layer every page loads (the language hubs skip
-`css/base.css`, so that file cannot own a site-wide rule). They used to live in
-`css/audience.css`, which only the homepage loads, so a visitor's text size or
-motion choice silently stopped at the homepage. `js/core/audience.js` remains the
-homepage API and writes the same two keys; `tests/accessibility-boot.test.js`
-covers the kernel path, and `tests/audience.test.js` covers the API. There is
-still no site-wide control for these two settings, and the daily strip no longer
-renders an audience switcher.
+`css/base.css`, so that file cannot own a site-wide rule). `tests/accessibility-boot.test.js`
+covers the kernel path. There is still no site-wide control for these two settings.
 
 ### Contact chooser (WhatsApp or Telegram)
 
@@ -1031,7 +1006,7 @@ eyebrow reads "Welcome to COSYlanguages · <Endonym>", and review attributions r
 `COSYελληνικά` labels and the machine-translated `ТАКОЙрусский` are gone — do not
 reintroduce that pattern when adding a language. The five hubs are
 near-copies: keep the course cards, level ceilings and exam names in step. Greek
-prepares for Ellinomatheia, not ΚΠΓ, and every hub addresses adults and teenagers.
+prepares for Ellinomatheia, not ΚΠΓ, and every hub addresses adults.
 Hero lines describe the range (A1 to C2 or B2) without promising fluency,
 mastery or "exact exam conditions"; card copy says what happens in lessons, not
 what the learner is guaranteed to become.

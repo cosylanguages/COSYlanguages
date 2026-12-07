@@ -962,7 +962,6 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
         // A failed fetch renders the empty state, not a TypeError on followUps.length.
         const empty = helpers.parseDailyItem(null);
         assert.deepEqual(Array.from(empty.followUps), []);
-        assert.deepEqual(Array.from(empty.audience), []);
     });
 
     await t.test('the B1-B2 speaking panel shows the prompt, the speaking timer and the follow-ups', async () => {
@@ -1092,17 +1091,17 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
     });
 });
 
-test('Daily Strip general-course cards: activity instead of exam, and audience filtering', async (t) => {
+test('Daily Strip general-course cards: activity instead of exam', async (t) => {
     const mixed = [
         { id: 'en:speaking:g1', prompt: 'Name ten things in a kitchen. Which do you use every day? What do you do with them?', level: 'A1', curated: true,
-          track: 'general', task: 'Name as many as you can', activity: 'brainstorm', audience: ['young', 'teen', 'adult', 'senior'],
+          track: 'general', task: 'Name as many as you can', activity: 'brainstorm',
           prep_seconds: 10, speak_seconds: 45,
           follow_ups: ['Which one is the most useful?', 'Which one is dangerous for children?', 'What is in your kitchen that is not in mine?'] },
         { id: 'en:speaking:g2', prompt: 'Present a proposal for your community.', level: 'C1-C2', curated: true,
-          track: 'general', task: 'Present a proposal', activity: 'present', audience: ['adult', 'senior'],
+          track: 'general', task: 'Present a proposal', activity: 'present',
           prep_seconds: 45, speak_seconds: 120, follow_ups: ['What is the first step?'] },
         { id: 'en:speaking:c1', prompt: 'Describe a skill you learned.', level: 'B1-B2', curated: true,
-          exam: 'IELTS', part: 'Part 2 · Long turn (cue card)', task: 'Cue card talk', audience: ['teen', 'adult', 'senior'],
+          exam: 'IELTS', part: 'Part 2 · Long turn (cue card)', task: 'Cue card talk',
           prep_seconds: 60, speak_seconds: 120, follow_ups: ['Was it difficult?'] }
     ];
 
@@ -1120,12 +1119,11 @@ test('Daily Strip general-course cards: activity instead of exam, and audience f
         return { comp: new Component(element), nodes };
     }
 
-    await t.test('parseDailyItem marks a general card and keeps its activity and audience', () => {
+    await t.test('parseDailyItem marks a general card and keeps its activity', () => {
         const { helpers } = setupTestEnvironment();
         const item = helpers.parseDailyItem(mixed[0]);
         assert.equal(item.track, 'general');
         assert.equal(item.activity, 'brainstorm');
-        assert.deepEqual(Array.from(item.audience), ['young', 'teen', 'adult', 'senior']);
         assert.equal(item.exam, '');
         const exam = helpers.parseDailyItem(mixed[2]);
         assert.equal(exam.track, 'exam');
@@ -1143,33 +1141,6 @@ test('Daily Strip general-course cards: activity instead of exam, and audience f
         assert.ok(html.includes('Brainstorm'), 'activity label');
         assert.ok(!html.includes('daily-strip-chip-exam'), 'no exam chip on a general card');
         assert.ok(!html.includes('daily-strip-chip-part'), 'no part chip on a general card');
-    });
-
-    await t.test('data-audience keeps a young learner away from an adult-only band', async () => {
-        const { comp, nodes } = mountWith(mixed, { 'data-audience': 'young' });
-        await new Promise(r => setTimeout(r, 30));
-        assert.equal(comp.audience, 'young');
-        comp.selectedLevel = 'c1-c2';
-        await comp.loadAllCategories();
-        comp.renderContent();
-        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(!html.includes('Present a proposal'), 'adult-only card is filtered out for a young learner');
-    });
-
-    await t.test('data-audience still serves the same card to an audience that suits it', async () => {
-        const { comp, nodes } = mountWith(mixed, { 'data-audience': 'senior' });
-        await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'c1-c2';
-        await comp.loadAllCategories();
-        comp.renderContent();
-        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(html.includes('Present a proposal'), 'senior sees the adult/senior card');
-    });
-
-    await t.test('an unknown data-audience is ignored rather than filtering everything out', async () => {
-        const { comp } = mountWith(mixed, { 'data-audience': 'martian' });
-        await new Promise(r => setTimeout(r, 30));
-        assert.equal(comp.audience, '');
     });
 
     await t.test('data-track="general" keeps exam tasks out', async () => {
@@ -1193,39 +1164,6 @@ test('Daily Strip general-course cards: activity instead of exam, and audience f
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
         assert.ok(html.includes('Follow-up questions'), 'follow-ups block rendered');
         for (const q of mixed[0].follow_ups) assert.ok(html.includes(q), `shows: ${q}`);
-    });
-
-    await t.test('the band guide describes the card actually shown, not the requested band', async () => {
-        const { comp, nodes } = mountWith(mixed, { 'data-audience': 'young' });
-        await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'c1-c2';
-        await comp.loadAllCategories();
-        comp.renderContent();
-        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        // the audience preference moved a young learner off the adult-only C1-C2 card
-        assert.ok(!html.includes('Present a proposal'), 'adult-only card not shown');
-        assert.ok(!html.includes('daily-strip-band-guide'), 'no band guide to mislabel the card');
-    });
-
-    await t.test('the site-wide audience preference (children/teens/adults/seniors) is honoured', async () => {
-        for (const [stored, expected] of [['children', 'young'], ['teens', 'teen'], ['adults', 'adult'], ['seniors', 'senior']]) {
-            const fakeFetch = async (url) => (url.endsWith('/en/speaking.json') ? { ok: true, json: async () => mixed } : { ok: false, status: 404 });
-            const { Component } = setupTestEnvironment({
-                fetch: fakeFetch,
-                localStorage: { getItem: (k) => (k === 'cosy_audience_preference' ? stored : null), setItem() {}, removeItem() {} }
-            });
-            const nodes = {};
-            const makeNode = () => ({ html: '', addEventListener() {}, classList: { add() {}, remove() {} }, setAttribute() {}, removeAttribute() {},
-                querySelector: () => null, querySelectorAll: () => [], set innerHTML(v) { this.html = v; }, get innerHTML() { return this.html; } });
-            let shell = '';
-            const attrs = { 'data-lang': 'en', 'data-slots': 'speaking', 'data-compact': 'true' };
-            const element = { classList: { add() {} }, getAttribute: (k) => (k in attrs ? attrs[k] : null), setAttribute() {},
-                set innerHTML(v) { shell = v; }, get innerHTML() { return shell; },
-                querySelector: (sel) => (nodes[sel] = nodes[sel] || makeNode()), querySelectorAll: () => [] };
-            const comp = new Component(element);
-            await new Promise(r => setTimeout(r, 30));
-            assert.equal(comp.audience, expected, `${stored} maps to ${expected}`);
-        }
     });
 
     await t.test('data-track="exam" keeps course material out', async () => {
@@ -1564,79 +1502,6 @@ test('Daily Strip chrome localization: every language labels its own controls', 
     });
 });
 
-test('Daily Strip audience filtering without a switcher', async (t) => {
-    function mountAudience(items, attrsExtra = {}) {
-        const fakeFetch = async (url) => {
-            if (url.endsWith('/band-guide.json')) return { ok: false, status: 404 };
-            if (url.endsWith('/speaking.json')) return { ok: true, json: async () => items.filter(i => i.id.includes(':speaking:')) };
-            if (url.endsWith('/writing.json')) return { ok: true, json: async () => items.filter(i => i.id.includes(':writing:')) };
-            return { ok: false, status: 404 };
-        };
-        const env = setupTestEnvironment({ fetch: fakeFetch });
-        const { Component } = env;
-        const nodes = {};
-        const makeNode = () => ({ html: '', addEventListener() {}, classList: { add() {}, remove() {} }, setAttribute() {}, removeAttribute() {},
-            querySelector: () => null, querySelectorAll: () => [], set innerHTML(v) { this.html = v; }, get innerHTML() { return this.html; } });
-        let shell = '';
-        const attrs = { 'data-lang': 'en', 'data-slots': 'speaking,writing', 'data-compact': 'true', ...attrsExtra };
-        const element = { classList: { add() {} }, getAttribute: (k) => (k in attrs ? attrs[k] : null), setAttribute() {},
-            set innerHTML(v) { shell = v; }, get innerHTML() { return shell; },
-            querySelector: (sel) => (nodes[sel] = nodes[sel] || makeNode()), querySelectorAll: () => [] };
-        return { comp: new Component(element), nodes, storage: env.storage };
-    }
-
-    const card = (audience) => ({
-        id: 'en:speaking:1', prompt: 'Describe your town.', level: 'B1-B2', curated: true,
-        exam: 'X', part: 'Part 1', task: 'Talk', prep_seconds: 30, speak_seconds: 90,
-        audience, follow_ups: ['Why?', 'Where?', 'When?']
-    });
-
-    await t.test('maps card tags to the site-wide preference values', () => {
-        const { helpers } = setupTestEnvironment();
-        assert.equal(helpers.audiencePreference(''), 'all');
-        assert.equal(helpers.audiencePreference('young'), 'children');
-        assert.equal(helpers.audiencePreference('teen'), 'teens');
-        assert.equal(helpers.audiencePreference('adult'), 'adults');
-        assert.equal(helpers.audiencePreference('senior'), 'seniors');
-    });
-
-    await t.test('the prompt panels no longer render an audience switcher', async () => {
-        const { comp, nodes } = mountAudience([card(['teen'])]);
-        await new Promise(r => setTimeout(r, 40));
-        comp.selectedLevel = 'b1-b2';
-        await comp.loadAllCategories();
-        comp.renderContent();
-        const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(!speak.includes('daily-strip-audience-bar'), 'no age menu');
-        assert.ok(!speak.includes('daily-strip-audience-select'), 'no age select');
-        assert.ok(!speak.includes('Everyone'), 'no neutral option');
-        assert.ok(speak.includes('daily-strip-level-bar'), 'the level filter stays');
-    });
-
-    await t.test('data-audience still picks the card and explains a nearby age', async () => {
-        const { comp, nodes } = mountAudience([card(['adult'])], { 'data-audience': 'children' });
-        await new Promise(r => setTimeout(r, 40));
-        comp.selectedLevel = 'b1-b2';
-        await comp.loadAllCategories();
-        comp.renderContent();
-        const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.equal(comp.audience, 'young');
-        assert.ok(speak.includes('Describe your town.'), 'the closest card is shown');
-        assert.ok(speak.includes('daily-strip-audience-note'), 'the fallback is disclosed');
-    });
-
-    await t.test('a matching data-audience card gets no fallback note', async () => {
-        const { comp, nodes } = mountAudience([card(['teen'])], { 'data-audience': 'teens' });
-        await new Promise(r => setTimeout(r, 40));
-        comp.selectedLevel = 'b1-b2';
-        await comp.loadAllCategories();
-        comp.renderContent();
-        const speak = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.equal(comp.audience, 'teen');
-        assert.ok(!speak.includes('daily-strip-audience-note'));
-    });
-});
-
 test('Daily Strip level ceiling follows the planned teaching levels', async (t) => {
     const { helpers } = setupTestEnvironment();
     const bands = (lang, override) => Array.from(helpers.levelsForLanguage(lang, override));
@@ -1682,7 +1547,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
         const items = [{
             id: `${lang}:speaking:1`, prompt: 'Describe your town.', level: 'A2', curated: true,
             exam: 'X', part: 'Part 1', task: 'Talk', prep_seconds: 30, speak_seconds: 90,
-            audience: ['teen'], follow_ups: ['Why?', 'Where?', 'When?']
+            follow_ups: ['Why?', 'Where?', 'When?']
         }];
         const fakeFetch = async (url) => {
             if (url.endsWith('/band-guide.json')) return { ok: false, status: 404 };

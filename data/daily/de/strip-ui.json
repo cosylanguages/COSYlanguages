@@ -46,7 +46,6 @@
   "strip_hide_translation": "Übersetzung verbergen",
   "strip_no_content": "Für heute gibt es noch keine Karte.",
   "strip_content_unavailable": "Inhalt nicht verfügbar.",
-  "strip_audience_fallback": "Für dieses Alter gibt es auf dieser Stufe noch keine Karte, daher die nächstbeste.",
   "strip_cefr": "GER",
   "strip_no_preposition": "Keine Präposition (direktes Objekt)",
   "pos_noun": "Substantiv",

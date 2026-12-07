@@ -58,7 +58,6 @@ const STANDARD_LINKS = [
     'about/method.html',
     'about/teachers.html',
     'about/clubs.html',
-    'about/teens.html',
     'wa.me/330766784195',
     't.me/jamesyork',
     'mailto:cosylanguages@gmail.com',

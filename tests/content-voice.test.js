@@ -1,6 +1,6 @@
 /**
  * tests/content-voice.test.js
- * The public copy should welcome adults and teenagers, describe level in CEFR
+ * The public copy should welcome adults, describe level in CEFR
  * terms, and avoid mastery language. Interface dictionaries also must not carry
  * vocabulary topic labels: those belong to COSYdata.
  */
@@ -47,7 +47,6 @@ const COPY_FILES = [
     'about/teachers.html',
     'about/community.html',
     'about/clubs.html',
-    'about/teens.html',
     'placement-quiz.html',
     'privacy.html',
     'login.html',

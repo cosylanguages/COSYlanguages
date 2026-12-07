@@ -173,19 +173,16 @@
             <li><code class="storage-key">cosy.we.*</code>: Word Explorer preferences: selected language, tab and filters.</li>
             <li><code class="storage-key">cosy_ecosystem_urls</code>: Local overrides for companion-site addresses.</li>
             <li><code class="storage-key">cosy-auth</code>, <code class="storage-key">cosy_user</code>, <code class="storage-key">cosy_user_role</code> &amp; <code class="storage-key">cosy_user_lang</code> (sign-in only): Your Supabase session and the signed-in account's profile, role and language.</li>
-            <li><code class="storage-key">cosy_audience_preference</code>, <code class="storage-key">cosy_accessibility_text_scale</code> &amp; <code class="storage-key">cosy_accessibility_reduced_motion</code>: Your optional audience mode and accessibility choices (text size, reduced motion). Stored only in this browser; never includes age or identity.</li>
+            <li><code class="storage-key">cosy_accessibility_text_scale</code> &amp; <code class="storage-key">cosy_accessibility_reduced_motion</code>: Your accessibility choices (text size, reduced motion). Stored only in this browser.</li>
         </ul>
         <p>Supabase Auth may also persist a session under <code>supabase.auth.token</code>, and a legacy <code>language</code> key is read for backwards compatibility.</p>
     </section>
 
     <section class="privacy-section">
-        <h2><span data-translate-key="privacy_h_audience">Audience and accessibility settings</span></h2>
-        <p>The home page offers an optional <strong>audience setting</strong> (<em>Children</em>, <em>Teens</em>, <em>Adults</em>, <em>Seniors</em>, or the neutral default) and separate accessibility settings (text size and reduced motion).</p>
+        <h2><span data-translate-key="privacy_h_accessibility">Accessibility settings</span></h2>
+        <p>The site offers optional accessibility settings: text size and reduced motion. They work without an account.</p>
         <ul>
-            <li><strong><span data-translate-key="privacy_label_age">We do not ask your age:</span></strong> We never ask for your date of birth, exact age or identity.</li>
-            <li><strong><span data-translate-key="privacy_label_profiling">No profiling:</span></strong> We do not infer demographic information from how you use the site.</li>
-            <li><strong><span data-translate-key="privacy_label_defaults">Nothing is required:</span></strong> The site works fully in neutral mode without choosing anything.</li>
-            <li><strong><span data-translate-key="privacy_label_local">This browser only:</span></strong> Your choices are saved in this browser (<code>cosy_audience_preference</code>, <code>cosy_accessibility_text_scale</code>, <code>cosy_accessibility_reduced_motion</code>) and are never sent to a server. Use the storage console below or “Clear All Learning Data” to remove them.</li>
+            <li><strong><span data-translate-key="privacy_label_local">This browser only:</span></strong> Your choices are saved in this browser (<code>cosy_accessibility_text_scale</code>, <code>cosy_accessibility_reduced_motion</code>) and are never sent to a server. Use the storage console below or “Clear All Learning Data” to remove them.</li>
         </ul>
     </section>
 
@@ -200,8 +197,8 @@
     </section>
 
     <section class="privacy-section">
-        <h2><span data-translate-key="privacy_h_children">Children and teenagers</span></h2>
-        <p>The COSYlanguages site and its free tools are intended for people aged 16 and over. Teen lessons are for ages 13–17 and are arranged through a parent or guardian. Parents and guardians can contact <a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com</a> before a young person under 16 creates a sign-in account, uses the site or shares personal information with us.</p>
+        <h2><span data-translate-key="privacy_h_adults">Adults</span></h2>
+        <p>COSYlanguages and its free tools are intended for adults aged 18 and over. We do not create accounts for anyone under 18 and we do not ask for a date of birth. If you have a question about this policy, contact <a href="mailto:cosylanguages@gmail.com">cosylanguages@gmail.com</a>.</p>
     </section>
 
     <section class="privacy-section">
@@ -258,7 +255,6 @@
       <a href="about/teachers.html" data-translate-key="footer_teachers">Teachers </a>
       <a href="about/clubs.html" data-translate-key="footer_clubs">Speaking clubs </a>
       <a href="about/community.html" data-translate-key="footer_community">Community </a>
-      <a href="about/teens.html" data-translate-key="footer_teens">For teens </a>
       <a href="privacy.html" data-translate-key="footer_privacy">Privacy and safety </a>
     </div>
     <div class="footer-links-col">
@@ -280,7 +276,6 @@
     // One list drives both the console and "Clear All Learning Data", so a key
     // cannot be shown here and then left behind by the clear button.
     const STORAGE_KEYS = [
-        'cosy_audience_preference',
         'cosy_accessibility_text_scale',
         'cosy_accessibility_reduced_motion',
         'cosy-streak',
@@ -388,7 +383,7 @@
     }
 
     function clearAllCozyData() {
-        if (confirm(tFormat('privacy_console_confirm', 'Delete your practice history, placement progress and saved preferences (theme, language, audience, accessibility) from this browser? You will stay signed in.'))) {
+        if (confirm(tFormat('privacy_console_confirm', 'Delete your practice history, placement progress and saved preferences (theme, language, accessibility) from this browser? You will stay signed in.'))) {
             allStorageKeys().forEach(key => {
                 if (!SESSION_KEYS.has(key)) localStorage.removeItem(key);
             });

@@ -82,7 +82,7 @@ Everything operational belongs to COSYevents:
 - code of conduct, safeguarding, accessibility and inclusion notes;
 - club formats and rituals;
 - post-session notes, reviews and recaps;
-- teen and adult separation, and the age policy.
+- the adults-only policy.
 
 COSYlanguages may keep the home teaser, a short "why clubs matter" paragraph and
 a link. It must not keep a schedule, host biography, signup form or review.
@@ -124,6 +124,13 @@ Public product names are identifiers, not translated phrases:
 Do not translate a product name into phrases such as "Cosy Events" or
 "Événements Cosy". "Cosy" may still be used as an ordinary adjective in prose
 ("a cosy club"), but it is not a product name.
+
+Approved brand phrases carry the brand in uppercase and stand alone on
+purpose: the magazine desk `Grammar Made COSY` (key `grammar_made_cosy`), the
+homepage headline `COSY, personalised, one-to-one`, the A1 lesson
+`Making It COSY`, the COSYworld shop `COSY Bakery`, the `COSY Speaking Club` session
+label and the `COSY Immersion` design term. `tests/brand.test.js` allowlists them; do not add more without a
+matching entry.
 
 Code identifiers are separate and must stay: `window.COSY`, `COSY_*`,
 `cosy_*`, DOM ids and classes, storage keys, `cosy-theme.js` and the
