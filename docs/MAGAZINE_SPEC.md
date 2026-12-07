@@ -31,7 +31,7 @@ Every COSYmagazine edition contains a curated selection from the following 10 ed
 |---|---|---|---|
 | 1 | **Front Page / Editorial Room** | `Front Page` 📰 | The monthly lead story. Focuses on language learning psychology, neuroplasticity, overcoming plateaus, or curriculum architecture. |
 | 2 | **Words (14 Target Languages)** | `Words` 🔤 | High-frequency foundational vocabulary: 10 essential verbs, 50 conversational upgrades, 50 strong adjectives, and precise synonym grids mapped across all 14 languages. |
-| 3 | **Grammar Made Cosy** | `Grammar Made Cosy` / `Grammar` 📐 | Visual timeline guides, aspect vs. tense clarity, the underlying logic of phrasal verbs, and deconstructing structural rules without dry drills. |
+| 3 | **Grammar Made COSY** | `Grammar Made COSY` / `Grammar` 📐 | Visual timeline guides, aspect vs. tense clarity, the underlying logic of phrasal verbs, and deconstructing structural rules without dry drills. |
 | 4 | **Saturday Mistakes** | `Saturday Mistakes` 🗓️ | Diagnostic breakdown of 5 common learner traps, false friends (*faux amis* / *falsi amici*), phonological interference, and natural conversational fixes. |
 | 5 | **Say It & Sentence Frames** | `Say It` 🗣️ | Ready-to-use conversational scaffolding, circumlocution tools ("What to say when you don't know the word"), and conversational bridge phrases. |
 | 6 | **COSYtalks & Podcast Decks** | `COSYtalks` / `The Podcast` 🎙️ | Accompanying audio episodes with dual modes: interactive 16:9 presentation slides (`?stage=1`) for classrooms and teleprompter scripts (`?script=1`) for self-recording. |
@@ -88,7 +88,7 @@ Every COSYmagazine edition contains a curated selection from the following 10 ed
 - **Theme**: Phrasal verb decoding, winter vocabulary, and intermediate verb sets.
 - **CEFR Target**: A1–B2.
 - **Contents**:
-  - *Grammar Made Cosy*: "The Secret Logic of Phrasal Verbs: How to Decode, Understand, and Create Them" (spatial prepositions & metaphoric logic).
+  - *Grammar Made COSY*: "The Secret Logic of Phrasal Verbs: How to Decode, Understand, and Create Them" (spatial prepositions & metaphoric logic).
   - *Words (14 Languages)*: "Top 10 Essential Verbs, Part 2" across all 14 languages.
 
 ### Issue 6 (Vol. 2027.02): *February Grammar & High Frequency Verbs*

@@ -125,6 +125,9 @@ Do not translate a product name into phrases such as "Cosy Events" or
 "Événements Cosy". "Cosy" may still be used as an ordinary adjective in prose
 ("a cosy club"), but it is not a product name.
 
+The magazine desk `Grammar Made COSY` is the one editorial name that carries
+the brand in uppercase; its key stays `grammar_made_cosy`.
+
 Code identifiers are separate and must stay: `window.COSY`, `COSY_*`,
 `cosy_*`, DOM ids and classes, storage keys, `cosy-theme.js` and the
 `cosy-hub-vN` cache name. Renaming one is a breaking cross-repository change.
