@@ -349,11 +349,11 @@
       const coursesHref = getNavHref('courses');
 
       mobileNav.innerHTML = `
-        <a href="${practiceHref}" class="mobile-nav-item" id="mnav-practice"><span class="mn-icon">💡</span><span data-i18n="nav.practice">Practice</span></a>
-        <a href="${gamesHref}" ${gamesHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-games"><span class="mn-icon">🎮</span><span data-i18n="nav.games">Games</span></a>
-        <a href="${eventsHref}" ${eventsHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-events"><span class="mn-icon">🎉</span><span data-i18n="nav.events">Events</span></a>
-        <a href="${coursesHref}" class="mobile-nav-item" id="mnav-courses"><span class="mn-icon">📚</span><span data-i18n="nav.courses">Courses</span></a>
-        <a href="${homeHref}" class="mobile-nav-item" id="mnav-home"><span class="mn-icon">🏡</span><span data-i18n="nav.home">Home</span></a>`;
+        <a href="${practiceHref}" class="mobile-nav-item" id="mnav-practice"><span data-i18n="nav.practice">Practice</span></a>
+        <a href="${gamesHref}" ${gamesHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-games"><span data-i18n="nav.games">Games</span></a>
+        <a href="${eventsHref}" ${eventsHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-events"><span data-i18n="nav.events">Events</span></a>
+        <a href="${coursesHref}" class="mobile-nav-item" id="mnav-courses"><span data-i18n="nav.courses">Courses</span></a>
+        <a href="${homeHref}" class="mobile-nav-item" id="mnav-home"><span data-i18n="nav.home">Home</span></a>`;
 
       const path = window.location.pathname;
       const currentFilename = path.split('/').pop() || 'index.html';
