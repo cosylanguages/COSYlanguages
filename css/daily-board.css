@@ -292,19 +292,6 @@ body.theme-dark .daily-board,
     --db-accent-soft: #0b3331;
 }
 
-@media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) .daily-board {
-        --db-bg: #151a16;
-        --db-surface: #1d241e;
-        --db-surface-2: #273128;
-        --db-ink: #f4f1e8;
-        --db-muted: #c4c0b5;
-        --db-border: rgba(255, 255, 255, 0.14);
-        --db-accent-ink: #7fe9e3;
-        --db-accent-soft: #0b3331;
-    }
-}
-
 @media (max-width: 640px) {
     .daily-board { border-radius: 18px; padding: 1rem; }
     .daily-board-head { gap: .8rem; }

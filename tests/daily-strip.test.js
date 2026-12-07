@@ -432,7 +432,8 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         const wordPanel = nodes[`#${comp.uniqueId}_panel_word`];
         assert.ok(wordPanel, 'word panel rendered');
         assert.ok(wordPanel.html.includes("l'orage"), 'article + word');
-        assert.ok(wordPanel.html.includes('daily-strip-emoji'), 'emoji shown');
+        assert.ok(wordPanel.html.includes('daily-strip-icon'), 'line icon shown');
+        assert.ok(wordPanel.html.includes('<svg'), 'icon is inline SVG, not an emoji glyph');
         assert.ok(wordPanel.html.includes('daily-strip-definition'), 'definition visible by default');
         assert.ok(wordPanel.html.includes('data-level="a1"'), 'level bar offered for calendar cards');
         assert.ok(urls.some(u => u.endsWith('/COSYdata/daily/fr/calendar/word/' + todayKey.slice(0, 7) + '.json')));

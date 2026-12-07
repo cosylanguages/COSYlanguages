@@ -134,12 +134,33 @@ function getLoginHref() {
         + '&v=' + LOGIN_REDIRECT_VERSION;
 }
 
+
+const NAV_ICON_SVG = {
+    globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 4 6 4 9s-1 6-4 9c-3-3-4-6-4-9s1-6 4-9z"/>',
+    star: '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/>',
+    page: '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/>',
+    pen: '<path d="M4 20l4-1 10-10-3-3L5 16z"/><path d="M13 6l3 3"/>',
+    key: '<circle cx="8" cy="12" r="4"/><path d="M12 12h9M17 12v3M20 12v2"/>',
+    chat: '<path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+    house: '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/>',
+    book: '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',
+    dice: '<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r=".8"/><circle cx="15" cy="15" r=".8"/><circle cx="15" cy="9" r=".8"/><circle cx="9" cy="15" r=".8"/>',
+    wrench: '<path d="M14 7a4 4 0 0 0-5 5l-5 5 3 3 5-5a4 4 0 0 0 5-5l-2 2-3-3z"/>',
+    cap: '<path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',
+    compass: '<circle cx="12" cy="12" r="9"/><path d="M15 9l-2 5-4 2 2-5z"/>',
+    pin: '<path d="M12 21s7-5.5 7-12a7 7 0 1 0-14 0c0 6.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>'
+};
+function navIcon(name, className) {
+    const body = NAV_ICON_SVG[name] || NAV_ICON_SVG.globe;
+    return `<span class="${className || 'nav-item-icon'}" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-.12em;margin-right:.35em">${body}</svg></span>`;
+}
+
 const NAV_CONFIG = {
     free: [
-        { key: 'languages',      hrefKey: 'languages',      icon: '🌍' },
-        { key: 'events',         hrefKey: 'events',         icon: '🎉' },
-        { key: 'magazine',       hrefKey: 'magazine',       icon: '📰' },
-        { key: 'practice',       hrefKey: 'practice',       icon: '💡' }
+        { key: 'languages',      hrefKey: 'languages',      icon: 'globe' },
+        { key: 'events',         hrefKey: 'events',         icon: 'star' },
+        { key: 'magazine',       hrefKey: 'magazine',       icon: 'page' },
+        { key: 'practice',       hrefKey: 'practice',       icon: 'pen' }
     ]
 };
 
@@ -158,42 +179,42 @@ const COSY_ECOSYSTEM_MENU = [
             {
                 key: 'practice',
                 title: 'Practice',
-                icon: '💡',
+                icon: 'pen',
                 promise: 'Interactive drills & instant feedback',
                 hrefKey: 'practice'
             },
             {
                 key: 'dictionary',
                 title: 'Dictionary',
-                icon: '📖',
+                icon: 'book',
                 promise: 'Rich vocabulary & example sentences',
                 href: 'https://cosylanguages.github.io/COSYdata/'
             },
             {
                 key: 'manuals',
                 title: 'Manuals',
-                icon: '📚',
+                icon: 'book',
                 promise: 'Grammar manuals, textbooks and guides',
                 href: 'https://cosylanguages.github.io/COSYmanuals/'
             },
             {
                 key: 'tools',
                 title: 'Verb & Preposition Library',
-                icon: '🔎',
+                icon: 'wrench',
                 promise: 'Practise conjugation & preposition patterns',
                 href: 'https://cosylanguages.github.io/COSYtools/'
             },
             {
                 key: 'games',
                 title: 'Games',
-                icon: '🎮',
+                icon: 'dice',
                 promise: 'Fun, immersive language practice',
                 href: 'https://cosylanguages.github.io/COSYgames/'
             },
             {
                 key: 'magazine',
                 title: 'COSYmagazine',
-                icon: '📰',
+                icon: 'page',
                 promise: 'Articles, guides & podcasts',
                 hrefKey: 'magazine'
             }
@@ -206,7 +227,7 @@ const COSY_ECOSYSTEM_MENU = [
             {
                 key: 'platform',
                 title: 'Student Platform',
-                icon: '🎓',
+                icon: 'cap',
                 promise: 'Your personal course dashboard',
                 href: 'login.html?redirect=https://cosylanguages.github.io/COSYplatform/&note=This%20area%20is%20for%20enrolled%20students%2C%20teachers%20and%20the%20founder.&v=20261130-1',
                 isGated: true
@@ -220,14 +241,14 @@ const COSY_ECOSYSTEM_MENU = [
             {
                 key: 'events',
                 title: 'Live Events',
-                icon: '🎉',
+                icon: 'star',
                 promise: 'Speaking clubs & live workshops',
                 hrefKey: 'events'
             },
             {
                 key: 'world',
                 title: 'COSYworld',
-                icon: '🧭',
+                icon: 'compass',
                 promise: 'An open world for language adventures',
                 href: 'https://cosylanguages.github.io/COSYworld/'
             }
@@ -338,7 +359,7 @@ function renderNavLinks(mode) {
         const href = getNavHref(item.hrefKey || item.key);
         const isExternal = href.startsWith('http://') || href.startsWith('https://');
         const targetAttr = isExternal ? ' target="_blank" rel="noopener"' : '';
-        const icon = item.icon ? `<span class="nav-item-icon" aria-hidden="true">${item.icon}</span> ` : '';
+        const icon = item.icon ? navIcon(item.icon) : '';
         return `<li role="none"><a href="${href}" ${isActive(href)} role="menuitem"${targetAttr}>${icon}<span data-translate-key="${key}" data-i18n="nav.${item.key}">${label}</span></a></li>`;
     }).join('');
 }
@@ -380,7 +401,7 @@ function renderLangPanelHTML() {
 
     const rows = languages.map(l => {
         const isPinned = (l.code === currentPinned);
-        const iconDisplay = l.badge ? `<span class="lang-code" aria-hidden="true">${l.badge}</span>` : ((l.icon && !l.icon.includes('<')) ? l.icon : (l.flag && !l.flag.includes('<') ? l.flag : '🌐'));
+        const iconDisplay = l.badge ? `<span class="lang-code" aria-hidden="true">${l.badge}</span>` : ((l.icon && !l.icon.includes('<')) ? l.icon : (l.flag && !l.flag.includes('<') ? l.flag : ''));
         const displayName = langDisplayName(l);
         return `
           <div class="cosy-lang-row ${isPinned ? 'is-pinned' : ''}" data-lang="${l.code}" onclick="COSY.pinLanguage('${l.code}', event)" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){COSY.pinLanguage('${l.code}', event);}">
@@ -389,7 +410,7 @@ function renderLangPanelHTML() {
               <span class="cosy-lang-name">${displayName}</span>
               ${l.native && l.native !== displayName ? `<span class="cosy-lang-native">(${l.native})</span>` : ''}
             </span>
-            <button type="button" class="cosy-lang-pin-btn ${isPinned ? 'pinned' : ''}" aria-pressed="${isPinned ? 'true' : 'false'}" aria-label="${tt('lang_pin', 'Pin')} ${displayName}" onclick="COSY.pinLanguage('${l.code}', event)" title="${tt('lang_pin', 'Pin')} ${displayName}">📌</button>
+            <button type="button" class="cosy-lang-pin-btn ${isPinned ? 'pinned' : ''}" aria-pressed="${isPinned ? 'true' : 'false'}" aria-label="${tt('lang_pin', 'Pin')} ${displayName}" onclick="COSY.pinLanguage('${l.code}', event)" title="${tt('lang_pin', 'Pin')} ${displayName}">+</button>
           </div>`;
     }).join('');
 
@@ -409,7 +430,6 @@ function navFree () {
     const t = getNavLabel;
     const homeHref = getNavHref('home');
     const loginHref = getLoginHref();
-    const isDark = (typeof localStorage !== 'undefined' && (localStorage.getItem('cosy.theme') || localStorage.getItem('cosy_theme') || 'light') === 'dark');
     const pinnedLang = (typeof localStorage !== 'undefined' && (localStorage.getItem('cosy.pinnedLang') || localStorage.getItem('cosy_ui_lang'))) || getActiveNavLang() || 'en';
     const logoPrefix = getPrefix();
 
@@ -423,17 +443,14 @@ function navFree () {
       </ul>
       <div id="cosy-nav-context" class="nav-context"></div>
       <div class="nav-right" style="display:flex; align-items:center; gap:8px;">
-        <a href="${loginHref}" class="nav-login"><span class="nav-item-icon" aria-hidden="true">🔐</span> <span data-translate-key="nav_login" data-i18n="nav.login">${t('login', 'Log in')}</span></a>
-        <a class="nav-cta" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener" data-contact-chooser aria-haspopup="dialog"><span class="nav-item-icon" aria-hidden="true">💬</span> <span data-translate-key="nav_contact" data-i18n="nav.contact">${t('contact', 'Contact us')}</span></a>
+        <a href="${loginHref}" class="nav-login">${navIcon('key')} <span data-translate-key="nav_login" data-i18n="nav.login">${t('login', 'Log in')}</span></a>
+        <a class="nav-cta" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener" data-contact-chooser aria-haspopup="dialog">${navIcon('chat')} <span data-translate-key="nav_contact" data-i18n="nav.contact">${t('contact', 'Contact us')}</span></a>
         <div class="cosy-lang-dropdown-wrap" style="position:relative;">
           <button id="cosy-lang-menu-btn" type="button" class="cosy-lang-menu-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="cosy-lang-panel" aria-label="${tt('lang_select', 'Select language')}" onclick="COSY.toggleLangPanel()" style="background:none; border:1px solid var(--border); border-radius:var(--r-sm); padding:4px 8px; font-size:0.85rem; height:36px; cursor:pointer; display:inline-flex; align-items:center; gap:4px; color:var(--ink);">
-            🌐 <span class="cosy-pinned-lang-label" id="cosy-pinned-lang-badge">${pinnedLang.toUpperCase()}</span>
+            ${navIcon('globe')} <span class="cosy-pinned-lang-label" id="cosy-pinned-lang-badge">${pinnedLang.toUpperCase()}</span>
           </button>
           ${renderLangPanelHTML()}
         </div>
-        <button type="button" class="theme-toggle-btn cosy-theme-btn" onclick="COSY.toggleTheme()" aria-label="${tt('nav_toggle_theme', 'Toggle dark mode')}" style="background:none; border:none; font-size:1.2rem; cursor:pointer; padding:6px; display:inline-flex; align-items:center;">
-            ${isDark ? '☀️' : '🌙'}
-        </button>
         <button class="nav-menu-btn" onclick="COSY.toggleMobileMenu()" aria-label="${tt('nav_toggle_menu', 'Toggle menu')}" aria-expanded="false" aria-controls="cosy-mobile-menu">☰</button>
       </div>`
 }
@@ -657,16 +674,16 @@ function mobileMenuHTML (mode) {
         const href = getNavHref(item.hrefKey || item.key);
         const isExternal = href.startsWith('http://') || href.startsWith('https://');
         const targetAttr = isExternal ? ' target="_blank" rel="noopener"' : '';
-        const icon = item.icon ? `<span class="nav-item-icon" aria-hidden="true">${item.icon}</span> ` : '';
+        const icon = item.icon ? navIcon(item.icon) : '';
         return `<a href="${href}" ${targetAttr} class="cosy-mobile-nav-link">${icon}<span data-translate-key="nav_${item.key}" data-i18n="nav.${item.key}">${label}</span></a>`;
     }).join('\n      ');
 
     const langs = getAvailableLanguages();
 
     return `
-      <a href="${homeUrl}" class="cosy-mobile-nav-link"><span class="nav-item-icon" aria-hidden="true">🏡</span> <span data-translate-key="nav_home" data-i18n="nav.home">${t('home', 'Home')}</span></a>
+      <a href="${homeUrl}" class="cosy-mobile-nav-link">${navIcon('house')} <span data-translate-key="nav_home" data-i18n="nav.home">${t('home', 'Home')}</span></a>
       ${linksHtml}
-      <a href="${loginHref}" class="cosy-mobile-nav-link"><span class="nav-item-icon" aria-hidden="true">🔐</span> <span data-translate-key="nav_login" data-i18n="nav.login">${t('login', 'Log in')}</span></a>
+      <a href="${loginHref}" class="cosy-mobile-nav-link">${navIcon('key')} <span data-translate-key="nav_login" data-i18n="nav.login">${t('login', 'Log in')}</span></a>
 
       <div class="mm-divider" style="height: 1px; background: var(--border, rgba(74, 107, 80, 0.12)); margin: 8px 0;"></div>
 
@@ -674,23 +691,22 @@ function mobileMenuHTML (mode) {
         <span class="cosy-mobile-eco-title" style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft, #666); display: block; margin-bottom: 6px;">${tt('eco_mobile_title', 'COSYlanguages ecosystem')}</span>
         <div style="display: flex; flex-direction: column; gap: 4px;">
           <a href="${homeUrl}" class="cosy-mobile-eco-link active" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYlanguages</a>
-          <a href="https://cosylanguages.github.io/COSYevents/" target="_blank" rel="noopener" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYevents 🎉</a>
-          <a href="https://cosylanguages.github.io/COSYgames/" target="_blank" rel="noopener" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYgames 🎮</a>
-          <a href="https://cosylanguages.github.io/COSYdata/" target="_blank" rel="noopener" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYdata 📖</a>
-          <a href="https://cosylanguages.github.io/COSYtools/" target="_blank" rel="noopener" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYtools 🔎</a>
+          <a href="https://cosylanguages.github.io/COSYevents/" target="_blank" rel="noopener" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYevents</a>
+          <a href="https://cosylanguages.github.io/COSYgames/" target="_blank" rel="noopener" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYgames</a>
+          <a href="https://cosylanguages.github.io/COSYdata/" target="_blank" rel="noopener" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYdata</a>
+          <a href="https://cosylanguages.github.io/COSYtools/" target="_blank" rel="noopener" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYtools</a>
         </div>
       </div>
 
       <div class="mm-divider" style="height: 1px; background: var(--border, rgba(74, 107, 80, 0.12)); margin: 8px 0;"></div>
 
-      <a href="#" onclick="event.preventDefault(); COSY.toggleTheme();" class="cosy-mobile-nav-link mobile-theme-toggle-a" style="display: flex; align-items: center; gap: 8px;"><span class="nav-item-icon" aria-hidden="true">🌓</span> <span data-translate-key="nav_toggle_dark_mode" data-i18n="nav.toggle_dark_mode">${t('toggle_dark_mode', 'Toggle Dark Mode')}</span></a>
 
       <div class="cosy-mobile-lang-section" style="padding: 8px 12px;">
-         <span style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft, #666); display: block; margin-bottom: 6px;" data-i18n="label.language">Languages We Teach 🌍</span>
+         <span style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft, #666); display: block; margin-bottom: 6px;" data-i18n="label.language">Languages We Teach</span>
          <div class="cosy-mobile-lang-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 6px;">
            ${langs.map(l => {
               const isPinned = (l.code === pinnedLang);
-              const iconDisplay = l.badge ? `<span class="lang-code" aria-hidden="true">${l.badge}</span>` : ((l.icon && !l.icon.includes('<')) ? l.icon : (l.flag && !l.flag.includes('<') ? l.flag : '🌐'));
+              const iconDisplay = l.badge ? `<span class="lang-code" aria-hidden="true">${l.badge}</span>` : ((l.icon && !l.icon.includes('<')) ? l.icon : (l.flag && !l.flag.includes('<') ? l.flag : ''));
               return `
               <button type="button" class="cosy-mobile-lang-btn ${isPinned ? 'pinned' : ''}" onclick="COSY.pinLanguage('${l.code}', event)" style="display:flex; align-items:center; justify-content:space-between; padding:8px 10px; border:1px solid var(--border, rgba(74, 107, 80, 0.12)); border-radius:6px; background:${isPinned ? 'var(--sage-mist, #e0eee2)' : 'var(--warm-white, #fff)'}; color:var(--ink, #2a2a2a); font-size:0.82rem; font-weight:600; cursor:pointer; min-height:44px;">
                 <span>${iconDisplay || l.code.toUpperCase()}</span>
@@ -701,7 +717,7 @@ function mobileMenuHTML (mode) {
       </div>
 
       <div class="mm-divider" style="height: 1px; background: var(--border, rgba(74, 107, 80, 0.12)); margin: 8px 0;"></div>
-      <a href="https://wa.me/330766784195" target="_blank" rel="noopener" class="mm-cta cosy-mobile-nav-link" data-contact-chooser aria-haspopup="dialog" style="background: var(--cosy-fill-signal); color: var(--cosy-on-signal); font-weight: 700; border-radius: 100px; text-align: center; justify-content: center;"><span class="nav-item-icon" aria-hidden="true">💬</span> <span data-translate-key="nav_contact" data-i18n="nav.contact">${t('contact', 'Contact us')}</span></a>`
+      <a href="https://wa.me/330766784195" target="_blank" rel="noopener" class="mm-cta cosy-mobile-nav-link" data-contact-chooser aria-haspopup="dialog" style="background: var(--cosy-fill-signal); color: var(--cosy-on-signal); font-weight: 700; border-radius: 100px; text-align: center; justify-content: center;">${navIcon('chat')} <span data-translate-key="nav_contact" data-i18n="nav.contact">${t('contact', 'Contact us')}</span></a>`
 }
 
 function updateMobileNavTranslated() {
@@ -721,11 +737,11 @@ function updateMobileNavTranslated() {
     const coursesHref = getNavHref('courses');
 
     mobileNav.innerHTML = `
-        <a href="${practiceHref}" class="mobile-nav-item" id="mnav-practice"><span class="mn-icon">💡</span><span data-i18n="nav.practice">${t('practice', 'Practice')}</span></a>
-        <a href="${gamesHref}" ${gamesHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-games"><span class="mn-icon">🎮</span><span data-i18n="nav.games">${t('games', 'Games')}</span></a>
-        <a href="${eventsHref}" ${eventsHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-events"><span class="mn-icon">🎉</span><span data-i18n="nav.events">${t('events', 'Events')}</span></a>
-        <a href="${coursesHref}" class="mobile-nav-item" id="mnav-courses"><span class="mn-icon">📚</span><span data-i18n="nav.courses">${t('courses', 'Courses')}</span></a>
-        <a href="${homeHref}" class="mobile-nav-item" id="mnav-home"><span class="mn-icon">🏡</span><span data-i18n="nav.home">${t('home', 'Home')}</span></a>`;
+        <a href="${practiceHref}" class="mobile-nav-item" id="mnav-practice">${navIcon('pen', 'mn-icon')}<span data-i18n="nav.practice">${t('practice', 'Practice')}</span></a>
+        <a href="${gamesHref}" ${gamesHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-games">${navIcon('dice', 'mn-icon')}<span data-i18n="nav.games">${t('games', 'Games')}</span></a>
+        <a href="${eventsHref}" ${eventsHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-events">${navIcon('star', 'mn-icon')}<span data-i18n="nav.events">${t('events', 'Events')}</span></a>
+        <a href="${coursesHref}" class="mobile-nav-item" id="mnav-courses">${navIcon('book', 'mn-icon')}<span data-i18n="nav.courses">${t('courses', 'Courses')}</span></a>
+        <a href="${homeHref}" class="mobile-nav-item" id="mnav-home">${navIcon('house', 'mn-icon')}<span data-i18n="nav.home">${t('home', 'Home')}</span></a>`;
 
     const path = window.location.pathname;
     const items = document.querySelectorAll('.mobile-nav-item');
@@ -811,14 +827,6 @@ function inject () {
 
 let STATE = readState();
 
-if (typeof window !== 'undefined') {
-    window.toggleTheme = function() {
-        if (window.COSY && typeof window.COSY.toggleTheme === 'function') {
-            window.COSY.toggleTheme();
-        }
-    };
-}
-
 const COSY = window.COSY = {
     renderNav,
     refresh: applyMode,
@@ -828,82 +836,18 @@ const COSY = window.COSY = {
     getPrefix,
 
     initTheme() {
-        // Pages that must never repaint (print previews) pin themselves with
-        // <html data-theme-locked="light"> and are left alone.
-        const locked = document.documentElement.getAttribute('data-theme-locked');
-        if (locked) {
-            document.documentElement.setAttribute('data-theme', locked);
-            if (document.body) document.body.classList.remove('theme-dark');
-            return;
-        }
-        // cosy-theme.js owns the choice (it runs before first paint); re-apply here
-        // so pages that load the engine without the shared module still settle.
-        let theme = null;
-        try {
-            theme = (window.CosyTheme && window.CosyTheme.get())
-                || localStorage.getItem('cosy.theme')
-                || localStorage.getItem('cosy_theme');
-        } catch (e) {}
-        if (!theme) {
-            theme = (typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
-        }
-        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('data-theme', 'light');
+        document.documentElement.style.colorScheme = 'light';
+        document.documentElement.classList.remove('theme-dark');
         if (typeof document !== 'undefined' && document.body) {
-            if (theme === 'dark') {
-                document.body.classList.add('theme-dark');
-            } else {
-                document.body.classList.remove('theme-dark');
-            }
+            document.body.classList.remove('theme-dark');
         }
-        this.updateThemeIcons(theme);
     },
 
-    updateThemeIcons(theme) {
-        if (typeof document === 'undefined') return;
-        const currentTheme = theme || document.documentElement.getAttribute('data-theme') || 'light';
-        const toggles = document.querySelectorAll('.theme-toggle-btn, .cosy-theme-btn');
-        toggles.forEach(btn => {
-            btn.innerHTML = currentTheme === 'dark' ? '☀️' : '🌙';
-            btn.setAttribute('aria-label', currentTheme === 'dark'
-                ? tt('nav_theme_light_aria', 'Switch to light mode')
-                : tt('nav_theme_dark_aria', 'Switch to dark mode'));
-        });
-    },
+    updateThemeIcons() {},
 
     toggleTheme() {
-        let currentTheme = null;
-        try {
-            currentTheme = (window.CosyTheme && window.CosyTheme.get())
-                || localStorage.getItem('cosy.theme')
-                || localStorage.getItem('cosy_theme');
-        } catch (e) {}
-        if (!currentTheme) {
-            currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
-        }
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        if (window.CosyTheme && typeof window.CosyTheme.set === 'function') {
-            // Shared module writes both storage keys, html[data-theme], .theme-dark
-            // and color-scheme, so every other COSYlanguages page agrees.
-            window.CosyTheme.set(newTheme);
-        } else {
-            try {
-                localStorage.setItem('cosy.theme', newTheme);
-                localStorage.setItem('cosy_theme', newTheme);
-            } catch (e) {}
-            document.documentElement.setAttribute('data-theme', newTheme);
-            if (typeof document !== 'undefined' && document.body) {
-                if (newTheme === 'dark') {
-                    document.body.classList.add('theme-dark');
-                } else {
-                    document.body.classList.remove('theme-dark');
-                }
-            }
-        }
-        this.updateThemeIcons(newTheme);
-        if (window.COSY && typeof window.COSY.showToast === 'function') {
-            const dark = newTheme === 'dark';
-            window.COSY.showToast(tt(dark ? 'theme_switched_dark' : 'theme_switched_light', dark ? 'Dark mode on' : 'Light mode on'));
-        }
+        this.initTheme();
     },
 
     getPinnedLanguage() {
@@ -1062,7 +1006,7 @@ const COSY = window.COSY = {
                 return `
                   <a href="${href}" class="cosy-eco-card" data-accent="${grp.accentKey}" ${externalAttr}>
                     <div class="cosy-eco-card-header">
-                      <span class="cosy-eco-card-icon">${item.icon}</span>
+                      ${navIcon(item.icon, 'cosy-eco-card-icon')}
                       <span class="cosy-eco-card-title">${tt('eco_' + item.key.replace(/-/g, '_') + '_title', item.title)}</span>
                       ${lockBadge}
                     </div>
@@ -1082,7 +1026,7 @@ const COSY = window.COSY = {
         return `
           <div id="cosy-eco-mega-menu" class="cosy-eco-mega-menu" role="dialog" aria-label="${tt('eco_menu_aria', 'COSYlanguages ecosystem navigation')}" hidden>
             <div class="cosy-eco-menu-header">
-              <span class="cosy-eco-menu-title">${tt('eco_menu_title', '🌐 COSYlanguages Ecosystem')}</span>
+              <span class="cosy-eco-menu-title">${tt('eco_menu_title', 'COSYlanguages Ecosystem')}</span>
               <button type="button" class="cosy-eco-menu-close" aria-label="${tt('eco_menu_close', 'Close ecosystem menu')}" onclick="COSY.closeEcosystemMenu()">✕</button>
             </div>
             <div class="cosy-eco-menu-body">

@@ -276,16 +276,10 @@ test('login feedback is translated instead of falling back to English after subm
     assert.ok(login.includes("setSubmitLabel('login_signing_in'"), 'the submitting label should be translated');
 });
 
-test('the theme toast follows the interface language', () => {
-    for (const lang of UI_LANGS) {
-        for (const key of ['theme_switched_dark', 'theme_switched_light']) {
-            assert.equal(typeof dictionaries[lang][key], 'string', `${lang}.json is missing ${key}`);
-            assert.ok(dictionaries[lang][key].trim(), `${lang}.json has an empty ${key}`);
-        }
-    }
+test('the light-only engine ships no dark-mode toggle', () => {
     const engine = fs.readFileSync(path.join(ROOT, 'js', 'core', 'engine.js'), 'utf8');
-    assert.match(engine, /tt\(dark \? 'theme_switched_dark' : 'theme_switched_light'/,
-        'the toast must resolve through the dictionary, not a template literal');
+    assert.doesNotMatch(engine, /theme_switched_(?:dark|light)/, 'the dark-mode toast is gone');
+    assert.doesNotMatch(engine, /theme-toggle-btn|🌙|☀️/, 'no dark-mode toggle control remains');
 });
 
 test('the five UI dictionaries stay at exact key parity', () => {

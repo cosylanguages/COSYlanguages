@@ -37,7 +37,7 @@ test('the shell carries every same-origin script the placement page loads', () =
     const scripts = [...QUIZ.matchAll(/<script[^>]+src="([^"]+)"/g)]
         .map(m => m[1])
         .filter(src => !/^https?:/.test(src))
-        .map(src => src.replace(/^\.\//, ''));
+        .map(src => src.replace(/^\.\//, '').split('?')[0]);
 
     assert.ok(scripts.length > 0, 'placement-quiz.html must load scripts');
     for (const src of scripts) {

@@ -88,7 +88,7 @@ test('every page loads the shell: tokens, nav engine, one footer', () => {
         if (!isPage(name)) continue;
         const source = fs.readFileSync(file, 'utf8');
         if (!/href="[^"]*(?:shared\/css\/|css\/)tokens\.css"/.test(source)) problems.push(`${name}: no tokens.css`);
-        if (!/src="[^"]*js\/core\/engine\.js"/.test(source)) {
+        if (!/src="[^"]*js\/core\/engine\.js(?:\?[^"]*)?"/.test(source)) {
             problems.push(`${name}: no nav engine`);
         }
         const footers = source.match(/<footer\b/g) || [];
