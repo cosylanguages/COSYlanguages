@@ -47,7 +47,7 @@
 }
 
 html[data-theme="dark"], body.theme-dark {
-    /* Cosy Button System Dark Overrides */
+    /* COSY Button System Dark Overrides */
 
     /* Dictionary Panel Dark Overrides */
 
@@ -212,7 +212,7 @@ body.theme-dark #cosy-nav {
   border-radius: 100px; margin-top: .5rem; font-weight: 700;
 }
 
-/* ── Buttons (Unified Cosy Button System) ──────────── */
+/* ── Buttons (Unified COSY Button System) ──────────── */
 /* Shared base button styling for identical height, radius, padding, font size, and shadow depth */
 .btn-primary, a.btn-primary, button.btn-primary,
 .btn-secondary, a.btn-secondary, button.btn-secondary,
