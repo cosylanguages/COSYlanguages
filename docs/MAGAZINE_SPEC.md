@@ -38,7 +38,7 @@ Every COSYmagazine edition contains a curated selection from the following 10 ed
 | 7 | **Culture, Quotes & Nuances** | `Culture & Quotes` 🎭 | Idiomatic expressions, untranslatable cultural concepts (*gemütlich*, *meraki*, *dolce far niente*), literary micro-sparks, and historical sound shifts. |
 | 8 | **Learner Voices & Community** | `Reflections` 💭 | 100–250 word authentic student submissions, funny misunderstandings, breakthrough milestones, and reflections from the global COSYlanguages community. |
 | 9 | **Tactile Print Studio Companion** | `Back Issues` / `Zine` 🗞️ | Single-sheet fold-out pocket zines (via `print-studio/print-zine.html`), broadsheet PDFs, and double-sided Leitner flashcard sheets. |
-| 10 | **Practice & Live Events Bridge** | `Cosy Events` 🎉 | Deep-linked interactive exercises on COSYpractice matching the issue's vocabulary/grammar, plus upcoming Cinema Club and Speaking Club themes on COSYevents. |
+| 10 | **Practice & Live Events Bridge** | `COSYevents` 🎉 | Deep-linked interactive exercises on COSYpractice matching the issue's vocabulary/grammar, plus upcoming Cinema Club and Speaking Club themes on COSYevents. |
 
 ---
 
