@@ -1,10 +1,9 @@
 /**
  * tests/accessibility-boot.test.js
  *
- * The text-size and reduced-motion choices used to work only on the homepage,
- * because js/core/audience.js and css/audience.css were loaded there only.
+ * The text-size and reduced-motion choices must work on every page.
  * shared/js/cosy-theme.js is the one script every page loads before paint, so
- * it now applies those two preferences and css/modern.css owns the rules.
+ * it applies those two preferences and css/modern.css owns the rules.
  */
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -89,13 +88,10 @@ test('a storage change re-applies the preferences', () => {
     assert.equal(attrs['data-reduced-motion'], 'true');
 });
 
-test('the kernel stylesheet owns the accessibility rules, not the homepage sheet', () => {
+test('the kernel stylesheet owns the accessibility rules', () => {
     const global = fs.readFileSync(path.join(ROOT, 'css', 'modern.css'), 'utf8');
-    const audience = fs.readFileSync(path.join(ROOT, 'css', 'audience.css'), 'utf8');
     assert.match(global, /html\[data-text-scale="1\.40"\]\s*\{\s*font-size:\s*140%/);
     assert.match(global, /html\[data-reduced-motion="true"\]/);
-    assert.doesNotMatch(audience, /html\[data-text-scale=/);
-    assert.doesNotMatch(audience, /html\[data-reduced-motion=/);
 });
 
 test('every real page loads the global stylesheet that carries the rules', () => {

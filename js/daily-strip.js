@@ -387,36 +387,6 @@
         identify: 'Identify'
     };
 
-    // The site-wide audience preference (js/core/audience.js) uses children/teens/adults/seniors; prompt cards
-    // tag themselves young/teen/adult/senior. A container may also pin its own data-audience.
-    const AUDIENCE_ALIASES = {
-        children: 'young', child: 'young', young: 'young',
-        teens: 'teen', teen: 'teen',
-        adults: 'adult', adult: 'adult',
-        seniors: 'senior', senior: 'senior'
-    };
-
-    function audiencePreference(audience) {
-        const map = {
-            children: 'children', child: 'children', young: 'children',
-            teens: 'teens', teen: 'teens',
-            adults: 'adults', adult: 'adults',
-            seniors: 'seniors', senior: 'seniors'
-        };
-        return map[audience] || 'all';
-    }
-
-    function resolveAudience(container) {
-        const own = (container.getAttribute('data-audience') || '').toLowerCase();
-        if (AUDIENCE_ALIASES[own]) return AUDIENCE_ALIASES[own];
-        try {
-            const stored = (localStorage.getItem('cosy_audience_preference') || '').toLowerCase();
-            if (AUDIENCE_ALIASES[stored]) return AUDIENCE_ALIASES[stored];
-        } catch (e) { /* storage blocked */ }
-        const root = (document.documentElement && document.documentElement.getAttribute('data-audience')) || '';
-        return AUDIENCE_ALIASES[root.toLowerCase()] || '';
-    }
-
     // "45s", "1 min 30s", "2 min" — speaking times are stored in seconds.
     function formatDuration(seconds) {
         const total = Math.max(0, Math.round(Number(seconds) || 0));
@@ -497,7 +467,7 @@
         return false;
     }
 
-    function pickItemForLevel(items, selectedLevel, dayIdx, audience, track) {
+    function pickItemForLevel(items, selectedLevel, dayIdx, track) {
         if (!items || items.length === 0) return null;
         // data-track="general" asks for course material with no exam at all; "exam" keeps only exam tasks.
         // Without it every card in the band stays eligible.
@@ -508,40 +478,20 @@
         const norm = (selectedLevel || 'a1').toLowerCase();
         const start = Math.max(0, BAND_ORDER.indexOf(norm));
 
-        // How well a card fits the requested audience:
-        //   2  it names this audience
-        //   1  it names no audience at all (older cards, neutral wording — safe for anyone)
-        //   0  it names other audiences only
-        const fit = (it) => {
-            if (!audience) return 1;
-            if (!Array.isArray(it.audience) || it.audience.length === 0) return 1;
-            return it.audience.includes(audience) ? 2 : 0;
-        };
-
         const distances = BAND_ORDER.map((b, i) => i)
             .sort((a, b) => Math.abs(a - start) - Math.abs(b - start) || a - b);
         const others = distances.filter((i) => i !== start);
 
-        const poolAt = (i, minFit) => {
-            const matching = items.filter((it) => levelInBand(it && it.level, BAND_ORDER[i])
-                && fit(it) >= minFit);
+        const poolAt = (i) => {
+            const matching = items.filter((it) => levelInBand(it && it.level, BAND_ORDER[i]));
             if (matching.length === 0) return null;
             // hand-curated prompts written for one band win over loosely tagged ones
             const curated = matching.filter((it) => it.curated);
             return curated.length > 0 ? curated : matching;
         };
 
-        // Explicitly age-appropriate first, then neutral wording, then material for other ages as a last
-        // resort. Age comes before level inside each tier on purpose: a young learner who picks C1-C2 is
-        // better served a B1-B2 card about school than an adult-only card about compulsory voting, because a
-        // level measures language, not maturity.
-        const passes = [
-            [start, 2], ...others.map((i) => [i, 2]),
-            [start, 1], ...others.map((i) => [i, 1]),
-            [start, 0], ...others.map((i) => [i, 0])
-        ];
-        for (const [i, minFit] of passes) {
-            const pool = poolAt(i, minFit);
+        for (const i of [start, ...others]) {
+            const pool = poolAt(i);
             if (pool) return pool[dayIdx % pool.length];
         }
 
@@ -635,9 +585,9 @@
     function parseDailyItem(item) {
         if (!item) return {
             text: t('strip_no_content', 'No content available today.'),
-            translation: '', meta: '', raw: null, audience: [], followUps: []
+            translation: '', meta: '', raw: null, followUps: []
         };
-        if (typeof item === 'string') return { text: item, translation: '', meta: '', raw: null, audience: [], followUps: [] };
+        if (typeof item === 'string') return { text: item, translation: '', meta: '', raw: null, followUps: [] };
         const text = item.prompt || item.fact || item.idiom || item.text || item.question || item.phrase || '';
         const translation = item.translation || item.real_meaning || item.meaning || item.explanation || item.ru || item.en || '';
         return {
@@ -660,7 +610,6 @@
             part: item.part || '',
             task: item.task || '',
             activity: item.activity || '',
-            audience: Array.isArray(item.audience) ? item.audience.filter(a => typeof a === 'string') : [],
             followUps: Array.isArray(item.follow_ups) ? item.follow_ups.filter(q => typeof q === 'string' && q.trim()) : [],
             prepSeconds: Number.isFinite(Number(item.prep_seconds)) && Number(item.prep_seconds) > 0 ? Number(item.prep_seconds) : 0,
             speakSeconds: Number.isFinite(Number(item.speak_seconds)) && Number(item.speak_seconds) > 0 ? Number(item.speak_seconds) : 0,
@@ -693,7 +642,6 @@
                 || localStorage.getItem('cosy.dailyLevel')
                 || 'a1';
             this.selectedLevel = clampLevel(this.selectedLevel, this.allowedLevels());
-            this.audience = resolveAudience(this.container);
             // data-track="general" hides exam tasks; "exam" keeps only them. Unset means both.
             const trk = (this.container.getAttribute('data-track') || '').toLowerCase();
             this.track = ['general', 'exam'].includes(trk) ? trk : '';
@@ -828,18 +776,6 @@
                 if (e.key === 'cosy-streak' || e.key === 'practice_streak' || e.key === 'cosy-last-practice' || e.key === 'dc_last_completed') {
                     this.updateStreakUI();
                 }
-                if (e.key === 'cosy_audience_preference') {
-                    this.audience = resolveAudience(this.container);
-                    this.loadAllCategories().then(() => this.renderContent());
-                }
-            });
-
-            // The site-wide audience engine announces a change; reload the prompts for the new age.
-            document.addEventListener('cosyAudienceChanged', () => {
-                const next = resolveAudience(this.container);
-                if (next === this.audience) return;
-                this.audience = next;
-                this.loadAllCategories().then(() => this.renderContent());
             });
 
             // The i18n engine announces a switch as cosyLanguageChanged; cosy:langchange is
@@ -990,7 +926,7 @@
                 const isPrompt = config.id === 'speaking' || config.id === 'writing';
                 const levelAware = isPrompt;
                 const pickFrom = (list) => (levelAware
-                    ? pickItemForLevel(list, this.selectedLevel, dayIdx, this.audience, this.track)
+                    ? pickItemForLevel(list, this.selectedLevel, dayIdx, this.track)
                     : list[dayIdx % list.length]);
                 let rawItem = null;
                 const remoteList = await fetchCategoryData(this.lang, config.id);
@@ -1010,7 +946,7 @@
 
                 const item = this.categoryData[tab.id] || {
                     text: t('strip_content_unavailable', 'Content unavailable.'),
-                    translation: '', meta: '', raw: null, audience: [], followUps: []
+                    translation: '', meta: '', raw: null, followUps: []
                 };
                 const chrome = this.chrome();
                 const hasTranslation = Boolean(item.translation);
@@ -1069,12 +1005,6 @@
                 ` : '';
 
                 const isVocab = Boolean(tab.calendar);
-                // The age is chosen outside the strip (data-audience or the site-wide preference),
-                // so say when the nearest card is tagged for a different age.
-                const audienceFallback = this.audience
-                    && item.audience.length && !item.audience.includes(this.audience)
-                    ? t('strip_audience_fallback', 'No card for this age at this level yet, so this is the closest match.')
-                    : '';
                 const answerId = `${this.uniqueId}_answer_${tab.id}`;
                 const translationButtonHTML = hasTranslation ? `
                     <button type="button" class="daily-strip-toggle-translation-btn" data-target="${this.uniqueId}_trans_${tab.id}">
@@ -1101,7 +1031,6 @@
                     ${chipsHTML}
                     <div class="daily-strip-content-main">
                         <p class="daily-strip-prompt">${this.escapeHTML(item.text)}</p>
-                        ${audienceFallback ? `<p class="daily-strip-audience-note">${this.escapeHTML(audienceFallback)}</p>` : ''}
                         ${revealHTML}
                         ${answerBlockHTML}
                         ${followUpsHTML}
@@ -1371,9 +1300,6 @@
         getLocalFallback,
         formatDuration,
         DAILY_SCHEDULE,
-        AUDIENCE_ALIASES,
-        audiencePreference,
-        resolveAudience,
         BAND_ORDER,
         LEVEL_LABELS,
         LEVELS_BY_LANG,

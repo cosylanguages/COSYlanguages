@@ -82,7 +82,7 @@ Everything operational belongs to COSYevents:
 - code of conduct, safeguarding, accessibility and inclusion notes;
 - club formats and rituals;
 - post-session notes, reviews and recaps;
-- teen and adult separation, and the age policy.
+- the adults-only policy.
 
 COSYlanguages may keep the home teaser, a short "why clubs matter" paragraph and
 a link. It must not keep a schedule, host biography, signup form or review.

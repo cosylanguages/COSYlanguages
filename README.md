@@ -59,7 +59,7 @@ Every daily element stays in the repository that owns it; the pages link out to 
   questions", …) come from `data/ui/<lang>.json` first, then from
   `data/daily/<lang>/band-guide.json` (14 languages), and finally from the English labels
   in `js/daily-strip.js`. Mount it with `<div data-daily-strip data-lang="en">`;
-  `data-track="exam|general"` filters the prompts and `data-audience` picks the age tier.
+  `data-track="exam|general"` filters the prompts.
   `data-slots="word,verb,verb-prep,idiom,speaking,writing,fact"` selects and orders the tabs;
   the language pages show every slot that language publishes. `data-recall="true"` starts
   vocabulary answers hidden behind a "Show answer" control, so the learner retrieves the

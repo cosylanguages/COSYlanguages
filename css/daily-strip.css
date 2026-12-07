@@ -245,14 +245,6 @@
     border-color: var(--cosy-color-sage-dark, #375742);
 }
 
-/* The age is chosen outside the strip; this note explains why a nearby card is shown. */
-.daily-strip-audience-note {
-    margin: 0.35rem 0 0;
-    font-size: 0.8rem;
-    font-style: italic;
-    color: var(--cosy-color-ink-soft, #4A4A4A);
-}
-
 /* The prompt filters wrap on narrow panels. */
 .daily-strip-filters {
     display: flex;

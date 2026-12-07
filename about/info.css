@@ -1,4 +1,4 @@
-/* Shared layout for the about/ information pages: method, teachers, clubs and teens.
+/* Shared layout for the about/ information pages: method, teachers and clubs.
    Token-only so the pages follow the theme; the product identity is set on <body>. */
 
 .info-wrap {

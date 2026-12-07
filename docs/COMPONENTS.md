@@ -59,7 +59,7 @@ Each product owns its stylesheet and loads it itself, after the kernel.
 | Comparative Atlas | `comparative/atlas.css` | `.comp-*`, `.family-badge*`, `.insight-card*`, `.observations-panel*`, `.transfer-tip*` |
 | Comparative Atlas | `comparative/word-explorer.css` | `.we-*` |
 | Coming Soon | `languages/coming-soon.css` | `.coming-soon-cta-*`, `.lang-card*`, `.cs-taster*` |
-| About / community | `about/info.css` | `.info-*` layout for method, teachers, clubs and teens |
+| About / community | `about/info.css` | `.info-*` layout for method, teachers and clubs |
 | Courses | `courses/course-roadmaps.css` | course roadmap layout |
 | Print Studio | `print-studio/print.css` | print artefacts |
 
@@ -98,11 +98,7 @@ deliberately; never add a second copy.
 | `.fpill` | Filter pill |
 | `.modal-overlay` | Modal backdrop |
 | `.search-input` | Search field |
-| `.hero-tag` | Eyebrow tag on a hero, tinted by audience mode |
-| `.hero-h1` | Senior-mode hero heading hook |
-| `.adult-goal-chip` | Goal chip shown in adult mode |
-| `.adult-time-estimate` | Time estimate shown in adult mode |
-| `.teen-speed-chip` | Pace chip shown in teen mode |
+| `.hero-tag` | Eyebrow tag on a hero |
 | `.text-center` | Text-alignment utility |
 | `.full-width` | Full-width utility |
 
