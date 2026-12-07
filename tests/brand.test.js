@@ -6,8 +6,9 @@
  * "Cosy Events" / "Événements Cosy". They had no consumer, but the values were
  * one render away from putting a translated product name in front of a learner.
  * Product names stay as COSYevents, COSYmagazine and the rest of the ecosystem
- * identifiers; code keys remain unchanged. The one exception is the magazine
- * desk "Grammar Made COSY", which uses the brand as a pun.
+ * identifiers; code keys remain unchanged. The exceptions are the approved
+ * brand phrases (the magazine desk and the homepage headline), which use the
+ * brand as a pun.
  */
 
 const test = require('node:test');
@@ -18,9 +19,10 @@ const path = require('node:path');
 const ROOT = path.join(__dirname, '..');
 const DICTIONARY_DIRS = ['data/ui', 'js/i18n'];
 const PRODUCT_KEYS = new Set(['desk_cosy_events', 'cosy_events']);
-// Editorial desk names are the one place a bare COSY is allowed: the magazine
-// desk is a pun on the brand, so it reads "Grammar Made COSY" in every locale.
-const EDITORIAL_KEYS = new Set(['desk_grammar_made_cosy', 'grammar_made_cosy']);
+// Approved brand phrases stand alone on purpose: the magazine desk and the
+// homepage headline are puns on the brand, so they read "Grammar Made COSY"
+// and "COSY, personalised, one-to-one" in every locale that names the brand.
+const BRAND_PHRASE_KEYS = new Set(['desk_grammar_made_cosy', 'grammar_made_cosy', 'why_3_title']);
 const BARE_PRODUCT_NAME = /(^|[^A-Za-z0-9_])COSY([^A-Za-z0-9_]|$)/;
 
 function dictionaries() {
@@ -68,12 +70,12 @@ test('event product labels use the COSYevents identifier', () => {
 test('interface dictionaries contain no bare umbrella label', () => {
     for (const file of dictionaries()) {
         const data = JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'));
-        const editorial = new Set();
+        const approved = new Set();
         walkEntries(data, (key, value) => {
-            if (EDITORIAL_KEYS.has(key) && typeof value === 'string') editorial.add(value);
+            if (BRAND_PHRASE_KEYS.has(key) && typeof value === 'string') approved.add(value);
         });
         walkStrings(data, value => {
-            if (editorial.has(value)) return;
+            if (approved.has(value)) return;
             assert.doesNotMatch(value, BARE_PRODUCT_NAME, `${file}: "${value}" contains a bare product label`);
         });
     }

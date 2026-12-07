@@ -125,8 +125,12 @@ Do not translate a product name into phrases such as "Cosy Events" or
 "Événements Cosy". "Cosy" may still be used as an ordinary adjective in prose
 ("a cosy club"), but it is not a product name.
 
-The magazine desk `Grammar Made COSY` is the one editorial name that carries
-the brand in uppercase; its key stays `grammar_made_cosy`.
+Approved brand phrases carry the brand in uppercase and stand alone on
+purpose: the magazine desk `Grammar Made COSY` (key `grammar_made_cosy`), the
+homepage headline `COSY, personalised, one-to-one`, the A1 lesson
+`Making It COSY`, the COSYworld shop `COSY Bakery` and the `COSY Immersion`
+design term. `tests/brand.test.js` allowlists them; do not add more without a
+matching entry.
 
 Code identifiers are separate and must stay: `window.COSY`, `COSY_*`,
 `cosy_*`, DOM ids and classes, storage keys, `cosy-theme.js` and the
