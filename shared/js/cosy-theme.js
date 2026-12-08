@@ -38,7 +38,7 @@
     });
     var metas = document.querySelectorAll('meta[name="theme-color"]');
     for (var i = 0; i < metas.length; i++) {
-      metas[i].setAttribute('content', '#f6f0e3');
+      metas[i].setAttribute('content', '#FAF7F2');
     }
   }
 

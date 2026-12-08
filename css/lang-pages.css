@@ -34,7 +34,7 @@
   --bg-tone-6:   var(--cosy-color-cream);
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
   --cream:       #121814;
   --cream-dark:  #18221b;
   --ink:         #f1f5f9;
@@ -309,7 +309,7 @@ main {
   margin-bottom: .45rem;
 }
 
-html[data-theme="dark"] .sec-tag, body.theme-dark .sec-tag {
+html[data-theme="cosy-dark-disabled"] .sec-tag, body.cosy-dark-disabled .sec-tag {
   color: #93c5fd;
 }
 
@@ -443,7 +443,7 @@ html[data-theme="dark"] .sec-tag, body.theme-dark .sec-tag {
   gap: .3rem;
 }
 
-html[data-theme="dark"] .sc-action, body.theme-dark .sc-action {
+html[data-theme="cosy-dark-disabled"] .sc-action, body.cosy-dark-disabled .sc-action {
   color: #93c5fd;
 }
 
@@ -504,7 +504,7 @@ html[data-theme="dark"] .sc-action, body.theme-dark .sc-action {
   gap: 0.3rem;
 }
 
-html[data-theme="dark"] .pec-action, body.theme-dark .pec-action {
+html[data-theme="cosy-dark-disabled"] .pec-action, body.cosy-dark-disabled .pec-action {
   color: #93c5fd;
 }
 
@@ -651,7 +651,7 @@ html[data-theme="dark"] .pec-action, body.theme-dark .pec-action {
   margin-top: .3rem;
 }
 
-html[data-theme="dark"] .rc-link, body.theme-dark .rc-link {
+html[data-theme="cosy-dark-disabled"] .rc-link, body.cosy-dark-disabled .rc-link {
   color: #93c5fd;
 }
 
@@ -707,7 +707,7 @@ html[data-theme="dark"] .rc-link, body.theme-dark .rc-link {
   color: var(--accent-ink, var(--cosy-ink-sage));
 }
 
-html[data-theme="dark"] .mc-link, body.theme-dark .mc-link {
+html[data-theme="cosy-dark-disabled"] .mc-link, body.cosy-dark-disabled .mc-link {
   color: #93c5fd;
 }
 

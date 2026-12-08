@@ -100,8 +100,8 @@ body.cosy-contact-open {
   overflow: hidden;
 }
 
-html[data-theme="dark"] .cosy-contact-close,
-body.theme-dark .cosy-contact-close {
+html[data-theme="cosy-dark-disabled"] .cosy-contact-close,
+body.cosy-dark-disabled .cosy-contact-close {
   background: rgba(255, 255, 255, 0.1);
 }
 

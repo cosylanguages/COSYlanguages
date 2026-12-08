@@ -64,8 +64,8 @@
   gap: 1rem;
 }
 
-html[data-theme="dark"] .cosy-navbar,
-body.theme-dark .cosy-navbar {
+html[data-theme="cosy-dark-disabled"] .cosy-navbar,
+body.cosy-dark-disabled .cosy-navbar {
   background: rgba(22, 26, 23, 0.95) !important;
   border-color: #323A34 !important;
 }
@@ -293,10 +293,10 @@ body.theme-dark .cosy-navbar {
   overflow-y: auto;
 }
 
-html[data-theme="dark"] .cosy-mobile-drawer,
-body.theme-dark .cosy-mobile-drawer,
-html[data-theme="dark"] #cosy-mobile-menu,
-body.theme-dark #cosy-mobile-menu {
+html[data-theme="cosy-dark-disabled"] .cosy-mobile-drawer,
+body.cosy-dark-disabled .cosy-mobile-drawer,
+html[data-theme="cosy-dark-disabled"] #cosy-mobile-menu,
+body.cosy-dark-disabled #cosy-mobile-menu {
   background: #1a1f1a;
   border-color: #323A34;
 }
@@ -608,14 +608,14 @@ body.theme-dark #cosy-mobile-menu {
   }
 }
 
-html[data-theme="dark"] .cosy-lang-menu-btn,
-body.theme-dark .cosy-lang-menu-btn {
+html[data-theme="cosy-dark-disabled"] .cosy-lang-menu-btn,
+body.cosy-dark-disabled .cosy-lang-menu-btn {
   border-color: #323A34;
   color: #f0f4f1;
 }
 
-html[data-theme="dark"] .cosy-lang-menu-btn:hover,
-body.theme-dark .cosy-lang-menu-btn:hover {
+html[data-theme="cosy-dark-disabled"] .cosy-lang-menu-btn:hover,
+body.cosy-dark-disabled .cosy-lang-menu-btn:hover {
   background: #2a342c;
   color: #86efac;
 }
@@ -630,8 +630,8 @@ body.theme-dark .cosy-lang-menu-btn:hover {
   border-radius: 4px;
 }
 
-html[data-theme="dark"] .cosy-pinned-lang-label,
-body.theme-dark .cosy-pinned-lang-label {
+html[data-theme="cosy-dark-disabled"] .cosy-pinned-lang-label,
+body.cosy-dark-disabled .cosy-pinned-lang-label {
   background: #2a382c;
   color: #86efac;
 }
@@ -658,8 +658,8 @@ body.theme-dark .cosy-pinned-lang-label {
   display: none !important;
 }
 
-html[data-theme="dark"] .cosy-lang-panel,
-body.theme-dark .cosy-lang-panel {
+html[data-theme="cosy-dark-disabled"] .cosy-lang-panel,
+body.cosy-dark-disabled .cosy-lang-panel {
   background: #1a1f1a;
   border-color: #323A34;
   color: #f0f4f1;
@@ -683,8 +683,8 @@ body.theme-dark .cosy-lang-panel {
   color: var(--ink-soft, #666);
 }
 
-html[data-theme="dark"] .cosy-lang-panel-title,
-body.theme-dark .cosy-lang-panel-title {
+html[data-theme="cosy-dark-disabled"] .cosy-lang-panel-title,
+body.cosy-dark-disabled .cosy-lang-panel-title {
   color: #a0aec0;
 }
 
@@ -727,10 +727,10 @@ body.theme-dark .cosy-lang-panel-title {
   outline: none;
 }
 
-html[data-theme="dark"] .cosy-lang-row:hover,
-html[data-theme="dark"] .cosy-lang-row:focus-visible,
-body.theme-dark .cosy-lang-row:hover,
-body.theme-dark .cosy-lang-row:focus-visible {
+html[data-theme="cosy-dark-disabled"] .cosy-lang-row:hover,
+html[data-theme="cosy-dark-disabled"] .cosy-lang-row:focus-visible,
+body.cosy-dark-disabled .cosy-lang-row:hover,
+body.cosy-dark-disabled .cosy-lang-row:focus-visible {
   background: #2a342c;
 }
 
@@ -739,8 +739,8 @@ body.theme-dark .cosy-lang-row:focus-visible {
   font-weight: 700;
 }
 
-html[data-theme="dark"] .cosy-lang-row.is-pinned,
-body.theme-dark .cosy-lang-row.is-pinned {
+html[data-theme="cosy-dark-disabled"] .cosy-lang-row.is-pinned,
+body.cosy-dark-disabled .cosy-lang-row.is-pinned {
   background: #233426;
 }
 
@@ -763,8 +763,8 @@ body.theme-dark .cosy-lang-row.is-pinned {
   color: var(--ink, #2a2a2a);
 }
 
-html[data-theme="dark"] .cosy-lang-name,
-body.theme-dark .cosy-lang-name {
+html[data-theme="cosy-dark-disabled"] .cosy-lang-name,
+body.cosy-dark-disabled .cosy-lang-name {
   color: #f0f4f1;
 }
 
@@ -773,8 +773,8 @@ body.theme-dark .cosy-lang-name {
   color: var(--ink-soft, #666);
 }
 
-html[data-theme="dark"] .cosy-lang-native,
-body.theme-dark .cosy-lang-native {
+html[data-theme="cosy-dark-disabled"] .cosy-lang-native,
+body.cosy-dark-disabled .cosy-lang-native {
   color: #a0aec0;
 }
 
@@ -826,10 +826,10 @@ body.theme-dark .cosy-lang-native {
   outline-offset: 2px;
 }
 
-html[data-theme="dark"] .theme-toggle-btn:hover,
-html[data-theme="dark"] .cosy-theme-btn:hover,
-body.theme-dark .theme-toggle-btn:hover,
-body.theme-dark .cosy-theme-btn:hover {
+html[data-theme="cosy-dark-disabled"] .theme-toggle-btn:hover,
+html[data-theme="cosy-dark-disabled"] .cosy-theme-btn:hover,
+body.cosy-dark-disabled .theme-toggle-btn:hover,
+body.cosy-dark-disabled .cosy-theme-btn:hover {
   background: #2a342c;
 }
 
@@ -863,8 +863,8 @@ body.theme-dark .cosy-theme-btn:hover {
   transition: width 0.1s linear;
 }
 
-html[data-theme="dark"] .cosy-scroll-progress-bar,
-body.theme-dark .cosy-scroll-progress-bar {
+html[data-theme="cosy-dark-disabled"] .cosy-scroll-progress-bar,
+body.cosy-dark-disabled .cosy-scroll-progress-bar {
   background: var(--sage-dark, #86efac);
 }
 

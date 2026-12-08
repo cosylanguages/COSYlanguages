@@ -93,57 +93,57 @@
 }
 
 /* Dark mode: accents used as text need a light ink, pale tints become deep tints. */
-html[data-theme="dark"] [data-lang-theme="ba"],
-html.theme-dark [data-lang-theme="ba"],
-body.theme-dark[data-lang-theme="ba"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="ba"],
+html.cosy-dark-disabled [data-lang-theme="ba"],
+body.cosy-dark-disabled[data-lang-theme="ba"] {
   --accent-ink: #F0A585;
   --accent-pale: #3A221A;
 }
-html[data-theme="dark"] [data-lang-theme="br"],
-html.theme-dark [data-lang-theme="br"],
-body.theme-dark[data-lang-theme="br"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="br"],
+html.cosy-dark-disabled [data-lang-theme="br"],
+body.cosy-dark-disabled[data-lang-theme="br"] {
   --accent-ink: #A8C4AB;
   --accent-pale: #1F2A21;
 }
-html[data-theme="dark"] [data-lang-theme="de"],
-html.theme-dark [data-lang-theme="de"],
-body.theme-dark[data-lang-theme="de"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="de"],
+html.cosy-dark-disabled [data-lang-theme="de"],
+body.cosy-dark-disabled[data-lang-theme="de"] {
   --accent-ink: #A8BCF0;
   --accent-pale: #1A1F2E;
 }
-html[data-theme="dark"] [data-lang-theme="el"],
-html.theme-dark [data-lang-theme="el"],
-body.theme-dark[data-lang-theme="el"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="el"],
+html.cosy-dark-disabled [data-lang-theme="el"],
+body.cosy-dark-disabled[data-lang-theme="el"] {
   --accent-ink: #CBA8E8;
   --accent-pale: #241A2E;
 }
-html[data-theme="dark"] [data-lang-theme="en"],
-html.theme-dark [data-lang-theme="en"],
-body.theme-dark[data-lang-theme="en"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="en"],
+html.cosy-dark-disabled [data-lang-theme="en"],
+body.cosy-dark-disabled[data-lang-theme="en"] {
   --accent-ink: #93B4F5;
   --accent-pale: #182029;
 }
-html[data-theme="dark"] [data-lang-theme="es"],
-html.theme-dark [data-lang-theme="es"],
-body.theme-dark[data-lang-theme="es"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="es"],
+html.cosy-dark-disabled [data-lang-theme="es"],
+body.cosy-dark-disabled[data-lang-theme="es"] {
   --accent-ink: #F0A585;
   --accent-pale: #3A221A;
 }
-html[data-theme="dark"] [data-lang-theme="fr"],
-html.theme-dark [data-lang-theme="fr"],
-body.theme-dark[data-lang-theme="fr"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="fr"],
+html.cosy-dark-disabled [data-lang-theme="fr"],
+body.cosy-dark-disabled[data-lang-theme="fr"] {
   --accent-ink: #E8A8C0;
   --accent-pale: #2E1A22;
 }
-html[data-theme="dark"] [data-lang-theme="it"],
-html.theme-dark [data-lang-theme="it"],
-body.theme-dark[data-lang-theme="it"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="it"],
+html.cosy-dark-disabled [data-lang-theme="it"],
+body.cosy-dark-disabled[data-lang-theme="it"] {
   --accent-ink: #A8C4AB;
   --accent-pale: #1F2A21;
 }
-html[data-theme="dark"] [data-lang-theme="ru"],
-html.theme-dark [data-lang-theme="ru"],
-body.theme-dark[data-lang-theme="ru"] {
+html[data-theme="cosy-dark-disabled"] [data-lang-theme="ru"],
+html.cosy-dark-disabled [data-lang-theme="ru"],
+body.cosy-dark-disabled[data-lang-theme="ru"] {
   --accent-ink: #A8BCF0;
   --accent-pale: #1A1F2E;
 }

@@ -46,7 +46,7 @@
     --sensitive-tag-color: #B91C1C;
 }
 
-html[data-theme="dark"], body.theme-dark {
+html[data-theme="cosy-dark-disabled"], body.cosy-dark-disabled {
     /* COSY Button System Dark Overrides */
 
     /* Dictionary Panel Dark Overrides */
@@ -73,8 +73,8 @@ html[data-theme="dark"], body.theme-dark {
   gap: 1rem;
 }
 
-html[data-theme="dark"] #cosy-nav,
-body.theme-dark #cosy-nav {
+html[data-theme="cosy-dark-disabled"] #cosy-nav,
+body.cosy-dark-disabled #cosy-nav {
   background: rgba(22, 26, 23, 0.95);
   border-color: #323A34;
 }
@@ -784,8 +784,8 @@ body.page-privacy .wa-fab,
   transition: opacity 0.18s ease, transform 0.18s ease;
 }
 
-html[data-theme="dark"] .back-to-top-label,
-body.theme-dark .back-to-top-label {
+html[data-theme="cosy-dark-disabled"] .back-to-top-label,
+body.cosy-dark-disabled .back-to-top-label {
   background: var(--cosy-color-surface-raised);
   color: var(--cosy-color-ink);
   border: 1px solid var(--cosy-color-border-hover);
@@ -918,8 +918,8 @@ body.theme-dark .back-to-top-label {
   box-shadow: var(--shadow-sm);
 }
 
-html[data-theme="dark"] .cosy-dot-tooltip,
-body.theme-dark .cosy-dot-tooltip {
+html[data-theme="cosy-dark-disabled"] .cosy-dot-tooltip,
+body.cosy-dark-disabled .cosy-dot-tooltip {
   background: var(--cosy-color-surface-raised);
   color: var(--cosy-color-ink);
   border: 1px solid var(--cosy-color-border-hover);

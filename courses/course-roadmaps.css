@@ -120,11 +120,11 @@
 
 /* The pale first stop has no dark counterpart in the light literal, so under a
    dark theme the ramp would run light-to-dark with light text on its light end. */
-html[data-theme="dark"] .decision-side-card.necessary {
+html[data-theme="cosy-dark-disabled"] .decision-side-card.necessary {
   background: linear-gradient(145deg, var(--cosy-color-sage-mist) 0%, var(--cosy-color-surface) 100%);
 }
 
-html[data-theme="dark"] .decision-side-card.alternative {
+html[data-theme="cosy-dark-disabled"] .decision-side-card.alternative {
   background: linear-gradient(145deg, var(--cosy-color-plum-light) 0%, var(--cosy-color-surface) 100%);
 }
 
@@ -363,37 +363,37 @@ html[data-theme="dark"] .decision-side-card.alternative {
 /* ── Dark mode: cards that were hard-coded light ──
    The hero and decision cards used cream/white gradients while their text
    follows --ink, so in dark mode they rendered light text on a light card. */
-html[data-theme="dark"] .decision-side-card.necessary,
-body.theme-dark .decision-side-card.necessary {
+html[data-theme="cosy-dark-disabled"] .decision-side-card.necessary,
+body.cosy-dark-disabled .decision-side-card.necessary {
   background: linear-gradient(145deg, #1C2A1F 0%, #222B22 100%);
   border-color: #3F6B4B;
 }
 
-html[data-theme="dark"] .decision-side-card.alternative,
-body.theme-dark .decision-side-card.alternative {
+html[data-theme="cosy-dark-disabled"] .decision-side-card.alternative,
+body.cosy-dark-disabled .decision-side-card.alternative {
   background: linear-gradient(145deg, #2D1A15 0%, #222B22 100%);
   border-color: #7A4A3A;
 }
 
-html[data-theme="dark"] .decision-side-card.necessary .decision-side-title,
-body.theme-dark .decision-side-card.necessary .decision-side-title {
+html[data-theme="cosy-dark-disabled"] .decision-side-card.necessary .decision-side-title,
+body.cosy-dark-disabled .decision-side-card.necessary .decision-side-title {
   color: #8FBF95;
 }
 
-html[data-theme="dark"] .decision-side-card.alternative .decision-side-title,
-body.theme-dark .decision-side-card.alternative .decision-side-title {
+html[data-theme="cosy-dark-disabled"] .decision-side-card.alternative .decision-side-title,
+body.cosy-dark-disabled .decision-side-card.alternative .decision-side-title {
   color: #F0906B;
 }
 
-html[data-theme="dark"] .visual-timeline-track::before,
-body.theme-dark .visual-timeline-track::before {
+html[data-theme="cosy-dark-disabled"] .visual-timeline-track::before,
+body.cosy-dark-disabled .visual-timeline-track::before {
   background: linear-gradient(180deg, var(--course-accent, #416B49) 0%, #2D3A2F 100%);
 }
 
-html[data-theme="dark"] .timeline-card-header,
-html[data-theme="dark"] .card-breakdown-box,
-body.theme-dark .timeline-card-header,
-body.theme-dark .card-breakdown-box {
+html[data-theme="cosy-dark-disabled"] .timeline-card-header,
+html[data-theme="cosy-dark-disabled"] .card-breakdown-box,
+body.cosy-dark-disabled .timeline-card-header,
+body.cosy-dark-disabled .card-breakdown-box {
   border-color: rgba(255, 255, 255, 0.12);
 }
 
@@ -463,8 +463,8 @@ body.theme-dark .card-breakdown-box {
   margin-top: 0.75rem;
 }
 
-html[data-theme="dark"] .level-coverage-table thead th,
-body.theme-dark .level-coverage-table thead th {
+html[data-theme="cosy-dark-disabled"] .level-coverage-table thead th,
+body.cosy-dark-disabled .level-coverage-table thead th {
   background: var(--cosy-color-surface, #1C1917);
 }
 

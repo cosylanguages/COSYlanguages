@@ -1020,28 +1020,28 @@ body.embedded-mode main {
   background: #ffeb3b;
 }
 
-html[data-theme="dark"] body, body.theme-dark {
+html[data-theme="cosy-dark-disabled"] body, body.cosy-dark-disabled {
   background: var(--cream);
   color: var(--ink);
 }
 
-html[data-theme="dark"] .question-card-mobile,
-html[data-theme="dark"] .game-card,
-html[data-theme="dark"] .game-setup-sheet,
-html[data-theme="dark"] .ff-topic-card,
-html[data-theme="dark"] .oa-statement,
-html[data-theme="dark"] .le-card,
-body.theme-dark .question-card-mobile,
-body.theme-dark .game-card,
-body.theme-dark .game-setup-sheet,
-body.theme-dark .ff-topic-card,
-body.theme-dark .oa-statement,
-body.theme-dark .le-card {
+html[data-theme="cosy-dark-disabled"] .question-card-mobile,
+html[data-theme="cosy-dark-disabled"] .game-card,
+html[data-theme="cosy-dark-disabled"] .game-setup-sheet,
+html[data-theme="cosy-dark-disabled"] .ff-topic-card,
+html[data-theme="cosy-dark-disabled"] .oa-statement,
+html[data-theme="cosy-dark-disabled"] .le-card,
+body.cosy-dark-disabled .question-card-mobile,
+body.cosy-dark-disabled .game-card,
+body.cosy-dark-disabled .game-setup-sheet,
+body.cosy-dark-disabled .ff-topic-card,
+body.cosy-dark-disabled .oa-statement,
+body.cosy-dark-disabled .le-card {
   background: #222b22;
 }
 
-html[data-theme="dark"] .mobile-nav,
-body.theme-dark .mobile-nav {
+html[data-theme="cosy-dark-disabled"] .mobile-nav,
+body.cosy-dark-disabled .mobile-nav {
   background: rgba(26,31,26,.97);
 }
 

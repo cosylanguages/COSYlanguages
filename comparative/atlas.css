@@ -433,24 +433,24 @@
 }
 
 /* Dark mode overrides for family badges */
-html[data-theme="dark"] .family-badge-germanic,
-body.theme-dark .family-badge-germanic { background: #15241B; color: #64B574; }
-html[data-theme="dark"] .family-badge-romance,
-body.theme-dark .family-badge-romance { background: #2D1A15; color: #E57373; }
-html[data-theme="dark"] .family-badge-slavic,
-body.theme-dark .family-badge-slavic { background: #1A202D; color: #7986CB; }
-html[data-theme="dark"] .family-badge-hellenic,
-body.theme-dark .family-badge-hellenic { background: #141A29; color: #64B5F6; }
-html[data-theme="dark"] .family-badge-armenian,
-body.theme-dark .family-badge-armenian { background: #26201A; color: #FFB74D; }
-html[data-theme="dark"] .family-badge-kartvelian,
-body.theme-dark .family-badge-kartvelian { background: #2D2417; color: #FFD54F; }
-html[data-theme="dark"] .family-badge-turkic,
-body.theme-dark .family-badge-turkic { background: #1F2720; color: #81C784; }
-html[data-theme="dark"] .family-badge-celtic,
-body.theme-dark .family-badge-celtic { background: #2D1515; color: #E57373; }
-html[data-theme="dark"] .family-badge-uralic,
-body.theme-dark .family-badge-uralic { background: #18222A; color: #4FC3F7; }
+html[data-theme="cosy-dark-disabled"] .family-badge-germanic,
+body.cosy-dark-disabled .family-badge-germanic { background: #15241B; color: #64B574; }
+html[data-theme="cosy-dark-disabled"] .family-badge-romance,
+body.cosy-dark-disabled .family-badge-romance { background: #2D1A15; color: #E57373; }
+html[data-theme="cosy-dark-disabled"] .family-badge-slavic,
+body.cosy-dark-disabled .family-badge-slavic { background: #1A202D; color: #7986CB; }
+html[data-theme="cosy-dark-disabled"] .family-badge-hellenic,
+body.cosy-dark-disabled .family-badge-hellenic { background: #141A29; color: #64B5F6; }
+html[data-theme="cosy-dark-disabled"] .family-badge-armenian,
+body.cosy-dark-disabled .family-badge-armenian { background: #26201A; color: #FFB74D; }
+html[data-theme="cosy-dark-disabled"] .family-badge-kartvelian,
+body.cosy-dark-disabled .family-badge-kartvelian { background: #2D2417; color: #FFD54F; }
+html[data-theme="cosy-dark-disabled"] .family-badge-turkic,
+body.cosy-dark-disabled .family-badge-turkic { background: #1F2720; color: #81C784; }
+html[data-theme="cosy-dark-disabled"] .family-badge-celtic,
+body.cosy-dark-disabled .family-badge-celtic { background: #2D1515; color: #E57373; }
+html[data-theme="cosy-dark-disabled"] .family-badge-uralic,
+body.cosy-dark-disabled .family-badge-uralic { background: #18222A; color: #4FC3F7; }
 
 /* ─── Insight Card Component ─── */
 .insight-card {
@@ -464,8 +464,8 @@ body.theme-dark .family-badge-uralic { background: #18222A; color: #4FC3F7; }
   box-shadow: var(--shadow-sm, 0 2px 8px rgba(46, 74, 51, 0.08));
 }
 
-html[data-theme="dark"] .insight-card,
-body.theme-dark .insight-card {
+html[data-theme="cosy-dark-disabled"] .insight-card,
+body.cosy-dark-disabled .insight-card {
   background: var(--honey-pale, #2D2417);
   border-color: rgba(255, 255, 255, 0.12);
 }
@@ -497,8 +497,8 @@ body.theme-dark .insight-card {
   margin: 0;
 }
 
-html[data-theme="dark"] .insight-card-title,
-body.theme-dark .insight-card-title {
+html[data-theme="cosy-dark-disabled"] .insight-card-title,
+body.cosy-dark-disabled .insight-card-title {
   color: #FBEBC0;
 }
 
@@ -587,8 +587,8 @@ body.theme-dark .insight-card-title {
   box-shadow: var(--shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.04));
 }
 
-html[data-theme="dark"] .observations-panel,
-body.theme-dark .observations-panel {
+html[data-theme="cosy-dark-disabled"] .observations-panel,
+body.cosy-dark-disabled .observations-panel {
   background: #1D232A;
   border-color: rgba(255, 255, 255, 0.12);
   border-left-color: #81C784;
@@ -614,8 +614,8 @@ body.theme-dark .observations-panel {
   margin: 0;
 }
 
-html[data-theme="dark"] .observations-panel-title,
-body.theme-dark .observations-panel-title {
+html[data-theme="cosy-dark-disabled"] .observations-panel-title,
+body.cosy-dark-disabled .observations-panel-title {
   color: #A5D6A7;
 }
 
