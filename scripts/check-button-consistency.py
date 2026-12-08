@@ -26,17 +26,17 @@ DEFAULT_ROOT = "/workspace/repos"
 
 # (relative css file, selector substring) of the default primary button per repo.
 TARGETS = {
-    "COSYdata":          ("shared/handmade.css", ".dh-btn"),
-    "COSYevents":        ("shared/css/calendar.css", ".btn-primary"),
-    "COSYgames":         ("shared/css/games.css", ".btn-start-game"),
-    "COSYlanguages":     ("css/components.css", ".btn-primary"),
-    "COSYmagazine":      ("css/components.css", ".btn-primary"),
-    "COSYmanuals":       ("shared/styles/components.css", ".btn"),
-    "COSYplatform":      ("shared/styles/style.css", ".btn"),
-    "COSYplatform-source": ("shared/styles/style.css", ".btn"),
-    "COSYpractice":      ("css/practice-new.css", ".btn-primary"),
-    "COSYtools":         ("shared/css/components.css", ".btn-primary"),
-    "COSYworld":         ("css/cosy-world.css", ".btn-primary"),
+    "COSYdata":          [("shared/handmade.css", ".dh-btn")],
+    "COSYevents":        [("shared/css/calendar.css", ".btn-primary")],
+    "COSYgames":         [("shared/css/games.css", ".btn-start-game")],
+    "COSYlanguages":     [("css/components.css", ".btn-primary")],
+    "COSYmagazine":      [("css/components.css", ".btn-primary")],
+    "COSYmanuals":       [("shared/styles/components.css", ".btn")],
+    "COSYplatform":      [("shared/styles/style.css", ".btn"), ("shared/css/editorial.css", ".btn")],
+    "COSYplatform-source": [("shared/styles/style.css", ".btn")],
+    "COSYpractice":      [("css/practice-new.css", ".btn-primary")],
+    "COSYtools":         [("shared/css/components.css", ".btn-primary")],
+    "COSYworld":         [("css/cosy-world.css", ".btn-primary")],
 }
 
 RADIUS_OK = ("100px", "999px", "9999px", "var(--cosy-radius-full", "var(--radius-pill",
@@ -45,6 +45,8 @@ WEIGHT_OK = ("700", "bold", "var(--cosy-font-weight-bold", "var(--btn-weight",
              "var(--btn-primary-weight")
 PADDING_OK = ("0 28px", "var(--btn-padding", "var(--btn-primary-padding")
 FONTSIZE_OK = ("1rem", "var(--cosy-font-size-base", "var(--btn-font-size")
+# Handmade signature: soft shadow + crisp 2px bottom lip (or the raised token).
+SHADOW_OK = ("0 2px 0", "--cosy-shadow-raised", "--btn-primary-shadow")
 
 
 def strip_comments(src):
@@ -88,17 +90,25 @@ def check_value(value, allowed):
 
 def audit(root):
     rows = []
-    for repo, (rel, sel) in TARGETS.items():
-        path = os.path.join(root, repo, rel)
-        if not os.path.exists(path):
-            rows.append({"repo": repo, "file": rel, "status": "missing", "props": {}})
+    for repo, targets in TARGETS.items():
+        merged = {}
+        missing = []
+        for rel, sel in targets:
+            path = os.path.join(root, repo, rel)
+            if not os.path.exists(path):
+                missing.append(rel)
+                continue
+            merged.update(effective(sel, open(path, encoding="utf-8", errors="replace").read()))
+        if not merged and missing:
+            rows.append({"repo": repo, "file": ", ".join(missing), "status": "missing", "props": {}})
             continue
-        decl = effective(sel, open(path, encoding="utf-8", errors="replace").read())
+        decl = merged
         props = {
             "border-radius": (decl.get("border-radius"), check_value(decl.get("border-radius"), RADIUS_OK)),
             "font-weight": (decl.get("font-weight"), check_value(decl.get("font-weight"), WEIGHT_OK)),
             "padding": (decl.get("padding"), check_value(decl.get("padding"), PADDING_OK)),
             "font-size": (decl.get("font-size"), check_value(decl.get("font-size"), FONTSIZE_OK)),
+            "box-shadow": (decl.get("box-shadow"), check_value(decl.get("box-shadow"), SHADOW_OK)),
         }
         status = "ok" if all(s in ("ok", "unset") for _, s in props.values()) else "drift"
         rows.append({"repo": repo, "file": rel, "status": status, "props": props})
