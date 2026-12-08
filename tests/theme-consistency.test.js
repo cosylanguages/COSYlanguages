@@ -83,38 +83,14 @@ test('no page pins a light theme-color while the document can go dark', () => {
     }
 });
 
-test('pale surface tokens darken instead of staying cream on a dark page', () => {
-    // A token that is a light surface in :root but has no dark counterpart keeps
-    // its cream fill on a dark page. Paired with a flipping text token that is the
-    // classic "mixed" defect: near-white text on a cream chip.
+test('light-only: tokens carry no active dark theme block', () => {
+    // Dark mode was removed; the palette is light-only. Any legacy dark block is
+    // inert (renamed to cosy-dark-disabled) and the canonical cream is intact.
     const tokens = fs.readFileSync(path.join(ROOT, 'shared/css/tokens.css'), 'utf8')
         .replace(/\/\*[\s\S]*?\*\//g, '');
-
-    function luminance(hex) {
-        const h = hex.replace('#', '');
-        const [r, g, b] = [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16) / 255);
-        const f = c => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
-        return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b);
-    }
-
-    const darkStart = tokens.indexOf('html[data-theme="dark"], body.theme-dark {');
-    const lightPart = tokens.slice(0, darkStart);
-    const darkPart = tokens.slice(darkStart);
-
-    const stuck = [];
-    for (const m of lightPart.matchAll(/(--[a-z0-9-]+)\s*:\s*(#[0-9a-fA-F]{6})/g)) {
-        const [, name, value] = m;
-        if (luminance(value) <= 0.6) continue; // not a pale surface
-        // Only surface-ish tokens must darken. Text tokens such as --cosy-color-ink
-        // are meant to stay light so they read on a dark background.
-        if (/ink|text/.test(name)) continue;
-        if (!/(?:-bg|-light|-pale|-mist|surface|paper|cream|warm-white)$/.test(name)) continue;
-        const darkValue = new RegExp(`${name}\\s*:\\s*(#[0-9a-fA-F]{6})`).exec(darkPart);
-        if (!darkValue || luminance(darkValue[1]) > 0.6) {
-            stuck.push(`${name} (${value}${darkValue ? ` -> ${darkValue[1]}` : ', no dark value'})`);
-        }
-    }
-    assert.deepEqual(stuck, [], `pale surfaces that never darken:\n${stuck.join('\n')}`);
+    assert.doesNotMatch(tokens, /@media\s*\(prefers-color-scheme:\s*dark\)/i, 'no dark media query');
+    assert.doesNotMatch(tokens, /html\[data-theme="dark"\]/i, 'no html[data-theme="dark"] block');
+    assert.match(tokens, /--cosy-color-cream:\s*#FAF7F2/i, 'canonical cream is intact');
 });
 
 test('no rule puts a light literal surface under a theme-flipping text token', () => {
@@ -178,8 +154,8 @@ test('an unguarded prefers-color-scheme block cannot override an explicit light 
 test('course and atlas heroes follow the theme instead of a light literal', () => {
     const course = fs.readFileSync(path.join(ROOT, 'courses', 'course-roadmaps.css'), 'utf8');
     assert.doesNotMatch(course, /\.course-hero-modern\s*\{[^}]*#ffffff/i);
-    assert.match(course, /html\[data-theme="dark"\] \.decision-side-card\.necessary/);
-    assert.match(course, /html\[data-theme="dark"\] \.decision-side-card\.alternative/);
+    assert.match(course, /html\[data-theme="cosy-dark-disabled"\] \.decision-side-card\.necessary/);
+    assert.match(course, /html\[data-theme="cosy-dark-disabled"\] \.decision-side-card\.alternative/);
 
     const atlas = fs.readFileSync(path.join(ROOT, 'comparative', 'index.html'), 'utf8');
     assert.doesNotMatch(atlas, /\.atlas-hero\s*\{[^}]*#f4efe6/i);
@@ -187,5 +163,5 @@ test('course and atlas heroes follow the theme instead of a light literal', () =
     assert.match(atlas, /html\[data-theme="dark"\] \.atlas-tab-btn\.active/);
 
     const wordExplorer = fs.readFileSync(path.join(ROOT, 'comparative', 'word-explorer.css'), 'utf8');
-    assert.match(wordExplorer, /html\[data-theme="dark"\] \.we-chip\.active/);
+    assert.match(wordExplorer, /html\[data-theme="cosy-dark-disabled"\] \.we-chip\.active/);
 });

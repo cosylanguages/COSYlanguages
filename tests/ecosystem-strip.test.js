@@ -249,39 +249,37 @@ test('Ecosystem Dock Suite', async (t) => {
         assert.equal(api.getTheme(), 'light');
     });
 
-    await t.test('11. Opted-in page applies the saved theme on load', () => {
+    await t.test('11. Opted-in page ignores a saved dark theme (light-only)', () => {
         const host = makeHost('manuals');
         host.setAttribute('data-theme-toggle', '');
         const { docEl } = load(host, { 'cosy.theme': 'dark' });
-        assert.equal(docEl.getAttribute('data-theme'), 'dark');
+        assert.equal(docEl.getAttribute('data-theme'), 'light');
     });
 
-    await t.test('12. Legacy storage keys are honoured', () => {
+    await t.test('12. Legacy dark keys are ignored (light-only)', () => {
         const host = makeHost('manuals');
         host.setAttribute('data-theme-toggle', '');
         const { docEl } = load(host, { cosy_theme: 'dark' });
-        assert.equal(docEl.getAttribute('data-theme'), 'dark');
+        assert.equal(docEl.getAttribute('data-theme'), 'light');
     });
 
-    await t.test('13. With no saved choice the system preference wins', () => {
+    await t.test('13. The page stays light whatever the system preference', () => {
         const darkHost = makeHost('manuals');
         darkHost.setAttribute('data-theme-toggle', '');
-        assert.equal(load(darkHost, {}, 'en', { systemDark: true }).docEl.getAttribute('data-theme'), 'dark');
+        assert.equal(load(darkHost, {}, 'en', { systemDark: true }).docEl.getAttribute('data-theme'), 'light');
 
         const lightHost = makeHost('manuals');
         lightHost.setAttribute('data-theme-toggle', '');
         assert.equal(load(lightHost, {}, 'en', { systemDark: false }).docEl.getAttribute('data-theme'), 'light');
     });
 
-    await t.test('14. Toggling flips the theme and writes every storage key', () => {
+    await t.test('14. Toggling never switches the page to dark (light-only)', () => {
         const host = makeHost('manuals');
         host.setAttribute('data-theme-toggle', '');
-        const { api, docEl, store } = load(host, { 'cosy.theme': 'light' });
+        const { api, docEl } = load(host, { 'cosy.theme': 'light' });
         api.toggleTheme();
-        assert.equal(docEl.getAttribute('data-theme'), 'dark');
-        assert.equal(store['cosy.theme'], 'dark');
-        assert.equal(store.cosy_theme, 'dark');
-        assert.equal(store['ce-theme'], 'dark');
+        assert.equal(docEl.getAttribute('data-theme'), 'light');
+        assert.equal(api.getTheme(), 'light');
     });
 
     await t.test('15. A page that ships its own control gets no second toggle', () => {
@@ -306,7 +304,7 @@ test('Ecosystem Dock Suite', async (t) => {
             }
         });
         assert.deepEqual(slot._kids, [], 'no extra toggle is appended');
-        assert.equal(own._attrs['aria-pressed'], 'true', 'the existing control is driven');
+        assert.equal(own._attrs['aria-pressed'], 'false', 'the existing control reflects light-only');
     });
     await t.test('16. A host top bar gets one trigger, not four quick links', () => {
         const nav = {
