@@ -39,6 +39,9 @@ TARGETS = {
     "COSYworld":         [("css/cosy-world.css", ".btn-primary")],
 }
 
+# Archived/read-only repos that cannot receive fixes; reported but not gated.
+ARCHIVED = {"COSYplatform-source"}
+
 RADIUS_OK = ("100px", "999px", "9999px", "var(--cosy-radius-full", "var(--radius-pill",
              "var(--radius-full", "var(--btn-radius", "var(--btn-primary-radius")
 WEIGHT_OK = ("700", "bold", "var(--cosy-font-weight-bold", "var(--btn-weight",
@@ -91,6 +94,9 @@ def check_value(value, allowed):
 def audit(root):
     rows = []
     for repo, targets in TARGETS.items():
+        if repo in ARCHIVED:
+            rows.append({"repo": repo, "file": "", "status": "archived", "props": {}})
+            continue
         merged = {}
         missing = []
         for rel, sel in targets:
@@ -129,6 +135,9 @@ def main():
             if r["status"] == "missing":
                 print(f"{r['repo']:<20} MISSING {r['file']}")
                 continue
+            if r["status"] == "archived":
+                print(f"{r['repo']:<20} ARCHIVED (skipped)")
+                continue
             bits = []
             for k, (v, s) in r["props"].items():
                 if s == "drift":
@@ -136,8 +145,9 @@ def main():
             flag = "OK" if r["status"] == "ok" else "DRIFT: " + ", ".join(bits)
             print(f"{r['repo']:<20} {flag}")
 
-    drift = [r for r in rows if r["status"] == "drift"]
-    print(f"\n{len(rows) - len(drift)}/{len(rows)} repos aligned; {len(drift)} drifting")
+    active = [r for r in rows if r["status"] in ("ok", "drift")]
+    drift = [r for r in active if r["status"] == "drift"]
+    print(f"\n{len(active) - len(drift)}/{len(active)} active repos aligned; {len(drift)} drifting")
     return 1 if drift else 0
 
 
