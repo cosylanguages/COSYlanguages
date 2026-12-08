@@ -660,3 +660,11 @@ body.cosy-dark-disabled .observations-panel-title {
   border-radius: var(--r-sm, 8px);
   padding: 0.45rem 0.8rem;
 }
+
+/* COSY pill/badge language (canonical, mirrors COSYlanguages) */
+.comp-feature-info .badge-level {
+  border-radius: 100px;
+  padding: 4px 12px;
+  font-weight: 800;
+  font-size: 0.72rem;
+}
