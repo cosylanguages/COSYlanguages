@@ -33,5 +33,5 @@ jobs:
           done
           ln -s "$GITHUB_WORKSPACE" repos/COSYlanguages
 
-      - name: Run button consistency audit
-        run: python3 repos/COSYlanguages/scripts/check-button-consistency.py --repos-root repos
+      - name: Run design consistency audit
+        run: python3 repos/COSYlanguages/scripts/check-design-consistency.py --repos-root repos
