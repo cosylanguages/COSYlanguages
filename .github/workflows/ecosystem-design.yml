@@ -1,0 +1,37 @@
+name: Ecosystem design consistency
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  button-consistency:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout this repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Clone sibling repos
+        run: |
+          mkdir -p repos
+          for r in COSYdata COSYevents COSYgames COSYmagazine COSYmanuals \
+                   COSYplatform COSYplatform-source COSYpractice COSYstudio \
+                   COSYtools COSYworld; do
+            git clone --depth 1 "https://github.com/cosylanguages/$r.git" "repos/$r" \
+              || echo "warn: could not clone $r (continuing)"
+          done
+          ln -s "$GITHUB_WORKSPACE" repos/COSYlanguages
+
+      - name: Run button consistency audit
+        run: python3 repos/COSYlanguages/scripts/check-button-consistency.py --repos-root repos
