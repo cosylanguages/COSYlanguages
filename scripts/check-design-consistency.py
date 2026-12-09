@@ -142,7 +142,7 @@ CORE_TOKENS = [
     ("--cosy-color-ink",            ("#1C1917",)),
     ("--cosy-color-ink-soft",       ("#4A4A4A",)),
     ("--cosy-color-ink-muted",      ("#5C5957",)),
-    ("--cosy-color-accent",         ("#D66161",)),
+    ("--cosy-color-accent",         ("#0CA2B0",)),
     ("--cosy-font-sans",            ("commissioner", "cosy sans")),
     ("--cosy-font-serif",           ("fraunces", "cosy serif")),
 ]
@@ -155,12 +155,7 @@ NO_LOCAL_TOKENS = {
 # Pre-existing token drift, baselined so the guard fails only on NEW drift
 # (ratchet): zero-risk today, catches regressions. Remove a repo from this set
 # once its tokens are aligned to the canonical contract.
-KNOWN_TOKEN_DRIFT = {
-    # manuals keeps a deliberate burgundy brand accent (#6b202b) instead of the
-    # canonical coral #D66161; repainting it needs coral shade values, so it is
-    # tracked rather than gated.
-    "COSYmanuals",
-}
+KNOWN_TOKEN_DRIFT = set()
 
 
 def _norm_token(v):
@@ -186,9 +181,13 @@ def audit_tokens(root):
             val = decls.get(token)
             if val is None:
                 props[token] = (None, "missing")
-            else:
-                ok = any(_norm_token(a) in _norm_token(val) for a in allowed)
-                props[token] = (val, "ok" if ok else "drift")
+                continue
+            # resolve one level of var(--x) so indirection (e.g. an accent alias)
+            # is compared by its actual value rather than its name
+            m = re.fullmatch(r"var\(\s*(--[a-z0-9-]+)\s*\)", val.strip(), re.I)
+            resolved = decls.get(m.group(1), val) if m else val
+            ok = any(_norm_token(a) in _norm_token(resolved) for a in allowed)
+            props[token] = (val, "ok" if ok else "drift")
         status = "ok" if all(s == "ok" for _, s in props.values()) else "drift"
         if status == "drift" and repo in KNOWN_TOKEN_DRIFT:
             status = "tracked"
