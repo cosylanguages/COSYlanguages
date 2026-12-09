@@ -10,10 +10,17 @@ canonical spec:
     badge  : 6px, padding 3px 8px, weight 700, 0.6875rem
     card   : 14px, soft shadow (0 2px 8px / --cosy-shadow-sm), 1px solid border
 
+It also checks each repo's palette token file (the one defining
+--cosy-color-surface) for the canonical light :root contract — cream, surface,
+surface-raised, ink, ink-soft, ink-muted, accent and the Commissioner/Fraunces
+font stacks. Pre-existing token drift is baselined in KNOWN_TOKEN_DRIFT so the
+audit fails only on NEW drift (ratchet); remove a repo from that set once its
+tokens are aligned.
+
 Usage:
     python3 check-design-consistency.py [--repos-root PATH] [--json]
 
-Exit code is non-zero when any active repo drifts.
+Exit code is non-zero when any active repo drifts (new drift only, for tokens).
 """
 import argparse
 import json
@@ -109,6 +116,87 @@ CATEGORIES = [
 ]
 
 
+# ── Token contract ───────────────────────────────────────────────────────────
+# Each repo's palette file (the one defining --cosy-color-surface) must expose
+# the canonical light :root tokens with the canonical values. The HTML layers
+# can look aligned while a repo is still missing --cosy-color-accent or
+# --cosy-color-surface-raised, or drifts the ink/font scale — this catches that.
+PALETTE = {
+    "COSYdata":            "shared/vendor/tokens.css",
+    "COSYevents":          "shared/vendor/cosylanguages/shared/css/tokens.css",
+    "COSYgames":           "shared/css/tokens.css",
+    "COSYlanguages":       "shared/css/tokens.css",
+    "COSYmagazine":        "css/shared-tokens.css",
+    "COSYmanuals":         "shared/css/tokens.css",
+    "COSYplatform":        "shared/css/tokens.css",
+    "COSYplatform-source": "shared/css/tokens.css",
+    "COSYtools":           "shared/css/cosy-tokens.css",
+    "COSYworld":           "css/cosy-tokens.css",
+}
+
+CORE_TOKENS = [
+    ("--cosy-color-cream",          ("#FAF7F2",)),
+    ("--cosy-color-surface",        ("#FFFFFF",)),
+    ("--cosy-color-surface-raised", ("#FFFFFF",)),
+    ("--cosy-color-ink",            ("#1C1917",)),
+    ("--cosy-color-ink-soft",       ("#4A4A4A",)),
+    ("--cosy-color-ink-muted",      ("#5C5957",)),
+    ("--cosy-color-accent",         ("#D66161",)),
+    ("--cosy-font-sans",            ("commissioner", "cosy sans")),
+    ("--cosy-font-serif",           ("fraunces", "cosy serif")),
+]
+
+# Repos without a local palette file — reported for visibility, not gated.
+NO_LOCAL_TOKENS = {
+    "COSYpractice": "imports tokens from remote CDN",
+    "COSYstudio":   "no CSS (TypeScript package)",
+}
+
+# Pre-existing token drift, baselined so the guard fails only on NEW drift
+# (ratchet): zero-risk today, catches regressions. Remove a repo from this set
+# once its tokens are aligned to the canonical contract.
+KNOWN_TOKEN_DRIFT = {
+    "COSYgames", "COSYmagazine", "COSYmanuals", "COSYplatform", "COSYworld",
+}
+
+
+def _norm_token(v):
+    v = v.strip()
+    return re.sub(r"\s+", "", v).upper() if v.startswith("#") else v.lower()
+
+
+def audit_tokens(root):
+    rows = []
+    for repo, rel in PALETTE.items():
+        if repo in ARCHIVED:
+            rows.append({"category": "token", "repo": repo, "file": rel,
+                         "status": "archived", "props": {}})
+            continue
+        path = os.path.join(root, repo, rel)
+        if not os.path.exists(path):
+            rows.append({"category": "token", "repo": repo, "file": rel,
+                         "status": "missing", "props": {}})
+            continue
+        decls = effective(":root", open(path, encoding="utf-8", errors="replace").read())
+        props = {}
+        for token, allowed in CORE_TOKENS:
+            val = decls.get(token)
+            if val is None:
+                props[token] = (None, "missing")
+            else:
+                ok = any(_norm_token(a) in _norm_token(val) for a in allowed)
+                props[token] = (val, "ok" if ok else "drift")
+        status = "ok" if all(s == "ok" for _, s in props.values()) else "drift"
+        if status == "drift" and repo in KNOWN_TOKEN_DRIFT:
+            status = "tracked"
+        rows.append({"category": "token", "repo": repo, "file": rel,
+                     "status": status, "props": props})
+    for repo, note in NO_LOCAL_TOKENS.items():
+        rows.append({"category": "token", "repo": repo, "file": "",
+                     "status": "n/a", "props": {"note": (note, "n/a")}})
+    return rows
+
+
 def strip_comments(src):
     return re.sub(r"/\*.*?\*/", "", src, flags=re.S)
 
@@ -182,7 +270,7 @@ def main():
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args()
 
-    rows = audit(args.repos_root)
+    rows = audit(args.repos_root) + audit_tokens(args.repos_root)
     if args.json:
         print(json.dumps(rows, indent=2))
     else:
@@ -197,12 +285,21 @@ def main():
             if r["status"] == "archived":
                 print(f"  {r['repo']:<20} ARCHIVED (skipped)")
                 continue
-            bits = [f"{k}={v!r}" for k, (v, s) in r["props"].items() if s == "drift"]
+            if r["status"] == "n/a":
+                note = next(iter(r["props"].values()))[0] if r["props"] else ""
+                print(f"  {r['repo']:<20} N/A ({note})")
+                continue
+            bits = [f"{k}={v!r}" for k, (v, s) in r["props"].items() if s in ("drift", "missing")]
+            if r["status"] == "tracked":
+                print(f"  {r['repo']:<20} TRACKED (baselined): " + ", ".join(bits))
+                continue
             print(f"  {r['repo']:<20} " + ("OK" if not bits else "DRIFT: " + ", ".join(bits)))
 
-    active = [r for r in rows if r["status"] in ("ok", "drift")]
+    active = [r for r in rows if r["status"] in ("ok", "drift", "tracked")]
     drift = [r for r in active if r["status"] == "drift"]
-    print(f"\n{len(active) - len(drift)}/{len(active)} active checks aligned; {len(drift)} drifting")
+    tracked = [r for r in active if r["status"] == "tracked"]
+    print(f"\n{len(active) - len(drift) - len(tracked)}/{len(active)} aligned; "
+          f"{len(drift)} drifting; {len(tracked)} tracked (baselined)")
     return 1 if drift else 0
 
 
