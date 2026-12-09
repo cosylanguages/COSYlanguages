@@ -35,3 +35,6 @@ jobs:
 
       - name: Run design consistency audit
         run: python3 repos/COSYlanguages/scripts/check-design-consistency.py --repos-root repos
+
+      - name: Verify vendored token copies are in sync
+        run: python3 repos/COSYlanguages/scripts/sync-tokens.py --repos-root repos
