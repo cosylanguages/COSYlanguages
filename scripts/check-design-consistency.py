@@ -130,6 +130,7 @@ PALETTE = {
     "COSYmanuals":         "shared/css/tokens.css",
     "COSYplatform":        "shared/css/tokens.css",
     "COSYplatform-source": "shared/css/tokens.css",
+    "COSYpractice":        "css/vendor/tokens.css",
     "COSYtools":           "shared/css/cosy-tokens.css",
     "COSYworld":           "css/cosy-tokens.css",
 }
@@ -148,15 +149,17 @@ CORE_TOKENS = [
 
 # Repos without a local palette file — reported for visibility, not gated.
 NO_LOCAL_TOKENS = {
-    "COSYpractice": "imports tokens from remote CDN",
-    "COSYstudio":   "no CSS (TypeScript package)",
+    "COSYstudio": "no CSS (TypeScript package)",
 }
 
 # Pre-existing token drift, baselined so the guard fails only on NEW drift
 # (ratchet): zero-risk today, catches regressions. Remove a repo from this set
 # once its tokens are aligned to the canonical contract.
 KNOWN_TOKEN_DRIFT = {
-    "COSYgames", "COSYmagazine", "COSYmanuals", "COSYplatform", "COSYworld",
+    # manuals keeps a deliberate burgundy brand accent (#6b202b) instead of the
+    # canonical coral #D66161; repainting it needs coral shade values, so it is
+    # tracked rather than gated.
+    "COSYmanuals",
 }
 
 
