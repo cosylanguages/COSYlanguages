@@ -193,6 +193,7 @@ test('Ecosystem Dock Suite', async (t) => {
         assert.ok(host.innerHTML.includes('🌐 COSYlanguages Ecosystem:'));
         assert.ok(host.innerHTML.includes('class="cosy-eco-panel-body"'));
         assert.ok(host.innerHTML.includes('class="cosy-eco-trigger"'));
+        assert.match(host.innerHTML, /class="cosy-eco-trigger"[^>]*aria-label="[^"]+"/, 'the icon-only trigger needs an accessible name');
         assert.ok(host.innerHTML.includes('class="cosy-eco-panel"'));
         assert.ok(host.innerHTML.includes('aria-expanded="false"'));
         assert.ok(host.innerHTML.includes('data-key="world"'));

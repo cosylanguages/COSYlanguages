@@ -1012,6 +1012,26 @@ body.cosy-dark-disabled .daily-strip-panel {
     .daily-strip-prompt { font-size: 1.15rem; }
 }
 
+/* Keep the six exact levels on one row when the strip is narrow. */
+@container (max-width: 420px) {
+    .daily-strip-filters { width: 100%; }
+    .daily-strip-level-bar:not(.daily-strip-track-bar) {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        width: 100%;
+        border-radius: 16px;
+    }
+    .daily-strip-level-bar:not(.daily-strip-track-bar) .daily-strip-level-label,
+    .daily-strip-level-bar:not(.daily-strip-track-bar) .daily-strip-levels-note {
+        grid-column: 1 / -1;
+    }
+    .daily-strip-level-bar:not(.daily-strip-track-bar) .daily-strip-level-btn {
+        min-height: 28px;
+        padding: .3rem 0;
+        font-size: .72rem;
+    }
+}
+
 /* Line-art icons: no emoji font dependency, no tofu boxes. */
 .daily-strip-icon {
     display: inline-flex;
