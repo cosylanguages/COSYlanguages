@@ -1451,5 +1451,12 @@
   "strip_tip": "Συμβουλή",
   "strip_game_role_play": "Εξασκηθείτε στη σκηνή στο Role-play",
   "strip_game_interview": "Εξασκηθείτε στις ερωτήσεις συνέντευξης στο 100 Questions",
-  "strip_game_photo_description": "Εξασκηθείτε με μια φωτογραφία"
+  "strip_game_photo_description": "Εξασκηθείτε με μια φωτογραφία",
+  "strip_copy_failed": "Η αντιγραφή απέτυχε",
+  "strip_copy_teacher": "Αντιγραφή για τον δάσκαλο",
+  "strip_copied": "Αντιγράφηκε",
+  "strip_download": "Λήψη",
+  "strip_downloaded": "Λήφθηκε",
+  "strip_draft_label": "Το προσχέδιό σας",
+  "strip_draft_placeholder": "Γράψτε την απάντησή σας εδώ. Παραμένει σε αυτό το πρόγραμμα περιήγησης."
 }

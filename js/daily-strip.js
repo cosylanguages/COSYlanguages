@@ -42,7 +42,9 @@
         eyeOff: '<path d="M3 3l18 18"/><path d="M10.6 6.2A10.8 10.8 0 0 1 12 6c6 0 10 6 10 6a18 18 0 0 1-3.2 3.8"/><path d="M6.2 6.2C3.4 8 2 12 2 12s4 6 10 6c1.3 0 2.5-.3 3.6-.7"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
         listen: '<path d="M4 10v4h3l5 4V6l-5 4H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/>',
         clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-        ruler: '<path d="M4 17L17 4l3 3L7 20z"/><path d="M8 13l3 3M11 10l3 3M14 7l3 3"/>'
+        ruler: '<path d="M4 17L17 4l3 3L7 20z"/><path d="M8 13l3 3M11 10l3 3M14 7l3 3"/>',
+        share: '<path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M5 20h14"/>',
+        download: '<path d="M12 4v12"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/>'
     };
 
     function icon(name) {
@@ -244,7 +246,7 @@
     // literals in this file.
     const UI_DICTIONARY_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
     async function fetchUiDictionary(lang) {
-        const cacheKey = `cosy_strip_ui_v2_${lang}`;
+        const cacheKey = `cosy_strip_ui_v3_${lang}`;
         try {
             const cached = sessionStorage.getItem(cacheKey);
             if (cached) return JSON.parse(cached);
@@ -423,6 +425,36 @@
         const minutes = Math.floor(total / 60);
         const rest = total % 60;
         return rest ? `${minutes} min ${rest}s` : `${minutes} min`;
+    }
+
+    function buildPracticeRecordText({ lang, level, item, tabId, draft }) {
+        const raw = item.raw || {};
+        const track = item.track === 'general' ? 'General course' : 'Exam preparation';
+        const lines = [
+            'COSYlanguages daily practice',
+            `Date: ${getTodayKey()}`,
+            `Language: ${String(lang || '').toUpperCase()}`,
+            `Level: ${String(level || item.level || '').toUpperCase()}`,
+            `Track: ${track}`
+        ];
+        if (raw.exam) lines.push(`Exam: ${raw.exam}`);
+        if (raw.part) lines.push(`Part: ${raw.part}`);
+        if (raw.task) lines.push(`Task: ${raw.task}`);
+        lines.push('', 'Prompt:', item.text);
+        if (tabId === 'writing') {
+            lines.push('', 'My draft:', (draft || '').trim() || '(not written yet)');
+            if (item.checklist.length) {
+                lines.push('', 'Self-check:');
+                item.checklist.forEach(point => lines.push(`- ${point}`));
+            }
+        } else {
+            lines.push('', 'My answer:', '(record your answer and attach the audio file)');
+        }
+        if (item.followUps.length) {
+            lines.push('', 'Follow-up questions:');
+            item.followUps.forEach((question, index) => lines.push(`${index + 1}. ${question}`));
+        }
+        return lines.join('\n');
     }
 
     // Offline last resort: one English prompt per CEFR band. The real prompts live in COSYpractice (data/daily),
@@ -1071,6 +1103,12 @@
                 const chips = [];
                 const isSpeaking = tab.id === 'speaking';
                 const isWriting = tab.id === 'writing';
+                const draftId = `${this.uniqueId}_draft_${tab.id}`;
+                const draftKey = `cosy.dailyDraft.${this.lang}.${(item.raw && item.raw.id) || item.text.slice(0, 60)}`;
+                const draftHTML = isWriting ? `
+                    <label class="daily-strip-draft-label" for="${draftId}">${this.escapeHTML(t('strip_draft_label', 'Your draft'))}</label>
+                    <textarea id="${draftId}" class="daily-strip-draft" rows="5" placeholder="${this.escapeHTML(t('strip_draft_placeholder', 'Write your answer here. It stays in this browser.'))}"></textarea>
+                ` : '';
                 // General-course cards practise the skill for its own sake: show the activity instead of an exam.
                 if (isSpeaking && !item.exam && item.activity) chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${this.escapeHTML(this.activityLabel(ACTIVITY_LABELS, 'strip_activity_', item.activity))}</span>`);
                 if (isSpeaking && item.speakSeconds) chips.push(`<span class="daily-strip-chip">${icon('speak')} ${this.escapeHTML(chrome.speak)} ${this.escapeHTML(formatDuration(item.speakSeconds))}</span>`);
@@ -1115,12 +1153,18 @@
                 const tabDone = isTabDone(tab.id);
                 const speakText = [item.text, item.definition].filter(Boolean).join('. ').slice(0, 500);
                 const gameLink = isSpeaking ? gamePracticeLink(item, this.lang) : null;
+                const practiceActionsHTML = (isSpeaking || isWriting) ? `
+                    <button type="button" class="daily-strip-copy-btn" data-copy-tab="${tab.id}">${icon('share')} ${this.escapeHTML(t('strip_copy_teacher', 'Copy for teacher'))}</button>
+                    <button type="button" class="daily-strip-copy-btn" data-download-tab="${tab.id}">${icon('download')} ${this.escapeHTML(t('strip_download', 'Download'))}</button>
+                    <span class="daily-strip-copy-status" role="status" aria-live="polite"></span>
+                ` : '';
 
                 panel.innerHTML = `
                     ${levelBarHTML ? `<div class="daily-strip-filters">${levelBarHTML}${trackBarHTML}</div>` : ''}
                     ${chipsHTML}
                     <div class="daily-strip-content-main">
                         <p class="daily-strip-prompt">${this.escapeHTML(item.text)}</p>
+                        ${draftHTML}
                         ${revealHTML}
                         ${answerBlockHTML}
                         ${followUpsHTML}
@@ -1128,6 +1172,7 @@
                     <div class="daily-strip-footer">
                         <div class="daily-strip-actions-left">
                             ${hasTranslation && !isVocab ? translationButtonHTML : ''}
+                            ${practiceActionsHTML}
                             ${gameLink ? `<a class="daily-strip-game-link" href="${this.escapeHTML(gameLink.href)}" target="_blank" rel="noopener noreferrer">${icon('spark')} ${this.escapeHTML(t(gameLink.labelKey, gameLink.fallback))}</a>` : ''}
                             ${speakText ? `<button type="button" class="daily-strip-listen-btn" data-speak="${this.escapeHTML(speakText)}">${icon('listen')} ${this.escapeHTML(t('strip_listen', 'Listen'))}</button>` : ''}
                             <button type="button" class="daily-strip-card-done ${tabDone ? 'completed' : ''}" data-done-tab="${tab.id}" aria-pressed="${tabDone}">${tabDone ? `✓ ${this.escapeHTML(t('strip_card_done', 'Done'))}` : `○ ${this.escapeHTML(t('strip_card_mark_done', 'Mark done'))}`}</button>
@@ -1239,7 +1284,88 @@
                         window.speechSynthesis.speak(utterance);
                     });
                 }
+
+                // Writing practice stays in the browser: the draft is restored from localStorage,
+                // and the learner can copy or download a record to send to a teacher.
+                const draftEl = panel.querySelector('.daily-strip-draft');
+                if (draftEl) {
+                    try {
+                        const saved = localStorage.getItem(draftKey);
+                        if (saved) draftEl.value = saved;
+                    } catch (error) {}
+                    draftEl.addEventListener('input', () => {
+                        try { localStorage.setItem(draftKey, draftEl.value); } catch (error) {}
+                    });
+                }
+
+                const statusEl = panel.querySelector('.daily-strip-copy-status');
+                const copyBtn = panel.querySelector('[data-copy-tab]');
+                if (copyBtn) {
+                    copyBtn.addEventListener('click', () => {
+                        const text = this.buildPracticeRecord(item, tab, draftEl ? draftEl.value : '');
+                        void this.copyPracticeRecord(text, statusEl);
+                    });
+                }
+                const downloadBtn = panel.querySelector('[data-download-tab]');
+                if (downloadBtn) {
+                    downloadBtn.addEventListener('click', () => {
+                        const text = this.buildPracticeRecord(item, tab, draftEl ? draftEl.value : '');
+                        const level = this.selectedLevel || item.level || 'level';
+                        this.downloadPracticeRecord(text, `cosy-practice-${this.lang}-${getTodayKey()}-${level}-${tab.id}.txt`, statusEl);
+                    });
+                }
             });
+        }
+
+        buildPracticeRecord(item, tab, draft) {
+            return buildPracticeRecordText({
+                lang: this.lang,
+                level: this.selectedLevel || item.level,
+                item,
+                tabId: tab.id,
+                draft
+            });
+        }
+
+        async copyPracticeRecord(text, statusEl) {
+            let copied = false;
+            try {
+                await navigator.clipboard.writeText(text);
+                copied = true;
+            } catch (error) {
+                const fallback = document.createElement('textarea');
+                fallback.value = text;
+                fallback.setAttribute('readonly', '');
+                fallback.style.position = 'fixed';
+                fallback.style.opacity = '0';
+                document.body.appendChild(fallback);
+                fallback.select();
+                copied = document.execCommand('copy');
+                fallback.remove();
+            }
+            if (statusEl) {
+                statusEl.textContent = copied
+                    ? t('strip_copied', 'Copied')
+                    : t('strip_copy_failed', 'Could not copy');
+                setTimeout(() => { statusEl.textContent = ''; }, 3000);
+            }
+            return copied;
+        }
+
+        downloadPracticeRecord(text, filename, statusEl) {
+            const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+            if (statusEl) {
+                statusEl.textContent = t('strip_downloaded', 'Downloaded');
+                setTimeout(() => { statusEl.textContent = ''; }, 3000);
+            }
         }
 
         buildMetaHTML(rawItem, levelNote) {
@@ -1404,6 +1530,7 @@
         parseDailyItem,
         gamePracticeLink,
         buildMetaParts,
+        buildPracticeRecordText,
         pickItemForLevel,
         getLocalFallback,
         formatDuration,

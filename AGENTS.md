@@ -820,6 +820,25 @@ shapes; general cards name a real-life writing situation, not an exam. The
 `wy0`/`wy1` ids are the age-neutral A1 replacement and the B1
 school-magazine review added in the 2026-11 audit.
 
+### Sending practice to a teacher
+
+The writing tab keeps a draft in `localStorage` under
+`cosy.dailyDraft.<lang>.<card-id>`, so a reload does not lose it. "Copy for
+teacher" and "Download" build a plain-text practice record from the card: date,
+language, level, track, exam/part/task, prompt, draft, self-check points and the
+three follow-up questions. The record is local; nothing is uploaded. Its labels
+are `strip_draft_*`, `strip_copy_teacher`, `strip_download*` and
+`strip_copy_failed` in the five `data/ui/<lang>.json` dictionaries. Bump
+`cosy_strip_ui_v3` and `CACHE_NAME` when those keys change, or a session that
+already cached the dictionary keeps the old English fallback.
+
+Speaking follows the same record format, but the audio is recorded and
+downloaded in COSYpractice's speaking widget (`_engine/core.js`, `MediaRecorder`).
+The old "Submit Recording" button awarded points without recording anything; it
+now downloads the real audio file and says so. `scripts/audit-daily-quality.js`
+in COSYpractice is the report-only guard for template prompts, grammar flags,
+over-long timers and short C2 writing cards.
+
 ## Band guide file (localized control labels, `data/daily/<lang>/band-guide.json`)
 
 One file per language, all 14, including `cv` (which has no `data/ui` file). The

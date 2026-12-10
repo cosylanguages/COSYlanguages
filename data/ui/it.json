@@ -1442,5 +1442,12 @@
   "strip_tip": "Consiglio",
   "strip_game_role_play": "Esercitati nella scena in Role-play",
   "strip_game_interview": "Esercitati con le domande di colloquio in 100 Questions",
-  "strip_game_photo_description": "Esercitati con una foto"
+  "strip_game_photo_description": "Esercitati con una foto",
+  "strip_copy_failed": "Copia non riuscita",
+  "strip_copy_teacher": "Copia per l'insegnante",
+  "strip_copied": "Copiato",
+  "strip_download": "Scarica",
+  "strip_downloaded": "Scaricato",
+  "strip_draft_label": "La tua bozza",
+  "strip_draft_placeholder": "Scrivi qui la tua risposta. Resta in questo browser."
 }

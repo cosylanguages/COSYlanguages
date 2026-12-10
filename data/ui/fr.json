@@ -1451,5 +1451,12 @@
   "strip_tip": "Conseil",
   "strip_game_role_play": "Entraînez-vous à la scène dans Role-play",
   "strip_game_interview": "Entraînez-vous aux questions d’entretien dans 100 Questions",
-  "strip_game_photo_description": "Entraînez-vous avec une photo"
+  "strip_game_photo_description": "Entraînez-vous avec une photo",
+  "strip_copy_failed": "Copie impossible",
+  "strip_copy_teacher": "Copier pour le professeur",
+  "strip_copied": "Copié",
+  "strip_download": "Télécharger",
+  "strip_downloaded": "Téléchargé",
+  "strip_draft_label": "Votre brouillon",
+  "strip_draft_placeholder": "Écrivez votre réponse ici. Elle reste dans ce navigateur."
 }

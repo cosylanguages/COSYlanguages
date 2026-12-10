@@ -1451,5 +1451,12 @@
   "strip_tip": "Tip",
   "strip_game_role_play": "Practise the scene in Role-play",
   "strip_game_interview": "Practise interview questions in 100 Questions",
-  "strip_game_photo_description": "Practise with a photo"
+  "strip_game_photo_description": "Practise with a photo",
+  "strip_copy_failed": "Could not copy",
+  "strip_copy_teacher": "Copy for teacher",
+  "strip_copied": "Copied",
+  "strip_download": "Download",
+  "strip_downloaded": "Downloaded",
+  "strip_draft_label": "Your draft",
+  "strip_draft_placeholder": "Write your answer here. It stays in this browser."
 }

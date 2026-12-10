@@ -1442,5 +1442,12 @@
   "strip_tip": "Совет",
   "strip_game_role_play": "Отработайте сцену в Role-play",
   "strip_game_interview": "Отработайте вопросы собеседования в 100 Questions",
-  "strip_game_photo_description": "Потренируйтесь с фотографией"
+  "strip_game_photo_description": "Потренируйтесь с фотографией",
+  "strip_copy_failed": "Не удалось скопировать",
+  "strip_copy_teacher": "Скопировать для преподавателя",
+  "strip_copied": "Скопировано",
+  "strip_download": "Скачать",
+  "strip_downloaded": "Скачано",
+  "strip_draft_label": "Ваш черновик",
+  "strip_draft_placeholder": "Напишите ответ здесь. Он останется в этом браузере."
 }
