@@ -258,6 +258,21 @@
     margin-bottom: 0;
 }
 
+/* Exam/general track switch: same pill shape as the level filter, signal tint
+   so the two controls read as different questions (level vs. purpose). */
+.daily-strip-track-bar {
+    background: var(--cosy-signal-soft, #DFFAF8);
+}
+
+.daily-strip-track-bar .daily-strip-level-label {
+    color: var(--cosy-signal-ink, #087A80);
+}
+
+.daily-strip-track-bar .daily-strip-level-btn.active {
+    background: var(--cosy-signal-deep, #087A80);
+    color: var(--cosy-on-brand, #ffffff);
+}
+
 /* Panels */
 .daily-strip-panel {
     background: var(--cosy-color-cream, #FAF7F2);
@@ -523,6 +538,7 @@
 }
 
 .daily-strip-listen-btn,
+.daily-strip-game-link,
 .daily-strip-card-done {
     display: inline-flex;
     align-items: center;
@@ -539,6 +555,7 @@
     transition: all var(--cosy-transition-fast, 0.15s ease);
 }
 .daily-strip-listen-btn:hover,
+.daily-strip-game-link:hover,
 .daily-strip-card-done:hover {
     background: var(--cosy-color-sage-light, #E8F0E9);
     border-color: var(--cosy-color-sage, #416B49);
@@ -549,6 +566,7 @@
     color: var(--cosy-on-brand);
 }
 .daily-strip-listen-btn:focus-visible,
+.daily-strip-game-link:focus-visible,
 .daily-strip-card-done:focus-visible,
 .daily-strip-all-link:focus-visible {
     outline: none;
@@ -1025,5 +1043,6 @@ body.cosy-dark-disabled .daily-strip-panel {
 .daily-strip-streak .daily-strip-icon { width: 1rem; height: 1rem; color: var(--cosy-color-honey-dark, #7D4D03); }
 .daily-strip-chip .daily-strip-icon { width: .95rem; height: .95rem; margin-right: .15rem; }
 .daily-strip-listen-btn .daily-strip-icon,
+.daily-strip-game-link .daily-strip-icon,
 .daily-strip-toggle-translation-btn .daily-strip-icon,
 .daily-strip-reveal-btn .daily-strip-icon { width: .95rem; height: .95rem; margin-right: .1rem; }

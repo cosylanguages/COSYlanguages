@@ -1198,7 +1198,12 @@
   "strip_common_mistake": "Erreur fréquente",
   "strip_nearest_level": "Niveau disponible le plus proche : {level}",
   "strip_level_filter": "Filtre de niveau CECRL",
+  "strip_track_label": "Parcours",
+  "strip_track_filter": "Type de carte",
+  "strip_track_general": "Cours général",
+  "strip_track_exam": "Préparation d'examen",
   "strip_levels_limited": "Cette langue propose actuellement {levels}.",
+  "strip_exams_start_a2": "Les examens commencent au niveau A2. Le niveau A1 est consacré à la pratique générale.",
   "strip_activity_brainstorm": "💡 Remue-méninges",
   "strip_activity_analyse": "🔍 Analyser",
   "strip_activity_describe": "🎨 Décrire",
@@ -1443,5 +1448,8 @@
   "strip_all_daily_title": "Ouvrir le tableau quotidien unifié",
   "strip_daily_pass_title": "Votre passe quotidienne : {done} sur {total} cartes faites",
   "strip_sounds": "Sons",
-  "strip_tip": "Conseil"
+  "strip_tip": "Conseil",
+  "strip_game_role_play": "Entraînez-vous à la scène dans Role-play",
+  "strip_game_interview": "Entraînez-vous aux questions d’entretien dans 100 Questions",
+  "strip_game_photo_description": "Entraînez-vous avec une photo"
 }

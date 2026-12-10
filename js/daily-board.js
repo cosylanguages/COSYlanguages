@@ -217,7 +217,7 @@
         var langOptions = (state.manifest ? state.manifest.languages : ['en']).map(function (code) {
             return '<option value="' + attr(code) + '"' + (code === state.lang ? ' selected' : '') + '>' + esc(code.toUpperCase()) + '</option>';
         }).join('');
-        var bandOptions = (state.manifest ? state.manifest.bands : ['a1', 'a2', 'b1-b2', 'c1-c2']).map(function (band) {
+        var bandOptions = engine.BANDS.map(function (band) {
             return '<option value="' + attr(band) + '"' + (band === state.band ? ' selected' : '') + '>' + esc(band.toUpperCase()) + '</option>';
         }).join('');
         return '<div class="daily-board-head">' +
@@ -313,7 +313,7 @@
             }).join('');
         }
         if (bandSelect) {
-            bandSelect.innerHTML = state.manifest.bands.map(function (band) {
+            bandSelect.innerHTML = engine.BANDS.map(function (band) {
                 return '<option value="' + attr(band) + '"' + (band === state.band ? ' selected' : '') + '>' + esc(band.toUpperCase()) + '</option>';
             }).join('');
         }
@@ -352,7 +352,7 @@
         var state = {
             manifestUrl: options.manifestUrl || host.getAttribute('data-manifest') || manifestUrl(),
             lang: options.lang || host.getAttribute('data-lang') || params.get('lang') || prefs.lang || 'en',
-            band: options.band || host.getAttribute('data-band') || params.get('band') || prefs.band || 'a1',
+            band: engine.normalizeBand(options.band || host.getAttribute('data-band') || params.get('band') || prefs.band) || 'a1',
             dateKey: options.date || host.getAttribute('data-date') || params.get('date') || dateKeyToday(),
             theme: options.theme || host.getAttribute('data-theme') || 'hub',
             elements: (options.elements || host.getAttribute('data-elements') || '').split(',').map(function (s) { return s.trim(); }).filter(Boolean),

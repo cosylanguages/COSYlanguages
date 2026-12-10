@@ -27,9 +27,10 @@ every fact in its own language before the files are treated as final copy.
 ## Speaking prompts in the strip
 
 The Speaking tab reads `COSYpractice/data/daily/<lang>/speaking.json`. Every language has curated
-prompts for all four CEFR bands (`A1`, `A2`, `B1-B2`, `C1-C2`), modelled on the speaking parts of
-IELTS, TOEFL, DELF/DALF, DELE, Goethe, ТРКИ and the other exams each language is taught for. A curated
-entry can also carry the exam brief:
+prompts for all four authored CEFR bands (`A1`, `A2`, `B1-B2`, `C1-C2`), modelled on the speaking
+parts of IELTS, TOEFL, DELF/DALF, DELE, Goethe, ТРКИ and the other exams each language is taught for.
+The strip exposes six level buttons (A1, A2, B1, B2, C1, C2); a card tagged with a range serves both
+of its levels, so `B1-B2` appears under B1 and B2. A curated entry can also carry the exam brief:
 
 ```json
 { "id": "en:speaking:c7", "prompt": "Describe a skill you learned that changed your daily life…",
@@ -43,3 +44,13 @@ so `exam`, `part`, `task` and `prep_seconds` stay in the data but are not render
 `part` still names the real speaking part of that exam (for example "Part 2 · Long turn (cue card)").
 All fields are optional at render time, so prompts without them still render. Schema and validation live
 in COSYpractice (`data/daily/README.md`, `scripts/validate-daily-prompts.js`).
+
+The Speaking and Writing tabs carry a small **Track** switch (General course / Exam prep)
+from A2 up. It writes `cosy.dailyTrack`, defaults to general, and filters the pool with the
+same `data-track` contract a host can set on the mount. A1 is general-only: the switch is
+hidden, the strip forces general practice even when `cosy.dailyTrack` is `exam`, and the
+level bar says exams start at A2. The general track covers the general, spoken, relocation,
+travelling and professional courses; the exam track keeps real exam-shaped tasks. A1 target
+is 100 general speaking + 100 general writing. A2–C2 target 50 exam speaking + 50 exam
+writing + 50 general speaking + 50 general writing. English A1 and French A1 are the first
+completed levels (201 and 200 cards).
