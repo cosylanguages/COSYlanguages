@@ -27,14 +27,14 @@ every fact in its own language before the files are treated as final copy.
 ## Speaking prompts in the strip
 
 The Speaking tab reads `COSYpractice/data/daily/<lang>/speaking.json`. Every language has curated
-prompts for all four authored CEFR bands (`A1`, `A2`, `B1-B2`, `C1-C2`), modelled on the speaking
+prompts for all six CEFR levels (`A1`, `A2`, `B1`, `B2`, `C1`, `C2`), modelled on the speaking
 parts of IELTS, TOEFL, DELF/DALF, DELE, Goethe, ТРКИ and the other exams each language is taught for.
-The strip exposes six level buttons (A1, A2, B1, B2, C1, C2); a card tagged with a range serves both
-of its levels, so `B1-B2` appears under B1 and B2. A curated entry can also carry the exam brief:
+The strip exposes six level buttons (A1, A2, B1, B2, C1, C2); every card carries one exact level, so
+B1 content never appears at B2 and C1 never appears at C2. A curated entry can also carry the exam brief:
 
 ```json
 { "id": "en:speaking:c7", "prompt": "Describe a skill you learned that changed your daily life…",
-  "level": "B1-B2", "curated": true,
+  "level": "B1", "curated": true,
   "exam": "IELTS", "part": "Part 2 · Long turn (cue card)", "task": "Cue card talk",
   "prep_seconds": 60, "speak_seconds": 120, "follow_ups": ["Was it difficult at the beginning?"] }
 ```
@@ -52,5 +52,5 @@ hidden, the strip forces general practice even when `cosy.dailyTrack` is `exam`,
 level bar says exams start at A2. The general track covers the general, spoken, relocation,
 travelling and professional courses; the exam track keeps real exam-shaped tasks. A1 target
 is 100 general speaking + 100 general writing. A2–C2 target 50 exam speaking + 50 exam
-writing + 50 general speaking + 50 general writing. English A1 and French A1 are the first
-completed levels (201 and 200 cards).
+writing + 50 general speaking + 50 general writing. The library now holds 17,121 exact-level
+cards: English has 1,261, and the other thirteen languages have 1,220 each across A1–C2.
