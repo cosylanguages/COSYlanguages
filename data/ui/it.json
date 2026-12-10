@@ -1189,7 +1189,12 @@
   "strip_common_mistake": "Errore comune",
   "strip_nearest_level": "Livello disponibile più vicino: {level}",
   "strip_level_filter": "Filtro livello QCER",
+  "strip_track_label": "Percorso",
+  "strip_track_filter": "Tipo di scheda",
+  "strip_track_general": "Corso generale",
+  "strip_track_exam": "Preparazione all'esame",
   "strip_levels_limited": "Questa lingua offre attualmente {levels}.",
+  "strip_exams_start_a2": "Gli esami iniziano dal livello A2. Il livello A1 è solo pratica generale.",
   "strip_activity_brainstorm": "💡 Brainstorming",
   "strip_activity_analyse": "🔍 Analizza",
   "strip_activity_describe": "🎨 Descrivi",
@@ -1434,5 +1439,8 @@
   "strip_all_daily_title": "Apri la bacheca quotidiana unificata",
   "strip_daily_pass_title": "Il tuo pass quotidiano: {done} di {total} schede fatte",
   "strip_sounds": "Suoni",
-  "strip_tip": "Consiglio"
+  "strip_tip": "Consiglio",
+  "strip_game_role_play": "Esercitati nella scena in Role-play",
+  "strip_game_interview": "Esercitati con le domande di colloquio in 100 Questions",
+  "strip_game_photo_description": "Esercitati con una foto"
 }

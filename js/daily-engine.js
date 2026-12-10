@@ -16,9 +16,10 @@
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
     'use strict';
 
-    var BANDS = ['a1', 'a2', 'b1-b2', 'c1-c2'];
-    var LEVEL_TO_BAND = { A1: 'a1', A2: 'a2', B1: 'b1-b2', B2: 'b1-b2', C1: 'c1-c2', C2: 'c1-c2' };
+    var BANDS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+    var LEVEL_TO_BAND = { A1: 'a1', A2: 'a2', B1: 'b1', B2: 'b2', C1: 'c1', C2: 'c2' };
     var LEVEL_ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    var LEGACY_BANDS = { 'b1-b2': ['b1', 'b2'], 'c1-c2': ['c1', 'c2'] };
     var cache = new Map();
 
     function manifestUrl() {
@@ -56,20 +57,30 @@
 
     /* ---------- bands ---------- */
 
+    function normalizeBand(value) {
+        var v = String(value || '').toLowerCase().trim();
+        if (BANDS.indexOf(v) !== -1) return v;
+        var pair = LEGACY_BANDS[v];
+        return pair ? pair[0] : null;
+    }
+
     function bandOfLevel(level) {
         if (!level) return null;
         var first = String(level).toUpperCase().match(/A1|A2|B1|B2|C1|C2/);
         return first ? LEVEL_TO_BAND[first[0]] : null;
     }
 
-    // A band that spans two levels alternates by day so both get exposure.
+    // CEFR levels are separate: B1 content is not B2 content, even when an old card
+    // still carries the paired label B1-B2.
+    function levelInBand(level, band) {
+        var target = normalizeBand(band);
+        if (!level || !target) return false;
+        return String(level).toLowerCase().trim() === target;
+    }
+
     function levelPrefs(band, dayIndex) {
-        var odd = Math.abs(dayIndex) % 2 === 1;
-        if (band === 'a1') return ['A1'];
-        if (band === 'a2') return ['A2'];
-        if (band === 'b1-b2') return odd ? ['B2', 'B1'] : ['B1', 'B2'];
-        if (band === 'c1-c2') return odd ? ['C2', 'C1'] : ['C1', 'C2'];
-        return LEVEL_ORDER;
+        var normalized = normalizeBand(band);
+        return normalized ? [normalized.toUpperCase()] : LEVEL_ORDER;
     }
 
     /* ---------- data ---------- */
@@ -108,7 +119,7 @@
         var url = fill(element.url, { lang: ctx.lang, month: ctx.dateKey.slice(0, 7) });
         return fetchJSON(url).then(function (items) {
             if (!Array.isArray(items) || !items.length) return card(element, { status: 'empty' });
-            var matching = items.filter(function (it) { return bandOfLevel(it.level) === ctx.band; });
+            var matching = items.filter(function (it) { return levelInBand(it.level, ctx.band); });
             var curated = matching.filter(function (it) { return it.curated; });
             var pool = curated.length ? curated : matching;
             if (!pool.length) pool = items;
@@ -188,7 +199,10 @@
     function resolveWheel(element, ctx) {
         var url = fill(element.url, { lang: ctx.lang });
         return fetchJSON(url).then(function (data) {
-            var pool = (data.prompts || []).filter(function (p) { return p.band === ctx.band; });
+            var wanted = [ctx.band];
+            if (ctx.band === 'b1' || ctx.band === 'b2') wanted.push('b1-b2');
+            if (ctx.band === 'c1' || ctx.band === 'c2') wanted.push('c1-c2');
+            var pool = (data.prompts || []).filter(function (p) { return wanted.indexOf(p.band) !== -1; });
             if (!pool.length) return card(element, { status: 'empty', source: { url: url } });
             var start = ctx.dayIndex % pool.length;
             var picks = [];
@@ -286,9 +300,10 @@
 
     function getPrefs() {
         var s = store();
+        var stored = s && (s.getItem('cosy.dailyBand') || s.getItem('cosy.dailyLevel'));
         return {
             lang: (s && (s.getItem('cosy.dailyLang') || s.getItem('cosy.pinnedLang'))) || 'en',
-            band: (s && (s.getItem('cosy.dailyBand') || s.getItem('cosy.dailyLevel'))) || 'a1'
+            band: normalizeBand(stored) || 'a1'
         };
     }
 
@@ -301,8 +316,9 @@
                 s.setItem('cosy.pinnedLang', prefs.lang);
             }
             if (prefs && prefs.band) {
-                s.setItem('cosy.dailyBand', prefs.band);
-                s.setItem('cosy.dailyLevel', prefs.band);
+                var band = normalizeBand(prefs.band) || prefs.band;
+                s.setItem('cosy.dailyBand', band);
+                s.setItem('cosy.dailyLevel', band);
             }
         } catch (e) { /* storage blocked */ }
     }
@@ -323,7 +339,7 @@
         var dateKey = typeof opts.date === 'string' ? opts.date : localDateKey(date, opts.tz);
         var ctx = {
             lang: opts.lang || 'en',
-            band: opts.band || 'b1-b2',
+            band: normalizeBand(opts.band) || 'a1',
             dateKey: dateKey,
             dayIndex: daysSinceEpoch(dateKey),
             tz: opts.tz
@@ -376,7 +392,9 @@
         localDateKey: localDateKey,
         daysSinceEpoch: daysSinceEpoch,
         msUntilMidnight: msUntilMidnight,
+        normalizeBand: normalizeBand,
         bandOfLevel: bandOfLevel,
+        levelInBand: levelInBand,
         levelPrefs: levelPrefs,
         loadManifest: loadManifest,
         resolve: resolve,

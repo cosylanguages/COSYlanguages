@@ -1198,7 +1198,12 @@
   "strip_common_mistake": "Σύνηθες λάθος",
   "strip_nearest_level": "Πλησιέστερο διαθέσιμο επίπεδο: {level}",
   "strip_level_filter": "Φίλτρο επιπέδου CEFR",
+  "strip_track_label": "Διαδρομή",
+  "strip_track_filter": "Τύπος κάρτας",
+  "strip_track_general": "Γενικό μάθημα",
+  "strip_track_exam": "Προετοιμασία εξετάσεων",
   "strip_levels_limited": "Αυτή η γλώσσα προσφέρει προς το παρόν {levels}.",
+  "strip_exams_start_a2": "Οι εξετάσεις ξεκινούν από το A2. Το A1 είναι μόνο γενική εξάσκηση.",
   "strip_activity_brainstorm": "💡 Καταιγισμός ιδεών",
   "strip_activity_analyse": "🔍 Ανάλυση",
   "strip_activity_describe": "🎨 Περιγραφή",
@@ -1443,5 +1448,8 @@
   "strip_all_daily_title": "Άνοιγμα του ενιαίου καθημερινού πίνακα",
   "strip_daily_pass_title": "Η καθημερινή σας πρόοδος: {done} από {total} κάρτες",
   "strip_sounds": "Ήχοι",
-  "strip_tip": "Συμβουλή"
+  "strip_tip": "Συμβουλή",
+  "strip_game_role_play": "Εξασκηθείτε στη σκηνή στο Role-play",
+  "strip_game_interview": "Εξασκηθείτε στις ερωτήσεις συνέντευξης στο 100 Questions",
+  "strip_game_photo_description": "Εξασκηθείτε με μια φωτογραφία"
 }

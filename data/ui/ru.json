@@ -1189,7 +1189,12 @@
   "strip_common_mistake": "Частая ошибка",
   "strip_nearest_level": "Ближайший доступный уровень: {level}",
   "strip_level_filter": "Фильтр по уровню CEFR",
+  "strip_track_label": "Направление",
+  "strip_track_filter": "Тип карточки",
+  "strip_track_general": "Общий курс",
+  "strip_track_exam": "Подготовка к экзамену",
   "strip_levels_limited": "Этот язык сейчас предлагает уровни {levels}.",
+  "strip_exams_start_a2": "Экзамены начинаются с уровня A2. A1 — только общая практика.",
   "strip_activity_brainstorm": "💡 Мозговой штурм",
   "strip_activity_analyse": "🔍 Анализ",
   "strip_activity_describe": "🎨 Описание",
@@ -1434,5 +1439,8 @@
   "strip_all_daily_title": "Открыть единую ежедневную доску",
   "strip_daily_pass_title": "Ваш дневной прогресс: {done} из {total} карточек",
   "strip_sounds": "Звуки",
-  "strip_tip": "Совет"
+  "strip_tip": "Совет",
+  "strip_game_role_play": "Отработайте сцену в Role-play",
+  "strip_game_interview": "Отработайте вопросы собеседования в 100 Questions",
+  "strip_game_photo_description": "Потренируйтесь с фотографией"
 }

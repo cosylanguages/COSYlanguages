@@ -649,8 +649,8 @@ with `data-directory-self`; the default is `languages`.
 ### Speaking tab (curated CEFR prompts + exam brief)
 
 The Speaking tab reads COSYpractice `data/daily/<lang>/speaking.json`. Every one of
-the 14 languages has curated prompts (`"curated": true`) for all four strip bands —
-A1, A2, B1-B2, C1-C2 — modelled on the real speaking part of the exams each
+the 14 languages has curated prompts (`"curated": true`) for all six exact
+levels — A1, A2, B1, B2, C1, C2 — modelled on the real speaking part of the exams each
 language is taught for: IELTS, TOEFL iBT, Cambridge, Trinity and ECPE for English;
 DELF/DALF and TCF; CILS and CELI; ТРКИ (ТЭУ/ТБУ/ТРКИ-1–4); Ελληνομάθεια; DELE and
 SIELE; Goethe, ÖSD and telc; CAPLE and Celpe-Bras; the Armenian, Georgian, Tatar,
@@ -684,17 +684,17 @@ category has no speaking or writing card at the matching exam, or if the C2 writ
 format regresses.
 
 Coverage floor, enforced by `node scripts/test-speaking-coverage.js` in COSYpractice:
-**≥10 curated exam cards and ≥5 general cards per CEFR band per language**, and the
+**≥10 curated exam cards and ≥5 general cards per CEFR level group per language**, and the
 general track must use all twelve activities in all fourteen languages. Add cards,
-never drop below the floor. Every language currently clears it in every band (899
-curated speaking cards in total); the thin six (hy, ka, tt, ba, cv, br) were raised
-from the old 8/4 floor and the richer five (en, fr, it, ru, el) from 4 to 5 general
-cards in the lower bands. Those five were then widened again by 20 cards each
-(12 exam + 8 general), so en holds 105, and el/fr/it/ru hold 87 each — 999 curated
-cards in total. Content is append-only in practice: new ids are
-`<lang>:speaking:x<n>` (exam), `gx<n>`/`gy<n>` (general) and `p<n>` (richer-language
-exam gaps) to stay clear of the legacy `1..10`, `c1..cN` and `g1..gN` ids. New exam
-cards continue the `c<n>` sequence at the highest number already used.
+never drop below the floor. Every language clears it in every level group. The library now
+holds 16,801 curated cards, each filling one exact level-slot; English alone has
+1,201 cards. All fourteen languages are complete across A1-C2: English at 1,201
+cards (A1 201; A2-C2 200 each), and French, Russian, Italian, Greek, German,
+Spanish, Portuguese, Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton at
+1,200 cards each. New ids are `<lang>:speaking:x<n>` (exam),
+`gx<n>`/`gy<n>` (general) and `p<n>` (richer-language exam gaps) to stay clear of
+the legacy `1..10`, `c1..cN` and `g1..gN` ids. New exam cards continue the `c<n>`
+sequence at the highest number already used unless a batch reserves `x<n>`.
 
 ## Daily speaking prompts: exam and general tracks
 
@@ -716,16 +716,50 @@ ones are hand-written per card; the rest come from
 curated card with fewer or more than three. The bank is translated into all 14
 languages.
 
-**Planned level ceiling.** `window.COSY_LANGUAGE_LEVELS` in
-`js/data/languages.js` is the roadmap: `en`, `fr` and `ru` offer A1-C2,
+**Six separate levels and a planned ceiling.** The daily filter exposes six exact
+levels — A1, A2, B1, B2, C1, C2. `levelInBand()` compares exact values, so a B1
+card never appears at B2 and a C1 card never appears at C2. COSYpractice tags
+every curated card `A1`, `A2`, `B1`, `B2`, `C1` or `C2`; the 1,109 old paired
+cards were split by their exam level, with general cards alternating to keep both
+levels supplied. `window.COSY_LANGUAGE_LEVELS`
+in `js/data/languages.js` is the roadmap: `en`, `fr` and `ru` offer all six,
 `it` and `el` offer A1-B2, and the other nine languages offer A1 and A2 until
-lessons start. The
-strip renders only the available level buttons, clamps a level chosen in a richer
-language to the nearest available band, and prints `strip_levels_limited`
-("This language currently offers A1 · A2."). A host with more content can
-override one mount with `data-levels="a1,a2,b1-b2"`. The same map is copied
-into `js/daily-strip.js` because sibling repos embed that file without the
-registry. Tests: `tests/daily-strip.test.js` (level ceiling suite).
+lessons start. The strip renders only the available level buttons, clamps a level
+chosen in a richer language to the nearest available level, and prints
+`strip_levels_limited` ("This language currently offers A1 · A2."). A host with
+more content can override one mount with `data-levels="a1,a2,b1,b2"`; the old
+`b1-b2`/`c1-c2` tokens still expand to both levels. Stored preferences and URL
+parameters that still carry a pair are migrated to the lower level. The same map
+is copied into `js/daily-strip.js` because sibling repos embed that file without
+the registry. Tests: `tests/daily-strip.test.js` (level ceiling suite).
+
+The COSYpractice files now carry no `B1-B2` or `C1-C2` tags. The 2026-12-10 split
+assigned exam cards by their exam level (B1 Preliminary, ISE I, DELF B1, ТРКИ-1
+and equivalent state exams to B1; B2 First, ISE II, IELTS, TOEFL, DELF B2,
+ТРКИ-2 to B2; the advanced exams to C1 or C2). General cards had no exam label,
+so they alternate within each old pair. `COSYpractice/docs/DAILY_PROMPTS_AUDIT.md`
+records the exact count per level. `validate-daily-prompts.js` rejects a paired tag,
+so a `B1-B2` or `C1-C2` card cannot return. B1, B2, C1 and C2 are still below the
+200-card target, so do not describe those levels as complete.
+
+The Speaking and Writing tabs now carry a small **Track** switch: General course
+(default) or Exam prep. It writes `cosy.dailyTrack`, filters with the same
+`data-track` contract a host can set on the mount, and keeps exam candidates away
+from course material and vice versa. General, spoken, relocation, travelling and
+professional courses share the general pool. A1 is general-only: 100 general
+speaking + 100 general writing, because exams start at A2. A2–C2 target 50 exam
+speaking + 50 exam writing + 50 general speaking + 50 general writing. The
+library target is 200 per level per language;
+`COSYpractice/scripts/audit-daily-library.js` reports the gap (`--gaps` for every
+cell, `--strict` to fail below target). The current library holds 16,801 exact-level
+cards, one slot each. English is complete at 1,201 cards (A1 201; A2-C2 200
+each), and the other thirteen languages are complete at 1,200 cards each across
+A1-C2. French A1 keeps the DELF A1 task shapes as unlabelled general practice:
+speaking Parts 1–3,
+writing Exercise 1 (form) or Exercise 2 (40 words minimum, 20 minutes). The
+200-per-level target is a multi-batch authoring job. No A1 card may carry an exam
+name or part; the validator rejects it, and the strip hides the track switch at A1
+and forces general practice even when `cosy.dailyTrack` is `exam`.
 
 **Prompts must be answerable alone.** The strip supplies no image, audio, chart,
 reading passage, link, teacher or partner. A card may ask about the learner's own
@@ -736,8 +770,26 @@ all 14 languages, IELTS Task 1 charts now state their figures in the prompt, and
 audit is in `COSYpractice/docs/DAILY_PROMPTS_AUDIT.md`.
 
 Speaking cards show only the speaking timer; the preparation timer is no longer
-rendered at any band. Validator: `node scripts/validate-daily-prompts.js`
+rendered at any level. Validator: `node scripts/validate-daily-prompts.js`
 in COSYpractice. Tests: `tests/daily-strip.test.js` here.
+
+### Daily cards that lead into a game
+
+A speaking card whose `activity` is `role-play` links to
+`COSYgames/roleplay/?level=<level>&lang=<code>`, one whose activity is `interview`
+links to `COSYgames/100-questions/?deck=interview&level=<level>`, and one whose
+activity is `describe` links to
+`COSYgames/scene-match/?mode=photo&track=general&level=<level>`.
+`gamePracticeLink()` in `js/daily-strip.js` derives the URL from the card, so no
+game URL is stored in the daily JSON. The link is only shown where the game has
+content: Roleplay covers en/fr/it/ru/el, and the interview deck covers en/fr/ru.
+Both games have **General** and **Exam** controls: Roleplay filters general
+`role-play` cards or exam speaking cards; 100 Questions offers a general
+conversation path (A2-B1 stages) or the full exam interview. Photo Description
+(the former Scene Match) also has general and exam task toggles and uses real
+photographs. Labels are `strip_game_role_play` and `strip_game_interview` in the
+five UI dictionaries, and the link opens in a new tab with
+`rel="noopener noreferrer"`. Tests: `tests/daily-strip.test.js`.
 
 ## Daily writing prompts: exam and general tracks
 
@@ -755,17 +807,17 @@ questions after the draft. The exam name, part label, task, genre, activity and
 checklist stay in the data but are not painted, because the prompt carries the
 task. They never show the speaking-only fields (`prep_seconds`, `speak_seconds`).
 
-Every band, including A1, shows the `write_minutes` chip. Tests:
+Every level, including A1, shows the `write_minutes` chip. Tests:
 `tests/daily-strip.test.js`.
 
 Coverage floor, enforced by `node scripts/test-writing-coverage.js`: **≥6 curated
-exam cards and ≥4 general cards per CEFR band per language**, complete scaffolding
+exam cards and ≥4 general cards per CEFR level group per language**, complete scaffolding
 on every curated card, and all twelve writing activities used per language. New
 ids are `<lang>:writing:x<n>` (exam) and `wx<n>`/`gx<n>` (general), clear of the
 legacy `1..10`, `c1..cN` and `g1..gN` ids. Authoring rules of thumb: exams at each
-band follow IELTS, TOEFL, Cambridge, DELF/DALF, Goethe, DELE and ТРКИ task
+level group follows IELTS, TOEFL, Cambridge, DELF/DALF, Goethe, DELE and ТРКИ task
 shapes; general cards name a real-life writing situation, not an exam. The
-`wy0`/`wy1` ids are the age-neutral A1 replacement and the B1-B2
+`wy0`/`wy1` ids are the age-neutral A1 replacement and the B1
 school-magazine review added in the 2026-11 audit.
 
 ## Band guide file (localized control labels, `data/daily/<lang>/band-guide.json`)
@@ -797,7 +849,9 @@ the files but are no longer read: the "🔊 Listen" button and the "🚀 Practic
 link were removed from every tab, so the only footer link left is the COSYtools one
 on the verb tabs.
 `ui` and `bands` are retained in the files but no longer rendered; the per-language
-`exams` strings are the reference for which exam certifies which band.
+`exams` strings are the reference for which exam certifies which band. The `bands`
+keys stay paired (`a1`, `a2`, `b1-b2`, `c1-c2`) because that content is dormant;
+split them only if the guide is rendered again and someone writes B1 and B2 apart.
 `fetchBandGuide()` loads the file once per language and caches it in
 `sessionStorage`; a missing or broken file leaves the English defaults in
 `js/daily-strip.js`, so a partial translation degrades to English rather than

@@ -1198,7 +1198,12 @@
   "strip_common_mistake": "Common mistake",
   "strip_nearest_level": "Nearest available level: {level}",
   "strip_level_filter": "CEFR Level Filter",
+  "strip_track_label": "Track",
+  "strip_track_filter": "Card track",
+  "strip_track_general": "General course",
+  "strip_track_exam": "Exam prep",
   "strip_levels_limited": "This language currently offers {levels}.",
+  "strip_exams_start_a2": "Exams start at A2. A1 is general practice only.",
   "strip_activity_brainstorm": "💡 Brainstorm",
   "strip_activity_analyse": "🔍 Analyse",
   "strip_activity_describe": "🎨 Describe",
@@ -1443,5 +1448,8 @@
   "strip_all_daily_title": "Open the unified daily board",
   "strip_daily_pass_title": "Your daily pass: {done} of {total} cards done",
   "strip_sounds": "Sounds",
-  "strip_tip": "Tip"
+  "strip_tip": "Tip",
+  "strip_game_role_play": "Practise the scene in Role-play",
+  "strip_game_interview": "Practise interview questions in 100 Questions",
+  "strip_game_photo_description": "Practise with a photo"
 }
