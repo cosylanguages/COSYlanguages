@@ -491,23 +491,24 @@
         return pair ? pair[0] : null;
     }
 
-    // Fallback copy of window.COSY_LANGUAGE_LEVELS in js/data/languages.js. Sibling repos
-    // embed this file without the registry, so the ceiling must travel with the component.
+    // Fallback copy of window.COSY_DAILY_LEVELS in js/data/languages.js. Sibling repos
+    // embed this file without the registry, so the daily ceiling must travel with the
+    // component. Every language has curated daily cards at all six levels.
     const LEVELS_BY_LANG = {
         en: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
         fr: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
         ru: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
-        it: ['a1', 'a2', 'b1', 'b2'],
-        el: ['a1', 'a2', 'b1', 'b2'],
-        de: ['a1', 'a2'],
-        es: ['a1', 'a2'],
-        pt: ['a1', 'a2'],
-        hy: ['a1', 'a2'],
-        ka: ['a1', 'a2'],
-        tt: ['a1', 'a2'],
-        ba: ['a1', 'a2'],
-        cv: ['a1', 'a2'],
-        br: ['a1', 'a2']
+        it: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        el: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        de: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        es: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        pt: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        hy: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        ka: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        tt: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        ba: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        cv: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+        br: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']
     };
 
     function levelsForLanguage(lang, override) {
@@ -519,7 +520,7 @@
                 });
             if (requested.length) return BAND_ORDER.filter((band) => requested.includes(band));
         }
-        const map = (typeof window !== 'undefined' && window.COSY_LANGUAGE_LEVELS) || LEVELS_BY_LANG;
+        const map = (typeof window !== 'undefined' && (window.COSY_DAILY_LEVELS || window.COSY_LANGUAGE_LEVELS)) || LEVELS_BY_LANG;
         const list = map[String(lang || '').toLowerCase()];
         if (!Array.isArray(list) || !list.length) return BAND_ORDER.slice();
         // A sibling repo may still ship the old two-level map; expand it rather than

@@ -716,22 +716,25 @@ ones are hand-written per card; the rest come from
 curated card with fewer or more than three. The bank is translated into all 14
 languages.
 
-**Six separate levels and a planned ceiling.** The daily filter exposes six exact
+**Six separate levels, for every language.** The daily filter exposes six exact
 levels — A1, A2, B1, B2, C1, C2. `levelInBand()` compares exact values, so a B1
 card never appears at B2 and a C1 card never appears at C2. COSYpractice tags
 every curated card `A1`, `A2`, `B1`, `B2`, `C1` or `C2`; the 1,109 old paired
 cards were split by their exam level, with general cards alternating to keep both
-levels supplied. `window.COSY_LANGUAGE_LEVELS`
-in `js/data/languages.js` is the roadmap: `en`, `fr` and `ru` offer all six,
-`it` and `el` offer A1-B2, and the other nine languages offer A1 and A2 until
-lessons start. The strip renders only the available level buttons, clamps a level
-chosen in a richer language to the nearest available level, and prints
-`strip_levels_limited` ("This language currently offers A1 · A2."). A host with
-more content can override one mount with `data-levels="a1,a2,b1,b2"`; the old
-`b1-b2`/`c1-c2` tokens still expand to both levels. Stored preferences and URL
-parameters that still carry a pair are migrated to the lower level. The same map
-is copied into `js/daily-strip.js` because sibling repos embed that file without
-the registry. Tests: `tests/daily-strip.test.js` (level ceiling suite).
+levels supplied. `window.COSY_DAILY_LEVELS` in `js/data/languages.js` gives every
+language all six daily levels, because the daily library is complete at A1-C2.
+`window.COSY_LANGUAGE_LEVELS` stays the separate lesson roadmap (`en`, `fr`, `ru`
+all six; `it` and `el` A1-B2; the other nine A1-A2 until lessons start), so a
+shorter lesson roadmap never hides daily cards that exist.
+
+A host can override one mount with `data-levels="a1,a2,b1,b2"`; the old
+`b1-b2`/`c1-c2` tokens still expand to both levels. When a mount is narrower than
+the chosen level, the strip clamps to the nearest available band and prints
+`strip_levels_limited` ("This language currently offers A1 · A2."). Stored
+preferences and URL parameters that still carry a pair are migrated to the lower
+level. The same daily map is copied into `js/daily-strip.js` because sibling repos
+embed that file without the registry. Tests: `tests/daily-strip.test.js` (six-level
+suite).
 
 The COSYpractice files now carry no `B1-B2` or `C1-C2` tags. The 2026-12-10 split
 assigned exam cards by their exam level (B1 Preliminary, ISE I, DELF B1, ТРКИ-1

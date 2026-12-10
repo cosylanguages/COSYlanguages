@@ -1594,45 +1594,52 @@ test('Daily Strip chrome localization: every language labels its own controls', 
     });
 });
 
-test('Daily Strip level ceiling follows the planned teaching levels', async (t) => {
+test('Daily Strip exposes six exact levels for the daily library', async (t) => {
     const { helpers } = setupTestEnvironment();
     const bands = (lang, override) => Array.from(helpers.levelsForLanguage(lang, override));
+    const SIX = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
 
-    await t.test('the component fallback and the language registry agree', () => {
+    await t.test('the component fallback and the daily registry agree', () => {
         const registry = { window: {}, localStorage: { getItem: () => null } };
         registry.window.window = registry.window;
         registry.localStorage = registry.localStorage;
         vm.createContext(registry);
         vm.runInContext(fs.readFileSync(path.join(__dirname, '../js/data/languages.js'), 'utf8'), registry);
-        assert.deepEqual(Object.keys(helpers.LEVELS_BY_LANG), Object.keys(registry.window.COSY_LANGUAGE_LEVELS));
+        assert.deepEqual(Object.keys(helpers.LEVELS_BY_LANG), Object.keys(registry.window.COSY_DAILY_LEVELS));
         for (const code of Object.keys(helpers.LEVELS_BY_LANG)) {
             assert.deepEqual(Array.from(helpers.LEVELS_BY_LANG[code]),
-                Array.from(registry.window.COSY_LANGUAGE_LEVELS[code]), `${code} matches the registry`);
+                Array.from(registry.window.COSY_DAILY_LEVELS[code]), `${code} matches the registry`);
         }
     });
 
-    await t.test('maps the roadmap to bands', () => {
-        assert.deepEqual(bands('en'), ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']);
-        assert.deepEqual(bands('fr'), ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']);
-        assert.deepEqual(bands('ru'), ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']);
-        assert.deepEqual(bands('it'), ['a1', 'a2', 'b1', 'b2']);
-        assert.deepEqual(bands('el'), ['a1', 'a2', 'b1', 'b2']);
-        for (const lang of ['de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br']) {
-            assert.deepEqual(bands(lang), ['a1', 'a2'], `${lang} stays at A1-A2`);
-        }
-        assert.deepEqual(bands('xx'), ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'], 'unknown hosts keep every band');
+    await t.test('the teaching roadmap stays separate from the daily library', () => {
+        const registry = { window: {}, localStorage: { getItem: () => null } };
+        registry.window.window = registry.window;
+        registry.localStorage = registry.localStorage;
+        vm.createContext(registry);
+        vm.runInContext(fs.readFileSync(path.join(__dirname, '../js/data/languages.js'), 'utf8'), registry);
+        assert.deepEqual(Array.from(registry.window.COSY_LANGUAGE_LEVELS.it), ['a1', 'a2', 'b1', 'b2']);
+        assert.deepEqual(Array.from(registry.window.COSY_LANGUAGE_LEVELS.de), ['a1', 'a2']);
+        assert.deepEqual(Array.from(registry.window.COSY_DAILY_LEVELS.it), SIX);
+        assert.deepEqual(Array.from(registry.window.COSY_DAILY_LEVELS.de), SIX);
     });
 
-    await t.test('clamps a level chosen in a richer language to the nearest available band', () => {
-        assert.equal(helpers.clampLevel('c1-c2', bands('de')), 'a2');
-        assert.equal(helpers.clampLevel('b1-b2', bands('de')), 'a2');
-        assert.equal(helpers.clampLevel('b1-b2', bands('it')), 'b1');
-        assert.equal(helpers.clampLevel('b2', bands('it')), 'b2');
-        assert.equal(helpers.clampLevel('c2', bands('it')), 'b2');
+    await t.test('maps every language to all six daily bands', () => {
+        for (const lang of ['en', 'fr', 'ru', 'it', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br']) {
+            assert.deepEqual(bands(lang), SIX, `${lang} offers A1-C2 in the daily library`);
+        }
+        assert.deepEqual(bands('xx'), SIX, 'unknown hosts keep every band');
+    });
+
+    await t.test('clamps a level to a narrowed mount', () => {
+        assert.equal(helpers.clampLevel('c2', bands('de')), 'c2');
+        assert.equal(helpers.clampLevel('c1', bands('de', 'a1,a2,b1-b2')), 'b2');
+        assert.equal(helpers.clampLevel('c1-c2', bands('de', 'a1,a2,b1-b2')), 'b2');
+        assert.equal(helpers.clampLevel('b1-b2', bands('en')), 'b1');
         assert.equal(helpers.clampLevel('a2', bands('en')), 'a2');
     });
 
-    await t.test('data-levels can widen a mount for a host with more content', () => {
+    await t.test('data-levels can narrow a mount', () => {
         assert.deepEqual(bands('de', 'a1,a2,b1-b2'), ['a1', 'a2', 'b1', 'b2']);
         assert.deepEqual(bands('de', 'c1-c2,nonsense'), ['c1', 'c2']);
         assert.deepEqual(bands('de', 'a1,b2'), ['a1', 'b2']);
@@ -1641,8 +1648,7 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
     await t.test('a sibling host with the old two-level registry keeps every band', () => {
         const { helpers, context } = setupTestEnvironment();
         context.window.COSY_LANGUAGE_LEVELS = { en: ['a1', 'a2', 'b1-b2', 'c1-c2'] };
-        assert.deepEqual(Array.from(helpers.levelsForLanguage('en')),
-            ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']);
+        assert.deepEqual(Array.from(helpers.levelsForLanguage('en')), SIX);
     });
 
     function mountLevel(lang, attrsExtra = {}) {
@@ -1670,21 +1676,19 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
         return { comp: new Component(element), nodes };
     }
 
-    await t.test('German renders only A1 and A2, with a note about the ceiling', async () => {
+    await t.test('German renders every level with no ceiling note', async () => {
         const { comp, nodes } = mountLevel('de');
         await new Promise(r => setTimeout(r, 40));
         comp.selectedLevel = 'c1-c2';
         comp.clampLevelToLanguage();
         await comp.loadAllCategories();
         comp.renderContent();
-        assert.equal(comp.selectedLevel, 'a2', 'an out-of-range level is clamped');
+        assert.equal(comp.selectedLevel, 'c1', 'a legacy pair resolves to its lower exact level');
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        assert.ok(html.includes('data-level="a1"'));
-        assert.ok(html.includes('data-level="a2"'));
-        for (const band of ['b1', 'b2', 'c1', 'c2']) {
-            assert.ok(!html.includes(`data-level="${band}"`), `no ${band} button`);
+        for (const band of SIX) {
+            assert.ok(html.includes(`data-level="${band}"`), `${band} button`);
         }
-        assert.ok(html.includes('daily-strip-levels-note'));
+        assert.ok(!html.includes('daily-strip-levels-note'));
     });
 
     await t.test('English keeps every band and shows no ceiling note', async () => {
@@ -1694,13 +1698,13 @@ test('Daily Strip level ceiling follows the planned teaching levels', async (t) 
         await comp.loadAllCategories();
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
-        for (const band of ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']) {
+        for (const band of SIX) {
             assert.ok(html.includes(`data-level="${band}"`), `${band} button`);
         }
         assert.ok(!html.includes('daily-strip-levels-note'));
     });
 
-    await t.test('data-levels widens the German mount to B1 and B2', async () => {
+    await t.test('data-levels narrows the German mount to A1-B2', async () => {
         const { comp, nodes } = mountLevel('de', { 'data-levels': 'a1,a2,b1-b2' });
         await new Promise(r => setTimeout(r, 40));
         await comp.loadAllCategories();

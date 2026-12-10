@@ -136,9 +136,8 @@ window.COSY_LEVELS = [
     { id: 'proficiency',       name: 'Proficiency (C2)',       short: 'C2' }
 ];
 
-// Planned teaching levels per language, in the daily strip's band order. The strip reads
-// the same map from window.COSY_LANGUAGE_LEVELS when it is present, so a sibling repo that
-// loads only js/daily-strip.js still gets the fallback copy inside that file.
+// Planned teaching levels per language. This is the roadmap for lessons, not for the
+// daily library: every language now has curated daily cards at A1-C2.
 //   en/fr/ru: A1-C2
 //   it/el:    A1-B2
 //   others:   A1 and A2 until lessons start
@@ -157,6 +156,26 @@ window.COSY_LANGUAGE_LEVELS = {
     ba: ['a1', 'a2'],
     cv: ['a1', 'a2'],
     br: ['a1', 'a2']
+};
+
+// The daily strip reads this map, so a language with daily content at every level can
+// show all six buttons even when its lesson roadmap is shorter. Sibling repos embed
+// js/daily-strip.js without this registry, so the component carries the same fallback.
+window.COSY_DAILY_LEVELS = {
+    en: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    fr: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    ru: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    it: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    el: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    de: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    es: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    pt: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    hy: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    ka: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    tt: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    ba: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    cv: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'],
+    br: ['a1', 'a2', 'b1', 'b2', 'c1', 'c2']
 };
 
 window.getLanguageLevels = function(code) {
