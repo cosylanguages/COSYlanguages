@@ -50,6 +50,39 @@ required to appear in local pages.
 |---|---|---|
 | `.cosy-nav-link` | Nav link for sibling markup | `css/shared-nav.css` |
 
+## Language menu (shared JS component)
+
+`shared/js/language-menu.js` renders the language picker used by the gateway and
+sibling repositories. It keeps the five teaching languages visible (`en`, `fr`,
+`it`, `el`, `ru`) and moves the nine upcoming languages into a `+ 9 languages`
+menu, so a picker never becomes a 14-row list.
+
+```html
+<select id="lang" data-language-menu data-language-more-label="+ 9 languages">
+  <option value="en">English</option>
+  <option value="fr">Français</option>
+  <option value="it">Italiano</option>
+  <option value="el">Ελληνικά</option>
+  <option value="ru">Русский</option>
+  <option value="de">Deutsch</option>
+  ...
+</select>
+<script src="shared/js/language-menu.js" defer></script>
+```
+
+The component hides the native select but keeps it in the form flow, dispatches
+`change`, and mirrors the selection into the pills. Optional attributes:
+`data-language-attr` copies the code onto each button (for page filters),
+`data-language-main-group-id` names the primary group, and
+`data-language-dev-only` marks codes that should reveal the host's development
+switch. A host that repopulates its `<option>` list calls
+`COSYLanguageMenu.rebuild(select)`; `enhance()` is idempotent and would keep the
+stale pills.
+
+Sibling repositories vendor the file under `shared/vendor/language-menu.js` and
+load it locally; their independence checks reject a cross-origin script tag. The
+gateway copy is the source of truth — keep the vendored copies byte-identical.
+
 ## Product-owned components
 
 Each product owns its stylesheet and loads it itself, after the kernel.

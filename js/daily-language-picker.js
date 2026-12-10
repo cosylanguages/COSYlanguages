@@ -3,19 +3,26 @@
 (function () {
     'use strict';
 
-    const LANGUAGES = Array.isArray(window.COSY_LANGUAGES)
-        ? window.COSY_LANGUAGES.map((language) => language.code)
-        : [];
+    const active = Array.isArray(window.COSY_LANGUAGES) ? window.COSY_LANGUAGES : [];
+    const upcoming = Array.isArray(window.COSY_UPCOMING_LANGUAGES) ? window.COSY_UPCOMING_LANGUAGES : [];
+    const LANGUAGE_META = new Map(active.concat(upcoming).map((language) => [language.code, language]));
+    const LANGUAGES = Array.from(LANGUAGE_META.keys());
     const STORAGE_KEY = 'cosy.dailyLang';
     let started = false;
 
     function languageName(code) {
+        let name = '';
         try {
             const names = new Intl.DisplayNames([document.documentElement.lang || 'en'], { type: 'language' });
-            return names.of(code) || code.toUpperCase();
+            name = names.of(code) || '';
         } catch (err) {
-            return code.toUpperCase();
+            name = '';
         }
+        if (!name || name.toLowerCase() === String(code).toLowerCase()) {
+            const meta = LANGUAGE_META.get(code);
+            name = (meta && (meta.name || meta.native)) || String(code).toUpperCase();
+        }
+        return name;
     }
 
     function readStored() {
@@ -45,39 +52,53 @@
             return strip.__dailyStripInstance || null;
         }
 
-        function sync() {
+        function currentCode() {
             const stripInstance = dailyStrip();
-            const current = (stripInstance && stripInstance.lang) || strip.getAttribute('data-lang') || document.documentElement.lang || 'en';
-            Array.prototype.forEach.call(picker.querySelectorAll('button'), (button) => {
-                button.setAttribute('aria-pressed', String(button.getAttribute('data-lang') === current));
-            });
+            return (stripInstance && stripInstance.lang) || strip.getAttribute('data-lang') || document.documentElement.lang || 'en';
+        }
+
+        function sync() {
+            const select = picker.querySelector('select');
+            if (select && select.value !== currentCode()) select.value = currentCode();
+            if (window.COSYLanguageMenu) window.COSYLanguageMenu.refresh(select);
         }
 
         function choose(code) {
+            if (LANGUAGES.indexOf(code) === -1) return;
             store(code);
+            const select = picker.querySelector('select');
+            if (select && select.value !== code) select.value = code;
             const stripInstance = dailyStrip();
             if (stripInstance && typeof stripInstance.setLang === 'function') {
                 stripInstance.setLang(code).then(sync).catch(sync);
             } else {
                 strip.setAttribute('data-lang', code);
+                sync();
             }
-            sync();
         }
 
         function render() {
             picker.innerHTML = '';
+            const select = document.createElement('select');
+            select.className = 'daily-lang-select';
+            select.setAttribute('aria-label', 'Daily language');
+            select.setAttribute('data-language-menu', '');
+            select.setAttribute('data-language-more-label', '+ 9 languages');
             LANGUAGES.forEach((code) => {
-                const button = document.createElement('button');
-                button.type = 'button';
-                button.setAttribute('data-lang', code);
-                button.textContent = languageName(code);
-                button.addEventListener('click', () => choose(code));
-                picker.appendChild(button);
+                const option = document.createElement('option');
+                option.value = code;
+                option.textContent = languageName(code);
+                select.appendChild(option);
             });
+            select.addEventListener('change', () => choose(select.value));
+            picker.appendChild(select);
+            if (window.COSYLanguageMenu) window.COSYLanguageMenu.enhance(select);
+
             const stored = readStored();
             if (stored && LANGUAGES.indexOf(stored) > -1) {
                 choose(stored);
             } else {
+                select.value = currentCode();
                 sync();
             }
         }

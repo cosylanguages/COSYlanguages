@@ -687,11 +687,11 @@ Coverage floor, enforced by `node scripts/test-speaking-coverage.js` in COSYprac
 **≥10 curated exam cards and ≥5 general cards per CEFR level group per language**, and the
 general track must use all twelve activities in all fourteen languages. Add cards,
 never drop below the floor. Every language clears it in every level group. The library now
-holds 16,801 curated cards, each filling one exact level-slot; English alone has
-1,201 cards. All fourteen languages are complete across A1-C2: English at 1,201
-cards (A1 201; A2-C2 200 each), and French, Russian, Italian, Greek, German,
-Spanish, Portuguese, Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton at
-1,200 cards each. New ids are `<lang>:speaking:x<n>` (exam),
+holds 17,121 curated cards, each filling one exact level-slot; English alone has
+1,261 cards. All fourteen languages are complete across A1-C2: English at 1,261
+cards, and French, Russian, Italian, Greek, German, Spanish, Portuguese, Armenian,
+Georgian, Tatar, Bashkir, Chuvash and Breton at 1,220 cards each. Every level has
+at least 200 cards in every language. New ids are `<lang>:speaking:x<n>` (exam),
 `gx<n>`/`gy<n>` (general) and `p<n>` (richer-language exam gaps) to stay clear of
 the legacy `1..10`, `c1..cN` and `g1..gN` ids. New exam cards continue the `c<n>`
 sequence at the highest number already used unless a batch reserves `x<n>`.
@@ -739,8 +739,8 @@ and equivalent state exams to B1; B2 First, ISE II, IELTS, TOEFL, DELF B2,
 ТРКИ-2 to B2; the advanced exams to C1 or C2). General cards had no exam label,
 so they alternate within each old pair. `COSYpractice/docs/DAILY_PROMPTS_AUDIT.md`
 records the exact count per level. `validate-daily-prompts.js` rejects a paired tag,
-so a `B1-B2` or `C1-C2` card cannot return. B1, B2, C1 and C2 are still below the
-200-card target, so do not describe those levels as complete.
+so a `B1-B2` or `C1-C2` card cannot return. Every level now clears the 200-card
+target; keep it that way when adding cards.
 
 The Speaking and Writing tabs now carry a small **Track** switch: General course
 (default) or Exam prep. It writes `cosy.dailyTrack`, filters with the same
@@ -751,10 +751,10 @@ speaking + 100 general writing, because exams start at A2. A2–C2 target 50 exa
 speaking + 50 exam writing + 50 general speaking + 50 general writing. The
 library target is 200 per level per language;
 `COSYpractice/scripts/audit-daily-library.js` reports the gap (`--gaps` for every
-cell, `--strict` to fail below target). The current library holds 16,801 exact-level
-cards, one slot each. English is complete at 1,201 cards (A1 201; A2-C2 200
-each), and the other thirteen languages are complete at 1,200 cards each across
-A1-C2. French A1 keeps the DELF A1 task shapes as unlabelled general practice:
+cell, `--strict` to fail below target). The current library holds 17,121 exact-level
+cards, one slot each. English is complete at 1,261 cards, and the other thirteen
+languages are complete at 1,220 cards each across A1-C2; every level has at least
+200 cards. French A1 keeps the DELF A1 task shapes as unlabelled general practice:
 speaking Parts 1–3,
 writing Exercise 1 (form) or Exercise 2 (40 words minimum, 20 minutes). The
 200-per-level target is a multi-batch authoring job. No A1 card may carry an exam
@@ -937,6 +937,24 @@ Two timing traps, both already paid for:
 `tests/component-i18n.test.js` fails when a component asks for a key no dictionary
 has, when a label is hardcoded again, when a page carries its own translation table
 (`const UI_TEXT`), or when a page hardcodes `<base href="/COSYlanguages/">`.
+
+### Language picker (5 + 9)
+
+`shared/js/language-menu.js` is the one language picker. It keeps the five teaching
+languages visible and moves the nine upcoming ones into a `+ 9 languages` menu, so a
+14-language surface never becomes a 14-row list. A host opts in with
+`data-language-menu` on its `<select>`; the component hides the select, renders the
+pills, dispatches `change`, and keeps the native element in the form flow.
+`data-language-attr` copies the code onto the pills for page filters,
+`data-language-main-group-id` names the primary group, and `data-language-dev-only`
+lists codes that should reveal a host's development switch. A host that repopulates
+its `<option>` list calls `COSYLanguageMenu.rebuild(select)`; `enhance()` is
+idempotent and would keep the stale pills.
+
+Sibling repositories vendor the file at `shared/vendor/language-menu.js`; their
+independence checks reject a cross-origin script tag. The gateway copy is the source
+of truth, so keep the vendored copies byte-identical. Tests:
+`tests/language-menu.test.js`.
 
 ### 404 page
 
