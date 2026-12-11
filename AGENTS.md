@@ -81,6 +81,12 @@ one horizontally scrollable row. The daily container is also tighter on mobile.
 This is what keeps the default hub around 7.0-7.5k px instead of 9k; the desktop
 layout is unchanged.
 
+On phones the footer keeps its brand across the top and puts Courses/Explore and
+Project/Contact two-up, with the long e-mail on one line; the review card and the
+closing CTA also lose their desktop padding. Combined with the two-up cards and
+the collapsed shop directory, the default hub is now roughly 6.1-7.2k px tall on
+a 390 px viewport. Desktop heights are unchanged.
+
 ## Data ownership (do not copy between repositories)
 
 Each kind of content has exactly one owning repository. This repo links to it or

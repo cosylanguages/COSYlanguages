@@ -197,3 +197,18 @@ footer {
     .lang-grid { grid-template-columns: repeat(2, 1fr); }
     .footer-inner { grid-template-columns: 1fr; }
 }
+
+/* Footer on phones: brand across the top, the four link columns two-up. */
+@media (max-width: 600px) {
+  footer { padding: 2.25rem 0 1.75rem; }
+  .footer-inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1.25rem;
+  }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-brand .fb-logo { margin-bottom: 0.6rem; }
+  .footer-brand p { max-width: none; font-size: 0.85rem; }
+  .footer-links-col h2 { margin-bottom: 0.35rem; font-size: 0.9rem; }
+  .footer-links-col a { min-height: 40px; padding: 3px 0; font-size: 0.85rem; }
+  .footer-bottom { margin-top: 1.25rem; padding-top: 1.25rem; }
+}
