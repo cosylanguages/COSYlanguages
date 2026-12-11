@@ -101,8 +101,10 @@ section {
 
 /* ── Footer ─────────────────────────────────────────── */
 footer {
-    border-top: 1px solid var(--border);
-    padding: 5rem 0 3rem;
+    background: var(--cosy-footer-bg, #233827);
+    color: rgba(255, 255, 255, 0.82);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 3.5rem 0 2.5rem;
 }
 
 .footer-inner {
@@ -122,15 +124,15 @@ footer {
 }
 
 .footer-brand .fb-logo img { height: 38px; }
-.footer-brand .fb-name { font-family:var(--font-serif); font-weight: 600; font-size: 1.2rem; }
-.footer-brand p { font-size: .9rem; color: var(--ink-muted); line-height: 1.7; max-width: 240px; }
+.footer-brand .fb-name { font-family:var(--font-serif); font-weight: 600; font-size: 1.2rem; color: var(--cosy-on-brand); }
+.footer-brand p { font-size: .9rem; color: rgba(255,255,255,.78); line-height: 1.7; max-width: 240px; }
 
-.footer-links-col h2 { font-family:var(--font-serif); font-size: 1rem; margin-bottom: 1.2rem; }
+.footer-links-col h2 { font-family:var(--font-serif); font-size: 1rem; margin-bottom: 1.2rem; color: rgba(255,255,255,.75); }
 .footer-links-col a {
     display: inline-flex;
     align-items: center;
     font-size: .9rem;
-    color: var(--ink-muted);
+    color: rgba(255,255,255,.82);
     font-weight: 500;
     transition: color .2s;
     min-height: 32px;
@@ -143,15 +145,15 @@ footer {
         padding: 6px 0;
     }
 }
-.footer-links-col a:hover { color: var(--ink); }
+.footer-links-col a:hover { color: var(--cosy-on-brand); }
 
 .footer-bottom {
     text-align: center;
     font-size: .75rem;
-    color: var(--ink-faint);
-    margin-top: 5rem;
+    color: rgba(255,255,255,.75);
+    margin-top: 2rem;
     padding-top: 2rem;
-    border-top: 1px solid var(--border);
+    border-top: 1px solid rgba(255,255,255,.12);
 }
 
 /* ── Specialized Grids ─────────────────────────────── */

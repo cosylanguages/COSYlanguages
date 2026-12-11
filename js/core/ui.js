@@ -211,47 +211,38 @@
 
     const setupBackToTop = () => {
         if (document.getElementById('back-to-top')) return;
-        // r=22 in the 48x48 viewBox; the ring doubles as a page-scroll indicator.
-        const RING_LENGTH = 2 * Math.PI * 22;
 
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.id = 'back-to-top';
         btn.innerHTML = `
-            <svg class="back-to-top-ring" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-                <circle class="back-to-top-ring-track" cx="24" cy="24" r="22"></circle>
-                <circle class="back-to-top-ring-value" cx="24" cy="24" r="22" style="stroke-dasharray:${RING_LENGTH}"></circle>
-            </svg>
             <svg class="back-to-top-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path d="M12 18.5V6.5M6.5 12L12 6.5 17.5 12"></path>
             </svg>
-            <span class="back-to-top-label" aria-hidden="true"></span>
+            <span class="back-to-top-text" aria-hidden="true"></span>
         `;
         document.body.appendChild(btn);
 
-        const ring = btn.querySelector('.back-to-top-ring-value');
-        const label = btn.querySelector('.back-to-top-label');
+        const textEl = btn.querySelector('.back-to-top-text');
 
         const applyLabel = () => {
-            const text = (typeof window.t === 'function' ? window.t('back_to_top') : '') || 'Back to top';
-            btn.setAttribute('aria-label', text);
-            btn.setAttribute('title', text);
-            label.textContent = text;
+            const full = (typeof window.t === 'function' ? window.t('back_to_top') : '') || 'Back to top';
+            const short = (typeof window.t === 'function' ? window.t('back_to_top_short') : '') || 'Top';
+            btn.setAttribute('aria-label', full);
+            btn.setAttribute('title', full);
+            textEl.textContent = short;
         };
         applyLabel();
         document.addEventListener('cosyI18nReady', applyLabel);
         document.addEventListener('cosyLanguageChanged', applyLabel);
 
-        // Keep the button in the WhatsApp column, stacked above it.
-        const fab = document.querySelector('.wa-fab');
-        if (fab && window.getComputedStyle(fab).display !== 'none') btn.classList.add('stacked');
-
+        let lastScrollTop = window.scrollY || document.documentElement.scrollTop || 0;
         const update = () => {
             const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
-            const scrollable = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight) - window.innerHeight;
-            const progress = scrollable > 0 ? Math.min(1, Math.max(0, scrollTop / scrollable)) : 0;
-            ring.style.strokeDashoffset = String(RING_LENGTH * (1 - progress));
-            btn.classList.toggle('visible', scrollTop > 500);
+            const scrollingUp = scrollTop < lastScrollTop - 2;
+            if (scrollTop <= 500) btn.classList.remove('visible');
+            else if (scrollingUp) btn.classList.add('visible');
+            lastScrollTop = scrollTop;
         };
         window.addEventListener('scroll', update, { passive: true });
         window.addEventListener('resize', update, { passive: true });
@@ -282,6 +273,7 @@
         const prevBtn = document.getElementById('reviews-prev');
         const nextBtn = document.getElementById('reviews-next');
         const slides = document.querySelectorAll('.review-slide');
+        const status = document.getElementById('reviews-status');
 
         if (!track || slides.length === 0) return;
 
@@ -292,9 +284,19 @@
             currentIndex = (index + totalSlides) % totalSlides;
             track.style.transform = `translateX(-${currentIndex * 100}%)`;
             slides.forEach((slide, idx) => {
-                slide.classList.toggle('active', idx === currentIndex);
+                const active = idx === currentIndex;
+                slide.classList.toggle('active', active);
+                slide.setAttribute('aria-hidden', active ? 'false' : 'true');
             });
+            if (status) {
+                status.textContent = uiLabel('reviews_status', 'Review {n} of {total}', {
+                    n: currentIndex + 1,
+                    total: totalSlides
+                });
+            }
         };
+
+        goToSlide(0);
 
         if (prevBtn) {
             prevBtn.addEventListener('click', () => goToSlide(currentIndex - 1));
@@ -350,9 +352,10 @@
 
       mobileNav.innerHTML = `
         <a href="${practiceHref}" class="mobile-nav-item" id="mnav-practice"><span data-i18n="nav.practice">Practice</span></a>
-        <a href="${gamesHref}" ${gamesHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-games"><span data-i18n="nav.games">Games</span></a>
-        <a href="${eventsHref}" ${eventsHref.startsWith('http') ? 'target="_blank" rel="noopener"' : ''} class="mobile-nav-item" id="mnav-events"><span data-i18n="nav.events">Events</span></a>
+        <a href="${gamesHref}" ${gamesHref.startsWith('http') ? 'target="_blank" rel="noopener noreferrer"' : ''} class="mobile-nav-item" id="mnav-games"><span data-i18n="nav.games">Games</span></a>
+        <a href="${eventsHref}" ${eventsHref.startsWith('http') ? 'target="_blank" rel="noopener noreferrer"' : ''} class="mobile-nav-item" id="mnav-events"><span data-i18n="nav.events">Events</span></a>
         <a href="${coursesHref}" class="mobile-nav-item" id="mnav-courses"><span data-i18n="nav.courses">Courses</span></a>
+        <a href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20COSYlanguages." class="mobile-nav-item" id="mnav-contact" data-contact-chooser aria-haspopup="dialog"><span data-i18n="nav.contact">Contact</span></a>
         <a href="${homeHref}" class="mobile-nav-item" id="mnav-home"><span data-i18n="nav.home">Home</span></a>`;
 
       const path = window.location.pathname;
@@ -545,6 +548,21 @@
         }
     };
 
+    // The floating contact link sits outside the page landmarks. Give it a
+    // navigation landmark so assistive tech and the region audit can place it.
+    const setupFabLandmark = () => {
+        if (window.cosyFabLandmarkSetup) return;
+        window.cosyFabLandmarkSetup = true;
+        const fab = document.querySelector('.wa-fab');
+        if (!fab || fab.closest('nav')) return;
+        const nav = document.createElement('nav');
+        nav.className = 'wa-fab-nav';
+        nav.setAttribute('aria-label', (window.t && window.t('nav_contact')) || 'Contact us');
+        nav.setAttribute('data-translate-aria-label', 'nav_contact');
+        fab.parentNode.insertBefore(nav, fab);
+        nav.appendChild(fab);
+    };
+
     /* ─── INITIALIZATION ────────────────────────────────────────── */
     const init = () => {
         if (window.COSY) {
@@ -569,6 +587,7 @@
         setupSideSectionDots();
         setupHeaderShrink();
         setupBackToTop();
+        setupFabLandmark();
         setupContactChooser();
         setupScrollReveal();
         setupReviewsCarousel();

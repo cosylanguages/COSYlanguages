@@ -5,8 +5,7 @@
   "start_url": "./",
   "display": "standalone",
   "background_color": "#FAF7F2",
-  "theme_color": "#416B49",
-  "orientation": "portrait-primary",
+  "theme_color": "#FAF7F2",
   "icons": [
     {
       "src": "images/logos/cosylanguages-192.png",

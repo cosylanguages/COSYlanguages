@@ -117,7 +117,8 @@
     "selectTargetLanguage": "Select target language",
     "priceCalculatorConfig": "Price Calculator Configuration",
     "previousReview": "Previous review",
-    "nextReview": "Next review"
+    "nextReview": "Next review",
+    "reviewsCarousel": "Student reviews"
   },
   "long_reads": {
     "description": "We read and discuss micro chapters of outstanding non-fiction books, audiobooks, and long-form podcasts. Explore deep ideas, deconstruct chapters, and expand your conversational limits."
@@ -284,8 +285,8 @@
     "findLevel": "Find your level",
     "pricing": "Pricing",
     "reviews": "Reviews",
-    "communityH2": "A community, not a corridor",
-    "communityP": "Learner voices, club notes and a word of the week — the people and small discoveries that make a language stick.",
+    "communityH2": "A community to belong to",
+    "communityP": "A learner voice from the community — and the small discoveries that make a language stick.",
     "communityCta": "Step into the community →",
     "dictTitle": "Dictionary and verbs",
     "dictDesc": "A grammar atlas that compares languages, verb conjugation tables and a multilingual dictionary.",

@@ -288,9 +288,21 @@ body.cosy-dark-disabled .cosy-navbar {
   padding: 1rem 1.5rem 1.5rem;
   flex-direction: column;
   gap: 4px;
-  z-index: 999;
+  z-index: 1100;
   max-height: calc(100vh - 60px);
   overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+body.cosy-menu-open {
+  overflow: hidden;
+}
+
+#cosy-mobile-menu .mm-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
 }
 
 html[data-theme="cosy-dark-disabled"] .cosy-mobile-drawer,
@@ -879,4 +891,85 @@ body.cosy-dark-disabled .cosy-scroll-progress-bar {
   #cosy-nav .nav-logo { gap: 6px; }
   #cosy-nav .nav-logo span { font-size: 0.82rem !important; }
   #cosy-nav .nav-right { gap: 2px !important; }
+  /* At 140% text on a 320px screen the wordmark pushes the menu button off
+     screen; the mark alone keeps the header usable. */
+  html[data-text-scale="1.40"] #cosy-nav .nav-logo span { display: none; }
+}
+
+/* No-JS fallback inside the nav: the engine replaces this block on load. */
+.noscript-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+
+/* No-JS mobile menu: <details> works without JavaScript. */
+.noscript-menu { display: none; position: relative; margin-left: auto; }
+.noscript-menu summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.noscript-menu summary::-webkit-details-marker { display: none; }
+.noscript-menu summary:hover { border-color: var(--cosy-signal-deep, #087A80); }
+.noscript-menu .noscript-links {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 1200;
+  min-width: 12rem;
+  margin: 0;
+  padding: 0.4rem;
+  list-style: none;
+  background: var(--cosy-color-surface, #FFF);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 14px 32px rgba(20, 30, 25, 0.16);
+}
+.noscript-menu .noscript-links a {
+  display: block;
+  padding: 0.55rem 0.65rem;
+  border-radius: 8px;
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+.noscript-menu .noscript-links a:hover { background: var(--cosy-signal-soft, #DFFAF8); }
+
+@media (max-width: 1024px) {
+  .noscript-nav .nav-links,
+  .noscript-nav .nav-right { display: none; }
+  .noscript-menu { display: block; }
+}
+
+/* Keep the persistent contact CTA and login on tablets and small laptops. */
+@media (min-width: 900px) and (max-width: 1099px) {
+  #cosy-nav .nav-login,
+  #cosy-nav .nav-cta { display: inline-flex !important; }
+}
+
+/* The panel row is one button, with a checkmark for the interface language. */
+.cosy-lang-row {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+}
+.cosy-lang-check {
+  color: var(--cosy-signal-deep, #087A80);
+  font-weight: 900;
+  font-size: 1rem;
+  min-width: 1.2em;
+  text-align: right;
 }

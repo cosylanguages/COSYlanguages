@@ -53,8 +53,8 @@
     }
 
     const COSY_PRACTICE_BASE = 'https://cosylanguages.github.io/COSYpractice/';
-    const COSY_HUB_DATA_BASE = 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
-    const COSY_UI_BASE = 'https://cosylanguages.github.io/COSYlanguages/data/ui/';
+    const COSY_HUB_DATA_BASE = (typeof window !== 'undefined' && window.COSY_DAILY_DATA_BASE) || 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
+    const COSY_UI_BASE = (typeof window !== 'undefined' && window.COSY_DAILY_UI_BASE) || 'https://cosylanguages.github.io/COSYlanguages/data/ui/';
     const COSY_DAILY_BOARD_URL = 'https://cosylanguages.github.io/COSYlanguages/daily/';
     const COSY_GAMES_BASE = 'https://cosylanguages.github.io/COSYgames/';
 
@@ -241,10 +241,11 @@
 
     // The strip's own chrome (tabs, Level:, Follow-up questions, Listen, Mark done,
     // Hide answer) is translated from the dictionary of the language being practised.
-    // The five interface languages have a full data/ui dictionary; the other daily
-    // languages fall back to data/daily/<lang>/strip-ui.json, then to the English
-    // literals in this file.
+    // The five interface languages have a full data/ui dictionary; German has a
+    // data/daily/de/strip-ui.json. Other daily languages use the band-guide chrome
+    // and the English literals in this file, so no missing strip-ui.json is fetched.
     const UI_DICTIONARY_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
+    const STRIP_UI_LANGS = ['de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
     async function fetchUiDictionary(lang) {
         const cacheKey = `cosy_strip_ui_v3_${lang}`;
         try {
@@ -257,7 +258,10 @@
         try {
             const url = UI_DICTIONARY_LANGS.includes(lang)
                 ? `${COSY_UI_BASE}${lang}.json`
-                : `${COSY_HUB_DATA_BASE}${lang}/strip-ui.json`;
+                : STRIP_UI_LANGS.includes(lang)
+                    ? `${COSY_HUB_DATA_BASE}${lang}/strip-ui.json`
+                    : '';
+            if (!url) return {};
             const res = await fetch(url, { cache: 'no-cache' });
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             const data = await res.json();
@@ -767,6 +771,7 @@
                 if (this.destroyed) return;
                 this.renderContent();
                 this.updateStreakUI();
+                this.announceLangChange();
             } else {
                 // A language switch landed while this dictionary was loading; the
                 // newer reload owns the first paint. Keep the shared listeners alive.
@@ -794,6 +799,9 @@
             const progressPct = this.tabs.length ? Math.round((doneCount / this.tabs.length) * 100) : 0;
 
             this.container.classList.add('daily-strip-container');
+            if (typeof this.container.setAttribute === 'function') {
+                this.container.setAttribute('lang', this.lang);
+            }
             this.container.innerHTML = `
                 <div class="daily-strip-header">
                     <div class="daily-strip-title-wrap">
@@ -813,7 +821,7 @@
                         <div class="daily-strip-streak" title="${this.escapeHTML(t('strip_streak_title', 'Your current practice streak across COSYpractice and COSYlanguages'))}">
                             ${icon('flame')} <span class="daily-strip-streak-count">${currentStreak}</span> ${this.escapeHTML(t('strip_streak_days', 'day streak'))}
                         </div>
-                        <button type="button" class="daily-strip-done-btn ${isDoneToday ? 'completed' : ''}" aria-label="${this.escapeHTML(t('strip_mark_done_aria', 'Mark daily practice done'))}">
+                        <button type="button" class="daily-strip-done-btn ${isDoneToday ? 'completed' : ''}" title="${this.escapeHTML(t('strip_mark_done_aria', 'Mark daily practice done'))}">
                             ${isDoneToday ? this.escapeHTML(t('strip_done_today', '✓ Done today')) : this.escapeHTML(t('strip_mark_done', 'Mark done today'))}
                         </button>
                     </div>`}
@@ -842,7 +850,7 @@
                              aria-labelledby="${this.uniqueId}_tab_${tab.id}"
                              ${tab.id !== this.activeTab ? 'hidden' : ''}>
                             <div class="daily-strip-content-main">
-                                <p class="daily-strip-prompt">Loading daily content...</p>
+                                <p class="daily-strip-prompt">${this.escapeHTML(t('strip_loading', 'Loading daily content...'))}</p>
                             </div>
                         </div>
                     `).join('')}
@@ -1060,7 +1068,7 @@
                 const showLevelBar = (tab.id === 'speaking' || tab.id === 'writing' || item.fromCalendar);
                 const allowedLevels = this.allowedLevels();
                 const levelButtons = allowedLevels.map((band) => `
-                    <button type="button" class="daily-strip-level-btn ${this.selectedLevel === band ? 'active' : ''}" data-level="${band}">${LEVEL_LABELS[band]}</button>
+                    <button type="button" class="daily-strip-level-btn ${this.selectedLevel === band ? 'active' : ''}" data-level="${band}" aria-pressed="${this.selectedLevel === band}">${LEVEL_LABELS[band]}</button>
                 `).join('');
                 const levelsLimited = allowedLevels.length < BAND_ORDER.length
                     ? `<span class="daily-strip-levels-note">${this.escapeHTML(
@@ -1163,7 +1171,7 @@
                 panel.innerHTML = `
                     ${levelBarHTML ? `<div class="daily-strip-filters">${levelBarHTML}${trackBarHTML}</div>` : ''}
                     ${chipsHTML}
-                    <div class="daily-strip-content-main">
+                    <div class="daily-strip-content-main" lang="${this.lang}">
                         <p class="daily-strip-prompt">${this.escapeHTML(item.text)}</p>
                         ${draftHTML}
                         ${revealHTML}
@@ -1481,6 +1489,13 @@
             if (this.destroyed) return;
             this.renderContent();
             this.updateStreakUI();
+            this.announceLangChange();
+        }
+
+        announceLangChange() {
+            if (typeof document === 'undefined' || typeof CustomEvent !== 'function'
+                || typeof document.dispatchEvent !== 'function') return;
+            document.dispatchEvent(new CustomEvent('cosy:dailylangchange', { detail: { lang: this.lang } }));
         }
 
         escapeHTML(str) {

@@ -115,7 +115,8 @@
     "selectTargetLanguage": "Seleziona la lingua di destinazione",
     "priceCalculatorConfig": "Configurazione del calcolatore di prezzo",
     "previousReview": "Recensione precedente",
-    "nextReview": "Recensione successiva"
+    "nextReview": "Recensione successiva",
+    "reviewsCarousel": "Recensioni degli studenti"
   },
   "desk": {
     "front_page": "Prima Pagina",
@@ -284,8 +285,8 @@
     "findLevel": "Trova il tuo livello",
     "pricing": "Prezzi",
     "reviews": "Recensioni",
-    "communityH2": "Una comunità, non un corridoio",
-    "communityP": "Voci di studenti, appunti dai club e una parola della settimana: le persone e le piccole scoperte che fanno restare una lingua.",
+    "communityH2": "Una comunità a cui appartenere",
+    "communityP": "La voce di una studentessa — e le piccole scoperte che fanno restare una lingua.",
     "communityCta": "Entra nella comunità →",
     "dictTitle": "Dizionario e verbi",
     "dictDesc": "Un atlante grammaticale che confronta le lingue, tabelle di coniugazione e un dizionario multilingue.",

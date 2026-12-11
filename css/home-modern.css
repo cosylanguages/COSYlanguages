@@ -578,3 +578,152 @@ html[data-theme="cosy-dark-disabled"] .page-home .course-row-professional { --tr
   /* leave room for the fixed bottom bar */
   body.page-home { padding-bottom: 78px; }
 }
+
+/* Keep in-page targets clear of the fixed header. */
+.page-home #calculator,
+.page-home #reviews {
+  scroll-margin-top: 88px;
+}
+
+@media (max-width: 480px) {
+  .page-home .hero h1 { font-size: 2.05rem; margin-bottom: 1rem; }
+  .page-home .hero-sub { margin-bottom: 1.25rem; }
+}
+
+/* The install prompt belongs on the device that can install the app. */
+@media (min-width: 769px) {
+  .page-home .pin-home-link { display: none; }
+}
+
+@media (max-width: 680px) {
+  .page-home .review-card-inner { padding: 1.4rem 3.5rem 1.5rem 1.4rem; }
+  .page-home .calc-card { padding-right: 3.5rem; }
+}
+
+.daily-noscript-note {
+  max-width: 44ch;
+  margin: 0.5rem 0 0;
+  padding-right: 3.5rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.daily-noscript-note a { color: var(--cosy-signal-ink); font-weight: 600; }
+
+/* Hero text links form their own deliberate row under the buttons. */
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  width: 100%;
+}
+
+/* Language-tab scroll affordance on phones. */
+.lang-tabs-hint { display: none; }
+@media (max-width: 720px) {
+  .page-home .lang-selector-tabs {
+    -webkit-mask-image: linear-gradient(to right, currentColor calc(100% - 2.5rem), transparent);
+    mask-image: linear-gradient(to right, currentColor calc(100% - 2.5rem), transparent);
+  }
+  .lang-tabs-hint {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: -0.6rem 0 1.25rem;
+    color: var(--ink-muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+}
+
+/* Keep secondary actions on the same baseline across tool cards. */
+.page-home .learn-free-card { display: flex; flex-direction: column; }
+.page-home .learn-free-card .tool-card-actions { margin-top: auto; }
+
+/* Non-daily text links meet the 44px touch target. */
+.page-home .hero-link,
+.page-home .tool-link,
+.page-home .reviews-share-btn,
+.group-note a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.group-note a { text-decoration: underline; }
+
+/* Whole calculator chip opens the select; value can use the full chip. */
+.calc-chip-item { cursor: pointer; max-width: 100%; }
+.calc-chip-select { min-height: 32px; min-width: 0; max-width: 100%; }
+
+.calc-noscript-note {
+  margin: 0 0 1.25rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Stronger separation for the review card on the pale section. */
+.page-home .review-card-inner { border-color: var(--border-hover, rgba(74,107,80,.3)); }
+
+/* The calculator card stays centered; its heading follows it. */
+#calculator .sec-h2,
+#calculator .sec-p { text-align: center; }
+
+/* Hero teaser fills the left column under the promise. */
+.hero-teaser {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+}
+.hero-teaser-title {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.hero-teaser-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+.hero-teaser-links a {
+  color: var(--ink);
+  font-weight: 700;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: underline;
+  text-decoration-color: var(--lamp, #F3C969);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+/* Align the primary action across the two top tool cards. */
+.page-home .learn-free-card .tool-card-actions {
+  min-height: 6.25rem;
+  align-content: flex-start;
+}
+
+/* The native daily picker is one row, not three. */
+.today-daily-picker .daily-lang-select {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--cosy-color-surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+/* The hero strip is a compact card; the full practice lives on COSYpractice. */
+.hero-daily-column .daily-strip-followups { display: none; }
+
+/* Keep the first action row on the same line in both top tool cards. */
+.page-home .learn-free-card .tool-card-actions { align-items: flex-start; }
