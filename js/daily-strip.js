@@ -1059,7 +1059,7 @@
                 const showTrackBar = (tab.id === 'speaking' || tab.id === 'writing')
                     && normalizeBand(this.selectedLevel) !== 'a1';
                 const trackOptions = [
-                    { id: 'general', emoji: '📚', label: t('strip_track_general', 'General course') },
+                    { id: 'general', emoji: '📖', label: t('strip_track_general', 'General course') },
                     { id: 'exam', emoji: '📝', label: t('strip_track_exam', 'Exam prep') }
                 ];
                 const trackBarHTML = showTrackBar ? `

@@ -749,7 +749,7 @@ so a `B1-B2` or `C1-C2` card cannot return. Every level now clears the 200-card
 target; keep it that way when adding cards.
 
 The Speaking and Writing tabs now carry a small **Track** switch: General course
-(default) or Exam prep. The two options are emoji-only (📚 and 📝) with their
+(default) or Exam prep. The two options are emoji-only (📖 and 📝) with their
 localized names kept in `aria-label` and `title`; A1 hides the switch. It writes `cosy.dailyTrack`, filters with the same
 `data-track` contract a host can set on the mount, and keeps exam candidates away
 from course material and vice versa. General, spoken, relocation, travelling and
