@@ -75,6 +75,12 @@ thousand pixels tall. Country tab labels and country names no longer carry flag
 emoji in `data/ui/*.json` — the flags rendered as tofu on some systems, and the
 labels remain perfectly clear without them.
 
+On screens up to 640 px the Learn course cards, skill cards, practice entries and
+resource cards are a two-column grid, and the daily strip keeps its seven tabs on
+one horizontally scrollable row. The daily container is also tighter on mobile.
+This is what keeps the default hub around 7.0-7.5k px instead of 9k; the desktop
+layout is unchanged.
+
 ## Data ownership (do not copy between repositories)
 
 Each kind of content has exactly one owning repository. This repo links to it or

@@ -1227,3 +1227,50 @@ footer {
   padding: 0.9rem;
   border-top: 1px solid var(--border, #E2DED9);
 }
+
+/* Mobile: keep the Learn and Practice directories card-based but two-up. */
+@media (max-width: 640px) {
+  .courses-grid.summary-grid,
+  .skills-grid,
+  .practice-entry-grid,
+  .resources-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+  .courses-grid.summary-grid .course-card {
+    padding: 1rem 0.85rem;
+  }
+  .course-card .cc-title { font-size: 1rem; line-height: 1.2; }
+  .course-card .cc-desc { font-size: 0.78rem; line-height: 1.4; }
+  .course-card .btn-primary,
+  .course-card .btn-card-on-dark {
+    padding: 0.55rem 0.5rem;
+    font-size: 0.76rem;
+  }
+  .skill-card { padding: 0.85rem; }
+  .skill-card .sc-title { font-size: 0.95rem; line-height: 1.25; }
+  .skill-card .sc-desc { font-size: 0.78rem; line-height: 1.4; }
+  .skill-card .sc-action { font-size: 0.74rem; }
+  .practice-entry-card { padding: 0.9rem; }
+  .practice-entry-card h3 { font-size: 0.98rem; }
+  .practice-entry-card p { font-size: 0.78rem; }
+  .practice-entry-card .pec-action { font-size: 0.74rem; }
+  .resource-card { padding: 0.8rem; }
+  .resource-card .rc-name { font-size: 0.82rem; line-height: 1.25; }
+  .resource-card .rc-desc { font-size: 0.76rem; line-height: 1.35; }
+  .resource-card .rc-link { font-size: 0.74rem; }
+}
+
+@media (max-width: 640px) {
+  main .courses-grid.summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .hub-directory-tab {
+    padding: 0.45rem 0.55rem;
+    font-size: 0.78rem;
+  }
+}

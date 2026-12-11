@@ -1201,3 +1201,55 @@ body.cosy-dark-disabled .daily-strip-panel {
   min-height: 44px !important;
   height: auto !important;
 }
+
+/* Compact the daily card on narrow screens without removing any action. */
+@media (max-width: 640px) {
+  .daily-strip-container {
+    padding: 0.85rem;
+    margin: 0.8rem 0.5rem;
+    border-radius: 16px;
+  }
+  .daily-strip-header {
+    gap: 0.35rem 0.55rem;
+    margin-bottom: 0.7rem;
+  }
+  .daily-strip-title { font-size: 1.05rem; }
+  .daily-strip-title-icon {
+    width: 1.7rem;
+    height: 1.7rem;
+    font-size: 0.9rem;
+  }
+  .daily-strip-header-actions { gap: 0.3rem; }
+  .daily-strip-tabs { gap: 0.2rem; }
+  .daily-strip-tab {
+    padding: 0.35rem 0.5rem;
+    font-size: 0.72rem;
+  }
+  .daily-strip-level-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 0.2rem;
+    padding-bottom: 0.15rem;
+  }
+  .daily-strip-level-btn {
+    min-height: 2rem;
+    padding: 0.25rem 0.45rem;
+    font-size: 0.7rem;
+  }
+  .daily-strip-panel { padding: 0.75rem; }
+  .daily-strip-prompt { font-size: 1rem; }
+  .daily-strip-footer { gap: 0.4rem; }
+}
+
+@media (max-width: 640px) {
+  .daily-strip-tabs {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .daily-strip-tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
