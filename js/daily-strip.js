@@ -1059,14 +1059,14 @@
                 const showTrackBar = (tab.id === 'speaking' || tab.id === 'writing')
                     && normalizeBand(this.selectedLevel) !== 'a1';
                 const trackOptions = [
-                    { id: 'general', label: t('strip_track_general', 'General course') },
-                    { id: 'exam', label: t('strip_track_exam', 'Exam prep') }
+                    { id: 'general', emoji: '📚', label: t('strip_track_general', 'General course') },
+                    { id: 'exam', emoji: '📝', label: t('strip_track_exam', 'Exam prep') }
                 ];
                 const trackBarHTML = showTrackBar ? `
                     <div class="daily-strip-level-bar daily-strip-track-bar" role="group" aria-label="${this.escapeHTML(t('strip_track_filter', 'Card track'))}">
                         <span class="daily-strip-level-label">${this.escapeHTML(t('strip_track_label', 'Track'))}</span>
                         ${trackOptions.map((option) => `
-                            <button type="button" class="daily-strip-level-btn daily-strip-track-btn ${this.track === option.id ? 'active' : ''}" data-track-mode="${option.id}" aria-pressed="${this.track === option.id}">${this.escapeHTML(option.label)}</button>
+                            <button type="button" class="daily-strip-level-btn daily-strip-track-btn ${this.track === option.id ? 'active' : ''}" data-track-mode="${option.id}" aria-pressed="${this.track === option.id}" aria-label="${this.escapeHTML(option.label)}" title="${this.escapeHTML(option.label)}"><span aria-hidden="true">${option.emoji}</span></button>
                         `).join('')}
                     </div>
                 ` : '';

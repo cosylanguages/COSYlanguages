@@ -1248,6 +1248,8 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         assert.ok(html.includes('daily-strip-track-btn active" data-track-mode="general"'), 'general mode is active');
         assert.ok(html.includes('daily-strip-level-btn active" data-level="a2" aria-pressed="true"'), 'selected level is pressed');
         assert.ok(html.includes('data-level="a1" aria-pressed="false"'), 'other levels are not pressed');
+        assert.ok(html.includes('aria-label="General course"') && html.includes('aria-label="Exam prep"'), 'emoji buttons keep accessible labels');
+        assert.ok(html.includes('>📚</span>') && html.includes('>📝</span>'), 'general and exam options use emojis');
         assert.ok(html.includes('lang="en"'), 'practice language is marked on the prompt block');
     });
 });
