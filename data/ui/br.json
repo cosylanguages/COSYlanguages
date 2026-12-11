@@ -813,7 +813,7 @@
   "hero_stat_courses": "Course types",
   "hero_stat_languages": "Languages",
   "hero_stat_levels": "English, French, Russian",
-  "hero_sub": "1-to-1 online lessons in English, French, Italian, Russian and Greek. Speaking first, always, because the only way to become fluent is to open your mouth.",
+  "hero_sub": "Kentoù enlinenn hiniennel ha strollad e English, Français, Italiano, Русский hag Ελληνικά.",
   "hero_tag": "🏡 COSYlanguages",
   "hero_teacher_note": "Our teachers aren't just teachers; we're active language learners ourselves. We know exactly what it feels like to struggle, progress and finally feel fluent.",
   "label_comparative": "Comparative",
@@ -1063,10 +1063,10 @@
   "footer_events": "Clubs & events",
   "footer_tools": "Reference tools",
   "footer_about": "Our story",
-  "footer_community": "Kumuniezh",
   "footer_privacy": "Privacy and safety",
   "footer_h5_project": "Project",
   "notfound_title": "Page Not Found",
   "notfound_desc": "We couldn't find the page you're looking for. Let's get you back to learning!",
-  "nav_placement_quiz": "Placement check 📝"
+  "nav_placement_quiz": "Placement check 📝",
+  "hero_method": "Kelenn a reomp er yezh adalek ar c'hentañ kentel gant: skeudennoù, jestroù, adlavar ha troidigezh nemet evel an dibab diwezhañ."
 }

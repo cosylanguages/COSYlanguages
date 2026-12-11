@@ -318,7 +318,7 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
         assert.equal(item.text, 'Piece of cake');
         assert.equal(item.definition, 'Very easy');
         assert.equal(item.translation, '', 'the definition is shown by default, not hidden as a translation');
-        assert.match(item.meta, /^CEFR B1 • Literally: "A slice of cake" • Example: "The test was a piece of cake\."$/);
+        assert.match(item.meta, /^Literally: "A slice of cake" • Example: "The test was a piece of cake\."$/);
     });
 });
 
@@ -412,10 +412,10 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         assert.equal(item.definition, 'Perturbation avec de la pluie et du tonnerre.');
         assert.equal(item.emoji, '⛈️');
         assert.equal(item.fromCalendar, true);
-        assert.equal(item.meta, 'CEFR A1 • noun • /ɔ.ʁaʒ/ • Example: "Un grand orage a éclaté cette nuit."');
+        assert.equal(item.meta, 'noun • /ɔ.ʁaʒ/ • Example: "Un grand orage a éclaté cette nuit."');
         const gare = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'A2', card: frDay.A2 }, 'word'));
         assert.equal(gare.text, 'la gare');
-        assert.equal(gare.meta, 'CEFR A2 • noun • Example: "Le train arrive à la gare."');
+        assert.equal(gare.meta, 'noun • Example: "Le train arrive à la gare."');
         assert.equal(gare.emoji, '');
     });
 
@@ -534,7 +534,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         };
         const { helpers } = setupTestEnvironment();
         const item = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'B1', card }, 'noun'));
-        assert.equal(item.meta, 'CEFR B1 • noun • Derivatives: immune (adjective), immunize (verb) • Antonyms: susceptibility • Synonyms: resistance, protection • Example: "Vaccination builds immunity against the virus."');
+        assert.equal(item.meta, 'noun • Derivatives: immune (adjective), immunize (verb) • Antonyms: susceptibility • Synonyms: resistance, protection • Example: "Vaccination builds immunity against the virus."');
     });
 
     await t.test('card metadata is split into facts, details and an example', () => {
@@ -548,7 +548,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         };
         const { helpers } = setupTestEnvironment();
         const parts = helpers.buildMetaParts(helpers.calendarCardToItem({ level: 'C2', card }, 'noun'));
-        assert.deepEqual(Array.from(parts.facts, f => f.value), ['C2', 'noun', '/sɔ.lip.sism/']);
+        assert.deepEqual(Array.from(parts.facts, f => f.value), ['noun', '/sɔ.lip.sism/']);
         assert.deepEqual(Array.from(parts.details, d => d.label), ['Derivatives', 'Synonyms']);
         assert.equal(parts.details[1].value, 'subjectivisme extrême, égocentrisme ontologique');
         assert.equal(parts.example, "Le solipsisme est une position extrême de l'idéalisme subjectif.");
@@ -624,7 +624,7 @@ test('Daily Strip phrasal-verb-of-the-day tab', async (t) => {
         assert.equal(item.definition, 'To spend money freely on something special.');
         assert.equal(item.emoji, '💸');
         assert.equal(item.fromCalendar, true);
-        assert.equal(item.meta, 'CEFR B1 • /splæʃ aʊt/ • Synonyms: splurge, spend extravagantly • Example: "We decided to splash out on a luxury suite."');
+        assert.equal(item.meta, '/splæʃ aʊt/ • Synonyms: splurge, spend extravagantly • Example: "We decided to splash out on a luxury suite."');
     });
 
     await t.test('level bands use the idiom mapping: A1 reads A2, each advanced level maps separately', () => {
@@ -759,7 +759,7 @@ test('Daily Strip verb of the day and verb + preposition tabs', async (t) => {
         const item = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'B2', card }, 'verb'));
         assert.equal(item.text, 'marcher');
         assert.equal(item.emoji, '🚶');
-        assert.equal(item.meta, 'CEFR A1 • /maʁ.ʃe/ • Example: "Nous marchons dans le parc."');
+        assert.equal(item.meta, '/maʁ.ʃe/ • Example: "Nous marchons dans le parc."');
         const vp = helpers.parseDailyItem(helpers.calendarCardToItem({ level: 'B2', card }, 'verb-prep'));
         assert.equal(vp.text, 'marcher');
     });
@@ -1164,10 +1164,10 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         assert.equal(exam.activity, '');
     });
 
-    await t.test('a general card shows its activity chip and no exam chip', async () => {
+    await t.test('a general card shows its activity chip from A2 and no exam chip', async () => {
         const { comp, nodes } = mountWith(mixed);
         await new Promise(r => setTimeout(r, 30));
-        comp.selectedLevel = 'a1';
+        comp.selectedLevel = 'a2';
         await comp.loadAllCategories();
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
@@ -1175,6 +1175,17 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         assert.ok(html.includes('Brainstorm'), 'activity label');
         assert.ok(!html.includes('daily-strip-chip-exam'), 'no exam chip on a general card');
         assert.ok(!html.includes('daily-strip-chip-part'), 'no part chip on a general card');
+    });
+
+    await t.test('A1 general cards omit the activity chip', async () => {
+        const { comp, nodes } = mountWith(mixed, {});
+        await new Promise(r => setTimeout(r, 30));
+        comp.selectedLevel = 'a1';
+        await comp.loadAllCategories();
+        comp.renderContent();
+        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.ok(!html.includes('daily-strip-chip-activity'), 'no activity chip at A1');
+        assert.ok(!html.includes('Describe'), 'no Describe activity label at A1');
     });
 
     await t.test('data-track="general" keeps exam tasks out', async () => {
@@ -1212,7 +1223,7 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         assert.ok(html.includes('daily-strip-track-btn active" data-track-mode="exam"'), 'exam mode is active');
     });
 
-    await t.test('the speaking panel hides the track switch at A1 and explains why', async () => {
+    await t.test('the speaking panel hides the track switch at A1', async () => {
         const { comp, nodes } = mountWith(mixed, {});
         await new Promise(r => setTimeout(r, 30));
         comp.selectedLevel = 'a1';
@@ -1221,7 +1232,7 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
         assert.equal(comp.track, 'general', 'general is the default track');
         assert.ok(!html.includes('daily-strip-track-bar'), 'no track switch at A1');
-        assert.ok(html.includes('Exams start at A2'), 'A1 says exams start at A2');
+        assert.ok(!html.includes('Exams start at A2'), 'no redundant A1 exam note');
         assert.ok(html.includes('Name ten things in a kitchen'), 'general card is shown');
     });
 
@@ -1339,7 +1350,7 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
         assert.ok(!html.includes('Before you finish, check'), 'no self-check list');
         assert.ok(html.includes('40-70 words'), 'the word target stays');
         assert.ok(!html.includes('daily-strip-track-bar'), 'no track switch at A1');
-        assert.ok(html.includes('Exams start at A2'), 'A1 says exams start at A2');
+        assert.ok(!html.includes('Exams start at A2'), 'no redundant A1 exam note');
     });
 
     await t.test('B1, B2, C1 and C2 writing cards stay separate', async () => {
@@ -1810,4 +1821,14 @@ test('all daily languages ship a complete strip dictionary', () => {
         assert.ok(dict['strip_activity_role-play'], `${lang} has activity labels`);
         assert.ok(dict.strip_draft_placeholder, `${lang} has draft labels`);
     }
+});
+
+test('daily level buttons stay on one scrollable row and follow-ups are visible', () => {
+    const fs = require('node:fs');
+    const path = require('node:path');
+    const css = fs.readFileSync(path.join(__dirname, '..', 'css', 'daily-strip.css'), 'utf8');
+    const home = fs.readFileSync(path.join(__dirname, '..', 'css', 'home-modern.css'), 'utf8');
+    assert.match(css, /\.daily-strip-level-bar\s*\{[\s\S]*?flex-wrap:\s*nowrap/);
+    assert.match(css, /\.daily-strip-level-bar\s*\{[\s\S]*?overflow-x:\s*auto/);
+    assert.doesNotMatch(home, /\.hero-daily-column \.daily-strip-followups\s*\{\s*display:\s*none/);
 });

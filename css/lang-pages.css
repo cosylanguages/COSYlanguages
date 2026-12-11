@@ -998,3 +998,94 @@ footer {
 @media (max-width: 360px) {
   .media-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Language hubs no longer depend on platform emoji rendering. */
+.cc-icon:empty,
+.sc-badge:empty,
+.pec-icon:empty,
+.rc-icon:empty,
+.mc-icon:empty,
+.m-icon:empty {
+  display: none;
+}
+.wa-fab svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+/* Paper-first hub hero: the language accent stays in the badge and motif. */
+.hero {
+  background: linear-gradient(160deg, var(--cosy-color-surface, #FFFFFF) 0%, var(--cosy-color-cream, #FAF7F2) 100%);
+  color: var(--cosy-color-ink, #1C1917);
+  padding: 3.25rem 1.5rem 4.5rem;
+  box-shadow: inset 0 -1px 0 var(--cosy-color-border, #E2DED9);
+}
+.hero[data-letter]::after {
+  color: var(--accent, var(--cosy-signal-deep, #087A80));
+  opacity: 0.06;
+}
+.hero-motif {
+  color: var(--accent, var(--cosy-signal-deep, #087A80));
+  opacity: 0.14;
+}
+.hero-inner {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.hero .lang-code {
+  background: var(--cosy-signal-soft, #DFFAF8);
+  color: var(--cosy-signal-ink, #087A80);
+}
+.hero-eyebrow {
+  background: var(--cosy-color-surface, #FFFFFF);
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+}
+.hero h1 { color: var(--cosy-color-ink, #1C1917); }
+.hero h1 em { color: var(--cosy-signal-ink, #087A80); }
+.hero-sub { color: var(--cosy-color-ink-soft, #4A4A4A); }
+.hero .btn-primary {
+  background: var(--cosy-signal-deep, #087A80);
+  color: var(--cosy-on-signal, #FFFFFF);
+  box-shadow: var(--cosy-shadow-sm, 0 4px 14px rgba(20, 30, 25, 0.08));
+}
+.hero .btn-primary:hover {
+  background: var(--cosy-signal-secondary, #0CA2B0);
+  color: var(--cosy-on-signal, #FFFFFF);
+  box-shadow: var(--cosy-shadow-md, 0 10px 30px rgba(20, 30, 25, 0.12));
+}
+.hero .btn-secondary {
+  background: var(--cosy-color-surface, #FFFFFF);
+  border: 1.5px solid var(--cosy-color-border, #E2DED9);
+  color: var(--cosy-color-ink, #1C1917);
+}
+.hero .btn-secondary:hover {
+  background: var(--cosy-color-surface, #FFFFFF);
+  border-color: var(--cosy-signal-deep, #087A80);
+  color: var(--cosy-signal-ink, #087A80);
+}
+.hero .btn-soft {
+  background: var(--cosy-color-cream, #FAF7F2);
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  color: var(--cosy-color-ink, #1C1917);
+}
+.hero .btn-soft:hover {
+  background: var(--cosy-color-surface, #FFFFFF);
+  border-color: var(--cosy-signal-deep, #087A80);
+  color: var(--cosy-signal-ink, #087A80);
+}
+.hero-why .hw-pill {
+  background: var(--cosy-color-surface, #FFFFFF);
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+}
+
+/* The closing call to action uses the site signal, not a per-language hue. */
+.cta-block {
+  background: linear-gradient(135deg, var(--cosy-signal-deep, #087A80) 0%, var(--cosy-signal-secondary, #0CA2B0) 100%);
+}
+.cta-wa { color: var(--cosy-signal-ink, #087A80); }

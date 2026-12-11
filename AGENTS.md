@@ -65,14 +65,7 @@ because those pages do not exist; only the free vocabulary is reachable. The lin
 (`coming_hero_sub`), not a caption repeated on every card. Tests:
 `tests/coming-soon.test.js`.
 
-## Community page (`about/community.html`)
-
-The human layer the gateway was missing. Learner voices reuse the public reviews
-already on the homepage; the club section is a blend of club evenings and says so;
-the word of the week is one accurate word with an example; the language-family
-card is editorial and should be refreshed monthly. It is linked from the homepage,
-every footer (`footer_community`) and the clubs page. Tests:
-`tests/community.test.js`. The five language hubs also carry `Course` JSON-LD with
+The five language hubs also carry `Course` JSON-LD with
 `inLanguage`, guarded by `tests/language-hubs.test.js`.
 
 ## Data ownership (do not copy between repositories)
@@ -102,17 +95,15 @@ The `languages/<code>/vocabulary.html` and `curriculum.html` pages are link hubs
 data pages: they must point at the owning repository instead of rendering local lists.
 A missing fetch means "no data yet", never "fall back to a local copy".
 
-## About / community pages (`about/`)
+## About pages (`about/`)
 
-`about/` is a product: `index.html` is the story, and `community.html` is the human
-layer the ecosystem review asked for. They share `about/info.css` (product-owned,
+`about/` is a product: `index.html` is the story. It shares `about/info.css` (product-owned,
 token-only) and the standard shell. Body copy is English until translated; only
 shared chrome and the footer carry `data-translate-key`.
 
 The former `method.html`, `teachers.html` and `clubs.html` pages were removed. Use
-the course pages, COSYevents and the community page instead; do not recreate them.
-The footer's Project column links the story, community and privacy, so every page
-carries the route. The
+the course pages and COSYevents instead; do not recreate them. The footer's
+Project column links the story and privacy, so every page carries the route. The
 coming-soon cards also carry a first taste (greeting, script, three phrases) from
 `window.COSY_LANGUAGE_TASTERS` in `js/data/languages.js`; the card links the owning
 manual, magazine, practice and world pages instead of stopping at a notify form.
@@ -1096,14 +1087,24 @@ what the learner is guaranteed to become.
 
 ## Reference pages under `languages/<code>/`
 
-`languages/<lang>/grammar.html`, `vocabulary.html` and `pronunciation.html` are
-five near-copies that differ only in hub name, language name and outbound COSYtools
-links. They are linked from the hub's skill cards and are in the sitemap, so keep
-their copy in the page's own language (the nav, strip and footer stay in the
+`languages/<lang>/grammar.html`, `vocabulary.html`, `pronunciation.html` and
+`curriculum.html` are five near-copies that differ in hub name, language name and
+outbound COSYtools/COSYplatform links. They share `css/lang-reference.css`: a
+paper-first hero with the language badge and A1-C2 strip, a short rail (hub,
+curriculum, grammar, vocabulary, pronunciation, practice), and large resource
+cards. The old pages used 800-900 px inline-styled columns with three tiny cards
+and most of the page empty; do not reintroduce inline styles or decorative emoji.
+Keep their copy in the page's own language (the nav, strip and footer stay in the
 visitor's UI language) and keep `<title>` unique per language. Back-links name the
 language ("Back to English hub"), never the code ("Back to EN Hub"), and the
 intro copy says "reference tools", not "reference engines". `?lang=` on outbound
 sibling links may be upper or lower case — the siblings lowercase it before matching.
+
+Language hub pages use the same paper-first treatment: a light hero with the
+language accent only in the badge, motif and letter; decorative emoji are stripped
+and empty icon nodes hidden (`.cc-icon:empty`, `.sc-badge:empty`, …); the floating
+chat button carries an inline SVG. Keep future hub edits free of platform-dependent
+emoji icons.
 
 ## Data ownership: no vocabulary in this repo
 

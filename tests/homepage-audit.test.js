@@ -31,10 +31,6 @@ test('reviews carousel is a named region with hidden inactive slides and a live 
   assert.match(read('css/home.css'), /\.reviews-nav-btn\s*\{[\s\S]*?min-width:\s*44px;[\s\S]*?min-height:\s*44px/);
 });
 
-test('community teaser copy matches the single learner quote it shows', () => {
-  assert.match(html, /data-i18n="home\.communityH2">A community to belong to/);
-  assert.match(html, /data-i18n="home\.communityP">A learner voice from the community/);
-});
 
 test('tablet header keeps contact and login visible', () => {
   assert.match(read('css/shared-nav.css'), /@media \(min-width: 900px\) and \(max-width: 1099px\)[\s\S]*?#cosy-nav \.nav-login,[\s\S]*?#cosy-nav \.nav-cta \{ display: inline-flex !important; \}/);
@@ -52,7 +48,6 @@ test('new homepage strings exist in all five UI dictionaries', () => {
     assert.ok(ui.reviews_status.includes('{n}'), `${lang}: reviews_status`);
     const i18n = json(`js/i18n/${lang}.json`);
     assert.ok(i18n.aria.reviewsCarousel, `${lang}: aria.reviewsCarousel`);
-    assert.notEqual(i18n.home.communityH2, 'A community, not a corridor');
   }
 });
 
@@ -66,4 +61,15 @@ test('PWA metadata has a 1200x630 share image, touch icon and aligned theme', ()
   const manifest = json('manifest.json');
   assert.equal(manifest.theme_color, '#FAF7F2');
   assert.equal(manifest.orientation, undefined);
+});
+
+test('daily picker uses native language names on one five-column row', () => {
+  assert.match(read('js/daily-language-picker.js'), /meta\.native/);
+  assert.match(read('css/home-modern.css'), /grid-template-columns:\s*repeat\(5,\s*minmax\(0,\s*1fr\)\)/);
+  assert.match(read('css/home-modern.css'), /\.today-daily-picker \.clm-more\s*\{[\s\S]*?flex:\s*0 0 100%/);
+});
+
+test('homepage hero uses native language names and the method sentence', () => {
+  assert.match(read('index.html'), /One-to-one & group online lessons in English, Français, Italiano, Русский and Ελληνικά\./);
+  assert.match(read('index.html'), /We teach in the language from lesson one using: pictures, gestures, repetition, and translation only as a last resort\./);
 });

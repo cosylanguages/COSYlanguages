@@ -1,0 +1,265 @@
+/* Shared shell for the language reference and curriculum pages.
+   The pages are signposts: a calm hero, a short rail, and large link cards. */
+.lang-ref {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 3vw, 2.5rem) 1.25rem 3rem;
+}
+.lang-ref-hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 1.25rem;
+  align-items: start;
+  padding: clamp(1.35rem, 3vw, 2.2rem);
+  background: var(--cosy-color-surface, #FFFFFF);
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  border-top: 3px solid var(--lang-accent, var(--cosy-signal-deep, #087A80));
+  border-radius: 18px;
+  box-shadow: var(--cosy-shadow-sm, 0 4px 14px rgba(20, 30, 25, 0.06));
+}
+.lang-ref-badge {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  border-radius: 16px;
+  background: var(--cosy-signal-soft, #DFFAF8);
+  color: var(--cosy-signal-ink, #087A80);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+.lang-ref-eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--cosy-signal-ink, #087A80);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.lang-ref-title {
+  margin: 0;
+  color: var(--cosy-color-ink, #1C1917);
+  font-family: var(--cosy-font-serif, Georgia, serif);
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  line-height: 1.05;
+}
+.lang-ref-sub {
+  max-width: 65ch;
+  margin: 0.75rem 0 0;
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.lang-ref-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  color: var(--cosy-signal-ink, #087A80);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.lang-ref-back:hover { text-decoration: underline; }
+.lang-ref-levels {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.3rem;
+  max-width: 9.5rem;
+}
+.lang-ref-levels span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.1rem;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  border-radius: 999px;
+  background: var(--cosy-color-cream, #FAF7F2);
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.lang-ref-layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+.lang-ref-rail {
+  position: sticky;
+  top: 1.25rem;
+  display: grid;
+  gap: 1rem;
+}
+.lang-ref-rail-card {
+  display: block;
+  height: auto;
+  min-height: 0;
+  padding: 1rem;
+  background: var(--cosy-color-surface, #FFFFFF);
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  border-radius: 14px;
+}
+.lang-ref-rail-title {
+  margin: 0 0 0.65rem;
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.lang-ref-nav { display: grid; gap: 0.2rem; }
+.lang-ref-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0.55rem;
+  border-radius: 8px;
+  color: var(--cosy-color-ink, #1C1917);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.lang-ref-nav a::after {
+  content: "→";
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font-size: 0.8rem;
+}
+.lang-ref-nav a:hover { background: var(--cosy-color-cream, #FAF7F2); }
+.lang-ref-nav a[aria-current="page"] {
+  background: var(--cosy-signal-soft, #DFFAF8);
+  color: var(--cosy-signal-ink, #087A80);
+}
+.lang-ref-nav a[aria-current="page"]::after { content: ""; }
+.lang-ref-practice {
+  background: var(--cosy-signal-soft, #DFFAF8);
+  border-color: transparent;
+}
+.lang-ref-practice p {
+  margin: 0 0 0.7rem;
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.lang-ref-practice-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 2.5rem;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+  background: var(--cosy-signal-deep, #087A80);
+  color: var(--cosy-on-signal, #FFFFFF);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.lang-ref-practice-link:hover { background: var(--cosy-signal-secondary, #0CA2B0); }
+.lang-ref-content { min-width: 0; }
+.lang-ref-grid > .lang-ref-card:only-of-type { grid-column: 1 / -1; }
+.lang-ref-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.lang-ref-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-height: 10.5rem;
+  padding: 1.25rem;
+  background: var(--cosy-color-surface, #FFFFFF);
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  border-radius: 14px;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.lang-ref-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--cosy-signal-deep, #087A80);
+  box-shadow: var(--cosy-shadow-sm, 0 4px 14px rgba(20, 30, 25, 0.06));
+}
+.lang-ref-card-index {
+  color: var(--cosy-signal-ink, #087A80);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+.lang-ref-card h2 {
+  margin: 0;
+  color: var(--cosy-color-ink, #1C1917);
+  font-family: var(--cosy-font-serif, Georgia, serif);
+  font-size: 1.12rem;
+  line-height: 1.2;
+}
+.lang-ref-card p {
+  margin: 0;
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.lang-ref-card-arrow {
+  align-self: flex-end;
+  margin-top: auto;
+  color: var(--cosy-signal-ink, #087A80);
+  font-size: 1.1rem;
+}
+.lang-ref-card-meta {
+  align-self: flex-start;
+  padding: 0.2rem 0.45rem;
+  border-radius: 999px;
+  background: var(--cosy-color-cream, #FAF7F2);
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+.lang-ref-note {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem 1.25rem;
+  background: var(--cosy-color-cream, #FAF7F2);
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  border-left: 3px solid var(--lang-accent, var(--cosy-signal-deep, #087A80));
+  border-radius: 0 12px 12px 0;
+}
+.lang-ref-note h2 {
+  margin: 0 0 0.25rem;
+  color: var(--cosy-color-ink, #1C1917);
+  font-size: 1rem;
+}
+.lang-ref-note p {
+  margin: 0;
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.lang-ref-grid--courses .lang-ref-card { min-height: 12rem; }
+.lang-ref a:focus-visible {
+  outline: 3px solid var(--cosy-signal-deep, #087A80);
+  outline-offset: 2px;
+}
+@media (max-width: 900px) {
+  .lang-ref-hero { grid-template-columns: auto minmax(0, 1fr); }
+  .lang-ref-levels { grid-column: 1 / -1; justify-content: flex-start; max-width: none; }
+  .lang-ref-layout { grid-template-columns: 1fr; }
+  .lang-ref-rail { position: static; order: 2; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .lang-ref { padding-left: 1rem; padding-right: 1rem; }
+  .lang-ref-hero { grid-template-columns: 1fr; gap: 1rem; }
+  .lang-ref-badge { width: 48px; height: 48px; }
+  .lang-ref-grid { grid-template-columns: 1fr; }
+  .lang-ref-rail { grid-template-columns: 1fr; }
+  .lang-ref-note { grid-column: auto; }
+}

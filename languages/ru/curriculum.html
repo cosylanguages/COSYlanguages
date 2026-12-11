@@ -11,14 +11,6 @@
 <link rel="stylesheet" href="../../css/lang-pages.css">
 <link rel="stylesheet" href="../../css/lang-accents.css">
 <link rel="stylesheet" href="../../css/mobile.css">
-<style>
-  .courses-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem; }
-  .course-card { background: var(--cosy-color-surface); padding: 2rem; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.05); text-decoration: none; color: inherit; transition: transform 0.2s; display: block; }
-  .course-card:hover { transform: translateY(-5px); }
-  .cc-icon { font-size: 2.5rem; margin-bottom: 1rem; }
-  .cc-title { font-size: 1.5rem; font-weight: 800; margin-bottom: 0.5rem; display: flex; align-items: center; justify-content: space-between; }
-  .badge { font-size: 1.2rem; }
-</style>
   <link rel="stylesheet" href="../../css/components.css">
 <link rel="stylesheet" href="../../css/modern.css">
     <meta name="description" content="Complete CEFR curriculum roadmap and learning progression for Russian at COSYlanguages.">
@@ -32,41 +24,79 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Курсы · COSYlanguages">
   <meta name="twitter:description" content="Complete CEFR curriculum roadmap and learning progression for Russian at COSYlanguages.">
+  <link rel="stylesheet" href="../../css/lang-reference.css">
 </head>
 <body data-lang-theme="ru">
 <nav id="cosy-nav" aria-label="Main navigation"></nav>
-<main style="padding: 2rem;">
-  <h1 style="font-size: 3rem; font-weight: 900; margin-bottom: 1rem;">Курсы</h1>
-  <div class="courses-grid">
-    <a href="https://cosylanguages.github.io/COSYplatform/" class="course-card">
-      <div class="cc-icon">📖</div>
-      <div class="cc-title"><span data-translate-key="course_general">General course</span></div>
-    </a>
-    <a href="https://cosylanguages.github.io/COSYplatform/" class="course-card">
-      <div class="cc-icon">👤</div>
-      <div class="cc-title"><span data-translate-key="course_spoken">Spoken course</span> <span class="badge">🔜</span></div>
-    </a>
-    <a href="https://cosylanguages.github.io/COSYplatform/" class="course-card">
-      <div class="cc-icon">📝</div>
-      <div class="cc-title"><span data-translate-key="course_exam">Exam preparation</span> <span class="badge">🔜</span></div>
-    </a>
-    <a href="https://cosylanguages.github.io/COSYplatform/" class="course-card">
-      <div class="cc-icon">✈️</div>
-      <div class="cc-title"><span data-translate-key="course_travelling">Travelling course</span> <span class="badge">🔜</span></div>
-    </a>
-    <a href="https://cosylanguages.github.io/COSYplatform/" class="course-card">
-      <div class="cc-icon">💼</div>
-      <div class="cc-title"><span data-translate-key="course_professional">Professional course</span> <span class="badge">🔜</span></div>
-    </a>
-    <a href="https://cosylanguages.github.io/COSYplatform/" class="course-card">
-      <div class="cc-icon">🏡</div>
-      <div class="cc-title"><span data-translate-key="course_relocation">Relocation course</span> <span class="badge">🔜</span></div>
-    </a>
+<main class="lang-ref" id="main-content">
+  <header class="lang-ref-hero">
+      <span class="lang-ref-badge" aria-hidden="true">РУ</span>
+      <div class="lang-ref-hero-copy">
+        <p class="lang-ref-eyebrow">Русский · Программа</p>
+        <h1 class="lang-ref-title">Курсы</h1>
+        <p class="lang-ref-sub">Выберите курс и узнайте, куда он может вас привести.</p>
+        <a class="lang-ref-back" href="index.html">← Назад в русский хаб</a>
+      </div>
+      <div class="lang-ref-levels" aria-label="Уровни"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span><span>C2</span></div>
+    </header>
+  <div class="lang-ref-layout">
+    <aside class="lang-ref-rail" aria-label="Навигация по справочнику">
+      <nav class="lang-ref-rail-card" aria-label="На этой странице">
+        <h2 class="lang-ref-rail-title">На этой странице</h2>
+        <div class="lang-ref-nav"><a href="index.html">Русский хаб</a>
+<a href="curriculum.html" aria-current="page">Программа</a>
+<a href="grammar.html">Грамматика</a>
+<a href="vocabulary.html">Лексика</a>
+<a href="pronunciation.html">Произношение</a></div>
+      </nav>
+      <section class="lang-ref-rail-card lang-ref-practice">
+        <h2 class="lang-ref-rail-title">Практика</h2>
+        <p>Бесплатные темы и упражнения в COSYpractice.</p>
+        <a class="lang-ref-practice-link" href="https://cosylanguages.github.io/COSYpractice/?lang=ru">Открыть COSYpractice</a>
+      </section>
+    </aside>
+    <section class="lang-ref-content" aria-label="Ресурсы справочника">
+      <div class="lang-ref-grid lang-ref-grid--courses">
+        <a class="lang-ref-card" href="https://cosylanguages.github.io/COSYplatform/">
+          <span class="lang-ref-card-index">01</span>
+          <span class="lang-ref-card-meta">A1 → C2</span>
+          <h2>Общий курс</h2>
+          <p>Ровный путь для взрослых: речь, аудирование, чтение и грамматика.</p>
+          <span class="lang-ref-card-arrow" aria-hidden="true">→</span>
+        </a><a class="lang-ref-card" href="https://cosylanguages.github.io/COSYplatform/">
+          <span class="lang-ref-card-index">02</span>
+          <span class="lang-ref-card-meta">A1 → C2</span>
+          <h2>Разговорный курс</h2>
+          <p>Короткие беседы, чтобы говорить стало привычкой.</p>
+          <span class="lang-ref-card-arrow" aria-hidden="true">→</span>
+        </a><a class="lang-ref-card" href="https://cosylanguages.github.io/COSYplatform/">
+          <span class="lang-ref-card-index">03</span>
+          <span class="lang-ref-card-meta">A2 → C2</span>
+          <h2>Подготовка к экзаменам</h2>
+          <p>Реальное время и пробные задания для вашего экзамена.</p>
+          <span class="lang-ref-card-arrow" aria-hidden="true">→</span>
+        </a><a class="lang-ref-card" href="https://cosylanguages.github.io/COSYplatform/">
+          <span class="lang-ref-card-index">04</span>
+          <span class="lang-ref-card-meta">A1 → B2</span>
+          <h2>Курс для путешествий</h2>
+          <p>Аэропорт, отель, рестораны и экстренные ситуации.</p>
+          <span class="lang-ref-card-arrow" aria-hidden="true">→</span>
+        </a><a class="lang-ref-card" href="https://cosylanguages.github.io/COSYplatform/">
+          <span class="lang-ref-card-index">05</span>
+          <span class="lang-ref-card-meta">B1 → C2</span>
+          <h2>Профессиональный курс</h2>
+          <p>Собеседования, письма, презентации и переговоры.</p>
+          <span class="lang-ref-card-arrow" aria-hidden="true">→</span>
+        </a><a class="lang-ref-card" href="https://cosylanguages.github.io/COSYplatform/">
+          <span class="lang-ref-card-index">06</span>
+          <span class="lang-ref-card-meta">A1 → B2</span>
+          <h2>Курс для переезда</h2>
+          <p>Жильё, документы, здоровье и повседневная жизнь.</p>
+          <span class="lang-ref-card-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
   </div>
-  <section class="level-block-container" style="margin-top:2.5rem; padding:1.5rem; background:var(--cream, #FAF7F2); border:1px dashed var(--border, #E2D9D2); border-radius:12px;">
-    <h2 style="margin-top:0; font-size:1.1rem; color:var(--ink-soft);">Продвинутый уровень (C1-C2)</h2>
-    <p style="margin:0; font-size:0.95rem; color:var(--ink-muted);">Материалы C1-C2 готовятся.</p>
-  </section>
 </main>
 <script src="../../js/data/languages.js" defer></script>
 <script src="../../js/core/i18n.js" defer></script>
@@ -103,7 +133,6 @@
     <div class="footer-links-col">
       <h2><span data-translate-key="footer_h5_project">Project</span></h2>
       <a href="../../about/index.html" data-translate-key="footer_about">Our story </a>
-      <a href="../../about/community.html" data-translate-key="footer_community">Community </a>
       <a href="../../privacy.html" data-translate-key="footer_privacy">Privacy and safety </a>
     </div>
     <div class="footer-links-col">

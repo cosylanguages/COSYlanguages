@@ -601,7 +601,6 @@
         if (!item || typeof item === 'string') return { facts: [], details: [], example: '' };
         const facts = [];
         const details = [];
-        if (item.level) facts.push({ label: t('strip_cefr', 'CEFR'), value: item.level.toUpperCase(), join: ' ' });
         if (item.review) facts.push({
             value: item.slotLevel
                 ? t('strip_review_for', 'Review for {level}').replace('{level}', item.slotLevel.toUpperCase())
@@ -1044,17 +1043,11 @@
                             .replace('{levels}', allowedLevels.map((band) => LEVEL_LABELS[band]).join(' · '))
                     )}</span>`
                     : '';
-                const examsStartA2 = normalizeBand(this.selectedLevel) === 'a1'
-                    ? `<span class="daily-strip-levels-note">${this.escapeHTML(
-                        t('strip_exams_start_a2', 'Exams start at A2. A1 is general practice only.')
-                    )}</span>`
-                    : '';
                 const levelBarHTML = showLevelBar ? `
                     <div class="daily-strip-level-bar" role="group" aria-label="${this.escapeHTML(t('strip_level_filter', 'CEFR Level Filter'))}">
                         <span class="daily-strip-level-label">${this.escapeHTML(chrome.level)}</span>
                         ${levelButtons}
                         ${levelsLimited}
-                        ${examsStartA2}
                     </div>
                 ` : '';
                 // Exam prep and general courses are different audiences. The switch
@@ -1087,7 +1080,7 @@
                     <textarea id="${draftId}" class="daily-strip-draft" rows="5" placeholder="${this.escapeHTML(t('strip_draft_placeholder', 'Write your answer here. It stays in this browser.'))}"></textarea>
                 ` : '';
                 // General-course cards practise the skill for its own sake: show the activity instead of an exam.
-                if (isSpeaking && !item.exam && item.activity) chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${this.escapeHTML(this.activityLabel(ACTIVITY_LABELS, 'strip_activity_', item.activity))}</span>`);
+                if (isSpeaking && !item.exam && item.activity && normalizeBand(this.selectedLevel) !== 'a1') chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${this.escapeHTML(this.activityLabel(ACTIVITY_LABELS, 'strip_activity_', item.activity))}</span>`);
                 if (isSpeaking && item.speakSeconds) chips.push(`<span class="daily-strip-chip">${icon('speak')} ${this.escapeHTML(chrome.speak)} ${this.escapeHTML(formatDuration(item.speakSeconds))}</span>`);
                 if (isWriting && (item.wordMin || item.wordMax)) {
                     const target = item.wordMin && item.wordMax

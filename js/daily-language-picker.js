@@ -11,6 +11,8 @@
     let started = false;
 
     function languageName(code) {
+        const meta = LANGUAGE_META.get(code);
+        if (meta && meta.native) return meta.native;
         let name = '';
         try {
             const names = new Intl.DisplayNames([document.documentElement.lang || 'en'], { type: 'language' });
@@ -18,11 +20,7 @@
         } catch (err) {
             name = '';
         }
-        if (!name || name.toLowerCase() === String(code).toLowerCase()) {
-            const meta = LANGUAGE_META.get(code);
-            name = (meta && (meta.name || meta.native)) || String(code).toUpperCase();
-        }
-        return name;
+        return name || (meta && meta.name) || String(code).toUpperCase();
     }
 
     function readStored() {

@@ -43,7 +43,6 @@ const COPY_FILES = [
     'languages/el/vocabulary.html',
     'languages/el/pronunciation.html',
     'about/index.html',
-    'about/community.html',
     'placement-quiz.html',
     'privacy.html',
     'login.html',
