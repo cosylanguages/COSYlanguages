@@ -57,23 +57,41 @@
             return (stripInstance && stripInstance.lang) || strip.getAttribute('data-lang') || document.documentElement.lang || 'en';
         }
 
-        function sync() {
+        function moreLabel() {
+            return (window.t && window.t('lang_more')) || '+ 9 languages';
+        }
+
+        function relabel(select) {
+            if (!select) return;
+            const label = moreLabel();
+            if (select.getAttribute('data-language-more-label') !== label) {
+                select.setAttribute('data-language-more-label', label);
+            }
+            Array.from(select.options).forEach((option) => {
+                const name = languageName(option.value);
+                if (option.textContent !== name) option.textContent = name;
+            });
+        }
+
+        function sync(rebuildLabels) {
             const select = picker.querySelector('select');
-            if (select && select.value !== currentCode()) select.value = currentCode();
-            if (window.COSYLanguageMenu) window.COSYLanguageMenu.refresh(select);
+            if (!select) return;
+            const code = currentCode();
+            if (select.value !== code) select.value = code;
+            if (rebuildLabels) relabel(select);
         }
 
         function choose(code) {
             if (LANGUAGES.indexOf(code) === -1) return;
             store(code);
             const select = picker.querySelector('select');
-            if (select && select.value !== code) select.value = code;
+            if (select) select.value = code;
             const stripInstance = dailyStrip();
-            if (stripInstance && typeof stripInstance.setLang === 'function') {
-                stripInstance.setLang(code).then(sync).catch(sync);
+            if (stripInstance && typeof stripInstance.setLang === 'function' && currentCode() !== code) {
+                stripInstance.setLang(code).then(() => sync(false)).catch(() => sync(false));
             } else {
                 strip.setAttribute('data-lang', code);
-                sync();
+                sync(false);
             }
         }
 
@@ -81,9 +99,8 @@
             picker.innerHTML = '';
             const select = document.createElement('select');
             select.className = 'daily-lang-select';
-            select.setAttribute('aria-label', 'Daily language');
-            select.setAttribute('data-language-menu', '');
-            select.setAttribute('data-language-more-label', '+ 9 languages');
+            select.setAttribute('aria-label', (window.t && window.t('today_dictionary_language')) || 'Practice language');
+            select.setAttribute('data-language-more-label', moreLabel());
             LANGUAGES.forEach((code) => {
                 const option = document.createElement('option');
                 option.value = code;
@@ -92,7 +109,6 @@
             });
             select.addEventListener('change', () => choose(select.value));
             picker.appendChild(select);
-            if (window.COSYLanguageMenu) window.COSYLanguageMenu.enhance(select);
 
             const stored = readStored();
             if (stored && LANGUAGES.indexOf(stored) > -1) {
@@ -103,8 +119,11 @@
             }
         }
 
-        document.addEventListener('cosyLanguageChanged', sync);
-        window.addEventListener('cosy:langchange', sync);
+        const onInterfaceLanguage = () => setTimeout(() => sync(true), 0);
+        document.addEventListener('cosyLanguageChanged', onInterfaceLanguage);
+        window.addEventListener('cosy:langchange', onInterfaceLanguage);
+        document.addEventListener('cosy:dailylangchange', () => sync(true));
+        document.addEventListener('cosyI18nReady', () => sync(true), { once: true });
 
         render();
     }

@@ -115,7 +115,8 @@
     "selectTargetLanguage": "Choisir la langue cible",
     "priceCalculatorConfig": "Configuration du calculateur de prix",
     "previousReview": "Avis précédent",
-    "nextReview": "Avis suivant"
+    "nextReview": "Avis suivant",
+    "reviewsCarousel": "Avis des étudiants"
   },
   "long_reads": {
     "description": "Nous lisons et discutons des micro-chapitres de livres non-fictionnels, de livres audio et de podcasts longs exceptionnels. Explorez des idées profondes, analysez des chapitres et repoussez vos limites de conversation."
@@ -284,8 +285,8 @@
     "findLevel": "Trouvez votre niveau",
     "pricing": "Tarifs",
     "reviews": "Avis",
-    "communityH2": "Une communauté, pas un couloir",
-    "communityP": "Des voix d’apprenants, des notes de club et un mot de la semaine — les personnes et les petites découvertes qui font tenir une langue.",
+    "communityH2": "Une communauté où trouver sa place",
+    "communityP": "La voix d’une apprenante — et les petites découvertes qui font vivre une langue.",
     "communityCta": "Entrer dans la communauté →",
     "dictTitle": "Dictionnaire et verbes",
     "dictDesc": "Un atlas grammatical qui compare les langues, des tableaux de conjugaison et un dictionnaire multilingue.",

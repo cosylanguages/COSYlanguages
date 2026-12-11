@@ -20,8 +20,8 @@ test('the shared language menu keeps five main languages and a + 9 menu', () => 
 test('the homepage daily picker includes the nine upcoming languages', () => {
   const source = read('js/daily-language-picker.js');
   assert.match(source, /COSY_UPCOMING_LANGUAGES/);
-  assert.match(source, /data-language-menu/);
-  assert.match(source, /COSYLanguageMenu\.enhance/);
+  assert.match(source, /LANGUAGES = Array\.from\(LANGUAGE_META\.keys\(\)\)/);
+  assert.match(source, /select\.appendChild\(option\)/);
   assert.match(read('index.html'), /shared\/js\/language-menu\.js/);
 });
 

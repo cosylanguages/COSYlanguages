@@ -8,14 +8,15 @@
     <meta name="description" data-translate-key="site_desc" content="One-to-one online language lessons in English, French, Italian, Russian and Greek. Speaking first, always. Levels A1 to C2 in English, French and Russian, and A1 to B1 in Italian and Greek.">
     <meta property="og:title" data-translate-key="site_title_redesign" content="COSYlanguages: Speak from lesson one">
     <meta property="og:description" data-translate-key="site_desc" content="One-to-one online language lessons with a speaking-first approach. Levels A1 to C2 in English, French and Russian, and A1 to B1 in Italian and Greek.">
-    <meta property="og:image" content="https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png">
+    <meta property="og:image" content="https://cosylanguages.github.io/COSYlanguages/images/og/cosylanguages-1200x630.png">
     <meta property="og:url" content="https://cosylanguages.github.io/COSYlanguages/">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="COSYlanguages: Speak from lesson one">
     <meta name="twitter:description" content="One-to-one online language lessons with a speaking-first approach. Levels A1 to C2 in English, French and Russian, and A1 to B1 in Italian and Greek.">
-    <meta name="twitter:image" content="https://cosylanguages.github.io/COSYlanguages/images/logos/cosylanguages.png">
+    <meta name="twitter:image" content="https://cosylanguages.github.io/COSYlanguages/images/og/cosylanguages-1200x630.png">
     <link rel="icon" href="images/logos/cosylanguages-192.png">
+    <link rel="apple-touch-icon" href="images/logos/cosylanguages-192.png">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#FAF7F2">
 
@@ -73,9 +74,38 @@
 
 <a href="#main-content" class="skip-link" style="position:absolute;left:-9999px;top:1rem;z-index:9999;padding:0.5rem 1rem;background:var(--cosy-color-surface);color:var(--cosy-color-ink);" onfocus="this.style.left='1rem'" onblur="this.style.left='-9999px'"><span data-translate-key="skip_to_content">Skip to main content</span></a>
 
-<a href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20COSYlanguages." class="wa-fab" aria-label="Chat on WhatsApp" data-i18n-aria-label="aria.whatsappContact"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></a>
 
-<nav id="cosy-nav" aria-label="Main navigation" data-i18n-aria-label="aria.mainNav"></nav>
+  <nav id="cosy-nav" aria-label="Main navigation" data-i18n-aria-label="aria.mainNav">
+    <noscript class="noscript-nav">
+      <a class="nav-logo" href="index.html" aria-label="COSYlanguages Home">
+        <img src="images/logos/cosylanguages-192.png" alt="COSYlanguages logo" width="30" height="30" decoding="async">
+        <span>COSYlanguages</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="courses/index.html">Courses</a></li>
+        <li><a href="languages/coming-soon.html">Languages</a></li>
+        <li><a href="https://cosylanguages.github.io/COSYevents/" target="_blank" rel="noopener noreferrer">Clubs &amp; events</a></li>
+        <li><a href="https://cosylanguages.github.io/COSYmagazine/" target="_blank" rel="noopener noreferrer">Magazine</a></li>
+        <li><a href="https://cosylanguages.github.io/COSYpractice/" target="_blank" rel="noopener noreferrer">Practice</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="login.html" class="nav-login">Log in</a>
+        <a class="nav-cta" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener noreferrer">Contact us</a>
+      </div>
+      <details class="noscript-menu">
+        <summary>Menu</summary>
+        <ul class="noscript-links">
+          <li><a href="courses/index.html">Courses</a></li>
+          <li><a href="languages/coming-soon.html">Languages</a></li>
+          <li><a href="https://cosylanguages.github.io/COSYevents/" target="_blank" rel="noopener noreferrer">Clubs &amp; events</a></li>
+          <li><a href="https://cosylanguages.github.io/COSYmagazine/" target="_blank" rel="noopener noreferrer">Magazine</a></li>
+          <li><a href="https://cosylanguages.github.io/COSYpractice/" target="_blank" rel="noopener noreferrer">Practice</a></li>
+          <li><a href="login.html">Log in</a></li>
+          <li><a href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener noreferrer">Contact us</a></li>
+        </ul>
+      </details>
+    </noscript>
+  </nav>
 
 <header class="hero" id="top">
   <div class="hero-inner">
@@ -86,19 +116,43 @@
       <div class="hero-actions">
         <a href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20COSYlanguages." class="btn-primary" data-translate-key="nav_contact" data-contact-chooser aria-haspopup="dialog">Contact us</a>
         <a href="placement-quiz.html" class="btn-secondary" data-i18n="home.findLevel">Find your level</a>
-        <a href="about/method.html" class="hero-link" data-i18n="home.method">How we teach</a>
-        <a href="#calculator" class="hero-link" data-i18n="home.pricing">Pricing</a>
-        <a href="#reviews" class="hero-link" data-i18n="home.reviews">Reviews</a>
+        <span class="hero-links">
+          <a href="about/method.html" class="hero-link" data-i18n="home.method">How we teach</a>
+          <a href="#calculator" class="hero-link" data-i18n="home.pricing">Pricing</a>
+          <a href="#reviews" class="hero-link" data-i18n="home.reviews">Reviews</a>
+        </span>
       </div>
       <p class="hero-promise" data-translate-key="hero_badge_title">40% of every lesson is speaking, from your very first session.</p>
+      <div class="hero-teaser">
+        <p class="hero-teaser-title" data-translate-key="hero_teaser_title">Five languages, six course types</p>
+        <div class="hero-teaser-links">
+          <a href="#languages" data-i18n="nav.languages">Languages</a>
+          <a href="courses/index.html" data-i18n="nav.courses">Courses</a>
+        </div>
+      </div>
     </div>
 
     <div class="hero-daily-column">
       <aside class="today-daily" id="today-daily" aria-labelledby="today-daily-title">
         <h2 class="today-daily-title" id="today-daily-title" data-translate-key="today_dictionary_title">Today in the daily</h2>
         <div class="today-daily-picker" id="today-daily-picker" role="group" aria-label="Language" data-translate-aria-label="today_dictionary_language"></div>
+        <noscript>
+          <p class="daily-noscript-note">The daily practice is interactive and needs JavaScript. You can still open <a href="https://cosylanguages.github.io/COSYpractice/">COSYpractice</a> for today's speaking and writing prompts.</p>
+        </noscript>
       </aside>
-      <div data-daily-strip data-slots="speaking,writing,fact" data-directory="true"></div>
+      <div data-daily-strip data-lang="en" data-slots="speaking,writing,fact" data-compact="true">
+        <div class="daily-strip-skeleton" aria-hidden="true">
+          <div class="daily-strip-skeleton-head"></div>
+          <div class="daily-strip-skeleton-tabs"><span></span><span></span><span></span></div>
+          <div class="daily-strip-skeleton-card">
+            <span class="daily-strip-skeleton-line short"></span>
+            <span class="daily-strip-skeleton-line"></span>
+            <span class="daily-strip-skeleton-line mid"></span>
+            <span class="daily-strip-skeleton-line"></span>
+            <span class="daily-strip-skeleton-line short"></span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </header>
@@ -116,33 +170,34 @@
   <p class="sec-p" data-translate-key="sec_p_languages">Choose a language to see the levels and courses open now. Every course puts speaking first.</p>
 
   <!-- Interactive Language Selector Tabs -->
-  <div class="lang-selector-tabs" role="tablist" aria-label="Select target language" data-i18n-aria-label="aria.selectTargetLanguage">
-    <button type="button" class="lang-tab-btn active" data-lang="en" role="tab" aria-selected="true" id="tab-lang-en" onclick="switchLangCourseTab('en')">
+  <div class="lang-selector-tabs" role="group" aria-label="Select target language" data-i18n-aria-label="aria.selectTargetLanguage">
+    <button type="button" class="lang-tab-btn active" data-lang="en" aria-pressed="true" id="tab-lang-en" onclick="switchLangCourseTab('en')">
       <span class="lang-code" aria-hidden="true">EN</span>
       <span class="lt-name">English</span>
       <span class="lt-level">A1 → C2</span>
     </button>
-    <button type="button" class="lang-tab-btn" data-lang="fr" role="tab" aria-selected="false" id="tab-lang-fr" onclick="switchLangCourseTab('fr')">
+    <button type="button" class="lang-tab-btn" data-lang="fr" aria-pressed="false" id="tab-lang-fr" onclick="switchLangCourseTab('fr')">
       <span class="lang-code" aria-hidden="true">FR</span>
       <span class="lt-name">Français</span>
       <span class="lt-level">A1 → C2</span>
     </button>
-    <button type="button" class="lang-tab-btn" data-lang="ru" role="tab" aria-selected="false" id="tab-lang-ru" onclick="switchLangCourseTab('ru')">
+    <button type="button" class="lang-tab-btn" data-lang="ru" aria-pressed="false" id="tab-lang-ru" onclick="switchLangCourseTab('ru')">
       <span class="lang-code" aria-hidden="true">РУ</span>
       <span class="lt-name">Русский</span>
       <span class="lt-level">A1 → C2</span>
     </button>
-    <button type="button" class="lang-tab-btn" data-lang="it" role="tab" aria-selected="false" id="tab-lang-it" onclick="switchLangCourseTab('it')">
+    <button type="button" class="lang-tab-btn" data-lang="it" aria-pressed="false" id="tab-lang-it" onclick="switchLangCourseTab('it')">
       <span class="lang-code" aria-hidden="true">IT</span>
       <span class="lt-name">Italiano</span>
       <span class="lt-level">A1 → B1</span>
     </button>
-    <button type="button" class="lang-tab-btn" data-lang="el" role="tab" aria-selected="false" id="tab-lang-el" onclick="switchLangCourseTab('el')">
+    <button type="button" class="lang-tab-btn" data-lang="el" aria-pressed="false" id="tab-lang-el" onclick="switchLangCourseTab('el')">
       <span class="lang-code" aria-hidden="true">ΕΛ</span>
       <span class="lt-name">Ελληνικά</span>
       <span class="lt-level">A1 → B1</span>
     </button>
   </div>
+  <p class="lang-tabs-hint" data-translate-key="lang_tabs_hint">Swipe for more languages</p>
 
   <!-- Dynamic Active Language Overview Banner -->
   <div class="lang-hub-banner" id="lang-hub-banner">
@@ -158,16 +213,35 @@
 
   <!-- Dynamic Courses Grid for Selected Language -->
   <div class="course-rows" id="lang-courses-grid">
-    <!-- Populated dynamically via JS -->
+    <noscript>
+      <a href="courses/general.html" class="course-row">
+        <span class="cr-text"><span class="cr-title">General course</span><span class="cr-desc">All four skills together, step by step.</span></span>
+      </a>
+      <a href="courses/spoken.html" class="course-row">
+        <span class="cr-text"><span class="cr-title">Spoken course</span><span class="cr-desc">Just you, your teacher and a real conversation.</span></span>
+      </a>
+      <a href="courses/exam-preparation.html" class="course-row">
+        <span class="cr-text"><span class="cr-title">Exam preparation</span><span class="cr-desc">Real exam tasks and timing.</span></span>
+      </a>
+      <a href="courses/travelling.html" class="course-row">
+        <span class="cr-text"><span class="cr-title">Travelling course</span><span class="cr-desc">Transport, booking, directions and local life.</span></span>
+      </a>
+      <a href="courses/professional.html" class="course-row">
+        <span class="cr-text"><span class="cr-title">Professional course</span><span class="cr-desc">Interviews, negotiations and presentations.</span></span>
+      </a>
+      <a href="courses/relocation.html" class="course-row">
+        <span class="cr-text"><span class="cr-title">Relocation course</span><span class="cr-desc">Housing, paperwork, healthcare and schools.</span></span>
+      </a>
+    </noscript>
   </div>
 
   <div class="home-section-cta">
     <a href="courses/index.html" class="btn-secondary" data-translate-key="hero_cta_courses" data-i18n="button.exploreTypes">View all 6 course types →</a>
-    <a href="languages/coming-soon.html" class="btn-ghost" style="margin-left: 0.5rem;" data-i18n="button.seeUpcomingLanguages">Upcoming languages  →</a>
+    <a href="languages/coming-soon.html" class="btn-ghost" style="margin-left: 0.5rem;" data-i18n="button.seeUpcomingLanguages">Upcoming languages →</a>
   </div>
 
   <div class="group-note reveal">
-    <p><span data-translate-key="group_note_desc">Group lessons also available in English, French, Italian and Russian. Share the cost and learn together.</span> <a href="https://wa.me/330766784195" data-translate-key="group_note_cta">Ask about groups →</a></p>
+    <p><span data-translate-key="group_note_desc">Group lessons also available in English, French, Italian and Russian. Share the cost and learn together.</span> <a href="https://wa.me/330766784195" data-translate-key="group_note_cta" data-contact-chooser aria-haspopup="dialog">Ask about groups →</a></p>
   </div>
 </section>
 
@@ -180,7 +254,7 @@
   <div class="learn-free-hub-grid">
     <!-- Card 1: language practice -->
     <div class="tool-card learn-free-card reveal">
-      <h3 data-translate-key="tool_practice_title">Language practice </h3>
+      <h3 data-translate-key="tool_practice_title">Language practice</h3>
       <p data-translate-key="tool_practice_desc">Vocabulary, grammar and speaking exercises across all our languages. CL points, daily streaks and 10 task types: a simple habit between lessons, or a gentle start before you begin.</p>
       <div class="tool-pills">
         <span class="tool-pill" data-translate-key="english">English</span>
@@ -252,13 +326,12 @@
   <details class="calc-details reveal" open>
     <summary class="calc-summary">
       <span data-i18n="home.calcTitle"> Interactive Price Calculator</span>
-      <span class="calc-summary-action" data-i18n="home.calcAction">See what it costs →</span>
     </summary>
     <div class="calc-card calc-card-embedded">
       <!-- Compact Inline Chips Bar with embedded selects -->
       <div class="calc-configurator">
         <div class="calc-chips-bar" id="calc-chips-bar" role="group" aria-label="Price Calculator Configuration" data-i18n-aria-label="aria.priceCalculatorConfig">
-          <div class="calc-chip-item">
+          <label class="calc-chip-item">
             <span class="chip-lbl" id="lbl-calc-lang" data-i18n="home.lblLanguage">Language:</span>
             <select id="calc-lang" aria-labelledby="lbl-calc-lang" onchange="calcPrice()" class="calc-chip-select">
               <option value="en" data-translate-key="english">English</option>
@@ -267,9 +340,9 @@
               <option value="ru" data-translate-key="russian">Русский</option>
               <option value="el" data-translate-key="greek">Ελληνικά</option>
             </select>
-          </div>
+          </label>
 
-          <div class="calc-chip-item">
+          <label class="calc-chip-item">
             <span class="chip-lbl" id="lbl-calc-type" data-i18n="home.lblCourse">Course:</span>
             <select id="calc-type" aria-labelledby="lbl-calc-type" onchange="calcPrice()" class="calc-chip-select">
               <option value="general" selected data-translate-key="course_general">General course</option>
@@ -280,9 +353,9 @@
               <option value="relocation" data-translate-key="course_relocation">Relocation course</option>
               <option value="group" data-translate-key="calc_course_group">Group lessons</option>
             </select>
-          </div>
+          </label>
 
-          <div class="calc-chip-item" id="dur-field">
+          <label class="calc-chip-item" id="dur-field">
             <span class="chip-lbl" id="lbl-calc-dur" data-i18n="home.lblDuration">Duration:</span>
             <select id="calc-dur" aria-labelledby="lbl-calc-dur" onchange="calcPrice()" class="calc-chip-select">
               <option value="15" data-i18n="home.min15">15 min</option>
@@ -291,9 +364,9 @@
               <option value="90" data-i18n="home.min90">90 min</option>
               <option value="120" data-i18n="home.min120">120 min</option>
             </select>
-          </div>
+          </label>
 
-          <div class="calc-chip-item" id="pack-field">
+          <label class="calc-chip-item" id="pack-field">
             <span class="chip-lbl" id="lbl-calc-pack" data-i18n="home.lblPack">Pack:</span>
             <select id="calc-pack" aria-labelledby="lbl-calc-pack" onchange="calcPrice()" class="calc-chip-select">
               <option value="1" data-translate-key="pack_standard">1 lesson</option>
@@ -301,18 +374,22 @@
               <option value="16" data-translate-key="pack_progress">16 lessons (10% off)</option>
               <option value="32" data-translate-key="pack_maestro">32 lessons (15% off)</option>
             </select>
-          </div>
+          </label>
 
-          <div class="calc-chip-item">
+          <label class="calc-chip-item">
             <span class="chip-lbl" id="lbl-calc-cur" data-i18n="home.lblCurrency">Currency:</span>
             <select id="calc-cur" aria-labelledby="lbl-calc-cur" onchange="calcPrice()" class="calc-chip-select">
               <option value="EUR" data-i18n="home.curEur">Euro (€)</option>
               <option value="USD" data-i18n="home.curUsd">Dollar ($)</option>
               <option value="RUB" data-i18n="home.curRub">Ruble (₽)</option>
             </select>
-          </div>
+          </label>
         </div>
       </div>
+
+      <noscript>
+        <p class="calc-noscript-note">The live price calculator needs JavaScript. Message us on WhatsApp for a quote: <a href="https://wa.me/330766784195?text=Hi!%20I%27d%20like%20a%20quote.">+33 7 66 78 41 95</a>.</p>
+      </noscript>
 
       <!-- Output price card -->
       <div class="calc-result">
@@ -340,10 +417,10 @@
   <div class="reviews-carousel-wrapper reveal">
     <button type="button" class="reviews-nav-btn prev" id="reviews-prev" aria-label="Previous review" data-i18n-aria-label="aria.previousReview">‹</button>
 
-    <div class="reviews-carousel" id="reviews-carousel">
+    <div class="reviews-carousel" id="reviews-carousel" role="region" aria-roledescription="carousel" aria-label="Student reviews" data-i18n-aria-label="aria.reviewsCarousel">
       <div class="reviews-track" id="reviews-track">
 
-        <div class="review-slide active" data-slide="1">
+        <div class="review-slide active" data-slide="1" role="group" aria-roledescription="slide" aria-label="1 of 6" aria-hidden="false">
           <div class="review-card-inner">
             <span class="rq-mark rq-top">❝</span>
             <p class="review-slide-text">I really enjoyed our lessons, they were both fascinating and informative.  It's a very convenient format when you can just have a dialogue with the teacher on everyday topics and learn the language at the same time. I would like to note that I could not grasp the logic of grammar (sentence construction) with other teachers, and James very clearly shows how this or that rule works.  I strongly advise you to study languages with COSYlanguages.</p>
@@ -357,7 +434,7 @@
           </div>
         </div>
 
-        <div class="review-slide" data-slide="2">
+        <div class="review-slide" data-slide="2" role="group" aria-roledescription="slide" aria-label="2 of 6" aria-hidden="true">
           <div class="review-card-inner">
             <span class="rq-mark rq-top">❝</span>
             <p class="review-slide-text">My friend suggested me COSYlanguages and told me that they teach Italian. So, I chose 30-minute lessons and was slowly falling in love with this beautiful and melodic language. Today, I can speak Italian with my husband and my two beautiful girls.</p>
@@ -371,7 +448,7 @@
           </div>
         </div>
 
-        <div class="review-slide" data-slide="3">
+        <div class="review-slide" data-slide="3" role="group" aria-roledescription="slide" aria-label="3 of 6" aria-hidden="true">
           <div class="review-card-inner">
             <span class="rq-mark rq-top">❝</span>
             <p class="review-slide-text">Taking Russian classes at university with James was an unforgettable experience for me! These lessons were fun, interactive, and incredibly enriching. While I grew up hearing Russian from my mom and French from my dad, these classes took my skills to a new level. I surprised my mom with my progress and, best of all, I can now understand Russian songs, which I love sharing in my Instagram posts. James is so cool!</p>
@@ -385,7 +462,7 @@
           </div>
         </div>
 
-        <div class="review-slide" data-slide="4">
+        <div class="review-slide" data-slide="4" role="group" aria-roledescription="slide" aria-label="4 of 6" aria-hidden="true">
           <div class="review-card-inner">
             <span class="rq-mark rq-top">❝</span>
             <p class="review-slide-text">Thanks to COSYlanguages I have passed my French Exam, DELF (B2)!!! We worked with James about one year and I am glad to have found a teacher who provided knowledge and a friendly atmosphere. My only negative experience was during trial tests because I had to pass them even when I simply wanted to speak each and every lesson. But without trials I wouldn't have noticed my weak sides.</p>
@@ -399,7 +476,7 @@
           </div>
         </div>
 
-        <div class="review-slide" data-slide="5">
+        <div class="review-slide" data-slide="5" role="group" aria-roledescription="slide" aria-label="5 of 6" aria-hidden="true">
           <div class="review-card-inner">
             <span class="rq-mark rq-top">❝</span>
             <p class="review-slide-text">Overall I'm happy with everything. I like that if I don't understand a word, you try to explain it in English, rather than immediately speaking in Russian. I also like that 99% of our lesson are in English and that we touch on topics from everyday life, and not just the topic of the lesson. I didn't notice any negative aspects!</p>
@@ -413,7 +490,7 @@
           </div>
         </div>
 
-        <div class="review-slide" data-slide="6">
+        <div class="review-slide" data-slide="6" role="group" aria-roledescription="slide" aria-label="6 of 6" aria-hidden="true">
           <div class="review-card-inner">
             <span class="rq-mark rq-top">❝</span>
             <p class="review-slide-text">I want to leave a review about my teacher, James. Of all the existing ones, I chose him, because it is immediately clear that the person is immersed in the language atmosphere and teaches from the heart! I like that we have easy communication and I'm not scared to make mistakes - James will always prompt and lend a helping hand. And he is also very modern and cute, which is also not unimportant)). I attend lessons with pleasure and return to English only because of him.</p>
@@ -429,6 +506,7 @@
 
       </div>
     </div>
+    <div class="visually-hidden" id="reviews-status" role="status" aria-live="polite" aria-atomic="true">Review 1 of 6</div>
 
     <button type="button" class="reviews-nav-btn next" id="reviews-next" aria-label="Next review" data-i18n-aria-label="aria.nextReview">›</button>
   </div>
@@ -437,8 +515,8 @@
 
 <!-- SECTION 7b: COMMUNITY -->
 <section id="community" class="home-section reveal">
-  <h2 class="sec-h2" data-i18n="home.communityH2">A community, not a corridor</h2>
-  <p class="sec-p" data-i18n="home.communityP">Learner voices, club notes and a word of the week — the people and small discoveries that make a language stick.</p>
+  <h2 class="sec-h2" data-i18n="home.communityH2">A community to belong to</h2>
+  <p class="sec-p" data-i18n="home.communityP">A learner voice from the community — and the small discoveries that make a language stick.</p>
   <blockquote class="community-teaser-quote">
     “I can now understand Russian songs, which I love sharing in my Instagram posts.”
     <cite>Русский · General course</cite>
@@ -495,7 +573,7 @@
       <a href="about/clubs.html" data-translate-key="footer_clubs">Speaking clubs </a>
       <a href="about/community.html" data-translate-key="footer_community">Community </a>
       <a href="privacy.html" data-translate-key="footer_privacy">Privacy and safety </a>
-      <a href="#" data-i18n="button.pinToHome" onclick="event.preventDefault();showPinModal((window.t ? window.t('pin_title') : 'Add to Home Screen'), (window.t ? window.t('pin_home_desc') : 'Add COSYlanguages for instant access.'), window.location.origin + window.location.pathname + '?embed=true')">Add to home screen 📲</a>
+      <a href="#" class="pin-home-link" data-i18n="button.pinToHome" onclick="event.preventDefault();showPinModal((window.t ? window.t('pin_title') : 'Add to Home Screen'), (window.t ? window.t('pin_home_desc') : 'Add COSYlanguages for instant access.'), window.location.origin + window.location.pathname)">Add to home screen 📲</a>
     </div>
     <div class="footer-links-col">
       <h2 data-translate-key="footer_h5_contact">Contact</h2>
@@ -512,10 +590,11 @@
 <script src="js/core/i18n.js" defer></script>
 <script src="js/core/auth-sso.js" defer></script>
 <script src="js/core/ui.js" defer></script>
+<script src="js/daily-base.js"></script>
 <script src="js/daily-strip.js?v=20261208-1" defer></script>
 <script src="js/daily-directory.js?v=20261208-1" defer></script>
 <script src="shared/js/language-menu.js" defer></script>
-<script src="js/daily-language-picker.js" defer></script>
+<script src="js/daily-language-picker.js?v=20261211-1" defer></script>
 
 <script>
   // Interactive Language & Course Hub Controller
@@ -595,7 +674,7 @@
     document.querySelectorAll('.lang-tab-btn').forEach(btn => {
       const isMatch = btn.getAttribute('data-lang') === langCode;
       btn.classList.toggle('active', isMatch);
-      btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+      btn.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
     });
 
     // Update Banner

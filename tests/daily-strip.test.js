@@ -1235,6 +1235,9 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         assert.ok(html.includes('daily-strip-track-bar'), 'track switch rendered');
         assert.ok(html.includes('data-track-mode="general"') && html.includes('data-track-mode="exam"'), 'both modes offered');
         assert.ok(html.includes('daily-strip-track-btn active" data-track-mode="general"'), 'general mode is active');
+        assert.ok(html.includes('daily-strip-level-btn active" data-level="a2" aria-pressed="true"'), 'selected level is pressed');
+        assert.ok(html.includes('data-level="a1" aria-pressed="false"'), 'other levels are not pressed');
+        assert.ok(html.includes('lang="en"'), 'practice language is marked on the prompt block');
     });
 });
 
@@ -1764,7 +1767,7 @@ test('Daily Strip links role-play and interview cards to their COSYgames practic
     ];
 
     const fakeFetch = async (url) => (url.endsWith('/en/speaking.json') ? { ok: true, json: async () => items } : { ok: false, status: 404 });
-    const { Component } = setupTestEnvironment({ fetch: fakeFetch });
+    const { Component, helpers } = setupTestEnvironment({ fetch: fakeFetch });
     const nodes = {};
     const makeNode = () => ({ html: '', addEventListener() {}, classList: { add() {}, remove() {} }, setAttribute() {}, removeAttribute() {},
         querySelector: () => null, querySelectorAll: () => [], set innerHTML(v) { this.html = v; }, get innerHTML() { return this.html; } });
@@ -1778,7 +1781,7 @@ test('Daily Strip links role-play and interview cards to their COSYgames practic
     comp.selectedLevel = 'a2';
     await comp.loadAllCategories();
 
-    comp.currentIndex = 0;
+    comp.categoryData.speaking = helpers.parseDailyItem(items[0]);
     comp.renderContent();
     let html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
     assert.ok(html.includes('daily-strip-game-link'), 'role-play card has a game link');
@@ -1826,4 +1829,17 @@ test('Daily Strip links role-play and interview cards to their COSYgames practic
         });
         assert.match(spokenRecord, /My answer:\n\(record your answer and attach the audio file\)/);
     });
+});
+
+test('all daily languages ship a complete strip dictionary', () => {
+    const langs = ['de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
+    const source = fs.readFileSync(path.join(__dirname, '..', 'js', 'daily-strip.js'), 'utf8');
+    for (const lang of langs) {
+        assert.ok(source.includes(`'${lang}'`), `${lang} is listed in STRIP_UI_LANGS`);
+        const dict = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'daily', lang, 'strip-ui.json'), 'utf8'));
+        assert.ok(Object.keys(dict).length >= 90, `${lang} has the full strip dictionary`);
+        assert.ok(dict['strip_activity_role-play'], `${lang} has activity labels`);
+        assert.ok(dict.strip_copy_teacher, `${lang} has copy labels`);
+        assert.ok(dict.strip_draft_placeholder, `${lang} has draft labels`);
+    }
 });

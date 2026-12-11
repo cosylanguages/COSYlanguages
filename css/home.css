@@ -427,7 +427,7 @@
 
 /* Hide Pin to Home button on desktop */
 @media (min-width: 769px) {
-    [aria-label="Pin to Home Screen"] {
+    .pin-home-link {
         display: none !important;
     }
 }
@@ -662,6 +662,8 @@
 .reviews-nav-btn {
   background: none;
   border: none;
+  min-width: 44px;
+  min-height: 44px;
   color: var(--sage-deep, #233827);
   font-size: 2.8rem;
   cursor: pointer;
@@ -688,8 +690,17 @@
 
 @media (max-width: 680px) {
   .reviews-carousel-wrapper {
-    gap: 0.25rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "prev next"
+      "carousel carousel";
+    gap: 0.5rem;
+    align-items: center;
   }
+  .reviews-carousel { grid-area: carousel; }
+  .reviews-nav-btn.prev { grid-area: prev; justify-self: start; }
+  .reviews-nav-btn.next { grid-area: next; justify-self: end; }
   .review-card-inner {
     padding: 2.25rem 1.5rem 2rem;
   }
@@ -703,5 +714,7 @@
   .reviews-nav-btn {
     font-size: 2rem;
     padding: 0.25rem;
+    min-width: 44px;
+    min-height: 44px;
   }
 }

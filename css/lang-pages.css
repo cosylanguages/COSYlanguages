@@ -887,40 +887,42 @@ footer {
 }
 
 .footer-inner {
-  max-width: 1080px;
+  max-width: 1040px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1.5fr repeat(4, 1fr);
-  gap: 2.5rem;
+  gap: 3rem;
   padding-bottom: 2rem;
   border-bottom: 1px solid rgba(255,255,255,.12);
 }
 
 .footer-brand .fb-logo { display: flex; align-items: center; gap: .6rem; margin-bottom: .8rem; }
-.footer-brand .fb-logo img { height: 34px; }
-.footer-brand .fb-name { font-family:var(--font-serif); font-weight: 700; font-size: 1.1rem; color: var(--cosy-on-brand); }
-.footer-brand p { font-size: .78rem; opacity: .78; max-width: 220px; line-height: 1.6; color: var(--cosy-on-brand); }
+.footer-brand .fb-logo img { height: 38px; }
+.footer-brand .fb-name { font-family:var(--font-serif); font-weight: 600; font-size: 1.2rem; color: var(--cosy-on-brand); }
+.footer-brand p { font-size: .9rem; opacity: .78; max-width: 240px; line-height: 1.7; color: var(--cosy-on-brand); }
 
 .footer-links-col h2 {
-  font-size: .85rem;
-  font-weight: 900;
-  letter-spacing: .05em;
-  text-transform: uppercase;
+  font-size: .95rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
   color: rgba(255,255,255,.75);
-  margin-bottom: .8rem;
+  margin-bottom: 1.2rem;
 }
 
 .footer-links-col a {
-  display: block;
-  font-size: .8rem;
+  display: flex;
+  align-items: center;
+  font-size: .9rem;
   color: rgba(255,255,255,.82);
   margin-bottom: .5rem;
-  font-weight: 700;
+  font-weight: 500;
+  min-height: 32px;
   transition: color .18s;
 }
 
 .footer-links-col a:hover { color: var(--cosy-on-brand); }
-.footer-bottom { text-align: center; font-size: .75rem; opacity: .75; margin-top: 2rem; }
+.footer-bottom { text-align: center; font-size: .75rem; color: rgba(255,255,255,.75); margin-top: 2rem; }
 
 /* Animations & Reduced Motion */
 @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
@@ -938,6 +940,8 @@ footer {
 }
 
 @media(max-width:720px) {
+  .footer-links-col a { min-height: 44px; }
+
   .home-section { padding: 2.5rem 1.25rem; }
   .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
 }

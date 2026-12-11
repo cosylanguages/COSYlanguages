@@ -74,7 +74,7 @@
   min-height: 64px;
   padding: 0.9rem 0.75rem;
   border-radius: 14px;
-  color: var(--cosy-on-brand);
+  color: var(--cosy-on-signal, #06201F);
   font-size: 1.02rem;
   font-weight: 800;
   text-align: center;
@@ -86,6 +86,12 @@
 .cosy-contact-option:focus-visible {
   transform: translateY(-2px);
   filter: brightness(1.07);
+}
+
+.cosy-contact-option:focus-visible,
+.cosy-contact-close:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring, 0 0 0 3px #087A80);
 }
 
 .cosy-contact-wa {

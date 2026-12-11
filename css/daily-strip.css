@@ -32,6 +32,7 @@
 .daily-strip-title-wrap {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 0.6rem;
 }
 
@@ -1127,3 +1128,92 @@ body.cosy-dark-disabled .daily-strip-panel {
 .daily-strip-game-link .daily-strip-icon,
 .daily-strip-toggle-translation-btn .daily-strip-icon,
 .daily-strip-reveal-btn .daily-strip-icon { width: .95rem; height: .95rem; margin-right: .1rem; }
+
+/* Reserved-height skeleton before the strip component mounts. */
+.daily-strip-skeleton {
+  min-height: 420px;
+  padding: 1rem;
+  border-radius: 18px;
+  background: var(--cosy-color-surface, #fff);
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.14));
+  box-shadow: var(--shadow-sm, 0 2px 10px rgba(28, 25, 23, 0.06));
+}
+.daily-strip-skeleton-head {
+  height: 38px;
+  width: 55%;
+  border-radius: 10px;
+  margin-bottom: 1.1rem;
+  background: var(--cosy-color-surface-raised, #F3EFE8);
+  animation: cosySkeletonPulse 1.4s ease-in-out infinite;
+}
+.daily-strip-skeleton-tabs { display: flex; gap: 8px; margin-bottom: 1rem; }
+.daily-strip-skeleton-tabs span {
+  flex: 1;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--cosy-color-surface-raised, #F3EFE8);
+  animation: cosySkeletonPulse 1.4s ease-in-out infinite;
+}
+.daily-strip-skeleton-card {
+  min-height: 250px;
+  padding: 1.1rem;
+  border-radius: 14px;
+  border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.14));
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.daily-strip-skeleton-line {
+  height: 14px;
+  border-radius: 7px;
+  background: var(--cosy-color-surface-raised, #F3EFE8);
+  animation: cosySkeletonPulse 1.4s ease-in-out infinite;
+}
+.daily-strip-skeleton-line.short { width: 38%; }
+.daily-strip-skeleton-line.mid { width: 72%; }
+@keyframes cosySkeletonPulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .daily-strip-skeleton-head,
+  .daily-strip-skeleton-tabs span,
+  .daily-strip-skeleton-line { animation: none; }
+}
+
+/* 3.5: all interactive daily controls meet the 44px target. */
+.daily-strip-all-link,
+.daily-strip-level-btn,
+.daily-strip-tab,
+.daily-strip-listen-btn,
+.daily-strip-game-link,
+.daily-strip-copy-btn,
+.daily-strip-card-done,
+.daily-strip-done-btn,
+.daily-strip-toggle-translation-btn,
+.daily-strip-reveal-btn {
+  min-height: 44px;
+}
+.daily-strip-all-link {
+  padding: 0.4rem 0.2rem;
+}
+.daily-strip-level-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  padding: 0.45rem 0.75rem;
+}
+.daily-strip-listen-btn,
+.daily-strip-game-link,
+.daily-strip-copy-btn,
+.daily-strip-card-done,
+.daily-strip-done-btn {
+  padding: 0.55rem 0.8rem;
+}
+
+/* Keep the level chips at the measured 44px even on the compact homepage. */
+.daily-strip-level-btn {
+  min-height: 44px !important;
+  height: auto !important;
+}

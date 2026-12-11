@@ -197,3 +197,22 @@ test('Daily Directory follows the interface language, not the language being pra
         assert.ok(host.innerHTML.includes('Слово дня'), 'Russian card title');
     });
 });
+
+test('the daily directory carries the eight upcoming languages', () => {
+    const source = fs.readFileSync(__dirname + '/../js/daily-directory.js', 'utf8');
+    for (const lang of ['es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br']) {
+        assert.ok(source.includes(`        ${lang}: {`), `${lang} is in the daily directory`);
+    }
+    assert.ok(source.includes('Кун сăмахĕ'), 'Chuvash card copy');
+    assert.ok(source.includes('Geriaoueg an deiz'), 'Breton card copy');
+});
+
+test('the daily directory localizes slot labels', () => {
+    const source = fs.readFileSync(__dirname + '/../js/daily-directory.js', 'utf8');
+    assert.match(source, /SLOT_I18N/);
+    assert.match(source, /slotLabels\(lang, dest\)/);
+    assert.ok(source.includes('"Substantiv des Tages"'), 'German slot labels');
+    assert.ok(source.includes('"Tarea de expresión oral"'), 'Spanish slot labels');
+    assert.ok(source.includes('"Сөйләү биреме"'), 'Tatar slot labels');
+    assert.ok(source.includes('"Gouel an deiz"'), 'Breton slot labels');
+});
