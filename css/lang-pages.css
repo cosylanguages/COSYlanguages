@@ -1177,3 +1177,53 @@ footer {
   transform: none !important;
   transition: none !important;
 }
+
+/* Daily-life shop directory: each category is a collapsed disclosure. */
+.shop-category {
+  margin-bottom: 0.65rem;
+  border: 1px solid var(--border, #E2DED9);
+  border-radius: var(--radius-sm, 10px);
+  background: var(--card-bg, #FFFFFF);
+  overflow: hidden;
+}
+.shop-category > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.9rem;
+  cursor: pointer;
+  list-style: none;
+}
+.shop-category > summary::-webkit-details-marker { display: none; }
+.shop-category > summary::after {
+  content: "+";
+  flex: 0 0 auto;
+  color: var(--accent-ink, var(--cosy-signal-ink, #087A80));
+  font-weight: 900;
+}
+.shop-category[open] > summary::after { content: "−"; }
+.shop-category > summary:focus-visible {
+  outline: 3px solid var(--cosy-signal-deep, #087A80);
+  outline-offset: -3px;
+}
+.shop-category > summary h3,
+.shop-category > summary h4 {
+  margin: 0;
+  color: var(--sec-title, var(--cosy-color-ink, #1C1917));
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.shop-category-count {
+  margin-left: auto;
+  color: var(--muted, var(--cosy-color-ink-soft, #4A4A4A));
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.shop-category .shop-grid {
+  padding: 0.9rem;
+  border-top: 1px solid var(--border, #E2DED9);
+}

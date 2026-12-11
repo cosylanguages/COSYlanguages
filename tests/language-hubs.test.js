@@ -66,3 +66,12 @@ for (const lang of LANGS) {
         assert.match(html, /js\/lang-hub\.js/, 'directory controller');
     });
 }
+
+for (const lang of LANGS) {
+    test(`${lang} hub keeps the daily-life shop directory collapsed`, () => {
+        const html = fs.readFileSync(path.join(ROOT, 'languages', lang, 'index.html'), 'utf8');
+        assert.match(html, /<details class="shop-category">/, 'shop category disclosure');
+        assert.doesNotMatch(html, /<div class="shop-category">/, 'no expanded shop category wrapper');
+        assert.match(html, /<summary><h[34][^>]*>/, 'category summary heading');
+    });
+}

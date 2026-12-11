@@ -68,6 +68,13 @@ because those pages do not exist; only the free vocabulary is reachable. The lin
 The five language hubs also carry `Course` JSON-LD with
 `inLanguage`, guarded by `tests/language-hubs.test.js`.
 
+The daily-life shop directory is a set of collapsed `<details class="shop-category">`
+rows. Each summary carries the category heading and a count, and the shop cards
+open only on demand; this is the main reason the Explore tab is no longer several
+thousand pixels tall. Country tab labels and country names no longer carry flag
+emoji in `data/ui/*.json` — the flags rendered as tofu on some systems, and the
+labels remain perfectly clear without them.
+
 ## Data ownership (do not copy between repositories)
 
 Each kind of content has exactly one owning repository. This repo links to it or
