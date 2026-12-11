@@ -52,5 +52,8 @@ hidden, the strip forces general practice even when `cosy.dailyTrack` is `exam`,
 level bar says exams start at A2. The general track covers the general, spoken, relocation,
 travelling and professional courses; the exam track keeps real exam-shaped tasks. A1 target
 is 100 general speaking + 100 general writing. A2–C2 target 50 exam speaking + 50 exam
-writing + 50 general speaking + 50 general writing. The library now holds 17,121 exact-level
-cards: English has 1,261, and the other thirteen languages have 1,220 each across A1–C2.
+writing + 50 general speaking + 50 general writing. Armenian, Georgian, Tatar, Bashkir,
+Chuvash and Breton teach the general course only: their 3,000 exam cards were removed on
+2026-12-11, the switch is hidden, and each targets 50 general speaking + 50 general writing
+at A2–C2. The library now holds 13,801 exact-level cards: English has 1,201; the other
+seven exam languages 1,200 each; the six general-only languages 700 each.

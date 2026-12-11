@@ -1140,7 +1140,7 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
     ];
 
     function mountWith(items, extraAttrs = {}) {
-        const fakeFetch = async (url) => (url.endsWith('/en/speaking.json') ? { ok: true, json: async () => items } : { ok: false, status: 404 });
+        const fakeFetch = async (url) => (url.endsWith('/speaking.json') ? { ok: true, json: async () => items } : { ok: false, status: 404 });
         const { Component } = setupTestEnvironment({ fetch: fakeFetch });
         const nodes = {};
         const makeNode = () => ({ html: '', addEventListener() {}, classList: { add() {}, remove() {} }, setAttribute() {}, removeAttribute() {},
@@ -1251,6 +1251,19 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         assert.ok(html.includes('aria-label="General course"') && html.includes('aria-label="Exam prep"'), 'emoji buttons keep accessible labels');
         assert.ok(html.includes('>📖</span>') && html.includes('>📝</span>'), 'general and exam options use the course emojis');
         assert.ok(html.includes('lang="en"'), 'practice language is marked on the prompt block');
+    });
+
+    await t.test('general-only languages hide the exam switch and ignore a stored exam mode', async () => {
+        const { comp, nodes } = mountWith(mixed, { 'data-lang': 'hy', 'data-track': 'exam' });
+        await new Promise(r => setTimeout(r, 30));
+        comp.selectedLevel = 'b2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+        const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
+        assert.equal(comp.track, 'general', 'exam mode is forced to general');
+        assert.ok(!html.includes('daily-strip-track-bar'), 'no exam switch');
+        assert.ok(!html.includes('Describe a skill you learned'), 'exam task is filtered out');
+        assert.ok(html.includes('Present a proposal'), 'general card is shown');
     });
 });
 

@@ -687,17 +687,20 @@ category has no speaking or writing card at the matching exam, or if the C2 writ
 format regresses.
 
 Coverage floor, enforced by `node scripts/test-speaking-coverage.js` in COSYpractice:
-**≥10 curated exam cards and ≥5 general cards per CEFR level group per language**, and the
-general track must use all twelve activities in all fourteen languages. Add cards,
-never drop below the floor. Every language clears it in every level group. The library now
-holds 17,121 curated cards, each filling one exact level-slot; English alone has
-1,261 cards. All fourteen languages are complete across A1-C2: English at 1,261
-cards, and French, Russian, Italian, Greek, German, Spanish, Portuguese, Armenian,
-Georgian, Tatar, Bashkir, Chuvash and Breton at 1,220 cards each. Every level has
-at least 200 cards in every language. New ids are `<lang>:speaking:x<n>` (exam),
-`gx<n>`/`gy<n>` (general) and `p<n>` (richer-language exam gaps) to stay clear of
-the legacy `1..10`, `c1..cN` and `g1..gN` ids. New exam cards continue the `c<n>`
-sequence at the highest number already used unless a batch reserves `x<n>`.
+**≥12 curated exam cards and ≥6 general cards per CEFR level group in the eight
+exam languages**, and the general track must use all twelve activities in all
+fourteen languages. Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton teach the
+general course only: their exam cards were deleted on 2026-12-11 (3,000 cards) and
+the coverage scripts require zero exam cards for them. Add cards, never drop below
+the floor. Every language clears it in every level group. The library now holds
+13,801 curated cards, each filling one exact level-slot: English 1,201; French,
+Russian, Italian, Greek, German, Spanish and Portuguese 1,200 each; the six
+general-only languages 700 each. The six hold 200 cards at A1 and 100 at each of
+A2–C2 (50 general speaking + 50 general writing); the eight exam languages target
+200 at every level. New ids are `<lang>:speaking:x<n>` (exam), `gx<n>`/`gy<n>`
+(general) and `p<n>` (richer-language exam gaps) to stay clear of the legacy
+`1..10`, `c1..cN` and `g1..gN` ids. New exam cards continue the `c<n>` sequence at
+the highest number already used unless a batch reserves `x<n>`.
 
 ## Daily speaking prompts: exam and general tracks
 
@@ -745,8 +748,9 @@ and equivalent state exams to B1; B2 First, ISE II, IELTS, TOEFL, DELF B2,
 ТРКИ-2 to B2; the advanced exams to C1 or C2). General cards had no exam label,
 so they alternate within each old pair. `COSYpractice/docs/DAILY_PROMPTS_AUDIT.md`
 records the exact count per level. `validate-daily-prompts.js` rejects a paired tag,
-so a `B1-B2` or `C1-C2` card cannot return. Every level now clears the 200-card
-target; keep it that way when adding cards.
+so a `B1-B2` or `C1-C2` card cannot return. Every level now clears its target
+(200 cards in the exam languages, 100 in the six general-only languages); keep it
+that way when adding cards.
 
 The Speaking and Writing tabs now carry a small **Track** switch: General course
 (default) or Exam prep. The two options are emoji-only (📖 and 📝) with their
@@ -757,16 +761,19 @@ handler reads `currentTarget`, never `event.target`. It writes `cosy.dailyTrack`
 from course material and vice versa. General, spoken, relocation, travelling and
 professional courses share the general pool. A1 is general-only: 100 general
 speaking + 100 general writing, because exams start at A2. A2–C2 target 50 exam
-speaking + 50 exam writing + 50 general speaking + 50 general writing. The
-library target is 200 per level per language;
-`COSYpractice/scripts/audit-daily-library.js` reports the gap (`--gaps` for every
-cell, `--strict` to fail below target). The current library holds 17,121 exact-level
-cards, one slot each. English is complete at 1,261 cards, and the other thirteen
-languages are complete at 1,220 cards each across A1-C2; every level has at least
-200 cards. French A1 keeps the DELF A1 task shapes as unlabelled general practice:
-speaking Parts 1–3,
+speaking + 50 exam writing + 50 general speaking + 50 general writing in the eight
+exam languages. The six general-only languages hide the switch entirely,
+force `general` even when `cosy.dailyTrack` is `exam`, and target 50 general
+speaking + 50 general writing per A2–C2 level (100 + 100 at A1). That set lives in
+`GENERAL_ONLY_DAILY` in `js/daily-strip.js` and as `GENERAL_ONLY` in the two
+coverage scripts and `COSYpractice/scripts/audit-daily-library.js`.
+`audit-daily-library.js` reports the gap (`--gaps` for every cell, `--strict` to
+fail below target). The current library holds 13,801 exact-level cards, one slot
+each: English 1,201; the other seven exam languages 1,200 each; the six
+general-only languages 700 each. French A1 keeps the DELF A1 task shapes as
+unlabelled general practice: speaking Parts 1–3,
 writing Exercise 1 (form) or Exercise 2 (40 words minimum, 20 minutes). The
-200-per-level target is a multi-batch authoring job. No A1 card may carry an exam
+per-level target is a multi-batch authoring job. No A1 card may carry an exam
 name or part; the validator rejects it, and the strip hides the track switch at A1
 and forces general practice even when `cosy.dailyTrack` is `exam`.
 
@@ -825,8 +832,9 @@ Every level, including A1, shows the `write_minutes` chip. Tests:
 `tests/daily-strip.test.js`.
 
 Coverage floor, enforced by `node scripts/test-writing-coverage.js`: **≥6 curated
-exam cards and ≥4 general cards per CEFR level group per language**, complete scaffolding
-on every curated card, and all twelve writing activities used per language. New
+exam cards and ≥4 general cards per CEFR level group in the eight exam languages**,
+complete scaffolding on every curated card, and all twelve writing activities used
+per language. The six general-only languages must keep zero exam cards. New
 ids are `<lang>:writing:x<n>` (exam) and `wx<n>`/`gx<n>` (general), clear of the
 legacy `1..10`, `c1..cN` and `g1..gN` ids. Authoring rules of thumb: exams at each
 level group follows IELTS, TOEFL, Cambridge, DELF/DALF, Goethe, DELE and ТРКИ task

@@ -455,6 +455,8 @@
     };
 
     const BAND_ORDER = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+    // These languages teach the general course only; COSYpractice keeps no exam cards for them.
+    const GENERAL_ONLY_DAILY = new Set(['hy', 'ka', 'tt', 'ba', 'cv', 'br']);
     const LEVEL_LABELS = { 'a1': 'A1', 'a2': 'A2', 'b1': 'B1', 'b2': 'B2', 'c1': 'C1', 'c2': 'C2' };
     // Two-level values were the old filter. They are migrated to their lower level so a
     // stored preference keeps working, and expanded when a host passes them in data-levels.
@@ -718,7 +720,9 @@
             const trk = (this.container.getAttribute('data-track')
                 || localStorage.getItem('cosy.dailyTrack')
                 || 'general').toLowerCase();
-            this.track = ['general', 'exam'].includes(trk) ? trk : 'general';
+            this.track = GENERAL_ONLY_DAILY.has(this.lang)
+                ? 'general'
+                : (['general', 'exam'].includes(trk) ? trk : 'general');
             this.categoryData = {};
             this.bandGuide = null;
             this.destroyed = false;
@@ -1057,7 +1061,8 @@
                 // Exam prep and general courses are different audiences. The switch
                 // only appears on the two prompt tabs; vocabulary cards have no track.
                 const showTrackBar = (tab.id === 'speaking' || tab.id === 'writing')
-                    && normalizeBand(this.selectedLevel) !== 'a1';
+                    && normalizeBand(this.selectedLevel) !== 'a1'
+                    && !GENERAL_ONLY_DAILY.has(this.lang);
                 const trackOptions = [
                     { id: 'general', emoji: '📖', label: t('strip_track_general', 'General course') },
                     { id: 'exam', emoji: '📝', label: t('strip_track_exam', 'Exam prep') }
@@ -1372,6 +1377,10 @@
             const stored = localStorage.getItem(`cosy.dailyLevel.${this.lang}`);
             if (stored) this.selectedLevel = stored;
             this.clampLevelToLanguage();
+            const storedTrack = localStorage.getItem('cosy.dailyTrack');
+            this.track = GENERAL_ONLY_DAILY.has(this.lang)
+                ? 'general'
+                : (['general', 'exam'].includes(storedTrack) ? storedTrack : 'general');
             if (!await this.loadDailyUi() || this.destroyed) return;
             this.renderShell();
             this.bindDomEvents();
