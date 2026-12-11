@@ -717,17 +717,20 @@
             // data-track="general" hides exam tasks; "exam" keeps only them. The
             // two-mode switch in the speaking and writing panels writes the same
             // value back to storage, so the choice follows the learner across pages.
-            const trk = (this.container.getAttribute('data-track')
-                || localStorage.getItem('cosy.dailyTrack')
-                || 'general').toLowerCase();
-            this.track = GENERAL_ONLY_DAILY.has(this.lang)
-                ? 'general'
-                : (['general', 'exam'].includes(trk) ? trk : 'general');
+            this.track = this.resolveTrack();
             this.categoryData = {};
             this.bandGuide = null;
             this.destroyed = false;
             this.uniqueId = 'ds_' + Math.random().toString(36).substring(2, 9);
             this.init();
+        }
+
+        resolveTrack() {
+            const trk = (this.container.getAttribute('data-track')
+                || localStorage.getItem('cosy.dailyTrack')
+                || 'general').toLowerCase();
+            if (GENERAL_ONLY_DAILY.has(this.lang)) return 'general';
+            return ['general', 'exam'].includes(trk) ? trk : 'general';
         }
 
         destroy() {
@@ -1377,10 +1380,7 @@
             const stored = localStorage.getItem(`cosy.dailyLevel.${this.lang}`);
             if (stored) this.selectedLevel = stored;
             this.clampLevelToLanguage();
-            const storedTrack = localStorage.getItem('cosy.dailyTrack');
-            this.track = GENERAL_ONLY_DAILY.has(this.lang)
-                ? 'general'
-                : (['general', 'exam'].includes(storedTrack) ? storedTrack : 'general');
+            this.track = this.resolveTrack();
             if (!await this.loadDailyUi() || this.destroyed) return;
             this.renderShell();
             this.bindDomEvents();
