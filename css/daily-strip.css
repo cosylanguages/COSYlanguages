@@ -1259,9 +1259,14 @@ body.cosy-dark-disabled .daily-strip-panel {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 2.5rem;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
     padding: 0.25rem 0.55rem;
     font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
     font-size: 1rem;
     line-height: 1;
+}
+
+.daily-strip-track-btn > span {
+    pointer-events: none;
 }

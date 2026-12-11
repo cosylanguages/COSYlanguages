@@ -750,7 +750,9 @@ target; keep it that way when adding cards.
 
 The Speaking and Writing tabs now carry a small **Track** switch: General course
 (default) or Exam prep. The two options are emoji-only (📖 and 📝) with their
-localized names kept in `aria-label` and `title`; A1 hides the switch. It writes `cosy.dailyTrack`, filters with the same
+localized names kept in `aria-label` and `title`; A1 hides the switch. The
+buttons are 44 × 44 px, the inner emoji is `pointer-events: none`, and the click
+handler reads `currentTarget`, never `event.target`. It writes `cosy.dailyTrack`, filters with the same
 `data-track` contract a host can set on the mount, and keeps exam candidates away
 from course material and vice versa. General, spoken, relocation, travelling and
 professional courses share the general pool. A1 is general-only: 100 general

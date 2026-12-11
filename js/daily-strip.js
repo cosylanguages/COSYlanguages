@@ -1171,7 +1171,7 @@
                 if (showTrackBar) {
                     panel.querySelectorAll('.daily-strip-track-btn').forEach(btn => {
                         btn.addEventListener('click', async (e) => {
-                            const next = e.target.getAttribute('data-track-mode');
+                            const next = e.currentTarget.getAttribute('data-track-mode');
                             if (!['general', 'exam'].includes(next) || next === this.track) return;
                             this.track = next;
                             try {

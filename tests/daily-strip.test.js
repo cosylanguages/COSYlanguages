@@ -1816,6 +1816,12 @@ test('Daily Strip links role-play and interview cards to their COSYgames practic
 
 });
 
+test('the track switch reads the mode from the button, not the emoji span', () => {
+    const source = fs.readFileSync(path.join(__dirname, '..', 'js', 'daily-strip.js'), 'utf8');
+    assert.match(source, /e\.currentTarget\.getAttribute\('data-track-mode'\)/);
+    assert.doesNotMatch(source, /e\.target\.getAttribute\('data-track-mode'\)/);
+});
+
 test('all daily languages ship a complete strip dictionary', () => {
     const langs = ['de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
     const source = fs.readFileSync(path.join(__dirname, '..', 'js', 'daily-strip.js'), 'utf8');
