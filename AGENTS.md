@@ -948,6 +948,10 @@ has, when a label is hardcoded again, when a page carries its own translation ta
 
 ### Language picker (5 + 9)
 
+Hovering the `+ 9 languages` trigger opens the menu, and crossing the gap to the
+menu must not close it: the menu's `pointerenter` cancels the close timer and the
+trigger's `pointerleave` gives a 450 ms grace period.
+
 `shared/js/language-menu.js` is the one language picker. It keeps the five teaching
 languages visible and moves the nine upcoming ones into a `+ 9 languages` menu, so a
 14-language surface never becomes a 14-row list. A host opts in with

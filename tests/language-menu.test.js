@@ -15,6 +15,8 @@ test('the shared language menu keeps five main languages and a + 9 menu', () => 
   assert.match(source, /'\+ ' \+ more\.length \+ ' languages'/);
   assert.match(source, /root\.COSYLanguageMenu/);
   assert.match(source, /rebuild: rebuild/);
+  assert.match(source, /menu\.addEventListener\('pointerenter', cancelClose\)/);
+  assert.match(source, /setTimeout\(close, 450\)/);
 });
 
 test('the homepage daily picker includes the nine upcoming languages', () => {

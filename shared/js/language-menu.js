@@ -74,11 +74,18 @@
     function bindMore(more, button, menu) {
         var closeTimer = null;
         var openedByHover = false;
+        function cancelClose() {
+            if (closeTimer) {
+                clearTimeout(closeTimer);
+                closeTimer = null;
+            }
+        }
         function open(focusFirst) {
-            clearTimeout(closeTimer);
+            cancelClose();
             setOpen(button, menu, true, focusFirst);
         }
         function close() {
+            cancelClose();
             openedByHover = false;
             setOpen(button, menu, false);
         }
@@ -92,13 +99,20 @@
             openedByHover = false;
         });
         more.addEventListener('pointerenter', function () {
+            cancelClose();
             if (menu.hidden) {
                 open(false);
                 openedByHover = true;
             }
         });
+        // The menu sits below/right of the trigger, so the pointer crosses a gap.
+        // Entering the menu must cancel the close timer; otherwise the menu
+        // disappears just as the learner reaches it.
+        menu.addEventListener('pointerenter', cancelClose);
+        menu.addEventListener('pointermove', cancelClose);
         more.addEventListener('pointerleave', function () {
-            closeTimer = setTimeout(close, 140);
+            cancelClose();
+            closeTimer = setTimeout(close, 450);
         });
         more.addEventListener('focusin', function () {
             clearTimeout(closeTimer);
