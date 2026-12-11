@@ -9,8 +9,8 @@ const json = file => JSON.parse(read(file));
 
 const html = read('index.html');
 
-test('homepage hero groups the three text links in their own row', () => {
-  assert.match(html, /<span class="hero-links">[\s\S]*?home\.method[\s\S]*?home\.pricing[\s\S]*?home\.reviews[\s\S]*?<\/span>/);
+test('homepage hero groups the text links in their own row', () => {
+  assert.match(html, /<span class="hero-links">[\s\S]*?home\.pricing[\s\S]*?home\.reviews[\s\S]*?<\/span>/);
 });
 
 test('homepage language tabs carry a mobile swipe hint', () => {

@@ -55,9 +55,6 @@ const STANDARD_LINKS = [
     'courses/professional.html',
     'courses/relocation.html',
     'privacy.html',
-    'about/method.html',
-    'about/teachers.html',
-    'about/clubs.html',
     'wa.me/330766784195',
     't.me/jamesyork',
     'mailto:cosylanguages@gmail.com',
@@ -153,4 +150,19 @@ test('the standard footer is rendered from shared/partials/footer.html', () => {
         if (footer[0] !== renderFooter(name)) drift.push(name);
     }
     assert.deepEqual(drift, [], 'run: node scripts/sync-footer.js');
+});
+
+test('footer labels carry no emoji', () => {
+    const emoji = /[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}]/u;
+    assert.doesNotMatch(fs.readFileSync(path.join(ROOT, 'shared', 'partials', 'footer.html'), 'utf8'), emoji);
+    const courseKeys = ['course_general', 'course_spoken', 'course_exam', 'course_travelling', 'course_professional', 'course_relocation'];
+    for (const name of DICTIONARIES) {
+        const dict = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'ui', name), 'utf8'));
+        for (const key of Object.keys(dict).filter(k => k.startsWith('footer_'))) {
+            assert.doesNotMatch(dict[key], emoji, `${name}: ${key}`);
+        }
+        for (const key of courseKeys) {
+            if (dict[key]) assert.doesNotMatch(dict[key], emoji, `${name}: ${key}`);
+        }
+    }
 });
