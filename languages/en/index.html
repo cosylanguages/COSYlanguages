@@ -75,10 +75,7 @@
     </div>
     <nav class="sd-jump-links" aria-label="Page jump links">
       <a href="#learn" class="sd-jump-link">Learn</a>
-      <a href="#practice-free" class="sd-jump-link">Practice free</a>
-      <a href="#explore" class="sd-jump-link">Explore English</a>
-      <a href="#blog-guides" class="sd-jump-link">Articles and guides</a>
-      <a href="#events" class="sd-jump-link">Events</a>
+      <a href="#use" class="sd-jump-link">Use</a>
       <a href="#reviews" class="sd-jump-link">Reviews</a>
     </nav>
   </div>
@@ -112,7 +109,6 @@
 
 <div class="page-journey-container">
 
-<div class="sec-milestone-divider"><span class="milestone-badge"><span class="m-icon"></span> Step 1: Courses and skills</span></div>
 
 <main id="main-content" tabindex="-1" lang="en">
 
@@ -203,11 +199,22 @@
   </div>
 </section>
 
-<div class="sec-divider" aria-hidden="true"><svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"><path d="M0 0C240 32 480 48 720 48C960 48 1200 32 1440 0V48H0V0Z" fill="var(--bg-tone-2, #f0f5f1)"/></svg></div>
-<div class="sec-milestone-divider"><span class="milestone-badge"><span class="m-icon"></span> Step 2: Daily practice</span></div>
 
+<section id="use" class="home-section hub-use lang-sec-tone-2" data-hub-directory aria-labelledby="use-title">
+  <div class="sec-head reveal">
+    <span class="sec-tag">Use the language</span>
+    <h2 id="use-title">Use the language</h2>
+    <p>Practice, explore, read and meet other learners.</p>
+  </div>
+  <div class="hub-directory-tabs" role="tablist" aria-label="Use the language" hidden>
+    <button type="button" class="hub-directory-tab" id="use-tab-practice" role="tab" aria-selected="true" aria-controls="practice-free" tabindex="0" data-hub-tab>Practice</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-explore" role="tab" aria-selected="false" aria-controls="explore" tabindex="-1" data-hub-tab>Explore</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-guides" role="tab" aria-selected="false" aria-controls="blog-guides" tabindex="-1" data-hub-tab>Guides</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-clubs" role="tab" aria-selected="false" aria-controls="events" tabindex="-1" data-hub-tab>Clubs</button>
+  </div>
+  <div class="hub-directory-panels">
 <!-- SECTION 2: PRACTICE FREE (Interactive Tools + Essential Resources) -->
-<section id="practice-free" class="home-section lang-sec-tone-2">
+<section id="practice-free" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-practice" tabindex="0">
   <!-- Inner anchors for backward compatibility -->
   <div id="interactive-tools"></div>
   <div id="resources"></div>
@@ -297,10 +304,9 @@
   </div>
 </section>
 
-<div class="sec-milestone-divider"><span class="milestone-badge"><span class="m-icon"></span> Step 3: Culture and daily life</span></div>
 
 <!-- SECTION 3: explore English (media, culture and daily life) -->
-<section id="explore" class="home-section lang-sec-tone-3">
+<section id="explore" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-explore" tabindex="0">
   <!-- Inner anchors for backward compatibility -->
   <div id="media-culture"></div>
   <div id="daily-life"></div>
@@ -718,10 +724,9 @@
   </div>
 </section>
 
-<div class="sec-milestone-divider"><span class="milestone-badge"><span class="m-icon"></span> Step 4: Reading and listening</span></div>
 
 <!-- SECTION 4: ARTICLES & GUIDES -->
-<section id="blog-guides" class="home-section lang-sec-tone-4">
+<section id="blog-guides" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-guides" tabindex="0">
   <div class="sec-head reveal">
     <span class="sec-tag"> COSYmagazine &amp; Knowledge Guides</span>
     <h2>English articles and guides</h2>
@@ -743,10 +748,9 @@
   </div>
 </section>
 
-<div class="sec-milestone-divider"><span class="milestone-badge"><span class="m-icon"></span> Step 5: Clubs and community</span></div>
 
 <!-- SECTION 5: EVENTS -->
-<section id="events" class="home-section lang-sec-tone-5">
+<section id="events" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-clubs" tabindex="0">
   <div class="sec-head reveal">
     <span class="sec-tag"> Live Gathering</span>
     <h2>English clubs and events</h2>
@@ -761,8 +765,9 @@
     <a href="https://cosylanguages.github.io/COSYevents/" class="btn-secondary">Join the speaking club →</a>
   </div>
 </section>
+  </div>
+</section>
 
-<div class="sec-milestone-divider"><span class="milestone-badge"><span class="m-icon"></span> Step 6: Student stories</span></div>
 
 <!-- SECTION 6: REVIEWS -->
 <section id="reviews" class="home-section lang-sec-tone-6">
@@ -848,6 +853,7 @@
 <script src="../../js/core/engine.js?v=20261208-1" defer></script>
 <script src="../../js/core/i18n.js" defer></script>
 <script src="../../js/core/ui.js" defer></script>
+<script src="../../js/lang-hub.js" defer></script>
 <script src="../../js/daily-strip.js?v=20261208-1" defer></script>
 
 <script>

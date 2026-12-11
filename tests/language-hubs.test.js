@@ -51,3 +51,18 @@ for (const lang of LANGS) {
         assert.deepStrictEqual(data.educationalLevel, expected, `${lang} hub level range`);
     });
 }
+
+for (const lang of LANGS) {
+    test(`${lang} hub groups practice, explore, guides and clubs into one Use directory`, () => {
+        const html = fs.readFileSync(path.join(ROOT, 'languages', lang, 'index.html'), 'utf8');
+        assert.match(html, /<section id="use"[^>]*data-hub-directory/, 'Use act');
+        const tabs = [...html.matchAll(/data-hub-tab/g)];
+        assert.equal(tabs.length, 4, 'four directory tabs');
+        for (const id of ['practice-free', 'explore', 'blog-guides', 'events']) {
+            assert.match(html, new RegExp(`<section id="${id}"[^>]*role="tabpanel"`), `${id} tabpanel`);
+            assert.match(html, new RegExp(`aria-controls="${id}"`), `${id} tab control`);
+        }
+        assert.match(html, /href="#use"/, 'three-act jump nav');
+        assert.match(html, /js\/lang-hub\.js/, 'directory controller');
+    });
+}

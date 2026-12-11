@@ -1106,6 +1106,19 @@ and empty icon nodes hidden (`.cc-icon:empty`, `.sc-badge:empty`, …); the floa
 chat button carries an inline SVG. Keep future hub edits free of platform-dependent
 emoji icons.
 
+The hubs read as three acts: **Learn** (`#courses` plus `#skills`; the English hub
+uses the `#learn` wrapper), **Use** (`#use`, one directory with four tabs for
+`practice-free`, `explore`, `blog-guides` and `events`; French, Italian, Russian
+and Greek put `interactive-tools` + `resources` in Practice and `media-culture` +
+`daily-life` in Explore), and **Trust** (`#reviews` plus the CTA). `js/lang-hub.js`
+turns the tab strip on, keeps arrow-key/Home/End navigation working and lets
+`#explore`, `#blog-guides` or `#events` open the matching tab. Without JavaScript
+the tab strip stays hidden and every panel is visible, so all links remain
+reachable. Panel cards opt out of the scroll-reveal animation because a panel can
+be shown after its cards were already off-screen. When adding a panel, add its
+button `id`/`aria-controls`, its `role="tabpanel"` and extend
+`tests/language-hubs.test.js`.
+
 ## Data ownership: no vocabulary in this repo
 
 Vocabulary lives in COSYdata (`vocabulary/<lang>/…`); practice prompts live in

@@ -72,16 +72,10 @@
       <span class="sep">/</span>
       <span class="current">Français</span>
     </div>
-    <nav class="sd-jump-links" aria-label="Liens d'accès rapide">
-      <a href="#courses" class="sd-jump-link">Cours &amp; Niveaux</a>
-      <a href="#skills" class="sd-jump-link">Portails d'apprentissage</a>
-      <a href="#interactive-tools" class="sd-jump-link">Applications &amp; Pratique</a>
-      <a href="#resources" class="sd-jump-link">Ressources</a>
-      <a href="#media-culture" class="sd-jump-link">Médias &amp; Culture</a>
-      <a href="#blog-guides" class="sd-jump-link">Articles &amp; Guides</a>
-      <a href="#events" class="sd-jump-link">Événements</a>
+    <nav class="sd-jump-links" aria-label="Page jump links">
+      <a href="#courses" class="sd-jump-link">Apprendre</a>
+      <a href="#use" class="sd-jump-link">Utiliser</a>
       <a href="#reviews" class="sd-jump-link">Avis</a>
-      <a href="#daily-life" class="sd-jump-link">Vie quotidienne</a>
     </nav>
   </div>
 </header>
@@ -194,6 +188,20 @@
 </section>
 
 <!-- Interactive reference tools and practice -->
+<section id="use" class="home-section hub-use lang-sec-tone-2" data-hub-directory aria-labelledby="use-title">
+  <div class="sec-head reveal">
+    <span class="sec-tag">Utiliser la langue</span>
+    <h2 id="use-title">Utiliser la langue</h2>
+    <p>Pratiquez, explorez, lisez et rencontrez d'autres apprenants.</p>
+  </div>
+  <div class="hub-directory-tabs" role="tablist" aria-label="Utiliser la langue" hidden>
+    <button type="button" class="hub-directory-tab" id="use-tab-practice" role="tab" aria-selected="true" aria-controls="practice-free" tabindex="0" data-hub-tab>Pratique</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-explore" role="tab" aria-selected="false" aria-controls="explore" tabindex="-1" data-hub-tab>Explorer</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-guides" role="tab" aria-selected="false" aria-controls="blog-guides" tabindex="-1" data-hub-tab>Guides</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-clubs" role="tab" aria-selected="false" aria-controls="events" tabindex="-1" data-hub-tab>Clubs</button>
+  </div>
+  <div class="hub-directory-panels">
+<section id="practice-free" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-practice" tabindex="0">
 <section id="interactive-tools">
   <div class="sec-head reveal">
     <span class="sec-tag"> Applications interactives</span>
@@ -281,8 +289,10 @@
     </a>
   </div>
 </section>
+</section>
 
 <!-- Media & Culture -->
+<section id="explore" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-explore" tabindex="0">
 <section id="media-culture">
   <div class="sec-head reveal">
     <span class="sec-tag" data-translate-key="media_culture_tag"> Immersion</span>
@@ -333,70 +343,6 @@
   </div>
 </section>
 
-<!-- Blog Posts & Guides -->
-<section id="blog-guides" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> COSYmagazine &amp; Guides</span>
-    <h2>Articles et guides de français</h2>
-    <p>Explorez nos guides des verbes essentiels, nos analyses grammaticales et nos épisodes de podcast.</p>
-  </div>
-  <div class="resources-grid">
-    <a href="https://cosylanguages.github.io/COSYmagazine/replace-50-overused-phrases-fr.html" class="resource-card reveal">
-      <div class="rc-icon"></div>
-      <div class="rc-name">50 phrases surutilisées en français</div>
-      <div class="rc-desc">Remplacez les expressions répétitives par du français naturel et nuancé.</div>
-      <div class="rc-link">Lire l'article →</div>
-    </a>
-    <a href="https://cosylanguages.github.io/COSYmagazine/podcast.html" class="resource-card reveal">
-      <div class="rc-icon"></div>
-      <div class="rc-name">Podcast COSYlanguages &amp; Mode Présentation</div>
-      <div class="rc-desc">Écoutez les épisodes audio avec script défilant synchronisé.</div>
-      <div class="rc-link">Écouter maintenant →</div>
-    </a>
-  </div>
-</section>
-
-<!-- Upcoming French Events -->
-<section id="events" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> Rencontres en direct</span>
-    <h2>Prochains événements &amp; Clubs de conversation</h2>
-    <p>Pratiquez le français parlé dans un cadre amical et structuré avec des tuteurs natifs.</p>
-  </div>
-  <div class="events-row reveal">
-    <span class="er-icon"><span class="lang-code" aria-hidden="true">FR</span></span>
-    <div class="er-body">
-      <h3>Club de conversation française: Fluidité orale</h3>
-      <p>Sessions hebdomadaires d'expression orale en ligne pour tous les niveaux.</p>
-    </div>
-    <a href="https://cosylanguages.github.io/COSYevents/" class="btn-secondary">Rejoindre le club →</a>
-  </div>
-</section>
-
-<!-- Student Reviews -->
-<section id="reviews" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> Témoignages d'étudiants</span>
-    <h2>Ce que disent les étudiants de COSYlanguages</h2>
-    <p>Quelques mots de personnes qui apprennent avec nous.</p>
-  </div>
-  <div class="reviews-carousel-wrapper reveal">
-    <div class="review-slide active" style="opacity: 1; position: relative;">
-      <div class="review-card-inner">
-        <span class="rq-mark rq-top"></span>
-        <p class="review-slide-text">J'ai vraiment adoré mes cours de français! La méthode axée sur le parler m'a permis de me débloquer très rapidement. Les explications de grammaire sont claires et directement applicables dans la conversation.</p>
-        <div class="review-slide-divider"></div>
-        <div class="review-slide-meta">
-          <span class="review-slide-brand">COSYlanguages Français</span>
-          <span class="review-slide-course">Cours Général &amp; Conversation</span>
-        </div>
-        <span class="rq-mark rq-bottom"></span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Daily life / shopping -->
 <section id="daily-life">
   <div class="sec-head reveal">
     <span class="sec-tag" data-translate-key="daily_life"> Vie quotidienne</span>
@@ -545,6 +491,75 @@
   </div>
 </section>
 
+</section>
+
+<!-- Blog Posts & Guides -->
+<section id="blog-guides" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-guides" tabindex="0">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> COSYmagazine &amp; Guides</span>
+    <h2>Articles et guides de français</h2>
+    <p>Explorez nos guides des verbes essentiels, nos analyses grammaticales et nos épisodes de podcast.</p>
+  </div>
+  <div class="resources-grid">
+    <a href="https://cosylanguages.github.io/COSYmagazine/replace-50-overused-phrases-fr.html" class="resource-card reveal">
+      <div class="rc-icon"></div>
+      <div class="rc-name">50 phrases surutilisées en français</div>
+      <div class="rc-desc">Remplacez les expressions répétitives par du français naturel et nuancé.</div>
+      <div class="rc-link">Lire l'article →</div>
+    </a>
+    <a href="https://cosylanguages.github.io/COSYmagazine/podcast.html" class="resource-card reveal">
+      <div class="rc-icon"></div>
+      <div class="rc-name">Podcast COSYlanguages &amp; Mode Présentation</div>
+      <div class="rc-desc">Écoutez les épisodes audio avec script défilant synchronisé.</div>
+      <div class="rc-link">Écouter maintenant →</div>
+    </a>
+  </div>
+</section>
+
+<!-- Upcoming French Events -->
+<section id="events" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-clubs" tabindex="0">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> Rencontres en direct</span>
+    <h2>Prochains événements &amp; Clubs de conversation</h2>
+    <p>Pratiquez le français parlé dans un cadre amical et structuré avec des tuteurs natifs.</p>
+  </div>
+  <div class="events-row reveal">
+    <span class="er-icon"><span class="lang-code" aria-hidden="true">FR</span></span>
+    <div class="er-body">
+      <h3>Club de conversation française: Fluidité orale</h3>
+      <p>Sessions hebdomadaires d'expression orale en ligne pour tous les niveaux.</p>
+    </div>
+    <a href="https://cosylanguages.github.io/COSYevents/" class="btn-secondary">Rejoindre le club →</a>
+  </div>
+</section>
+  </div>
+</section>
+
+<!-- Student Reviews -->
+<section id="reviews" class="home-section">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> Témoignages d'étudiants</span>
+    <h2>Ce que disent les étudiants de COSYlanguages</h2>
+    <p>Quelques mots de personnes qui apprennent avec nous.</p>
+  </div>
+  <div class="reviews-carousel-wrapper reveal">
+    <div class="review-slide active" style="opacity: 1; position: relative;">
+      <div class="review-card-inner">
+        <span class="rq-mark rq-top"></span>
+        <p class="review-slide-text">J'ai vraiment adoré mes cours de français! La méthode axée sur le parler m'a permis de me débloquer très rapidement. Les explications de grammaire sont claires et directement applicables dans la conversation.</p>
+        <div class="review-slide-divider"></div>
+        <div class="review-slide-meta">
+          <span class="review-slide-brand">COSYlanguages Français</span>
+          <span class="review-slide-course">Cours Général &amp; Conversation</span>
+        </div>
+        <span class="rq-mark rq-bottom"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Daily life / shopping -->
+
 <!-- CTA -->
 <div class="cta-block reveal">
   <h2>Prêt à parler français ? </h2>
@@ -604,6 +619,7 @@
 <script src="../../js/core/engine.js?v=20261208-1" defer></script>
 <script src="../../js/core/i18n.js" defer></script>
 <script src="../../js/core/ui.js" defer></script>
+<script src="../../js/lang-hub.js" defer></script>
 <script src="../../js/daily-strip.js?v=20261208-1" defer></script>
 </body>
 </html>

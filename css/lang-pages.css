@@ -1089,3 +1089,91 @@ footer {
   background: linear-gradient(135deg, var(--cosy-signal-deep, #087A80) 0%, var(--cosy-signal-secondary, #0CA2B0) 100%);
 }
 .cta-wa { color: var(--cosy-signal-ink, #087A80); }
+
+/* Hub information architecture: Learn, Use, Trust. */
+.hub-use { padding: 2.5rem 2rem; }
+.hub-use > .sec-head { margin-bottom: 1.2rem; }
+.hub-directory-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+  margin: 0 auto 1.5rem;
+  padding: 0.35rem;
+  max-width: 42rem;
+  border: 1px solid var(--cosy-color-border, #E2DED9);
+  border-radius: 999px;
+  background: var(--cosy-color-cream, #FAF7F2);
+}
+.hub-directory-tabs[hidden] { display: none; }
+.hub-directory-tab {
+  min-height: 2.75rem;
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cosy-color-ink-soft, #4A4A4A);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.hub-directory-tab:hover { color: var(--cosy-color-ink, #1C1917); }
+.hub-directory-tab[aria-selected="true"] {
+  background: var(--cosy-signal-deep, #087A80);
+  color: var(--cosy-on-signal, #FFFFFF);
+}
+.hub-directory-tab:focus-visible {
+  outline: 3px solid var(--cosy-signal-deep, #087A80);
+  outline-offset: 2px;
+}
+.hub-panel {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.hub-panel[hidden] { display: none; }
+.hub-panel .sec-head { margin-bottom: 1.5rem; }
+
+.home-section {
+  margin: 0.75rem auto;
+  padding: 2.5rem 2rem;
+}
+.sec-head { margin-bottom: 1.6rem; }
+.learn-container { gap: 1.75rem; }
+.courses-grid .course-card { padding: 1.75rem 1.5rem; }
+.skills-grid { gap: 1rem; }
+.skill-card { padding: 1.1rem; }
+
+@media (max-width: 640px) {
+  .home-section { margin: 0.5rem auto; padding: 2rem 1rem; }
+  .hub-use { padding: 2rem 1rem; }
+  .hub-directory-tabs {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 14px;
+  }
+  .courses-grid .course-card { padding: 1.4rem 1.2rem; }
+  .skill-card { padding: 1rem; }
+}
+
+/* Panels are toggled by lang-hub.js; their own reveal animation is redundant. */
+.hub-panel .reveal {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+/* The reveal observer must not hide cards inside a programmatically shown tab. */
+.hub-panel .reveal,
+.hub-panel .reveal:not(.visible) {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}

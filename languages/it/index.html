@@ -69,16 +69,10 @@
       <span class="sep">/</span>
       <span class="current">Italiano</span>
     </div>
-    <nav class="sd-jump-links" aria-label="Link di accesso rapido">
-      <a href="#courses" class="sd-jump-link">Corsi &amp; Livelli</a>
-      <a href="#skills" class="sd-jump-link">Portali di competenze</a>
-      <a href="#interactive-tools" class="sd-jump-link">App &amp; Pratica</a>
-      <a href="#resources" class="sd-jump-link">Risorse</a>
-      <a href="#media-culture" class="sd-jump-link">Media &amp; Cultura</a>
-      <a href="#blog-guides" class="sd-jump-link">Articoli &amp; Guide</a>
-      <a href="#events" class="sd-jump-link">Eventi</a>
+    <nav class="sd-jump-links" aria-label="Page jump links">
+      <a href="#courses" class="sd-jump-link">Impara</a>
+      <a href="#use" class="sd-jump-link">Usa</a>
       <a href="#reviews" class="sd-jump-link">Recensioni</a>
-      <a href="#daily-life" class="sd-jump-link">Vita quotidiana</a>
     </nav>
   </div>
 </header>
@@ -191,6 +185,20 @@
 </section>
 
 <!-- Interactive reference tools and practice -->
+<section id="use" class="home-section hub-use lang-sec-tone-2" data-hub-directory aria-labelledby="use-title">
+  <div class="sec-head reveal">
+    <span class="sec-tag">Usa la lingua</span>
+    <h2 id="use-title">Usa la lingua</h2>
+    <p>Fai pratica, esplora, leggi e incontra altri studenti.</p>
+  </div>
+  <div class="hub-directory-tabs" role="tablist" aria-label="Usa la lingua" hidden>
+    <button type="button" class="hub-directory-tab" id="use-tab-practice" role="tab" aria-selected="true" aria-controls="practice-free" tabindex="0" data-hub-tab>Pratica</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-explore" role="tab" aria-selected="false" aria-controls="explore" tabindex="-1" data-hub-tab>Esplora</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-guides" role="tab" aria-selected="false" aria-controls="blog-guides" tabindex="-1" data-hub-tab>Guide</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-clubs" role="tab" aria-selected="false" aria-controls="events" tabindex="-1" data-hub-tab>Club</button>
+  </div>
+  <div class="hub-directory-panels">
+<section id="practice-free" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-practice" tabindex="0">
 <section id="interactive-tools">
   <div class="sec-head reveal">
     <span class="sec-tag"> Strumenti interattivi</span>
@@ -278,8 +286,10 @@
     </a>
   </div>
 </section>
+</section>
 
 <!-- Media & Culture -->
+<section id="explore" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-explore" tabindex="0">
 <section id="media-culture">
   <div class="sec-head reveal">
     <span class="sec-tag" data-translate-key="media_culture_tag"> Immersione</span>
@@ -322,70 +332,6 @@
   </div>
 </section>
 
-<!-- Blog Posts & Guides -->
-<section id="blog-guides" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> COSYmagazine &amp; Guide</span>
-    <h2>Articoli &amp; Guide di Italiano</h2>
-    <p>Esplora i verbi essenziali, le guide pratiche e i podcast audio per chi impara l'italiano.</p>
-  </div>
-  <div class="resources-grid">
-    <a href="https://cosylanguages.github.io/COSYmagazine/replace-50-overused-phrases-it.html" class="resource-card reveal">
-      <div class="rc-icon"></div>
-      <div class="rc-name">50 Frasi Sovrautilizzate in Italiano</div>
-      <div class="rc-desc">Sostituisci le espressioni ripetitive con un italiano naturale ed espressivo.</div>
-      <div class="rc-link">Leggi l'articolo →</div>
-    </a>
-    <a href="https://cosylanguages.github.io/COSYmagazine/podcast.html" class="resource-card reveal">
-      <div class="rc-icon"></div>
-      <div class="rc-name">Podcast COSYlanguages &amp; Teleprompter</div>
-      <div class="rc-desc">Ascolta gli episodi audio con il testo sincronizzato in tempo reale.</div>
-      <div class="rc-link">Ascolta ora →</div>
-    </a>
-  </div>
-</section>
-
-<!-- Upcoming Italian Events -->
-<section id="events" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> Incontri dal Vivo</span>
-    <h2>Prossimi eventi di italiano e club di conversazione</h2>
-    <p>Esercitati nell'italiano parlato in un gruppo accogliente guidato da tutor madrelingua.</p>
-  </div>
-  <div class="events-row reveal">
-    <span class="er-icon"><span class="lang-code" aria-hidden="true">IT</span></span>
-    <div class="er-body">
-      <h3>Club di Conversazione Italiana: Flusso Parlato</h3>
-      <p>Incontri settimanali di conversazione online per sviluppare spontaneità e naturalezza.</p>
-    </div>
-    <a href="https://cosylanguages.github.io/COSYevents/" class="btn-secondary">Unisciti al club →</a>
-  </div>
-</section>
-
-<!-- Student Reviews -->
-<section id="reviews" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> Storie degli Studenti</span>
-    <h2>Cosa Dicono gli Studenti di COSYlanguages</h2>
-    <p>Parole di chi impara con noi.</p>
-  </div>
-  <div class="reviews-carousel-wrapper reveal">
-    <div class="review-slide active" style="opacity: 1; position: relative;">
-      <div class="review-card-inner">
-        <span class="rq-mark rq-top"></span>
-        <p class="review-slide-text">Le lezioni di italiano sono state un'esperienza bellissima! L'approccio pratico alla conversazione permette di esprimersi fin da subito in situazioni reali con naturalezza.</p>
-        <div class="review-slide-divider"></div>
-        <div class="review-slide-meta">
-          <span class="review-slide-brand">COSYlanguages Italiano</span>
-          <span class="review-slide-course">Corso Generale &amp; Conversazione</span>
-        </div>
-        <span class="rq-mark rq-bottom"></span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Daily life / shopping -->
 <section id="daily-life">
   <div class="sec-head reveal">
     <span class="sec-tag" data-translate-key="daily_life"> Vita quotidiana</span>
@@ -472,6 +418,75 @@
   </div>
 </section>
 
+</section>
+
+<!-- Blog Posts & Guides -->
+<section id="blog-guides" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-guides" tabindex="0">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> COSYmagazine &amp; Guide</span>
+    <h2>Articoli &amp; Guide di Italiano</h2>
+    <p>Esplora i verbi essenziali, le guide pratiche e i podcast audio per chi impara l'italiano.</p>
+  </div>
+  <div class="resources-grid">
+    <a href="https://cosylanguages.github.io/COSYmagazine/replace-50-overused-phrases-it.html" class="resource-card reveal">
+      <div class="rc-icon"></div>
+      <div class="rc-name">50 Frasi Sovrautilizzate in Italiano</div>
+      <div class="rc-desc">Sostituisci le espressioni ripetitive con un italiano naturale ed espressivo.</div>
+      <div class="rc-link">Leggi l'articolo →</div>
+    </a>
+    <a href="https://cosylanguages.github.io/COSYmagazine/podcast.html" class="resource-card reveal">
+      <div class="rc-icon"></div>
+      <div class="rc-name">Podcast COSYlanguages &amp; Teleprompter</div>
+      <div class="rc-desc">Ascolta gli episodi audio con il testo sincronizzato in tempo reale.</div>
+      <div class="rc-link">Ascolta ora →</div>
+    </a>
+  </div>
+</section>
+
+<!-- Upcoming Italian Events -->
+<section id="events" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-clubs" tabindex="0">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> Incontri dal Vivo</span>
+    <h2>Prossimi eventi di italiano e club di conversazione</h2>
+    <p>Esercitati nell'italiano parlato in un gruppo accogliente guidato da tutor madrelingua.</p>
+  </div>
+  <div class="events-row reveal">
+    <span class="er-icon"><span class="lang-code" aria-hidden="true">IT</span></span>
+    <div class="er-body">
+      <h3>Club di Conversazione Italiana: Flusso Parlato</h3>
+      <p>Incontri settimanali di conversazione online per sviluppare spontaneità e naturalezza.</p>
+    </div>
+    <a href="https://cosylanguages.github.io/COSYevents/" class="btn-secondary">Unisciti al club →</a>
+  </div>
+</section>
+  </div>
+</section>
+
+<!-- Student Reviews -->
+<section id="reviews" class="home-section">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> Storie degli Studenti</span>
+    <h2>Cosa Dicono gli Studenti di COSYlanguages</h2>
+    <p>Parole di chi impara con noi.</p>
+  </div>
+  <div class="reviews-carousel-wrapper reveal">
+    <div class="review-slide active" style="opacity: 1; position: relative;">
+      <div class="review-card-inner">
+        <span class="rq-mark rq-top"></span>
+        <p class="review-slide-text">Le lezioni di italiano sono state un'esperienza bellissima! L'approccio pratico alla conversazione permette di esprimersi fin da subito in situazioni reali con naturalezza.</p>
+        <div class="review-slide-divider"></div>
+        <div class="review-slide-meta">
+          <span class="review-slide-brand">COSYlanguages Italiano</span>
+          <span class="review-slide-course">Corso Generale &amp; Conversazione</span>
+        </div>
+        <span class="rq-mark rq-bottom"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Daily life / shopping -->
+
 <!-- CTA -->
 <div class="cta-block reveal">
   <h2>Pronti a parlare italiano? </h2>
@@ -531,6 +546,7 @@
 <script src="../../js/core/engine.js?v=20261208-1" defer></script>
 <script src="../../js/core/i18n.js" defer></script>
 <script src="../../js/core/ui.js" defer></script>
+<script src="../../js/lang-hub.js" defer></script>
 <script src="../../js/daily-strip.js?v=20261208-1" defer></script>
 </body>
 </html>

@@ -72,16 +72,10 @@
       <span class="sep">/</span>
       <span class="current">Русский</span>
     </div>
-    <nav class="sd-jump-links" aria-label="Быстрый переход">
-      <a href="#courses" class="sd-jump-link">Курсы и Уровни</a>
-      <a href="#skills" class="sd-jump-link">Языковые порталы</a>
-      <a href="#interactive-tools" class="sd-jump-link">Приложения и Практика</a>
-      <a href="#resources" class="sd-jump-link">Ресурсы</a>
-      <a href="#media-culture" class="sd-jump-link">Медиа и Культура</a>
-      <a href="#blog-guides" class="sd-jump-link">Статьи и Гиды</a>
-      <a href="#events" class="sd-jump-link">Мероприятия</a>
+    <nav class="sd-jump-links" aria-label="Page jump links">
+      <a href="#courses" class="sd-jump-link">Учиться</a>
+      <a href="#use" class="sd-jump-link">Практика</a>
       <a href="#reviews" class="sd-jump-link">Отзывы</a>
-      <a href="#daily-life" class="sd-jump-link">Повседневная жизнь</a>
     </nav>
   </div>
 </header>
@@ -194,6 +188,20 @@
 </section>
 
 <!-- Interactive reference tools and practice -->
+<section id="use" class="home-section hub-use lang-sec-tone-2" data-hub-directory aria-labelledby="use-title">
+  <div class="sec-head reveal">
+    <span class="sec-tag">Пользуйтесь языком</span>
+    <h2 id="use-title">Пользуйтесь языком</h2>
+    <p>Практикуйтесь, исследуйте, читайте и знакомьтесь с другими учениками.</p>
+  </div>
+  <div class="hub-directory-tabs" role="tablist" aria-label="Пользуйтесь языком" hidden>
+    <button type="button" class="hub-directory-tab" id="use-tab-practice" role="tab" aria-selected="true" aria-controls="practice-free" tabindex="0" data-hub-tab>Практика</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-explore" role="tab" aria-selected="false" aria-controls="explore" tabindex="-1" data-hub-tab>Обзор</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-guides" role="tab" aria-selected="false" aria-controls="blog-guides" tabindex="-1" data-hub-tab>Статьи</button>
+    <button type="button" class="hub-directory-tab" id="use-tab-clubs" role="tab" aria-selected="false" aria-controls="events" tabindex="-1" data-hub-tab>Клубы</button>
+  </div>
+  <div class="hub-directory-panels">
+<section id="practice-free" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-practice" tabindex="0">
 <section id="interactive-tools">
   <div class="sec-head reveal">
     <span class="sec-tag"> Интерактивные инструменты</span>
@@ -269,8 +277,10 @@
     </a>
   </div>
 </section>
+</section>
 
 <!-- Media & Culture -->
+<section id="explore" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-explore" tabindex="0">
 <section id="media-culture">
   <div class="sec-head reveal">
     <span class="sec-tag" data-translate-key="media_culture_tag"> Погружение</span>
@@ -297,70 +307,6 @@
   </div>
 </section>
 
-<!-- Blog Posts & Guides -->
-<section id="blog-guides" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> COSYmagazine &amp; Гиды</span>
-    <h2>Статьи и Гиды по русскому языку</h2>
-    <p>Изучайте ключевые глаголы, статьи и выпуски подкаста с синхронным текстом.</p>
-  </div>
-  <div class="resources-grid">
-    <a href="https://cosylanguages.github.io/COSYmagazine/why-do-we-freeze-when-conversations-go-off-script-ru.html" class="resource-card reveal">
-      <div class="rc-icon"></div>
-      <div class="rc-name">Почему мы ступоримся вне сценария?</div>
-      <div class="rc-desc">Как преодолеть языковой барьер и свободно вести живой разговор.</div>
-      <div class="rc-link">Читать статью →</div>
-    </a>
-    <a href="https://cosylanguages.github.io/COSYmagazine/podcast.html" class="resource-card reveal">
-      <div class="rc-icon"></div>
-      <div class="rc-name">Подкаст COSYlanguages &amp; Режим Телепромптера</div>
-      <div class="rc-desc">Слушайте выпуски с синхронизированным бегущим текстом.</div>
-      <div class="rc-link">Слушать подкаст →</div>
-    </a>
-  </div>
-</section>
-
-<!-- Upcoming Russian Events -->
-<section id="events" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> Живые встречи</span>
-    <h2>Разговорные клубы и Мероприятия</h2>
-    <p>Практикуйте живой разговорный русский язык в дружеской группе с преподавателями.</p>
-  </div>
-  <div class="events-row reveal">
-    <span class="er-icon"><span class="lang-code" aria-hidden="true">РУ</span></span>
-    <div class="er-body">
-      <h3>Разговорный клуб русского языка: Свобода речи</h3>
-      <p>Еженедельные онлайн-встречи, чтобы говорить по-русски свободнее.</p>
-    </div>
-    <a href="https://cosylanguages.github.io/COSYevents/" class="btn-secondary">Присоединиться к клубу →</a>
-  </div>
-</section>
-
-<!-- Student Reviews -->
-<section id="reviews" class="home-section">
-  <div class="sec-head reveal">
-    <span class="sec-tag"> Отзывы студентов</span>
-    <h2>Что говорят студенты COSYlanguages</h2>
-    <p>Несколько слов от тех, кто учится с нами.</p>
-  </div>
-  <div class="reviews-carousel-wrapper reveal">
-    <div class="review-slide active" style="opacity: 1; position: relative;">
-      <div class="review-card-inner">
-        <span class="rq-mark rq-top"></span>
-        <p class="review-slide-text">Мне очень понравились занятия! Удобный формат, когда можно вести диалог с преподавателем на повседневные темы и одновременно глубоко понимать грамматику и логику языка.</p>
-        <div class="review-slide-divider"></div>
-        <div class="review-slide-meta">
-          <span class="review-slide-brand">COSYlanguages Русский</span>
-          <span class="review-slide-course">Общий курс &amp; Разговорный</span>
-        </div>
-        <span class="rq-mark rq-bottom"></span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Daily life / shopping -->
 <section id="daily-life">
   <div class="sec-head reveal">
     <span class="sec-tag" data-translate-key="daily_life"> Повседневная жизнь</span>
@@ -435,6 +381,75 @@
   </div>
 </section>
 
+</section>
+
+<!-- Blog Posts & Guides -->
+<section id="blog-guides" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-guides" tabindex="0">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> COSYmagazine &amp; Гиды</span>
+    <h2>Статьи и Гиды по русскому языку</h2>
+    <p>Изучайте ключевые глаголы, статьи и выпуски подкаста с синхронным текстом.</p>
+  </div>
+  <div class="resources-grid">
+    <a href="https://cosylanguages.github.io/COSYmagazine/why-do-we-freeze-when-conversations-go-off-script-ru.html" class="resource-card reveal">
+      <div class="rc-icon"></div>
+      <div class="rc-name">Почему мы ступоримся вне сценария?</div>
+      <div class="rc-desc">Как преодолеть языковой барьер и свободно вести живой разговор.</div>
+      <div class="rc-link">Читать статью →</div>
+    </a>
+    <a href="https://cosylanguages.github.io/COSYmagazine/podcast.html" class="resource-card reveal">
+      <div class="rc-icon"></div>
+      <div class="rc-name">Подкаст COSYlanguages &amp; Режим Телепромптера</div>
+      <div class="rc-desc">Слушайте выпуски с синхронизированным бегущим текстом.</div>
+      <div class="rc-link">Слушать подкаст →</div>
+    </a>
+  </div>
+</section>
+
+<!-- Upcoming Russian Events -->
+<section id="events" class="hub-panel" role="tabpanel" aria-labelledby="use-tab-clubs" tabindex="0">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> Живые встречи</span>
+    <h2>Разговорные клубы и Мероприятия</h2>
+    <p>Практикуйте живой разговорный русский язык в дружеской группе с преподавателями.</p>
+  </div>
+  <div class="events-row reveal">
+    <span class="er-icon"><span class="lang-code" aria-hidden="true">РУ</span></span>
+    <div class="er-body">
+      <h3>Разговорный клуб русского языка: Свобода речи</h3>
+      <p>Еженедельные онлайн-встречи, чтобы говорить по-русски свободнее.</p>
+    </div>
+    <a href="https://cosylanguages.github.io/COSYevents/" class="btn-secondary">Присоединиться к клубу →</a>
+  </div>
+</section>
+  </div>
+</section>
+
+<!-- Student Reviews -->
+<section id="reviews" class="home-section">
+  <div class="sec-head reveal">
+    <span class="sec-tag"> Отзывы студентов</span>
+    <h2>Что говорят студенты COSYlanguages</h2>
+    <p>Несколько слов от тех, кто учится с нами.</p>
+  </div>
+  <div class="reviews-carousel-wrapper reveal">
+    <div class="review-slide active" style="opacity: 1; position: relative;">
+      <div class="review-card-inner">
+        <span class="rq-mark rq-top"></span>
+        <p class="review-slide-text">Мне очень понравились занятия! Удобный формат, когда можно вести диалог с преподавателем на повседневные темы и одновременно глубоко понимать грамматику и логику языка.</p>
+        <div class="review-slide-divider"></div>
+        <div class="review-slide-meta">
+          <span class="review-slide-brand">COSYlanguages Русский</span>
+          <span class="review-slide-course">Общий курс &amp; Разговорный</span>
+        </div>
+        <span class="rq-mark rq-bottom"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Daily life / shopping -->
+
 <!-- CTA -->
 <div class="cta-block reveal">
   <h2>Готовы заговорить по-русски? </h2>
@@ -494,6 +509,7 @@
 <script src="../../js/core/engine.js?v=20261208-1" defer></script>
 <script src="../../js/core/i18n.js" defer></script>
 <script src="../../js/core/ui.js" defer></script>
+<script src="../../js/lang-hub.js" defer></script>
 <script src="../../js/daily-strip.js?v=20261208-1" defer></script>
 </body>
 </html>
