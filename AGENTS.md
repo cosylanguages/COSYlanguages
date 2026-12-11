@@ -782,10 +782,15 @@ in COSYpractice. Tests: `tests/daily-strip.test.js` here.
 ### Daily cards that lead into a game
 
 A speaking card whose `activity` is `role-play` links to
-`COSYgames/roleplay/?level=<level>&lang=<code>`, one whose activity is `interview`
-links to `COSYgames/100-questions/?deck=interview&level=<level>`, and one whose
-activity is `describe` links to
-`COSYgames/scene-match/?mode=photo&track=general&level=<level>`.
+`COSYgames/roleplay/?level=<level>&lang=<code>&card=<id>`, one whose activity is
+`interview` links to
+`COSYgames/100-questions/?deck=interview&level=<level>&lang=<code>&card=<id>`, and
+one whose activity is `describe` links to
+`COSYgames/scene-match/?mode=photo&track=general&level=<level>&lang=<code>&card=<id>`.
+The `card` value is the original COSYpractice card id (`item.raw.id`). Roleplay
+selects that exact card, 100 Questions renders a dedicated exact-card screen, and
+Scene Match auto-starts with the exact prompt and follow-ups. If the id is missing
+or the fetch fails, each game falls back to its normal level-based card.
 `gamePracticeLink()` in `js/daily-strip.js` derives the URL from the card, so no
 game URL is stored in the daily JSON. The link is only shown where the game has
 content: Roleplay covers en/fr/it/ru/el, and the interview deck covers en/fr/ru.

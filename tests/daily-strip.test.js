@@ -1802,10 +1802,13 @@ test('Daily Strip links role-play and interview cards to their COSYgames practic
         const { helpers } = setupTestEnvironment();
         const interview = helpers.gamePracticeLink({ activity: 'interview', level: 'A2' }, 'en');
         assert.ok(interview.href.includes('100-questions/?deck=interview'), 'interview card links to the interview deck');
+        assert.ok(interview.href.includes('&lang=en'), 'interview card carries its language');
         const photo = helpers.gamePracticeLink({ activity: 'describe', level: 'A2' }, 'en');
-        assert.equal(photo.href, 'https://cosylanguages.github.io/COSYgames/scene-match/?mode=photo&track=general&level=A2');
+        assert.equal(photo.href, 'https://cosylanguages.github.io/COSYgames/scene-match/?mode=photo&track=general&level=A2&lang=en');
         assert.equal(photo.labelKey, 'strip_game_photo_description');
         assert.equal(helpers.gamePracticeLink({ activity: 'interview', level: 'A2' }, 'it'), null, 'no English interview deck for Italian');
+        const exact = helpers.gamePracticeLink({ activity: 'role-play', level: 'B1', raw: { id: 'en:speaking:gx3' } }, 'en');
+        assert.ok(exact.href.includes('&card=en%3Aspeaking%3Agx3'), 'exact daily card id reaches Roleplay');
     });
 
 

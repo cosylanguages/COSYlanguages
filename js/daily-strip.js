@@ -381,23 +381,27 @@
     function gamePracticeLink(item, lang) {
         const level = item.level || '';
         if (!level) return null;
+        // Keep the exact COSYpractice card id so the game can open that task,
+        // not a random card from the same level.
+        const cardId = item.raw && item.raw.id;
+        const card = cardId ? `&card=${encodeURIComponent(cardId)}` : '';
         if (item.activity === 'role-play' && ['en', 'fr', 'it', 'ru', 'el'].includes(lang)) {
             return {
-                href: `${COSY_GAMES_BASE}roleplay/?level=${encodeURIComponent(level)}&lang=${encodeURIComponent(lang)}`,
+                href: `${COSY_GAMES_BASE}roleplay/?level=${encodeURIComponent(level)}&lang=${encodeURIComponent(lang)}${card}`,
                 labelKey: 'strip_game_role_play',
                 fallback: 'Practise the scene in Roleplay'
             };
         }
         if (item.activity === 'interview' && ['en', 'fr', 'ru'].includes(lang)) {
             return {
-                href: `${COSY_GAMES_BASE}100-questions/?deck=interview&level=${encodeURIComponent(level)}`,
+                href: `${COSY_GAMES_BASE}100-questions/?deck=interview&level=${encodeURIComponent(level)}&lang=${encodeURIComponent(lang)}${card}`,
                 labelKey: 'strip_game_interview',
                 fallback: 'Practise interview questions'
             };
         }
         if (item.activity === 'describe' && ['en', 'fr', 'it', 'ru', 'el'].includes(lang)) {
             return {
-                href: `${COSY_GAMES_BASE}scene-match/?mode=photo&track=general&level=${encodeURIComponent(level)}`,
+                href: `${COSY_GAMES_BASE}scene-match/?mode=photo&track=general&level=${encodeURIComponent(level)}&lang=${encodeURIComponent(lang)}${card}`,
                 labelKey: 'strip_game_photo_description',
                 fallback: 'Practise with a photo'
             };
