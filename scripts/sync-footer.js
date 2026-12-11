@@ -18,7 +18,7 @@ const path = require('node:path');
 const ROOT = path.join(__dirname, '..');
 const PARTIAL = fs.readFileSync(path.join(ROOT, 'shared', 'partials', 'footer.html'), 'utf8').replace(/\n$/, '');
 const IGNORED_DIRS = new Set(['.git', 'node_modules', '.github']);
-const PIN_LINK = '      <a href="#" class="pin-home-link" data-i18n="button.pinToHome" onclick="event.preventDefault();showPinModal((window.t ? window.t(\'pin_title\') : \'Add to Home Screen\'), (window.t ? window.t(\'pin_home_desc\') : \'Add COSYlanguages for instant access.\'), window.location.origin + window.location.pathname)">Add to home screen 📲</a>\n';
+const PIN_LINK = '      <a href="#" class="pin-home-link" data-i18n="button.pinToHome" onclick="event.preventDefault();showPinModal((window.t ? window.t(\'pin_title\') : \'Add to Home Screen\'), (window.t ? window.t(\'pin_home_desc\') : \'Add COSYlanguages for instant access.\'), window.location.origin + window.location.pathname)">Add to home screen</a>\n';
 
 function htmlFiles(dir = ROOT, found = []) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {

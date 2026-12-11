@@ -572,7 +572,6 @@
 
 .daily-strip-listen-btn,
 .daily-strip-game-link,
-.daily-strip-copy-btn,
 .daily-strip-card-done {
     display: inline-flex;
     align-items: center;
@@ -590,15 +589,9 @@
 }
 .daily-strip-listen-btn:hover,
 .daily-strip-game-link:hover,
-.daily-strip-copy-btn:hover,
 .daily-strip-card-done:hover {
     background: var(--cosy-color-sage-light, #E8F0E9);
     border-color: var(--cosy-color-sage, #416B49);
-}
-.daily-strip-copy-status {
-    font-size: 0.74rem;
-    font-weight: 700;
-    color: var(--cosy-color-sage-dark, #375742);
 }
 .daily-strip-card-done.completed {
     background: var(--cosy-color-sage, #416B49);
@@ -607,7 +600,6 @@
 }
 .daily-strip-listen-btn:focus-visible,
 .daily-strip-game-link:focus-visible,
-.daily-strip-copy-btn:focus-visible,
 .daily-strip-card-done:focus-visible,
 .daily-strip-all-link:focus-visible {
     outline: none;
@@ -825,17 +817,8 @@ body.cosy-dark-disabled .daily-strip-draft {
 }
 
 html[data-theme="cosy-dark-disabled"] .daily-strip-draft-label,
-body.cosy-dark-disabled .daily-strip-draft-label,
-html[data-theme="cosy-dark-disabled"] .daily-strip-copy-status,
-body.cosy-dark-disabled .daily-strip-copy-status {
+body.cosy-dark-disabled .daily-strip-draft-label {
     color: #8FB193;
-}
-
-html[data-theme="cosy-dark-disabled"] .daily-strip-copy-btn,
-body.cosy-dark-disabled .daily-strip-copy-btn {
-    background: #243127;
-    border-color: rgba(255, 255, 255, 0.15);
-    color: #D6E8D9;
 }
 
 html[data-theme="cosy-dark-disabled"] .daily-strip-toggle-translation-btn,
@@ -1187,7 +1170,6 @@ body.cosy-dark-disabled .daily-strip-panel {
 .daily-strip-tab,
 .daily-strip-listen-btn,
 .daily-strip-game-link,
-.daily-strip-copy-btn,
 .daily-strip-card-done,
 .daily-strip-done-btn,
 .daily-strip-toggle-translation-btn,
@@ -1206,7 +1188,6 @@ body.cosy-dark-disabled .daily-strip-panel {
 }
 .daily-strip-listen-btn,
 .daily-strip-game-link,
-.daily-strip-copy-btn,
 .daily-strip-card-done,
 .daily-strip-done-btn {
   padding: 0.55rem 0.8rem;

@@ -23,9 +23,9 @@ test('the community page has the three promised sections', () => {
     assert.match(html, /lang="fr">flâner/, 'word of the week is not marked as French');
 });
 
-test('the community page is reachable from the homepage, clubs page and footer', () => {
+test('the community page is reachable from the homepage and footer', () => {
     assert.match(read('index.html'), /href="about\/community\.html"/);
-    assert.match(read('about/clubs.html'), /href="community\.html"/);
+    assert.match(read('about/community.html'), /https:\/\/cosylanguages\.github\.io\/COSYevents\//);
     assert.match(read('shared/partials/footer.html'), /footer_community/);
 });
 

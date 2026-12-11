@@ -1797,38 +1797,7 @@ test('Daily Strip links role-play and interview cards to their COSYgames practic
         assert.equal(helpers.gamePracticeLink({ activity: 'interview', level: 'A2' }, 'it'), null, 'no English interview deck for Italian');
     });
 
-    await t.test('practice record carries the task, draft, self-check and follow-ups', () => {
-        const { helpers } = setupTestEnvironment();
-        const writing = helpers.parseDailyItem({
-            id: 'en:writing:b2g1',
-            prompt: 'Write an essay about remote work.',
-            level: 'B2',
-            track: 'general',
-            task: 'Essay',
-            checklist: ['A clear position.', 'Two examples.'],
-            follow_ups: ['What is the strongest objection?', 'What evidence would help?', 'What did you leave out?']
-        });
-        const record = helpers.buildPracticeRecordText({
-            lang: 'en', level: 'b2', item: writing, tabId: 'writing', draft: 'My practice draft.'
-        });
-        assert.match(record, /^COSYlanguages daily practice/);
-        assert.match(record, /Language: EN/);
-        assert.match(record, /Level: B2/);
-        assert.match(record, /Track: General course/);
-        assert.match(record, /Prompt:\nWrite an essay about remote work\./);
-        assert.match(record, /My draft:\nMy practice draft\./);
-        assert.match(record, /Self-check:\n- A clear position\.\n- Two examples\./);
-        assert.match(record, /Follow-up questions:\n1\. What is the strongest objection\?/);
-        assert.doesNotMatch(record, /My answer:/);
 
-        const speaking = helpers.parseDailyItem({
-            id: 'en:speaking:b2g1', prompt: 'Describe a challenge.', level: 'B2', track: 'general'
-        });
-        const spokenRecord = helpers.buildPracticeRecordText({
-            lang: 'en', level: 'b2', item: speaking, tabId: 'speaking', draft: ''
-        });
-        assert.match(spokenRecord, /My answer:\n\(record your answer and attach the audio file\)/);
-    });
 });
 
 test('all daily languages ship a complete strip dictionary', () => {
@@ -1837,9 +1806,8 @@ test('all daily languages ship a complete strip dictionary', () => {
     for (const lang of langs) {
         assert.ok(source.includes(`'${lang}'`), `${lang} is listed in STRIP_UI_LANGS`);
         const dict = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'daily', lang, 'strip-ui.json'), 'utf8'));
-        assert.ok(Object.keys(dict).length >= 90, `${lang} has the full strip dictionary`);
+        assert.ok(Object.keys(dict).length >= 85, `${lang} has the full strip dictionary`);
         assert.ok(dict['strip_activity_role-play'], `${lang} has activity labels`);
-        assert.ok(dict.strip_copy_teacher, `${lang} has copy labels`);
         assert.ok(dict.strip_draft_placeholder, `${lang} has draft labels`);
     }
 });

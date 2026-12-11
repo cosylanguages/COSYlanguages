@@ -78,14 +78,25 @@
             if (!select) return;
             const code = currentCode();
             if (select.value !== code) select.value = code;
-            if (rebuildLabels) relabel(select);
+            if (window.COSYLanguageMenu) window.COSYLanguageMenu.refresh(select);
+            if (rebuildLabels) {
+                relabel(select);
+                if (window.COSYLanguageMenu && select.dataset.clmReady) {
+                    window.COSYLanguageMenu.rebuild(select);
+                    const rebuilt = picker.querySelector('select');
+                    if (rebuilt) rebuilt.value = code;
+                }
+            }
         }
 
         function choose(code) {
             if (LANGUAGES.indexOf(code) === -1) return;
             store(code);
             const select = picker.querySelector('select');
-            if (select) select.value = code;
+            if (select) {
+                select.value = code;
+                if (window.COSYLanguageMenu) window.COSYLanguageMenu.refresh(select);
+            }
             const stripInstance = dailyStrip();
             if (stripInstance && typeof stripInstance.setLang === 'function' && currentCode() !== code) {
                 stripInstance.setLang(code).then(() => sync(false)).catch(() => sync(false));
@@ -109,6 +120,7 @@
             });
             select.addEventListener('change', () => choose(select.value));
             picker.appendChild(select);
+            if (window.COSYLanguageMenu) window.COSYLanguageMenu.enhance(select);
 
             const stored = readStored();
             if (stored && LANGUAGES.indexOf(stored) > -1) {

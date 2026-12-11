@@ -727,3 +727,25 @@ html[data-theme="cosy-dark-disabled"] .page-home .course-row-professional { --tr
 
 /* Keep the first action row on the same line in both top tool cards. */
 .page-home .learn-free-card .tool-card-actions { align-items: flex-start; }
+
+/* Daily practice picker: five main languages, then a + 9 languages row. */
+.today-daily-picker .clm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.today-daily-picker .clm-main {
+  display: flex;
+  flex: 1 0 100%;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.today-daily-picker .clm-more {
+  flex: 0 0 100%;
+  order: 0;
+}
+.today-daily-picker .clm-pill,
+.today-daily-picker .clm-more-btn {
+  font-size: 0.82rem;
+  padding: 0.42rem 0.65rem;
+}

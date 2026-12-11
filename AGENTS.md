@@ -104,22 +104,15 @@ A missing fetch means "no data yet", never "fall back to a local copy".
 
 ## About / community pages (`about/`)
 
-`about/` is a product: `index.html` is the story, and `method.html`, `teachers.html`
-and `clubs.html` are the human layer the ecosystem review asked for.
-They share `about/info.css` (product-owned, token-only) and the standard shell. Body
-copy is English until translated; only shared chrome and the footer carry
-`data-translate-key`.
+`about/` is a product: `index.html` is the story, and `community.html` is the human
+layer the ecosystem review asked for. They share `about/info.css` (product-owned,
+token-only) and the standard shell. Body copy is English until translated; only
+shared chrome and the footer carry `data-translate-key`.
 
-- `method.html` explains why the lesson happens in the language from the start, what
-  happens when a learner is stuck, and what a first lesson looks like. Keep it concrete;
-  it is the page that answers "but how will I understand anything?". Avoid the old
-  "monolingual immersion" and "metalinguistic awareness" vocabulary in public copy.
-- `teachers.html` profiles the founder honestly and says the wider team is growing.
-  Do not invent teacher names, portraits or quotes; add a profile when a real teacher
-  joins.
-- `clubs.html` describes the club format, levels, safety rules and how to join. The
-  live calendar stays in COSYevents; this page is the welcome, not the schedule.
-The footer's Project column links all three, so every page carries the route. The
+The former `method.html`, `teachers.html` and `clubs.html` pages were removed. Use
+the course pages, COSYevents and the community page instead; do not recreate them.
+The footer's Project column links the story, community and privacy, so every page
+carries the route. The
 coming-soon cards also carry a first taste (greeting, script, three phrases) from
 `window.COSY_LANGUAGE_TASTERS` in `js/data/languages.js`; the card links the owning
 manual, magazine, practice and world pages instead of stopping at a notify form.
@@ -449,7 +442,7 @@ to the `languages` hub, not to a product named after the file. `product()` in
 ## Footer: one source, rendered at source time
 
 `shared/partials/footer.html` is the standard footer. `scripts/sync-footer.js`
-renders it into the 44 pages that carry it (`{{root}}` becomes the page's depth
+renders it into the 41 pages that carry it (`{{root}}` becomes the page's depth
 prefix, `{{pin}}` is the home page's "Add to home screen" link), and
 `tests/footer.test.js` fails when a page and the partial disagree — so the fix for
 a drifting footer is `npm run sync:footer`, never a hand edit. `npm run check:footer`
@@ -823,22 +816,18 @@ shapes; general cards name a real-life writing situation, not an exam. The
 `wy0`/`wy1` ids are the age-neutral A1 replacement and the B1
 school-magazine review added in the 2026-11 audit.
 
-### Sending practice to a teacher
+### Writing draft
 
 The writing tab keeps a draft in `localStorage` under
-`cosy.dailyDraft.<lang>.<card-id>`, so a reload does not lose it. "Copy for
-teacher" and "Download" build a plain-text practice record from the card: date,
-language, level, track, exam/part/task, prompt, draft, self-check points and the
-three follow-up questions. The record is local; nothing is uploaded. Its labels
-are `strip_draft_*`, `strip_copy_teacher`, `strip_download*` and
-`strip_copy_failed` in the five `data/ui/<lang>.json` dictionaries. Bump
-`cosy_strip_ui_v3` and `CACHE_NAME` when those keys change, or a session that
-already cached the dictionary keeps the old English fallback.
+`cosy.dailyDraft.<lang>.<card-id>`, so a reload does not lose it. The draft is
+local; nothing is uploaded. The former "Copy for teacher" and "Download" buttons
+were removed, and their `strip_copy_*` / `strip_download*` labels are gone from
+every daily dictionary. The remaining draft labels are `strip_draft_*`.
 
-Speaking follows the same record format, but the audio is recorded and
-downloaded in COSYpractice's speaking widget (`_engine/core.js`, `MediaRecorder`).
-The old "Submit Recording" button awarded points without recording anything; it
-now downloads the real audio file and says so. `scripts/audit-daily-quality.js`
+Speaking practice is recorded in COSYpractice's speaking widget
+(`_engine/core.js`, `MediaRecorder`). The old "Submit Recording" button awarded
+points without recording anything; it now downloads the real audio file and says
+so. `scripts/audit-daily-quality.js`
 in COSYpractice is the report-only guard for template prompts, grammar flags,
 over-long timers and short C2 writing cards.
 
