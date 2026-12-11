@@ -1,59 +1,71 @@
-# Daily fun facts
+# Daily data
 
-`data/daily/<lang>/facts.json`: one short fact about the language, its culture, history or
-literature per entry. Every language holds 30 curated facts (English has 41).
+The daily strip (`js/daily-strip.js`) reads its own cards from this folder. The gateway
+does not fetch speaking or writing prompts from COSYpractice; that repository has a
+separate daily practice library.
+
+Each language has:
+
+- `facts.json` — the fun fact
+- `speaking.json` — general and exam speaking prompts
+- `writing.json` — general and exam writing prompts
+- `journal.json` — the journaling writing track
+
+## Speaking and writing targets
+
+Every language has six exact CEFR levels: `A1`, `A2`, `B1`, `B2`, `C1`, `C2`.
+
+For A2–C2, the eight exam languages carry:
+
+- **50 general speaking + 50 exam speaking** cards per level
+- **50 general writing + 50 exam writing** cards per level
+
+Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton have no exam track: they carry
+50 general speaking and 50 general writing cards per A2–C2 level. A1 is general-only
+everywhere because the strip hides the exam track below A2; it carries at least 50
+general speaking and 50 general writing cards. English has one extra A1 speaking card.
+
+Journaling is a writing track in its own file and carries **50 cards per level**. Every
+five-card group is balanced as three writing-sourced prompts and two speaking-sourced
+prompts.
+
+The complete local library now holds about 18,000 exact-level cards across 14 languages.
+
+## Card shapes
+
+A speaking or writing card carries one exact `level`, `track` (`general` or `exam`) and
+three `follow_ups`. Exam cards also carry `exam` and `part`; those labels stay in the
+data even though the strip paints only the prompt and timer.
+
+```json
+{ "id": "en:speaking:c7", "prompt": "Describe a skill you learned that changed your daily life…",
+  "level": "B1", "curated": true, "track": "exam",
+  "exam": "IELTS", "part": "Part 2 · Long turn (cue card)", "task": "Cue card talk",
+  "prep_seconds": 60, "speak_seconds": 120, "follow_ups": ["Was it difficult at the beginning?"] }
+```
+
+Journal cards carry `track: "journal"`, `activity: "journal"`, a word target, a time limit,
+three follow-ups, and `source` (`writing` or `speaking`) for the five-card balance.
+
+All fields are optional at render time, so older cards continue to render.
+
+## Fun facts
+
+`facts.json` holds one short fact about the language, its culture, history or literature
+per entry. Every language holds 30 curated facts (English has 41).
 
 ```json
 { "id": "en:fact:1", "fact": "English is a West Germanic language whose vocabulary is more than half Latin and French in origin.",
   "topic": "etymology" }
 ```
 
-Each entry has a stable `id` (`<lang>:fact:<n>`), a `fact`, and a `topic`. Topics include
-`history`, `literature`, `etymology`, `figures`, `grammar`, `alphabet`, `phonetics`,
-`linguistics`, `vocabulary`, `culture`, `demographics`, `global`, `institutions`, `media`,
-`education`, `typography` and `punctuation`.
+Each entry has a stable `id` (`<lang>:fact:<n>`), a `fact`, and a `topic`.
+A native-speaker review should still confirm every fact before the files are treated as
+final copy.
 
-The facts were written to be accurate and genuinely interesting: script and alphabet history,
-etymology and word origins, grammar quirks, literature and its major figures, language policy and
-institutions, and each language's place in the world. A native-speaker review should still confirm
-every fact in its own language before the files are treated as final copy.
+## Track switching
 
-- **Consumer:** the daily strip (`js/daily-strip.js`), which reads
-  `https://cosylanguages.github.io/COSYlanguages/data/daily/<lang>/facts.json`. The hub owns these
-  facts; the strip has no local fallback copy.
-- Speaking and writing prompts live in COSYpractice (`data/daily/`); idioms and words are generated
-  from the dictionary in COSYdata.
-
-## Speaking prompts in the strip
-
-The Speaking tab reads `COSYpractice/data/daily/<lang>/speaking.json`. Every language has curated
-prompts for all six CEFR levels (`A1`, `A2`, `B1`, `B2`, `C1`, `C2`), modelled on the speaking
-parts of IELTS, TOEFL, DELF/DALF, DELE, Goethe, ТРКИ and the other exams each language is taught for.
-The strip exposes six level buttons (A1, A2, B1, B2, C1, C2); every card carries one exact level, so
-B1 content never appears at B2 and C1 never appears at C2. A curated entry can also carry the exam brief:
-
-```json
-{ "id": "en:speaking:c7", "prompt": "Describe a skill you learned that changed your daily life…",
-  "level": "B1", "curated": true,
-  "exam": "IELTS", "part": "Part 2 · Long turn (cue card)", "task": "Cue card talk",
-  "prep_seconds": 60, "speak_seconds": 120, "follow_ups": ["Was it difficult at the beginning?"] }
-```
-
-The strip paints the speaking timer and the `follow_ups` list. The prompt itself carries the task,
-so `exam`, `part`, `task` and `prep_seconds` stay in the data but are not rendered as chips.
-`part` still names the real speaking part of that exam (for example "Part 2 · Long turn (cue card)").
-All fields are optional at render time, so prompts without them still render. Schema and validation live
-in COSYpractice (`data/daily/README.md`, `scripts/validate-daily-prompts.js`).
-
-The Speaking and Writing tabs carry a small **Track** switch (General course / Exam prep)
-from A2 up. It writes `cosy.dailyTrack`, defaults to general, and filters the pool with the
-same `data-track` contract a host can set on the mount. A1 is general-only: the switch is
-hidden, the strip forces general practice even when `cosy.dailyTrack` is `exam`, and the
-level bar says exams start at A2. The general track covers the general, spoken, relocation,
-travelling and professional courses; the exam track keeps real exam-shaped tasks. A1 target
-is 100 general speaking + 100 general writing. A2–C2 target 50 exam speaking + 50 exam
-writing + 50 general speaking + 50 general writing. Armenian, Georgian, Tatar, Bashkir,
-Chuvash and Breton teach the general course only: their 3,000 exam cards were removed on
-2026-12-11, the switch is hidden, and each targets 50 general speaking + 50 general writing
-at A2–C2. The library now holds 13,801 exact-level cards: English has 1,201; the other
-seven exam languages 1,200 each; the six general-only languages 700 each.
+The Speaking and Writing tabs carry a **Track** switch (General course / Exam prep) from
+A2 up. It writes `cosy.dailyTrack`, defaults to general, and filters with `data-track`.
+A1 hides the switch and forces general practice. The journaling option sits in Writing and
+uses `track: "journal"` cards from `journal.json`.

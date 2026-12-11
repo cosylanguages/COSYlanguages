@@ -39,7 +39,98 @@
 
 <main id="main-content" class="daily-page" tabindex="-1">
   <p class="daily-breadcrumb"><a href="../index.html">Home</a> / Daily board</p>
-  <div data-daily-board data-theme="hub" data-manifest="https://cosylanguages.github.io/COSYtools/shared/js/daily-manifest.json"></div>
+
+  <section class="daily-board" data-daily-board data-theme="hub" data-daily-theme="hub" data-manifest="https://cosylanguages.github.io/COSYtools/shared/js/daily-manifest.json" aria-labelledby="daily-board-title">
+    <div data-daily-shell>
+      <div class="daily-board-head">
+        <div>
+          <p class="daily-board-eyebrow" data-daily-date>Daily board</p>
+          <h1 id="daily-board-title" data-daily-title>Today in COSYlanguages</h1>
+          <p class="daily-board-sub" data-daily-sub>One daily pass across the whole ecosystem. Every card stays in the repository that owns it.</p>
+        </div>
+        <div class="daily-board-progress" data-daily-progress aria-live="polite">
+          <div class="daily-board-progress-inner" style="--daily-progress:0%">
+            <span class="daily-board-progress-label">Daily pass</span>
+            <strong>0/14</strong>
+            <span class="daily-board-progress-track"><span></span></span>
+            <span class="daily-board-streak"><span class="daily-board-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3c1 4 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-2-1-4 0-8z"/></svg></span> 0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="daily-board-controls">
+        <div class="daily-board-nav">
+          <button type="button" class="daily-board-icon-btn" data-prev aria-label="Previous day" title="Previous day">←</button>
+          <button type="button" class="daily-board-today" data-today>Today</button>
+          <button type="button" class="daily-board-icon-btn" data-next aria-label="Next day" title="Next day">→</button>
+        </div>
+        <label class="daily-board-select"><span data-daily-label="language">Language</span><select data-lang><option>EN</option></select></label>
+        <label class="daily-board-select"><span data-daily-label="level">Level</span><select data-band><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select></label>
+        <button type="button" class="daily-board-copy" data-copy>Copy link</button>
+      </div>
+
+      <div class="daily-board-body" data-daily-cards aria-busy="true">
+        <p class="visually-hidden" role="status">Loading today’s cards…</p>
+        <div class="daily-board-skeleton" data-daily-skeleton aria-hidden="true">
+          <section class="daily-board-group">
+            <h2><span class="daily-board-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 5h16v10H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/></svg></span> Speak &amp; write</h2>
+            <div class="daily-board-grid">
+              <article class="daily-skeleton-card">
+                <div class="daily-skeleton-top">
+                  <span class="daily-skeleton-icon"></span>
+                  <span class="daily-skeleton-heading"><span class="daily-skeleton-line" style="width:56%"></span><span class="daily-skeleton-line" style="width:34%"></span></span>
+                  <span class="daily-skeleton-pill"></span>
+                </div>
+                <div class="daily-skeleton-body">
+                  <span class="daily-skeleton-line" style="width:94%"></span>
+                  <span class="daily-skeleton-line" style="width:84%"></span>
+                  <span class="daily-skeleton-line" style="width:67%"></span>
+                </div>
+                <div class="daily-skeleton-chips"><span class="daily-skeleton-chip"></span><span class="daily-skeleton-chip"></span></div>
+                <div class="daily-skeleton-actions"><span class="daily-skeleton-btn"></span><span class="daily-skeleton-btn"></span><span class="daily-skeleton-link"></span></div>
+              </article>
+              <article class="daily-skeleton-card">
+                <div class="daily-skeleton-top">
+                  <span class="daily-skeleton-icon"></span>
+                  <span class="daily-skeleton-heading"><span class="daily-skeleton-line" style="width:52%"></span><span class="daily-skeleton-line" style="width:31%"></span></span>
+                  <span class="daily-skeleton-pill"></span>
+                </div>
+                <div class="daily-skeleton-body">
+                  <span class="daily-skeleton-line" style="width:91%"></span>
+                  <span class="daily-skeleton-line" style="width:77%"></span>
+                  <span class="daily-skeleton-line" style="width:61%"></span>
+                </div>
+                <div class="daily-skeleton-chips"><span class="daily-skeleton-chip"></span><span class="daily-skeleton-chip"></span></div>
+                <div class="daily-skeleton-actions"><span class="daily-skeleton-btn"></span><span class="daily-skeleton-btn"></span><span class="daily-skeleton-link"></span></div>
+              </article>
+            </div>
+          </section>
+
+          <section class="daily-board-group">
+            <h2><span class="daily-board-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/></svg></span> Words &amp; structures</h2>
+            <div class="daily-board-grid">
+              <article class="daily-skeleton-card">
+                <div class="daily-skeleton-top"><span class="daily-skeleton-icon"></span><span class="daily-skeleton-heading"><span class="daily-skeleton-line" style="width:58%"></span><span class="daily-skeleton-line" style="width:36%"></span></span><span class="daily-skeleton-pill"></span></div>
+                <div class="daily-skeleton-body"><span class="daily-skeleton-line" style="width:88%"></span><span class="daily-skeleton-line" style="width:72%"></span></div>
+                <div class="daily-skeleton-actions"><span class="daily-skeleton-btn"></span><span class="daily-skeleton-btn"></span><span class="daily-skeleton-link"></span></div>
+              </article>
+              <article class="daily-skeleton-card">
+                <div class="daily-skeleton-top"><span class="daily-skeleton-icon"></span><span class="daily-skeleton-heading"><span class="daily-skeleton-line" style="width:46%"></span><span class="daily-skeleton-line" style="width:29%"></span></span><span class="daily-skeleton-pill"></span></div>
+                <div class="daily-skeleton-body"><span class="daily-skeleton-line" style="width:93%"></span><span class="daily-skeleton-line" style="width:66%"></span></div>
+                <div class="daily-skeleton-actions"><span class="daily-skeleton-btn"></span><span class="daily-skeleton-btn"></span><span class="daily-skeleton-link"></span></div>
+              </article>
+              <article class="daily-skeleton-card">
+                <div class="daily-skeleton-top"><span class="daily-skeleton-icon"></span><span class="daily-skeleton-heading"><span class="daily-skeleton-line" style="width:51%"></span><span class="daily-skeleton-line" style="width:33%"></span></span><span class="daily-skeleton-pill"></span></div>
+                <div class="daily-skeleton-body"><span class="daily-skeleton-line" style="width:84%"></span><span class="daily-skeleton-line" style="width:74%"></span></div>
+                <div class="daily-skeleton-actions"><span class="daily-skeleton-btn"></span><span class="daily-skeleton-btn"></span><span class="daily-skeleton-link"></span></div>
+              </article>
+            </div>
+          </section>
+        </div>
+        <noscript><p class="daily-board-noscript">Turn on JavaScript to load today’s cards. The rest of the page still works.</p></noscript>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -89,7 +180,7 @@
 <script src="../js/core/engine.js?v=20261208-1" defer></script>
 <script src="../js/core/i18n.js" defer></script>
 <script src="../js/core/ui.js" defer></script>
-<script src="../js/daily-engine.js?v=20261203-1" defer></script>
-<script src="../js/daily-board.js?v=20261203-2" defer></script>
+<script src="../js/daily-engine.js?v=20261211-1" defer></script>
+<script src="../js/daily-board.js?v=20261211-3" defer></script>
 </body>
 </html>

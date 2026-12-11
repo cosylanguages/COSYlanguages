@@ -98,7 +98,8 @@ fetches it at runtime; it never stores a second copy.
 | Curriculum units, lessons, level syllabi, course-type schema | COSYplatform | `COSY.loadCurriculum()` → `COSYplatform/curriculums/<lang>/general/<LEVEL>.json` |
 | Grammar points, morphology, manuals | COSYmanuals | `shared/js/grammar-embed.js`, link-outs |
 | French pronunciation marathon, A1–C2 | COSYmanuals | `marathons/pronunciation-bootcamp/`; gateway routes are redirect stubs |
-| Speaking/writing prompts, drills, daily practice | COSYpractice | `data/daily/<lang>/*.json` is a *cache* of COSYpractice output; edit the source repo |
+| Practice library, drills, Daily Challenge | COSYpractice | Separate product data; the gateway does not fetch it for its daily strip |
+| Daily strip speaking, writing, journaling and fun-fact cards | COSYlanguages | `data/daily/<lang>/{speaking,writing,journal,facts}.json` |
 | Cultural spotlights, club reviews | COSYevents | `shared/js/daily-spotlights.js`, `shared/js/club-reviews.js` |
 | Speaking clubs, schedules, hosts, signup, reviews, club safety | COSYevents | One teaser and a link; no operational copy |
 | Articles, podcast, issues, zine and editorial archive | COSYmagazine | One teaser card and language-hub links |
@@ -610,7 +611,10 @@ daily content into another repo — link out instead.
 | Element | Owning repo | Where |
 |---|---|---|
 | Noun, verb, adjective and idiom of the day (plus the word, verb + preposition and phrasal verb slots other hosts use) | COSYdata | `daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json` (prebuilt monthly by `scripts/build-daily-calendar.cjs`) |
-| Speaking and writing prompts, Daily Challenge | COSYpractice | `data/daily/<lang>/speaking.json`, `writing.json`, `hub.js` |
+| Practice library, Daily Challenge | COSYpractice | `data/daily/<lang>/speaking.json`, `writing.json`, `hub.js`; a separate daily product, not fetched by the gateway strip |
+| Speaking, writing and journaling cards for the daily strip | COSYlanguages | `data/daily/<lang>/speaking.json`, `writing.json`, `journal.json`; A2–C2 has 50 general + 50 exam speaking and 50 general + 50 exam writing per level in the eight exam languages; the six general-only languages carry 50 general speaking and writing cards per level; journaling is 50 cards per level, rebuilt with `scripts/build-journal-writing.js` |
+
+The gateway's local daily bank is intentionally independent of COSYpractice: the eight exam languages carry 50 general + 50 exam speaking and 50 general + 50 exam writing cards at A2–C2; Armenian, Georgian, Tatar, Bashkir, Chuvash and Breton have no exam track. All 14 carry 50 journaling cards per level. A1 stays general-only because the strip hides exam prep below A2.
 | Fun fact + hub daily strip | COSYlanguages | `data/daily/<lang>/facts.json`, `js/daily-strip.js` |
 | Cultural spotlights (holiday, science, music, film & TV) | COSYevents | `shared/js/daily-spotlights.js`, rotated by the `daily-spotlights` workflow |
 | Daily drills (conjugation, prepositions) | COSYtools | `index.html#daily`, `shared/js/daily-feed.js` |

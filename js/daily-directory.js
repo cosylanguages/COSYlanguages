@@ -310,7 +310,7 @@
 
         var actionHTML = isSelf
             ? '<span class="daily-directory-badge" aria-current="true">✓ ' + escapeHTML(t.self) + '</span>'
-            : '<a class="daily-directory-link" href="' + escapeHTML(dest.url) + '" target="_blank" rel="noopener">' +
+            : '<a class="daily-directory-link" href="' + escapeHTML(dest.url) + '" target="_blank" rel="noopener noreferrer">' +
                 escapeHTML(t.open) + ' ' + escapeHTML(dest.repo) + ' <span class="daily-directory-ext" aria-hidden="true">↗</span></a>';
 
         return '<article class="daily-directory-card' + (isSelf ? ' is-self' : '') + '">' +
@@ -331,7 +331,7 @@
         }).map(function (d) {
             var tip = slotLabels(lang, d).join(' · ');
             var copy = cardCopy(lang, d);
-            return '<a class="daily-directory-chip" href="' + escapeHTML(d.url) + '" target="_blank" rel="noopener" title="' + escapeHTML(tip) + '">' +
+            return '<a class="daily-directory-chip" href="' + escapeHTML(d.url) + '" target="_blank" rel="noopener noreferrer" title="' + escapeHTML(tip) + '">' +
                 escapeHTML(copy.title || d.title) +
                 ' <span class="daily-directory-ext" aria-hidden="true">↗</span></a>';
         }).join('');

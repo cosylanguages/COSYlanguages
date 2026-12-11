@@ -68,3 +68,29 @@ test('pool resolution filters range-tagged cards by the selected level', async (
         engine.clearCache();
     }
 });
+
+test('done state is scoped to language and CEFR level', () => {
+    const storage = new Map();
+    const previous = Object.prototype.hasOwnProperty.call(globalThis, 'localStorage')
+        ? globalThis.localStorage : undefined;
+    globalThis.localStorage = {
+        getItem: (key) => storage.has(key) ? storage.get(key) : null,
+        setItem: (key, value) => storage.set(key, String(value)),
+        removeItem: (key) => storage.delete(key),
+        clear: () => storage.clear()
+    };
+    try {
+        engine.markDone('speaking', '2026-12-11', true, 'en.a2');
+        assert.equal(engine.isDone('speaking', '2026-12-11', 'en.a2'), true);
+        assert.equal(engine.isDone('speaking', '2026-12-11', 'el.a1'), false);
+        assert.equal(engine.isDone('speaking', '2026-12-11'), false, 'legacy unscoped state is not reused');
+        assert.deepEqual(JSON.parse(storage.get('cosy.dailyDone.2026-12-11.en.a2')), ['speaking']);
+        assert.equal(engine.progress(['speaking', 'writing'], '2026-12-11', 'en.a2').done, 1);
+        assert.equal(engine.progress(['speaking', 'writing'], '2026-12-11', 'el.a1').done, 0);
+        engine.markDone('speaking', '2026-12-11', false, 'en.a2');
+        assert.equal(engine.isDone('speaking', '2026-12-11', 'en.a2'), false);
+    } finally {
+        if (previous === undefined) delete globalThis.localStorage;
+        else globalThis.localStorage = previous;
+    }
+});

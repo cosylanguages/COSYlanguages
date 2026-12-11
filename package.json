@@ -10,6 +10,7 @@
     "audit:css": "node scripts/audit-css-usage.js",
     "sync:course-plan": "node scripts/sync-course-plan.js",
     "sync:availability": "node scripts/sync-course-availability.js",
-    "check:availability": "node scripts/sync-course-availability.js --check"
+    "check:availability": "node scripts/sync-course-availability.js --check",
+    "audit:daily": "node scripts/audit-daily-quality.js"
   }
 }

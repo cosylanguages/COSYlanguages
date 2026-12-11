@@ -474,6 +474,8 @@ html[data-theme="cosy-dark-disabled"] .page-home .course-row-professional { --tr
   color: var(--ink);
   cursor: pointer;
 }
+.page-home .calc-summary-label { display: inline-flex; align-items: center; gap: 0.5rem; }
+.page-home .calc-summary-label .cosy-icon--inline { margin-right: 0; }
 .page-home .calc-summary-action { color: var(--cosy-ink-sage); font-weight: 600; }
 .page-home .calc-card-embedded { border-top: 1px solid var(--border); background: transparent; box-shadow: none; }
 .page-home .calc-save-badge {
@@ -732,6 +734,8 @@ html[data-theme="cosy-dark-disabled"] .page-home .course-row-professional { --tr
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
+  width: 100%;
+  min-width: 0;
 }
 .today-daily-picker .clm-main {
   display: flex;
@@ -755,6 +759,7 @@ html[data-theme="cosy-dark-disabled"] .page-home .course-row-professional { --tr
   grid-template-columns: repeat(5, minmax(0, 1fr));
   flex: 1 0 100%;
   gap: 0.35rem;
+  min-width: 0;
 }
 .today-daily-picker .clm-pill {
   flex-direction: column;
@@ -770,4 +775,8 @@ html[data-theme="cosy-dark-disabled"] .page-home .course-row-professional { --tr
 }
 .today-daily-picker .clm-badge {
   font-size: 0.68rem;
+}
+@media (max-width: 360px) {
+  .today-daily-picker .clm-pill { font-size: 0.58rem; padding-inline: 0.08rem; }
+  .today-daily-picker .clm-badge { font-size: 0.56rem; }
 }

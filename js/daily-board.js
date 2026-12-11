@@ -32,11 +32,39 @@
     // Tongue twisters stay in COSYplatform; the gateway never renders one.
     var HIDDEN_ELEMENTS = ['tongue-twister'];
 
+    var ICON_SVG = {
+        speak: '<path d="M4 5h16v10H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/>',
+        write: '<path d="M4 20l4-1 10-10-3-3L5 16l-1 4z"/><path d="M13 6l3 3"/>',
+        fact: '<path d="M9 18h6M10 21h4"/><path d="M8 14a5 5 0 1 1 8 0c-.8.8-1.3 1.7-1.4 3H9.4c-.1-1.3-.6-2.2-1.4-3z"/>',
+        book: '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',
+        palette: '<path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 0-4H12a2 2 0 0 1 0-4h4a5 5 0 0 0 5-5c0-3-4-5-9-5z"/><circle cx="7.5" cy="10" r=".8"/><circle cx="10" cy="6.5" r=".8"/><circle cx="15" cy="7" r=".8"/>',
+        chat: '<path d="M4 5h16v10H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/>',
+        link: '<path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/>',
+        letter: '<path d="M5 19L12 5l7 14"/><path d="M8 14h8"/>',
+        puzzle: '<path d="M10 4h4v3a2 2 0 1 0 4 0V4h2v6h-3a2 2 0 1 0 0 4h3v6h-6v-3a2 2 0 1 0-4 0v3H4v-6h3a2 2 0 1 0 0-4H4V4h6z"/>',
+        flame: '<path d="M12 3c1 4 4 5 4 9a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-2-1-4 0-8z"/>',
+        listen: '<path d="M4 10v4h3l5 4V6l-5 4H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/>',
+        spark: '<path d="M12 3.5l1.7 5.1 5.1 1.7-5.1 1.7L12 17.1l-1.7-5.1-5.1-1.7 5.1-1.7z"/>'
+    };
+
+    var ELEMENT_ICON = {
+        speaking: 'speak', writing: 'write',
+        word: 'book', noun: 'book', adjective: 'palette', idiom: 'chat',
+        verb: 'letter', 'verb-prep': 'puzzle', 'phrasal-verb': 'link',
+        fact: 'fact', celebration: 'spark', science: 'fact', music: 'palette', film: 'spark',
+        'conjugation-drill': 'puzzle', 'preposition-drill': 'puzzle'
+    };
+
+    function icon(name) {
+        var svg = ICON_SVG[name] || ICON_SVG.spark;
+        return '<span class="daily-board-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">' + svg + '</svg></span>';
+    }
+
     var GROUPS = [
-        { id: 'speak', icon: '🗣️', title: 'Speak & write', ids: ['speaking', 'writing'] },
-        { id: 'words', icon: '📖', title: 'Words & structures', ids: ['word', 'idiom', 'verb', 'verb-prep', 'phrasal-verb'] },
-        { id: 'culture', icon: '🎉', title: 'Culture & play', ids: ['fact', 'celebration', 'science', 'music', 'film'] },
-        { id: 'drills', icon: '🛠️', title: 'Drills', ids: ['conjugation-drill', 'preposition-drill'] }
+        { id: 'speak', icon: 'speak', title: 'Speak & write', ids: ['speaking', 'writing'] },
+        { id: 'words', icon: 'book', title: 'Words & structures', ids: ['word', 'idiom', 'verb', 'verb-prep', 'phrasal-verb'] },
+        { id: 'culture', icon: 'fact', title: 'Culture & play', ids: ['fact', 'celebration', 'science', 'music', 'film'] },
+        { id: 'drills', icon: 'puzzle', title: 'Drills', ids: ['conjugation-drill', 'preposition-drill'] }
     ];
 
     var HOST_URL = {
@@ -58,7 +86,7 @@
         en: {
             title: 'Today in COSYlanguages', sub: 'One daily pass across the whole ecosystem. Every card stays in the repository that owns it.',
             language: 'Language', level: 'Level', today: 'Today', previous: 'Previous day', next: 'Next day',
-            progress: 'Daily pass', complete: 'Daily pass complete 🎉', done: 'Done', markDone: 'Mark done', listen: 'Listen', open: 'Open in',
+            progress: 'Daily pass', complete: 'Daily pass complete', done: 'Done', markDone: 'Mark done', listen: 'Listen', open: 'Open in',
             translation: 'Translation', tip: 'Tip', sounds: 'Sounds', followUps: 'Follow-up questions',
             loading: 'Loading today’s cards…', empty: 'No cards for this language and level yet.',
             copied: 'Link copied', copy: 'Copy link', groups: { speak: 'Speak & write', words: 'Words & structures', pronounce: 'Pronunciation', culture: 'Culture & play', drills: 'Drills' }
@@ -66,7 +94,7 @@
         fr: {
             title: 'Aujourd’hui dans COSYlanguages', sub: 'Une seule passe quotidienne dans tout l’écosystème. Chaque carte reste dans le dépôt qui la publie.',
             language: 'Langue', level: 'Niveau', today: 'Aujourd’hui', previous: 'Jour précédent', next: 'Jour suivant',
-            progress: 'Passe quotidienne', complete: 'Passe quotidienne terminée 🎉', done: 'Fait', markDone: 'Marquer fait', listen: 'Écouter', open: 'Ouvrir dans',
+            progress: 'Passe quotidienne', complete: 'Passe quotidienne terminée', done: 'Fait', markDone: 'Marquer fait', listen: 'Écouter', open: 'Ouvrir dans',
             translation: 'Traduction', tip: 'Conseil', sounds: 'Sons', followUps: 'Questions de suivi',
             loading: 'Chargement des cartes du jour…', empty: 'Pas encore de cartes pour cette langue et ce niveau.',
             copied: 'Lien copié', copy: 'Copier le lien', groups: { speak: 'Parler et écrire', words: 'Mots et structures', pronounce: 'Prononciation', culture: 'Culture et jeu', drills: 'Exercices' }
@@ -74,7 +102,7 @@
         it: {
             title: 'Oggi in COSYlanguages', sub: 'Un unico passaggio quotidiano in tutto l’ecosistema. Ogni scheda resta nel repository che la pubblica.',
             language: 'Lingua', level: 'Livello', today: 'Oggi', previous: 'Giorno precedente', next: 'Giorno successivo',
-            progress: 'Pass quotidiano', complete: 'Pass quotidiano completato 🎉', done: 'Fatto', markDone: 'Segna fatto', listen: 'Ascolta', open: 'Apri in',
+            progress: 'Pass quotidiano', complete: 'Pass quotidiano completato', done: 'Fatto', markDone: 'Segna fatto', listen: 'Ascolta', open: 'Apri in',
             translation: 'Traduzione', tip: 'Consiglio', sounds: 'Suoni', followUps: 'Domande di follow-up',
             loading: 'Caricamento delle schede di oggi…', empty: 'Nessuna scheda per questa lingua e questo livello.',
             copied: 'Link copiato', copy: 'Copia link', groups: { speak: 'Parlare e scrivere', words: 'Parole e strutture', pronounce: 'Pronuncia', culture: 'Cultura e gioco', drills: 'Esercizi' }
@@ -82,7 +110,7 @@
         ru: {
             title: 'Сегодня в COSYlanguages', sub: 'Один ежедневный проход по всей экосистеме. Каждая карточка остаётся в своём репозитории.',
             language: 'Язык', level: 'Уровень', today: 'Сегодня', previous: 'Предыдущий день', next: 'Следующий день',
-            progress: 'Дневной прогресс', complete: 'Дневной прогресс завершён 🎉', done: 'Готово', markDone: 'Отметить', listen: 'Слушать', open: 'Открыть в',
+            progress: 'Дневной прогресс', complete: 'Дневной прогресс завершён', done: 'Готово', markDone: 'Отметить', listen: 'Слушать', open: 'Открыть в',
             translation: 'Перевод', tip: 'Совет', sounds: 'Звуки', followUps: 'Дополнительные вопросы',
             loading: 'Загрузка карточек на сегодня…', empty: 'Для этого языка и уровня пока нет карточек.',
             copied: 'Ссылка скопирована', copy: 'Копировать ссылку', groups: { speak: 'Говорение и письмо', words: 'Слова и структуры', pronounce: 'Произношение', culture: 'Культура и игра', drills: 'Упражнения' }
@@ -90,7 +118,7 @@
         el: {
             title: 'Σήμερα στο COSYlanguages', sub: 'Ένα καθημερινό πέρασμα σε όλο το οικοσύστημα. Κάθε κάρτα μένει στο αποθετήριο που τη δημοσιεύει.',
             language: 'Γλώσσα', level: 'Επίπεδο', today: 'Σήμερα', previous: 'Προηγούμενη ημέρα', next: 'Επόμενη ημέρα',
-            progress: 'Ημερήσια πρόοδος', complete: 'Η ημερήσια πρόοδος ολοκληρώθηκε 🎉', done: 'Έτοιμο', markDone: 'Σημείωση', listen: 'Ακρόαση', open: 'Άνοιγμα στο',
+            progress: 'Ημερήσια πρόοδος', complete: 'Η ημερήσια πρόοδος ολοκληρώθηκε', done: 'Έτοιμο', markDone: 'Σημείωση', listen: 'Ακρόαση', open: 'Άνοιγμα στο',
             translation: 'Μετάφραση', tip: 'Συμβουλή', sounds: 'Ήχοι', followUps: 'Ερωτήσεις συνέχειας',
             loading: 'Φόρτωση των σημερινών καρτών…', empty: 'Δεν υπάρχουν ακόμη κάρτες για αυτή τη γλώσσα και επίπεδο.',
             copied: 'Ο σύνδεσμος αντιγράφηκε', copy: 'Αντιγραφή συνδέσμου', groups: { speak: 'Ομιλία και γραφή', words: 'Λέξεις και δομές', pronounce: 'Προφορά', culture: 'Πολιτισμός και παιχνίδι', drills: 'Ασκήσεις' }
@@ -163,6 +191,10 @@
             list.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ul></div>';
     }
 
+    function doneScope(state) {
+        return state.lang + '.' + state.band;
+    }
+
     function cardHTML(card, state) {
         var t = strings(state.lang);
         var e = card.extra || {};
@@ -171,14 +203,14 @@
         var body = card.body || '';
         var translation = card.translation || e.translation || '';
         var tip = card.tip || e.tip || '';
-        var done = engine.isDone(card.element, state.dateKey);
+        var done = engine.isDone(card.element, state.dateKey, doneScope(state));
         var url = ownerUrl(card);
         var linkOwner = (card.render && card.render.host) || card.owner || '';
         var speech = [headword, body].filter(Boolean).join('. ').slice(0, 500);
         return '<article class="daily-card' + (done ? ' is-done' : '') + '" data-element="' + attr(card.element) + '" data-level="' + attr(level) + '">' +
             '<div class="daily-card-top">' +
-                '<span class="daily-card-icon" aria-hidden="true">' + esc(card.icon || '•') + '</span>' +
-                '<div class="daily-card-heading"><h4>' + esc(card.title || card.element) + '</h4><p>' + esc(card.owner || '') + '</p></div>' +
+                '<span class="daily-card-icon" aria-hidden="true">' + icon(ELEMENT_ICON[card.element] || 'fact') + '</span>' +
+                '<div class="daily-card-heading"><h3>' + esc(card.title || card.element) + '</h3><p>' + esc(card.owner || '') + '</p></div>' +
                 (level ? '<span class="daily-card-level">' + esc(level) + '</span>' : '') +
             '</div>' +
             '<div class="daily-card-body">' +
@@ -186,19 +218,19 @@
                 (body ? '<p class="daily-card-copy">' + esc(body) + '</p>' : '') +
                 extraChips(card, t) +
                 (translation ? '<details class="daily-card-translation"><summary>' + esc(t.translation) + '</summary><p>' + esc(translation) + '</p></details>' : '') +
-                (tip ? '<p class="daily-card-tip"><span aria-hidden="true">💡</span> ' + esc(tip) + '</p>' : '') +
+                (tip ? '<p class="daily-card-tip">' + icon('fact') + ' ' + esc(tip) + '</p>' : '') +
                 followUps(card, t) +
             '</div>' +
             '<div class="daily-card-actions">' +
-                (speech ? '<button type="button" class="daily-card-btn" data-listen data-speak="' + attr(speech) + '">🔊 ' + esc(t.listen) + '</button>' : '') +
+                (speech ? '<button type="button" class="daily-card-btn" data-listen data-speak="' + attr(speech) + '">' + icon('listen') + ' ' + esc(t.listen) + '</button>' : '') +
                 '<button type="button" class="daily-card-btn daily-card-done" data-done aria-pressed="' + String(done) + '">' + (done ? '✓ ' + esc(t.done) : '○ ' + esc(t.markDone)) + '</button>' +
-                (url ? '<a class="daily-card-link" href="' + attr(url) + '" target="_blank" rel="noopener">' + esc(t.open) + ' ' + esc(linkOwner) + ' ↗</a>' : '') +
+                (url ? '<a class="daily-card-link" href="' + attr(url) + '" target="_blank" rel="noopener noreferrer">' + esc(t.open) + ' ' + esc(linkOwner) + ' ↗</a>' : '') +
             '</div>' +
         '</article>';
     }
 
     function groupsFor(cards, state) {
-        if (state.customElements) return [{ id: 'today', icon: '🌟', title: strings(state.lang).title, cards: cards }];
+        if (state.customElements) return [{ id: 'today', icon: 'spark', title: strings(state.lang).title, cards: cards }];
         var used = {};
         var out = [];
         GROUPS.forEach(function (g) {
@@ -208,7 +240,7 @@
             out.push({ id: g.id, icon: g.icon, title: g.title, cards: list });
         });
         var rest = cards.filter(function (c) { return !used[c.element]; });
-        if (rest.length) out.push({ id: 'more', icon: '✨', title: 'More today', cards: rest });
+        if (rest.length) out.push({ id: 'more', icon: 'spark', title: 'More today', cards: rest });
         return out;
     }
 
@@ -221,8 +253,8 @@
             return '<option value="' + attr(band) + '"' + (band === state.band ? ' selected' : '') + '>' + esc(band.toUpperCase()) + '</option>';
         }).join('');
         return '<div class="daily-board-head">' +
-                '<div><p class="daily-board-eyebrow">' + esc(formatDate(state.dateKey, state.lang)) + '</p>' +
-                '<h2>' + esc(t.title) + '</h2><p class="daily-board-sub">' + esc(t.sub) + '</p></div>' +
+                '<div><p class="daily-board-eyebrow" data-daily-date>' + esc(formatDate(state.dateKey, state.lang)) + '</p>' +
+                '<h1 data-daily-title>' + esc(t.title) + '</h1><p class="daily-board-sub" data-daily-sub>' + esc(t.sub) + '</p></div>' +
                 '<div class="daily-board-progress" data-daily-progress aria-live="polite"></div>' +
             '</div>' +
             '<div class="daily-board-controls">' +
@@ -231,23 +263,23 @@
                     '<button type="button" class="daily-board-today" data-today>' + esc(t.today) + '</button>' +
                     '<button type="button" class="daily-board-icon-btn" data-next aria-label="' + attr(t.next) + '" title="' + attr(t.next) + '">→</button>' +
                 '</div>' +
-                '<label class="daily-board-select"><span>' + esc(t.language) + '</span><select data-lang>' + langOptions + '</select></label>' +
-                '<label class="daily-board-select"><span>' + esc(t.level) + '</span><select data-band>' + bandOptions + '</select></label>' +
+                '<label class="daily-board-select"><span data-daily-label="language">' + esc(t.language) + '</span><select data-lang>' + langOptions + '</select></label>' +
+                '<label class="daily-board-select"><span data-daily-label="level">' + esc(t.level) + '</span><select data-band>' + bandOptions + '</select></label>' +
                 '<button type="button" class="daily-board-copy" data-copy>' + esc(t.copy) + '</button>' +
             '</div>' +
-            '<div class="daily-board-body" data-daily-cards><p class="daily-board-loading">' + esc(t.loading) + '</p></div>';
+            '<div class="daily-board-body" data-daily-cards aria-busy="true"><p class="daily-board-loading">' + esc(t.loading) + '</p></div>';
     }
 
     function progressHTML(state) {
         var ids = state.cards.map(function (c) { return c.element; });
-        var p = engine.progress(ids, state.dateKey);
+        var p = engine.progress(ids, state.dateKey, doneScope(state));
         var t = strings(state.lang);
         var complete = p.total > 0 && p.done === p.total;
         return '<div class="daily-board-progress-inner' + (complete ? ' is-complete' : '') + '" style="--daily-progress:' + p.percent + '%">' +
             '<span class="daily-board-progress-label">' + esc(complete ? t.complete : t.progress) + '</span>' +
             '<strong>' + p.done + '/' + p.total + '</strong>' +
             '<span class="daily-board-progress-track"><span></span></span>' +
-            '<span class="daily-board-streak">🔥 ' + engine.streak() + '</span>' +
+            '<span class="daily-board-streak">' + icon('flame') + ' ' + engine.streak() + '</span>' +
         '</div>';
     }
 
@@ -255,6 +287,7 @@
         var t = strings(state.lang);
         var body = host.querySelector('[data-daily-cards]');
         if (!body) return;
+        body.setAttribute('aria-busy', 'false');
         if (!state.cards.length) {
             body.innerHTML = '<p class="daily-board-empty">' + esc(t.empty) + '</p>';
             return;
@@ -262,7 +295,7 @@
         var groups = groupsFor(state.cards, state);
         body.innerHTML = groups.map(function (g) {
             return '<section class="daily-board-group" data-group="' + attr(g.id) + '">' +
-                '<h3><span aria-hidden="true">' + esc(g.icon) + '</span> ' + esc(t.groups[g.id] || g.title) + '</h3>' +
+                '<h2>' + icon(g.icon) + ' ' + esc(t.groups[g.id] || g.title) + '</h2>' +
                 '<div class="daily-board-grid">' + g.cards.map(function (c) { return cardHTML(c, state); }).join('') + '</div>' +
             '</section>';
         }).join('');
@@ -275,7 +308,7 @@
         var ids = state.cards.map(function (c) { return c.element; });
         host.querySelectorAll('.daily-card').forEach(function (card) {
             var id = card.getAttribute('data-element');
-            var done = ids.indexOf(id) !== -1 && engine.isDone(id, state.dateKey);
+            var done = ids.indexOf(id) !== -1 && engine.isDone(id, state.dateKey, doneScope(state));
             card.classList.toggle('is-done', done);
             var btn = card.querySelector('[data-done]');
             if (btn) {
@@ -303,6 +336,29 @@
         window.history.replaceState(null, '', url.toString());
     }
 
+    function copyText(text, done) {
+        if (typeof navigator !== 'undefined' && navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, function () { legacyCopy(text) && done(); });
+            return;
+        }
+        if (legacyCopy(text)) done();
+    }
+
+    function legacyCopy(text) {
+        if (typeof document === 'undefined' || typeof document.execCommand !== 'function') return false;
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-1000px';
+        document.body.appendChild(area);
+        area.select();
+        var copied = false;
+        try { copied = document.execCommand('copy'); } catch (e) { copied = false; }
+        document.body.removeChild(area);
+        return copied;
+    }
+
     function refreshSelects(host, state) {
         if (!state.manifest) return;
         var langSelect = host.querySelector('[data-lang]');
@@ -319,12 +375,47 @@
         }
     }
 
+    function refreshShellLabels(host, state) {
+        var t = strings(state.lang);
+        function setText(selector, value) {
+            var node = host.querySelector(selector);
+            if (node) node.textContent = value;
+        }
+        setText('[data-daily-date]', formatDate(state.dateKey, state.lang));
+        setText('[data-daily-title]', t.title);
+        setText('[data-daily-sub]', t.sub);
+        setText('[data-daily-label="language"]', t.language);
+        setText('[data-daily-label="level"]', t.level);
+        setText('[data-today]', t.today);
+        setText('[data-copy]', t.copy);
+        var progressLabel = host.querySelector('.daily-board-progress-label');
+        if (progressLabel) progressLabel.textContent = t.progress;
+        var prev = host.querySelector('[data-prev]');
+        var next = host.querySelector('[data-next]');
+        if (prev) {
+            prev.setAttribute('aria-label', t.previous);
+            prev.setAttribute('title', t.previous);
+        }
+        if (next) {
+            next.setAttribute('aria-label', t.next);
+            next.setAttribute('title', t.next);
+        }
+    }
+
     function load(host, state) {
         var body = host.querySelector('[data-daily-cards]');
-        if (body) body.innerHTML = '<p class="daily-board-loading">' + esc(strings(state.lang).loading) + '</p>';
+        refreshShellLabels(host, state);
+        if (body) {
+            body.setAttribute('aria-busy', 'true');
+            // The static page ships skeleton cards; a dynamic mount starts with text.
+            if (!body.querySelector('[data-daily-skeleton]')) {
+                body.innerHTML = '<p class="daily-board-loading" role="status">' + esc(strings(state.lang).loading) + '</p>';
+            }
+        }
         return engine.loadManifest(state.manifestUrl).then(function (manifest) {
             state.manifest = manifest;
             refreshSelects(host, state);
+            refreshShellLabels(host, state);
             var wanted = state.elements.length ? state.elements : DEFAULT_ELEMENTS;
             var selected = manifest.elements.filter(function (e) {
                 return wanted.indexOf(e.id) !== -1 && HIDDEN_ELEMENTS.indexOf(e.id) === -1;
@@ -333,7 +424,7 @@
                 return engine.resolve(element, {
                     lang: state.lang, band: state.band, date: state.dateKey
                 }, manifest).catch(function (err) {
-                    return { element: element.id, title: element.title, icon: element.icon, owner: element.owner, status: 'error', body: String(err.message || err) };
+                    return { element: element.id, title: element.title, icon: ELEMENT_ICON[element.id] || 'fact', owner: element.owner, status: 'error', body: String(err.message || err) };
                 });
             }));
         }).then(function (cards) {
@@ -341,7 +432,10 @@
             renderCards(host, state);
             refreshProgress(host, state);
         }).catch(function (err) {
-            if (body) body.innerHTML = '<p class="daily-board-empty">' + esc(String(err.message || err)) + '</p>';
+            if (body) {
+                body.setAttribute('aria-busy', 'false');
+                body.innerHTML = '<p class="daily-board-empty">' + esc(String(err.message || err)) + '</p>';
+            }
         });
     }
 
@@ -362,7 +456,9 @@
         };
         host.classList.add('daily-board');
         host.setAttribute('data-daily-theme', state.theme);
-        host.innerHTML = shellHTML(state);
+        // The gateway ships the shell and skeleton in HTML; a bare mount still gets it built here.
+        if (!host.querySelector('[data-daily-shell]')) host.innerHTML = shellHTML(state);
+        refreshShellLabels(host, state);
         host.querySelector('[data-prev]').addEventListener('click', function () {
             state.dateKey = shiftDate(state.dateKey, -1); updateURL(state); load(host, state);
         });
@@ -380,13 +476,10 @@
         });
         host.querySelector('[data-copy]').addEventListener('click', function () {
             var button = this;
-            var url = window.location.href;
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(url).then(function () {
-                    button.textContent = strings(state.lang).copied;
-                    setTimeout(function () { button.textContent = strings(state.lang).copy; }, 1800);
-                });
-            }
+            copyText(window.location.href, function () {
+                button.textContent = strings(state.lang).copied;
+                setTimeout(function () { button.textContent = strings(state.lang).copy; }, 1800);
+            });
         });
         host.addEventListener('click', function (event) {
             var done = event.target.closest('[data-done]');
@@ -394,8 +487,8 @@
                 var card = done.closest('.daily-card');
                 var id = card && card.getAttribute('data-element');
                 if (!id) return;
-                var next = !engine.isDone(id, state.dateKey);
-                engine.markDone(id, state.dateKey, next);
+                var next = !engine.isDone(id, state.dateKey, doneScope(state));
+                engine.markDone(id, state.dateKey, next, doneScope(state));
                 refreshProgress(host, state);
                 return;
             }

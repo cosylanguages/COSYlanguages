@@ -31,7 +31,8 @@ This keeps three things true:
 | Language landing hubs (`languages/<code>/index.html`) | COSYlanguages | Owns them |
 | Grammar, vocabulary, curriculum and pronunciation pages under a language | COSYlanguages as link hubs | Link to the owning repository; never render a local data copy |
 | Enrolled lessons, classroom, homework, progress, teacher dashboard, certificates | COSYplatform | Link, describe and send the learner there |
-| Free drills, daily prompts, spaced repetition, speaking and writing practice | COSYpractice | Link; may show one sample prompt |
+| Practice library, drills, spaced repetition, Daily Challenge | COSYpractice | Link; separate daily product, not fetched by the gateway strip |
+| Daily strip speaking, writing, journaling and fun-fact cards | COSYlanguages | Owns `data/daily/<lang>/{speaking,writing,journal,facts}.json`; A2–C2 has 50 general + 50 exam speaking and 50 general + 50 exam writing per level in the eight exam languages; the six general-only languages carry 50 general speaking and writing cards per level; journaling has 50 cards per level, balanced as 30 writing-sourced + 20 speaking-sourced with `scripts/build-journal-writing.js` |
 | Textbooks, grammar manuals, structured long-form courses | COSYmanuals | Link; may show a public sample |
 | Vocabulary, verbs, examples, translations | COSYdata | Link; fetch at runtime, never store a second copy |
 | Reference engines, conjugation, gender, case, comparative tools | COSYtools | Link; the Comparative Atlas may stay in the gateway for now |

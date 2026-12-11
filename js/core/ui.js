@@ -452,11 +452,11 @@
             <div class="cosy-contact-backdrop" data-contact-close></div>
             <div class="cosy-contact-dialog" role="dialog" aria-modal="true" aria-labelledby="cosy-contact-title" aria-describedby="cosy-contact-desc">
                 <button type="button" class="cosy-contact-close" data-contact-close aria-label="${escapeContact(contactText('close_btn', 'Close'))}">×</button>
-                <h2 id="cosy-contact-title">${escapeContact(contactText('contact_title', 'Contact Us 📬'))}</h2>
+                <h2 id="cosy-contact-title"><span class="cosy-icon cosy-icon--inline icon-chat" aria-hidden="true"></span><span class="cosy-contact-title-text">${escapeContact(contactText('contact_title', 'Contact us'))}</span></h2>
                 <p id="cosy-contact-desc">${escapeContact(contactText('final_cta_p', "Message us on WhatsApp or Telegram. Tell us which language, roughly where you are and what you'd like to achieve. We'll take it from there."))}</p>
                 <div class="cosy-contact-options">
-                    <a class="cosy-contact-option cosy-contact-wa" href="${CONTACT_WHATSAPP}" target="_blank" rel="noopener noreferrer">${escapeContact(contactText('contact_whatsapp', 'WhatsApp 📱'))}</a>
-                    <a class="cosy-contact-option cosy-contact-tg" href="${CONTACT_TELEGRAM}" target="_blank" rel="noopener noreferrer">${escapeContact(contactText('contact_telegram', 'Telegram ✈️'))}</a>
+                    <a class="cosy-contact-option cosy-contact-wa" href="${CONTACT_WHATSAPP}" target="_blank" rel="noopener noreferrer"><span class="cosy-icon cosy-icon--inline icon-chat" aria-hidden="true"></span><span class="cosy-contact-option-text">${escapeContact(contactText('contact_whatsapp', 'WhatsApp'))}</span></a>
+                    <a class="cosy-contact-option cosy-contact-tg" href="${CONTACT_TELEGRAM}" target="_blank" rel="noopener noreferrer"><span class="cosy-icon cosy-icon--inline icon-chat" aria-hidden="true"></span><span class="cosy-contact-option-text">${escapeContact(contactText('contact_telegram', 'Telegram'))}</span></a>
                 </div>
             </div>`;
         document.body.appendChild(contactModal);
@@ -489,10 +489,10 @@
             const el = contactModal.querySelector(selector);
             if (el) el.textContent = contactText(key, fallback);
         };
-        set('#cosy-contact-title', 'contact_title', 'Contact Us 📬');
+        set('#cosy-contact-title .cosy-contact-title-text', 'contact_title', 'Contact us');
         set('#cosy-contact-desc', 'final_cta_p', "Message us on WhatsApp or Telegram. Tell us which language, roughly where you are and what you'd like to achieve. We'll take it from there.");
-        set('.cosy-contact-wa', 'contact_whatsapp', 'WhatsApp 📱');
-        set('.cosy-contact-tg', 'contact_telegram', 'Telegram ✈️');
+        set('.cosy-contact-wa .cosy-contact-option-text', 'contact_whatsapp', 'WhatsApp');
+        set('.cosy-contact-tg .cosy-contact-option-text', 'contact_telegram', 'Telegram');
         const close = contactModal.querySelector('.cosy-contact-close');
         if (close) close.setAttribute('aria-label', contactText('close_btn', 'Close'));
     };
@@ -694,7 +694,7 @@
             const status = document.createElement('span');
             status.setAttribute('role', 'status');
             status.textContent = (typeof window.t === 'function' && window.t('coming_notify_status')) ||
-                'Your mail app is opening ✉️ Just press send.';
+                'Your mail app is opening. Just press send.';
             holder.innerHTML = '';
             holder.appendChild(status);
         }

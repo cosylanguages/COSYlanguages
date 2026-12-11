@@ -188,7 +188,7 @@
         return '<a class="cosy-global-login" href="' + escapeHTML(loginUrl()) + '">' +
                 '<span aria-hidden="true">🔐</span><span class="cosy-global-link-label">' + escapeHTML(nav.login) + '</span>' +
             '</a>' +
-            '<a class="cosy-global-contact" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener">' +
+            '<a class="cosy-global-contact" href="https://wa.me/330766784195?text=Hi!" target="_blank" rel="noopener noreferrer">' +
                 '<span aria-hidden="true">💬</span><span class="cosy-global-link-label">' + escapeHTML(nav.contact) + '</span>' +
             '</a>';
     }

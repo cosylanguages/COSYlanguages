@@ -261,38 +261,43 @@
         try { s.setItem(key, JSON.stringify(value)); } catch (e) { /* storage blocked or full */ }
     }
 
-    function doneKey(dateKey) {
-        return 'cosy.dailyDone.' + dateKey;
+    function doneScopeSuffix(scope) {
+        var value = String(scope || '').trim().toLowerCase().replace(/[^a-z0-9._-]+/g, '-');
+        return value ? '.' + value : '';
     }
 
-    function doneIds(dateKey) {
-        var ids = readJSON(doneKey(dateKey), []);
+    function doneKey(dateKey, scope) {
+        return 'cosy.dailyDone.' + dateKey + doneScopeSuffix(scope);
+    }
+
+    function doneIds(dateKey, scope) {
+        var ids = readJSON(doneKey(dateKey, scope), []);
         return Array.isArray(ids) ? ids : [];
     }
 
-    function isDone(elementId, dateKey) {
-        return doneIds(dateKey).indexOf(elementId) !== -1;
+    function isDone(elementId, dateKey, scope) {
+        return doneIds(dateKey, scope).indexOf(elementId) !== -1;
     }
 
-    function markDone(elementId, dateKey, done) {
-        var ids = doneIds(dateKey);
+    function markDone(elementId, dateKey, done, scope) {
+        var ids = doneIds(dateKey, scope);
         var at = ids.indexOf(elementId);
         if (done === false) {
             if (at !== -1) ids.splice(at, 1);
         } else if (at === -1) {
             ids.push(elementId);
         }
-        writeJSON(doneKey(dateKey), ids);
+        writeJSON(doneKey(dateKey, scope), ids);
         if (typeof document !== 'undefined' && typeof CustomEvent !== 'undefined') {
             document.dispatchEvent(new CustomEvent('cosyDailyProgress', {
-                detail: { elementId: elementId, done: done !== false, date: dateKey, doneIds: ids.slice() }
+                detail: { elementId: elementId, done: done !== false, date: dateKey, scope: scope || null, doneIds: ids.slice() }
             }));
         }
         return ids;
     }
 
-    function progress(elementIds, dateKey) {
-        var ids = doneIds(dateKey);
+    function progress(elementIds, dateKey, scope) {
+        var ids = doneIds(dateKey, scope);
         var total = elementIds.length;
         var done = elementIds.filter(function (id) { return ids.indexOf(id) !== -1; }).length;
         return { done: done, total: total, percent: total ? Math.round((done / total) * 100) : 0 };

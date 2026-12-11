@@ -450,7 +450,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
 
         assert.ok(shell.includes('Daily vocabulary'), 'custom title');
         assert.ok(shell.includes('Word of the Day') && shell.includes('Phrasal Verb of the Day'), 'requested tabs');
-        assert.ok(!shell.includes('Speaking Prompt') && !shell.includes('Fun Fact') && !shell.includes('nonsense'), 'unrequested tabs are absent');
+        assert.ok(!shell.includes('Speaking prompt') && !shell.includes('Fun fact') && !shell.includes('nonsense'), 'unrequested tabs are absent');
         assert.ok(!shell.includes('Mark done today') && !shell.includes('day streak'), 'compact hides the Practice widgets');
         assert.equal(comp.activeTab, 'word', 'first requested tab is active');
 
@@ -556,16 +556,30 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
 });
 
 test('Daily Strip reads each daily file from its single owner', async (t) => {
-    const PRACTICE = 'https://cosylanguages.github.io/COSYpractice/data/daily/';
     const HUB = 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
 
-    await t.test('sources: speaking and writing from Practice, facts from the hub', () => {
+    await t.test('sources: speaking, writing and facts all come from this gateway', () => {
         const { helpers } = setupTestEnvironment();
         const src = helpers.DAILY_SOURCES;
-        assert.deepEqual(Array.from(src.speaking), [PRACTICE]);
-        assert.deepEqual(Array.from(src.writing), [PRACTICE]);
+        assert.deepEqual(Array.from(src.speaking), [HUB]);
+        assert.deepEqual(Array.from(src.writing), [HUB]);
         assert.deepEqual(Array.from(src.facts), [HUB]);
         assert.equal(src.idioms, undefined, 'idioms live in COSYdata, not here');
+    });
+
+    await t.test('journaling is fetched from this gateway, not COSYpractice', async () => {
+        const calls = [];
+        const journal = [{ id: 'en:writing:jA101', prompt: 'Journal: today', level: 'A1', track: 'journal' }];
+        const { helpers } = setupTestEnvironment({
+            fetch: async (url) => {
+                calls.push(url);
+                return { ok: true, json: async () => journal };
+            }
+        });
+        assert.deepEqual(await helpers.fetchJournalData('en'), journal);
+        assert.deepEqual(calls, [HUB + 'en/journal.json']);
+        await helpers.fetchJournalData('en');
+        assert.equal(calls.length, 1, 'journal data is cached for the session');
     });
 
     await t.test('a successful read is cached and the tab id maps to its file', async () => {
@@ -576,8 +590,8 @@ test('Daily Strip reads each daily file from its single owner', async (t) => {
         };
         const { helpers } = setupTestEnvironment({ fetch: fakeFetch });
         const got = await helpers.fetchCategoryData('de', 'speaking');
-        assert.equal(got[0].prompt, 'from ' + PRACTICE + 'de/speaking.json');
-        assert.deepEqual(calls, [PRACTICE + 'de/speaking.json']);
+        assert.equal(got[0].prompt, 'from ' + HUB + 'de/speaking.json');
+        assert.deepEqual(calls, [HUB + 'de/speaking.json']);
         await helpers.fetchCategoryData('de', 'speaking');
         assert.equal(calls.length, 1, 'second call uses the session cache');
         await helpers.fetchCategoryData('de', 'fact');
@@ -593,7 +607,7 @@ test('Daily Strip reads each daily file from its single owner', async (t) => {
             }
         });
         assert.equal(await helpers.fetchCategoryData('es', 'writing'), null);
-        assert.deepEqual(calls, [PRACTICE + 'es/writing.json'], 'COSYdata no longer carries a speaking or writing copy');
+        assert.deepEqual(calls, [HUB + 'es/writing.json'], 'the gateway has no copy of that language file');
 
         const emptyCalls = [];
         const second = setupTestEnvironment({
@@ -1065,7 +1079,7 @@ test('Daily Strip speaking brief: task, exam, timings, follow-ups and band guide
 
     await t.test('the writing tab shows its word target, time limit and its own follow-ups, never the speaking ones', async () => {
         const writing = [{ id: 'en:writing:1', prompt: 'Write a short paragraph about your week.', level: 'A2', curated: true,
-                           task: 'Paragraph', genre: 'Description', exam: 'IELTS', part: 'Part 1',
+                           track: 'general', task: 'Paragraph', genre: 'Description', exam: 'IELTS', part: 'Part 1',
                            word_min: 140, word_max: 190, write_minutes: 40,
                            checklist: ['Each paragraph has one main idea.', 'You gave a reason for your opinion.'],
                            prep_seconds: 30, speak_seconds: 60, follow_ups: ['Why?'] }];
@@ -1172,7 +1186,9 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         comp.renderContent();
         const html = nodes[`#${comp.uniqueId}_panel_speaking`].html;
         assert.ok(html.includes('daily-strip-chip-activity'), 'activity chip');
+        assert.ok(html.includes('daily-strip-chip-activity"><span class="daily-strip-icon"'), 'activity chip uses an inline icon');
         assert.ok(html.includes('Brainstorm'), 'activity label');
+        assert.ok(!html.includes('💡'), 'activity chip no longer uses emoji');
         assert.ok(!html.includes('daily-strip-chip-exam'), 'no exam chip on a general card');
         assert.ok(!html.includes('daily-strip-chip-part'), 'no part chip on a general card');
     });
@@ -1248,8 +1264,9 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
         assert.ok(html.includes('daily-strip-track-btn active" data-track-mode="general"'), 'general mode is active');
         assert.ok(html.includes('daily-strip-level-btn active" data-level="a2" aria-pressed="true"'), 'selected level is pressed');
         assert.ok(html.includes('data-level="a1" aria-pressed="false"'), 'other levels are not pressed');
-        assert.ok(html.includes('aria-label="General course"') && html.includes('aria-label="Exam prep"'), 'emoji buttons keep accessible labels');
-        assert.ok(html.includes('>📖</span>') && html.includes('>📝</span>'), 'general and exam options use the course emojis');
+        assert.ok(html.includes('aria-label="General course"') && html.includes('aria-label="Exam prep"'), 'icon buttons keep accessible labels');
+        assert.ok((html.match(/daily-strip-icon/g) || []).length >= 2, 'general and exam options use inline SVG icons');
+        assert.ok(!html.includes('📖') && !html.includes('📝'), 'the track switch no longer renders emoji');
         assert.ok(html.includes('lang="en"'), 'practice language is marked on the prompt block');
     });
 
@@ -1268,8 +1285,8 @@ test('Daily Strip general-course cards: activity instead of exam', async (t) => 
 });
 
 test('Daily Strip writing brief: task, genre, word target and general-track activity', async (t) => {
-    function mountWriting(items, extraAttrs = {}) {
-        const fakeFetch = async (url) => (url.endsWith('/en/writing.json') ? { ok: true, json: async () => items } : { ok: false, status: 404 });
+    function mountWriting(items, extraAttrs = {}, fetchImpl) {
+        const fakeFetch = fetchImpl || (async (url) => (url.endsWith('/en/writing.json') ? { ok: true, json: async () => items } : { ok: false, status: 404 }));
         const { Component } = setupTestEnvironment({ fetch: fakeFetch });
         const nodes = {};
         const makeNode = () => ({ html: '', addEventListener() {}, classList: { add() {}, remove() {} }, setAttribute() {}, removeAttribute() {},
@@ -1291,10 +1308,18 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
           track: 'exam', exam: 'Cambridge Pre A1 Starters', part: 'Reading & Writing', task: 'Short sentences',
           genre: 'Short sentences', word_min: 10, word_max: 25, write_minutes: 10,
           checklist: ['Every sentence starts with a capital letter.', 'You answered every part of the task.'] },
+        { id: 'en:writing:j0', prompt: 'Journal: this morning. Write three short sentences about your morning.', level: 'A1', curated: true,
+          track: 'journal', task: 'Journal entry', activity: 'journal', genre: 'Journal',
+          word_min: 20, word_max: 40, write_minutes: 10,
+          checklist: ['You wrote in the first person.', 'You used short sentences.'] },
         { id: 'en:writing:g1', prompt: 'Describe your bedroom in five sentences.', level: 'A2', curated: true,
           track: 'general', task: 'Describe your room', activity: 'describe', genre: 'Description',
           word_min: 40, word_max: 70, write_minutes: 15,
           checklist: ['You wrote all the information the task asks for.', 'You joined ideas with and or but.'] },
+        { id: 'en:writing:j1', prompt: 'Journal: today. Write a short entry about what happened and how you felt.', level: 'A2', curated: true,
+          track: 'journal', task: 'Journal entry', activity: 'journal', genre: 'Journal',
+          word_min: 40, word_max: 70, write_minutes: 15,
+          checklist: ['You wrote in the first person.', 'You included what happened and how you felt.'] },
         { id: 'en:writing:e3', prompt: 'Write an essay on remote work.', level: 'B1', curated: true,
           track: 'exam', exam: 'Cambridge B1 Preliminary', part: 'Writing Part 1', task: 'Essay', genre: 'Essay',
           word_min: 90, word_max: 110, write_minutes: 20,
@@ -1364,8 +1389,11 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
         assert.ok(!html.includes('daily-strip-chip-activity'), 'no activity chip');
         assert.ok(!html.includes('Before you finish, check'), 'no self-check list');
         assert.ok(html.includes('40-70 words'), 'the word target stays');
-        assert.ok(!html.includes('daily-strip-track-bar'), 'no track switch at A1');
+        assert.ok(html.includes('daily-strip-track-bar'), 'writing keeps its general/journal switch at A1');
+        assert.ok(html.includes('data-track-mode="general"') && html.includes('data-track-mode="journal"'), 'general and journaling offered');
+        assert.ok(!html.includes('data-track-mode="exam"'), 'no exam option at A1');
         assert.ok(!html.includes('Exams start at A2'), 'no redundant A1 exam note');
+        assert.ok(!html.includes('<textarea') && !html.includes('daily-strip-draft'), 'writing has no text box');
     });
 
     await t.test('B1, B2, C1 and C2 writing cards stay separate', async () => {
@@ -1393,7 +1421,7 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
         }
     });
 
-    await t.test('the writing panel carries the general/exam switch', async () => {
+    await t.test('the writing panel carries the general/journal/exam switch', async () => {
         const { comp, nodes } = mountWriting(writing, { 'data-track': 'general' });
         await new Promise(r => setTimeout(r, 30));
         comp.selectedLevel = 'a2';
@@ -1402,9 +1430,69 @@ test('Daily Strip writing brief: task, genre, word target and general-track acti
 
         const html = nodes[`#${comp.uniqueId}_panel_writing`].html;
         assert.ok(html.includes('daily-strip-track-bar'), 'track switch rendered on writing');
+        assert.ok(html.includes('data-track-mode="general"') && html.includes('data-track-mode="journal"') && html.includes('data-track-mode="exam"'), 'all three modes offered');
         assert.ok(html.includes('daily-strip-track-btn active" data-track-mode="general"'), 'general mode is active');
         assert.ok(html.includes('Describe your bedroom in five sentences.'), 'general card is shown');
         assert.ok(!html.includes('Write four sentences about your family.'), 'exam card is filtered out');
+    });
+
+    await t.test('journaling filters the writing pool and has no text box', async () => {
+        const { comp, nodes } = mountWriting(writing, { 'data-track': 'general' });
+        await new Promise(r => setTimeout(r, 30));
+        comp.selectedLevel = 'a2';
+        comp.writingTrack = 'journal';
+        await comp.loadAllCategories();
+        comp.renderContent();
+
+        const html = nodes[`#${comp.uniqueId}_panel_writing`].html;
+        assert.ok(html.includes('Journal: today.'), 'journal card is shown');
+        assert.ok(!html.includes('Describe your bedroom in five sentences.'), 'general card is filtered out');
+        assert.ok(!html.includes('Write four sentences about your family.'), 'exam card is filtered out');
+        assert.ok(html.includes('daily-strip-track-btn active" data-track-mode="journal"'), 'journal mode is active');
+        assert.ok(!html.includes('daily-strip-track-note'), 'no fallback note when a journal card exists');
+        assert.ok(!html.includes('<textarea') && !html.includes('daily-strip-draft'), 'writing has no text box');
+    });
+
+    await t.test('journaling without journal cards explains the general fallback', async () => {
+        const generalOnly = writing.filter((item) => item.track === 'general');
+        const { comp, nodes } = mountWriting(generalOnly, { 'data-track': 'journal' });
+        await new Promise(r => setTimeout(r, 30));
+        comp.selectedLevel = 'a2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+
+        const html = nodes[`#${comp.uniqueId}_panel_writing`].html;
+        assert.ok(html.includes('Describe your bedroom in five sentences.'), 'general writing card is the fallback');
+        assert.ok(html.includes('daily-strip-track-note'), 'fallback note is visible');
+        assert.ok(html.includes('No journaling cards yet'), 'note explains why the card is general');
+        assert.ok(html.includes('daily-strip-track-btn active" data-track-mode="journal"'), 'journal mode stays selected');
+        assert.ok(!html.includes('Write four sentences about your family.'), 'exam card is not used as a fallback');
+    });
+
+    await t.test('journaling uses the local gateway cards', async () => {
+        const general = writing.find((card) => card.track === 'general' && card.level === 'A2');
+        const journal = {
+            id: 'en:writing:jA201', prompt: 'Journal: today I felt calm.', level: 'A2', curated: true,
+            track: 'journal', task: 'Journal entry', activity: 'journal', genre: 'Journal',
+            word_min: 40, word_max: 70, write_minutes: 15,
+            checklist: ['I wrote in the first person.'],
+            follow_ups: ['What made you feel calm?', 'Where were you?', 'What will you remember?']
+        };
+        const fakeFetch = async (url) => {
+            if (url.endsWith('/en/writing.json')) return { ok: true, json: async () => [general] };
+            if (url.endsWith('/en/journal.json')) return { ok: true, json: async () => [journal] };
+            return { ok: false, status: 404 };
+        };
+        const { comp, nodes } = mountWriting([], { 'data-track': 'journal' }, fakeFetch);
+        await new Promise(r => setTimeout(r, 30));
+        comp.selectedLevel = 'a2';
+        await comp.loadAllCategories();
+        comp.renderContent();
+
+        const html = nodes[`#${comp.uniqueId}_panel_writing`].html;
+        assert.ok(html.includes('Journal: today I felt calm.'), 'the local journal card is selected');
+        assert.ok(!html.includes(general.prompt), 'the general card is not used when a journal card exists');
+        assert.ok(!html.includes('daily-strip-track-note'), 'no fallback note for a real local journal card');
     });
 });
 
@@ -1453,7 +1541,7 @@ test('Daily Strip chrome localization: every language labels its own controls', 
 
     const prompt = (lang, level = 'B2') => [
         { id: `${lang}:speaking:1`, prompt: 'Describe your town.', level, curated: true,
-          exam: 'X', part: 'Part 1', task: 'Talk', prep_seconds: 30, speak_seconds: 90, follow_ups: ['Why?'] },
+          track: 'general', exam: 'X', part: 'Part 1', task: 'Talk', prep_seconds: 30, speak_seconds: 90, follow_ups: ['Why?'] },
         { id: `${lang}:writing:1`, prompt: 'Write about your town.', level, curated: true,
           track: 'exam', exam: 'X', part: 'Part 1', task: 'Essay', genre: 'Essay',
           word_min: 100, word_max: 180, write_minutes: 30, checklist: ['One idea per paragraph.'] },
@@ -1829,7 +1917,7 @@ test('Daily Strip links role-play and interview cards to their COSYgames practic
 
 });
 
-test('the track switch reads the mode from the button, not the emoji span', () => {
+test('the track switch reads the mode from the button, not the icon span', () => {
     const source = fs.readFileSync(path.join(__dirname, '..', 'js', 'daily-strip.js'), 'utf8');
     assert.match(source, /e\.currentTarget\.getAttribute\('data-track-mode'\)/);
     assert.doesNotMatch(source, /e\.target\.getAttribute\('data-track-mode'\)/);
@@ -1843,7 +1931,7 @@ test('all daily languages ship a complete strip dictionary', () => {
         const dict = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'daily', lang, 'strip-ui.json'), 'utf8'));
         assert.ok(Object.keys(dict).length >= 85, `${lang} has the full strip dictionary`);
         assert.ok(dict['strip_activity_role-play'], `${lang} has activity labels`);
-        assert.ok(dict.strip_draft_placeholder, `${lang} has draft labels`);
+        assert.ok(dict.strip_track_journal, `${lang} has the journaling label`);
     }
 });
 
@@ -1855,4 +1943,21 @@ test('daily level buttons stay on one scrollable row and follow-ups are visible'
     assert.match(css, /\.daily-strip-level-bar\s*\{[\s\S]*?flex-wrap:\s*nowrap/);
     assert.match(css, /\.daily-strip-level-bar\s*\{[\s\S]*?overflow-x:\s*auto/);
     assert.doesNotMatch(home, /\.hero-daily-column \.daily-strip-followups\s*\{\s*display:\s*none/);
+});
+
+test('the strip UI cache is invalidated when emoji labels are removed', () => {
+    const source = fs.readFileSync(path.join(__dirname, '..', 'js', 'daily-strip.js'), 'utf8');
+    assert.match(source, /cosy_strip_ui_v6_\$\{lang\}/);
+    assert.doesNotMatch(source, /cosy_strip_ui_v3_/);
+});
+
+test('strip card done state is scoped to language and level', () => {
+    const { helpers, storage } = setupTestEnvironment();
+    const today = helpers.getTodayKey();
+    helpers.markTabDone('speaking', true, 'en.a2');
+    assert.equal(helpers.isTabDone('speaking', 'en.a2'), true);
+    assert.equal(helpers.isTabDone('speaking', 'el.a1'), false);
+    assert.deepEqual(Array.from(helpers.getDoneTabs('en.a2')), ['speaking']);
+    assert.ok(storage.has(`cosy.dailyDone.${today}.en.a2`));
+    assert.ok(!storage.has(`cosy.dailyDone.${today}`));
 });

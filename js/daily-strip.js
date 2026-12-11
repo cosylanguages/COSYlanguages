@@ -2,10 +2,9 @@
  * COSYlanguages Daily Strip Component Engine
  * File: js/daily-strip.js
  *
- * Integrated with COSYpractice (https://cosylanguages.github.io/COSYpractice/):
- * - Unified day streak (`cosy-streak`, `practice_streak`)
- * - Direct deep-link launchers to interactive practice modules
- * - Daily Challenge sync matching COSYpractice's 7-day schedule
+ * The daily cards this strip renders (speaking, writing and fun fact) live in
+ * this repository under data/daily/<lang>/. COSYpractice compatibility remains
+ * limited to shared streak keys and deep links into its separate practice library.
  */
 
 (function () {
@@ -31,6 +30,7 @@
         write: '<path d="M4 20l4-1 10-10-3-3L5 16l-1 4z"/><path d="M13 6l3 3"/>',
         fact: '<path d="M9 18h6M10 21h4"/><path d="M8 14a5 5 0 1 1 8 0c-.8.8-1.3 1.7-1.4 3H9.4c-.1-1.3-.6-2.2-1.4-3z"/>',
         book: '<path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',
+        notebook: '<path d="M6 3h12v18H6z"/><path d="M9 7h6M9 11h6M9 15h4"/><path d="M4 6h2M4 10h2M4 14h2M4 18h2"/>',
         palette: '<path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 0-4H12a2 2 0 0 1 0-4h4a5 5 0 0 0 5-5c0-3-4-5-9-5z"/><circle cx="7.5" cy="10" r=".8"/><circle cx="10" cy="6.5" r=".8"/><circle cx="15" cy="7" r=".8"/>',
         chat: '<path d="M4 5h16v10H9l-5 4V5z"/><path d="M8 9h8M8 12h5"/>',
         link: '<path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/>',
@@ -50,7 +50,6 @@
         return `<span class="daily-strip-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">${svg}</svg></span>`;
     }
 
-    const COSY_PRACTICE_BASE = 'https://cosylanguages.github.io/COSYpractice/';
     const COSY_HUB_DATA_BASE = (typeof window !== 'undefined' && window.COSY_DAILY_DATA_BASE) || 'https://cosylanguages.github.io/COSYlanguages/data/daily/';
     const COSY_UI_BASE = (typeof window !== 'undefined' && window.COSY_DAILY_UI_BASE) || 'https://cosylanguages.github.io/COSYlanguages/data/ui/';
     const COSY_DAILY_BOARD_URL = 'https://cosylanguages.github.io/COSYlanguages/daily/';
@@ -60,21 +59,20 @@
     // for the session left the strip empty after a deploy until the tab was closed.
     const missingCalendarKeys = new Set();
 
-    // Each daily file has exactly one owner: COSYpractice publishes the speaking and
-    // writing prompts, this repository publishes the fun facts. COSYdata holds the
-    // vocabulary calendars only, so it is not a fallback for any of them.
+    // All three daily tabs are owned here. COSYpractice keeps a separate daily
+    // library with its own cards, so it is not a fallback for this strip.
     const DAILY_SOURCES = {
-        speaking: [COSY_PRACTICE_BASE + 'data/daily/'],
-        writing: [COSY_PRACTICE_BASE + 'data/daily/'],
+        speaking: [COSY_HUB_DATA_BASE],
+        writing: [COSY_HUB_DATA_BASE],
         facts: [COSY_HUB_DATA_BASE]
     };
 
     // Every tab a strip can show. A host picks and orders them with data-slots="word,phrasal-verb";
     // without it a strip shows the default four below. `calendar` names the COSYdata calendar slot a tab reads.
     const TAB_REGISTRY = {
-        speaking: { id: 'speaking', label: 'Speaking Prompt', labelKey: 'strip_tab_speaking', icon: 'speak' },
-        writing: { id: 'writing', label: 'Writing Prompt', labelKey: 'strip_tab_writing', icon: 'write' },
-        fact: { id: 'fact', label: 'Fun Fact', labelKey: 'strip_tab_fact', icon: 'fact' },
+        speaking: { id: 'speaking', label: 'Speaking prompt', labelKey: 'strip_tab_speaking', icon: 'speak' },
+        writing: { id: 'writing', label: 'Writing prompt', labelKey: 'strip_tab_writing', icon: 'write' },
+        fact: { id: 'fact', label: 'Fun fact', labelKey: 'strip_tab_fact', icon: 'fact' },
         word: { id: 'word', label: 'Word of the Day', labelKey: 'strip_tab_word', icon: 'book', calendar: 'word' },
         noun: { id: 'noun', label: 'Noun of the Day', labelKey: 'strip_tab_noun', icon: 'book', calendar: 'noun' },
         adjective: { id: 'adjective', label: 'Adjective of the Day', labelKey: 'strip_tab_adjective', icon: 'palette', calendar: 'adjective' },
@@ -133,9 +131,18 @@
         return parseInt(localStorage.getItem('cosy_total_points') || '0', 10);
     }
 
-    function getDoneTabs() {
+    function dailyDoneScope(lang, level) {
+        return `${lang || 'en'}.${normalizeBand(level) || 'a1'}`;
+    }
+
+    function dailyDoneKey(scope) {
+        const suffix = scope ? `.${String(scope).trim().toLowerCase().replace(/[^a-z0-9._-]+/g, '-')}` : '';
+        return `cosy.dailyDone.${getTodayKey()}${suffix}`;
+    }
+
+    function getDoneTabs(scope) {
         try {
-            const raw = localStorage.getItem(`cosy.dailyDone.${getTodayKey()}`);
+            const raw = localStorage.getItem(dailyDoneKey(scope));
             const ids = raw ? JSON.parse(raw) : [];
             return Array.isArray(ids) ? ids : [];
         } catch (e) {
@@ -143,28 +150,28 @@
         }
     }
 
-    function setDoneTabs(ids) {
+    function setDoneTabs(ids, scope) {
         try {
-            localStorage.setItem(`cosy.dailyDone.${getTodayKey()}`, JSON.stringify(ids));
+            localStorage.setItem(dailyDoneKey(scope), JSON.stringify(ids));
         } catch (e) {
             // Ignore storage quota or privacy-mode errors
         }
-        document.dispatchEvent(new CustomEvent('cosyDailyProgress', { detail: { date: getTodayKey(), doneIds: ids.slice() } }));
+        document.dispatchEvent(new CustomEvent('cosyDailyProgress', { detail: { date: getTodayKey(), scope: scope || null, doneIds: ids.slice() } }));
     }
 
-    function isTabDone(id) {
-        return getDoneTabs().indexOf(id) !== -1;
+    function isTabDone(id, scope) {
+        return getDoneTabs(scope).indexOf(id) !== -1;
     }
 
-    function markTabDone(id, done) {
-        const ids = getDoneTabs();
+    function markTabDone(id, done, scope) {
+        const ids = getDoneTabs(scope);
         const at = ids.indexOf(id);
         if (done === false) {
             if (at !== -1) ids.splice(at, 1);
         } else if (at === -1) {
             ids.push(id);
         }
-        setDoneTabs(ids);
+        setDoneTabs(ids, scope);
         return ids;
     }
 
@@ -176,7 +183,7 @@
     }
 
     async function fetchCategoryData(lang, category) {
-        const cacheKey = `cosy_daily_${lang}_${category}`;
+        const cacheKey = `cosy_daily_v12_${lang}_${category}`;
         try {
             const cached = sessionStorage.getItem(cacheKey);
             if (cached) {
@@ -205,6 +212,36 @@
             } catch (err) {
                 // Try the next location; the caller falls back to built-in prompts if none has data
             }
+        }
+        return null;
+    }
+
+    // Journaling belongs to this gateway, not to the exam/general writing bank.
+    async function fetchJournalData(lang) {
+        const cacheKey = `cosy_journal_v11_${lang}`;
+        try {
+            const cached = sessionStorage.getItem(cacheKey);
+            if (cached) {
+                return JSON.parse(cached);
+            }
+        } catch (e) {
+            // Ignore sessionStorage access errors
+        }
+
+        try {
+            const res = await fetch(`${COSY_HUB_DATA_BASE}${lang}/journal.json`);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const data = await res.json();
+            if (Array.isArray(data) && data.length > 0) {
+                try {
+                    sessionStorage.setItem(cacheKey, JSON.stringify(data));
+                } catch (e) {
+                    // Ignore storage quota errors
+                }
+                return data;
+            }
+        } catch (err) {
+            // The note above the card explains the fallback when this file is unavailable
         }
         return null;
     }
@@ -245,7 +282,7 @@
     const UI_DICTIONARY_LANGS = ['en', 'fr', 'it', 'ru', 'el'];
     const STRIP_UI_LANGS = ['de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
     async function fetchUiDictionary(lang) {
-        const cacheKey = `cosy_strip_ui_v3_${lang}`;
+        const cacheKey = `cosy_strip_ui_v6_${lang}`;
         try {
             const cached = sessionStorage.getItem(cacheKey);
             if (cached) return JSON.parse(cached);
@@ -424,6 +461,25 @@
         identify: 'Identify'
     };
 
+    const ACTIVITY_ICONS = {
+        brainstorm: 'fact',
+        analyse: 'eye',
+        describe: 'speak',
+        compare: 'ruler',
+        discuss: 'chat',
+        narrate: 'book',
+        'role-play': 'palette',
+        'problem-solving': 'puzzle',
+        interview: 'chat',
+        plan: 'ruler',
+        present: 'speak',
+        identify: 'eye'
+    };
+
+    function activityIcon(key) {
+        return icon(ACTIVITY_ICONS[key] || 'spark');
+    }
+
     // "45s", "1 min 30s", "2 min" — speaking times are stored in seconds.
     function formatDuration(seconds) {
         const total = Math.max(0, Math.round(Number(seconds) || 0));
@@ -433,7 +489,7 @@
         return rest ? `${minutes} min ${rest}s` : `${minutes} min`;
     }
 
-    // Offline last resort: one English prompt per CEFR band. The real prompts live in COSYpractice (data/daily),
+    // Offline last resort: one English prompt per CEFR band. The real prompts live in this repository (data/daily),
     // so this is only used when every fetch fails.
     const BUILT_IN_PROMPTS = {
         speaking: {
@@ -455,7 +511,7 @@
     };
 
     const BAND_ORDER = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
-    // These languages teach the general course only; COSYpractice keeps no exam cards for them.
+    // These languages teach the general course only; this gateway keeps no exam cards for them.
     const GENERAL_ONLY_DAILY = new Set(['hy', 'ka', 'tt', 'ba', 'cv', 'br']);
     const LEVEL_LABELS = { 'a1': 'A1', 'a2': 'A2', 'b1': 'B1', 'b2': 'B2', 'c1': 'C1', 'c2': 'C2' };
     // Two-level values were the old filter. They are migrated to their lower level so a
@@ -537,10 +593,23 @@
         // A1 is general-only. If the pool has no general card, return nothing rather
         // than falling back to an exam card. Above A1 the track filter keeps its old
         // forgiving fallback so a sparse level still shows a prompt.
-        if (track === 'general' || track === 'exam') {
-            const byTrack = items.filter((it) => (it && it.track === 'general' ? 'general' : 'exam') === track);
+        if (track === 'general' || track === 'journal' || track === 'exam') {
+            const byTrack = items.filter((it) => {
+                const itemTrack = it && it.track === 'journal' ? 'journal'
+                    : it && (it.track === 'exam' || (!it.track && (it.exam || it.part || it.task))) ? 'exam'
+                    : 'general';
+                return itemTrack === track;
+            });
             if (byTrack.length > 0) items = byTrack;
-            else if (normalizeBand(selectedLevel) === 'a1') return null;
+            else if (track === 'journal') {
+                // Journaling is writing-only. If the bank has no journal card yet, fall
+                // back to general writing rather than an exam task.
+                const generalOnly = items.filter((it) => it && it.track === 'general');
+                if (generalOnly.length === 0) return null;
+                items = generalOnly;
+            } else {
+                return null;
+            }
         }
         const norm = normalizeBand(selectedLevel) || 'a1';
         const start = Math.max(0, BAND_ORDER.indexOf(norm));
@@ -566,7 +635,7 @@
     }
 
     // Last-resort content when no data file could be fetched. Real content comes from the data files
-    // (COSYpractice for prompts, the hub for facts, COSYdata for vocabulary), never from this function.
+    // (this gateway for daily prompts and facts, COSYdata for vocabulary), never from this function.
     function getLocalFallback(lang, category, selectedLevel, dayIdx) {
         const lvl = normalizeBand(selectedLevel) || 'a1';
         if (category === 'fact') {
@@ -677,7 +746,9 @@
             review: Boolean(item.review),
             slotLevel: item.slotLevel || '',
             // exam-style speaking scaffolding; all optional so older cached prompts still render
-            track: item.track === 'general' ? 'general' : 'exam',
+            track: item.track === 'journal' ? 'journal'
+                : (item.track === 'exam' || (!item.track && (item.exam || item.part || item.task))) ? 'exam'
+                : 'general',
             exam: item.exam || '',
             part: item.part || '',
             task: item.task || '',
@@ -718,6 +789,7 @@
             // two-mode switch in the speaking and writing panels writes the same
             // value back to storage, so the choice follows the learner across pages.
             this.track = this.resolveTrack();
+            this.writingTrack = this.resolveWritingTrack();
             this.categoryData = {};
             this.bandGuide = null;
             this.destroyed = false;
@@ -731,6 +803,27 @@
                 || 'general').toLowerCase();
             if (GENERAL_ONLY_DAILY.has(this.lang)) return 'general';
             return ['general', 'exam'].includes(trk) ? trk : 'general';
+        }
+
+        // Writing has its own switch because journaling is a writing mode, not a
+        // speaking mode. The old cosy.dailyTrack key remains the fallback, so an
+        // exam/general choice made before this change still carries over.
+        writingTrackForLevel() {
+            const track = this.writingTrack || 'general';
+            if (track === 'exam' && (normalizeBand(this.selectedLevel) === 'a1' || GENERAL_ONLY_DAILY.has(this.lang))) {
+                return 'general';
+            }
+            return track;
+        }
+
+        resolveWritingTrack() {
+            const trk = (this.container.getAttribute('data-writing-track')
+                || this.container.getAttribute('data-track')
+                || localStorage.getItem('cosy.dailyWritingTrack')
+                || localStorage.getItem('cosy.dailyTrack')
+                || 'general').toLowerCase();
+            if (GENERAL_ONLY_DAILY.has(this.lang)) return trk === 'journal' ? 'journal' : 'general';
+            return ['general', 'journal', 'exam'].includes(trk) ? trk : 'general';
         }
 
         destroy() {
@@ -773,7 +866,7 @@
         renderShell() {
             const currentStreak = getUnifiedStreak();
             const isDoneToday = isPracticeDoneToday();
-            const doneCount = this.tabs.filter(tab => isTabDone(tab.id)).length;
+            const doneCount = this.tabs.filter(tab => isTabDone(tab.id, this.currentDoneScope())).length;
             const progressPct = this.tabs.length ? Math.round((doneCount / this.tabs.length) * 100) : 0;
 
             this.container.classList.add('daily-strip-container');
@@ -957,6 +1050,10 @@
             this.bandGuide = await fetchBandGuide(this.lang);
         }
 
+        currentDoneScope() {
+            return dailyDoneScope(this.lang, this.selectedLevel);
+        }
+
         // Tab labels are resolved at render time, not at module load: the i18n engine
         // fills the dictionary asynchronously, after this file is parsed.
         tabLabel(tab) {
@@ -1007,15 +1104,25 @@
                     }
                 }
 
-                // Data files first (COSYpractice prompts, hub facts, COSYdata vocabulary), built-in last resort after
+                // Data files first (local gateway prompts and facts, COSYdata vocabulary), built-in last resort after
                 const isPrompt = config.id === 'speaking' || config.id === 'writing';
                 const levelAware = isPrompt;
-                const pickFrom = (list) => (levelAware
-                    ? pickItemForLevel(list, this.selectedLevel, dayIdx,
-                        normalizeBand(this.selectedLevel) === 'a1' ? 'general' : this.track)
-                    : list[dayIdx % list.length]);
+                const pickFrom = (list) => {
+                    if (!levelAware) return list[dayIdx % list.length];
+                    const track = config.id === 'writing'
+                        ? this.writingTrackForLevel()
+                        : normalizeBand(this.selectedLevel) === 'a1' ? 'general' : this.track;
+                    return pickItemForLevel(list, this.selectedLevel, dayIdx, track);
+                };
                 let rawItem = null;
-                const remoteList = await fetchCategoryData(this.lang, config.id);
+                let remoteList = await fetchCategoryData(this.lang, config.id);
+                if (config.id === 'writing' && this.writingTrackForLevel() === 'journal') {
+                    const journalList = await fetchJournalData(this.lang);
+                    if (journalList && journalList.length > 0) {
+                        // Local journaling cards take precedence over any remote copy.
+                        remoteList = [...journalList, ...(remoteList || []).filter((item) => item.track !== 'journal')];
+                    }
+                }
                 if (remoteList && remoteList.length > 0) rawItem = pickFrom(remoteList);
                 if (!rawItem) {
                     const list = getLocalFallback(this.lang, config.id, this.selectedLevel, dayIdx);
@@ -1061,23 +1168,38 @@
                         ${levelsLimited}
                     </div>
                 ` : '';
-                // Exam prep and general courses are different audiences. The switch
-                // only appears on the two prompt tabs; vocabulary cards have no track.
-                const showTrackBar = (tab.id === 'speaking' || tab.id === 'writing')
-                    && normalizeBand(this.selectedLevel) !== 'a1'
-                    && !GENERAL_ONLY_DAILY.has(this.lang);
-                const trackOptions = [
-                    { id: 'general', emoji: '📖', label: t('strip_track_general', 'General course') },
-                    { id: 'exam', emoji: '📝', label: t('strip_track_exam', 'Exam prep') }
-                ];
+                // Writing has three modes: general course, journaling and exam prep.
+                // Speaking keeps general/exam; A1 and the general-only languages have no exam.
+                const isWritingTab = tab.id === 'writing';
+                const activeTrack = isWritingTab ? this.writingTrackForLevel() : this.track;
+                const showTrackBar = isWritingTab
+                    || (tab.id === 'speaking'
+                        && normalizeBand(this.selectedLevel) !== 'a1'
+                        && !GENERAL_ONLY_DAILY.has(this.lang));
+                const canExam = !GENERAL_ONLY_DAILY.has(this.lang)
+                    && normalizeBand(this.selectedLevel) !== 'a1';
+                const trackOptions = isWritingTab
+                    ? [
+                        { id: 'general', icon: 'book', label: t('strip_track_general', 'General course'), shortLabel: t('strip_track_general_short', 'General') },
+                        { id: 'journal', icon: 'notebook', label: t('strip_track_journal', 'Journaling'), shortLabel: t('strip_track_journal_short', 'Journal') },
+                        ...(canExam ? [{ id: 'exam', icon: 'write', label: t('strip_track_exam', 'Exam prep'), shortLabel: t('strip_track_exam_short', 'Exam') }] : [])
+                    ]
+                    : [
+                        { id: 'general', icon: 'book', label: t('strip_track_general', 'General course'), shortLabel: t('strip_track_general_short', 'General') },
+                        ...(canExam ? [{ id: 'exam', icon: 'write', label: t('strip_track_exam', 'Exam prep'), shortLabel: t('strip_track_exam_short', 'Exam') }] : [])
+                    ];
                 const trackBarHTML = showTrackBar ? `
                     <div class="daily-strip-level-bar daily-strip-track-bar" role="group" aria-label="${this.escapeHTML(t('strip_track_filter', 'Card track'))}">
                         <span class="daily-strip-level-label">${this.escapeHTML(t('strip_track_label', 'Track'))}</span>
                         ${trackOptions.map((option) => `
-                            <button type="button" class="daily-strip-level-btn daily-strip-track-btn ${this.track === option.id ? 'active' : ''}" data-track-mode="${option.id}" aria-pressed="${this.track === option.id}" aria-label="${this.escapeHTML(option.label)}" title="${this.escapeHTML(option.label)}"><span aria-hidden="true">${option.emoji}</span></button>
+                            <button type="button" class="daily-strip-level-btn daily-strip-track-btn ${activeTrack === option.id ? 'active' : ''}" data-track-mode="${option.id}" aria-pressed="${activeTrack === option.id}" aria-label="${this.escapeHTML(option.label)}" title="${this.escapeHTML(option.label)}">${icon(option.icon)}<span class="daily-strip-track-text">${this.escapeHTML(option.shortLabel || option.label)}</span></button>
                         `).join('')}
                     </div>
                 ` : '';
+
+                const trackNoteHTML = isWritingTab && activeTrack === 'journal' && item.raw && item.track !== 'journal'
+                    ? `<p class="daily-strip-track-note" role="status">${icon('notebook')}<span>${this.escapeHTML(t('strip_track_journal_empty', 'No journaling cards yet for this level — showing a general writing prompt.'))}</span></p>`
+                    : '';
 
                 // Writing shows only the word target and the time limit; speaking keeps the
                 // speaking timer. The prompt carries the task, so exam, part, task and genre
@@ -1085,14 +1207,8 @@
                 const chips = [];
                 const isSpeaking = tab.id === 'speaking';
                 const isWriting = tab.id === 'writing';
-                const draftId = `${this.uniqueId}_draft_${tab.id}`;
-                const draftKey = `cosy.dailyDraft.${this.lang}.${(item.raw && item.raw.id) || item.text.slice(0, 60)}`;
-                const draftHTML = isWriting ? `
-                    <label class="daily-strip-draft-label" for="${draftId}">${this.escapeHTML(t('strip_draft_label', 'Your draft'))}</label>
-                    <textarea id="${draftId}" class="daily-strip-draft" rows="5" placeholder="${this.escapeHTML(t('strip_draft_placeholder', 'Write your answer here. It stays in this browser.'))}"></textarea>
-                ` : '';
                 // General-course cards practise the skill for its own sake: show the activity instead of an exam.
-                if (isSpeaking && !item.exam && item.activity && normalizeBand(this.selectedLevel) !== 'a1') chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${this.escapeHTML(this.activityLabel(ACTIVITY_LABELS, 'strip_activity_', item.activity))}</span>`);
+                if (isSpeaking && !item.exam && item.activity && normalizeBand(this.selectedLevel) !== 'a1') chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${activityIcon(item.activity)} ${this.escapeHTML(this.activityLabel(ACTIVITY_LABELS, 'strip_activity_', item.activity))}</span>`);
                 if (isSpeaking && item.speakSeconds) chips.push(`<span class="daily-strip-chip">${icon('speak')} ${this.escapeHTML(chrome.speak)} ${this.escapeHTML(formatDuration(item.speakSeconds))}</span>`);
                 if (isWriting && (item.wordMin || item.wordMax)) {
                     const target = item.wordMin && item.wordMax
@@ -1103,7 +1219,7 @@
                 if (isWriting && item.writeMinutes) chips.push(`<span class="daily-strip-chip">${icon('clock')} ${this.escapeHTML(item.writeMinutes)} min</span>`);
                 const chipsHTML = chips.length ? `<div class="daily-strip-chips">${chips.join('')}</div>` : '';
 
-                // Both prompt tabs can carry follow-ups: speaking answers them aloud, writing uses them to extend the draft.
+                // Both prompt tabs can carry follow-ups: speaking answers them aloud, writing uses them after writing.
                 const followUpsHTML = (isSpeaking || isWriting) && item.followUps.length ? `
                     <div class="daily-strip-followups">
                         <span class="daily-strip-followups-label">${this.escapeHTML(chrome.followUps)}</span>
@@ -1132,17 +1248,17 @@
                 const revealHTML = isVocab
                     ? `<button type="button" class="daily-strip-reveal-btn" data-target="${answerId}" aria-expanded="${this.recall ? 'false' : 'true'}" aria-label="${this.escapeHTML(this.recall ? t('strip_show_answer', 'Show answer') : t('strip_hide_answer', 'Hide answer'))}" title="${this.escapeHTML(this.recall ? t('strip_show_answer', 'Show answer') : t('strip_hide_answer', 'Hide answer'))}">${this.recall ? `${icon('eye')} ${this.escapeHTML(t('strip_show_answer', 'Show answer'))}` : `${icon('eyeOff')} ${this.escapeHTML(t('strip_hide_answer', 'Hide answer'))}`}</button>`
                     : '';
-                const tabDone = isTabDone(tab.id);
+                const tabDone = isTabDone(tab.id, this.currentDoneScope());
                 const speakText = [item.text, item.definition].filter(Boolean).join('. ').slice(0, 500);
                 const gameLink = isSpeaking ? gamePracticeLink(item, this.lang) : null;
 
 
                 panel.innerHTML = `
                     ${levelBarHTML ? `<div class="daily-strip-filters">${levelBarHTML}${trackBarHTML}</div>` : ''}
+                    ${trackNoteHTML}
                     ${chipsHTML}
                     <div class="daily-strip-content-main" lang="${this.lang}">
                         <p class="daily-strip-prompt">${this.escapeHTML(item.text)}</p>
-                        ${draftHTML}
                         ${revealHTML}
                         ${answerBlockHTML}
                         ${followUpsHTML}
@@ -1175,16 +1291,26 @@
                     });
                 }
 
-                // Bind the exam/general track switch.
+                // Bind the track switch. Writing stores its own mode, so choosing
+                // journaling does not silently change how the speaking tab behaves.
                 if (showTrackBar) {
                     panel.querySelectorAll('.daily-strip-track-btn').forEach(btn => {
                         btn.addEventListener('click', async (e) => {
                             const next = e.currentTarget.getAttribute('data-track-mode');
-                            if (!['general', 'exam'].includes(next) || next === this.track) return;
-                            this.track = next;
-                            try {
-                                localStorage.setItem('cosy.dailyTrack', next);
-                            } catch (err) {}
+                            const allowed = isWritingTab ? ['general', 'journal', 'exam'] : ['general', 'exam'];
+                            const current = isWritingTab ? this.writingTrackForLevel() : this.track;
+                            if (!allowed.includes(next) || next === current) return;
+                            if (isWritingTab) {
+                                this.writingTrack = next;
+                                try {
+                                    localStorage.setItem('cosy.dailyWritingTrack', next);
+                                } catch (err) {}
+                            } else {
+                                this.track = next;
+                                try {
+                                    localStorage.setItem('cosy.dailyTrack', next);
+                                } catch (err) {}
+                            }
                             await this.loadAllCategories();
                             this.renderContent();
                         });
@@ -1236,15 +1362,16 @@
                 const cardDoneBtn = panel.querySelector('.daily-strip-card-done');
                 if (cardDoneBtn) {
                     cardDoneBtn.addEventListener('click', () => {
-                        const next = !isTabDone(tab.id);
-                        markTabDone(tab.id, next);
+                        const scope = this.currentDoneScope();
+                        const next = !isTabDone(tab.id, scope);
+                        markTabDone(tab.id, next, scope);
                         cardDoneBtn.classList.toggle('completed', next);
                         cardDoneBtn.setAttribute('aria-pressed', String(next));
                         cardDoneBtn.textContent = next
                             ? `✓ ${t('strip_card_done', 'Done')}`
                             : `○ ${t('strip_card_mark_done', 'Mark done')}`;
                         this.updateProgressUI();
-                        if (this.tabs.every(itemTab => isTabDone(itemTab.id))) this.handleMarkDone();
+                        if (this.tabs.every(itemTab => isTabDone(itemTab.id, scope))) this.handleMarkDone();
                     });
                 }
 
@@ -1259,18 +1386,6 @@
                         utterance.lang = tags[this.lang] || 'en-US';
                         utterance.rate = 0.9;
                         window.speechSynthesis.speak(utterance);
-                    });
-                }
-
-                // Writing practice stays in the browser: the draft is restored from localStorage.
-                const draftEl = panel.querySelector('.daily-strip-draft');
-                if (draftEl) {
-                    try {
-                        const saved = localStorage.getItem(draftKey);
-                        if (saved) draftEl.value = saved;
-                    } catch (error) {}
-                    draftEl.addEventListener('input', () => {
-                        try { localStorage.setItem(draftKey, draftEl.value); } catch (error) {}
                     });
                 }
 
@@ -1335,7 +1450,7 @@
         }
 
         updateProgressUI() {
-            const done = this.tabs.filter(tab => isTabDone(tab.id)).length;
+            const done = this.tabs.filter(tab => isTabDone(tab.id, this.currentDoneScope())).length;
             const percent = this.tabs.length ? Math.round((done / this.tabs.length) * 100) : 0;
             const fill = this.container.querySelector('.daily-strip-progress-fill');
             if (fill) fill.setAttribute('stroke-dasharray', `${percent} 100`);
@@ -1381,6 +1496,7 @@
             if (stored) this.selectedLevel = stored;
             this.clampLevelToLanguage();
             this.track = this.resolveTrack();
+            this.writingTrack = this.resolveWritingTrack();
             if (!await this.loadDailyUi() || this.destroyed) return;
             this.renderShell();
             this.bindDomEvents();
@@ -1436,6 +1552,7 @@
         calendarLevelPreference,
         pickCalendarCard,
         fetchCategoryData,
+        fetchJournalData,
         fetchBandGuide,
         fetchUiDictionary,
         getDoneTabs,
