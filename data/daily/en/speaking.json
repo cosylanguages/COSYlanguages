@@ -8023,9 +8023,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What decision about higher education are you describing?",
-      "Which factor shaped the outcome most?",
-      "What did the decision reveal about access to education?"
+      "What was the decision, and who made it?",
+      "Which factor mattered most in the outcome?",
+      "What did the story show about access to education?"
     ]
   },
   {
@@ -8119,9 +8119,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which assumption behind lifelong learning is most questionable?",
+      "Which assumption behind lifelong learning do you find most questionable?",
       "Who benefits most from lifelong learning, and who is left out?",
-      "What would a critic who says learning is mainly for the young say?"
+      "How would you answer someone who says learning is mainly for the young?"
     ]
   },
   {
@@ -8215,9 +8215,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What decision about online education are you describing?",
+      "What was the decision, and who made it?",
       "Which factor shaped the online education decision most?",
-      "What did the decision reveal about who benefits from online learning?"
+      "What did the story show about who benefits from online learning?"
     ]
   },
   {
@@ -8263,9 +8263,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which question about fast fashion reveals most about your priorities?",
+      "Which question about fast fashion would tell you most about the industry?",
       "How has fast fashion changed what people wear?",
-      "What would a critic who says consumers are responsible say?"
+      "How would you answer someone who says consumers are responsible?"
     ]
   },
   {
@@ -8407,9 +8407,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What decision about public broadcasting are you describing?",
+      "What was the controversial decision, and who made it?",
       "Which factor shaped the broadcasting decision most?",
-      "What did the decision reveal about independence and funding?"
+      "What did the story show about independence and funding?"
     ]
   },
   {
@@ -8455,9 +8455,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which question about cultural funding reveals most about your priorities?",
+      "Which question about cultural funding would tell you most?",
       "How should public money be divided between popular and experimental culture?",
-      "What would a critic who says culture should fund itself say?"
+      "How would you answer someone who says culture should fund itself?"
     ]
   },
   {
@@ -8503,9 +8503,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which assumption behind data harvesting is most questionable?",
+      "Which assumption about data harvesting do you find most questionable?",
       "Who benefits most from data harvesting, and who is left out?",
-      "What would a critic who says data sharing is harmless say?"
+      "How would you answer someone who says data sharing is harmless?"
     ]
   },
   {
@@ -8535,9 +8535,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which factor behind universal basic income is most often overlooked?",
+      "Which argument for universal basic income is most often overlooked?",
       "How would it change the meaning of work?",
-      "What would a critic who says it is unaffordable say?"
+      "How would you answer someone who says it is unaffordable?"
     ]
   },
   {
@@ -8590,7 +8590,7 @@
   },
   {
     "id": "en:speaking:c1g42",
-    "prompt": "Tell the story of a decision a doctor or hospital made about antibiotic use. What shaped the outcome, and what did it reveal?",
+    "prompt": "Tell the story of a decision a doctor or hospital made about prescribing antibiotics. What shaped the outcome, and what did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8599,9 +8599,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What decision about antibiotic resistance are you describing?",
+      "What was the decision, and who made it?",
       "Which factor shaped the antibiotic decision most?",
-      "What did the decision reveal about collective action?"
+      "What did the story show about responsibility for antibiotic use?"
     ]
   },
   {
@@ -8868,9 +8868,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Which conflict in platform monopolies is deeper than market share?",
+      "Which conflict in platform monopolies goes deeper than market share?",
       "How should competition policy address control over infrastructure and data?",
-      "What would a critic who says platforms face strong competition say?"
+      "How would you answer someone who says platforms face strong competition?"
     ]
   },
   {
@@ -8955,7 +8955,7 @@
     "follow_ups": [
       "Which ethical tension in autonomous weapons is hardest to resolve, and why?",
       "How should responsibility be assigned when a machine selects a target?",
-      "What would a critic who says autonomous weapons can be more humane say?"
+      "How would you answer someone who says autonomous weapons can be more humane?"
     ]
   },
   {
@@ -9006,7 +9006,7 @@
     "follow_ups": [
       "Which conflict over historical memory is deepest in contemporary society?",
       "How should a society decide which memories to preserve publicly?",
-      "What would a critic who says memory should be left to historians say?"
+      "How would you answer someone who says memory should be left to historians?"
     ]
   },
   {
@@ -9040,7 +9040,7 @@
     "follow_ups": [
       "Which part of aesthetic value is a personal responsibility, and which is collective?",
       "How should public funding decide what aesthetic value to support?",
-      "What would a critic who says beauty is entirely subjective say?"
+      "How would you answer someone who says beauty is entirely subjective?"
     ]
   },
   {
@@ -9057,7 +9057,7 @@
     "follow_ups": [
       "Which assumption about institutional trust is most fragile?",
       "What can rules do to rebuild trust, and what can they not do?",
-      "What would a critic who says trust is earned by performance, not rules, say?"
+      "How would you answer someone who says trust is earned by performance, not rules?"
     ]
   },
   {
@@ -9108,7 +9108,7 @@
     "follow_ups": [
       "Which change in intimacy most needs public attention, and why?",
       "How should policy protect vulnerable people without regulating private life?",
-      "What would a critic who says intimacy should stay outside policy say?"
+      "How would you answer someone who says intimacy should stay outside policy?"
     ]
   },
   {
@@ -9140,9 +9140,9 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which conflict in the tragedy of the commons is deeper than resource scarcity?",
+      "Which conflict in the tragedy of the commons goes deeper than resource scarcity?",
       "How should communities govern shared resources without heavy enforcement?",
-      "What would a critic who says the tragedy is overstated say?"
+      "How would you answer someone who says the tragedy is overstated?"
     ]
   },
   {
@@ -9176,7 +9176,7 @@
     "follow_ups": [
       "Which part of nostalgia is a personal responsibility, and which is collective?",
       "How should politics use nostalgia without distorting history?",
-      "What would a critic who says nostalgia is mostly harmless say?"
+      "How would you answer someone who says nostalgia is mostly harmless?"
     ]
   },
   {
@@ -9193,7 +9193,7 @@
     "follow_ups": [
       "Which ethical problem in storytelling cannot be solved by better rules?",
       "How should storytellers balance truth with the need to engage an audience?",
-      "What would a critic who says stories should be free of moral limits say?"
+      "How would you answer someone who says stories should be free of moral limits?"
     ]
   },
   {
@@ -9244,7 +9244,7 @@
     "follow_ups": [
       "Which part of the moral status of animals most justifies public policy?",
       "How should policy balance animal welfare with human livelihoods?",
-      "What would a critic who says animal suffering matters less than human needs say?"
+      "How would you answer someone who says animal suffering matters less than human needs?"
     ]
   },
   {
@@ -9261,7 +9261,7 @@
     "follow_ups": [
       "Which consequence of the changing distribution of attention deserves most attention?",
       "How should institutions compete for attention without degrading public discourse?",
-      "What would a critic who says attention is a private matter say?"
+      "How would you answer someone who says attention is a private matter?"
     ]
   },
   {
@@ -9276,9 +9276,9 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which conflict in the future of friendship is deeper than technology?",
+      "Which conflict in the future of friendship goes deeper than technology?",
       "How has the meaning of friendship changed with digital contact?",
-      "What would a critic who says friendship is not a public issue say?"
+      "How would you answer someone who says friendship is not a public issue?"
     ]
   },
   {
@@ -9312,7 +9312,7 @@
     "follow_ups": [
       "Which part of the ethics of prediction is a personal responsibility, and which is collective?",
       "How should institutions use predictions without treating them as certainties?",
-      "What would a critic who says prediction is too unreliable to govern say?"
+      "How would you answer someone who says prediction is too unreliable to govern?"
     ]
   },
   {
@@ -9329,7 +9329,7 @@
     "follow_ups": [
       "Which assumption about data ownership is most problematic?",
       "How should data rights be allocated among users, platforms and the public?",
-      "What would a critic who says data cannot be owned like property say?"
+      "How would you answer someone who says data cannot be owned like property?"
     ]
   },
   {
@@ -9346,7 +9346,7 @@
     "follow_ups": [
       "Which misunderstanding of merit is most damaging?",
       "What would a more accurate account of merit mean for education and work?",
-      "What would a critic who says merit is mostly luck say?"
+      "How would you answer someone who says merit is mostly luck?"
     ]
   },
   {
@@ -9426,7 +9426,7 @@
     "follow_ups": [
       "Why can policy alone not resolve cultural appropriation?",
       "What would a policy solution still need to do?",
-      "What would a critic who says law is the answer say?"
+      "How would you answer someone who says law is the answer?"
     ]
   },
   {
@@ -9440,9 +9440,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What decision shaped by restorative justice are you describing?",
-      "What did the decision show about who accepted responsibility?",
-      "What would a critic who prefers punishment say?"
+      "What was the conflict, and who was involved?",
+      "What did the dialogue show about who accepted responsibility?",
+      "How would you answer someone who prefers punishment?"
     ]
   },
   {
@@ -9490,7 +9490,7 @@
     "follow_ups": [
       "Which question about universal basic services exposes a tension in your view?",
       "Who bears the cost of universal basic services, and who benefits?",
-      "What would a critic who says basic services cost too much say?"
+      "How would you answer someone who says basic services cost too much?"
     ]
   },
   {
@@ -9552,9 +9552,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which response to platform monopolies would you defend first, and why?",
-      "Which response would platforms resist most?",
-      "What would a critic who says markets self-correct say?"
+      "Which remedy for platform monopolies would you defend first, and why?",
+      "Which remedy would platforms resist most?",
+      "How would you answer someone who says markets self-correct?"
     ]
   },
   {
@@ -9618,12 +9618,12 @@
     "follow_ups": [
       "Why can policy alone not resolve genetic privacy?",
       "What would a genetic privacy policy still need to do?",
-      "What would a critic who says consent is enough say?"
+      "How would you answer someone who says consent is enough?"
     ]
   },
   {
     "id": "en:speaking:c2g18",
-    "prompt": "Tell the story of a decision about autonomous weapons that revealed a conflict about responsibility. What happened?",
+    "prompt": "Tell the story of a decision to deploy an autonomous weapon system. What happened, and who was held responsible?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9632,9 +9632,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What decision shaped by autonomous weapons are you describing?",
+      "What was the decision, and who made it?",
       "What did it reveal about who is responsible in war?",
-      "What would a critic who says automation can reduce harm say?"
+      "How would you answer someone who says automation can reduce harm?"
     ]
   },
   {
@@ -9714,7 +9714,7 @@
     "follow_ups": [
       "What is your strongest point about aesthetic value?",
       "What remains uncertain about public funding for art?",
-      "What would a critic who says beauty is subjective say?"
+      "How would you answer someone who says beauty is subjective?"
     ]
   },
   {
@@ -9730,7 +9730,7 @@
     "follow_ups": [
       "Which assumption behind institutional trust would you challenge first?",
       "Who benefits from the assumption behind institutional trust?",
-      "What would a critic who says trust is earned by performance say?"
+      "How would you answer someone who says trust is earned by performance?"
     ]
   },
   {
@@ -9778,7 +9778,7 @@
     "follow_ups": [
       "What situation made the future of intimacy visible to you?",
       "What did it reveal about how intimacy is changing?",
-      "What would a critic who says intimacy is private say?"
+      "How would you answer someone who says intimacy is private?"
     ]
   },
   {
@@ -9810,7 +9810,7 @@
     "follow_ups": [
       "Why can policy alone not resolve the tragedy of the commons?",
       "What would a commons policy still need to do?",
-      "What would a critic who says communities can self-govern say?"
+      "How would you answer someone who says communities can self-govern?"
     ]
   },
   {
@@ -9824,9 +9824,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What decision shaped by identity and citizenship are you describing?",
+      "What example of identity and citizenship are you thinking of?",
       "What did it reveal about belonging and duty?",
-      "What would a critic who prioritises shared citizenship say?"
+      "How would you answer someone who prioritises shared citizenship?"
     ]
   },
   {
@@ -9922,7 +9922,7 @@
     "follow_ups": [
       "Which assumption behind the distribution of attention would you challenge first?",
       "Who benefits from the assumption about attention?",
-      "What would a critic who says attention is a personal matter say?"
+      "How would you answer someone who says attention is a personal matter?"
     ]
   },
   {
@@ -9970,7 +9970,7 @@
     "follow_ups": [
       "What situation made the ethics of prediction visible to you?",
       "What did it reveal about how predictions shape decisions?",
-      "What would a critic who says prediction is too unreliable say?"
+      "How would you answer someone who says prediction is too unreliable?"
     ]
   },
   {
@@ -10002,7 +10002,7 @@
     "follow_ups": [
       "Why can policy alone not resolve the meaning of merit?",
       "What would a merit policy still need to do?",
-      "What would a critic who says merit is mostly inherited say?"
+      "How would you answer someone who says merit is mostly inherited?"
     ]
   },
   {
@@ -10016,9 +10016,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What decision shaped by the limits of empathy are you describing?",
-      "What did it reveal about the limits of empathy?",
-      "What would a critic who says empathy is overrated say?"
+      "What was the decision, and why was empathy not enough?",
+      "What other values had to guide the decision?",
+      "How could the decision have been made better?"
     ]
   },
   {
