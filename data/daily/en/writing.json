@@ -95,7 +95,7 @@
   },
   {
     "id": "en:writing:c5",
-    "prompt": "Write a short reflective paragraph on a personal goal you set this year and your progress.",
+    "prompt": "Write a short article for a local magazine about a personal goal you set this year. Explain why you chose it, what you have done so far and what you will do next.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5914,7 +5914,7 @@
   },
   {
     "id": "en:writing:b1g1",
-    "prompt": "What would you write in a message to a friend who has just moved to a new city?",
+    "prompt": "Write a message to a friend who has just moved to a new city. Ask how they are, say what you miss about them and suggest a time to visit.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5937,7 +5937,7 @@
   },
   {
     "id": "en:writing:b1g2",
-    "prompt": "What would you put in a short guide for visitors to your town? Describe three places.",
+    "prompt": "Write a short guide for visitors to your town. Describe three places they should see and say why each one is worth a visit.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5960,7 +5960,7 @@
   },
   {
     "id": "en:writing:b1g3",
-    "prompt": "How would you persuade a friend to try a new hobby with you? Give three reasons.",
+    "prompt": "Write a message persuading a friend to try a new hobby with you. Give three reasons and suggest when you could start.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5983,7 +5983,7 @@
   },
   {
     "id": "en:writing:b1g4",
-    "prompt": "What happened on a day when everything went wrong? Tell the story in about 100 words.",
+    "prompt": "Write a short story about a day when everything went wrong. Say what happened, how you felt and how it ended.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6006,7 +6006,7 @@
   },
   {
     "id": "en:writing:b1g5",
-    "prompt": "How would you explain to a visitor how to use the buses in your town?",
+    "prompt": "Write instructions for a visitor on how to use the buses in your town. Include tickets, routes and one useful tip.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6029,7 +6029,7 @@
   },
   {
     "id": "en:writing:b1g6",
-    "prompt": "What are the main points of a news story you read this week? Summarise them.",
+    "prompt": "Summarise a news story you read this week. Give the main idea and two important details.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6052,7 +6052,7 @@
   },
   {
     "id": "en:writing:b1g7",
-    "prompt": "What would you write in a review of a shop you use often? Mention service and value.",
+    "prompt": "Write a review of a shop you use often. Say what it sells, what the service is like and whether it is good value.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6075,7 +6075,7 @@
   },
   {
     "id": "en:writing:b1g8",
-    "prompt": "How would you describe your ideal weekend to a friend? Use sensory details.",
+    "prompt": "Describe your ideal weekend to a friend. Say where you would go, who you would be with and what you would do.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6098,7 +6098,7 @@
   },
   {
     "id": "en:writing:b1g9",
-    "prompt": "What is your opinion on learning practical skills at school? Explain your view.",
+    "prompt": "Write about your opinion on learning practical skills at school. Give two reasons and one example.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6121,7 +6121,7 @@
   },
   {
     "id": "en:writing:b1g10",
-    "prompt": "What would you write in a journal entry about something you are proud of this month?",
+    "prompt": "Write a journal entry about something you are proud of this month. Say what happened, why it mattered and how you feel now.",
     "level": "B1",
     "curated": true,
     "track": "general",

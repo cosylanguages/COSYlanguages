@@ -5956,7 +5956,7 @@
   },
   {
     "id": "en:speaking:b1g19",
-    "prompt": "Ask yourself three questions about your ideal job. Which answer surprised you?",
+    "prompt": "Talk about your ideal job. What would you like to do, and which skills would you need?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6148,7 +6148,7 @@
   },
   {
     "id": "en:speaking:b1g31",
-    "prompt": "Ask yourself three questions about a habit you want to change. Which answer was most useful?",
+    "prompt": "Talk about a habit you want to change. Why do you want to change it, and what will you do differently?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6340,7 +6340,7 @@
   },
   {
     "id": "en:speaking:b1g43",
-    "prompt": "Ask yourself three questions about what makes a good neighbour. Which answer matters most?",
+    "prompt": "What makes a good neighbour? Give two or three qualities and explain why they matter.",
     "level": "B1",
     "curated": true,
     "track": "general",
