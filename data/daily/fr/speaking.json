@@ -4217,7 +4217,7 @@
   },
   {
     "id": "fr:speaking:a2e1",
-    "prompt": "Parlez de la routine du matin. Qu'est-ce qui est important pour vous, et pourquoi ?",
+    "prompt": "Parlez de votre routine du matin. À quelle heure vous levez-vous, que mangez-vous et qu'est-ce qui est important pour vous ?",
     "topic": "la routine du matin",
     "level": "A2",
     "curated": true,
@@ -4235,7 +4235,7 @@
   },
   {
     "id": "fr:speaking:a2e2",
-    "prompt": "Décrivez les vacances. Qu'aimez-vous, et que changeriez-vous ?",
+    "prompt": "Décrivez vos vacances idéales. Où allez-vous, avec qui et qu'est-ce que vous aimez faire ?",
     "topic": "les vacances",
     "level": "A2",
     "curated": true,
@@ -4253,7 +4253,7 @@
   },
   {
     "id": "fr:speaking:a2e3",
-    "prompt": "Que pensez-vous de la ville ? Donnez un exemple.",
+    "prompt": "Que pensez-vous de votre ville ? Dites ce que vous aimez et ce que vous n'aimez pas.",
     "topic": "la ville",
     "level": "A2",
     "curated": true,
@@ -4271,7 +4271,7 @@
   },
   {
     "id": "fr:speaking:a2e4",
-    "prompt": "Racontez une expérience liée au plat préféré. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez un repas avec votre plat préféré. Où étiez-vous, avec qui et comment était-ce ?",
     "topic": "le plat préféré",
     "level": "A2",
     "curated": true,
@@ -4289,7 +4289,7 @@
   },
   {
     "id": "fr:speaking:a2e5",
-    "prompt": "Quels conseils donneriez-vous à une personne qui découvre un film ?",
+    "prompt": "Quels conseils donneriez-vous à une personne qui veut voir un bon film ?",
     "topic": "un film",
     "level": "A2",
     "curated": true,
@@ -4307,7 +4307,7 @@
   },
   {
     "id": "fr:speaking:a2e6",
-    "prompt": "Parlez d'un lieu à visiter. Qu'est-ce qui est important pour vous, et pourquoi ?",
+    "prompt": "Parlez d'un lieu à visiter dans votre région. Où est-il et pourquoi est-ce intéressant ?",
     "topic": "un lieu à visiter",
     "level": "A2",
     "curated": true,
@@ -4325,7 +4325,7 @@
   },
   {
     "id": "fr:speaking:a2e7",
-    "prompt": "Décrivez le quartier. Qu'aimez-vous, et que changeriez-vous ?",
+    "prompt": "Décrivez votre quartier. Qu'est-ce qu'il y a près de chez vous et qu'est-ce que vous changeriez ?",
     "topic": "le quartier",
     "level": "A2",
     "curated": true,
@@ -4343,7 +4343,7 @@
   },
   {
     "id": "fr:speaking:a2e8",
-    "prompt": "Que pensez-vous d'une journée typique ? Donnez un exemple.",
+    "prompt": "Que pensez-vous d'une journée typique pour vous ? Décrivez le matin, l'après-midi et le soir.",
     "topic": "une journée typique",
     "level": "A2",
     "curated": true,
@@ -4361,7 +4361,7 @@
   },
   {
     "id": "fr:speaking:a2e9",
-    "prompt": "Racontez une expérience liée aux amis. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez une journée passée avec vos amis. Qu'avez-vous fait et comment vous êtes-vous senti ?",
     "topic": "les amis",
     "level": "A2",
     "curated": true,
@@ -4379,7 +4379,7 @@
   },
   {
     "id": "fr:speaking:a2e10",
-    "prompt": "Quels conseils donneriez-vous à une personne qui découvre une fête de famille ?",
+    "prompt": "Quels conseils donneriez-vous à une personne qui va à une fête de famille pour la première fois ?",
     "topic": "une fête de famille",
     "level": "A2",
     "curated": true,
@@ -4390,14 +4390,14 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quelle fête de famille célébrez-vous chaque année ?",
-      "Qui vient à cette fête ?",
-      "Qu’est-ce que vous apportez ?"
+      "Quels conseils donneriez-vous pour arriver à l'heure ?",
+      "Que faut-il apporter à une fête de famille ?",
+      "Comment parler aux personnes que l'on ne connaît pas ?"
     ]
   },
   {
     "id": "fr:speaking:a2e11",
-    "prompt": "Parlez des courses. Qu'est-ce qui est important pour vous, et pourquoi ?",
+    "prompt": "Parlez de vos courses. Où allez-vous, qu'est-ce que vous achetez et qu'est-ce qui est important pour vous ?",
     "topic": "les courses",
     "level": "A2",
     "curated": true,
@@ -4415,7 +4415,7 @@
   },
   {
     "id": "fr:speaking:a2e12",
-    "prompt": "Décrivez le temps. Qu'aimez-vous, et que changeriez-vous ?",
+    "prompt": "Décrivez le temps dans votre région. Qu'aimez-vous et qu'est-ce que vous n'aimez pas ?",
     "topic": "le temps",
     "level": "A2",
     "curated": true,
@@ -4433,7 +4433,7 @@
   },
   {
     "id": "fr:speaking:a2e13",
-    "prompt": "Que pensez-vous du sport ? Donnez un exemple.",
+    "prompt": "Que pensez-vous du sport ? Donnez un exemple de sport que vous aimez ou n'aimez pas.",
     "topic": "le sport",
     "level": "A2",
     "curated": true,
@@ -4451,7 +4451,7 @@
   },
   {
     "id": "fr:speaking:a2e14",
-    "prompt": "Racontez une expérience liée à la musique. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez un concert ou un moment musical. Où étiez-vous, qu'avez-vous écouté et comment était-ce ?",
     "topic": "la musique",
     "level": "A2",
     "curated": true,
@@ -4469,7 +4469,7 @@
   },
   {
     "id": "fr:speaking:a2e15",
-    "prompt": "Quels conseils donneriez-vous à une personne qui découvre la lecture ?",
+    "prompt": "Quels conseils donneriez-vous à une personne qui veut commencer à lire en français ?",
     "topic": "la lecture",
     "level": "A2",
     "curated": true,
@@ -4480,14 +4480,14 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quel livre conseillez-vous ?",
-      "Dans quelle pièce lisez-vous le plus souvent ?",
-      "Quand trouvez-vous le temps de lire ?"
+      "Quel type de livre conseilleriez-vous pour commencer ?",
+      "Combien de temps faut-il lire chaque jour ?",
+      "Que faire quand un mot est difficile ?"
     ]
   },
   {
     "id": "fr:speaking:a2e16",
-    "prompt": "Parlez du bénévolat. Qu'est-ce qui est important pour vous, et pourquoi ?",
+    "prompt": "Parlez du bénévolat. Qu'est-ce qui est important pour vous et pourquoi ?",
     "topic": "le bénévolat",
     "level": "A2",
     "curated": true,
@@ -4505,7 +4505,7 @@
   },
   {
     "id": "fr:speaking:a2e17",
-    "prompt": "Décrivez les transports en commun. Qu'aimez-vous, et que changeriez-vous ?",
+    "prompt": "Décrivez les transports en commun dans votre ville. Qu'aimez-vous et qu'est-ce que vous changeriez ?",
     "topic": "les transports en commun",
     "level": "A2",
     "curated": true,
@@ -4541,7 +4541,7 @@
   },
   {
     "id": "fr:speaking:a2e19",
-    "prompt": "Racontez une expérience liée au recyclage. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez comment vous recyclez à la maison. Que faites-vous et qu'est-ce qui est difficile ?",
     "topic": "le recyclage",
     "level": "A2",
     "curated": true,
@@ -4559,7 +4559,7 @@
   },
   {
     "id": "fr:speaking:a2e20",
-    "prompt": "Quels conseils donneriez-vous à une personne qui découvre internet ?",
+    "prompt": "Quels conseils donneriez-vous à une personne qui commence à utiliser internet ?",
     "topic": "internet",
     "level": "A2",
     "curated": true,
@@ -4577,7 +4577,7 @@
   },
   {
     "id": "fr:speaking:a2e21",
-    "prompt": "Parlez de l'argent de poche. Qu'est-ce qui est important pour vous, et pourquoi ?",
+    "prompt": "Parlez de l'argent de poche. Qu'est-ce que vous achetez et qu'est-ce qui est important pour vous ?",
     "topic": "l'argent de poche",
     "level": "A2",
     "curated": true,
@@ -4595,7 +4595,7 @@
   },
   {
     "id": "fr:speaking:a2e22",
-    "prompt": "Décrivez le logement. Qu'aimez-vous, et que changeriez-vous ?",
+    "prompt": "Décrivez votre logement. Qu'aimez-vous et qu'est-ce que vous changeriez ?",
     "topic": "le logement",
     "level": "A2",
     "curated": true,
@@ -4613,7 +4613,7 @@
   },
   {
     "id": "fr:speaking:a2e23",
-    "prompt": "Que pensez-vous des voisins ? Donnez un exemple.",
+    "prompt": "Que pensez-vous de vos voisins ? Donnez un exemple.",
     "topic": "les voisins",
     "level": "A2",
     "curated": true,
@@ -4631,7 +4631,7 @@
   },
   {
     "id": "fr:speaking:a2e24",
-    "prompt": "Racontez une expérience liée à un souvenir d'enfance. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez un souvenir d'enfance. Où étiez-vous, qui était là et comment vous êtes-vous senti ?",
     "topic": "un souvenir d'enfance",
     "level": "A2",
     "curated": true,
@@ -4649,7 +4649,7 @@
   },
   {
     "id": "fr:speaking:a2e25",
-    "prompt": "Quels conseils donneriez-vous à une personne qui découvre les projets d'avenir ?",
+    "prompt": "Quels conseils donneriez-vous à une personne qui prépare un projet d'avenir ?",
     "topic": "les projets d'avenir",
     "level": "A2",
     "curated": true,
@@ -4660,14 +4660,14 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quel projet avez-vous ?",
-      "Quand voulez-vous le réaliser ?",
-      "Qui vous soutient dans ce projet ?"
+      "Quel conseil donneriez-vous pour choisir un projet ?",
+      "Comment préparer un projet étape par étape ?",
+      "Qui peut aider une personne à réaliser son projet ?"
     ]
   },
   {
     "id": "fr:speaking:a2e26",
-    "prompt": "Parlez des règles au travail ou en formation. Qu'est-ce qui est important pour vous, et pourquoi ?",
+    "prompt": "Parlez des règles au travail ou en formation. Lesquelles sont importantes pour vous et pourquoi ?",
     "topic": "les règles au travail ou en formation",
     "level": "A2",
     "curated": true,
@@ -4685,7 +4685,7 @@
   },
   {
     "id": "fr:speaking:a2e27",
-    "prompt": "Décrivez une célébration. Qu'aimez-vous, et que changeriez-vous ?",
+    "prompt": "Décrivez une célébration dans votre pays. Qu'aimez-vous et qu'est-ce que vous changeriez ?",
     "topic": "une célébration",
     "level": "A2",
     "curated": true,
@@ -4703,7 +4703,7 @@
   },
   {
     "id": "fr:speaking:a2e28",
-    "prompt": "Que pensez-vous de la cuisine ? Donnez un exemple.",
+    "prompt": "Que pensez-vous de la cuisine ? Donnez un exemple de plat que vous aimez.",
     "topic": "la cuisine",
     "level": "A2",
     "curated": true,
@@ -4721,7 +4721,7 @@
   },
   {
     "id": "fr:speaking:a2e29",
-    "prompt": "Racontez une expérience liée à l'exercice physique. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez une séance de sport. Qu'avez-vous fait et comment vous êtes-vous senti ?",
     "topic": "l'exercice physique",
     "level": "A2",
     "curated": true,
@@ -4739,7 +4739,7 @@
   },
   {
     "id": "fr:speaking:a2e30",
-    "prompt": "Quels conseils donneriez-vous à une personne qui découvre un passe-temps ?",
+    "prompt": "Quels conseils donneriez-vous à une personne qui cherche un nouveau passe-temps ?",
     "topic": "un passe-temps",
     "level": "A2",
     "curated": true,
@@ -4750,14 +4750,14 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quel passe-temps vous détend ?",
-      "Quand l’avez-vous commencé ?",
-      "Depuis quand pratiquez-vous ce passe-temps ?"
+      "Quel passe-temps conseilleriez-vous à une personne stressée ?",
+      "Comment commencer un nouveau passe-temps sans dépenser beaucoup ?",
+      "Pourquoi est-il utile d'essayer plusieurs activités ?"
     ]
   },
   {
     "id": "fr:speaking:a2e31",
-    "prompt": "Parlez de aider les autres. Qu'est-ce qui est important pour vous, et pourquoi ?",
+    "prompt": "Parlez d'aider les autres. Qu'est-ce qui est important pour vous et pourquoi ?",
     "topic": "aider les autres",
     "level": "A2",
     "curated": true,
@@ -4775,7 +4775,7 @@
   },
   {
     "id": "fr:speaking:a2e32",
-    "prompt": "Décrivez un choix difficile. Qu'aimez-vous, et que changeriez-vous ?",
+    "prompt": "Décrivez un choix difficile que vous avez fait. Qu'avez-vous choisi et qu'est-ce que vous changeriez ?",
     "topic": "un choix difficile",
     "level": "A2",
     "curated": true,
@@ -4811,7 +4811,7 @@
   },
   {
     "id": "fr:speaking:a2g1",
-    "prompt": "Trouvez cinq idées autour de la routine du matin. Laquelle choisiriez-vous d'abord, et pourquoi ?",
+    "prompt": "Trouvez cinq habitudes pour bien commencer la matinée. Laquelle voulez-vous essayer d'abord, et pourquoi ?",
     "topic": "la routine du matin",
     "level": "A2",
     "curated": true,
@@ -4828,7 +4828,7 @@
   },
   {
     "id": "fr:speaking:a2g2",
-    "prompt": "Quelles sont les raisons qui expliquent les vacances ? Laquelle est la plus importante ?",
+    "prompt": "Pourquoi les gens aiment-ils partir en vacances ? Donnez deux raisons et dites laquelle est la plus importante pour vous.",
     "topic": "les vacances",
     "level": "A2",
     "curated": true,
@@ -4845,7 +4845,7 @@
   },
   {
     "id": "fr:speaking:a2g3",
-    "prompt": "Décrivez la ville dans votre vie. Qu'est-ce qui est important pour vous ?",
+    "prompt": "Décrivez votre ville. Quels endroits aimez-vous et où allez-vous le week-end ?",
     "topic": "la ville",
     "level": "A2",
     "curated": true,
@@ -4862,7 +4862,7 @@
   },
   {
     "id": "fr:speaking:a2g4",
-    "prompt": "Comparez deux façons d'aborder le plat préféré. Laquelle préférez-vous, et pourquoi ?",
+    "prompt": "Comparez deux plats que vous aimez. Lequel est plus facile à préparer, et lequel préférez-vous ?",
     "topic": "le plat préféré",
     "level": "A2",
     "curated": true,
@@ -4879,7 +4879,7 @@
   },
   {
     "id": "fr:speaking:a2g5",
-    "prompt": "Certaines personnes pensent qu'on parle trop d'un film aujourd'hui. Qu'en pensez-vous ?",
+    "prompt": "Certaines personnes regardent beaucoup de films. Est-ce une bonne chose ? Donnez votre avis.",
     "topic": "un film",
     "level": "A2",
     "curated": true,
@@ -4896,7 +4896,7 @@
   },
   {
     "id": "fr:speaking:a2g6",
-    "prompt": "Racontez une histoire liée à un lieu à visiter. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez une visite dans un lieu intéressant. Où êtes-vous allé et qu'avez-vous vu ?",
     "topic": "un lieu à visiter",
     "level": "A2",
     "curated": true,
@@ -4913,7 +4913,7 @@
   },
   {
     "id": "fr:speaking:a2g7",
-    "prompt": "Imaginez que vous parlez du quartier avec un ami. Que diriez-vous, et comment répondriez-vous à ses questions ?",
+    "prompt": "Vous parlez de votre quartier avec un ami qui veut habiter près de chez vous. Que lui dites-vous ?",
     "topic": "le quartier",
     "level": "A2",
     "curated": true,
@@ -4930,7 +4930,7 @@
   },
   {
     "id": "fr:speaking:a2g8",
-    "prompt": "Vous avez un problème avec une journée typique. Que feriez-vous d'abord, et pourquoi ?",
+    "prompt": "Votre journée est trop chargée. Que changez-vous d'abord, et pourquoi ?",
     "topic": "une journée typique",
     "level": "A2",
     "curated": true,
@@ -4947,7 +4947,7 @@
   },
   {
     "id": "fr:speaking:a2g9",
-    "prompt": "Posez-vous trois questions sur les amis. Quelle réponse vous surprend le plus ?",
+    "prompt": "Posez trois questions à un ami sur ses amis. Quelles réponses vous intéressent le plus ?",
     "topic": "les amis",
     "level": "A2",
     "curated": true,
@@ -4957,14 +4957,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Comment avez-vous rencontré vos meilleurs amis ?",
-      "Qu’est-ce que vous faites ensemble le week-end ?",
-      "Quelle qualité appréciez-vous chez un ami ?"
+      "Quelles trois questions posez-vous à votre ami ?",
+      "Quelle réponse vous intéresse le plus ?",
+      "Qu'est-ce que vous avez appris sur ses amis ?"
     ]
   },
   {
     "id": "fr:speaking:a2g10",
-    "prompt": "Planifiez une activité liée à une fête de famille. Que ferez-vous d'abord, et de quoi aurez-vous besoin ?",
+    "prompt": "Planifiez une fête de famille. Où, quand et qui invitez-vous ?",
     "topic": "une fête de famille",
     "level": "A2",
     "curated": true,
@@ -4974,14 +4974,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quelle fête de famille préférez-vous ?",
-      "Qui organise la fête ?",
-      "Qu’est-ce que vous apportez à la fête ?"
+      "Où et quand organisez-vous la fête ?",
+      "Qui invitez-vous ?",
+      "Qu'est-ce que vous préparez pour la fête ?"
     ]
   },
   {
     "id": "fr:speaking:a2g11",
-    "prompt": "Présentez les courses pendant une minute. Quels sont vos trois points principaux ?",
+    "prompt": "Présentez vos habitudes de courses pendant une minute. Où allez-vous, qu'achetez-vous et pourquoi ?",
     "topic": "les courses",
     "level": "A2",
     "curated": true,
@@ -4998,7 +4998,7 @@
   },
   {
     "id": "fr:speaking:a2g12",
-    "prompt": "Identifiez trois choses importantes dans le temps. Laquelle compte le plus, et pourquoi ?",
+    "prompt": "Nommez trois choses que vous faites quand il fait beau et trois choses quand il pleut.",
     "topic": "le temps",
     "level": "A2",
     "curated": true,
@@ -5015,7 +5015,7 @@
   },
   {
     "id": "fr:speaking:a2g13",
-    "prompt": "Trouvez cinq idées autour du sport. Laquelle choisiriez-vous d'abord, et pourquoi ?",
+    "prompt": "Trouvez cinq sports faciles à commencer. Lequel conseillez-vous d'abord, et pourquoi ?",
     "topic": "le sport",
     "level": "A2",
     "curated": true,
@@ -5032,7 +5032,7 @@
   },
   {
     "id": "fr:speaking:a2g14",
-    "prompt": "Quelles sont les raisons qui expliquent la musique ? Laquelle est la plus importante ?",
+    "prompt": "Pourquoi la musique est-elle importante pour beaucoup de gens ? Donnez deux raisons.",
     "topic": "la musique",
     "level": "A2",
     "curated": true,
@@ -5049,7 +5049,7 @@
   },
   {
     "id": "fr:speaking:a2g15",
-    "prompt": "Décrivez la lecture dans votre vie. Qu'est-ce qui est important pour vous ?",
+    "prompt": "Décrivez vos habitudes de lecture. Qu'aimez-vous lire et quand lisez-vous ?",
     "topic": "la lecture",
     "level": "A2",
     "curated": true,
@@ -5066,7 +5066,7 @@
   },
   {
     "id": "fr:speaking:a2g16",
-    "prompt": "Comparez deux façons d'aborder le bénévolat. Laquelle préférez-vous, et pourquoi ?",
+    "prompt": "Comparez deux façons d'aider les autres : donner de son temps ou donner de l'argent. Laquelle préférez-vous ?",
     "topic": "le bénévolat",
     "level": "A2",
     "curated": true,
@@ -5083,7 +5083,7 @@
   },
   {
     "id": "fr:speaking:a2g17",
-    "prompt": "Certaines personnes pensent qu'on parle trop des transports en commun aujourd'hui. Qu'en pensez-vous ?",
+    "prompt": "Certaines personnes prennent toujours la voiture. Qu'en pensez-vous ?",
     "topic": "les transports en commun",
     "level": "A2",
     "curated": true,
@@ -5100,7 +5100,7 @@
   },
   {
     "id": "fr:speaking:a2g18",
-    "prompt": "Racontez une histoire liée aux habitudes saines. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez une journée où vous avez eu de bonnes habitudes. Qu'avez-vous fait ?",
     "topic": "les habitudes saines",
     "level": "A2",
     "curated": true,
@@ -5117,7 +5117,7 @@
   },
   {
     "id": "fr:speaking:a2g19",
-    "prompt": "Imaginez que vous parlez du recyclage avec un ami. Que diriez-vous, et comment répondriez-vous à ses questions ?",
+    "prompt": "Un ami ne sait pas recycler. Expliquez-lui quoi faire avec le papier, le plastique et le verre.",
     "topic": "le recyclage",
     "level": "A2",
     "curated": true,
@@ -5127,14 +5127,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Que recyclez-vous à la maison ?",
-      "Qu’est-ce qui est difficile à recycler ?",
-      "Comment pourriez-vous recycler davantage ?"
+      "Que dites-vous pour le papier ?",
+      "Que dites-vous pour le plastique et le verre ?",
+      "Pourquoi est-il important de recycler ?"
     ]
   },
   {
     "id": "fr:speaking:a2g20",
-    "prompt": "Vous avez un problème avec internet. Que feriez-vous d'abord, et pourquoi ?",
+    "prompt": "Vous n'avez plus internet pendant une journée. Que faites-vous ?",
     "topic": "internet",
     "level": "A2",
     "curated": true,
@@ -5144,14 +5144,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quel problème avez-vous eu avec internet ?",
-      "Qui avez-vous contacté pour le résoudre ?",
-      "Comment évitez-vous ce problème maintenant ?"
+      "Que faites-vous le matin sans internet ?",
+      "Qui pouvez-vous voir ou appeler sans internet ?",
+      "Qu'est-ce qui vous manque le plus sans internet ?"
     ]
   },
   {
     "id": "fr:speaking:a2g21",
-    "prompt": "Posez-vous trois questions sur l'argent de poche. Quelle réponse vous surprend le plus ?",
+    "prompt": "Posez trois questions à un jeune sur son argent de poche. Quelles réponses vous surprennent ?",
     "topic": "l'argent de poche",
     "level": "A2",
     "curated": true,
@@ -5161,14 +5161,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Receviez-vous de l’argent de poche quand vous étiez enfant ?",
-      "À quoi servait cet argent ?",
-      "Que feriez-vous avec de l’argent de poche aujourd’hui ?"
+      "Quelles trois questions posez-vous sur l'argent de poche ?",
+      "Quelle réponse vous surprend le plus ?",
+      "Que feriez-vous avec plus d'argent de poche ?"
     ]
   },
   {
     "id": "fr:speaking:a2g22",
-    "prompt": "Planifiez une activité liée au logement. Que ferez-vous d'abord, et de quoi aurez-vous besoin ?",
+    "prompt": "Planifiez un déménagement. Quelles sont les trois premières choses à faire ?",
     "topic": "le logement",
     "level": "A2",
     "curated": true,
@@ -5178,14 +5178,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quel problème de logement avez-vous déjà eu ?",
-      "Qui pourrait vous aider à le résoudre ?",
-      "Qu’est-ce qui est le plus important dans un logement ?"
+      "Quelles trois choses faites-vous avant le déménagement ?",
+      "Qui vous aide à déménager ?",
+      "Qu'est-ce que vous préparez pour le premier jour ?"
     ]
   },
   {
     "id": "fr:speaking:a2g23",
-    "prompt": "Présentez les voisins pendant une minute. Quels sont vos trois points principaux ?",
+    "prompt": "Présentez vos voisins pendant une minute. Qui sont-ils et comment est la vie dans votre immeuble ?",
     "topic": "les voisins",
     "level": "A2",
     "curated": true,
@@ -5202,7 +5202,7 @@
   },
   {
     "id": "fr:speaking:a2g24",
-    "prompt": "Identifiez trois choses importantes dans un souvenir d'enfance. Laquelle compte le plus, et pourquoi ?",
+    "prompt": "Nommez trois souvenirs d'enfance importants pour vous. Lequel vous rend heureux, et pourquoi ?",
     "topic": "un souvenir d'enfance",
     "level": "A2",
     "curated": true,
@@ -5219,7 +5219,7 @@
   },
   {
     "id": "fr:speaking:a2g25",
-    "prompt": "Trouvez cinq idées autour des projets d'avenir. Laquelle choisiriez-vous d'abord, et pourquoi ?",
+    "prompt": "Trouvez cinq projets pour l'année prochaine. Lequel est le plus réaliste, et pourquoi ?",
     "topic": "les projets d'avenir",
     "level": "A2",
     "curated": true,
@@ -5236,7 +5236,7 @@
   },
   {
     "id": "fr:speaking:a2g26",
-    "prompt": "Quelles sont les raisons qui expliquent les règles au travail ou en formation ? Laquelle est la plus importante ?",
+    "prompt": "Pourquoi les règles sont-elles importantes au travail ou en formation ? Donnez deux raisons.",
     "topic": "les règles au travail ou en formation",
     "level": "A2",
     "curated": true,
@@ -5253,7 +5253,7 @@
   },
   {
     "id": "fr:speaking:a2g27",
-    "prompt": "Décrivez une célébration dans votre vie. Qu'est-ce qui est important pour vous ?",
+    "prompt": "Décrivez une célébration que vous aimez. Que fait-on et qu'est-ce que vous mangez ?",
     "topic": "une célébration",
     "level": "A2",
     "curated": true,
@@ -5270,7 +5270,7 @@
   },
   {
     "id": "fr:speaking:a2g28",
-    "prompt": "Comparez deux façons d'aborder la cuisine. Laquelle préférez-vous, et pourquoi ?",
+    "prompt": "Comparez cuisiner à la maison et manger au restaurant. Qu'est-ce qui est mieux pour vous ?",
     "topic": "la cuisine",
     "level": "A2",
     "curated": true,
@@ -5287,7 +5287,7 @@
   },
   {
     "id": "fr:speaking:a2g29",
-    "prompt": "Certaines personnes pensent qu'on parle trop de l'exercice physique aujourd'hui. Qu'en pensez-vous ?",
+    "prompt": "Certaines personnes font du sport tous les jours. Est-ce nécessaire ? Donnez votre avis.",
     "topic": "l'exercice physique",
     "level": "A2",
     "curated": true,
@@ -5304,7 +5304,7 @@
   },
   {
     "id": "fr:speaking:a2g30",
-    "prompt": "Racontez une histoire liée à un passe-temps. Que s'est-il passé, et comment vous êtes-vous senti ?",
+    "prompt": "Racontez comment vous avez commencé un passe-temps. Pourquoi avez-vous continué ?",
     "topic": "un passe-temps",
     "level": "A2",
     "curated": true,
@@ -5321,7 +5321,7 @@
   },
   {
     "id": "fr:speaking:a2g31",
-    "prompt": "Imaginez que vous parlez de aider les autres avec un ami. Que diriez-vous, et comment répondriez-vous à ses questions ?",
+    "prompt": "Un ami a besoin d'aide pour déménager. Que lui proposez-vous ?",
     "topic": "aider les autres",
     "level": "A2",
     "curated": true,
@@ -5331,14 +5331,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Comment aidez-vous les autres ?",
-      "Qui avez-vous aidé récemment ?",
-      "Pourquoi est-il important d’aider les autres ?"
+      "Que proposez-vous pour aider votre ami ?",
+      "Quand pouvez-vous l'aider ?",
+      "De quoi avez-vous besoin pour l'aider ?"
     ]
   },
   {
     "id": "fr:speaking:a2g32",
-    "prompt": "Vous avez un problème avec un choix difficile. Que feriez-vous d'abord, et pourquoi ?",
+    "prompt": "Vous devez choisir entre deux cours. Comment décidez-vous ?",
     "topic": "un choix difficile",
     "level": "A2",
     "curated": true,
@@ -5355,7 +5355,7 @@
   },
   {
     "id": "fr:speaking:a2g33",
-    "prompt": "Posez-vous trois questions sur la technologie. Quelle réponse vous surprend le plus ?",
+    "prompt": "Posez trois questions à une personne sur son usage du téléphone. Quelles réponses vous intéressent ?",
     "topic": "la technologie",
     "level": "A2",
     "curated": true,
@@ -5365,14 +5365,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quelle technologie utilisez-vous chaque jour ?",
-      "Qu’est-ce qui est difficile avec cette technologie ?",
-      "Comment la technologie a-t-elle changé votre vie ?"
+      "Quelles trois questions posez-vous sur l'usage du téléphone ?",
+      "Quelle réponse vous intéresse le plus ?",
+      "Que faites-vous vous-même avec votre téléphone ?"
     ]
   },
   {
     "id": "fr:speaking:a2g34",
-    "prompt": "Planifiez une activité liée à une fête locale. Que ferez-vous d'abord, et de quoi aurez-vous besoin ?",
+    "prompt": "Planifiez une sortie à une fête locale. Quand y allez-vous et avec qui ?",
     "topic": "une fête locale",
     "level": "A2",
     "curated": true,
@@ -5382,14 +5382,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quelle fête locale existe dans votre région ?",
-      "Quand a-t-elle lieu ?",
-      "Qu’est-ce que les gens font pendant cette fête ?"
+      "À quelle fête locale allez-vous ?",
+      "Quand et avec qui y allez-vous ?",
+      "Qu'est-ce que vous voulez faire sur place ?"
     ]
   },
   {
     "id": "fr:speaking:a2g35",
-    "prompt": "Présentez les voyages pendant une minute. Quels sont vos trois points principaux ?",
+    "prompt": "Présentez un voyage que vous avez aimé. Où êtes-vous allé et qu'avez-vous fait ?",
     "topic": "les voyages",
     "level": "A2",
     "curated": true,
@@ -5406,7 +5406,7 @@
   },
   {
     "id": "fr:speaking:a2g36",
-    "prompt": "Identifiez trois choses importantes dans la nourriture de rue. Laquelle compte le plus, et pourquoi ?",
+    "prompt": "Nommez trois plats de rue que vous connaissez. Lequel est le meilleur, et pourquoi ?",
     "topic": "la nourriture de rue",
     "level": "A2",
     "curated": true,
@@ -5416,14 +5416,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quelle nourriture de rue aimez-vous ?",
-      "Où en achetez-vous ?",
-      "Pourquoi les gens aiment-ils la nourriture de rue ?"
+      "Quels trois plats de rue connaissez-vous ?",
+      "Où peut-on les acheter ?",
+      "Lequel conseillez-vous à un visiteur ?"
     ]
   },
   {
     "id": "fr:speaking:a2g37",
-    "prompt": "Trouvez cinq idées autour des animaux. Laquelle choisiriez-vous d'abord, et pourquoi ?",
+    "prompt": "Trouvez cinq animaux que l'on peut avoir à la maison. Lequel est le plus facile à garder, et pourquoi ?",
     "topic": "les animaux",
     "level": "A2",
     "curated": true,
@@ -5433,14 +5433,14 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Avez-vous un animal ?",
-      "Quel animal aimeriez-vous avoir ?",
-      "Comment les animaux changent-ils la vie des gens ?"
+      "Quels cinq animaux peut-on avoir à la maison ?",
+      "Lequel est le plus facile à garder ?",
+      "De quoi a besoin chaque animal ?"
     ]
   },
   {
     "id": "fr:speaking:a2g38",
-    "prompt": "Quelles sont les raisons qui expliquent les saisons ? Laquelle est la plus importante ?",
+    "prompt": "Pourquoi les gens préfèrent-ils certaines saisons ? Donnez deux raisons.",
     "topic": "les saisons",
     "level": "A2",
     "curated": true,
@@ -5457,7 +5457,7 @@
   },
   {
     "id": "fr:speaking:a2g39",
-    "prompt": "Décrivez les études dans votre vie. Qu'est-ce qui est important pour vous ?",
+    "prompt": "Décrivez vos études ou votre formation. Qu'est-ce que vous aimez et qu'est-ce qui est difficile ?",
     "topic": "les études",
     "level": "A2",
     "curated": true,
