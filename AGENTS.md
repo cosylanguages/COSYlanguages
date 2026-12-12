@@ -904,6 +904,22 @@ so. `scripts/audit-daily-quality.js`
 in COSYpractice is the report-only guard for template prompts, grammar flags,
 over-long timers and short C2 writing cards.
 
+### Date-aware journal occasions
+
+`data/daily/<lang>/journal-occasions.json` holds 20 occasion cards per language
+(`level: "all"`, `occasion`, `occasionLabel`, three follow-ups). The Journal tab
+shows the matching card only on that date, replacing the normal rotation. The set
+is Monday, Friday, Saturday and Sunday; beginning/end of month; beginning/end of
+year; beginning/end of spring, summer, autumn and winter; Halloween, Christmas,
+Valentine's Day and New Year's Eve. `OCCASION_RULES` and `occasionForDate()` in
+`js/daily-strip.js` choose the day: holidays first, then season boundaries, then
+month/year boundaries, then weekdays. Seasons are meteorological and Northern
+Hemisphere; "beginning" is the first seven days and "end" the last seven. The base
+bank stays 50 cards per level; the occasion bank is separate. Bump
+`cosy_journal_v12_<lang>` when the base bank changes and
+`cosy_journal_occasions_v1_<lang>` when the occasion bank changes. Tests:
+`tests/journal-occasions.test.js`.
+
 ## Band guide file (localized control labels, `data/daily/<lang>/band-guide.json`)
 
 One file per language, all 14, including `cv` (which has no `data/ui` file). The
