@@ -1500,7 +1500,7 @@
   },
   {
     "id": "en:speaking:c64",
-    "prompt": "Here are four things: a cat, a dog, a chair and a bird.",
+    "prompt": "Here are four things: a cat, a dog, a chair and a bird. Which one is different? Why?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1853,7 +1853,7 @@
   },
   {
     "id": "en:speaking:c77",
-    "prompt": "Talk about your best friend.",
+    "prompt": "Talk about your best friend. What do they look like? What do you like doing together?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2549,7 +2549,7 @@
   },
   {
     "id": "en:speaking:gx38",
-    "prompt": "Your neighbour plays loud music at night.",
+    "prompt": "Your neighbour plays loud music at night. What do you say to them?",
     "topic": "problem-solving",
     "level": "A1",
     "curated": true,
@@ -2923,7 +2923,7 @@
   },
   {
     "id": "en:speaking:c89",
-    "prompt": "You are in a shop.",
+    "prompt": "You are in a shop. Ask for a T-shirt in your size and ask how much it costs.",
     "topic": "Role-play",
     "level": "A1",
     "curated": true,
@@ -3280,7 +3280,7 @@
   },
   {
     "id": "en:speaking:c110",
-    "prompt": "Talk about your town. What is in your town? What do you like? What is missing?",
+    "prompt": "You are talking to a visitor about your town. What is in your town? What do you like? What is missing?",
     "topic": "Conversation task",
     "level": "A1",
     "curated": true,
