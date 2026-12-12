@@ -3055,7 +3055,7 @@
   },
   {
     "id": "pt:writing:a2e1",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre a saúde. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Mensagem breve a um amigo: o que faz para estar saudável.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3079,7 +3079,7 @@
   },
   {
     "id": "pt:writing:a2e2",
-    "prompt": "Escreva uma mensagem sobre a alimentação para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve para o bairro: há uma oficina de alimentação.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3103,7 +3103,7 @@
   },
   {
     "id": "pt:writing:a2e3",
-    "prompt": "Escreva uma nota sobre o desporto para o jornal local. Diga a sua opinião.",
+    "prompt": "Lista de três desportos que gosta.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3127,7 +3127,7 @@
   },
   {
     "id": "pt:writing:a2e4",
-    "prompt": "Descreva uma situação do seu dia a dia sobre a família. O que aconteceu?",
+    "prompt": "Cartão: um dia feliz com a família.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3151,7 +3151,7 @@
   },
   {
     "id": "pt:writing:a2e5",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre os amigos. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Mensagem breve: o dia em que conheceu a Ana.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3175,7 +3175,7 @@
   },
   {
     "id": "pt:writing:a2e6",
-    "prompt": "Escreva uma mensagem sobre o trabalho para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve: procura um trabalho de verão.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3199,7 +3199,7 @@
   },
   {
     "id": "pt:writing:a2e7",
-    "prompt": "Escreva uma nota sobre a escola para o jornal local. Diga a sua opinião.",
+    "prompt": "Lista: três atividades que faz na escola.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3223,7 +3223,7 @@
   },
   {
     "id": "pt:writing:a2e8",
-    "prompt": "Descreva uma situação do seu dia a dia sobre a formação. O que aconteceu?",
+    "prompt": "Mensagem breve: um problema no seu curso.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3247,7 +3247,7 @@
   },
   {
     "id": "pt:writing:a2e9",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre os estudos. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Nota breve: o que estuda e onde.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3271,7 +3271,7 @@
   },
   {
     "id": "pt:writing:a2e10",
-    "prompt": "Escreva uma mensagem sobre o dinheiro para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Convite: uma feira para poupar.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3295,7 +3295,7 @@
   },
   {
     "id": "pt:writing:a2e11",
-    "prompt": "Escreva uma nota sobre a habitação para o jornal local. Diga a sua opinião.",
+    "prompt": "Lista: três coisas da sua casa.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3319,7 +3319,7 @@
   },
   {
     "id": "pt:writing:a2e12",
-    "prompt": "Descreva uma situação do seu dia a dia sobre a cidade. O que aconteceu?",
+    "prompt": "Nota breve: um dia na sua cidade.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3343,7 +3343,7 @@
   },
   {
     "id": "pt:writing:a2e13",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre a aldeia. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Mensagem breve: como é a sua aldeia.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3367,7 +3367,7 @@
   },
   {
     "id": "pt:writing:a2e14",
-    "prompt": "Escreva uma mensagem sobre o ambiente para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve: uma limpeza do bairro.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3391,7 +3391,7 @@
   },
   {
     "id": "pt:writing:a2e15",
-    "prompt": "Escreva uma nota sobre o tempo para o jornal local. Diga a sua opinião.",
+    "prompt": "Mensagem breve: o tempo de hoje.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3415,7 +3415,7 @@
   },
   {
     "id": "pt:writing:a2e16",
-    "prompt": "Descreva uma situação do seu dia a dia sobre o clima. O que aconteceu?",
+    "prompt": "Cartão: um dia de chuva.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3439,7 +3439,7 @@
   },
   {
     "id": "pt:writing:a2e17",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre as viagens. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Mensagem breve: recomende uma viagem.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3463,7 +3463,7 @@
   },
   {
     "id": "pt:writing:a2e18",
-    "prompt": "Escreva uma mensagem sobre as férias para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Convite: um passeio.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3487,7 +3487,7 @@
   },
   {
     "id": "pt:writing:a2e19",
-    "prompt": "Escreva uma nota sobre o hotel para o jornal local. Diga a sua opinião.",
+    "prompt": "Nota breve: um hotel onde esteve.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3511,7 +3511,7 @@
   },
   {
     "id": "pt:writing:a2e20",
-    "prompt": "Descreva uma situação do seu dia a dia sobre os transportes. O que aconteceu?",
+    "prompt": "Mensagem breve: um problema de transportes.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3535,7 +3535,7 @@
   },
   {
     "id": "pt:writing:a2e21",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre a tecnologia. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Lista: três aparelhos que usa.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3559,7 +3559,7 @@
   },
   {
     "id": "pt:writing:a2e22",
-    "prompt": "Escreva uma mensagem sobre a internet para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve: um curso de internet.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3583,7 +3583,7 @@
   },
   {
     "id": "pt:writing:a2e23",
-    "prompt": "Escreva uma nota sobre as redes sociais para o jornal local. Diga a sua opinião.",
+    "prompt": "Mensagem breve: as redes sociais.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3607,7 +3607,7 @@
   },
   {
     "id": "pt:writing:a2e24",
-    "prompt": "Descreva uma situação do seu dia a dia sobre o telemóvel. O que aconteceu?",
+    "prompt": "Lista: três usos do telemóvel.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3631,7 +3631,7 @@
   },
   {
     "id": "pt:writing:a2e25",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre a música. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Mensagem breve: música para estudar.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3655,7 +3655,7 @@
   },
   {
     "id": "pt:writing:a2e26",
-    "prompt": "Escreva uma mensagem sobre o cinema para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Convite: uma noite de cinema.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3679,7 +3679,7 @@
   },
   {
     "id": "pt:writing:a2e27",
-    "prompt": "Escreva uma nota sobre a televisão para o jornal local. Diga a sua opinião.",
+    "prompt": "Nota breve: o seu programa favorito.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3703,7 +3703,7 @@
   },
   {
     "id": "pt:writing:a2e28",
-    "prompt": "Descreva uma situação do seu dia a dia sobre a leitura. O que aconteceu?",
+    "prompt": "Mensagem breve: um livro que gostou.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3727,7 +3727,7 @@
   },
   {
     "id": "pt:writing:a2e29",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre a cultura. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Convite: uma atividade cultural.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3751,7 +3751,7 @@
   },
   {
     "id": "pt:writing:a2e30",
-    "prompt": "Escreva uma mensagem sobre as festas para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Convite: uma festa.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3775,7 +3775,7 @@
   },
   {
     "id": "pt:writing:a2e31",
-    "prompt": "Escreva uma nota sobre a comida para o jornal local. Diga a sua opinião.",
+    "prompt": "Nota breve: a comida da cantina.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3799,7 +3799,7 @@
   },
   {
     "id": "pt:writing:a2e32",
-    "prompt": "Descreva uma situação do seu dia a dia sobre a cozinha. O que aconteceu?",
+    "prompt": "Lista: os passos da sua receita.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3823,7 +3823,7 @@
   },
   {
     "id": "pt:writing:a2e33",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre a roupa. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Mensagem breve: a roupa que comprou.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3847,7 +3847,7 @@
   },
   {
     "id": "pt:writing:a2e34",
-    "prompt": "Escreva uma mensagem sobre as compras para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve: uma loja nova.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3871,7 +3871,7 @@
   },
   {
     "id": "pt:writing:a2e35",
-    "prompt": "Escreva uma nota sobre o tempo livre para o jornal local. Diga a sua opinião.",
+    "prompt": "Lista: três atividades de tempo livre.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3895,7 +3895,7 @@
   },
   {
     "id": "pt:writing:a2e36",
-    "prompt": "Descreva uma situação do seu dia a dia sobre o exercício. O que aconteceu?",
+    "prompt": "Lista: a sua rotina de exercício.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3919,7 +3919,7 @@
   },
   {
     "id": "pt:writing:a2e37",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre o sono. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Mensagem breve: como dorme.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3943,7 +3943,7 @@
   },
   {
     "id": "pt:writing:a2e38",
-    "prompt": "Escreva uma mensagem sobre o stress para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve: uma palestra contra o stress.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3967,7 +3967,7 @@
   },
   {
     "id": "pt:writing:a2e39",
-    "prompt": "Escreva uma nota sobre a amizade para o jornal local. Diga a sua opinião.",
+    "prompt": "Mensagem breve: um bom amigo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3991,7 +3991,7 @@
   },
   {
     "id": "pt:writing:a2e40",
-    "prompt": "Descreva uma situação do seu dia a dia sobre o bairro. O que aconteceu?",
+    "prompt": "Nota breve: o que há perto da sua casa.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4015,7 +4015,7 @@
   },
   {
     "id": "pt:writing:a2e41",
-    "prompt": "Escreva um correio eletrónico a um amigo sobre o voluntariado. Conte a sua experiência e faça duas perguntas.",
+    "prompt": "Mensagem breve: ajudou numa associação.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4039,7 +4039,7 @@
   },
   {
     "id": "pt:writing:a2e42",
-    "prompt": "Escreva uma mensagem sobre a política para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve: um debate político.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4063,7 +4063,7 @@
   },
   {
     "id": "pt:writing:a2e43",
-    "prompt": "Escreva uma nota sobre a educação para o jornal local. Diga a sua opinião.",
+    "prompt": "Lista: três regras da sua escola.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4087,7 +4087,7 @@
   },
   {
     "id": "pt:writing:a2e44",
-    "prompt": "Descreva uma situação do seu dia a dia sobre a língua. O que aconteceu?",
+    "prompt": "Lista: três formas de praticar línguas.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4111,7 +4111,7 @@
   },
   {
     "id": "pt:writing:a2g1",
-    "prompt": "Descreva como a saúde mudou na sua vida. O que é diferente agora?",
+    "prompt": "Lista: três hábitos saudáveis.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4134,7 +4134,7 @@
   },
   {
     "id": "pt:writing:a2g2",
-    "prompt": "Conte uma história sobre a alimentação. O que aconteceu e o que aprendeu?",
+    "prompt": "Mensagem breve: uma comida especial.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4157,7 +4157,7 @@
   },
   {
     "id": "pt:writing:a2g3",
-    "prompt": "Escreva um texto sobre o desporto para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve: desporto no seu bairro.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4180,7 +4180,7 @@
   },
   {
     "id": "pt:writing:a2g4",
-    "prompt": "Escreva um texto para convencer os seus amigos sobre a família. Dê duas razões.",
+    "prompt": "Mensagem breve: convide a fazer desporto.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4203,7 +4203,7 @@
   },
   {
     "id": "pt:writing:a2g5",
-    "prompt": "Explique os amigos com um exemplo. Porque é importante?",
+    "prompt": "Lista: três coisas de um bom amigo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4226,7 +4226,7 @@
   },
   {
     "id": "pt:writing:a2g6",
-    "prompt": "Escreva um guia curto sobre o trabalho. Indique os passos principais.",
+    "prompt": "Lista: passos para procurar trabalho.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4249,7 +4249,7 @@
   },
   {
     "id": "pt:writing:a2g7",
-    "prompt": "Resuma duas opiniões sobre a escola.",
+    "prompt": "Nota breve: um curso de formação.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4272,7 +4272,7 @@
   },
   {
     "id": "pt:writing:a2g8",
-    "prompt": "Escreva uma avaliação curta sobre a formação. O que está bem e o que não está?",
+    "prompt": "Mensagem breve: o que quer estudar.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4295,7 +4295,7 @@
   },
   {
     "id": "pt:writing:a2g9",
-    "prompt": "Escreva uma mensagem a um amigo sobre os estudos. Diga a sua opinião e pergunte a dele.",
+    "prompt": "Nota breve ao banco: peça informação.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4318,7 +4318,7 @@
   },
   {
     "id": "pt:writing:a2g10",
-    "prompt": "Escreva um correio formal sobre o dinheiro. Peça informação.",
+    "prompt": "Nota breve: um problema da sua cidade.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4341,7 +4341,7 @@
   },
   {
     "id": "pt:writing:a2g11",
-    "prompt": "Escreva uma cena curta sobre a habitação. Duas pessoas não concordam.",
+    "prompt": "Lista: três lugares da sua aldeia.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4364,7 +4364,7 @@
   },
   {
     "id": "pt:writing:a2g12",
-    "prompt": "Escreva uma entrada de diário sobre a cidade. O que o preocupou hoje?",
+    "prompt": "Lista: três coisas para reciclar.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4387,7 +4387,7 @@
   },
   {
     "id": "pt:writing:a2g13",
-    "prompt": "Descreva como a aldeia mudou na sua vida. O que é diferente agora?",
+    "prompt": "Nota breve: o tempo na sua região.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4410,7 +4410,7 @@
   },
   {
     "id": "pt:writing:a2g14",
-    "prompt": "Conte uma história sobre o ambiente. O que aconteceu e o que aprendeu?",
+    "prompt": "Lista: três formas de poupar água.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4433,7 +4433,7 @@
   },
   {
     "id": "pt:writing:a2g15",
-    "prompt": "Escreva um texto sobre o tempo para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Mensagem breve: porque gosta de viajar.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4456,7 +4456,7 @@
   },
   {
     "id": "pt:writing:a2g16",
-    "prompt": "Escreva um texto para convencer os seus amigos sobre o clima. Dê duas razões.",
+    "prompt": "Lista: passos para um passeio.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4479,7 +4479,7 @@
   },
   {
     "id": "pt:writing:a2g17",
-    "prompt": "Explique as viagens com um exemplo. Porque é importante?",
+    "prompt": "Mensagem breve: a tecnologia.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4502,7 +4502,7 @@
   },
   {
     "id": "pt:writing:a2g18",
-    "prompt": "Escreva um guia curto sobre as férias. Indique os passos principais.",
+    "prompt": "Nota breve: peça ajuda com internet.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4525,7 +4525,7 @@
   },
   {
     "id": "pt:writing:a2g19",
-    "prompt": "Resuma duas opiniões sobre o hotel.",
+    "prompt": "Nota breve: um problema do telemóvel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4548,7 +4548,7 @@
   },
   {
     "id": "pt:writing:a2g20",
-    "prompt": "Escreva uma avaliação curta sobre os transportes. O que está bem e o que não está?",
+    "prompt": "Lista: três canções que gosta.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4571,7 +4571,7 @@
   },
   {
     "id": "pt:writing:a2g21",
-    "prompt": "Escreva uma mensagem a um amigo sobre a tecnologia. Diga a sua opinião e pergunte a dele.",
+    "prompt": "Mensagem breve: um filme.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4594,7 +4594,7 @@
   },
   {
     "id": "pt:writing:a2g22",
-    "prompt": "Escreva um correio formal sobre a internet. Peça informação.",
+    "prompt": "Lista: três programas de televisão.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4617,7 +4617,7 @@
   },
   {
     "id": "pt:writing:a2g23",
-    "prompt": "Escreva uma cena curta sobre as redes sociais. Duas pessoas não concordam.",
+    "prompt": "Mensagem breve: convide a ler.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4640,7 +4640,7 @@
   },
   {
     "id": "pt:writing:a2g24",
-    "prompt": "Escreva uma entrada de diário sobre o telemóvel. O que o preocupou hoje?",
+    "prompt": "Nota breve: uma atividade cultural.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4663,7 +4663,7 @@
   },
   {
     "id": "pt:writing:a2g25",
-    "prompt": "Descreva como a música mudou na sua vida. O que é diferente agora?",
+    "prompt": "Lista: passos para uma festa.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4686,7 +4686,7 @@
   },
   {
     "id": "pt:writing:a2g26",
-    "prompt": "Conte uma história sobre o cinema. O que aconteceu e o que aprendeu?",
+    "prompt": "Nota breve: um restaurante.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4709,7 +4709,7 @@
   },
   {
     "id": "pt:writing:a2g27",
-    "prompt": "Escreva um texto sobre a televisão para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Mensagem breve: a roupa.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4732,7 +4732,7 @@
   },
   {
     "id": "pt:writing:a2g28",
-    "prompt": "Escreva um texto para convencer os seus amigos sobre a leitura. Dê duas razões.",
+    "prompt": "Nota breve: o exercício.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4755,7 +4755,7 @@
   },
   {
     "id": "pt:writing:a2g29",
-    "prompt": "Explique a cultura com um exemplo. Porque é importante?",
+    "prompt": "Lista: três coisas para dormir melhor.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4778,7 +4778,7 @@
   },
   {
     "id": "pt:writing:a2g30",
-    "prompt": "Escreva um guia curto sobre as festas. Indique os passos principais.",
+    "prompt": "Mensagem breve: o stress.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "pt:writing:a2g31",
-    "prompt": "Resuma duas opiniões sobre a comida.",
+    "prompt": "Lista: três formas de fazer amigos.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4824,7 +4824,7 @@
   },
   {
     "id": "pt:writing:a2g32",
-    "prompt": "Escreva uma avaliação curta sobre a cozinha. O que está bem e o que não está?",
+    "prompt": "Nota breve: uma loja do seu bairro.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4847,7 +4847,7 @@
   },
   {
     "id": "pt:writing:a2g33",
-    "prompt": "Escreva uma mensagem a um amigo sobre a roupa. Diga a sua opinião e pergunte a dele.",
+    "prompt": "Lista: passos para se informar.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4870,7 +4870,7 @@
   },
   {
     "id": "pt:writing:a2g34",
-    "prompt": "Escreva um correio formal sobre as compras. Peça informação.",
+    "prompt": "Nota breve: uma aplicação de línguas.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4893,7 +4893,7 @@
   },
   {
     "id": "pt:writing:a2g35",
-    "prompt": "Escreva uma cena curta sobre o tempo livre. Duas pessoas não concordam.",
+    "prompt": "Mensagem breve: a migração.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4916,7 +4916,7 @@
   },
   {
     "id": "pt:writing:a2g36",
-    "prompt": "Escreva uma entrada de diário sobre o exercício. O que o preocupou hoje?",
+    "prompt": "Nota breve: peça informação sobre diversidade.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4939,7 +4939,7 @@
   },
   {
     "id": "pt:writing:a2g37",
-    "prompt": "Descreva como o sono mudou na sua vida. O que é diferente agora?",
+    "prompt": "Lista: o que não pode esquecer numa viagem.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4962,7 +4962,7 @@
   },
   {
     "id": "pt:writing:a2g38",
-    "prompt": "Conte uma história sobre o stress. O que aconteceu e o que aprendeu?",
+    "prompt": "Mensagem breve: um livro que está a ler.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4985,7 +4985,7 @@
   },
   {
     "id": "pt:writing:a2g39",
-    "prompt": "Escreva um texto sobre a amizade para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Nota breve: um café novo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5008,7 +5008,7 @@
   },
   {
     "id": "pt:writing:a2g40",
-    "prompt": "Escreva um texto para convencer os seus amigos sobre o bairro. Dê duas razões.",
+    "prompt": "Lista: três lugares para visitar na sua cidade.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5031,7 +5031,7 @@
   },
   {
     "id": "pt:writing:a2g41",
-    "prompt": "Explique o voluntariado com um exemplo. Porque é importante?",
+    "prompt": "Mensagem breve: um concerto.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5054,7 +5054,7 @@
   },
   {
     "id": "pt:writing:a2g42",
-    "prompt": "Escreva um guia curto sobre a política. Indique os passos principais.",
+    "prompt": "Nota breve: uma loja de roupa.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5077,7 +5077,7 @@
   },
   {
     "id": "pt:writing:a2g43",
-    "prompt": "Resuma duas opiniões sobre a educação.",
+    "prompt": "Lista: três matérias da escola.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5100,7 +5100,7 @@
   },
   {
     "id": "pt:writing:a2g44",
-    "prompt": "Escreva uma avaliação curta sobre a língua. O que está bem e o que não está?",
+    "prompt": "Mensagem breve: um jogo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5123,7 +5123,7 @@
   },
   {
     "id": "pt:writing:a2g45",
-    "prompt": "Escreva uma mensagem a um amigo sobre a migração. Diga a sua opinião e pergunte a dele.",
+    "prompt": "Nota breve: um museu.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5146,7 +5146,7 @@
   },
   {
     "id": "pt:writing:a2g46",
-    "prompt": "Escreva um correio formal sobre a diversidade. Peça informação.",
+    "prompt": "Nota breve: o que comprar para o aniversário da Rita.",
     "level": "A2",
     "curated": true,
     "track": "general",
