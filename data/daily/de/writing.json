@@ -11795,7 +11795,7 @@
   },
   {
     "id": "de:writing:c2e1",
-    "prompt": "Schreiben Sie einen Essay zum Thema Gesundheit. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Ist Gesundheit ein Recht oder eine Leistung? Entwickeln Sie einen Ausweg aus dem Gegensatz.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11819,7 +11819,7 @@
   },
   {
     "id": "de:writing:c2e2",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Ernährung. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Verband fordert eine Ernährungssteuer. Antworten Sie, ohne dessen Anliegen zu verzerren.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11843,7 +11843,7 @@
   },
   {
     "id": "de:writing:c2e3",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Sport. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Prüfen Sie die These, Sport mache bessere Bürger, und formulieren Sie sie um.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11867,7 +11867,7 @@
   },
   {
     "id": "de:writing:c2e4",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Familie. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für Familienpolitik, ihre Bedingungen und ethischen Risiken.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11891,7 +11891,7 @@
   },
   {
     "id": "de:writing:c2e5",
-    "prompt": "Schreiben Sie einen Essay zum Thema Freunde. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Freundschaft zwischen Nähe und Kontrolle – entfalten Sie das Problem.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11915,7 +11915,7 @@
   },
   {
     "id": "de:writing:c2e6",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Arbeit. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Arbeitgeber nennt Homeoffice ein Privileg. Widersprechen Sie sachlich.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11939,7 +11939,7 @@
   },
   {
     "id": "de:writing:c2e7",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Schule. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Was setzt die Rede von Bildungsgerechtigkeit voraus?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11963,7 +11963,7 @@
   },
   {
     "id": "de:writing:c2e8",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Ausbildung. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für die Zukunft der Ausbildung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11987,7 +11987,7 @@
   },
   {
     "id": "de:writing:c2e9",
-    "prompt": "Schreiben Sie einen Essay zum Thema Studium. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Die Universität zwischen Wahrheit und Verwertung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12011,7 +12011,7 @@
   },
   {
     "id": "de:writing:c2e10",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Geld. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Ökonom sagt, Geld sei wertneutral. Zeigen Sie an zwei Beispielen, wo Werte ins Spiel kommen.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12035,7 +12035,7 @@
   },
   {
     "id": "de:writing:c2e11",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Wohnung. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Prüfen Sie die These, Wohnen sei eine Ware wie jede andere.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12059,7 +12059,7 @@
   },
   {
     "id": "de:writing:c2e12",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Stadt. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für autofreie Städte.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12083,7 +12083,7 @@
   },
   {
     "id": "de:writing:c2e13",
-    "prompt": "Schreiben Sie einen Essay zum Thema Dorf. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Dorf zwischen Gemeinschaft und Enge.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12107,7 +12107,7 @@
   },
   {
     "id": "de:writing:c2e14",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Umwelt. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Konzern nennt sich klimaneutral. Prüfen Sie zwei Schwachstellen der Bilanz.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12131,7 +12131,7 @@
   },
   {
     "id": "de:writing:c2e15",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Wetter. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Was verdeckt die Rede vom Wetter als Small Talk?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12155,7 +12155,7 @@
   },
   {
     "id": "de:writing:c2e16",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Klima. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für Klimaanpassung und ihre Verlierer.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12179,7 +12179,7 @@
   },
   {
     "id": "de:writing:c2e17",
-    "prompt": "Schreiben Sie einen Essay zum Thema Reise. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Reisen zwischen Bildung und Aneignung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12203,7 +12203,7 @@
   },
   {
     "id": "de:writing:c2e18",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Urlaub. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Hotel wirbt mit Authentizität. Antworten Sie kritisch.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12227,7 +12227,7 @@
   },
   {
     "id": "de:writing:c2e19",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Hotel. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Prüfen Sie die Idee der Gastlichkeit in der Plattformökonomie.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12251,7 +12251,7 @@
   },
   {
     "id": "de:writing:c2e20",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Verkehr. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für kostenlosen Nahverkehr.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12275,7 +12275,7 @@
   },
   {
     "id": "de:writing:c2e21",
-    "prompt": "Schreiben Sie einen Essay zum Thema Technik. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Wenn Algorithmen entscheiden, wer trägt dann Verantwortung?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12299,7 +12299,7 @@
   },
   {
     "id": "de:writing:c2e22",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Internet. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Minister will Netzsperren. Nennen Sie zwei rechtliche und zwei praktische Einwände.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12323,7 +12323,7 @@
   },
   {
     "id": "de:writing:c2e23",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema sozialen Medien. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Was setzt die Rede von der Aufmerksamkeitskrise voraus?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12347,7 +12347,7 @@
   },
   {
     "id": "de:writing:c2e24",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Handy. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für ein Handyverbot an Schulen.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12371,7 +12371,7 @@
   },
   {
     "id": "de:writing:c2e25",
-    "prompt": "Schreiben Sie einen Essay zum Thema Musik. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Musik zwischen Kunst und Ware.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12395,7 +12395,7 @@
   },
   {
     "id": "de:writing:c2e26",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Kino. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Kino schließt. Was geht verloren?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12419,7 +12419,7 @@
   },
   {
     "id": "de:writing:c2e27",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Fernsehen. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Prüfen Sie die These, Streaming demokratisiere das Fernsehen.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12443,7 +12443,7 @@
   },
   {
     "id": "de:writing:c2e28",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Lesen. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für das Lesen in einer audiovisuellen Gesellschaft.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12467,7 +12467,7 @@
   },
   {
     "id": "de:writing:c2e29",
-    "prompt": "Schreiben Sie einen Essay zum Thema Kultur. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Kultur zwischen Anerkennung und Instrumentalisierung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12491,7 +12491,7 @@
   },
   {
     "id": "de:writing:c2e30",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Feste. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Stadtfest wird von einem Sponsor dominiert. Was geht verloren?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12515,7 +12515,7 @@
   },
   {
     "id": "de:writing:c2e31",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Essen. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Was verdeckt die Rede vom gesunden Essen?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12539,7 +12539,7 @@
   },
   {
     "id": "de:writing:c2e32",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Kochen. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für Kantinen und Esskultur.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12563,7 +12563,7 @@
   },
   {
     "id": "de:writing:c2e33",
-    "prompt": "Schreiben Sie einen Essay zum Thema Kleidung. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Kleidung zwischen Ausdruck und Disziplin.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12587,7 +12587,7 @@
   },
   {
     "id": "de:writing:c2e34",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Einkaufen. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Innenstadthändler macht Onlinehandel verantwortlich. Antworten Sie differenziert.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12611,7 +12611,7 @@
   },
   {
     "id": "de:writing:c2e35",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Freizeit. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Prüfen Sie die These, Freizeit sei heute produktiver denn je.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12635,7 +12635,7 @@
   },
   {
     "id": "de:writing:c2e36",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Bewegung. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für Bewegung im Arbeitsalltag.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12659,7 +12659,7 @@
   },
   {
     "id": "de:writing:c2e37",
-    "prompt": "Schreiben Sie einen Essay zum Thema Schlaf. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Schlaf zwischen Privatsache und Politik.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12683,7 +12683,7 @@
   },
   {
     "id": "de:writing:c2e38",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Stress. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Arzt nennt Stress eine Frage der Disziplin. Widersprechen Sie mit zwei Argumenten.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12707,7 +12707,7 @@
   },
   {
     "id": "de:writing:c2e39",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Freundschaft. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Was setzt die Rede von Freundschaft als Netzwerk voraus?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12731,7 +12731,7 @@
   },
   {
     "id": "de:writing:c2e40",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Nachbarschaft. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für Nachbarschaft in alternden Städten.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12755,7 +12755,7 @@
   },
   {
     "id": "de:writing:c2e41",
-    "prompt": "Schreiben Sie einen Essay zum Thema Ehrenamt. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Ehrenamt zwischen Gabe und Ausbeutung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12779,7 +12779,7 @@
   },
   {
     "id": "de:writing:c2e42",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Politik. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Ein Politiker will Bürgerräte. Nennen Sie zwei Bedingungen für ihren Erfolg.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12803,7 +12803,7 @@
   },
   {
     "id": "de:writing:c2e43",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Bildung. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Prüfen Sie die These, Schule bereite auf das Leben vor.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12827,7 +12827,7 @@
   },
   {
     "id": "de:writing:c2e44",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Sprache. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für Mehrsprachigkeit in Schulen.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12851,7 +12851,7 @@
   },
   {
     "id": "de:writing:c2e45",
-    "prompt": "Schreiben Sie einen Essay zum Thema Migration. Entwickeln Sie ein Problem, prüfen Sie zwei entgegengesetzte Antworten und begründen Sie einen eigenen Ausweg.",
+    "prompt": "Essay: Migration – jenseits von Bereicherung und Belastung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12875,7 +12875,7 @@
   },
   {
     "id": "de:writing:c2e46",
-    "prompt": "Schreiben Sie einen offenen Brief zum Thema Vielfalt. Beziehen Sie Position gegenüber einem feindlichen Publikum, ohne dessen Argumente zu karikieren.",
+    "prompt": "Offener Brief: Eine Initiative wirbt mit Vielfalt. Prüfen Sie zwei unausgesprochene Voraussetzungen.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12899,7 +12899,7 @@
   },
   {
     "id": "de:writing:c2e47",
-    "prompt": "Schreiben Sie eine kritische Abhandlung zum Thema Tradition. Prüfen Sie die Voraussetzungen einer herrschenden These und schlagen Sie eine Umformulierung vor.",
+    "prompt": "Kritik: Was setzt die Rede von Tradition als Erbe voraus?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12923,7 +12923,7 @@
   },
   {
     "id": "de:writing:c2e48",
-    "prompt": "Schreiben Sie ein Gutachten zum Thema Work-Life-Balance. Entwickeln Sie drei Szenarien, ihre Bedingungen und ihre ethischen Risiken.",
+    "prompt": "Gutachten: Drei Szenarien für Work-Life-Balance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12947,7 +12947,7 @@
   },
   {
     "id": "de:writing:c2g1",
-    "prompt": "Analysieren Sie die Transformation zum Thema Gesundheit und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
+    "prompt": "Gesundheit: Entwerfen Sie eine Typologie von Risiken, die Statistik und Alltag unterschiedlich gewichten.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12970,7 +12970,7 @@
   },
   {
     "id": "de:writing:c2g2",
-    "prompt": "Erzählen Sie von einer Erfahrung zum Thema Ernährung, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
+    "prompt": "Ernährung: Rekonstruieren Sie, wie aus einer Moral eine Wissenschaft wurde – und was dabei verloren ging.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12993,7 +12993,7 @@
   },
   {
     "id": "de:writing:c2g3",
-    "prompt": "Verfassen Sie eine kritische Denkschrift zum Thema Sport. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
+    "prompt": "Sport: Zeigen Sie an zwei Beispielen, wie Leistung sozial konstruiert wird.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13016,7 +13016,7 @@
   },
   {
     "id": "de:writing:c2g4",
-    "prompt": "Verfassen Sie einen argumentierenden Essay zum Thema Familie. Machen Sie den stärksten Einwand zum Motor Ihrer Beweisführung.",
+    "prompt": "Familie: Entfalten Sie den Widerspruch zwischen Fürsorge und Autonomie.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13039,7 +13039,7 @@
   },
   {
     "id": "de:writing:c2g5",
-    "prompt": "Erläutern Sie die Mechanismen zum Thema Freunde und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
+    "prompt": "Freundschaft: Untersuchen Sie, warum Nähe heute sowohl begehrt als auch verdächtigt wird.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13062,7 +13062,7 @@
   },
   {
     "id": "de:writing:c2g6",
-    "prompt": "Entwerfen Sie einen Evaluationsrahmen zum Thema Arbeit. Rechtfertigen Sie die Kriterien und benennen Sie ihre Reichweite.",
+    "prompt": "Arbeit: Entwerfen Sie eine Ethik der Grenze zwischen Engagement und Selbstausbeutung.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13085,7 +13085,7 @@
   },
   {
     "id": "de:writing:c2g7",
-    "prompt": "Synthetisieren Sie eine Kontroverse zum Thema Schule und arbeiten Sie heraus, was die Lager jenseits faktischer Differenzen trennt.",
+    "prompt": "Schule: Rekonstruieren Sie, wie aus Bildung ein Wettbewerb wurde.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13108,7 +13108,7 @@
   },
   {
     "id": "de:writing:c2g8",
-    "prompt": "Verfassen Sie eine eingehende Kritik zum Thema Ausbildung. Verorten Sie Ihre These im Feld konkurrierender Deutungen.",
+    "prompt": "Ausbildung: Prüfen Sie, ob Praxisnähe ein Wert oder ein Alibi ist.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13131,7 +13131,7 @@
   },
   {
     "id": "de:writing:c2g9",
-    "prompt": "Schreiben Sie einer Freundin oder einem Freund zum Thema Studium. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
+    "prompt": "Studium: Zeigen Sie, wie die Universität zwischen Wahrheit und Nützlichkeit laviert.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13154,7 +13154,7 @@
   },
   {
     "id": "de:writing:c2g10",
-    "prompt": "Richten Sie eine formelle Mitteilung zum Thema Geld an eine Institution. Verteidigen Sie eine Minderheitenposition und nehmen Sie Einwände vorweg.",
+    "prompt": "Geld: Entfalten Sie die These, dass Geld eine Sprache ist.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13177,7 +13177,7 @@
   },
   {
     "id": "de:writing:c2g11",
-    "prompt": "Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema Wohnung einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
+    "prompt": "Wohnung: Untersuchen Sie, warum Wohnen heute sowohl Ware als auch Heimat sein soll.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13200,7 +13200,7 @@
   },
   {
     "id": "de:writing:c2g12",
-    "prompt": "Schreiben Sie eine Tagebuchseite zum Thema Stadt. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
+    "prompt": "Stadt: Entwerfen Sie eine Phänomenologie des Unbehagens in der Stadt.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13223,7 +13223,7 @@
   },
   {
     "id": "de:writing:c2g13",
-    "prompt": "Analysieren Sie die Transformation zum Thema Dorf und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
+    "prompt": "Dorf: Prüfen Sie die These, dass das Dorf eine Erfindung der Stadt ist.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13246,7 +13246,7 @@
   },
   {
     "id": "de:writing:c2g14",
-    "prompt": "Erzählen Sie von einer Erfahrung zum Thema Umwelt, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
+    "prompt": "Umwelt: Rekonstruieren Sie, wie Natur zum Projekt wurde.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13269,7 +13269,7 @@
   },
   {
     "id": "de:writing:c2g15",
-    "prompt": "Verfassen Sie eine kritische Denkschrift zum Thema Wetter. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
+    "prompt": "Wetter: Zeigen Sie, warum Wetterreden mehr über Gesellschaft als über Klima verraten.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13292,7 +13292,7 @@
   },
   {
     "id": "de:writing:c2g16",
-    "prompt": "Verfassen Sie einen argumentierenden Essay zum Thema Klima. Machen Sie den stärksten Einwand zum Motor Ihrer Beweisführung.",
+    "prompt": "Klima: Entfalten Sie den Widerspruch zwischen Wissen und Verantwortung.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13315,7 +13315,7 @@
   },
   {
     "id": "de:writing:c2g17",
-    "prompt": "Erläutern Sie die Mechanismen zum Thema Reise und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
+    "prompt": "Reisen: Untersuchen Sie, wann Neugier in Aneignung umschlägt.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13338,7 +13338,7 @@
   },
   {
     "id": "de:writing:c2g18",
-    "prompt": "Entwerfen Sie einen Evaluationsrahmen zum Thema Urlaub. Rechtfertigen Sie die Kriterien und benennen Sie ihre Reichweite.",
+    "prompt": "Urlaub: Prüfen Sie die These, dass Erholung heute Arbeit ist.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13361,7 +13361,7 @@
   },
   {
     "id": "de:writing:c2g19",
-    "prompt": "Synthetisieren Sie eine Kontroverse zum Thema Hotel und arbeiten Sie heraus, was die Lager jenseits faktischer Differenzen trennt.",
+    "prompt": "Hotel: Entwerfen Sie eine Kritik der Gastlichkeit als Dienstleistung.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13384,7 +13384,7 @@
   },
   {
     "id": "de:writing:c2g20",
-    "prompt": "Verfassen Sie eine eingehende Kritik zum Thema Verkehr. Verorten Sie Ihre These im Feld konkurrierender Deutungen.",
+    "prompt": "Verkehr: Zeigen Sie, wie Infrastruktur Freiheit produziert und begrenzt.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13407,7 +13407,7 @@
   },
   {
     "id": "de:writing:c2g21",
-    "prompt": "Schreiben Sie einer Freundin oder einem Freund zum Thema Technik. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
+    "prompt": "Technik: Entfalten Sie den Widerspruch zwischen Effizienz und Verantwortung.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13430,7 +13430,7 @@
   },
   {
     "id": "de:writing:c2g22",
-    "prompt": "Richten Sie eine formelle Mitteilung zum Thema Internet an eine Institution. Verteidigen Sie eine Minderheitenposition und nehmen Sie Einwände vorweg.",
+    "prompt": "Internet: Prüfen Sie, ob Öffentlichkeit ohne Kontrolle möglich ist.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13453,7 +13453,7 @@
   },
   {
     "id": "de:writing:c2g23",
-    "prompt": "Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema sozialen Medien einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
+    "prompt": "Soziale Medien: Untersuchen Sie, wie Aufmerksamkeit zum Rohstoff wurde.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13476,7 +13476,7 @@
   },
   {
     "id": "de:writing:c2g24",
-    "prompt": "Schreiben Sie eine Tagebuchseite zum Thema Handy. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
+    "prompt": "Handy: Entwerfen Sie eine Phänomenologie der ständigen Erreichbarkeit.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13499,7 +13499,7 @@
   },
   {
     "id": "de:writing:c2g25",
-    "prompt": "Analysieren Sie die Transformation zum Thema Musik und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
+    "prompt": "Musik: Zeigen Sie, wie Kunst und Ware ineinander greifen.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13522,7 +13522,7 @@
   },
   {
     "id": "de:writing:c2g26",
-    "prompt": "Erzählen Sie von einer Erfahrung zum Thema Kino, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
+    "prompt": "Kino: Prüfen Sie, ob das Kino an seiner eigenen Form scheitert.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13545,7 +13545,7 @@
   },
   {
     "id": "de:writing:c2g27",
-    "prompt": "Verfassen Sie eine kritische Denkschrift zum Thema Fernsehen. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
+    "prompt": "Fernsehen: Rekonstruieren Sie den Wandel vom Publikum zur Zielgruppe.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13568,7 +13568,7 @@
   },
   {
     "id": "de:writing:c2g28",
-    "prompt": "Verfassen Sie einen argumentierenden Essay zum Thema Lesen. Machen Sie den stärksten Einwand zum Motor Ihrer Beweisführung.",
+    "prompt": "Lesen: Entfalten Sie den Widerspruch zwischen Aufmerksamkeit und Zerstreuung.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13591,7 +13591,7 @@
   },
   {
     "id": "de:writing:c2g29",
-    "prompt": "Erläutern Sie die Mechanismen zum Thema Kultur und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
+    "prompt": "Kultur: Untersuchen Sie, wie Anerkennung zur Instrumentalisierung wird.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13614,7 +13614,7 @@
   },
   {
     "id": "de:writing:c2g30",
-    "prompt": "Entwerfen Sie einen Evaluationsrahmen zum Thema Feste. Rechtfertigen Sie die Kriterien und benennen Sie ihre Reichweite.",
+    "prompt": "Feste: Zeigen Sie, warum Gemeinschaft heute inszeniert werden muss.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13637,7 +13637,7 @@
   },
   {
     "id": "de:writing:c2g31",
-    "prompt": "Synthetisieren Sie eine Kontroverse zum Thema Essen und arbeiten Sie heraus, was die Lager jenseits faktischer Differenzen trennt.",
+    "prompt": "Essen: Prüfen Sie die These, dass Essen nie nur Nahrung war.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13660,7 +13660,7 @@
   },
   {
     "id": "de:writing:c2g32",
-    "prompt": "Verfassen Sie eine eingehende Kritik zum Thema Kochen. Verorten Sie Ihre These im Feld konkurrierender Deutungen.",
+    "prompt": "Kochen: Entwerfen Sie eine Kritik der Effizienz in der Küche.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13683,7 +13683,7 @@
   },
   {
     "id": "de:writing:c2g33",
-    "prompt": "Schreiben Sie einer Freundin oder einem Freund zum Thema Kleidung. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
+    "prompt": "Kleidung: Untersuchen Sie, wie Kleidung Disziplin und Ausdruck verbindet.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13706,7 +13706,7 @@
   },
   {
     "id": "de:writing:c2g34",
-    "prompt": "Richten Sie eine formelle Mitteilung zum Thema Einkaufen an eine Institution. Verteidigen Sie eine Minderheitenposition und nehmen Sie Einwände vorweg.",
+    "prompt": "Einkaufen: Zeigen Sie, wie Wahlfreiheit zur Pflicht wird.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13729,7 +13729,7 @@
   },
   {
     "id": "de:writing:c2g35",
-    "prompt": "Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema Freizeit einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
+    "prompt": "Freizeit: Entfalten Sie den Widerspruch zwischen Muße und Produktivität.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13752,7 +13752,7 @@
   },
   {
     "id": "de:writing:c2g36",
-    "prompt": "Schreiben Sie eine Tagebuchseite zum Thema Bewegung. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
+    "prompt": "Bewegung: Prüfen Sie, ob Sport Gesundheit oder Leistung dient.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13775,7 +13775,7 @@
   },
   {
     "id": "de:writing:c2g37",
-    "prompt": "Analysieren Sie die Transformation zum Thema Schlaf und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
+    "prompt": "Schlaf: Untersuchen Sie, warum Schlaf heute optimiert werden soll.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13798,7 +13798,7 @@
   },
   {
     "id": "de:writing:c2g38",
-    "prompt": "Erzählen Sie von einer Erfahrung zum Thema Stress, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
+    "prompt": "Stress: Rekonstruieren Sie, wie aus einem Symptom eine Tugend wurde.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13821,7 +13821,7 @@
   },
   {
     "id": "de:writing:c2g39",
-    "prompt": "Verfassen Sie eine kritische Denkschrift zum Thema Freundschaft. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
+    "prompt": "Freundschaft: Entwerfen Sie eine Kritik der Netzwerkgesellschaft.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13844,7 +13844,7 @@
   },
   {
     "id": "de:writing:c2g40",
-    "prompt": "Verfassen Sie einen argumentierenden Essay zum Thema Nachbarschaft. Machen Sie den stärksten Einwand zum Motor Ihrer Beweisführung.",
+    "prompt": "Nachbarschaft: Zeigen Sie, warum Nähe heute neu ausgehandelt wird.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13867,7 +13867,7 @@
   },
   {
     "id": "de:writing:c2g41",
-    "prompt": "Erläutern Sie die Mechanismen zum Thema Ehrenamt und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
+    "prompt": "Ehrenamt: Untersuchen Sie, wann Gabe zur Pflicht wird.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13890,7 +13890,7 @@
   },
   {
     "id": "de:writing:c2g42",
-    "prompt": "Entwerfen Sie einen Evaluationsrahmen zum Thema Politik. Rechtfertigen Sie die Kriterien und benennen Sie ihre Reichweite.",
+    "prompt": "Politik: Prüfen Sie, ob Repräsentation ohne Ausschluss möglich ist.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13913,7 +13913,7 @@
   },
   {
     "id": "de:writing:c2g43",
-    "prompt": "Synthetisieren Sie eine Kontroverse zum Thema Bildung und arbeiten Sie heraus, was die Lager jenseits faktischer Differenzen trennt.",
+    "prompt": "Bildung: Entfalten Sie den Widerspruch zwischen Mündigkeit und Verwertbarkeit.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13936,7 +13936,7 @@
   },
   {
     "id": "de:writing:c2g44",
-    "prompt": "Verfassen Sie eine eingehende Kritik zum Thema Sprache. Verorten Sie Ihre These im Feld konkurrierender Deutungen.",
+    "prompt": "Sprache: Zeigen Sie, wie Verständigung Macht reproduziert.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13959,7 +13959,7 @@
   },
   {
     "id": "de:writing:c2g45",
-    "prompt": "Schreiben Sie einer Freundin oder einem Freund zum Thema Migration. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
+    "prompt": "Migration: Untersuchen Sie, warum Integration immer auch Anpassung verlangt.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13982,7 +13982,7 @@
   },
   {
     "id": "de:writing:c2g46",
-    "prompt": "Richten Sie eine formelle Mitteilung zum Thema Vielfalt an eine Institution. Verteidigen Sie eine Minderheitenposition und nehmen Sie Einwände vorweg.",
+    "prompt": "Vielfalt: Prüfen Sie, ob Anerkennung ohne Machtkritik möglich ist.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14005,7 +14005,7 @@
   },
   {
     "id": "de:writing:c2g47",
-    "prompt": "Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema Tradition einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
+    "prompt": "Tradition: Entwerfen Sie eine Kritik des Erbes als Auftrag.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14028,7 +14028,7 @@
   },
   {
     "id": "de:writing:c2g48",
-    "prompt": "Schreiben Sie eine Tagebuchseite zum Thema Work-Life-Balance. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
+    "prompt": "Work-Life-Balance: Zeigen Sie, warum die Grenze zwischen Arbeit und Leben umstritten bleibt.",
     "level": "C2",
     "curated": true,
     "track": "general",

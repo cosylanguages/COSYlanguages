@@ -8417,7 +8417,7 @@
   },
   {
     "id": "de:speaking:c2e1",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Gesundheit. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Hinterfragen Sie den Gesundheitsbegriff: Welche Annahmen über den Körper setzt er voraus?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8434,7 +8434,7 @@
   },
   {
     "id": "de:speaking:c2e2",
-    "prompt": "Formulieren Sie ein Problem zum Thema Ernährung und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Ernährung: Zeigen Sie, warum jede einfache Antwort einen blinden Fleck hat.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8451,7 +8451,7 @@
   },
   {
     "id": "de:speaking:c2e3",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Sport und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Sport: Deuten Sie Leistung neu und prüfen Sie Ihre Deutung an zwei Einwänden.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8468,7 +8468,7 @@
   },
   {
     "id": "de:speaking:c2e4",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Familie. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Familie: Welche Voraussetzung über Nähe und Autonomie wird selten bedacht?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8485,7 +8485,7 @@
   },
   {
     "id": "de:speaking:c2e5",
-    "prompt": "Formulieren Sie ein Problem zum Thema Freunde und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Freundschaft: Formulieren Sie das Problem, das keine einfache Lösung erlaubt.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8502,7 +8502,7 @@
   },
   {
     "id": "de:speaking:c2e6",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Arbeit und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Arbeit: Bieten Sie eine originelle Deutung der Arbeit und ihre Grenze.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8519,7 +8519,7 @@
   },
   {
     "id": "de:speaking:c2e7",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Schule. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Schule: Hinterfragen Sie die Grundlage der Bildungsgerechtigkeit.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8536,7 +8536,7 @@
   },
   {
     "id": "de:speaking:c2e8",
-    "prompt": "Formulieren Sie ein Problem zum Thema Ausbildung und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Ausbildung: Zeigen Sie den Widerspruch zwischen Praxisnähe und Theorie.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8553,7 +8553,7 @@
   },
   {
     "id": "de:speaking:c2e9",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Studium und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Studium: Deuten Sie die Universität neu und prüfen Sie zwei Einwände.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8570,7 +8570,7 @@
   },
   {
     "id": "de:speaking:c2e10",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Geld. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Geld: Welche Voraussetzung über Wert und Tausch wird übersehen?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8587,7 +8587,7 @@
   },
   {
     "id": "de:speaking:c2e11",
-    "prompt": "Formulieren Sie ein Problem zum Thema Wohnung und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Wohnung: Formulieren Sie das Problem zwischen Eigentum und Zugehörigkeit.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8604,7 +8604,7 @@
   },
   {
     "id": "de:speaking:c2e12",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Stadt und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Stadt: Bieten Sie eine kontraintuitive Deutung des öffentlichen Raums.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8621,7 +8621,7 @@
   },
   {
     "id": "de:speaking:c2e13",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Dorf. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Dorf: Hinterfragen Sie die Idee der Gemeinschaft.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8638,7 +8638,7 @@
   },
   {
     "id": "de:speaking:c2e14",
-    "prompt": "Formulieren Sie ein Problem zum Thema Umwelt und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Umwelt: Zeigen Sie, warum Verzicht und Innovation zusammen gedacht werden müssen.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8655,7 +8655,7 @@
   },
   {
     "id": "de:speaking:c2e15",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Wetter und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Wetter: Deuten Sie die Rede vom Wetter als kulturelle Form.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8672,7 +8672,7 @@
   },
   {
     "id": "de:speaking:c2e16",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Klima. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Klima: Welche Voraussetzung über Verantwortung ist ungeklärt?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8689,7 +8689,7 @@
   },
   {
     "id": "de:speaking:c2e17",
-    "prompt": "Formulieren Sie ein Problem zum Thema Reise und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Reise: Formulieren Sie das Problem zwischen Neugier und Aneignung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8706,7 +8706,7 @@
   },
   {
     "id": "de:speaking:c2e18",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Urlaub und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Urlaub: Bieten Sie eine originelle Deutung der Erholung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8723,7 +8723,7 @@
   },
   {
     "id": "de:speaking:c2e19",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Hotel. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Hotel: Hinterfragen Sie die Idee der Gastlichkeit.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8740,7 +8740,7 @@
   },
   {
     "id": "de:speaking:c2e20",
-    "prompt": "Formulieren Sie ein Problem zum Thema Verkehr und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Verkehr: Zeigen Sie den Widerspruch zwischen Freiheit und Infrastruktur.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8757,7 +8757,7 @@
   },
   {
     "id": "de:speaking:c2e21",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Technik und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Technik: Deuten Sie Automatisierung neu und prüfen Sie zwei Einwände.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8774,7 +8774,7 @@
   },
   {
     "id": "de:speaking:c2e22",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Internet. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Internet: Welche Voraussetzung über Öffentlichkeit wird übersehen?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8791,7 +8791,7 @@
   },
   {
     "id": "de:speaking:c2e23",
-    "prompt": "Formulieren Sie ein Problem zum Thema sozialen Medien und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Soziale Medien: Formulieren Sie das Problem zwischen Aufmerksamkeit und Urteil.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8808,7 +8808,7 @@
   },
   {
     "id": "de:speaking:c2e24",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Handy und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Handy: Bieten Sie eine kontraintuitive Deutung der ständigen Erreichbarkeit.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8825,7 +8825,7 @@
   },
   {
     "id": "de:speaking:c2e25",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Musik. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Musik: Hinterfragen Sie die Grenze zwischen Kunst und Ware.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8842,7 +8842,7 @@
   },
   {
     "id": "de:speaking:c2e26",
-    "prompt": "Formulieren Sie ein Problem zum Thema Kino und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Kino: Zeigen Sie, warum das Kino nicht einfach verschwindet.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8859,7 +8859,7 @@
   },
   {
     "id": "de:speaking:c2e27",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Fernsehen und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Fernsehen: Deuten Sie den Wandel des Fernsehens als Wandel der Öffentlichkeit.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8876,7 +8876,7 @@
   },
   {
     "id": "de:speaking:c2e28",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Lesen. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Lesen: Welche Voraussetzung über Aufmerksamkeit wird selten bedacht?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8893,7 +8893,7 @@
   },
   {
     "id": "de:speaking:c2e29",
-    "prompt": "Formulieren Sie ein Problem zum Thema Kultur und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Kultur: Formulieren Sie das Problem zwischen Anerkennung und Instrumentalisierung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8910,7 +8910,7 @@
   },
   {
     "id": "de:speaking:c2e30",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Feste und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Feste: Bieten Sie eine originelle Deutung des Festes.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8927,7 +8927,7 @@
   },
   {
     "id": "de:speaking:c2e31",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Essen. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Essen: Hinterfragen Sie die Trennung von Natur und Kultur.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8944,7 +8944,7 @@
   },
   {
     "id": "de:speaking:c2e32",
-    "prompt": "Formulieren Sie ein Problem zum Thema Kochen und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Kochen: Zeigen Sie den Widerspruch zwischen Handwerk und Effizienz.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8961,7 +8961,7 @@
   },
   {
     "id": "de:speaking:c2e33",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Kleidung und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Kleidung: Deuten Sie Kleidung als soziale Sprache und ihre Grenze.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8978,7 +8978,7 @@
   },
   {
     "id": "de:speaking:c2e34",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Einkaufen. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Einkaufen: Welche Voraussetzung über Wahlfreiheit wird übersehen?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8995,7 +8995,7 @@
   },
   {
     "id": "de:speaking:c2e35",
-    "prompt": "Formulieren Sie ein Problem zum Thema Freizeit und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Freizeit: Formulieren Sie das Problem zwischen Muße und Produktivität.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9012,7 +9012,7 @@
   },
   {
     "id": "de:speaking:c2e36",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Bewegung und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Bewegung: Bieten Sie eine kontraintuitive Deutung des Sports.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9029,7 +9029,7 @@
   },
   {
     "id": "de:speaking:c2e37",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Schlaf. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Schlaf: Hinterfragen Sie die Idee der Erholung.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9046,7 +9046,7 @@
   },
   {
     "id": "de:speaking:c2e38",
-    "prompt": "Formulieren Sie ein Problem zum Thema Stress und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Stress: Zeigen Sie, warum Stress nicht nur individuell ist.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9063,7 +9063,7 @@
   },
   {
     "id": "de:speaking:c2e39",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Freundschaft und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Freundschaft: Deuten Sie Nähe neu und prüfen Sie zwei Einwände.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9080,7 +9080,7 @@
   },
   {
     "id": "de:speaking:c2e40",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Nachbarschaft. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Nachbarschaft: Welche Voraussetzung über Gemeinschaft wird selten bedacht?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9097,7 +9097,7 @@
   },
   {
     "id": "de:speaking:c2e41",
-    "prompt": "Formulieren Sie ein Problem zum Thema Ehrenamt und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Ehrenamt: Formulieren Sie das Problem zwischen Gabe und Pflicht.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9114,7 +9114,7 @@
   },
   {
     "id": "de:speaking:c2e42",
-    "prompt": "Bieten Sie eine originelle Deutung des Themas Politik und prüfen Sie sie an zwei Einwänden.",
+    "prompt": "Politik: Bieten Sie eine originelle Deutung der Repräsentation.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9131,7 +9131,7 @@
   },
   {
     "id": "de:speaking:c2e43",
-    "prompt": "Hinterfragen Sie die Grundlagen des Themas Bildung. Welche Voraussetzungen müssen neu bedacht werden?",
+    "prompt": "Bildung: Hinterfragen Sie die Idee der Mündigkeit.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9148,7 +9148,7 @@
   },
   {
     "id": "de:speaking:c2e44",
-    "prompt": "Formulieren Sie ein Problem zum Thema Sprache und zeigen Sie, warum es keine einfache Antwort erlaubt.",
+    "prompt": "Sprache: Zeigen Sie den Widerspruch zwischen Verständigung und Macht.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9165,7 +9165,7 @@
   },
   {
     "id": "de:speaking:c2g1",
-    "prompt": "Entwickeln Sie fünf Vermutungen zum Thema Gesundheit. Welche wäre für die Forschung am fruchtbarsten, und warum?",
+    "prompt": "Fünf Vermutungen zur Gesundheit: Welche wäre für die Forschung am fruchtbarsten?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9181,7 +9181,7 @@
   },
   {
     "id": "de:speaking:c2g2",
-    "prompt": "Analysieren Sie die Genealogie der Reden zum Thema Ernährung. Welchen Interessen dienen sie?",
+    "prompt": "Ernährung: Welchen Interessen dient die Rede von der gesunden Wahl?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9197,7 +9197,7 @@
   },
   {
     "id": "de:speaking:c2g3",
-    "prompt": "Beschreiben Sie die Paradoxien zum Thema Sport in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
+    "prompt": "Sport: Nennen Sie zwei Paradoxien und erklären Sie ihr Nebeneinander.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9213,7 +9213,7 @@
   },
   {
     "id": "de:speaking:c2g4",
-    "prompt": "Vergleichen Sie zwei Denktraditionen zum Thema Familie. Was leistet jede, das die andere übersieht?",
+    "prompt": "Familie: Welche zwei Familienbilder stehen heute unversöhnlich nebeneinander?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9229,7 +9229,7 @@
   },
   {
     "id": "de:speaking:c2g5",
-    "prompt": "Die Freunde: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
+    "prompt": "Freundschaft: Verschieben Sie die Begriffe Emanzipation und Kontrolle.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9245,7 +9245,7 @@
   },
   {
     "id": "de:speaking:c2g6",
-    "prompt": "Erzählen Sie eine Erfahrung zum Thema Arbeit, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
+    "prompt": "Arbeit: Welches Erlebnis hat Ihre Vorstellung von Leistung erschüttert?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9261,7 +9261,7 @@
   },
   {
     "id": "de:speaking:c2g7",
-    "prompt": "Sie verhandeln zum Thema Schule in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt. Wie kommen Sie heraus, ohne diese Prinzipien zu verraten?",
+    "prompt": "Schule: Verhandeln Sie, ohne zwei legitime Prinzipien zu verraten.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9277,7 +9277,7 @@
   },
   {
     "id": "de:speaking:c2g8",
-    "prompt": "Entwerfen Sie eine Reform zum Thema Ausbildung. Welche Nebenwirkungen sind zu verhindern, und unter welchen Bedingungen wäre sie umkehrbar?",
+    "prompt": "Ausbildung: Welche Reform wäre umkehrbar, und was müsste man dafür opfern?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9293,7 +9293,7 @@
   },
   {
     "id": "de:speaking:c2g9",
-    "prompt": "Formulieren Sie drei rivalisierende Hypothesen zum Thema Studium. Welche Beobachtung könnte sie unterscheiden?",
+    "prompt": "Studium: Welche drei Erklärungen für Studienabbrüche würden Sie gegeneinander testen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9309,7 +9309,7 @@
   },
   {
     "id": "de:speaking:c2g10",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Geld. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
+    "prompt": "Geld: Welche zwei Opfer verlangt Sparen, und welches ist schwer zu rechtfertigen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9325,7 +9325,7 @@
   },
   {
     "id": "de:speaking:c2g11",
-    "prompt": "Präsentieren Sie eine kontraintuitive These zum Thema Wohnung. Was macht sie vertretbar, und wo erreicht sie ihre Grenze?",
+    "prompt": "Wohnung: Welche kontraintuitive These über Mieten würden Sie verteidigen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9341,7 +9341,7 @@
   },
   {
     "id": "de:speaking:c2g12",
-    "prompt": "Benennen Sie drei Aporien zum Thema Stadt. Wie kann eine Gesellschaft mit ihnen leben, ohne sie zu leugnen?",
+    "prompt": "Stadt: Welche zwei Aporien des Stadtlebens lassen sich nicht auflösen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9357,7 +9357,7 @@
   },
   {
     "id": "de:speaking:c2g13",
-    "prompt": "Entwickeln Sie fünf Vermutungen zum Thema Dorf. Welche wäre für die Forschung am fruchtbarsten, und warum?",
+    "prompt": "Dorf: Welche zwei Zukunftsszenarien sind plausibel, und was unterscheidet sie?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9373,7 +9373,7 @@
   },
   {
     "id": "de:speaking:c2g14",
-    "prompt": "Analysieren Sie die Genealogie der Reden zum Thema Umwelt. Welchen Interessen dienen sie?",
+    "prompt": "Umwelt: Welchen Interessen dient die Rede von Nachhaltigkeit?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9389,7 +9389,7 @@
   },
   {
     "id": "de:speaking:c2g15",
-    "prompt": "Beschreiben Sie die Paradoxien zum Thema Wetter in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
+    "prompt": "Wetter: Zwei Paradoxien und ihr Nebeneinander.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9405,7 +9405,7 @@
   },
   {
     "id": "de:speaking:c2g16",
-    "prompt": "Vergleichen Sie zwei Denktraditionen zum Thema Klima. Was leistet jede, das die andere übersieht?",
+    "prompt": "Klima: Warum ist der Streit um historische Schuld nicht durch Fakten zu lösen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9421,7 +9421,7 @@
   },
   {
     "id": "de:speaking:c2g17",
-    "prompt": "Die Reise: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
+    "prompt": "Reise: Verschieben Sie die Begriffe Freiheit und Aneignung.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9437,7 +9437,7 @@
   },
   {
     "id": "de:speaking:c2g18",
-    "prompt": "Erzählen Sie eine Erfahrung zum Thema Urlaub, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
+    "prompt": "Urlaub: Wann wird Erholung zur Pflicht? Erzählen Sie von einem Gegenbeispiel.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9453,7 +9453,7 @@
   },
   {
     "id": "de:speaking:c2g19",
-    "prompt": "Sie verhandeln zum Thema Hotel in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt. Wie kommen Sie heraus, ohne diese Prinzipien zu verraten?",
+    "prompt": "Hotel: Verhandeln Sie, ohne Gastlichkeit und Profit zu verraten.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9469,7 +9469,7 @@
   },
   {
     "id": "de:speaking:c2g20",
-    "prompt": "Entwerfen Sie eine Reform zum Thema Verkehr. Welche Nebenwirkungen sind zu verhindern, und unter welchen Bedingungen wäre sie umkehrbar?",
+    "prompt": "Verkehr: Welche Reform wäre umkehrbar, und wer würde sie blockieren?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9485,7 +9485,7 @@
   },
   {
     "id": "de:speaking:c2g21",
-    "prompt": "Formulieren Sie drei rivalisierende Hypothesen zum Thema Technik. Welche Beobachtung könnte sie unterscheiden?",
+    "prompt": "Technik: Welche drei Hypothesen zur Automatisierung würden Sie prüfen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9501,7 +9501,7 @@
   },
   {
     "id": "de:speaking:c2g22",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Internet. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
+    "prompt": "Internet: Welche zwei Opfer verlangt Netzpolitik, und welches ist vertretbar?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9517,7 +9517,7 @@
   },
   {
     "id": "de:speaking:c2g23",
-    "prompt": "Präsentieren Sie eine kontraintuitive These zum Thema sozialen Medien. Was macht sie vertretbar, und wo erreicht sie ihre Grenze?",
+    "prompt": "Soziale Medien: Präsentieren Sie eine kontraintuitive These und ihre Grenze.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9533,7 +9533,7 @@
   },
   {
     "id": "de:speaking:c2g24",
-    "prompt": "Benennen Sie drei Aporien zum Thema Handy. Wie kann eine Gesellschaft mit ihnen leben, ohne sie zu leugnen?",
+    "prompt": "Handy: Welche zwei Aporien der Erreichbarkeit lassen sich nicht auflösen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9549,7 +9549,7 @@
   },
   {
     "id": "de:speaking:c2g25",
-    "prompt": "Entwickeln Sie fünf Vermutungen zum Thema Musik. Welche wäre für die Forschung am fruchtbarsten, und warum?",
+    "prompt": "Musik: Wann ist Musik noch Kunst, wann nur Ware?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9565,7 +9565,7 @@
   },
   {
     "id": "de:speaking:c2g26",
-    "prompt": "Analysieren Sie die Genealogie der Reden zum Thema Kino. Welchen Interessen dienen sie?",
+    "prompt": "Kino: Welchen Interessen dient die Rede vom Kinotod?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9581,7 +9581,7 @@
   },
   {
     "id": "de:speaking:c2g27",
-    "prompt": "Beschreiben Sie die Paradoxien zum Thema Fernsehen in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
+    "prompt": "Fernsehen: Zwei Paradoxien und ihr Nebeneinander.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9597,7 +9597,7 @@
   },
   {
     "id": "de:speaking:c2g28",
-    "prompt": "Vergleichen Sie zwei Denktraditionen zum Thema Lesen. Was leistet jede, das die andere übersieht?",
+    "prompt": "Lesen: Welche zwei Lesekulturen stehen einander gegenüber?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9613,7 +9613,7 @@
   },
   {
     "id": "de:speaking:c2g29",
-    "prompt": "Die Kultur: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
+    "prompt": "Kultur: Verschieben Sie die Begriffe Anerkennung und Instrumentalisierung.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9629,7 +9629,7 @@
   },
   {
     "id": "de:speaking:c2g30",
-    "prompt": "Erzählen Sie eine Erfahrung zum Thema Feste, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
+    "prompt": "Feste: Warum brauchen Gesellschaften Feste, die sie nicht brauchen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9645,7 +9645,7 @@
   },
   {
     "id": "de:speaking:c2g31",
-    "prompt": "Sie verhandeln zum Thema Essen in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt. Wie kommen Sie heraus, ohne diese Prinzipien zu verraten?",
+    "prompt": "Essen: Verhandeln Sie, ohne Natur und Kultur zu verraten.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9661,7 +9661,7 @@
   },
   {
     "id": "de:speaking:c2g32",
-    "prompt": "Entwerfen Sie eine Reform zum Thema Kochen. Welche Nebenwirkungen sind zu verhindern, und unter welchen Bedingungen wäre sie umkehrbar?",
+    "prompt": "Kochen: Welche Reform der Esskultur wäre umkehrbar?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9677,7 +9677,7 @@
   },
   {
     "id": "de:speaking:c2g33",
-    "prompt": "Formulieren Sie drei rivalisierende Hypothesen zum Thema Kleidung. Welche Beobachtung könnte sie unterscheiden?",
+    "prompt": "Kleidung: Wann wird Kleidung zur Disziplinierung?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9693,7 +9693,7 @@
   },
   {
     "id": "de:speaking:c2g34",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Einkaufen. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
+    "prompt": "Einkaufen: Welche zwei Opfer verlangt nachhaltiger Konsum?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9709,7 +9709,7 @@
   },
   {
     "id": "de:speaking:c2g35",
-    "prompt": "Präsentieren Sie eine kontraintuitive These zum Thema Freizeit. Was macht sie vertretbar, und wo erreicht sie ihre Grenze?",
+    "prompt": "Freizeit: Welche kontraintuitive These über Muße würden Sie verteidigen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9725,7 +9725,7 @@
   },
   {
     "id": "de:speaking:c2g36",
-    "prompt": "Benennen Sie drei Aporien zum Thema Bewegung. Wie kann eine Gesellschaft mit ihnen leben, ohne sie zu leugnen?",
+    "prompt": "Bewegung: Drei Aporien und wie man mit ihnen lebt.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9741,7 +9741,7 @@
   },
   {
     "id": "de:speaking:c2g37",
-    "prompt": "Entwickeln Sie fünf Vermutungen zum Thema Schlaf. Welche wäre für die Forschung am fruchtbarsten, und warum?",
+    "prompt": "Schlaf: Welche zwei Erklärungen für Schlafmangel würden Sie gegeneinander testen?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9757,7 +9757,7 @@
   },
   {
     "id": "de:speaking:c2g38",
-    "prompt": "Analysieren Sie die Genealogie der Reden zum Thema Stress. Welchen Interessen dienen sie?",
+    "prompt": "Stress: Welchen Interessen dient die Rede von Resilienz?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9773,7 +9773,7 @@
   },
   {
     "id": "de:speaking:c2g39",
-    "prompt": "Beschreiben Sie die Paradoxien zum Thema Freundschaft in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
+    "prompt": "Freundschaft: Zwei Paradoxien und ihr Nebeneinander.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9789,7 +9789,7 @@
   },
   {
     "id": "de:speaking:c2g40",
-    "prompt": "Vergleichen Sie zwei Denktraditionen zum Thema Nachbarschaft. Was leistet jede, das die andere übersieht?",
+    "prompt": "Nachbarschaft: Was leistet eine Denktradition, das die andere übersieht?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9805,7 +9805,7 @@
   },
   {
     "id": "de:speaking:c2g41",
-    "prompt": "Das Ehrenamt: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
+    "prompt": "Ehrenamt: Verschieben Sie die Begriffe Gabe und Pflicht.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9821,7 +9821,7 @@
   },
   {
     "id": "de:speaking:c2g42",
-    "prompt": "Erzählen Sie eine Erfahrung zum Thema Politik, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
+    "prompt": "Politik: Welches Erlebnis hat Ihr Verständnis von Repräsentation erschüttert?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9837,7 +9837,7 @@
   },
   {
     "id": "de:speaking:c2g43",
-    "prompt": "Sie verhandeln zum Thema Bildung in einem Konflikt, in dem jede Seite ein legitimes Prinzip anführt. Wie kommen Sie heraus, ohne diese Prinzipien zu verraten?",
+    "prompt": "Bildung: Verhandeln Sie, ohne Mündigkeit und Verwertbarkeit zu verraten.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9853,7 +9853,7 @@
   },
   {
     "id": "de:speaking:c2g44",
-    "prompt": "Entwerfen Sie eine Reform zum Thema Sprache. Welche Nebenwirkungen sind zu verhindern, und unter welchen Bedingungen wäre sie umkehrbar?",
+    "prompt": "Sprache: Welche Sprachreform wäre umkehrbar, und was würde sie kosten?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9869,7 +9869,7 @@
   },
   {
     "id": "de:speaking:c2g45",
-    "prompt": "Formulieren Sie drei rivalisierende Hypothesen zum Thema Migration. Welche Beobachtung könnte sie unterscheiden?",
+    "prompt": "Migration: Wann scheitert Integration an der Aufnahmegesellschaft?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9885,7 +9885,7 @@
   },
   {
     "id": "de:speaking:c2g46",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Vielfalt. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
+    "prompt": "Vielfalt: Welche zwei Opfer verlangt eine Vielfaltspolitik?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9901,7 +9901,7 @@
   },
   {
     "id": "de:speaking:c2g47",
-    "prompt": "Präsentieren Sie eine kontraintuitive These zum Thema Tradition. Was macht sie vertretbar, und wo erreicht sie ihre Grenze?",
+    "prompt": "Tradition: Welche kontraintuitive These über Tradition würden Sie verteidigen?",
     "level": "C2",
     "curated": true,
     "track": "general",
