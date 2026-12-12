@@ -7290,7 +7290,7 @@
   },
   {
     "id": "it:writing:b2e1",
-    "prompt": "Scrivi un saggio sulla vita professionale. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: il lavoro oggi dà più libertà o più insicurezza? Presenta tesi, antitesi e una sintesi personale.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7314,7 +7314,7 @@
   },
   {
     "id": "it:writing:b2e2",
-    "prompt": "Scrivi una lettera formale a un amministratore sugli studi universitari. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al rettore per chiedere più borse di studio. Spiega il problema, proponi una misura e giustificala.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7338,7 +7338,7 @@
   },
   {
     "id": "it:writing:b2e3",
-    "prompt": "Scrivi un articolo sulla salute quotidiana per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista su come prevenire i disturbi da sedentarietà. Analizza il problema e proponi due soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7362,7 +7362,7 @@
   },
   {
     "id": "it:writing:b2e4",
-    "prompt": "Scrivi una relazione sull'alimentazione. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sull'alimentazione nelle mense scolastiche. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7386,7 +7386,7 @@
   },
   {
     "id": "it:writing:b2e5",
-    "prompt": "Scrivi un saggio sullo sport e la salute. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: lo sport è solo salute o anche educazione? Presenta tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7410,7 +7410,7 @@
   },
   {
     "id": "it:writing:b2e6",
-    "prompt": "Scrivi una lettera formale a un amministratore sui viaggi. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al ministero del turismo per chiedere treni più economici. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7434,7 +7434,7 @@
   },
   {
     "id": "it:writing:b2e7",
-    "prompt": "Scrivi un articolo sul turismo per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sul turismo che consuma le città d'arte. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7458,7 +7458,7 @@
   },
   {
     "id": "it:writing:b2e8",
-    "prompt": "Scrivi una relazione sull'ambiente. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sull'aria nelle città italiane. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7482,7 +7482,7 @@
   },
   {
     "id": "it:writing:b2e9",
-    "prompt": "Scrivi un saggio sulla raccolta differenziata. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: la raccolta differenziata è una soluzione o un alibi? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7506,7 +7506,7 @@
   },
   {
     "id": "it:writing:b2e10",
-    "prompt": "Scrivi una lettera formale a un amministratore sui trasporti. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al sindaco per chiedere più piste ciclabili. Spiega il problema, la misura e i vantaggi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7530,7 +7530,7 @@
   },
   {
     "id": "it:writing:b2e11",
-    "prompt": "Scrivi un articolo sulla tecnologia per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista su come l'automazione cambia i mestieri. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7554,7 +7554,7 @@
   },
   {
     "id": "it:writing:b2e12",
-    "prompt": "Scrivi una relazione sui social network. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sull'uso dei social tra gli adolescenti. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7578,7 +7578,7 @@
   },
   {
     "id": "it:writing:b2e13",
-    "prompt": "Scrivi un saggio sulla vita online. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: la vita online rende più liberi o più dipendenti? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7602,7 +7602,7 @@
   },
   {
     "id": "it:writing:b2e14",
-    "prompt": "Scrivi una lettera formale a un amministratore sui media. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al garante dell'informazione per chiedere più trasparenza sulle fonti. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7626,7 +7626,7 @@
   },
   {
     "id": "it:writing:b2e15",
-    "prompt": "Scrivi un articolo sulla cultura per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sui musei chiusi la sera. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7650,7 +7650,7 @@
   },
   {
     "id": "it:writing:b2e16",
-    "prompt": "Scrivi una relazione sulla musica. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sul precariato dei musicisti. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7674,7 +7674,7 @@
   },
   {
     "id": "it:writing:b2e17",
-    "prompt": "Scrivi un saggio sul cinema. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: il cinema italiano deve competere con le piattaforme o difendere la sala? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7698,7 +7698,7 @@
   },
   {
     "id": "it:writing:b2e18",
-    "prompt": "Scrivi una lettera formale a un amministratore sulla lettura. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al ministero della cultura per chiedere più biblioteche aperte la sera. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7746,7 +7746,7 @@
   },
   {
     "id": "it:writing:b2e20",
-    "prompt": "Scrivi una relazione sul volontariato. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sul calo dei volontari. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7770,7 +7770,7 @@
   },
   {
     "id": "it:writing:b2e21",
-    "prompt": "Scrivi un saggio sulla vita associativa. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: i quartieri hanno bisogno di più spazi comuni? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7794,7 +7794,7 @@
   },
   {
     "id": "it:writing:b2e22",
-    "prompt": "Scrivi una lettera formale a un amministratore sulla famiglia. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al comune per chiedere più asili nido. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7818,7 +7818,7 @@
   },
   {
     "id": "it:writing:b2e23",
-    "prompt": "Scrivi un articolo sugli amici per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sull'amicizia a distanza. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7842,7 +7842,7 @@
   },
   {
     "id": "it:writing:b2e24",
-    "prompt": "Scrivi una relazione sulla casa. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sugli affitti troppo alti. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7866,7 +7866,7 @@
   },
   {
     "id": "it:writing:b2e25",
-    "prompt": "Scrivi un saggio sulla città. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: le città devono crescere in altezza o in periferia? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7890,7 +7890,7 @@
   },
   {
     "id": "it:writing:b2e26",
-    "prompt": "Scrivi una lettera formale a un amministratore sulla campagna. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al ministero dell'agricoltura per chiedere più servizi nelle aree rurali. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7914,7 +7914,7 @@
   },
   {
     "id": "it:writing:b2e27",
-    "prompt": "Scrivi un articolo sui soldi per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sul debito delle famiglie. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7938,7 +7938,7 @@
   },
   {
     "id": "it:writing:b2e28",
-    "prompt": "Scrivi una relazione sul lavoro. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sullo stress da lavoro. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7962,7 +7962,7 @@
   },
   {
     "id": "it:writing:b2e29",
-    "prompt": "Scrivi un saggio sulla disoccupazione. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: lo Stato deve garantire un lavoro a tutti? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7986,7 +7986,7 @@
   },
   {
     "id": "it:writing:b2e30",
-    "prompt": "Scrivi una lettera formale a un amministratore sulla formazione. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al ministero dell'istruzione per chiedere più corsi per adulti. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8010,7 +8010,7 @@
   },
   {
     "id": "it:writing:b2e31",
-    "prompt": "Scrivi un articolo sulla scuola per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sulle classi troppo numerose. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8034,7 +8034,7 @@
   },
   {
     "id": "it:writing:b2e32",
-    "prompt": "Scrivi una relazione sulle lingue. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sull'insegnamento delle lingue a scuola. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8058,7 +8058,7 @@
   },
   {
     "id": "it:writing:b2e33",
-    "prompt": "Scrivi un saggio sull'immigrazione. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: l'immigrazione arricchisce o mette in difficoltà i quartieri? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8082,7 +8082,7 @@
   },
   {
     "id": "it:writing:b2e34",
-    "prompt": "Scrivi una lettera formale a un amministratore sulla diversità. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al comune per chiedere più mediazione culturale. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8106,7 +8106,7 @@
   },
   {
     "id": "it:writing:b2e35",
-    "prompt": "Scrivi un articolo sulle tradizioni per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sulle tradizioni che stanno scomparendo. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8130,7 +8130,7 @@
   },
   {
     "id": "it:writing:b2e36",
-    "prompt": "Scrivi una relazione sulle feste. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sulle feste locali troppo commerciali. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8154,7 +8154,7 @@
   },
   {
     "id": "it:writing:b2e37",
-    "prompt": "Scrivi un saggio sulla gastronomia. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: la cucina tipica deve restare autentica o aprirsi al mondo? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8178,7 +8178,7 @@
   },
   {
     "id": "it:writing:b2e38",
-    "prompt": "Scrivi una lettera formale a un amministratore sul clima. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al ministero dell'ambiente per chiedere più alberi nelle città. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8202,7 +8202,7 @@
   },
   {
     "id": "it:writing:b2e39",
-    "prompt": "Scrivi un articolo sull'energia per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sulle bollette: perché sono aumentate e chi paga il prezzo.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8226,7 +8226,7 @@
   },
   {
     "id": "it:writing:b2e40",
-    "prompt": "Scrivi una relazione sull'inquinamento. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sull'inquinamento dei fiumi. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8250,7 +8250,7 @@
   },
   {
     "id": "it:writing:b2e41",
-    "prompt": "Scrivi un saggio sulla mobilità. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: le città devono vietare le auto nel centro? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8274,7 +8274,7 @@
   },
   {
     "id": "it:writing:b2e42",
-    "prompt": "Scrivi una lettera formale a un amministratore sul digitale. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al garante della privacy per chiedere più controlli sulle app. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8298,7 +8298,7 @@
   },
   {
     "id": "it:writing:b2e43",
-    "prompt": "Scrivi un articolo sulla pubblicità per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sulla pubblicità rivolta ai bambini. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8322,7 +8322,7 @@
   },
   {
     "id": "it:writing:b2e44",
-    "prompt": "Scrivi una relazione sul consumo. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sullo spreco alimentare: chi inquina di più e cosa si può fare subito?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8346,7 +8346,7 @@
   },
   {
     "id": "it:writing:b2e45",
-    "prompt": "Scrivi un saggio sul tempo libero. Presenta tesi, antitesi e sintesi personale.",
+    "prompt": "Scrivi un saggio: il tempo libero è davvero libero? Tesi, antitesi e sintesi.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8370,7 +8370,7 @@
   },
   {
     "id": "it:writing:b2e46",
-    "prompt": "Scrivi una lettera formale a un amministratore sul sonno. Presenta il problema, proponi una misura e giustificala.",
+    "prompt": "Scrivi al condominio per chiedere regole sul rumore notturno. Presenta il problema, la misura e i benefici.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8394,7 +8394,7 @@
   },
   {
     "id": "it:writing:b2e47",
-    "prompt": "Scrivi un articolo sullo stress per una rivista. Analizza il problema e proponi soluzioni realistiche.",
+    "prompt": "Scrivi un articolo per una rivista sullo stress degli studenti. Analizza il problema e proponi soluzioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8418,7 +8418,7 @@
   },
   {
     "id": "it:writing:b2e48",
-    "prompt": "Scrivi una relazione sulla solidarietà. Descrivi la situazione, individua le cause e formula tre raccomandazioni.",
+    "prompt": "Scrivi una relazione sul volontariato tra i giovani. Descrivi la situazione, le cause e tre raccomandazioni.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8442,7 +8442,7 @@
   },
   {
     "id": "it:writing:b2g1",
-    "prompt": "Descrivi le trasformazioni della vita professionale nella tua regione. Quali effetti meritano attenzione?",
+    "prompt": "Descrivi come sono cambiate le professioni nella tua regione. Quali effetti meritano attenzione?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8465,7 +8465,7 @@
   },
   {
     "id": "it:writing:b2g2",
-    "prompt": "Racconta un episodio legato agli studi universitari che ti ha fatto cambiare idea. Cosa ti ha convinto?",
+    "prompt": "Racconta un episodio che ti ha fatto cambiare idea sull'università. Cosa ti ha convinto?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8488,7 +8488,7 @@
   },
   {
     "id": "it:writing:b2g3",
-    "prompt": "Scrivi un testo informativo sulla salute quotidiana per un pubblico non specialista. Spiega i problemi senza semplificarli troppo.",
+    "prompt": "Spiega a un pubblico non specialista come prevenire il diabete con due abitudini quotidiane.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8511,7 +8511,7 @@
   },
   {
     "id": "it:writing:b2g4",
-    "prompt": "Scrivi un testo per convincere un decisore ad agire sull'alimentazione. Prevedi due obiezioni.",
+    "prompt": "Scrivi un testo per convincere un decisore a sostenere le mense biologiche. Prevedi due obiezioni.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8557,7 +8557,7 @@
   },
   {
     "id": "it:writing:b2g6",
-    "prompt": "Scrivi una guida metodologica per gestire meglio i viaggi. Distingui i passaggi essenziali dalle opzioni.",
+    "prompt": "Scrivi una guida per viaggiare spendendo poco. Distingui i passaggi essenziali dalle opzioni.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8580,7 +8580,7 @@
   },
   {
     "id": "it:writing:b2g7",
-    "prompt": "Riassumi un dibattito sul turismo presentando le posizioni principali e i loro punti deboli.",
+    "prompt": "Riassumi un dibattito sul turismo di massa, presentando le posizioni e i loro punti deboli.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8603,7 +8603,7 @@
   },
   {
     "id": "it:writing:b2g8",
-    "prompt": "Scrivi una recensione argomentata sull'ambiente. Valuta la pertinenza e i limiti.",
+    "prompt": "Valuta un progetto di riforestazione: quali risultati sono misurabili e quali no?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8626,7 +8626,7 @@
   },
   {
     "id": "it:writing:b2g9",
-    "prompt": "Scrivi un messaggio a un amico sulla raccolta differenziata. Confronta la tua opinione con la sua e proponi una conclusione comune.",
+    "prompt": "Scrivi a un amico come hai cambiato il modo di fare la raccolta differenziata. Proponi una conclusione comune.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8649,7 +8649,7 @@
   },
   {
     "id": "it:writing:b2g10",
-    "prompt": "Scrivi un messaggio formale sui trasporti. Esponi la richiesta, gli argomenti e i risultati attesi.",
+    "prompt": "Scrivi al comune per chiedere autobus più frequenti dopo le 21. Spiega chi ne ha bisogno.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8672,7 +8672,7 @@
   },
   {
     "id": "it:writing:b2g11",
-    "prompt": "Scrivi una scena in cui due personaggi difendono posizioni opposte sulla tecnologia. Fai sentire entrambe le logiche.",
+    "prompt": "Scrivi una scena in cui un tecnico e un insegnante difendono posizioni opposte sull'uso dei dispositivi a scuola.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8695,7 +8695,7 @@
   },
   {
     "id": "it:writing:b2g12",
-    "prompt": "Scrivi una pagina di diario sull'evoluzione del tuo sguardo sui social network. Cosa è cambiato, e perché?",
+    "prompt": "Nel diario racconta il giorno in cui hai deciso di disattivare i social per una settimana. Cosa è successo?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8718,7 +8718,7 @@
   },
   {
     "id": "it:writing:b2g13",
-    "prompt": "Descrivi le trasformazioni della vita online nella tua regione. Quali effetti meritano attenzione?",
+    "prompt": "Quali nuovi lavori sono nati con il digitale nella tua regione? Fai un esempio.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8741,7 +8741,7 @@
   },
   {
     "id": "it:writing:b2g14",
-    "prompt": "Racconta un episodio legato ai media che ti ha fatto cambiare idea. Cosa ti ha convinto?",
+    "prompt": "Racconta un episodio in cui un media ti ha fatto cambiare idea. Cosa ti ha convinto?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8764,7 +8764,7 @@
   },
   {
     "id": "it:writing:b2g15",
-    "prompt": "Scrivi un testo informativo sulla cultura per un pubblico non specialista. Spiega i problemi senza semplificarli troppo.",
+    "prompt": "Spiega a un pubblico non specialista perché i musei locali chiudono. Quali conseguenze ha?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8787,7 +8787,7 @@
   },
   {
     "id": "it:writing:b2g16",
-    "prompt": "Scrivi un testo per convincere un decisore ad agire sulla musica. Prevedi due obiezioni.",
+    "prompt": "Scrivi un testo per convincere un decisore a finanziare la musica nelle scuole. Prevedi due obiezioni.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8810,7 +8810,7 @@
   },
   {
     "id": "it:writing:b2g17",
-    "prompt": "Spiega i meccanismi del cinema e le loro conseguenze a lungo termine. Illustra con un esempio.",
+    "prompt": "Spiega come il cinema costruisce consenso e quali conseguenze ha a lungo termine. Illustra con un esempio.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8833,7 +8833,7 @@
   },
   {
     "id": "it:writing:b2g18",
-    "prompt": "Scrivi una guida metodologica per gestire meglio la lettura. Distingui i passaggi essenziali dalle opzioni.",
+    "prompt": "Scrivi una guida per leggere di più. Distingui i passaggi essenziali dalle opzioni.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8879,7 +8879,7 @@
   },
   {
     "id": "it:writing:b2g20",
-    "prompt": "Scrivi una recensione argomentata sul volontariato. Valuta la pertinenza e i limiti.",
+    "prompt": "Quale progetto di volontariato non ha funzionato come speravi? Spiega perché e cosa cambieresti.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8902,7 +8902,7 @@
   },
   {
     "id": "it:writing:b2g21",
-    "prompt": "Scrivi un messaggio a un amico sulla vita associativa. Confronta la tua opinione con la sua e proponi una conclusione comune.",
+    "prompt": "Scrivi a un amico come è cambiata la tua partecipazione alla vita del quartiere. Proponi una conclusione comune.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8925,7 +8925,7 @@
   },
   {
     "id": "it:writing:b2g22",
-    "prompt": "Scrivi un messaggio formale sulla famiglia. Esponi la richiesta, gli argomenti e i risultati attesi.",
+    "prompt": "Scrivi al comune per ottenere un locale per attività con i bambini. Spiega chi lo userebbe e perché.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8948,7 +8948,7 @@
   },
   {
     "id": "it:writing:b2g23",
-    "prompt": "Scrivi una scena in cui due personaggi difendono posizioni opposte sugli amici. Fai sentire entrambe le logiche.",
+    "prompt": "Scrivi una scena in cui due amici difendono posizioni opposte sul perdono.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8971,7 +8971,7 @@
   },
   {
     "id": "it:writing:b2g24",
-    "prompt": "Scrivi una pagina di diario sull'evoluzione del tuo sguardo sulla casa. Cosa è cambiato, e perché?",
+    "prompt": "Nel diario racconta il giorno in cui hai capito che la casa non era più il posto giusto per te.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8994,7 +8994,7 @@
   },
   {
     "id": "it:writing:b2g25",
-    "prompt": "Descrivi le trasformazioni della città nella tua regione. Quali effetti meritano attenzione?",
+    "prompt": "Descrivi come è cambiato il tuo quartiere negli ultimi dieci anni. Quali effetti meritano attenzione?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9017,7 +9017,7 @@
   },
   {
     "id": "it:writing:b2g26",
-    "prompt": "Racconta un episodio legato alla campagna che ti ha fatto cambiare idea. Cosa ti ha convinto?",
+    "prompt": "Racconta un episodio in campagna che ti ha fatto cambiare idea. Cosa ti ha convinto?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9040,7 +9040,7 @@
   },
   {
     "id": "it:writing:b2g27",
-    "prompt": "Scrivi un testo informativo sui soldi per un pubblico non specialista. Spiega i problemi senza semplificarli troppo.",
+    "prompt": "Spiega a un pubblico non specialista come funziona un fondo di emergenza. Perché è utile?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9063,7 +9063,7 @@
   },
   {
     "id": "it:writing:b2g28",
-    "prompt": "Scrivi un testo per convincere un decisore ad agire sul lavoro. Prevedi due obiezioni.",
+    "prompt": "Scrivi un testo per convincere un decisore a ridurre l'orario di lavoro. Prevedi due obiezioni.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9086,7 +9086,7 @@
   },
   {
     "id": "it:writing:b2g29",
-    "prompt": "Spiega i meccanismi della disoccupazione e le loro conseguenze a lungo termine. Illustra con un esempio.",
+    "prompt": "Spiega come la disoccupazione si trasmette tra generazioni. Illustra con un esempio.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9109,7 +9109,7 @@
   },
   {
     "id": "it:writing:b2g30",
-    "prompt": "Scrivi una guida metodologica per gestire meglio la formazione. Distingui i passaggi essenziali dalle opzioni.",
+    "prompt": "Scrivi una guida per scegliere un corso per adulti. Distingui i passaggi essenziali dalle opzioni.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9132,7 +9132,7 @@
   },
   {
     "id": "it:writing:b2g31",
-    "prompt": "Riassumi un dibattito sulla scuola presentando le posizioni principali e i loro punti deboli.",
+    "prompt": "Riassumi un dibattito sulla scuola a tempo pieno, presentando le posizioni e i loro punti deboli.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9155,7 +9155,7 @@
   },
   {
     "id": "it:writing:b2g32",
-    "prompt": "Scrivi una recensione argomentata sulle lingue. Valuta la pertinenza e i limiti.",
+    "prompt": "Quale app per le lingue hai abbandonato e perché? Confrontala con quella che usi ora.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9178,7 +9178,7 @@
   },
   {
     "id": "it:writing:b2g33",
-    "prompt": "Scrivi un messaggio a un amico sull'immigrazione. Confronta la tua opinione con la sua e proponi una conclusione comune.",
+    "prompt": "Scrivi a un amico cosa è cambiato nel tuo quartiere con l'arrivo di nuovi residenti. Chiedigli la sua opinione.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9201,7 +9201,7 @@
   },
   {
     "id": "it:writing:b2g34",
-    "prompt": "Scrivi un messaggio formale sulla diversità. Esponi la richiesta, gli argomenti e i risultati attesi.",
+    "prompt": "Scrivi al comune per proporre un festival delle culture. Esponi la richiesta, gli argomenti e i risultati attesi.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9224,7 +9224,7 @@
   },
   {
     "id": "it:writing:b2g35",
-    "prompt": "Scrivi una scena in cui due personaggi difendono posizioni opposte sulle tradizioni. Fai sentire entrambe le logiche.",
+    "prompt": "Scrivi una scena in cui una madre e un figlio litigano su una tradizione. Non risolvere il conflitto.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9247,7 +9247,7 @@
   },
   {
     "id": "it:writing:b2g36",
-    "prompt": "Scrivi una pagina di diario sull'evoluzione del tuo sguardo sulle feste. Cosa è cambiato, e perché?",
+    "prompt": "Nel diario racconta una festa in cui ti sei sentito fuori posto. Cosa hai scoperto?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9270,7 +9270,7 @@
   },
   {
     "id": "it:writing:b2g37",
-    "prompt": "Descrivi le trasformazioni della gastronomia nella tua regione. Quali effetti meritano attenzione?",
+    "prompt": "Descrivi come è cambiata la gastronomia nella tua regione. Quali effetti meritano attenzione?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9316,7 +9316,7 @@
   },
   {
     "id": "it:writing:b2g39",
-    "prompt": "Scrivi un testo informativo sull'energia per un pubblico non specialista. Spiega i problemi senza semplificarli troppo.",
+    "prompt": "Spiega a un pubblico non specialista da dove arriva l'energia di casa tua. Quali sono i limiti?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9339,7 +9339,7 @@
   },
   {
     "id": "it:writing:b2g40",
-    "prompt": "Scrivi un testo per convincere un decisore ad agire sull'inquinamento. Prevedi due obiezioni.",
+    "prompt": "Scrivi un testo per convincere il sindaco a chiudere il centro alle auto. Rispondi a due obiezioni.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9362,7 +9362,7 @@
   },
   {
     "id": "it:writing:b2g41",
-    "prompt": "Spiega i meccanismi della mobilità e le loro conseguenze a lungo termine. Illustra con un esempio.",
+    "prompt": "Spiega come la mobilità cambia il mercato del lavoro. Illustra con un esempio.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9385,7 +9385,7 @@
   },
   {
     "id": "it:writing:b2g42",
-    "prompt": "Scrivi una guida metodologica per gestire meglio il digitale. Distingui i passaggi essenziali dalle opzioni.",
+    "prompt": "Spiega come proteggere i dati personali in cinque passaggi. Quale è il più importante?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9408,7 +9408,7 @@
   },
   {
     "id": "it:writing:b2g43",
-    "prompt": "Riassumi un dibattito sulla pubblicità presentando le posizioni principali e i loro punti deboli.",
+    "prompt": "Riassumi un dibattito sulla pubblicità, presentando le posizioni e i loro punti deboli.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9431,7 +9431,7 @@
   },
   {
     "id": "it:writing:b2g44",
-    "prompt": "Scrivi una recensione argomentata sul consumo. Valuta la pertinenza e i limiti.",
+    "prompt": "Valuta un'iniziativa contro lo spreco: quali risultati ha ottenuto e quali promesse non ha mantenuto?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9454,7 +9454,7 @@
   },
   {
     "id": "it:writing:b2g45",
-    "prompt": "Scrivi un messaggio a un amico sul tempo libero. Confronta la tua opinione con la sua e proponi una conclusione comune.",
+    "prompt": "Scrivi a un amico come hai riorganizzato il tuo tempo libero dopo un cambiamento di lavoro.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9477,7 +9477,7 @@
   },
   {
     "id": "it:writing:b2g46",
-    "prompt": "Scrivi un messaggio formale sul sonno. Esponi la richiesta, gli argomenti e i risultati attesi.",
+    "prompt": "Scrivi al condominio per chiedere di spostare le riparazioni a orari diurni. Spiega perché è necessario.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9500,7 +9500,7 @@
   },
   {
     "id": "it:writing:b2g47",
-    "prompt": "Scrivi una scena in cui due personaggi difendono posizioni opposte sullo stress. Fai sentire entrambe le logiche.",
+    "prompt": "Scrivi una scena in cui due colleghi difendono posizioni opposte sullo stress.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9523,7 +9523,7 @@
   },
   {
     "id": "it:writing:b2g48",
-    "prompt": "Scrivi una pagina di diario sull'evoluzione del tuo sguardo sulla solidarietà. Cosa è cambiato, e perché?",
+    "prompt": "Nel diario racconta un momento in cui la solidarietà ti ha sorpreso. Cosa hai imparato?",
     "level": "B2",
     "curated": true,
     "track": "general",
