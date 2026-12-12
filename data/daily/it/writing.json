@@ -237,7 +237,7 @@
   },
   {
     "id": "it:writing:wx3",
-    "prompt": "Sei in vacanza. Scrivi una cartolina a un amico: dove sei, con chi, che tempo fa e cosa hai visitato.",
+    "prompt": "Scrivi una cartolina da un viaggio che hai fatto di recente: dove sei stato, con chi e cosa ti è piaciuto di più.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -450,7 +450,7 @@
   },
   {
     "id": "it:writing:wx12",
-    "prompt": "Scrivi un messaggio per ringraziare un familiare di un regalo. Di' cos'era, perché ti piace e come lo userai.",
+    "prompt": "Scrivi un messaggio a tua zia per ringraziarla del regalo di compleanno. Racconta dove lo tieni e perché ti piace.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3135,7 +3135,7 @@
   },
   {
     "id": "it:writing:a2e2",
-    "prompt": "Racconta un'esperienza legata alle vacanze. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta le tue ultime vacanze: dove sei andato, con chi e cosa ti è piaciuto di più.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3159,7 +3159,7 @@
   },
   {
     "id": "it:writing:a2e3",
-    "prompt": "Scrivi un'email a un amico sulla città. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per raccontargli un posto nuovo della tua città. Fagli due domande su dove vive lui.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3183,7 +3183,7 @@
   },
   {
     "id": "it:writing:a2e4",
-    "prompt": "Scrivi un messaggio a un amico sul piatto preferito. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico sul tuo piatto preferito. Racconta due cose e proponi di mangiarlo insieme.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3231,7 +3231,7 @@
   },
   {
     "id": "it:writing:a2e6",
-    "prompt": "Racconta un'esperienza legata a un posto da visitare. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta un posto che hai visitato e che ti è rimasto nel cuore. Cosa è successo e come ti sei sentito?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3255,7 +3255,7 @@
   },
   {
     "id": "it:writing:a2e7",
-    "prompt": "Scrivi un'email a un amico sul quartiere. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per descrivergli il tuo quartiere. Chiedigli com'è il suo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3279,7 +3279,7 @@
   },
   {
     "id": "it:writing:a2e8",
-    "prompt": "Scrivi un messaggio a un amico su una giornata tipica. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico su una tua giornata tipica. Racconta due cose e proponi un incontro.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3303,7 +3303,7 @@
   },
   {
     "id": "it:writing:a2e9",
-    "prompt": "Descrivi gli amici. Dì che cosa ti piace e perché.",
+    "prompt": "Descrivi i tuoi amici. Racconta cosa ti piace di loro e perché.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3327,7 +3327,7 @@
   },
   {
     "id": "it:writing:a2e10",
-    "prompt": "Racconta un'esperienza legata a una festa di famiglia. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta una festa di famiglia che ricordi bene. Cosa è successo e come ti sei sentito?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3351,7 +3351,7 @@
   },
   {
     "id": "it:writing:a2e11",
-    "prompt": "Scrivi un'email a un amico sulla spesa. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per raccontargli dove fai la spesa. Chiedigli dove la fa lui.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3375,7 +3375,7 @@
   },
   {
     "id": "it:writing:a2e12",
-    "prompt": "Scrivi un messaggio a un amico sul tempo. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico per raccontargli che tempo fa. Proponi di uscire domani.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3423,7 +3423,7 @@
   },
   {
     "id": "it:writing:a2e14",
-    "prompt": "Racconta un'esperienza legata alla musica. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta un concerto a cui sei andato. Chi suonava e cosa ti ha colpito?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3447,7 +3447,7 @@
   },
   {
     "id": "it:writing:a2e15",
-    "prompt": "Scrivi un'email a un amico sulla lettura. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per consigliargli un libro. Chiedigli che cosa gli piace leggere.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3471,7 +3471,7 @@
   },
   {
     "id": "it:writing:a2e16",
-    "prompt": "Scrivi un messaggio a un amico sul volontariato. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico per raccontargli un'esperienza di volontariato. Proponi di provarla insieme.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3519,7 +3519,7 @@
   },
   {
     "id": "it:writing:a2e18",
-    "prompt": "Racconta un'esperienza legata alle abitudini sane. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta un'abitudine sana che hai cambiato. Cosa ti ha spinto e come ti senti?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3543,7 +3543,7 @@
   },
   {
     "id": "it:writing:a2e19",
-    "prompt": "Scrivi un'email a un amico sulla raccolta differenziata. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per spiegargli come fai la raccolta differenziata. Chiedigli se anche lui la fa.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3567,7 +3567,7 @@
   },
   {
     "id": "it:writing:a2e20",
-    "prompt": "Scrivi un messaggio a un amico su internet. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico per raccontargli come usi internet. Proponi di scambiarvi due consigli.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3615,7 +3615,7 @@
   },
   {
     "id": "it:writing:a2e22",
-    "prompt": "Racconta un'esperienza legata alla casa. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta un cambiamento che hai fatto in casa. Perché l'hai fatto e come ti senti ora?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3639,7 +3639,7 @@
   },
   {
     "id": "it:writing:a2e23",
-    "prompt": "Scrivi un'email a un amico sui vicini. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per raccontargli una cosa successa con i tuoi vicini. Fagli due domande sui suoi.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3735,7 +3735,7 @@
   },
   {
     "id": "it:writing:a2e27",
-    "prompt": "Scrivi un'email a un amico su una celebrazione. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico su una celebrazione a cui hai partecipato. Spiega perché gli scrivi e fagli due domande.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3759,7 +3759,7 @@
   },
   {
     "id": "it:writing:a2e28",
-    "prompt": "Scrivi un messaggio a un amico sulla cucina. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico per raccontargli un piatto che hai cucinato. Proponi di cucinarlo insieme.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3807,7 +3807,7 @@
   },
   {
     "id": "it:writing:a2e30",
-    "prompt": "Racconta un'esperienza legata a un passatempo. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta un passatempo che hai iniziato da poco. Come l'hai scoperto e cosa ti piace?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3831,7 +3831,7 @@
   },
   {
     "id": "it:writing:a2e31",
-    "prompt": "Scrivi un'email a un amico su aiutare gli altri. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per raccontargli un aiuto che hai dato. Chiedigli se ha mai fatto volontariato.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3855,7 +3855,7 @@
   },
   {
     "id": "it:writing:a2e32",
-    "prompt": "Scrivi un messaggio a un amico su una scelta difficile. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico su una scelta difficile che hai fatto. Racconta due cose e proponi un incontro.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3903,7 +3903,7 @@
   },
   {
     "id": "it:writing:a2e34",
-    "prompt": "Racconta un'esperienza legata a una festa locale. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta una festa locale a cui hai partecipato. Cosa è successo e come ti sei sentito?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3927,7 +3927,7 @@
   },
   {
     "id": "it:writing:a2e35",
-    "prompt": "Scrivi un'email a un amico sui viaggi. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per raccontargli un viaggio che sogni. Chiedigli dove vorrebbe andare lui.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3951,7 +3951,7 @@
   },
   {
     "id": "it:writing:a2e36",
-    "prompt": "Scrivi un messaggio a un amico sul cibo di strada. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico per raccontargli un posto di cibo di strada. Proponi di andarci insieme.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3975,7 +3975,7 @@
   },
   {
     "id": "it:writing:a2e37",
-    "prompt": "Descrivi gli animali. Dì che cosa ti piace e perché.",
+    "prompt": "Descrivi gli animali che ti piacciono. Racconta cosa ti piace di loro e perché.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3999,7 +3999,7 @@
   },
   {
     "id": "it:writing:a2e38",
-    "prompt": "Racconta un'esperienza legata alle stagioni. Dì che cosa è successo e come ti sei sentito.",
+    "prompt": "Racconta un giorno che ti ha fatto capire che la stagione stava cambiando. Cosa hai notato?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4023,7 +4023,7 @@
   },
   {
     "id": "it:writing:a2e39",
-    "prompt": "Scrivi un'email a un amico sugli studi. Spiega perché scrivi e fai due domande.",
+    "prompt": "Scrivi un'email a un amico per raccontargli cosa stai studiando. Chiedigli cosa studia lui.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4047,7 +4047,7 @@
   },
   {
     "id": "it:writing:a2e40",
-    "prompt": "Scrivi un messaggio a un amico sul lavoro. Dai due informazioni e proponi un incontro.",
+    "prompt": "Scrivi un messaggio a un amico per raccontargli una giornata di lavoro. Proponi di vederci nel fine settimana.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4118,7 +4118,7 @@
   },
   {
     "id": "it:writing:a2g2",
-    "prompt": "Racconta un'esperienza legata alle vacanze. Usa il passato prossimo e tre espressioni di tempo.",
+    "prompt": "Racconta le tue vacanze usando il passato prossimo e tre espressioni di tempo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4141,7 +4141,7 @@
   },
   {
     "id": "it:writing:a2g3",
-    "prompt": "Scrivi un breve testo per informare i vicini sulla città. Dai le informazioni essenziali.",
+    "prompt": "Scrivi un breve avviso per i vicini sulla tua città. Dai le informazioni essenziali.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4164,7 +4164,7 @@
   },
   {
     "id": "it:writing:a2g4",
-    "prompt": "Scrivi un messaggio per convincere un amico a scoprire il piatto preferito. Dai due motivi.",
+    "prompt": "Scrivi un messaggio per convincere un amico ad assaggiare il tuo piatto preferito. Dai due motivi.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4187,7 +4187,7 @@
   },
   {
     "id": "it:writing:a2g5",
-    "prompt": "Spiega che cosa significa un film nella tua vita quotidiana. Fai un esempio.",
+    "prompt": "Spiega che posto ha un film nella tua vita quotidiana. Fai un esempio.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4279,7 +4279,7 @@
   },
   {
     "id": "it:writing:a2g9",
-    "prompt": "Scrivi un messaggio a un amico sugli amici. Fagli due domande.",
+    "prompt": "Scrivi un messaggio a un amico per chiedergli notizie dei suoi amici. Fagli due domande precise.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4302,7 +4302,7 @@
   },
   {
     "id": "it:writing:a2g10",
-    "prompt": "Scrivi un messaggio formale su una festa di famiglia. Spiega la tua richiesta con cortesia.",
+    "prompt": "Scrivi un messaggio formale per chiedere informazioni su una festa di famiglia. Usa un tono cortese.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4394,7 +4394,7 @@
   },
   {
     "id": "it:writing:a2g14",
-    "prompt": "Racconta un'esperienza legata alla musica. Usa il passato prossimo e tre espressioni di tempo.",
+    "prompt": "Racconta un'esperienza musicale usando il passato prossimo e tre espressioni di tempo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4417,7 +4417,7 @@
   },
   {
     "id": "it:writing:a2g15",
-    "prompt": "Scrivi un breve testo per informare i vicini sulla lettura. Dai le informazioni essenziali.",
+    "prompt": "Scrivi un avviso per i vicini su un incontro in biblioteca. Indica giorno, ora e cosa portare.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4440,7 +4440,7 @@
   },
   {
     "id": "it:writing:a2g16",
-    "prompt": "Scrivi un messaggio per convincere un amico a scoprire il volontariato. Dai due motivi.",
+    "prompt": "Scrivi un messaggio per convincere un amico a provare il volontariato. Dai due motivi.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4578,7 +4578,7 @@
   },
   {
     "id": "it:writing:a2g22",
-    "prompt": "Scrivi un messaggio formale sulla casa. Spiega la tua richiesta con cortesia.",
+    "prompt": "Scrivi un messaggio formale al proprietario di casa per chiedere una riparazione. Usa un tono cortese.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4601,7 +4601,7 @@
   },
   {
     "id": "it:writing:a2g23",
-    "prompt": "Scrivi una breve scena sui vicini. Descrivi il luogo e una persona.",
+    "prompt": "Scrivi una breve scena con i vicini. Descrivi il luogo e una persona.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4693,7 +4693,7 @@
   },
   {
     "id": "it:writing:a2g27",
-    "prompt": "Scrivi un breve testo per informare i vicini su una celebrazione. Dai le informazioni essenziali.",
+    "prompt": "Scrivi un breve avviso per i vicini su una celebrazione. Dai le informazioni essenziali.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4716,7 +4716,7 @@
   },
   {
     "id": "it:writing:a2g28",
-    "prompt": "Scrivi un messaggio per convincere un amico a scoprire la cucina. Dai due motivi.",
+    "prompt": "Scrivi un messaggio per convincere un amico a provare un piatto tipico. Dai due motivi.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4854,7 +4854,7 @@
   },
   {
     "id": "it:writing:a2g34",
-    "prompt": "Scrivi un messaggio formale su una festa locale. Spiega la tua richiesta con cortesia.",
+    "prompt": "Scrivi un messaggio formale al comune per chiedere il permesso di organizzare una festa di quartiere.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4877,7 +4877,7 @@
   },
   {
     "id": "it:writing:a2g35",
-    "prompt": "Scrivi una breve scena sui viaggi. Descrivi il luogo e una persona.",
+    "prompt": "Scrivi una breve scena in una stazione. Descrivi il luogo e una persona.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4946,7 +4946,7 @@
   },
   {
     "id": "it:writing:a2g38",
-    "prompt": "Racconta un'esperienza legata alle stagioni. Usa il passato prossimo e tre espressioni di tempo.",
+    "prompt": "Racconta un ricordo legato a una stagione usando il passato prossimo e tre espressioni di tempo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4969,7 +4969,7 @@
   },
   {
     "id": "it:writing:a2g39",
-    "prompt": "Scrivi un breve testo per informare i vicini sugli studi. Dai le informazioni essenziali.",
+    "prompt": "Scrivi un avviso per i vicini su un corso serale di italiano. Indica dove, quando e come iscriversi.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4992,7 +4992,7 @@
   },
   {
     "id": "it:writing:a2g40",
-    "prompt": "Scrivi un messaggio per convincere un amico a scoprire il lavoro. Dai due motivi.",
+    "prompt": "Scrivi un messaggio per convincere un amico a parlare con il suo capo. Dai due motivi.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5107,7 +5107,7 @@
   },
   {
     "id": "it:writing:a2g45",
-    "prompt": "Scrivi un messaggio a un amico sugli amici d'infanzia. Fagli due domande.",
+    "prompt": "Scrivi un messaggio a un amico per parlargli di un amico d'infanzia che hai ritrovato. Chiedigli se ne ha uno anche lui.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5130,7 +5130,7 @@
   },
   {
     "id": "it:writing:a2g46",
-    "prompt": "Scrivi un messaggio formale sulle vacanze al mare. Spiega la tua richiesta con cortesia.",
+    "prompt": "Scrivi un messaggio formale all'agenzia di viaggi per chiedere informazioni su una vacanza al mare.",
     "level": "A2",
     "curated": true,
     "track": "general",
