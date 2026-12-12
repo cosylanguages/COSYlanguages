@@ -5533,7 +5533,7 @@
   },
   {
     "id": "es:speaking:b2e1",
-    "prompt": "Haga una breve presentación sobre la salud. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Es la salud una responsabilidad personal o pública? Dé dos consecuencias.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5550,7 +5550,7 @@
   },
   {
     "id": "es:speaking:b2e2",
-    "prompt": "¿Qué argumentos hay a favor y en contra de la alimentación? Desarrolle una posición matizada.",
+    "prompt": "Alimentación: ¿dónde chocan placer y responsabilidad? Desarrolle una postura.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5567,7 +5567,7 @@
   },
   {
     "id": "es:speaking:b2e3",
-    "prompt": "Describa un escenario sobre el deporte. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Un club deportivo pierde socios. ¿Qué medidas propone y qué riesgos ve?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5584,7 +5584,7 @@
   },
   {
     "id": "es:speaking:b2e4",
-    "prompt": "Haga una breve presentación sobre la familia. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Cómo está cambiando la familia? Nómbre dos causas y valore dos efectos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5601,7 +5601,7 @@
   },
   {
     "id": "es:speaking:b2e5",
-    "prompt": "¿Qué argumentos hay a favor y en contra de los amigos? Desarrolle una posición matizada.",
+    "prompt": "¿Son los amigos un apoyo o una obligación? Razone.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5618,7 +5618,7 @@
   },
   {
     "id": "es:speaking:b2e6",
-    "prompt": "Describa un escenario sobre el trabajo. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Semana laboral de cuatro días: ¿qué ventajas y riesgos ve?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5635,7 +5635,7 @@
   },
   {
     "id": "es:speaking:b2e7",
-    "prompt": "Haga una breve presentación sobre la escuela. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Qué hace bien la escuela y qué la desborda? Valore.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5652,7 +5652,7 @@
   },
   {
     "id": "es:speaking:b2e8",
-    "prompt": "¿Qué argumentos hay a favor y en contra de la formación? Desarrolle una posición matizada.",
+    "prompt": "Formación profesional o universidad: ¿qué debería apoyar la política?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5669,7 +5669,7 @@
   },
   {
     "id": "es:speaking:b2e9",
-    "prompt": "Describa un escenario sobre los estudios. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Se introducen tasas universitarias. ¿Qué efectos espera y cómo mitigarlos?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5686,7 +5686,7 @@
   },
   {
     "id": "es:speaking:b2e10",
-    "prompt": "Haga una breve presentación sobre el dinero. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Es el dinero un tabú o una herramienta? Desarrolle una postura.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5703,7 +5703,7 @@
   },
   {
     "id": "es:speaking:b2e11",
-    "prompt": "¿Qué argumentos hay a favor y en contra de la vivienda? Desarrolle una posición matizada.",
+    "prompt": "¿Cómo influye la vivienda en las oportunidades? Nómbre dos mecanismos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5720,7 +5720,7 @@
   },
   {
     "id": "es:speaking:b2e12",
-    "prompt": "Describa un escenario sobre la ciudad. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Una ciudad quiere quitar coches del centro. Valore ventajas y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5737,7 +5737,7 @@
   },
   {
     "id": "es:speaking:b2e13",
-    "prompt": "Haga una breve presentación sobre el pueblo. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Tiene futuro el pueblo? Razone con dos tendencias.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5754,7 +5754,7 @@
   },
   {
     "id": "es:speaking:b2e14",
-    "prompt": "¿Qué argumentos hay a favor y en contra del medio ambiente? Desarrolle una posición matizada.",
+    "prompt": "Medio ambiente: ¿renunciar o innovar? ¿Qué estrategia le convence?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5771,7 +5771,7 @@
   },
   {
     "id": "es:speaking:b2e15",
-    "prompt": "Describa un escenario sobre el tiempo. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Un fenómeno meteorológico extremo afecta su región. ¿Qué medidas serían razonables?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5788,7 +5788,7 @@
   },
   {
     "id": "es:speaking:b2e16",
-    "prompt": "Haga una breve presentación sobre el clima. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Quién es responsable del cambio climático? Valore dos posiciones.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5805,7 +5805,7 @@
   },
   {
     "id": "es:speaking:b2e17",
-    "prompt": "¿Qué argumentos hay a favor y en contra de los viajes? Desarrolle una posición matizada.",
+    "prompt": "Viajar: ¿aprendizaje o carga? Desarrolle una postura.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5822,7 +5822,7 @@
   },
   {
     "id": "es:speaking:b2e18",
-    "prompt": "Describa un escenario sobre las vacaciones. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Un destino sufre turismo masivo. ¿Qué solución propone?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5839,7 +5839,7 @@
   },
   {
     "id": "es:speaking:b2e19",
-    "prompt": "Haga una breve presentación sobre el hotel. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Qué hace sostenible a un hotel? Nómbre dos criterios.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5856,7 +5856,7 @@
   },
   {
     "id": "es:speaking:b2e20",
-    "prompt": "¿Qué argumentos hay a favor y en contra del transporte? Desarrolle una posición matizada.",
+    "prompt": "Movilidad: ¿qué está a favor y qué en contra de cambiar el modelo?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5873,7 +5873,7 @@
   },
   {
     "id": "es:speaking:b2e21",
-    "prompt": "Describa un escenario sobre la tecnología. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Una empresa implanta vigilancia tecnológica. Valore beneficios y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5890,7 +5890,7 @@
   },
   {
     "id": "es:speaking:b2e22",
-    "prompt": "Haga una breve presentación sobre internet. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Es internet un espacio público? Razone.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5907,7 +5907,7 @@
   },
   {
     "id": "es:speaking:b2e23",
-    "prompt": "¿Qué argumentos hay a favor y en contra de las redes sociales? Desarrolle una posición matizada.",
+    "prompt": "Redes sociales: ¿democracia o negocio? Compare dos perspectivas.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5924,7 +5924,7 @@
   },
   {
     "id": "es:speaking:b2e24",
-    "prompt": "Describa un escenario sobre el móvil. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Se prohíbe el móvil en clase. ¿Qué efectos espera?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5941,7 +5941,7 @@
   },
   {
     "id": "es:speaking:b2e25",
-    "prompt": "Haga una breve presentación sobre la música. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Puede la música ser política? Dé un ejemplo.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5958,7 +5958,7 @@
   },
   {
     "id": "es:speaking:b2e26",
-    "prompt": "¿Qué argumentos hay a favor y en contra del cine? Desarrolle una posición matizada.",
+    "prompt": "Cine: ¿arte o mercado? Desarrolle una postura.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5975,7 +5975,7 @@
   },
   {
     "id": "es:speaking:b2e27",
-    "prompt": "Describa un escenario sobre la televisión. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Un canal público pierde dinero. ¿Qué medidas serían razonables?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5992,7 +5992,7 @@
   },
   {
     "id": "es:speaking:b2e28",
-    "prompt": "Haga una breve presentación sobre la lectura. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Por qué algunas personas no leen? Nómbre dos causas.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6009,7 +6009,7 @@
   },
   {
     "id": "es:speaking:b2e29",
-    "prompt": "¿Qué argumentos hay a favor y en contra de la cultura? Desarrolle una posición matizada.",
+    "prompt": "Cultura: ¿obligación o lujo? Razone.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6026,7 +6026,7 @@
   },
   {
     "id": "es:speaking:b2e30",
-    "prompt": "Describa un escenario sobre las fiestas. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Una fiesta local se comercializa. ¿Qué efectos ve?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6043,7 +6043,7 @@
   },
   {
     "id": "es:speaking:b2e31",
-    "prompt": "Haga una breve presentación sobre la comida. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Qué significa la comida para la identidad? Dé dos ejemplos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6060,7 +6060,7 @@
   },
   {
     "id": "es:speaking:b2e32",
-    "prompt": "¿Qué argumentos hay a favor y en contra de la cocina? Desarrolle una posición matizada.",
+    "prompt": "Cocina: ¿tradición o comodidad? Desarrolle una postura.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6077,7 +6077,7 @@
   },
   {
     "id": "es:speaking:b2e33",
-    "prompt": "Describa un escenario sobre la ropa. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Un colegio impone uniforme. Valore ventajas y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6094,7 +6094,7 @@
   },
   {
     "id": "es:speaking:b2e34",
-    "prompt": "Haga una breve presentación sobre las compras. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Cómo cambia el comercio online los centros urbanos?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6111,7 +6111,7 @@
   },
   {
     "id": "es:speaking:b2e35",
-    "prompt": "¿Qué argumentos hay a favor y en contra del tiempo libre? Desarrolle una posición matizada.",
+    "prompt": "Ocio: ¿descanso o presión? Razone.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6128,7 +6128,7 @@
   },
   {
     "id": "es:speaking:b2e36",
-    "prompt": "Describa un escenario sobre el ejercicio. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Una ciudad prioriza carriles bici. Valore ganadores y perdedores.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6145,7 +6145,7 @@
   },
   {
     "id": "es:speaking:b2e37",
-    "prompt": "Haga una breve presentación sobre el sueño. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Es la falta de sueño un problema social? Razone.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6162,7 +6162,7 @@
   },
   {
     "id": "es:speaking:b2e38",
-    "prompt": "¿Qué argumentos hay a favor y en contra del estrés? Desarrolle una posición matizada.",
+    "prompt": "Estrés: ¿responsabilidad individual o laboral? Desarrolle una postura.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6179,7 +6179,7 @@
   },
   {
     "id": "es:speaking:b2e39",
-    "prompt": "Describa un escenario sobre la amistad. ¿Qué medidas serían razonables y qué riesgos existen?",
+    "prompt": "Una red de amigos se rompe por un conflicto. ¿Qué solución propone?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6196,7 +6196,7 @@
   },
   {
     "id": "es:speaking:b2e40",
-    "prompt": "Haga una breve presentación sobre el barrio. Explique causas, consecuencias y su valoración.",
+    "prompt": "¿Qué aporta el barrio en una crisis? Dé dos ejemplos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6213,7 +6213,7 @@
   },
   {
     "id": "es:speaking:b2e41",
-    "prompt": "¿Qué argumentos hay a favor y en contra del voluntariado? Desarrolle una posición matizada.",
+    "prompt": "Voluntariado: ¿compromiso o explotación? Razone.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6230,7 +6230,7 @@
   },
   {
     "id": "es:speaking:b2g1",
-    "prompt": "Formule cinco hipótesis sobre la salud. ¿Cuál sería la más interesante de comprobar?",
+    "prompt": "¿Qué cinco preguntas sobre la salud merecen más investigación?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6246,7 +6246,7 @@
   },
   {
     "id": "es:speaking:b2g2",
-    "prompt": "Analice las causas de la alimentación. ¿Qué causa se suele pasar por alto?",
+    "prompt": "Analice dos causas de un problema alimentario. ¿Cuál se olvida?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6262,7 +6262,7 @@
   },
   {
     "id": "es:speaking:b2g3",
-    "prompt": "Describa el cambio del deporte. ¿Qué ha permanecido y qué ha cambiado?",
+    "prompt": "Describa el cambio del deporte. ¿Qué permanece y qué cambió?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6278,7 +6278,7 @@
   },
   {
     "id": "es:speaking:b2g4",
-    "prompt": "Compare dos posiciones sobre la familia. ¿Qué valores hay detrás?",
+    "prompt": "Compare dos modelos de familia. ¿Qué valores hay detrás?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6294,7 +6294,7 @@
   },
   {
     "id": "es:speaking:b2g5",
-    "prompt": "Debata: ¿el tema de los amigos es más una oportunidad o un riesgo? Justifíquelo con matices.",
+    "prompt": "¿Es la amistad una oportunidad o un riesgo? Razone.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6310,7 +6310,7 @@
   },
   {
     "id": "es:speaking:b2g6",
-    "prompt": "Cuente una experiencia sobre el trabajo que cambió su visión. ¿Qué la provocó?",
+    "prompt": "Cuente una experiencia laboral que cambió su visión.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6326,7 +6326,7 @@
   },
   {
     "id": "es:speaking:b2g7",
-    "prompt": "Negocie sobre la escuela con alguien que tiene otros intereses. ¿Qué acuerdo propone?",
+    "prompt": "Negocie una reforma escolar con alguien con otros intereses.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6342,7 +6342,7 @@
   },
   {
     "id": "es:speaking:b2g8",
-    "prompt": "Diseñe una solución sobre la formación. ¿Qué efectos secundarios debe tener en cuenta?",
+    "prompt": "Diseñe una solución para un problema de formación y sus efectos.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6358,7 +6358,7 @@
   },
   {
     "id": "es:speaking:b2g9",
-    "prompt": "Formule tres preguntas de investigación sobre los estudios. ¿Qué método las respondería?",
+    "prompt": "¿Qué tres datos necesitaría para entender los estudios universitarios?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6374,7 +6374,7 @@
   },
   {
     "id": "es:speaking:b2g10",
-    "prompt": "Diseñe una estrategia sobre el dinero. ¿Qué prioridades fija y por qué?",
+    "prompt": "Diseñe una estrategia financiera. ¿Qué prioridades fija?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6390,7 +6390,7 @@
   },
   {
     "id": "es:speaking:b2g11",
-    "prompt": "Presente un análisis crítico sobre la vivienda. ¿Qué conclusiones son seguras y cuáles provisionales?",
+    "prompt": "Presente un análisis del mercado de vivienda. ¿Qué es seguro?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6406,7 +6406,7 @@
   },
   {
     "id": "es:speaking:b2g12",
-    "prompt": "Señale tres paradojas sobre la ciudad. ¿Cómo se explican?",
+    "prompt": "Señale tres paradojas de la ciudad y explique una.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6422,7 +6422,7 @@
   },
   {
     "id": "es:speaking:b2g13",
-    "prompt": "Formule cinco hipótesis sobre el pueblo. ¿Cuál sería la más interesante de comprobar?",
+    "prompt": "Formule cinco hipótesis sobre la vida en el pueblo.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6438,7 +6438,7 @@
   },
   {
     "id": "es:speaking:b2g14",
-    "prompt": "Analice las causas del medio ambiente. ¿Qué causa se suele pasar por alto?",
+    "prompt": "Analice dos causas de un problema ambiental.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6454,7 +6454,7 @@
   },
   {
     "id": "es:speaking:b2g15",
-    "prompt": "Describa el cambio del tiempo. ¿Qué ha permanecido y qué ha cambiado?",
+    "prompt": "Describa el cambio del tiempo en su región.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6470,7 +6470,7 @@
   },
   {
     "id": "es:speaking:b2g16",
-    "prompt": "Compare dos posiciones sobre el clima. ¿Qué valores hay detrás?",
+    "prompt": "Compare dos posturas sobre el clima.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6486,7 +6486,7 @@
   },
   {
     "id": "es:speaking:b2g17",
-    "prompt": "Debata: ¿el tema de los viajes es más una oportunidad o un riesgo? Justifíquelo con matices.",
+    "prompt": "¿Es viajar una oportunidad o un riesgo? Razone.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6502,7 +6502,7 @@
   },
   {
     "id": "es:speaking:b2g18",
-    "prompt": "Cuente una experiencia sobre las vacaciones que cambió su visión. ¿Qué la provocó?",
+    "prompt": "Cuente un viaje que cambió su visión.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6518,7 +6518,7 @@
   },
   {
     "id": "es:speaking:b2g19",
-    "prompt": "Negocie sobre el hotel con alguien que tiene otros intereses. ¿Qué acuerdo propone?",
+    "prompt": "Negocie una estancia de hotel con otras expectativas.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6534,7 +6534,7 @@
   },
   {
     "id": "es:speaking:b2g20",
-    "prompt": "Diseñe una solución sobre el transporte. ¿Qué efectos secundarios debe tener en cuenta?",
+    "prompt": "Proponga dos medidas para reducir el tráfico y explique sus efectos.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6550,7 +6550,7 @@
   },
   {
     "id": "es:speaking:b2g21",
-    "prompt": "Formule tres preguntas de investigación sobre la tecnología. ¿Qué método las respondería?",
+    "prompt": "Formule tres preguntas sobre el impacto de la tecnología.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6566,7 +6566,7 @@
   },
   {
     "id": "es:speaking:b2g22",
-    "prompt": "Diseñe una estrategia sobre internet. ¿Qué prioridades fija y por qué?",
+    "prompt": "Diseñe una estrategia para regular internet.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6582,7 +6582,7 @@
   },
   {
     "id": "es:speaking:b2g23",
-    "prompt": "Presente un análisis crítico sobre las redes sociales. ¿Qué conclusiones son seguras y cuáles provisionales?",
+    "prompt": "Presente un análisis crítico de las redes sociales.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6598,7 +6598,7 @@
   },
   {
     "id": "es:speaking:b2g24",
-    "prompt": "Señale tres paradojas sobre el móvil. ¿Cómo se explican?",
+    "prompt": "Señale tres paradojas del móvil y explique una.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6614,7 +6614,7 @@
   },
   {
     "id": "es:speaking:b2g25",
-    "prompt": "Formule cinco hipótesis sobre la música. ¿Cuál sería la más interesante de comprobar?",
+    "prompt": "Formule cinco hipótesis sobre la música.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6630,7 +6630,7 @@
   },
   {
     "id": "es:speaking:b2g26",
-    "prompt": "Analice las causas del cine. ¿Qué causa se suele pasar por alto?",
+    "prompt": "Analice dos causas del cambio del cine.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6646,7 +6646,7 @@
   },
   {
     "id": "es:speaking:b2g27",
-    "prompt": "Describa el cambio de la televisión. ¿Qué ha permanecido y qué ha cambiado?",
+    "prompt": "Explique cómo ha cambiado el consumo de televisión.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6662,7 +6662,7 @@
   },
   {
     "id": "es:speaking:b2g28",
-    "prompt": "Compare dos posiciones sobre la lectura. ¿Qué valores hay detrás?",
+    "prompt": "Compare dos posturas sobre la lectura.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6678,7 +6678,7 @@
   },
   {
     "id": "es:speaking:b2g29",
-    "prompt": "Debata: ¿el tema de la cultura es más una oportunidad o un riesgo? Justifíquelo con matices.",
+    "prompt": "¿Es la cultura un derecho? Razone.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6694,7 +6694,7 @@
   },
   {
     "id": "es:speaking:b2g30",
-    "prompt": "Cuente una experiencia sobre las fiestas que cambió su visión. ¿Qué la provocó?",
+    "prompt": "Cuente una fiesta que cambió su visión de la tradición.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6710,7 +6710,7 @@
   },
   {
     "id": "es:speaking:b2g31",
-    "prompt": "Negocie sobre la comida con alguien que tiene otros intereses. ¿Qué acuerdo propone?",
+    "prompt": "Negocie una comida con expectativas distintas.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6726,7 +6726,7 @@
   },
   {
     "id": "es:speaking:b2g32",
-    "prompt": "Diseñe una solución sobre la cocina. ¿Qué efectos secundarios debe tener en cuenta?",
+    "prompt": "Diseñe una solución para un problema de cocina.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6742,7 +6742,7 @@
   },
   {
     "id": "es:speaking:b2g33",
-    "prompt": "Formule tres preguntas de investigación sobre la ropa. ¿Qué método las respondería?",
+    "prompt": "Formule tres preguntas sobre la ropa en el trabajo.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6758,7 +6758,7 @@
   },
   {
     "id": "es:speaking:b2g34",
-    "prompt": "Diseñe una estrategia sobre las compras. ¿Qué prioridades fija y por qué?",
+    "prompt": "Diseñe una estrategia de consumo sostenible.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6774,7 +6774,7 @@
   },
   {
     "id": "es:speaking:b2g35",
-    "prompt": "Presente un análisis crítico sobre el tiempo libre. ¿Qué conclusiones son seguras y cuáles provisionales?",
+    "prompt": "Presente un análisis del tiempo libre.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6790,7 +6790,7 @@
   },
   {
     "id": "es:speaking:b2g36",
-    "prompt": "Señale tres paradojas sobre el ejercicio. ¿Cómo se explican?",
+    "prompt": "Señale tres paradojas del ejercicio.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6806,7 +6806,7 @@
   },
   {
     "id": "es:speaking:b2g37",
-    "prompt": "Formule cinco hipótesis sobre el sueño. ¿Cuál sería la más interesante de comprobar?",
+    "prompt": "Formule cinco hipótesis sobre el sueño.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6822,7 +6822,7 @@
   },
   {
     "id": "es:speaking:b2g38",
-    "prompt": "Analice las causas del estrés. ¿Qué causa se suele pasar por alto?",
+    "prompt": "Analice dos causas del estrés.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6838,7 +6838,7 @@
   },
   {
     "id": "es:speaking:b2g39",
-    "prompt": "Describa el cambio de la amistad. ¿Qué ha permanecido y qué ha cambiado?",
+    "prompt": "Describa el cambio de la amistad digital.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6854,7 +6854,7 @@
   },
   {
     "id": "es:speaking:b2g40",
-    "prompt": "Compare dos posiciones sobre el barrio. ¿Qué valores hay detrás?",
+    "prompt": "Compare dos modelos de barrio.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6870,7 +6870,7 @@
   },
   {
     "id": "es:speaking:b2g41",
-    "prompt": "Debata: ¿el tema del voluntariado es más una oportunidad o un riesgo? Justifíquelo con matices.",
+    "prompt": "¿Puede el voluntariado explotar? Razone.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6886,7 +6886,7 @@
   },
   {
     "id": "es:speaking:b2g42",
-    "prompt": "Cuente una experiencia sobre la política que cambió su visión. ¿Qué la provocó?",
+    "prompt": "Cuente un acontecimiento político que cambió su visión.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6902,7 +6902,7 @@
   },
   {
     "id": "es:speaking:b2g43",
-    "prompt": "Negocie sobre la educación con alguien que tiene otros intereses. ¿Qué acuerdo propone?",
+    "prompt": "Negocie una reforma educativa con otros intereses.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6918,7 +6918,7 @@
   },
   {
     "id": "es:speaking:b2g44",
-    "prompt": "Diseñe una solución sobre la lengua. ¿Qué efectos secundarios debe tener en cuenta?",
+    "prompt": "Diseñe una solución para un problema lingüístico.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6934,7 +6934,7 @@
   },
   {
     "id": "es:speaking:b2g45",
-    "prompt": "Formule tres preguntas de investigación sobre la migración. ¿Qué método las respondería?",
+    "prompt": "Formule tres preguntas sobre la migración.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6950,7 +6950,7 @@
   },
   {
     "id": "es:speaking:b2g46",
-    "prompt": "Diseñe una estrategia sobre la diversidad. ¿Qué prioridades fija y por qué?",
+    "prompt": "Diseñe una estrategia para la diversidad.",
     "level": "B2",
     "curated": true,
     "track": "general",
