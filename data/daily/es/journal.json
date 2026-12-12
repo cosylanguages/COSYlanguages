@@ -1945,7 +1945,7 @@
   },
   {
     "id": "es:writing:jA232",
-    "prompt": "Entrada de diario: Explica en cinco pasos cómo llegar de tu casa a la estación más cercana. Usa gira a la izquierda, sigue recto y al lado de.",
+    "prompt": "Entrada de diario: Explica en cinco pasos cómo llegar de tu casa a la estación más cercana. Usa expresiones como «gira a la izquierda», «sigue recto» y «al lado de».",
     "level": "A2",
     "curated": true,
     "track": "journal",

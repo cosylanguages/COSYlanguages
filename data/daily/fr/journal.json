@@ -1945,7 +1945,7 @@
   },
   {
     "id": "fr:writing:jA232",
-    "prompt": "Entrée de journal : Expliquez comment aller de chez vous à la gare la plus proche en cinq étapes. Utilisez tournez à gauche, allez tout droit et à côté de.",
+    "prompt": "Entrée de journal : Expliquez comment aller de chez vous à la gare la plus proche en cinq étapes. Utilisez des expressions comme « tournez à gauche », « allez tout droit » et « à côté de ».",
     "level": "A2",
     "curated": true,
     "track": "journal",

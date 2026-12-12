@@ -184,8 +184,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quelles langues la protection numérique menace-t-elle ?",
@@ -692,8 +691,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quelle objection à la place du français est la plus forte ?",
@@ -718,8 +716,7 @@
     "checklist": [
       "J'ai présenté les enjeux principaux.",
       "J'ai évalué les limites des politiques actuelles.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quelles limites des politiques culturelles relevez-vous ?",
@@ -769,8 +766,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Qu’est-ce qu’une œuvre authentique ?",
@@ -942,7 +938,7 @@
   },
   {
     "id": "fr:writing:wgx8",
-    "prompt": "Expliquez comment aller de chez vous à la gare la plus proche en cinq étapes. Utilisez tournez à gauche, allez tout droit et à côté de.",
+    "prompt": "Expliquez comment aller de chez vous à la gare la plus proche en cinq étapes. Utilisez des expressions comme « tournez à gauche », « allez tout droit » et « à côté de ».",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -2314,8 +2310,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quelle objection à votre position sur l’animal est la plus forte ?",
@@ -2341,8 +2336,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quel exemple concret renforce votre thèse sur le revenu universel ?",
@@ -2394,8 +2388,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quelle objection à la responsabilité intergénérationnelle est la plus forte ?",
@@ -2447,8 +2440,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quelle nuance sur l’équité ajouteriez-vous ?",
@@ -2500,8 +2492,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quel exemple concret renforce votre thèse sur l’urbanisme durable ?",
@@ -2527,8 +2518,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quelle nuance sur l’anthropocène ajouteriez-vous ?",
@@ -2580,8 +2570,7 @@
     "checklist": [
       "J'ai pris position clairement sur la question posée.",
       "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes et illustré mes arguments.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
       "Quelle nuance sur le tourisme de proximité ajouteriez-vous ?",
