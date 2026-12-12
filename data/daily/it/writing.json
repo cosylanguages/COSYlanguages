@@ -11778,7 +11778,7 @@
   },
   {
     "id": "it:writing:c2e1",
-    "prompt": "Scrivi un saggio sulla vita professionale. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "Se il lavoro smettesse di definire l'identità, quali istituzioni dovrebbero cambiare? Scrivi un saggio che esamini due risposte e le superi.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11802,7 +11802,7 @@
   },
   {
     "id": "it:writing:c2e2",
-    "prompt": "Scrivi una lettera aperta sugli studi universitari. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a un rettore convinto che l'università sia un ascensore sociale: concedi le sue ragioni, poi mostra cosa lascia fuori.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11826,7 +11826,7 @@
   },
   {
     "id": "it:writing:c2e3",
-    "prompt": "Scrivi un saggio critico sulla salute quotidiana. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "La medicina quotidiana cura o trasforma la vita in una diagnosi? Scrivi un saggio critico su questo presupposto.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11850,7 +11850,7 @@
   },
   {
     "id": "it:writing:c2e4",
-    "prompt": "Scrivi un rapporto prospettico sull'alimentazione. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Immagina tre futuri dell'alimentazione al 2040. Scrivi un rapporto che ne indichi condizioni e dilemmi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11874,7 +11874,7 @@
   },
   {
     "id": "it:writing:c2e5",
-    "prompt": "Scrivi un saggio sullo sport e la salute. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "Lo sport educa al limite o alla performance? Confronta due risposte in un saggio e proponi una sintesi.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11898,7 +11898,7 @@
   },
   {
     "id": "it:writing:c2e6",
-    "prompt": "Scrivi una lettera aperta sui viaggi. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi sostiene che viaggiare rende migliori: riconosci il fondo di verità e indica il costo nascosto.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11922,7 +11922,7 @@
   },
   {
     "id": "it:writing:c2e7",
-    "prompt": "Scrivi un saggio critico sul turismo. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "Il turismo come diritto è una conquista o una trappola? Scrivi un saggio critico che riformuli la tesi dominante.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11946,7 +11946,7 @@
   },
   {
     "id": "it:writing:c2e8",
-    "prompt": "Scrivi un rapporto prospettico sull'ambiente. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Delinea tre scenari ambientali, le loro condizioni e i rischi etici che nessuno vuole nominare.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11970,7 +11970,7 @@
   },
   {
     "id": "it:writing:c2e9",
-    "prompt": "Scrivi un saggio sulla raccolta differenziata. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "Differenziare i rifiuti basta? Scrivi un saggio che esamini due risposte opposte e mostri cosa resta fuori.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11994,7 +11994,7 @@
   },
   {
     "id": "it:writing:c2e10",
-    "prompt": "Scrivi una lettera aperta sui trasporti. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a un sindaco che punta solo sull'auto elettrica: accetta i dati, contesta la scala.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12018,7 +12018,7 @@
   },
   {
     "id": "it:writing:c2e11",
-    "prompt": "Scrivi un saggio critico sulla tecnologia. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "La tecnologia è neutra? Scrivi un saggio critico che metta in discussione il presupposto e proponga un'altra domanda.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12042,7 +12042,7 @@
   },
   {
     "id": "it:writing:c2e12",
-    "prompt": "Scrivi un rapporto prospettico sui social network. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Immagina tre futuri dei social: quali condizioni li rendono possibili e quali dilemmi etici aprono?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12066,7 +12066,7 @@
   },
   {
     "id": "it:writing:c2e13",
-    "prompt": "Scrivi un saggio sulla vita online. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "La vita online è una seconda vita o una prima forma di sorveglianza? Confronta due risposte in un saggio.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12090,7 +12090,7 @@
   },
   {
     "id": "it:writing:c2e14",
-    "prompt": "Scrivi una lettera aperta sui media. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi crede che i media riflettano il mondo: riconosci il meccanismo, mostra chi lo orienta.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12114,7 +12114,7 @@
   },
   {
     "id": "it:writing:c2e15",
-    "prompt": "Scrivi un saggio critico sulla cultura. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "La cultura è diventata una merce? Scrivi un saggio critico che valuti il presupposto e proponga una riformulazione.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12138,7 +12138,7 @@
   },
   {
     "id": "it:writing:c2e16",
-    "prompt": "Scrivi un rapporto prospettico sulla musica. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "La musica tra dieci anni: tre scenari, le condizioni e i rischi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12162,7 +12162,7 @@
   },
   {
     "id": "it:writing:c2e17",
-    "prompt": "Scrivi un saggio sul cinema. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "Il cinema è arte o industria? Esamina due risposte in un saggio e supera l'opposizione.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12186,7 +12186,7 @@
   },
   {
     "id": "it:writing:c2e18",
-    "prompt": "Scrivi una lettera aperta sulla lettura. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi misura i lettori: ammetti l'utilità dei dati, mostra cosa sfugge.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12234,7 +12234,7 @@
   },
   {
     "id": "it:writing:c2e20",
-    "prompt": "Scrivi un rapporto prospettico sul volontariato. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Il volontariato al 2040: delinea tre scenari, le condizioni e i dilemmi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12258,7 +12258,7 @@
   },
   {
     "id": "it:writing:c2e21",
-    "prompt": "Scrivi un saggio sulla vita associativa. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "La comunità protegge o controlla? Confronta due risposte in un saggio e cerca una terza via.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12282,7 +12282,7 @@
   },
   {
     "id": "it:writing:c2e22",
-    "prompt": "Scrivi una lettera aperta sulla famiglia. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi difende la famiglia tradizionale: riconosci il bisogno di stabilità, mostra il costo dell'esclusione.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12306,7 +12306,7 @@
   },
   {
     "id": "it:writing:c2e23",
-    "prompt": "Scrivi un saggio critico sugli amici. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "L'amicizia è capitale sociale? Scrivi un saggio critico che discuta il presupposto e le sue conseguenze.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12330,7 +12330,7 @@
   },
   {
     "id": "it:writing:c2e24",
-    "prompt": "Scrivi un rapporto prospettico sulla casa. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Come cambierà l'abitare? Tre scenari, le condizioni e i rischi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12354,7 +12354,7 @@
   },
   {
     "id": "it:writing:c2e25",
-    "prompt": "Scrivi un saggio sulla città. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "La città libera o segrega? Esamina due risposte in un saggio e proponi un criterio.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12378,7 +12378,7 @@
   },
   {
     "id": "it:writing:c2e26",
-    "prompt": "Scrivi una lettera aperta sulla campagna. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi idealizza la campagna: riconosci il desiderio di comunità, mostra ciò che nasconde.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12402,7 +12402,7 @@
   },
   {
     "id": "it:writing:c2e27",
-    "prompt": "Scrivi un saggio critico sui soldi. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "Il denaro misura tutto? Scrivi un saggio critico che metta alla prova la tesi e proponga un limite.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12426,7 +12426,7 @@
   },
   {
     "id": "it:writing:c2e28",
-    "prompt": "Scrivi un rapporto prospettico sul lavoro. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Quali futuri possibili ha il lavoro? Descrivi tre scenari, le condizioni e i dilemmi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12450,7 +12450,7 @@
   },
   {
     "id": "it:writing:c2e29",
-    "prompt": "Scrivi un saggio sulla disoccupazione. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "La disoccupazione è colpa individuale o struttura sociale? Confronta due risposte in un saggio e superale.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12474,7 +12474,7 @@
   },
   {
     "id": "it:writing:c2e30",
-    "prompt": "Scrivi una lettera aperta sulla formazione. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi riduce la formazione a competenze: riconosci l'efficienza, mostra ciò che perde.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12498,7 +12498,7 @@
   },
   {
     "id": "it:writing:c2e31",
-    "prompt": "Scrivi un saggio critico sulla scuola. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "La scuola deve fabbricare cittadini? Scrivi un saggio critico che discuta il presupposto e le alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12522,7 +12522,7 @@
   },
   {
     "id": "it:writing:c2e32",
-    "prompt": "Scrivi un rapporto prospettico sulle lingue. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Le lingue nel futuro: tre scenari, le condizioni e i rischi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12546,7 +12546,7 @@
   },
   {
     "id": "it:writing:c2e33",
-    "prompt": "Scrivi un saggio sull'immigrazione. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "L'immigrazione integra o trasforma? Esamina due risposte in un saggio e proponi una lettura più ampia.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12570,7 +12570,7 @@
   },
   {
     "id": "it:writing:c2e34",
-    "prompt": "Scrivi una lettera aperta sulla diversità. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi usa la diversità come slogan: riconosci l'intenzione, mostra l'effetto.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12594,7 +12594,7 @@
   },
   {
     "id": "it:writing:c2e35",
-    "prompt": "Scrivi un saggio critico sulle tradizioni. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "Una tradizione vale per la sua età? Scrivi un saggio critico che metta in discussione il presupposto.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12618,7 +12618,7 @@
   },
   {
     "id": "it:writing:c2e36",
-    "prompt": "Scrivi un rapporto prospettico sulle feste. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Tre scenari per le feste: scrivi un rapporto che indichi condizioni e dilemmi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12642,7 +12642,7 @@
   },
   {
     "id": "it:writing:c2e37",
-    "prompt": "Scrivi un saggio sulla gastronomia. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "La cucina tipica è identità o marketing? Confronta due risposte in un saggio e supera l'opposizione.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12666,7 +12666,7 @@
   },
   {
     "id": "it:writing:c2e38",
-    "prompt": "Scrivi una lettera aperta sul clima. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi rimanda l'azione climatica: riconosci la paura, mostra il costo dell'attesa.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12690,7 +12690,7 @@
   },
   {
     "id": "it:writing:c2e39",
-    "prompt": "Scrivi un saggio critico sull'energia. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "La transizione energetica è solo tecnica? Scrivi un saggio critico che discuta il presupposto politico.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12714,7 +12714,7 @@
   },
   {
     "id": "it:writing:c2e40",
-    "prompt": "Scrivi un rapporto prospettico sull'inquinamento. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "L'inquinamento al 2040: tre scenari, le condizioni e i rischi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12738,7 +12738,7 @@
   },
   {
     "id": "it:writing:c2e41",
-    "prompt": "Scrivi un saggio sulla mobilità. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "La mobilità è libertà o obbligo? Esamina due risposte in un saggio e proponi un criterio.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12762,7 +12762,7 @@
   },
   {
     "id": "it:writing:c2e42",
-    "prompt": "Scrivi una lettera aperta sul digitale. Prendi posizione rivolgendoti a un pubblico ostile, senza caricaturarne gli argomenti.",
+    "prompt": "Lettera aperta a chi promette che il digitale ci libererà: riconosci le opportunità, mostra la dipendenza.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12786,7 +12786,7 @@
   },
   {
     "id": "it:writing:c2e43",
-    "prompt": "Scrivi un saggio critico sulla pubblicità. Valuta i presupposti di una tesi dominante e proponi una riformulazione.",
+    "prompt": "La pubblicità educa o manipola? Scrivi un saggio critico che valuti il presupposto e proponga una riformulazione.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12810,7 +12810,7 @@
   },
   {
     "id": "it:writing:c2e44",
-    "prompt": "Scrivi un rapporto prospettico sul consumo. Elabora tre scenari, le loro condizioni e i rischi etici.",
+    "prompt": "Tre scenari del consumo: scrivi un rapporto che indichi condizioni e dilemmi etici.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12834,7 +12834,7 @@
   },
   {
     "id": "it:writing:c2e45",
-    "prompt": "Scrivi un saggio sul tempo libero. Costruisci un problema, esamina due risposte opposte e proponi un superamento argomentato.",
+    "prompt": "Il tempo libero è libero o è tempo di consumo? Confronta due risposte in un saggio e cerca una terza via.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12858,7 +12858,7 @@
   },
   {
     "id": "it:writing:c2g1",
-    "prompt": "Descrivi la trasformazione della vita professionale mostrando quali fenomeni restano invisibili alle categorie disponibili.",
+    "prompt": "Quali aspetti della trasformazione del lavoro sfuggono alle categorie di 'carriera' e 'precariato'?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12881,7 +12881,7 @@
   },
   {
     "id": "it:writing:c2g2",
-    "prompt": "Racconta un episodio legato agli studi universitari in cui il tuo giudizio dipendeva da un punto cieco. Come lo hai scoperto?",
+    "prompt": "Racconta un episodio universitario in cui hai scoperto un punto cieco nel tuo giudizio.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12904,7 +12904,7 @@
   },
   {
     "id": "it:writing:c2g3",
-    "prompt": "Scrivi una nota critica sulla salute quotidiana. Distingui ciò che è stabilito, contestato e inconoscibile.",
+    "prompt": "Nota critica: nella salute quotidiana, che cosa è provato, che cosa è contestato e che cosa non sappiamo?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12927,7 +12927,7 @@
   },
   {
     "id": "it:writing:c2g4",
-    "prompt": "Scrivi un saggio persuasivo sull'alimentazione. Fai della migliore obiezione il motore della tua argomentazione.",
+    "prompt": "Saggio persuasivo: difendi il cibo locale, poi lascia che l'obiezione più forte ti costringa a riformulare la tesi.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12950,7 +12950,7 @@
   },
   {
     "id": "it:writing:c2g5",
-    "prompt": "Spiega i meccanismi dello sport e la salute e i loro effetti di retroazione. Mostra perché una spiegazione semplice sarebbe ingannevole.",
+    "prompt": "Analizza la relazione tra sport e salute: quali effetti si rinforzano e quale spiegazione lineare fallisce?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12973,7 +12973,7 @@
   },
   {
     "id": "it:writing:c2g6",
-    "prompt": "Scrivi una cornice di valutazione per i viaggi. Giustifica i criteri ed esponi i loro limiti.",
+    "prompt": "Costruisci una griglia per valutare un viaggio: quali criteri scegli e cosa resta fuori?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12996,7 +12996,7 @@
   },
   {
     "id": "it:writing:c2g7",
-    "prompt": "Sintetizza un dibattito sul turismo mostrando che cosa oppone i campi al di là dei disaccordi fattuali.",
+    "prompt": "Sintetizza il dibattito sul turismo: quali poste in gioco restano invisibili ai dati?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13019,7 +13019,7 @@
   },
   {
     "id": "it:writing:c2g8",
-    "prompt": "Scrivi una critica sostanziale sull'ambiente. Colloca la tua tesi in un paesaggio di interpretazioni concorrenti.",
+    "prompt": "Scrivi una critica dell'ambientalismo che non si limiti a negarlo: quali contraddizioni interne segnali?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13042,7 +13042,7 @@
   },
   {
     "id": "it:writing:c2g9",
-    "prompt": "Scrivi un messaggio a un amico sulla raccolta differenziata. Mostra l'evoluzione di una convinzione e ciò che l'ha incrinata.",
+    "prompt": "Scrivi a un amico del giorno in cui hai smesso di credere che differenziare bastasse. Cosa ti ha fatto cambiare?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13065,7 +13065,7 @@
   },
   {
     "id": "it:writing:c2g10",
-    "prompt": "Scrivi un messaggio formale sui trasporti. Difendi una posizione minoritaria anticipando le obiezioni istituzionali.",
+    "prompt": "Difendi una misura impopolare sui trasporti, prevedendo le obiezioni delle istituzioni.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13088,7 +13088,7 @@
   },
   {
     "id": "it:writing:c2g11",
-    "prompt": "Scrivi una scena in cui due personaggi scoprono che il loro disaccordo sulla tecnologia nasconde un conflitto di valori irriconciliabile. Non risolverlo.",
+    "prompt": "Scena: un tecnico e un'insegnante litigano sui dispositivi a scuola. Nessuno dei due è in malafede.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13111,7 +13111,7 @@
   },
   {
     "id": "it:writing:c2g12",
-    "prompt": "Scrivi una pagina di diario sui social network. Torna su una certezza abbandonata e su ciò che proteggeva.",
+    "prompt": "Diario: il giorno in cui hai cancellato un social e hai scoperto cosa proteggevi.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13134,7 +13134,7 @@
   },
   {
     "id": "it:writing:c2g13",
-    "prompt": "Descrivi la trasformazione della vita online mostrando quali fenomeni restano invisibili alle categorie disponibili.",
+    "prompt": "Quali aspetti della vita online sfuggono alla distinzione tra 'reale' e 'virtuale'?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13157,7 +13157,7 @@
   },
   {
     "id": "it:writing:c2g14",
-    "prompt": "Racconta un episodio legato ai media in cui il tuo giudizio dipendeva da un punto cieco. Come lo hai scoperto?",
+    "prompt": "Racconta una notizia che ti ha rivelato un punto cieco nel tuo modo di informarti.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13180,7 +13180,7 @@
   },
   {
     "id": "it:writing:c2g15",
-    "prompt": "Scrivi una nota critica sulla cultura. Distingui ciò che è stabilito, contestato e inconoscibile.",
+    "prompt": "Nota critica: nella cultura, quali certezze sono solide e quali solo abitudini?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13203,7 +13203,7 @@
   },
   {
     "id": "it:writing:c2g16",
-    "prompt": "Scrivi un saggio persuasivo sulla musica. Fai della migliore obiezione il motore della tua argomentazione.",
+    "prompt": "Saggio persuasivo: sostieni che la musica dal vivo vada finanziata, poi integra la critica più seria.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13226,7 +13226,7 @@
   },
   {
     "id": "it:writing:c2g17",
-    "prompt": "Spiega i meccanismi del cinema e i loro effetti di retroazione. Mostra perché una spiegazione semplice sarebbe ingannevole.",
+    "prompt": "Analizza il cinema come sistema: quali retroazioni produce e dove la causalità semplice si rompe?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13249,7 +13249,7 @@
   },
   {
     "id": "it:writing:c2g18",
-    "prompt": "Scrivi una cornice di valutazione per la lettura. Giustifica i criteri ed esponi i loro limiti.",
+    "prompt": "Disegna una griglia per valutare un percorso di lettura: quali indicatori usi e quali rinunci a misurare?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13295,7 +13295,7 @@
   },
   {
     "id": "it:writing:c2g20",
-    "prompt": "Scrivi una critica sostanziale sul volontariato. Colloca la tua tesi in un paesaggio di interpretazioni concorrenti.",
+    "prompt": "Critica il volontariato come forma di giustizia: quali promesse non mantiene?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13318,7 +13318,7 @@
   },
   {
     "id": "it:writing:c2g21",
-    "prompt": "Scrivi un messaggio a un amico sulla vita associativa. Mostra l'evoluzione di una convinzione e ciò che l'ha incrinata.",
+    "prompt": "In un messaggio a un amico, racconta come hai perso fiducia nell'idea di quartiere che avevi.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13341,7 +13341,7 @@
   },
   {
     "id": "it:writing:c2g22",
-    "prompt": "Scrivi un messaggio formale sulla famiglia. Difendi una posizione minoritaria anticipando le obiezioni istituzionali.",
+    "prompt": "Difendi una posizione minoritaria sulla famiglia, anticipando le critiche delle istituzioni.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13364,7 +13364,7 @@
   },
   {
     "id": "it:writing:c2g23",
-    "prompt": "Scrivi una scena in cui due personaggi scoprono che il loro disaccordo sugli amici nasconde un conflitto di valori irriconciliabile. Non risolverlo.",
+    "prompt": "Scena: due amici si accusano di egoismo. Il lettore capisce che difendono valori diversi.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13387,7 +13387,7 @@
   },
   {
     "id": "it:writing:c2g24",
-    "prompt": "Scrivi una pagina di diario sulla casa. Torna su una certezza abbandonata e su ciò che proteggeva.",
+    "prompt": "Diario: la sera in cui hai capito che la casa non ti rappresentava più.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13410,7 +13410,7 @@
   },
   {
     "id": "it:writing:c2g25",
-    "prompt": "Descrivi la trasformazione della città mostrando quali fenomeni restano invisibili alle categorie disponibili.",
+    "prompt": "Quali aspetti della trasformazione urbana sfuggono alla distinzione tra 'centro' e 'periferia'?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13433,7 +13433,7 @@
   },
   {
     "id": "it:writing:c2g26",
-    "prompt": "Racconta un episodio legato alla campagna in cui il tuo giudizio dipendeva da un punto cieco. Come lo hai scoperto?",
+    "prompt": "Racconta un episodio in campagna che ti ha mostrato un pregiudizio che non sapevi di avere.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13456,7 +13456,7 @@
   },
   {
     "id": "it:writing:c2g27",
-    "prompt": "Scrivi una nota critica sui soldi. Distingui ciò che è stabilito, contestato e inconoscibile.",
+    "prompt": "Nota critica: sui soldi, quali affermazioni reggono e quali sono credenze?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13479,7 +13479,7 @@
   },
   {
     "id": "it:writing:c2g28",
-    "prompt": "Scrivi un saggio persuasivo sul lavoro. Fai della migliore obiezione il motore della tua argomentazione.",
+    "prompt": "Saggio persuasivo: difendi la settimana di quattro giorni, poi mostra quale obiezione la rende più difficile.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13502,7 +13502,7 @@
   },
   {
     "id": "it:writing:c2g29",
-    "prompt": "Spiega i meccanismi della disoccupazione e i loro effetti di retroazione. Mostra perché una spiegazione semplice sarebbe ingannevole.",
+    "prompt": "Analizza la disoccupazione come trappola: quali meccanismi la riproducono e quale effetto è trascurato?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13525,7 +13525,7 @@
   },
   {
     "id": "it:writing:c2g30",
-    "prompt": "Scrivi una cornice di valutazione per la formazione. Giustifica i criteri ed esponi i loro limiti.",
+    "prompt": "Come decideresti se un corso per adulti vale il tempo e il denaro? Spiega i criteri e i loro limiti.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13548,7 +13548,7 @@
   },
   {
     "id": "it:writing:c2g31",
-    "prompt": "Sintetizza un dibattito sulla scuola mostrando che cosa oppone i campi al di là dei disaccordi fattuali.",
+    "prompt": "Sintetizza il dibattito sulla scuola: cosa divide i campi oltre le statistiche?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13571,7 +13571,7 @@
   },
   {
     "id": "it:writing:c2g32",
-    "prompt": "Scrivi una critica sostanziale sulle lingue. Colloca la tua tesi in un paesaggio di interpretazioni concorrenti.",
+    "prompt": "Critica l'idea che più lingue significhi più opportunità: quali disuguaglianze nasconde?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13594,7 +13594,7 @@
   },
   {
     "id": "it:writing:c2g33",
-    "prompt": "Scrivi un messaggio a un amico sull'immigrazione. Mostra l'evoluzione di una convinzione e ciò che l'ha incrinata.",
+    "prompt": "Scrivi a un amico di una conversazione che ti ha fatto rivedere la tua idea sull'immigrazione.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13617,7 +13617,7 @@
   },
   {
     "id": "it:writing:c2g34",
-    "prompt": "Scrivi un messaggio formale sulla diversità. Difendi una posizione minoritaria anticipando le obiezioni istituzionali.",
+    "prompt": "Prendi posizione controcorrente sulla diversità e anticipa le critiche delle istituzioni.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13640,7 +13640,7 @@
   },
   {
     "id": "it:writing:c2g35",
-    "prompt": "Scrivi una scena in cui due personaggi scoprono che il loro disaccordo sulle tradizioni nasconde un conflitto di valori irriconciliabile. Non risolverlo.",
+    "prompt": "Scena: madre e figlia litigano su una processione. Nessuna delle due cede.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13663,7 +13663,7 @@
   },
   {
     "id": "it:writing:c2g36",
-    "prompt": "Scrivi una pagina di diario sulle feste. Torna su una certezza abbandonata e su ciò che proteggeva.",
+    "prompt": "Diario: la festa in cui hai capito che non appartenevi più a quel rito.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13686,7 +13686,7 @@
   },
   {
     "id": "it:writing:c2g37",
-    "prompt": "Descrivi la trasformazione della gastronomia mostrando quali fenomeni restano invisibili alle categorie disponibili.",
+    "prompt": "Quali aspetti della gastronomia sfuggono alla distinzione tra 'tipico' e 'globale'?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13709,7 +13709,7 @@
   },
   {
     "id": "it:writing:c2g38",
-    "prompt": "Racconta un episodio legato al clima in cui il tuo giudizio dipendeva da un punto cieco. Come lo hai scoperto?",
+    "prompt": "Racconta un evento climatico che ti ha fatto capire quanto il tuo giudizio fosse limitato.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13732,7 +13732,7 @@
   },
   {
     "id": "it:writing:c2g39",
-    "prompt": "Scrivi una nota critica sull'energia. Distingui ciò che è stabilito, contestato e inconoscibile.",
+    "prompt": "Nota critica: sull'energia, quali dati sono affidabili e quali interessi li orientano?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13755,7 +13755,7 @@
   },
   {
     "id": "it:writing:c2g40",
-    "prompt": "Scrivi un saggio persuasivo sull'inquinamento. Fai della migliore obiezione il motore della tua argomentazione.",
+    "prompt": "Saggio persuasivo: sostieni una tassa sulle emissioni, poi affronta l'obiezione della giustizia sociale.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13778,7 +13778,7 @@
   },
   {
     "id": "it:writing:c2g41",
-    "prompt": "Spiega i meccanismi della mobilità e i loro effetti di retroazione. Mostra perché una spiegazione semplice sarebbe ingannevole.",
+    "prompt": "Analizza la mobilità come generatore di disuguaglianze: quali circoli viziosi si attivano?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13801,7 +13801,7 @@
   },
   {
     "id": "it:writing:c2g42",
-    "prompt": "Scrivi una cornice di valutazione per il digitale. Giustifica i criteri ed esponi i loro limiti.",
+    "prompt": "Definisci una griglia per valutare un servizio digitale: cosa misuri e cosa decidi di non misurare?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13824,7 +13824,7 @@
   },
   {
     "id": "it:writing:c2g43",
-    "prompt": "Sintetizza un dibattito sulla pubblicità mostrando che cosa oppone i campi al di là dei disaccordi fattuali.",
+    "prompt": "Sintetizza il dibattito sulla pubblicità: quali valori si scontrano dietro i dati?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13847,7 +13847,7 @@
   },
   {
     "id": "it:writing:c2g44",
-    "prompt": "Scrivi una critica sostanziale sul consumo. Colloca la tua tesi in un paesaggio di interpretazioni concorrenti.",
+    "prompt": "Critica il consumo responsabile: quali illusioni crea e quali disuguaglianze lascia intatte?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13870,7 +13870,7 @@
   },
   {
     "id": "it:writing:c2g45",
-    "prompt": "Scrivi un messaggio a un amico sul tempo libero. Mostra l'evoluzione di una convinzione e ciò che l'ha incrinata.",
+    "prompt": "In un messaggio a un amico, spiega perché il tuo tempo libero non è più quello di prima.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13893,7 +13893,7 @@
   },
   {
     "id": "it:writing:c2g46",
-    "prompt": "Scrivi un messaggio formale sul sonno. Difendi una posizione minoritaria anticipando le obiezioni istituzionali.",
+    "prompt": "Sostieni una tesi impopolare sul sonno, rispondendo alle obiezioni istituzionali.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13916,7 +13916,7 @@
   },
   {
     "id": "it:writing:c2g47",
-    "prompt": "Scrivi una scena in cui due personaggi scoprono che il loro disaccordo sullo stress nasconde un conflitto di valori irriconciliabile. Non risolverlo.",
+    "prompt": "Scena: due colleghi si scontrano sullo stress. Il conflitto non si risolve con una pausa.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13939,7 +13939,7 @@
   },
   {
     "id": "it:writing:c2g48",
-    "prompt": "Scrivi una pagina di diario sulla solidarietà. Torna su una certezza abbandonata e su ciò che proteggeva.",
+    "prompt": "Diario: il giorno in cui hai aiutato qualcuno e hai messo in dubbio la tua idea di solidarietà.",
     "level": "C2",
     "curated": true,
     "track": "general",

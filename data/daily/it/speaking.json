@@ -8838,7 +8838,7 @@
   },
   {
     "id": "it:speaking:c2e1",
-    "prompt": "Metti in discussione i fondamenti della vita professionale: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale presupposto sul lavoro merita di essere rovesciato: che il tempo sia denaro o che la carriera sia progresso? Argomenta.",
     "topic": "la vita professionale",
     "level": "C2",
     "curated": true,
@@ -8856,7 +8856,7 @@
   },
   {
     "id": "it:speaking:c2e2",
-    "prompt": "Costruisci una problematica sugli studi universitari, poi mostra perché resiste a una risposta semplice.",
+    "prompt": "Costruisci una problematica sull'università di massa: perché non basta dire che 'più laureati è meglio'?",
     "topic": "gli studi universitari",
     "level": "C2",
     "curated": true,
@@ -8874,7 +8874,7 @@
   },
   {
     "id": "it:speaking:c2e3",
-    "prompt": "Quali tensioni tra libertà, uguaglianza ed efficienza fa emergere il tema della salute quotidiana?",
+    "prompt": "Come si scontrano libertà individuale e interesse collettivo nella salute pubblica? Porta un caso.",
     "topic": "la salute quotidiana",
     "level": "C2",
     "curated": true,
@@ -8892,7 +8892,7 @@
   },
   {
     "id": "it:speaking:c2e4",
-    "prompt": "In che misura il tema dell'alimentazione mette alla prova le nostre categorie morali e politiche?",
+    "prompt": "In che modo il cibo mette alla prova le nostre categorie morali? Analizza un esempio.",
     "topic": "l'alimentazione",
     "level": "C2",
     "curated": true,
@@ -8910,7 +8910,7 @@
   },
   {
     "id": "it:speaking:c2e5",
-    "prompt": "Proponi un'interpretazione originale del tema dello sport e la salute, poi mettila alla prova con due obiezioni.",
+    "prompt": "Proponi un'interpretazione originale del rapporto tra sport e salute, poi mettila alla prova con due obiezioni.",
     "topic": "lo sport e la salute",
     "level": "C2",
     "curated": true,
@@ -8928,7 +8928,7 @@
   },
   {
     "id": "it:speaking:c2e6",
-    "prompt": "Metti in discussione i fondamenti dei viaggi: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale idea di libertà è nascosta nell'idea di viaggio? Mettila in discussione.",
     "topic": "i viaggi",
     "level": "C2",
     "curated": true,
@@ -8946,7 +8946,7 @@
   },
   {
     "id": "it:speaking:c2e7",
-    "prompt": "Costruisci una problematica sul turismo, poi mostra perché resiste a una risposta semplice.",
+    "prompt": "Costruisci una problematica sul turismo che non si riduca a 'più turisti, più soldi'. Perché resiste?",
     "topic": "il turismo",
     "level": "C2",
     "curated": true,
@@ -8964,7 +8964,7 @@
   },
   {
     "id": "it:speaking:c2e8",
-    "prompt": "Quali tensioni tra libertà, uguaglianza ed efficienza fa emergere il tema dell'ambiente?",
+    "prompt": "Come si bilanciano libertà economica e giustizia ambientale? Analizza un conflitto concreto.",
     "topic": "l'ambiente",
     "level": "C2",
     "curated": true,
@@ -8982,7 +8982,7 @@
   },
   {
     "id": "it:speaking:c2e9",
-    "prompt": "In che misura il tema della raccolta differenziata mette alla prova le nostre categorie morali e politiche?",
+    "prompt": "La raccolta differenziata è una virtù civica o un alibi per non ridurre i consumi? Argomenta.",
     "topic": "la raccolta differenziata",
     "level": "C2",
     "curated": true,
@@ -9000,7 +9000,7 @@
   },
   {
     "id": "it:speaking:c2e10",
-    "prompt": "Proponi un'interpretazione originale del tema dei trasporti, poi mettila alla prova con due obiezioni.",
+    "prompt": "Proponi un'interpretazione originale della mobilità urbana, poi mettila alla prova con due obiezioni.",
     "topic": "i trasporti",
     "level": "C2",
     "curated": true,
@@ -9018,7 +9018,7 @@
   },
   {
     "id": "it:speaking:c2e11",
-    "prompt": "Metti in discussione i fondamenti della tecnologia: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale presupposto sulla neutralità della tecnologia merita di essere ripensato? Spiega.",
     "topic": "la tecnologia",
     "level": "C2",
     "curated": true,
@@ -9036,7 +9036,7 @@
   },
   {
     "id": "it:speaking:c2e12",
-    "prompt": "Costruisci una problematica sui social network, poi mostra perché resiste a una risposta semplice.",
+    "prompt": "Costruisci una problematica sui social che resista alla risposta 'basta usarli meglio'.",
     "topic": "i social network",
     "level": "C2",
     "curated": true,
@@ -9054,7 +9054,7 @@
   },
   {
     "id": "it:speaking:c2e13",
-    "prompt": "Quali tensioni tra libertà, uguaglianza ed efficienza fa emergere il tema della vita online?",
+    "prompt": "Come si intrecciano libertà e sorveglianza nella vita online? Analizza un caso.",
     "topic": "la vita online",
     "level": "C2",
     "curated": true,
@@ -9072,7 +9072,7 @@
   },
   {
     "id": "it:speaking:c2e14",
-    "prompt": "In che misura il tema dei media mette alla prova le nostre categorie morali e politiche?",
+    "prompt": "In che modo i media costruiscono ciò che chiamiamo opinione pubblica? Spiega.",
     "topic": "i media",
     "level": "C2",
     "curated": true,
@@ -9090,7 +9090,7 @@
   },
   {
     "id": "it:speaking:c2e15",
-    "prompt": "Proponi un'interpretazione originale del tema della cultura, poi mettila alla prova con due obiezioni.",
+    "prompt": "Proponi un'interpretazione originale del ruolo pubblico della cultura, poi mettila alla prova.",
     "topic": "la cultura",
     "level": "C2",
     "curated": true,
@@ -9108,7 +9108,7 @@
   },
   {
     "id": "it:speaking:c2e16",
-    "prompt": "Metti in discussione i fondamenti della musica: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale presupposto sull'autenticità musicale merita di essere ripensato? Argomenta.",
     "topic": "la musica",
     "level": "C2",
     "curated": true,
@@ -9126,7 +9126,7 @@
   },
   {
     "id": "it:speaking:c2e17",
-    "prompt": "Costruisci una problematica sul cinema, poi mostra perché resiste a una risposta semplice.",
+    "prompt": "Costruisci una problematica sul cinema tra arte e industria. Perché non si risolve con 'entrambe le cose'?",
     "topic": "il cinema",
     "level": "C2",
     "curated": true,
@@ -9144,7 +9144,7 @@
   },
   {
     "id": "it:speaking:c2e18",
-    "prompt": "Quali tensioni tra libertà, uguaglianza ed efficienza fa emergere il tema della lettura?",
+    "prompt": "Come cambia la lettura quando diventa un dato o una metrica? Analizza.",
     "topic": "la lettura",
     "level": "C2",
     "curated": true,
@@ -9180,7 +9180,7 @@
   },
   {
     "id": "it:speaking:c2e20",
-    "prompt": "Proponi un'interpretazione originale del tema del volontariato, poi mettila alla prova con due obiezioni.",
+    "prompt": "Proponi un'interpretazione originale del volontariato, poi mettila alla prova con due obiezioni.",
     "topic": "il volontariato",
     "level": "C2",
     "curated": true,
@@ -9198,7 +9198,7 @@
   },
   {
     "id": "it:speaking:c2e21",
-    "prompt": "Metti in discussione i fondamenti della vita associativa: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale presupposto sulla comunità merita di essere ripensato? Spiega.",
     "topic": "la vita associativa",
     "level": "C2",
     "curated": true,
@@ -9216,7 +9216,7 @@
   },
   {
     "id": "it:speaking:c2e22",
-    "prompt": "Costruisci una problematica sulla famiglia, poi mostra perché resiste a una risposta semplice.",
+    "prompt": "Costruisci una problematica sulla famiglia che non si riduca a 'tradizione contro modernità'.",
     "topic": "la famiglia",
     "level": "C2",
     "curated": true,
@@ -9234,7 +9234,7 @@
   },
   {
     "id": "it:speaking:c2e23",
-    "prompt": "Quali tensioni tra libertà, uguaglianza ed efficienza fa emergere il tema degli amici?",
+    "prompt": "Come si intrecciano libertà e obbligo nell'amicizia? Analizza un caso.",
     "topic": "gli amici",
     "level": "C2",
     "curated": true,
@@ -9252,7 +9252,7 @@
   },
   {
     "id": "it:speaking:c2e24",
-    "prompt": "In che misura il tema della casa mette alla prova le nostre categorie morali e politiche?",
+    "prompt": "In che modo la casa mette alla prova le nostre categorie di proprietà e appartenenza? Spiega.",
     "topic": "la casa",
     "level": "C2",
     "curated": true,
@@ -9270,7 +9270,7 @@
   },
   {
     "id": "it:speaking:c2e25",
-    "prompt": "Proponi un'interpretazione originale del tema della città, poi mettila alla prova con due obiezioni.",
+    "prompt": "Proponi un'interpretazione originale della città come spazio politico, poi mettila alla prova.",
     "topic": "la città",
     "level": "C2",
     "curated": true,
@@ -9288,7 +9288,7 @@
   },
   {
     "id": "it:speaking:c2e26",
-    "prompt": "Metti in discussione i fondamenti della campagna: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale presupposto sulla campagna come luogo autentico merita di essere ripensato? Argomenta.",
     "topic": "la campagna",
     "level": "C2",
     "curated": true,
@@ -9306,7 +9306,7 @@
   },
   {
     "id": "it:speaking:c2e27",
-    "prompt": "Costruisci una problematica sui soldi, poi mostra perché resiste a una risposta semplice.",
+    "prompt": "Costruisci una problematica sul denaro che resista alla risposta 'i soldi non fanno la felicità'.",
     "topic": "i soldi",
     "level": "C2",
     "curated": true,
@@ -9324,7 +9324,7 @@
   },
   {
     "id": "it:speaking:c2e28",
-    "prompt": "Quali tensioni tra libertà, uguaglianza ed efficienza fa emergere il tema del lavoro?",
+    "prompt": "Come si scontrano libertà e dipendenza nel lavoro contemporaneo? Analizza un caso.",
     "topic": "il lavoro",
     "level": "C2",
     "curated": true,
@@ -9342,7 +9342,7 @@
   },
   {
     "id": "it:speaking:c2e29",
-    "prompt": "In che misura il tema della disoccupazione mette alla prova le nostre categorie morali e politiche?",
+    "prompt": "In che modo la disoccupazione mette alla prova le nostre idee di merito e responsabilità? Spiega.",
     "topic": "la disoccupazione",
     "level": "C2",
     "curated": true,
@@ -9360,7 +9360,7 @@
   },
   {
     "id": "it:speaking:c2e30",
-    "prompt": "Proponi un'interpretazione originale del tema della formazione, poi mettila alla prova con due obiezioni.",
+    "prompt": "Proponi un'interpretazione originale della formazione permanente, poi mettila alla prova.",
     "topic": "la formazione",
     "level": "C2",
     "curated": true,
@@ -9378,7 +9378,7 @@
   },
   {
     "id": "it:speaking:c2e31",
-    "prompt": "Metti in discussione i fondamenti della scuola: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale presupposto sulla scuola merita di essere ripensato: che debba formare cittadini o lavoratori? Argomenta.",
     "topic": "la scuola",
     "level": "C2",
     "curated": true,
@@ -9396,7 +9396,7 @@
   },
   {
     "id": "it:speaking:c2e32",
-    "prompt": "Costruisci una problematica sulle lingue, poi mostra perché resiste a una risposta semplice.",
+    "prompt": "Costruisci una problematica sul multilinguismo che non si riduca a 'più lingue, più opportunità'.",
     "topic": "le lingue",
     "level": "C2",
     "curated": true,
@@ -9414,7 +9414,7 @@
   },
   {
     "id": "it:speaking:c2e33",
-    "prompt": "Quali tensioni tra libertà, uguaglianza ed efficienza fa emergere il tema dell'immigrazione?",
+    "prompt": "Come si intrecciano diritti, appartenenza e mobilità nell'immigrazione? Analizza un caso.",
     "topic": "l'immigrazione",
     "level": "C2",
     "curated": true,
@@ -9432,7 +9432,7 @@
   },
   {
     "id": "it:speaking:c2e34",
-    "prompt": "In che misura il tema della diversità mette alla prova le nostre categorie morali e politiche?",
+    "prompt": "In che modo la diversità mette alla prova le nostre categorie di giustizia? Spiega.",
     "topic": "la diversità",
     "level": "C2",
     "curated": true,
@@ -9450,7 +9450,7 @@
   },
   {
     "id": "it:speaking:c2e35",
-    "prompt": "Proponi un'interpretazione originale del tema delle tradizioni, poi mettila alla prova con due obiezioni.",
+    "prompt": "Proponi un'interpretazione originale del valore delle tradizioni, poi mettila alla prova.",
     "topic": "le tradizioni",
     "level": "C2",
     "curated": true,
@@ -9468,7 +9468,7 @@
   },
   {
     "id": "it:speaking:c2e36",
-    "prompt": "Metti in discussione i fondamenti delle feste: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale presupposto sulla funzione sociale delle feste merita di essere ripensato? Argomenta.",
     "topic": "le feste",
     "level": "C2",
     "curated": true,
@@ -9486,7 +9486,7 @@
   },
   {
     "id": "it:speaking:c2e37",
-    "prompt": "Costruisci una problematica sulla gastronomia, poi mostra perché resiste a una risposta semplice.",
+    "prompt": "Costruisci una problematica sull'identità gastronomica che resista alla nostalgia.",
     "topic": "la gastronomia",
     "level": "C2",
     "curated": true,
@@ -9504,7 +9504,7 @@
   },
   {
     "id": "it:speaking:c2e38",
-    "prompt": "Quali tensioni tra libertà, uguaglianza ed efficienza fa emergere il tema del clima?",
+    "prompt": "Quale responsabilità è più difficile da attribuire nel clima: quella individuale o quella collettiva? Spiega.",
     "topic": "il clima",
     "level": "C2",
     "curated": true,
@@ -9522,7 +9522,7 @@
   },
   {
     "id": "it:speaking:c2e39",
-    "prompt": "In che misura il tema dell'energia mette alla prova le nostre categorie morali e politiche?",
+    "prompt": "In che modo l'energia mette alla prova le nostre idee di progresso? Spiega.",
     "topic": "l'energia",
     "level": "C2",
     "curated": true,
@@ -9540,7 +9540,7 @@
   },
   {
     "id": "it:speaking:c2e40",
-    "prompt": "Proponi un'interpretazione originale del tema dell'inquinamento, poi mettila alla prova con due obiezioni.",
+    "prompt": "Proponi un'interpretazione originale dell'inquinamento come questione politica, poi mettila alla prova.",
     "topic": "l'inquinamento",
     "level": "C2",
     "curated": true,
@@ -9558,7 +9558,7 @@
   },
   {
     "id": "it:speaking:c2e41",
-    "prompt": "Metti in discussione i fondamenti della mobilità: quali presupposti meritano di essere ripensati?",
+    "prompt": "Quale presupposto sulla mobilità come libertà merita di essere ripensato? Argomenta.",
     "topic": "la mobilità",
     "level": "C2",
     "curated": true,
@@ -9576,7 +9576,7 @@
   },
   {
     "id": "it:speaking:c2g1",
-    "prompt": "Formula cinque congetture sulla vita professionale. Quale sarebbe la più feconda per la ricerca, e perché?",
+    "prompt": "Formula cinque congetture sul futuro del lavoro. Quale sarebbe la più feconda per la ricerca e perché?",
     "topic": "la vita professionale",
     "level": "C2",
     "curated": true,
@@ -9610,7 +9610,7 @@
   },
   {
     "id": "it:speaking:c2g3",
-    "prompt": "Descrivi i paradossi della salute quotidiana nella tua società. Come coesistono senza risolversi?",
+    "prompt": "Descrivi due paradossi della salute quotidiana. Come coesistono senza risolversi?",
     "topic": "la salute quotidiana",
     "level": "C2",
     "curated": true,
@@ -9627,7 +9627,7 @@
   },
   {
     "id": "it:speaking:c2g4",
-    "prompt": "Confronta due tradizioni intellettuali dell'alimentazione. Che cosa offre ciascuna che l'altra ignora?",
+    "prompt": "Cosa può imparare la cucina italiana dalla dietetica scientifica e viceversa?",
     "topic": "l'alimentazione",
     "level": "C2",
     "curated": true,
@@ -9661,7 +9661,7 @@
   },
   {
     "id": "it:speaking:c2g6",
-    "prompt": "Racconta un'esperienza legata ai viaggi che ha scosso una cornice che ritenevi ovvia. Che cosa hai ricostruito?",
+    "prompt": "Racconta un viaggio che ha scosso una cornice che ritenevi ovvia. Cosa hai ricostruito?",
     "topic": "i viaggi",
     "level": "C2",
     "curated": true,
@@ -9678,7 +9678,7 @@
   },
   {
     "id": "it:speaking:c2g7",
-    "prompt": "Negozi il turismo in un conflitto in cui ogni parte invoca un principio legittimo. Come uscire dall'impasse senza tradire questi principi?",
+    "prompt": "Negozia il turismo in un conflitto in cui ogni parte invoca un principio legittimo. Come esci dall'impasse?",
     "topic": "il turismo",
     "level": "C2",
     "curated": true,
@@ -9695,7 +9695,7 @@
   },
   {
     "id": "it:speaking:c2g8",
-    "prompt": "Progetta una riforma per l'ambiente. Quali effetti perversi prevenire e a quali condizioni sarebbe reversibile?",
+    "prompt": "Disegna una tassa sui rifiuti che premi chi inquina meno. Quale effetto perverso temi di più?",
     "topic": "l'ambiente",
     "level": "C2",
     "curated": true,
@@ -9746,7 +9746,7 @@
   },
   {
     "id": "it:speaking:c2g11",
-    "prompt": "Presenta una tesi controintuitiva sulla tecnologia. Cosa la rende difendibile e dove incontra il suo limite?",
+    "prompt": "Sostieni che la tecnologia ci rende meno liberi, poi riconosci il punto in cui l'argomento si indebolisce.",
     "topic": "la tecnologia",
     "level": "C2",
     "curated": true,
@@ -9763,7 +9763,7 @@
   },
   {
     "id": "it:speaking:c2g12",
-    "prompt": "Individua tre aporie dei social network. Come può una società convivere con esse senza negarle?",
+    "prompt": "Quale contraddizione dei social non può essere risolta, solo gestita? Spiega.",
     "topic": "i social network",
     "level": "C2",
     "curated": true,
@@ -9780,7 +9780,7 @@
   },
   {
     "id": "it:speaking:c2g13",
-    "prompt": "Formula cinque congetture sulla vita online. Quale sarebbe la più feconda per la ricerca, e perché?",
+    "prompt": "Quale ipotesi sulla vita online sarebbe più utile verificare per prima? Spiega il disegno.",
     "topic": "la vita online",
     "level": "C2",
     "curated": true,
@@ -9797,7 +9797,7 @@
   },
   {
     "id": "it:speaking:c2g14",
-    "prompt": "Analizza la genealogia dei discorsi dei media. A quali interessi servono?",
+    "prompt": "Da quale interesse nasce il discorso sulla 'crisi dei media'? Argomenta.",
     "topic": "i media",
     "level": "C2",
     "curated": true,
@@ -9814,7 +9814,7 @@
   },
   {
     "id": "it:speaking:c2g15",
-    "prompt": "Descrivi i paradossi della cultura nella tua società. Come coesistono senza risolversi?",
+    "prompt": "Descrivi due paradossi della cultura contemporanea. Come coesistono senza risolversi?",
     "topic": "la cultura",
     "level": "C2",
     "curated": true,
@@ -9831,7 +9831,7 @@
   },
   {
     "id": "it:speaking:c2g16",
-    "prompt": "Confronta due tradizioni intellettuali della musica. Che cosa offre ciascuna che l'altra ignora?",
+    "prompt": "Cosa può imparare la musica colta dalla popular music e viceversa?",
     "topic": "la musica",
     "level": "C2",
     "curated": true,
@@ -9848,7 +9848,7 @@
   },
   {
     "id": "it:speaking:c2g17",
-    "prompt": "«Il cinema»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
+    "prompt": "Il cinema è emancipazione o controllo? Sposta il dibattito dal mezzo al pubblico.",
     "topic": "il cinema",
     "level": "C2",
     "curated": true,
@@ -9865,7 +9865,7 @@
   },
   {
     "id": "it:speaking:c2g18",
-    "prompt": "Racconta un'esperienza legata alla lettura che ha scosso una cornice che ritenevi ovvia. Che cosa hai ricostruito?",
+    "prompt": "Quale libro ti ha fatto mettere in dubbio una categoria che usavi ogni giorno? Racconta.",
     "topic": "la lettura",
     "level": "C2",
     "curated": true,
@@ -9882,7 +9882,7 @@
   },
   {
     "id": "it:speaking:c2g19",
-    "prompt": "Negozi le attività del tempo libero in un conflitto in cui ogni parte invoca un principio legittimo. Come uscire dall'impasse senza tradire questi principi?",
+    "prompt": "Negozia le attività del tempo libero in un conflitto di principi legittimi. Come esci dall'impasse?",
     "topic": "le attività del tempo libero",
     "level": "C2",
     "curated": true,
@@ -9899,7 +9899,7 @@
   },
   {
     "id": "it:speaking:c2g20",
-    "prompt": "Progetta una riforma per il volontariato. Quali effetti perversi prevenire e a quali condizioni sarebbe reversibile?",
+    "prompt": "Disegna un servizio civile che non sfrutti i giovani. Quale rischio principale deve evitare?",
     "topic": "il volontariato",
     "level": "C2",
     "curated": true,
@@ -9933,7 +9933,7 @@
   },
   {
     "id": "it:speaking:c2g22",
-    "prompt": "Elabora una strategia per la famiglia. Quali sacrifici impone e come giustificarli?",
+    "prompt": "Elabora una strategia per le famiglie. Quali sacrifici impone e come giustificarli?",
     "topic": "la famiglia",
     "level": "C2",
     "curated": true,
@@ -9950,7 +9950,7 @@
   },
   {
     "id": "it:speaking:c2g23",
-    "prompt": "Presenta una tesi controintuitiva sugli amici. Cosa la rende difendibile e dove incontra il suo limite?",
+    "prompt": "Sostieni che l'amicizia richieda disuguaglianza, poi mostra dove l'argomento cede.",
     "topic": "gli amici",
     "level": "C2",
     "curated": true,
@@ -9967,7 +9967,7 @@
   },
   {
     "id": "it:speaking:c2g24",
-    "prompt": "Individua tre aporie della casa. Come può una società convivere con esse senza negarle?",
+    "prompt": "Quale contraddizione della casa non si risolve con più costruzioni? Spiega.",
     "topic": "la casa",
     "level": "C2",
     "curated": true,
@@ -9984,7 +9984,7 @@
   },
   {
     "id": "it:speaking:c2g25",
-    "prompt": "Formula cinque congetture sulla città. Quale sarebbe la più feconda per la ricerca, e perché?",
+    "prompt": "Quale ipotesi sulla città del futuro merita di essere studiata per prima? Spiega il metodo.",
     "topic": "la città",
     "level": "C2",
     "curated": true,
@@ -10001,7 +10001,7 @@
   },
   {
     "id": "it:speaking:c2g26",
-    "prompt": "Analizza la genealogia dei discorsi della campagna. A quali interessi servono?",
+    "prompt": "Da quale interesse nasce il racconto della campagna come rifugio? Argomenta.",
     "topic": "la campagna",
     "level": "C2",
     "curated": true,
@@ -10018,7 +10018,7 @@
   },
   {
     "id": "it:speaking:c2g27",
-    "prompt": "Descrivi i paradossi dei soldi nella tua società. Come coesistono senza risolversi?",
+    "prompt": "Quale paradosso del denaro è più difficile da sostenere psicologicamente? Spiega.",
     "topic": "i soldi",
     "level": "C2",
     "curated": true,
@@ -10035,7 +10035,7 @@
   },
   {
     "id": "it:speaking:c2g28",
-    "prompt": "Confronta due tradizioni intellettuali del lavoro. Che cosa offre ciascuna che l'altra ignora?",
+    "prompt": "Cosa può imparare il lavoro dipendente dall'artigianato e viceversa?",
     "topic": "il lavoro",
     "level": "C2",
     "curated": true,
@@ -10052,7 +10052,7 @@
   },
   {
     "id": "it:speaking:c2g29",
-    "prompt": "«La disoccupazione»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
+    "prompt": "La disoccupazione è emancipazione o controllo? Sposta il dibattito dalla colpa alla struttura.",
     "topic": "la disoccupazione",
     "level": "C2",
     "curated": true,
@@ -10069,7 +10069,7 @@
   },
   {
     "id": "it:speaking:c2g30",
-    "prompt": "Racconta un'esperienza legata alla formazione che ha scosso una cornice che ritenevi ovvia. Che cosa hai ricostruito?",
+    "prompt": "Racconta una formazione che ti ha fatto dubitare di una categoria. Cosa hai ricostruito?",
     "topic": "la formazione",
     "level": "C2",
     "curated": true,
@@ -10086,7 +10086,7 @@
   },
   {
     "id": "it:speaking:c2g31",
-    "prompt": "Negozi la scuola in un conflitto in cui ogni parte invoca un principio legittimo. Come uscire dall'impasse senza tradire questi principi?",
+    "prompt": "Negozia un patto scuola-famiglia in cui entrambe le parti hanno ragioni legittime. Quale compromesso regge?",
     "topic": "la scuola",
     "level": "C2",
     "curated": true,
@@ -10103,7 +10103,7 @@
   },
   {
     "id": "it:speaking:c2g32",
-    "prompt": "Progetta una riforma per le lingue. Quali effetti perversi prevenire e a quali condizioni sarebbe reversibile?",
+    "prompt": "Disegna una politica linguistica che protegga le minoranze senza ghettizzarle. Quale rischio temi?",
     "topic": "le lingue",
     "level": "C2",
     "curated": true,
@@ -10154,7 +10154,7 @@
   },
   {
     "id": "it:speaking:c2g35",
-    "prompt": "Presenta una tesi controintuitiva sulle tradizioni. Cosa la rende difendibile e dove incontra il suo limite?",
+    "prompt": "Sostieni che le tradizioni vanno reinventate, poi riconosci il limite di questa tesi.",
     "topic": "le tradizioni",
     "level": "C2",
     "curated": true,
@@ -10171,7 +10171,7 @@
   },
   {
     "id": "it:speaking:c2g36",
-    "prompt": "Individua tre aporie delle feste. Come può una società convivere con esse senza negarle?",
+    "prompt": "Quale contraddizione delle feste non si risolve con più organizzazione? Spiega.",
     "topic": "le feste",
     "level": "C2",
     "curated": true,
@@ -10188,7 +10188,7 @@
   },
   {
     "id": "it:speaking:c2g37",
-    "prompt": "Formula cinque congetture sulla gastronomia. Quale sarebbe la più feconda per la ricerca, e perché?",
+    "prompt": "Quale ricerca sulla gastronomia del futuro avrebbe più senso avviare? Spiega il disegno.",
     "topic": "la gastronomia",
     "level": "C2",
     "curated": true,
@@ -10205,7 +10205,7 @@
   },
   {
     "id": "it:speaking:c2g38",
-    "prompt": "Analizza la genealogia dei discorsi del clima. A quali interessi servono?",
+    "prompt": "Da quale interesse nasce il discorso sull'emergenza climatica? Argomenta.",
     "topic": "il clima",
     "level": "C2",
     "curated": true,
@@ -10222,7 +10222,7 @@
   },
   {
     "id": "it:speaking:c2g39",
-    "prompt": "Descrivi i paradossi dell'energia nella tua società. Come coesistono senza risolversi?",
+    "prompt": "Quale paradosso dell'energia è più difficile da accettare? Spiega.",
     "topic": "l'energia",
     "level": "C2",
     "curated": true,
@@ -10239,7 +10239,7 @@
   },
   {
     "id": "it:speaking:c2g40",
-    "prompt": "Confronta due tradizioni intellettuali dell'inquinamento. Che cosa offre ciascuna che l'altra ignora?",
+    "prompt": "Cosa può imparare l'ambientalismo dalla medicina e viceversa?",
     "topic": "l'inquinamento",
     "level": "C2",
     "curated": true,
@@ -10256,7 +10256,7 @@
   },
   {
     "id": "it:speaking:c2g41",
-    "prompt": "«La mobilità»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
+    "prompt": "La mobilità è emancipazione o controllo? Sposta il dibattito dalla velocità all'accesso.",
     "topic": "la mobilità",
     "level": "C2",
     "curated": true,
@@ -10273,7 +10273,7 @@
   },
   {
     "id": "it:speaking:c2g42",
-    "prompt": "Racconta un'esperienza legata al digitale che ha scosso una cornice che ritenevi ovvia. Che cosa hai ricostruito?",
+    "prompt": "Racconta un'esperienza digitale che ti ha fatto dubitare di una categoria. Cosa hai ricostruito?",
     "topic": "il digitale",
     "level": "C2",
     "curated": true,
@@ -10290,7 +10290,7 @@
   },
   {
     "id": "it:speaking:c2g43",
-    "prompt": "Negozi la pubblicità in un conflitto in cui ogni parte invoca un principio legittimo. Come uscire dall'impasse senza tradire questi principi?",
+    "prompt": "Negozia le regole della pubblicità in un conflitto di principi legittimi. Quale compromesso regge?",
     "topic": "la pubblicità",
     "level": "C2",
     "curated": true,
@@ -10307,7 +10307,7 @@
   },
   {
     "id": "it:speaking:c2g44",
-    "prompt": "Progetta una riforma per il consumo. Quali effetti perversi prevenire e a quali condizioni sarebbe reversibile?",
+    "prompt": "Disegna una riforma del consumo che non penalizzi i più poveri. Quale rischio temi?",
     "topic": "il consumo",
     "level": "C2",
     "curated": true,
