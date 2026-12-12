@@ -6924,7 +6924,7 @@
   },
   {
     "id": "en:speaking:b2g19",
-    "prompt": "Ask yourself three questions about what success means to you. Which answer challenged you most?",
+    "prompt": "Talk about what success means to you. Give an example of a success you are proud of and explain why it mattered.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -7116,7 +7116,7 @@
   },
   {
     "id": "en:speaking:b2g31",
-    "prompt": "Ask yourself three questions about a belief you have changed. What led you to change it?",
+    "prompt": "Talk about a belief you have changed. What did you believe before, what changed your mind and how do you feel about it now?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -7308,7 +7308,7 @@
   },
   {
     "id": "en:speaking:b2g43",
-    "prompt": "Ask yourself three questions about a skill you want to develop. Which answer gives you the clearest next step?",
+    "prompt": "Talk about a skill you want to develop. Why do you want it, and what is your next step?",
     "level": "B2",
     "curated": true,
     "track": "general",

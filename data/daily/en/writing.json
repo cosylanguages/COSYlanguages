@@ -119,7 +119,7 @@
   },
   {
     "id": "en:writing:c6",
-    "prompt": "Compose a polite, concise email requesting a brief deadline extension for a project.",
+    "prompt": "Write a polite, concise email to your manager requesting a brief deadline extension for a project. Explain why you need more time and suggest a new deadline.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -1349,7 +1349,7 @@
   },
   {
     "id": "en:writing:wgx10",
-    "prompt": "Write three main points about sleep and explain why each matters, in about 100 words. Use your own words.",
+    "prompt": "Read this short text and summarise its three main points in about 100 words, using your own words: 'Most adults need seven to nine hours of sleep. A regular bedtime helps the body prepare for rest. Screens before bed can make it harder to fall asleep.'",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6144,7 +6144,7 @@
   },
   {
     "id": "en:writing:b2g1",
-    "prompt": "What would you write to a company about a service that did not meet your expectations?",
+    "prompt": "Write an email to a company about a service that did not meet your expectations. Describe what happened, explain how it affected you and say what you want them to do.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6167,7 +6167,7 @@
   },
   {
     "id": "en:writing:b2g2",
-    "prompt": "How would you persuade local residents to support a new community garden? Answer likely objections.",
+    "prompt": "Write a proposal persuading local residents to support a new community garden. Give three benefits and answer two likely objections.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6190,7 +6190,7 @@
   },
   {
     "id": "en:writing:b2g3",
-    "prompt": "What are the main arguments for and against banning cars from city centres? Explain both sides.",
+    "prompt": "Write an essay explaining the main arguments for and against banning cars from city centres. Give a short conclusion.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6213,7 +6213,7 @@
   },
   {
     "id": "en:writing:b2g4",
-    "prompt": "How would you describe a person who has influenced you? Use examples, not just adjectives.",
+    "prompt": "Describe a person who has influenced you. Use two or three examples of what they did and explain why they matter to you.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6236,7 +6236,7 @@
   },
   {
     "id": "en:writing:b2g5",
-    "prompt": "What happened during a time you had to lead a group? Tell the story and explain what you learned.",
+    "prompt": "Write a story about a time you had to lead a group. Say what the situation was, what you did and what you learned.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6259,7 +6259,7 @@
   },
   {
     "id": "en:writing:b2g6",
-    "prompt": "How would you summarise a long conversation you had recently? Keep the main points and the outcome.",
+    "prompt": "Summarise a long conversation you had recently. Give the main points, the different views and the outcome.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6282,7 +6282,7 @@
   },
   {
     "id": "en:writing:b2g7",
-    "prompt": "What would you write in a review of a course you took? Judge the teaching, materials and value.",
+    "prompt": "Write a review of a course you took. Judge the teaching, the materials and whether it was good value.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6305,7 +6305,7 @@
   },
   {
     "id": "en:writing:b2g8",
-    "prompt": "How would you instruct a new colleague to complete a task you know well? Include common mistakes.",
+    "prompt": "Write instructions for a new colleague on how to complete a task you know well. Include the steps and two common mistakes.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6328,7 +6328,7 @@
   },
   {
     "id": "en:writing:b2g9",
-    "prompt": "What would you put in a short article about a local issue that deserves more attention?",
+    "prompt": "Write a short article about a local issue that deserves more attention. Explain the problem, who it affects and what could be done.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6351,7 +6351,7 @@
   },
   {
     "id": "en:writing:b2g10",
-    "prompt": "What would you write in a journal entry reflecting on a decision you would make differently now?",
+    "prompt": "Write a journal entry about a decision you would make differently now. Explain what happened, what you learned and what you would change.",
     "level": "B2",
     "curated": true,
     "track": "general",
