@@ -801,7 +801,7 @@
   },
   {
     "id": "de:writing:wgx11",
-    "prompt": "Schreiben Sie einen Beschwerdebrief an eine Firma wegen einer verspäteten Lieferung. Beschreiben Sie das Problem, die Unannehmlichkeiten und Ihr Ziel.",
+    "prompt": "Schreiben Sie eine Beschwerde an eine Firma: Die Lieferung kam zu spät und ein Teil fehlt. Nennen Sie zwei Forderungen.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5169,7 +5169,7 @@
   },
   {
     "id": "de:writing:b1e1",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Gesundheit. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an eine Freundin: Sie waren krank. Berichten Sie, was passiert ist, und fragen Sie, ob sie Sie besuchen kann.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5193,7 +5193,7 @@
   },
   {
     "id": "de:writing:b1e2",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Ernährung. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an die Krankenkasse: Sie bitten um eine Ernährungsberatung. Nennen Sie zwei Gründe.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5217,7 +5217,7 @@
   },
   {
     "id": "de:writing:b1e3",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Sport. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: 'Sport im Verein sollte Pflicht sein.' Nehmen Sie Stellung und entkräften Sie ein Gegenargument.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5241,7 +5241,7 @@
   },
   {
     "id": "de:writing:b1e4",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Familie. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über ein Familienfest: Beschreiben Sie den Ablauf, ein Problem und Ihren Vorschlag.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5265,7 +5265,7 @@
   },
   {
     "id": "de:writing:b1e5",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Freunde. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an einen Freund: Schlagen Sie ein Treffen vor und nennen Sie zwei mögliche Termine.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5289,7 +5289,7 @@
   },
   {
     "id": "de:writing:b1e6",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Arbeit. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an den Arbeitgeber: Sie möchten Teilzeit arbeiten. Erklären Sie, warum.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5313,7 +5313,7 @@
   },
   {
     "id": "de:writing:b1e7",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Schule. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Was hat Ihnen in der Schule gefehlt? Nennen Sie zwei Dinge.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5337,7 +5337,7 @@
   },
   {
     "id": "de:writing:b1e8",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Ausbildung. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über ein Ausbildungsproblem: Schildern Sie die Lage, die Ursache und zwei Lösungen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5361,7 +5361,7 @@
   },
   {
     "id": "de:writing:b1e9",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Studium. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an eine Freundin: Sie überlegen, Ihr Studium zu wechseln. Fragen Sie nach ihrer Meinung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5385,7 +5385,7 @@
   },
   {
     "id": "de:writing:b1e10",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Geld. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an die Bank: Sie möchten die Gebühren erklärt bekommen. Bitten Sie um eine schriftliche Antwort.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5409,7 +5409,7 @@
   },
   {
     "id": "de:writing:b1e11",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Wohnung. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Mieten oder kaufen? Wägen Sie zwei Argumente ab.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5433,7 +5433,7 @@
   },
   {
     "id": "de:writing:b1e12",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Stadt. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über den Verkehr: Nennen Sie ein Problem, eine Ursache und eine Maßnahme.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5457,7 +5457,7 @@
   },
   {
     "id": "de:writing:b1e13",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Dorf. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an einen Freund: Sie haben ein Wochenende auf dem Dorf verbracht. Erzählen Sie zwei Eindrücke.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5481,7 +5481,7 @@
   },
   {
     "id": "de:writing:b1e14",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Umwelt. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an die Gemeinde: Sie möchten einen Gemeinschaftsgarten anlegen. Beschreiben Sie den Nutzen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5505,7 +5505,7 @@
   },
   {
     "id": "de:writing:b1e15",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Wetter. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Beeinflusst das Wetter Ihre Laune? Geben Sie ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5529,7 +5529,7 @@
   },
   {
     "id": "de:writing:b1e16",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Klima. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über den Klimawandel in Ihrer Region: Nennen Sie zwei Folgen und eine notwendige Maßnahme.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5553,7 +5553,7 @@
   },
   {
     "id": "de:writing:b1e17",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Reise. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an eine Freundin: Sie planen eine Reise. Bitten Sie um zwei Tipps.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5577,7 +5577,7 @@
   },
   {
     "id": "de:writing:b1e18",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Urlaub. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an ein Reisebüro: Sie müssen eine Reise stornieren. Erklären Sie den Grund.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5601,7 +5601,7 @@
   },
   {
     "id": "de:writing:b1e19",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Hotel. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag über ein Hotel: Loben Sie zwei Dinge und kritisieren Sie eines.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5625,7 +5625,7 @@
   },
   {
     "id": "de:writing:b1e20",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Verkehr. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über ein Verkehrsproblem: Beschreiben Sie die Situation und schlagen Sie eine Lösung vor.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5649,7 +5649,7 @@
   },
   {
     "id": "de:writing:b1e21",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Technik. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an einen Freund: Ihr neues Gerät funktioniert nicht wie erwartet. Schildern Sie das Problem.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5673,7 +5673,7 @@
   },
   {
     "id": "de:writing:b1e22",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Internet. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an den Internetanbieter: Ihr Anschluss fällt oft aus. Fordern Sie eine Lösung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5697,7 +5697,7 @@
   },
   {
     "id": "de:writing:b1e23",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema sozialen Medien. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Soziale Medien für Kinder – ja oder nein? Nennen Sie zwei Argumente.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5721,7 +5721,7 @@
   },
   {
     "id": "de:writing:b1e24",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Handy. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über Handynutzung in Ihrer Familie: Beschreiben Sie eine Regel und ihre Wirkung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5745,7 +5745,7 @@
   },
   {
     "id": "de:writing:b1e25",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Musik. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an eine Freundin: Sie waren auf einem Konzert. Erzählen Sie von der Stimmung und fragen Sie nach ihrem Geschmack.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5769,7 +5769,7 @@
   },
   {
     "id": "de:writing:b1e26",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Kino. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an ein Kino: Sie möchten mit einer Gruppe kommen. Fragen Sie nach Gruppenpreisen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5793,7 +5793,7 @@
   },
   {
     "id": "de:writing:b1e27",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Fernsehen. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Fernsehen oder Streaming? Nennen Sie je einen Vorteil.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5817,7 +5817,7 @@
   },
   {
     "id": "de:writing:b1e28",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Lesen. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über ein Buch: Fassen Sie den Inhalt zusammen und sagen Sie, wem Sie es empfehlen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5841,7 +5841,7 @@
   },
   {
     "id": "de:writing:b1e29",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Kultur. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an eine Freundin: Sie haben eine Ausstellung besucht. Beschreiben Sie zwei Werke, die Ihnen gefallen haben.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5865,7 +5865,7 @@
   },
   {
     "id": "de:writing:b1e30",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Feste. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an die Stadt: Sie möchten ein Straßenfest genehmigen lassen. Nennen Sie Datum und Ablauf.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5889,7 +5889,7 @@
   },
   {
     "id": "de:writing:b1e31",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Essen. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Ist Essen mehr als Nahrung? Nehmen Sie Stellung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5913,7 +5913,7 @@
   },
   {
     "id": "de:writing:b1e32",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Kochen. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über einen Kochkurs: Beschreiben Sie zwei gelernte Techniken und Ihr Urteil.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5937,7 +5937,7 @@
   },
   {
     "id": "de:writing:b1e33",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Kleidung. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an eine Freundin: Sie haben ein Kleidungsstück gekauft. Fragen Sie, ob es zu Ihnen passt.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5961,7 +5961,7 @@
   },
   {
     "id": "de:writing:b1e34",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Einkaufen. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an ein Geschäft: Sie möchten einen Artikel reklamieren. Schildern Sie den Mangel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5985,7 +5985,7 @@
   },
   {
     "id": "de:writing:b1e35",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Freizeit. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Haben Erwachsene zu wenig Freizeit? Nennen Sie zwei Ursachen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6009,7 +6009,7 @@
   },
   {
     "id": "de:writing:b1e36",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Bewegung. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über Bewegung im Alltag: Beschreiben Sie Ihr Verhalten und einen Verbesserungsvorschlag.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6033,7 +6033,7 @@
   },
   {
     "id": "de:writing:b1e37",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Schlaf. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an einen Freund: Sie schlafen seit Wochen schlecht. Fragen Sie nach zwei Tipps.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6057,7 +6057,7 @@
   },
   {
     "id": "de:writing:b1e38",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Stress. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an den Arbeitgeber: Sie fühlen sich überlastet. Schlagen Sie eine Entlastung vor.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6081,7 +6081,7 @@
   },
   {
     "id": "de:writing:b1e39",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Freundschaft. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Viele Freunde oder wenige enge Freunde? Nennen Sie zwei Argumente.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6105,7 +6105,7 @@
   },
   {
     "id": "de:writing:b1e40",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Nachbarschaft. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über Ihre Nachbarschaft: Beschreiben Sie ein Problem und wie es gelöst werden könnte.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6129,7 +6129,7 @@
   },
   {
     "id": "de:writing:b1e41",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Ehrenamt. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an eine Organisation: Sie möchten ein Ehrenamt übernehmen. Fragen Sie nach Aufgaben und Zeitaufwand.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6153,7 +6153,7 @@
   },
   {
     "id": "de:writing:b1e42",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Politik. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an eine Partei: Sie haben eine Frage zur Bildungspolitik. Bitten Sie um eine klare Antwort.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6177,7 +6177,7 @@
   },
   {
     "id": "de:writing:b1e43",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Bildung. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Welche zwei Fächer sollte jedes Kind lernen? Begründen Sie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6201,7 +6201,7 @@
   },
   {
     "id": "de:writing:b1e44",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Sprache. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über ein Sprachproblem: Schildern Sie eine Situation und wie Sie sie gelöst haben.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6225,7 +6225,7 @@
   },
   {
     "id": "de:writing:b1e45",
-    "prompt": "Schreiben Sie eine E-Mail zum Thema Migration. Erzählen Sie von Ihrer Erfahrung und fragen Sie nach der Meinung der anderen Person.",
+    "prompt": "E-Mail an einen Freund: Sie haben eine neue Nachbarin aus einem anderen Land. Erzählen Sie, wie Sie sich kennengelernt haben.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6249,7 +6249,7 @@
   },
   {
     "id": "de:writing:b1e46",
-    "prompt": "Schreiben Sie einen formellen Brief zum Thema Vielfalt. Beschreiben Sie Ihr Anliegen und bitten Sie um eine Antwort.",
+    "prompt": "Formeller Brief an eine Organisation: Sie bieten Ihre Hilfe bei einem Vielfaltsprojekt an. Nennen Sie zwei Fähigkeiten.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6273,7 +6273,7 @@
   },
   {
     "id": "de:writing:b1e47",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Tradition. Nennen Sie Ihre Meinung und reagieren Sie auf ein mögliches Gegenargument.",
+    "prompt": "Forumsbeitrag: Welche Tradition sollte erhalten bleiben? Nennen Sie zwei Gründe.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6297,7 +6297,7 @@
   },
   {
     "id": "de:writing:b1e48",
-    "prompt": "Schreiben Sie einen kurzen Bericht zum Thema Work-Life-Balance. Beschreiben Sie die Situation, die Ursachen und eine mögliche Lösung.",
+    "prompt": "Bericht über Work-Life-Balance: Beschreiben Sie Ihr Problem und zwei mögliche Änderungen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6321,7 +6321,7 @@
   },
   {
     "id": "de:writing:b1g1",
-    "prompt": "Beschreiben Sie, wie sich das Thema Gesundheit in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
+    "prompt": "Wie hat sich die Gesundheit in Ihrer Umgebung verändert? Beschreiben Sie zwei Veränderungen.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6344,7 +6344,7 @@
   },
   {
     "id": "de:writing:b1g2",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Ernährung. Was war die wichtigste Entscheidung?",
+    "prompt": "Welche Entscheidung zum Thema Ernährung bereuen Sie? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6367,7 +6367,7 @@
   },
   {
     "id": "de:writing:b1g3",
-    "prompt": "Schreiben Sie einen Informationstext zum Thema Sport für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
+    "prompt": "Informationstext über Sport in Ihrer Stadt: Nennen Sie drei Angebote und ein Problem.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6390,7 +6390,7 @@
   },
   {
     "id": "de:writing:b1g4",
-    "prompt": "Schreiben Sie einen Text, der Leser zum Thema Familie überzeugen soll. Nennen Sie zwei Argumente und ein Beispiel.",
+    "prompt": "Warum lohnt sich Zeit mit der Familie? Erzählen Sie von einem gemeinsamen Erlebnis.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6413,7 +6413,7 @@
   },
   {
     "id": "de:writing:b1g5",
-    "prompt": "Erklären Sie das Thema Freunde und seine Folgen. Warum ist es wichtig?",
+    "prompt": "Warum sind Freunde wichtig? Erklären Sie mit einer persönlichen Erfahrung.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6436,7 +6436,7 @@
   },
   {
     "id": "de:writing:b1g6",
-    "prompt": "Schreiben Sie eine Anleitung zum Thema Arbeit. Nennen Sie die wichtigsten Schritte und einen Hinweis.",
+    "prompt": "Anleitung für den ersten Arbeitstag: Nennen Sie drei Schritte und einen Tipp.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6459,7 +6459,7 @@
   },
   {
     "id": "de:writing:b1g7",
-    "prompt": "Fassen Sie zwei Positionen zum Thema Schule zusammen und nennen Sie den Hauptunterschied.",
+    "prompt": "Fassen Sie zwei Standpunkte zur Schule zusammen. Welcher überzeugt Sie mehr?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6482,7 +6482,7 @@
   },
   {
     "id": "de:writing:b1g8",
-    "prompt": "Schreiben Sie eine Bewertung zum Thema Ausbildung. Was ist gelungen und was könnte besser sein?",
+    "prompt": "Bewerten Sie Ihre Ausbildung: Nennen Sie zwei Stärken und eine Schwäche.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "de:writing:b1g9",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Studium. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
+    "prompt": "E-Mail an einen Freund über Ihr Studium: Erzählen Sie von einem Kurs und fragen Sie nach seinem.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6528,7 +6528,7 @@
   },
   {
     "id": "de:writing:b1g10",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Geld. Bitten Sie um Informationen und begründen Sie Ihre Anfrage.",
+    "prompt": "Schreiben Sie an Ihre Bank: Sie möchten zwei Gebühren erklärt bekommen. Begründen Sie die Anfrage.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6551,7 +6551,7 @@
   },
   {
     "id": "de:writing:b1g11",
-    "prompt": "Schreiben Sie eine Szene zum Thema Wohnung. Zwei Personen streiten freundlich über ihre Meinung.",
+    "prompt": "Szene: Zwei Mitbewohner streiten über die Nebenkosten. Beschreiben Sie den Streit, ohne ihn zu lösen.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6574,7 +6574,7 @@
   },
   {
     "id": "de:writing:b1g12",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Stadt. Was hat sich in Ihrem Denken verändert?",
+    "prompt": "Tagebucheintrag: Ein Tag in der Stadt hat Ihre Meinung verändert. Was ist passiert?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6597,7 +6597,7 @@
   },
   {
     "id": "de:writing:b1g13",
-    "prompt": "Beschreiben Sie, wie sich das Thema Dorf in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
+    "prompt": "Wie hat sich das Dorf verändert? Nennen Sie zwei Beispiele.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6620,7 +6620,7 @@
   },
   {
     "id": "de:writing:b1g14",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Umwelt. Was war die wichtigste Entscheidung?",
+    "prompt": "Welche Entscheidung zum Thema Umwelt war für Sie wichtig? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6643,7 +6643,7 @@
   },
   {
     "id": "de:writing:b1g15",
-    "prompt": "Schreiben Sie einen Informationstext zum Thema Wetter für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
+    "prompt": "Informationstext über das Wetter: Nennen Sie drei Fakten und eine Folge für den Alltag.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6666,7 +6666,7 @@
   },
   {
     "id": "de:writing:b1g16",
-    "prompt": "Schreiben Sie einen Text, der Leser zum Thema Klima überzeugen soll. Nennen Sie zwei Argumente und ein Beispiel.",
+    "prompt": "Wie können Familien im Alltag Energie sparen? Nennen Sie zwei Maßnahmen und ihre Wirkung.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6689,7 +6689,7 @@
   },
   {
     "id": "de:writing:b1g17",
-    "prompt": "Erklären Sie das Thema Reise und seine Folgen. Warum ist es wichtig?",
+    "prompt": "Welche Begegnung auf einer Reise hat Sie geprägt? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6712,7 +6712,7 @@
   },
   {
     "id": "de:writing:b1g18",
-    "prompt": "Schreiben Sie eine Anleitung zum Thema Urlaub. Nennen Sie die wichtigsten Schritte und einen Hinweis.",
+    "prompt": "Anleitung für einen guten Urlaub: Nennen Sie drei Schritte.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6735,7 +6735,7 @@
   },
   {
     "id": "de:writing:b1g19",
-    "prompt": "Fassen Sie zwei Positionen zum Thema Hotel zusammen und nennen Sie den Hauptunterschied.",
+    "prompt": "Vergleichen Sie zwei Hotelbewertungen. Welche klingt glaubwürdiger?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6758,7 +6758,7 @@
   },
   {
     "id": "de:writing:b1g20",
-    "prompt": "Schreiben Sie eine Bewertung zum Thema Verkehr. Was ist gelungen und was könnte besser sein?",
+    "prompt": "Bewerten Sie den Verkehr: Nennen Sie zwei Probleme und eine Idee.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6781,7 +6781,7 @@
   },
   {
     "id": "de:writing:b1g21",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Technik. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
+    "prompt": "E-Mail an einen Freund über Technik: Erzählen Sie von einem Gerät und fragen Sie nach seiner Erfahrung.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6804,7 +6804,7 @@
   },
   {
     "id": "de:writing:b1g22",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Internet. Bitten Sie um Informationen und begründen Sie Ihre Anfrage.",
+    "prompt": "Schreiben Sie an Ihren Internetanbieter: Der Anschluss ist instabil. Fordern Sie zwei Informationen.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6827,7 +6827,7 @@
   },
   {
     "id": "de:writing:b1g23",
-    "prompt": "Schreiben Sie eine Szene zum Thema sozialen Medien. Zwei Personen streiten freundlich über ihre Meinung.",
+    "prompt": "Szene: Zwei Freunde streiten über ein Foto in sozialen Medien. Beschreiben Sie den Streit, ohne ihn zu lösen.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6850,7 +6850,7 @@
   },
   {
     "id": "de:writing:b1g24",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Handy. Was hat sich in Ihrem Denken verändert?",
+    "prompt": "Tagebucheintrag: Ein Tag ohne Handy. Was haben Sie bemerkt?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6873,7 +6873,7 @@
   },
   {
     "id": "de:writing:b1g25",
-    "prompt": "Beschreiben Sie, wie sich das Thema Musik in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
+    "prompt": "Wie hat sich die Musik in Ihrer Umgebung verändert? Nennen Sie zwei Beispiele.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6896,7 +6896,7 @@
   },
   {
     "id": "de:writing:b1g26",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Kino. Was war die wichtigste Entscheidung?",
+    "prompt": "Erzählen Sie von einem Film, der Ihre Meinung verändert hat.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6919,7 +6919,7 @@
   },
   {
     "id": "de:writing:b1g27",
-    "prompt": "Schreiben Sie einen Informationstext zum Thema Fernsehen für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
+    "prompt": "Informationstext über Fernsehen: Nennen Sie drei Fakten und eine Meinung.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6942,7 +6942,7 @@
   },
   {
     "id": "de:writing:b1g28",
-    "prompt": "Schreiben Sie einen Text, der Leser zum Thema Lesen überzeugen soll. Nennen Sie zwei Argumente und ein Beispiel.",
+    "prompt": "Überzeugen Sie Leser, mehr zu lesen. Erzählen Sie von einem Buch, das Sie verändert hat.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6965,7 +6965,7 @@
   },
   {
     "id": "de:writing:b1g29",
-    "prompt": "Erklären Sie das Thema Kultur und seine Folgen. Warum ist es wichtig?",
+    "prompt": "Welche kulturelle Veranstaltung hat Sie beeindruckt? Beschreiben Sie sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6988,7 +6988,7 @@
   },
   {
     "id": "de:writing:b1g30",
-    "prompt": "Schreiben Sie eine Anleitung zum Thema Feste. Nennen Sie die wichtigsten Schritte und einen Hinweis.",
+    "prompt": "Anleitung für ein Fest: Nennen Sie drei Schritte und einen Hinweis.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7011,7 +7011,7 @@
   },
   {
     "id": "de:writing:b1g31",
-    "prompt": "Fassen Sie zwei Positionen zum Thema Essen zusammen und nennen Sie den Hauptunterschied.",
+    "prompt": "Zwei Menschen sprechen über Essen. Nennen Sie den wichtigsten Unterschied.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7034,7 +7034,7 @@
   },
   {
     "id": "de:writing:b1g32",
-    "prompt": "Schreiben Sie eine Bewertung zum Thema Kochen. Was ist gelungen und was könnte besser sein?",
+    "prompt": "Beschreiben Sie einen Kochkurs: zwei Dinge, die Sie gelernt haben, und ein Kritikpunkt.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7057,7 +7057,7 @@
   },
   {
     "id": "de:writing:b1g33",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Kleidung. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
+    "prompt": "E-Mail an eine Freundin über Kleidung: Erzählen Sie von einem Kauf und fragen Sie nach ihrer Meinung.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7080,7 +7080,7 @@
   },
   {
     "id": "de:writing:b1g34",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Einkaufen. Bitten Sie um Informationen und begründen Sie Ihre Anfrage.",
+    "prompt": "Sie haben ein Sofa bestellt, das beschädigt ankam. Schildern Sie den Mangel und fordern Sie einen Ersatz.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7103,7 +7103,7 @@
   },
   {
     "id": "de:writing:b1g35",
-    "prompt": "Schreiben Sie eine Szene zum Thema Freizeit. Zwei Personen streiten freundlich über ihre Meinung.",
+    "prompt": "Szene: Zwei Freunde streiten über Freizeit. Beschreiben Sie den Streit, ohne ihn zu lösen.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7126,7 +7126,7 @@
   },
   {
     "id": "de:writing:b1g36",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Bewegung. Was hat sich in Ihrem Denken verändert?",
+    "prompt": "Tagebucheintrag: Sie haben heute viel Bewegung gehabt. Was hat sich verändert?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7149,7 +7149,7 @@
   },
   {
     "id": "de:writing:b1g37",
-    "prompt": "Beschreiben Sie, wie sich das Thema Schlaf in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
+    "prompt": "Wie hat sich Ihr Schlaf verändert? Nennen Sie zwei Beispiele.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7172,7 +7172,7 @@
   },
   {
     "id": "de:writing:b1g38",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Stress. Was war die wichtigste Entscheidung?",
+    "prompt": "Beschreiben Sie eine stressige Woche und was Ihnen geholfen hat.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7195,7 +7195,7 @@
   },
   {
     "id": "de:writing:b1g39",
-    "prompt": "Schreiben Sie einen Informationstext zum Thema Freundschaft für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
+    "prompt": "Informationstext über Freundschaft: Nennen Sie drei Fakten und ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7218,7 +7218,7 @@
   },
   {
     "id": "de:writing:b1g40",
-    "prompt": "Schreiben Sie einen Text, der Leser zum Thema Nachbarschaft überzeugen soll. Nennen Sie zwei Argumente und ein Beispiel.",
+    "prompt": "Überzeugen Sie Leser, gute Nachbarn zu sein. Erzählen Sie von einer guten Nachbarschaft.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7241,7 +7241,7 @@
   },
   {
     "id": "de:writing:b1g41",
-    "prompt": "Erklären Sie das Thema Ehrenamt und seine Folgen. Warum ist es wichtig?",
+    "prompt": "Welches Ehrenamt würden Sie unterstützen? Begründen Sie mit einem Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7264,7 +7264,7 @@
   },
   {
     "id": "de:writing:b1g42",
-    "prompt": "Schreiben Sie eine Anleitung zum Thema Politik. Nennen Sie die wichtigsten Schritte und einen Hinweis.",
+    "prompt": "Anleitung, wie man sich politisch informiert: Nennen Sie drei Schritte.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7287,7 +7287,7 @@
   },
   {
     "id": "de:writing:b1g43",
-    "prompt": "Fassen Sie zwei Positionen zum Thema Bildung zusammen und nennen Sie den Hauptunterschied.",
+    "prompt": "Wie sollte Bildung in Zukunft aussehen? Nennen Sie zwei Positionen.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7310,7 +7310,7 @@
   },
   {
     "id": "de:writing:b1g44",
-    "prompt": "Schreiben Sie eine Bewertung zum Thema Sprache. Was ist gelungen und was könnte besser sein?",
+    "prompt": "Was hat Ihnen in Ihrem Sprachkurs geholfen? Nennen Sie zwei Dinge.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7333,7 +7333,7 @@
   },
   {
     "id": "de:writing:b1g45",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Migration. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
+    "prompt": "E-Mail an einen Freund über Migration: Erzählen Sie von einer Begegnung und fragen Sie nach seiner Meinung.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7356,7 +7356,7 @@
   },
   {
     "id": "de:writing:b1g46",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Vielfalt. Bitten Sie um Informationen und begründen Sie Ihre Anfrage.",
+    "prompt": "Sie möchten sich ehrenamtlich für Vielfalt engagieren. Fragen Sie, welche Aufgaben es gibt.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7379,7 +7379,7 @@
   },
   {
     "id": "de:writing:b1g47",
-    "prompt": "Schreiben Sie eine Szene zum Thema Tradition. Zwei Personen streiten freundlich über ihre Meinung.",
+    "prompt": "Zwei Nachbarn diskutieren über eine Tradition. Keiner will nachgeben.",
     "level": "B1",
     "curated": true,
     "track": "general",
