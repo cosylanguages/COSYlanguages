@@ -1418,7 +1418,7 @@
   },
   {
     "id": "de:speaking:a1g1",
-    "prompt": "Nennen Sie drei Ideen zum Thema Gesundheit. Welche mögen Sie?",
+    "prompt": "Was machen Sie, wenn Sie krank sind? Nennen Sie zwei Dinge und sagen Sie, wer Ihnen hilft.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1434,7 +1434,7 @@
   },
   {
     "id": "de:speaking:a1g2",
-    "prompt": "Mögen Sie das Thema Ernährung? Sagen Sie ja oder nein und einen Grund.",
+    "prompt": "Was essen Sie gern zum Frühstück? Nennen Sie drei Dinge und sagen Sie, was Sie nicht mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1450,7 +1450,7 @@
   },
   {
     "id": "de:speaking:a1g3",
-    "prompt": "Sprechen Sie über das Thema Sport. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Welchen Sport machen Sie? Sagen Sie, wann und mit wem Sie ihn machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1466,7 +1466,7 @@
   },
   {
     "id": "de:speaking:a1g4",
-    "prompt": "Vergleichen Sie zwei Dinge zum Thema Familie. Welches mögen Sie?",
+    "prompt": "Wie viele Personen sind in Ihrer Familie? Sagen Sie, wer bei Ihnen wohnt.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1482,7 +1482,7 @@
   },
   {
     "id": "de:speaking:a1g5",
-    "prompt": "Was denken Sie über das Thema Freunde? Sagen Sie es in drei Sätzen.",
+    "prompt": "Wer ist Ihr bester Freund? Sagen Sie, wie er heißt und was Sie zusammen machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1498,7 +1498,7 @@
   },
   {
     "id": "de:speaking:a1g6",
-    "prompt": "Erzählen Sie drei Sätze zum Thema Arbeit. Was machen Sie?",
+    "prompt": "Was machen Sie bei der Arbeit? Sagen Sie zwei Aufgaben und wann Sie Pause machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1514,7 +1514,7 @@
   },
   {
     "id": "de:speaking:a1g7",
-    "prompt": "Was machen Sie zum Thema Schule? Wann? Mit wem?",
+    "prompt": "Wie war Ihre Schule? Sagen Sie, was Sie gern gemacht haben und was nicht.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1530,7 +1530,7 @@
   },
   {
     "id": "de:speaking:a1g8",
-    "prompt": "Sie haben ein kleines Problem zum Thema Ausbildung. Was sagen Sie? Wer hilft Ihnen?",
+    "prompt": "Welche Ausbildung machen Sie? Sagen Sie, was Sie lernen und wie lange es dauert.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1546,7 +1546,7 @@
   },
   {
     "id": "de:speaking:a1g9",
-    "prompt": "Stellen Sie drei einfache Fragen zum Thema Studium. Welche Frage ist wichtig?",
+    "prompt": "Was studieren Sie? Sagen Sie, welche Kurse Sie haben und was Ihnen schwerfällt.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1562,7 +1562,7 @@
   },
   {
     "id": "de:speaking:a1g10",
-    "prompt": "Planen Sie etwas zum Thema Geld. Wann? Wo? Mit wem?",
+    "prompt": "Wofür geben Sie Geld aus? Nennen Sie zwei Dinge und sagen Sie, was zu teuer ist.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1578,7 +1578,7 @@
   },
   {
     "id": "de:speaking:a1g11",
-    "prompt": "Sprechen Sie über das Thema Wohnung. Was ist für Sie wichtig?",
+    "prompt": "Wie viele Zimmer hat Ihre Wohnung? Sagen Sie, welches Zimmer Sie am liebsten mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1594,7 +1594,7 @@
   },
   {
     "id": "de:speaking:a1g12",
-    "prompt": "Nennen Sie drei Dinge zum Thema Stadt. Welche mögen Sie?",
+    "prompt": "Was gibt es in Ihrer Stadt? Nennen Sie drei Orte und sagen Sie, wohin Sie oft gehen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1610,7 +1610,7 @@
   },
   {
     "id": "de:speaking:a1g13",
-    "prompt": "Nennen Sie drei Ideen zum Thema Dorf. Welche mögen Sie?",
+    "prompt": "Wie ist das Dorf, in dem Sie geboren sind? Sagen Sie, was es dort gibt und was fehlt.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1626,7 +1626,7 @@
   },
   {
     "id": "de:speaking:a1g14",
-    "prompt": "Mögen Sie das Thema Umwelt? Sagen Sie ja oder nein und einen Grund.",
+    "prompt": "Was tun Sie für die Umwelt? Nennen Sie zwei Dinge und sagen Sie, was Sie nicht tun.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1642,7 +1642,7 @@
   },
   {
     "id": "de:speaking:a1g15",
-    "prompt": "Sprechen Sie über das Thema Wetter. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Wie ist das Wetter heute? Sagen Sie, was Sie anziehen und ob Sie hinausgehen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1658,7 +1658,7 @@
   },
   {
     "id": "de:speaking:a1g16",
-    "prompt": "Vergleichen Sie zwei Dinge zum Thema Klima. Welches mögen Sie?",
+    "prompt": "Was bedeutet Klima für Sie? Sagen Sie, ob Sie sich Sorgen machen und warum.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1674,7 +1674,7 @@
   },
   {
     "id": "de:speaking:a1g17",
-    "prompt": "Was denken Sie über das Thema Reise? Sagen Sie es in drei Sätzen.",
+    "prompt": "Wohin reisen Sie gern? Sagen Sie, mit wem und wie lange.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1690,7 +1690,7 @@
   },
   {
     "id": "de:speaking:a1g18",
-    "prompt": "Erzählen Sie drei Sätze zum Thema Urlaub. Was machen Sie?",
+    "prompt": "Was machen Sie im Urlaub? Nennen Sie zwei Dinge und sagen Sie, was Sie nicht mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1706,7 +1706,7 @@
   },
   {
     "id": "de:speaking:a1g19",
-    "prompt": "Was machen Sie zum Thema Hotel? Wann? Mit wem?",
+    "prompt": "Wie war Ihr letztes Hotel? Sagen Sie, wie das Zimmer war und was gefehlt hat.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1722,7 +1722,7 @@
   },
   {
     "id": "de:speaking:a1g20",
-    "prompt": "Sie haben ein kleines Problem zum Thema Verkehr. Was sagen Sie? Wer hilft Ihnen?",
+    "prompt": "Fahren Sie mit dem Bus oder mit dem Fahrrad zur Arbeit? Sagen Sie, was besser ist.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1738,7 +1738,7 @@
   },
   {
     "id": "de:speaking:a1g21",
-    "prompt": "Stellen Sie drei einfache Fragen zum Thema Technik. Welche Frage ist wichtig?",
+    "prompt": "Welche Technik benutzen Sie jeden Tag? Nennen Sie zwei Geräte und sagen Sie, wofür.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1754,7 +1754,7 @@
   },
   {
     "id": "de:speaking:a1g22",
-    "prompt": "Planen Sie etwas zum Thema Internet. Wann? Wo? Mit wem?",
+    "prompt": "Wie lange sind Sie täglich im Internet? Sagen Sie, was Sie dort machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1786,7 +1786,7 @@
   },
   {
     "id": "de:speaking:a1g24",
-    "prompt": "Nennen Sie drei Dinge zum Thema Handy. Welche mögen Sie?",
+    "prompt": "Was machen Sie mit Ihrem Handy? Nennen Sie drei Dinge und sagen Sie, was Sie nicht mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1802,7 +1802,7 @@
   },
   {
     "id": "de:speaking:a1g25",
-    "prompt": "Nennen Sie drei Ideen zum Thema Musik. Welche mögen Sie?",
+    "prompt": "Welche Musik hören Sie gern? Nennen Sie eine Sängerin oder eine Band und sagen Sie, wann Sie hören.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1818,7 +1818,7 @@
   },
   {
     "id": "de:speaking:a1g26",
-    "prompt": "Mögen Sie das Thema Kino? Sagen Sie ja oder nein und einen Grund.",
+    "prompt": "Wann waren Sie das letzte Mal im Kino? Sagen Sie, welchen Film Sie gesehen haben.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1834,7 +1834,7 @@
   },
   {
     "id": "de:speaking:a1g27",
-    "prompt": "Sprechen Sie über das Thema Fernsehen. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Was sehen Sie im Fernsehen? Nennen Sie eine Sendung und sagen Sie, warum Sie sie mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1850,7 +1850,7 @@
   },
   {
     "id": "de:speaking:a1g28",
-    "prompt": "Vergleichen Sie zwei Dinge zum Thema Lesen. Welches mögen Sie?",
+    "prompt": "Was lesen Sie gern? Sagen Sie, ob Sie ein Buch oder eine Zeitschrift lesen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1866,7 +1866,7 @@
   },
   {
     "id": "de:speaking:a1g29",
-    "prompt": "Was denken Sie über das Thema Kultur? Sagen Sie es in drei Sätzen.",
+    "prompt": "Was ist Kultur für Sie? Nennen Sie ein Beispiel und sagen Sie, ob Sie Museen mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1882,7 +1882,7 @@
   },
   {
     "id": "de:speaking:a1g30",
-    "prompt": "Erzählen Sie drei Sätze zum Thema Feste. Was machen Sie?",
+    "prompt": "Welches Fest feiern Sie? Sagen Sie, wann es ist und was Sie machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1898,7 +1898,7 @@
   },
   {
     "id": "de:speaking:a1g31",
-    "prompt": "Was machen Sie zum Thema Essen? Wann? Mit wem?",
+    "prompt": "Was essen Sie gern am Abend? Nennen Sie zwei Gerichte und sagen Sie, wer kocht.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1914,7 +1914,7 @@
   },
   {
     "id": "de:speaking:a1g32",
-    "prompt": "Sie haben ein kleines Problem zum Thema Kochen. Was sagen Sie? Wer hilft Ihnen?",
+    "prompt": "Können Sie kochen? Sagen Sie, was Sie kochen können und was Sie lernen möchten.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1930,7 +1930,7 @@
   },
   {
     "id": "de:speaking:a1g33",
-    "prompt": "Stellen Sie drei einfache Fragen zum Thema Kleidung. Welche Frage ist wichtig?",
+    "prompt": "Was tragen Sie gern? Nennen Sie zwei Kleidungsstücke und sagen Sie, welche Farbe Sie mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1946,7 +1946,7 @@
   },
   {
     "id": "de:speaking:a1g34",
-    "prompt": "Planen Sie etwas zum Thema Einkaufen. Wann? Wo? Mit wem?",
+    "prompt": "Wo kaufen Sie Lebensmittel? Sagen Sie, wann Sie einkaufen und was Sie immer kaufen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1962,7 +1962,7 @@
   },
   {
     "id": "de:speaking:a1g35",
-    "prompt": "Sprechen Sie über das Thema Freizeit. Was ist für Sie wichtig?",
+    "prompt": "Was machen Sie in Ihrer Freizeit? Nennen Sie drei Dinge und sagen Sie, was Ihnen am meisten Spaß macht.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1978,7 +1978,7 @@
   },
   {
     "id": "de:speaking:a1g36",
-    "prompt": "Nennen Sie drei Dinge zum Thema Bewegung. Welche mögen Sie?",
+    "prompt": "Wie bewegen Sie sich jeden Tag? Sagen Sie, ob Sie zu Fuß gehen oder Rad fahren.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1994,7 +1994,7 @@
   },
   {
     "id": "de:speaking:a1g37",
-    "prompt": "Nennen Sie drei Ideen zum Thema Schlaf. Welche mögen Sie?",
+    "prompt": "Wie viele Stunden schlafen Sie? Sagen Sie, wann Sie ins Bett gehen und wann Sie aufstehen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2010,7 +2010,7 @@
   },
   {
     "id": "de:speaking:a1g38",
-    "prompt": "Mögen Sie das Thema Stress? Sagen Sie ja oder nein und einen Grund.",
+    "prompt": "Was macht Ihnen Stress? Nennen Sie zwei Dinge und sagen Sie, was Sie dagegen tun.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2026,7 +2026,7 @@
   },
   {
     "id": "de:speaking:a1g39",
-    "prompt": "Sprechen Sie über das Thema Freundschaft. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Was ist eine gute Freundschaft für Sie? Sagen Sie zwei Dinge und geben Sie ein Beispiel.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2042,7 +2042,7 @@
   },
   {
     "id": "de:speaking:a1g40",
-    "prompt": "Vergleichen Sie zwei Dinge zum Thema Nachbarschaft. Welches mögen Sie?",
+    "prompt": "Was ist Ihnen in der Nachbarschaft wichtig: Ruhe oder Hilfe? Sagen Sie, warum.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2058,7 +2058,7 @@
   },
   {
     "id": "de:speaking:a1g41",
-    "prompt": "Was denken Sie über das Thema Ehrenamt? Sagen Sie es in drei Sätzen.",
+    "prompt": "Machen Sie ein Ehrenamt? Sagen Sie, was Sie machen oder was Sie machen möchten.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2074,7 +2074,7 @@
   },
   {
     "id": "de:speaking:a1g42",
-    "prompt": "Erzählen Sie drei Sätze zum Thema Politik. Was machen Sie?",
+    "prompt": "Interessieren Sie sich für Politik? Sagen Sie, ob Sie Nachrichten sehen und warum.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2090,7 +2090,7 @@
   },
   {
     "id": "de:speaking:a1g43",
-    "prompt": "Was machen Sie zum Thema Bildung? Wann? Mit wem?",
+    "prompt": "Was ist Bildung für Sie? Sagen Sie, welchen Kurs oder welche Schule Sie besucht haben.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2106,7 +2106,7 @@
   },
   {
     "id": "de:speaking:a1g44",
-    "prompt": "Sie haben ein kleines Problem zum Thema Sprache. Was sagen Sie? Wer hilft Ihnen?",
+    "prompt": "Welche Sprachen sprechen Sie? Sagen Sie, welche Sprache Sie lernen und warum.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2122,7 +2122,7 @@
   },
   {
     "id": "de:speaking:a1g45",
-    "prompt": "Stellen Sie drei einfache Fragen zum Thema Migration. Welche Frage ist wichtig?",
+    "prompt": "Kennen Sie jemanden, der aus einem anderen Land kommt? Sagen Sie, woher und wie Sie sich verstehen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2138,7 +2138,7 @@
   },
   {
     "id": "de:speaking:a1g46",
-    "prompt": "Planen Sie etwas zum Thema Vielfalt. Wann? Wo? Mit wem?",
+    "prompt": "Was bedeutet Vielfalt für Sie? Nennen Sie ein Beispiel aus Ihrem Alltag.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2154,7 +2154,7 @@
   },
   {
     "id": "de:speaking:a1g47",
-    "prompt": "Sprechen Sie über das Thema Tradition. Was ist für Sie wichtig?",
+    "prompt": "Welche Tradition ist Ihnen wichtig? Sagen Sie, wann sie stattfindet und was Sie machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2186,7 +2186,7 @@
   },
   {
     "id": "de:speaking:a1g49",
-    "prompt": "Nennen Sie drei Ideen zum Thema Zukunft. Welche mögen Sie?",
+    "prompt": "Was möchten Sie in fünf Jahren machen? Sagen Sie zwei Wünsche und einen Plan.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2202,7 +2202,7 @@
   },
   {
     "id": "de:speaking:a1g50",
-    "prompt": "Mögen Sie das Thema Glück? Sagen Sie ja oder nein und einen Grund.",
+    "prompt": "Was macht Sie glücklich? Nennen Sie zwei Dinge und sagen Sie, wann Sie sie machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2218,7 +2218,7 @@
   },
   {
     "id": "de:speaking:a1g51",
-    "prompt": "Sprechen Sie über das Thema Gesundheit. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Wie oft gehen Sie zum Arzt? Sagen Sie, wann Sie das letzte Mal dort waren.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2234,7 +2234,7 @@
   },
   {
     "id": "de:speaking:a1g52",
-    "prompt": "Vergleichen Sie zwei Dinge zum Thema Ernährung. Welches mögen Sie?",
+    "prompt": "Was trinken Sie jeden Tag? Nennen Sie zwei Getränke und sagen Sie, was Sie nicht trinken.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2250,7 +2250,7 @@
   },
   {
     "id": "de:speaking:a1g53",
-    "prompt": "Was denken Sie über das Thema Sport? Sagen Sie es in drei Sätzen.",
+    "prompt": "Sehen Sie Sport im Fernsehen? Sagen Sie, welche Sportart und mit wem.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2266,7 +2266,7 @@
   },
   {
     "id": "de:speaking:a1g54",
-    "prompt": "Erzählen Sie drei Sätze zum Thema Familie. Was machen Sie?",
+    "prompt": "Was machen Sie am Wochenende mit Ihrer Familie? Nennen Sie zwei Dinge.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2282,7 +2282,7 @@
   },
   {
     "id": "de:speaking:a1g55",
-    "prompt": "Was machen Sie zum Thema Freunde? Wann? Mit wem?",
+    "prompt": "Wie oft treffen Sie Ihre Freunde? Sagen Sie, wo und was Sie machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2298,7 +2298,7 @@
   },
   {
     "id": "de:speaking:a1g56",
-    "prompt": "Sie haben ein kleines Problem zum Thema Arbeit. Was sagen Sie? Wer hilft Ihnen?",
+    "prompt": "Wie ist Ihr Arbeitsplatz? Sagen Sie, was Ihnen gefällt und was nicht.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2314,7 +2314,7 @@
   },
   {
     "id": "de:speaking:a1g57",
-    "prompt": "Stellen Sie drei einfache Fragen zum Thema Schule. Welche Frage ist wichtig?",
+    "prompt": "Was haben Sie in der Schule gelernt? Nennen Sie zwei Fächer und sagen Sie, welches Ihnen gefallen hat.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2330,7 +2330,7 @@
   },
   {
     "id": "de:speaking:a1g58",
-    "prompt": "Planen Sie etwas zum Thema Ausbildung. Wann? Wo? Mit wem?",
+    "prompt": "Was möchten Sie nach der Ausbildung machen? Sagen Sie einen Wunsch und einen Grund.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2346,7 +2346,7 @@
   },
   {
     "id": "de:speaking:a1g59",
-    "prompt": "Sprechen Sie über das Thema Studium. Was ist für Sie wichtig?",
+    "prompt": "Wie gefällt Ihnen Ihr Studium? Sagen Sie, was gut ist und was schwer ist.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2362,7 +2362,7 @@
   },
   {
     "id": "de:speaking:a1g60",
-    "prompt": "Nennen Sie drei Dinge zum Thema Geld. Welche mögen Sie?",
+    "prompt": "Sparen Sie Geld? Sagen Sie, wofür und wie Sie das machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2378,7 +2378,7 @@
   },
   {
     "id": "de:speaking:a1g61",
-    "prompt": "Nennen Sie drei Ideen zum Thema Wohnung. Welche mögen Sie?",
+    "prompt": "Was ist in Ihrer Wohnung wichtig? Nennen Sie zwei Dinge und sagen Sie, warum.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2394,7 +2394,7 @@
   },
   {
     "id": "de:speaking:a1g62",
-    "prompt": "Mögen Sie das Thema Stadt? Sagen Sie ja oder nein und einen Grund.",
+    "prompt": "Was gefällt Ihnen in Ihrer Stadt? Nennen Sie zwei Orte und sagen Sie, was Sie dort machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2410,7 +2410,7 @@
   },
   {
     "id": "de:speaking:a1g63",
-    "prompt": "Sprechen Sie über das Thema Dorf. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Möchten Sie auf dem Dorf leben? Sagen Sie ja oder nein und geben Sie einen Grund.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2426,7 +2426,7 @@
   },
   {
     "id": "de:speaking:a1g64",
-    "prompt": "Vergleichen Sie zwei Dinge zum Thema Umwelt. Welches mögen Sie?",
+    "prompt": "Was können Sie zu Hause für die Umwelt tun? Nennen Sie zwei Ideen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2442,7 +2442,7 @@
   },
   {
     "id": "de:speaking:a1g65",
-    "prompt": "Was denken Sie über das Thema Wetter? Sagen Sie es in drei Sätzen.",
+    "prompt": "Welches Wetter mögen Sie? Sagen Sie, was Sie bei Regen und bei Sonne machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2458,7 +2458,7 @@
   },
   {
     "id": "de:speaking:a1g66",
-    "prompt": "Erzählen Sie drei Sätze zum Thema Klima. Was machen Sie?",
+    "prompt": "Was wissen Sie über das Klima? Sagen Sie zwei Dinge und woher Sie sie wissen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2474,7 +2474,7 @@
   },
   {
     "id": "de:speaking:a1g67",
-    "prompt": "Was machen Sie zum Thema Reise? Wann? Mit wem?",
+    "prompt": "Wie planen Sie eine Reise? Sagen Sie, was Sie zuerst machen und was Sie mitnehmen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2490,7 +2490,7 @@
   },
   {
     "id": "de:speaking:a1g68",
-    "prompt": "Sie haben ein kleines Problem zum Thema Urlaub. Was sagen Sie? Wer hilft Ihnen?",
+    "prompt": "Wo waren Sie im letzten Urlaub? Sagen Sie, wie es war und was Sie gemacht haben.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2506,7 +2506,7 @@
   },
   {
     "id": "de:speaking:a1g69",
-    "prompt": "Stellen Sie drei einfache Fragen zum Thema Hotel. Welche Frage ist wichtig?",
+    "prompt": "Was ist Ihnen im Hotel wichtig? Nennen Sie zwei Dinge und sagen Sie, was Sie nicht brauchen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2522,7 +2522,7 @@
   },
   {
     "id": "de:speaking:a1g70",
-    "prompt": "Planen Sie etwas zum Thema Verkehr. Wann? Wo? Mit wem?",
+    "prompt": "Wie ist der Verkehr in Ihrer Stadt? Sagen Sie, wann es voll ist und was Sie dann machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2538,7 +2538,7 @@
   },
   {
     "id": "de:speaking:a1g71",
-    "prompt": "Sprechen Sie über das Thema Technik. Was ist für Sie wichtig?",
+    "prompt": "Welche Technik möchten Sie lernen? Sagen Sie, warum und wie Sie sie lernen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2554,7 +2554,7 @@
   },
   {
     "id": "de:speaking:a1g72",
-    "prompt": "Nennen Sie drei Dinge zum Thema Internet. Welche mögen Sie?",
+    "prompt": "Was machen Sie im Internet? Nennen Sie zwei Dinge und sagen Sie, was Sie nicht machen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2586,7 +2586,7 @@
   },
   {
     "id": "de:speaking:a1g74",
-    "prompt": "Mögen Sie das Thema Handy? Sagen Sie ja oder nein und einen Grund.",
+    "prompt": "Wie oft benutzen Sie Ihr Handy? Sagen Sie, wann Sie es nicht benutzen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2602,7 +2602,7 @@
   },
   {
     "id": "de:speaking:a1g75",
-    "prompt": "Sprechen Sie über das Thema Musik. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Welche Musik mögen Sie nicht? Sagen Sie, warum und was Sie stattdessen hören.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2618,7 +2618,7 @@
   },
   {
     "id": "de:speaking:a1g76",
-    "prompt": "Vergleichen Sie zwei Dinge zum Thema Kino. Welches mögen Sie?",
+    "prompt": "Welchen Film mögen Sie? Sagen Sie, worum es geht und mit wem Sie ihn gesehen haben.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2634,7 +2634,7 @@
   },
   {
     "id": "de:speaking:a1g77",
-    "prompt": "Was denken Sie über das Thema Fernsehen? Sagen Sie es in drei Sätzen.",
+    "prompt": "Was sehen Sie lieber: Fernsehen oder Videos? Sagen Sie, warum.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2650,7 +2650,7 @@
   },
   {
     "id": "de:speaking:a1g78",
-    "prompt": "Erzählen Sie drei Sätze zum Thema Lesen. Was machen Sie?",
+    "prompt": "Wo lesen Sie gern? Sagen Sie, ob Sie morgens oder abends lesen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2666,7 +2666,7 @@
   },
   {
     "id": "de:speaking:a1g79",
-    "prompt": "Was machen Sie zum Thema Kultur? Wann? Mit wem?",
+    "prompt": "Welche Kultur mögen Sie? Sagen Sie, ob Sie Musik, Filme oder Museen mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2682,7 +2682,7 @@
   },
   {
     "id": "de:speaking:a1g80",
-    "prompt": "Sie haben ein kleines Problem zum Thema Feste. Was sagen Sie? Wer hilft Ihnen?",
+    "prompt": "Welches Fest ist Ihnen zu laut? Sagen Sie, warum Sie es nicht mögen.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2698,7 +2698,7 @@
   },
   {
     "id": "de:speaking:a1g81",
-    "prompt": "Stellen Sie drei einfache Fragen zum Thema Essen. Welche Frage ist wichtig?",
+    "prompt": "Was essen Sie in der Mittagspause? Sagen Sie, ob Sie zu Hause oder auswärts essen.",
     "level": "A1",
     "curated": true,
     "track": "general",

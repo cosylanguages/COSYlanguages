@@ -24,7 +24,7 @@
   },
   {
     "id": "de:writing:wx2",
-    "prompt": "Schreiben Sie eine kurze Mitteilung an Ihre Nachbarin: Geben Sie die wichtigsten Informationen.",
+    "prompt": "Schreiben Sie Ihrer Nachbarin, dass Sie am Samstag um 10 Uhr den Flur putzen, und fragen Sie, ob sie helfen kann.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -985,7 +985,7 @@
   },
   {
     "id": "de:writing:a1g1",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Gesundheit. Was ist wichtig für Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie, wenn Sie Kopfschmerzen haben? Wen rufen Sie an?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1008,7 +1008,7 @@
   },
   {
     "id": "de:writing:a1g2",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Ernährung. Was passiert?",
+    "prompt": "Schreiben Sie drei Sätze: Was essen Sie gern? Was mögen Sie nicht? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1031,7 +1031,7 @@
   },
   {
     "id": "de:writing:a1g3",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Sport. Geben Sie eine Information.",
+    "prompt": "Schreiben Sie drei Sätze: Welchen Sport machen Sie? Wann? Mit wem?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": "de:writing:a1g4",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Familie. Mögen Sie es? Warum?",
+    "prompt": "Schreiben Sie drei Sätze: Wer ist in Ihrer Familie? Wo wohnen sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1077,7 +1077,7 @@
   },
   {
     "id": "de:writing:a1g5",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Freunde. Was ist das?",
+    "prompt": "Schreiben Sie drei Sätze: Wie heißt Ihr bester Freund? Was machen Sie zusammen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1100,7 +1100,7 @@
   },
   {
     "id": "de:writing:a1g6",
-    "prompt": "Schreiben Sie drei einfache Sätze über das Thema Arbeit. Was machen Sie zuerst?",
+    "prompt": "Schreiben Sie drei Sätze: Was ist Ihre Arbeit? Wann beginnen Sie? Was machen Sie zuerst?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1123,7 +1123,7 @@
   },
   {
     "id": "de:writing:a1g7",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Schule. Was wissen Sie?",
+    "prompt": "Schreiben Sie drei Sätze: In welche Schule sind Sie gegangen? Welches Fach mochten Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1146,7 +1146,7 @@
   },
   {
     "id": "de:writing:a1g8",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Ausbildung. Was mögen Sie? Was mögen Sie nicht?",
+    "prompt": "Schreiben Sie drei Sätze: Welche Ausbildung machen Sie? Was lernen Sie dort?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1169,7 +1169,7 @@
   },
   {
     "id": "de:writing:a1g9",
-    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund über das Thema Studium. Stellen Sie eine Frage.",
+    "prompt": "Schreiben Sie drei Sätze: Was studieren Sie? Welchen Kurs haben Sie diese Woche?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1192,7 +1192,7 @@
   },
   {
     "id": "de:writing:a1g10",
-    "prompt": "Schreiben Sie eine kurze Nachricht an Ihre Kursleitung über das Thema Geld. Fragen Sie nach Information.",
+    "prompt": "Schreiben Sie drei Sätze: Wofür geben Sie Geld aus? Was ist zu teuer?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1215,7 +1215,7 @@
   },
   {
     "id": "de:writing:a1g11",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Wohnung. Wer ist da? Was machen die Personen?",
+    "prompt": "Schreiben Sie drei Sätze: Wie viele Zimmer haben Sie? Welches Zimmer mögen Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1238,7 +1238,7 @@
   },
   {
     "id": "de:writing:a1g12",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Stadt. Wie fühlen Sie sich?",
+    "prompt": "Schreiben Sie drei Sätze: Was gibt es in Ihrer Stadt? Wohin gehen Sie gern?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1261,7 +1261,7 @@
   },
   {
     "id": "de:writing:a1g13",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Dorf. Was ist wichtig für Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Wie ist Ihr Dorf? Was gibt es dort nicht?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1284,7 +1284,7 @@
   },
   {
     "id": "de:writing:a1g14",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Umwelt. Was passiert?",
+    "prompt": "Schreiben Sie drei Sätze: Was tun Sie für die Umwelt? Was können Sie nicht tun?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1307,7 +1307,7 @@
   },
   {
     "id": "de:writing:a1g15",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Wetter. Geben Sie eine Information.",
+    "prompt": "Schreiben Sie drei Sätze: Wie ist das Wetter heute? Was tragen Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1330,7 +1330,7 @@
   },
   {
     "id": "de:writing:a1g16",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Klima. Mögen Sie es? Warum?",
+    "prompt": "Schreiben Sie drei Sätze: Was denken Sie über das Klima? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1353,7 +1353,7 @@
   },
   {
     "id": "de:writing:a1g17",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Reise. Was ist das?",
+    "prompt": "Schreiben Sie drei Sätze: Wohin reisen Sie gern? Mit wem?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1376,7 +1376,7 @@
   },
   {
     "id": "de:writing:a1g18",
-    "prompt": "Schreiben Sie drei einfache Sätze über das Thema Urlaub. Was machen Sie zuerst?",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie im Urlaub? Was mögen Sie nicht?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1399,7 +1399,7 @@
   },
   {
     "id": "de:writing:a1g19",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Hotel. Was wissen Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Wie war Ihr letztes Hotel? Was hat gefehlt?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "de:writing:a1g20",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Verkehr. Was mögen Sie? Was mögen Sie nicht?",
+    "prompt": "Schreiben Sie drei Sätze: Wie kommen Sie zur Arbeit? Wie lange dauert das?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1445,7 +1445,7 @@
   },
   {
     "id": "de:writing:a1g21",
-    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund über das Thema Technik. Stellen Sie eine Frage.",
+    "prompt": "Schreiben Sie drei Sätze: Welche Technik benutzen Sie? Wofür?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1468,7 +1468,7 @@
   },
   {
     "id": "de:writing:a1g22",
-    "prompt": "Schreiben Sie eine kurze Nachricht an Ihre Kursleitung über das Thema Internet. Fragen Sie nach Information.",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie im Internet? Wie lange?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1491,7 +1491,7 @@
   },
   {
     "id": "de:writing:a1g23",
-    "prompt": "Schreiben Sie drei Sätze über das Thema sozialen Medien. Wer ist da? Was machen die Personen?",
+    "prompt": "Schreiben Sie drei Sätze: Welche sozialen Medien benutzen Sie? Was gefällt Ihnen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1514,7 +1514,7 @@
   },
   {
     "id": "de:writing:a1g24",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Handy. Wie fühlen Sie sich?",
+    "prompt": "Schreiben Sie drei Sätze: Wann benutzen Sie Ihr Handy? Wann nicht?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "de:writing:a1g25",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Musik. Was ist wichtig für Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Welche Musik hören Sie? Wann hören Sie sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1560,7 +1560,7 @@
   },
   {
     "id": "de:writing:a1g26",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Kino. Was passiert?",
+    "prompt": "Schreiben Sie drei Sätze: Welchen Film haben Sie zuletzt gesehen? Wie war er?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1583,7 +1583,7 @@
   },
   {
     "id": "de:writing:a1g27",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Fernsehen. Geben Sie eine Information.",
+    "prompt": "Schreiben Sie drei Sätze: Was sehen Sie im Fernsehen? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1606,7 +1606,7 @@
   },
   {
     "id": "de:writing:a1g28",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Lesen. Mögen Sie es? Warum?",
+    "prompt": "Schreiben Sie drei Sätze: Was lesen Sie gern? Wann lesen Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1629,7 +1629,7 @@
   },
   {
     "id": "de:writing:a1g29",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Kultur. Was ist das?",
+    "prompt": "Schreiben Sie drei Sätze: Was ist Kultur für Sie? Nennen Sie ein Beispiel.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1652,7 +1652,7 @@
   },
   {
     "id": "de:writing:a1g30",
-    "prompt": "Schreiben Sie drei einfache Sätze über das Thema Feste. Was machen Sie zuerst?",
+    "prompt": "Schreiben Sie drei Sätze: Welches Fest feiern Sie? Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1675,7 +1675,7 @@
   },
   {
     "id": "de:writing:a1g31",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Essen. Was wissen Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Was essen Sie am Abend? Wer kocht?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1698,7 +1698,7 @@
   },
   {
     "id": "de:writing:a1g32",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Kochen. Was mögen Sie? Was mögen Sie nicht?",
+    "prompt": "Schreiben Sie drei Sätze: Was können Sie kochen? Was möchten Sie lernen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1721,7 +1721,7 @@
   },
   {
     "id": "de:writing:a1g33",
-    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund über das Thema Kleidung. Stellen Sie eine Frage.",
+    "prompt": "Schreiben Sie drei Sätze: Was tragen Sie gern? Welche Farbe mögen Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1744,7 +1744,7 @@
   },
   {
     "id": "de:writing:a1g34",
-    "prompt": "Schreiben Sie eine kurze Nachricht an Ihre Kursleitung über das Thema Einkaufen. Fragen Sie nach Information.",
+    "prompt": "Schreiben Sie drei Sätze: Wo kaufen Sie ein? Was kaufen Sie immer?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1767,7 +1767,7 @@
   },
   {
     "id": "de:writing:a1g35",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Freizeit. Wer ist da? Was machen die Personen?",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie in der Freizeit? Was macht Spaß?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1790,7 +1790,7 @@
   },
   {
     "id": "de:writing:a1g36",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Bewegung. Wie fühlen Sie sich?",
+    "prompt": "Schreiben Sie drei Sätze: Wie bewegen Sie sich täglich? Gehen Sie zu Fuß?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1813,7 +1813,7 @@
   },
   {
     "id": "de:writing:a1g37",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Schlaf. Was ist wichtig für Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Wann gehen Sie ins Bett? Wie viele Stunden schlafen Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1836,7 +1836,7 @@
   },
   {
     "id": "de:writing:a1g38",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Stress. Was passiert?",
+    "prompt": "Schreiben Sie drei Sätze: Was macht Ihnen Stress? Was tun Sie dagegen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1859,7 +1859,7 @@
   },
   {
     "id": "de:writing:a1g39",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Freundschaft. Geben Sie eine Information.",
+    "prompt": "Schreiben Sie drei Sätze: Was ist eine gute Freundschaft? Geben Sie ein Beispiel.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1905,7 +1905,7 @@
   },
   {
     "id": "de:writing:a1g41",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Ehrenamt. Was ist das?",
+    "prompt": "Schreiben Sie drei Sätze: Machen Sie ein Ehrenamt? Was möchten Sie machen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1928,7 +1928,7 @@
   },
   {
     "id": "de:writing:a1g42",
-    "prompt": "Schreiben Sie drei einfache Sätze über das Thema Politik. Was machen Sie zuerst?",
+    "prompt": "Schreiben Sie drei Sätze: Interessieren Sie sich für Politik? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1951,7 +1951,7 @@
   },
   {
     "id": "de:writing:a1g43",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Bildung. Was wissen Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Welche Schule oder welchen Kurs haben Sie besucht?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1974,7 +1974,7 @@
   },
   {
     "id": "de:writing:a1g44",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Sprache. Was mögen Sie? Was mögen Sie nicht?",
+    "prompt": "Schreiben Sie drei Sätze: Welche Sprachen sprechen Sie? Welche lernen Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1997,7 +1997,7 @@
   },
   {
     "id": "de:writing:a1g45",
-    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund über das Thema Migration. Stellen Sie eine Frage.",
+    "prompt": "Schreiben Sie drei Sätze: Kennen Sie jemanden aus einem anderen Land? Woher?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2020,7 +2020,7 @@
   },
   {
     "id": "de:writing:a1g46",
-    "prompt": "Schreiben Sie eine kurze Nachricht an Ihre Kursleitung über das Thema Vielfalt. Fragen Sie nach Information.",
+    "prompt": "Schreiben Sie drei Sätze: Was bedeutet Vielfalt für Sie? Nennen Sie ein Beispiel.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2043,7 +2043,7 @@
   },
   {
     "id": "de:writing:a1g47",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Tradition. Wer ist da? Was machen die Personen?",
+    "prompt": "Schreiben Sie drei Sätze: Welche Tradition ist Ihnen wichtig? Wann ist sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "de:writing:a1g49",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Zukunft. Was ist wichtig für Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Was möchten Sie in fünf Jahren machen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2112,7 +2112,7 @@
   },
   {
     "id": "de:writing:a1g50",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Glück. Was passiert?",
+    "prompt": "Schreiben Sie drei Sätze: Was macht Sie glücklich? Wann?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2135,7 +2135,7 @@
   },
   {
     "id": "de:writing:a1g51",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Gesundheit. Geben Sie eine Information.",
+    "prompt": "Schreiben Sie drei Sätze: Wie oft gehen Sie zum Arzt? Wann waren Sie zuletzt dort?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2158,7 +2158,7 @@
   },
   {
     "id": "de:writing:a1g52",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Ernährung. Mögen Sie es? Warum?",
+    "prompt": "Schreiben Sie drei Sätze: Was trinken Sie jeden Tag? Was trinken Sie nicht?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2181,7 +2181,7 @@
   },
   {
     "id": "de:writing:a1g53",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Sport. Was ist das?",
+    "prompt": "Schreiben Sie drei Sätze: Sehen Sie Sport im Fernsehen? Welchen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2204,7 +2204,7 @@
   },
   {
     "id": "de:writing:a1g54",
-    "prompt": "Schreiben Sie drei einfache Sätze über das Thema Familie. Was machen Sie zuerst?",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie am Wochenende mit Ihrer Familie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2227,7 +2227,7 @@
   },
   {
     "id": "de:writing:a1g55",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Freunde. Was wissen Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Wie oft treffen Sie Ihre Freunde? Wo?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2250,7 +2250,7 @@
   },
   {
     "id": "de:writing:a1g56",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Arbeit. Was mögen Sie? Was mögen Sie nicht?",
+    "prompt": "Schreiben Sie drei Sätze: Wie ist Ihr Arbeitsplatz? Was gefällt Ihnen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2273,7 +2273,7 @@
   },
   {
     "id": "de:writing:a1g57",
-    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund über das Thema Schule. Stellen Sie eine Frage.",
+    "prompt": "Schreiben Sie drei Sätze: Welche Fächer hatten Sie? Welches mochten Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2296,7 +2296,7 @@
   },
   {
     "id": "de:writing:a1g58",
-    "prompt": "Schreiben Sie eine kurze Nachricht an Ihre Kursleitung über das Thema Ausbildung. Fragen Sie nach Information.",
+    "prompt": "Schreiben Sie drei Sätze: Was möchten Sie nach der Ausbildung machen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2319,7 +2319,7 @@
   },
   {
     "id": "de:writing:a1g59",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Studium. Wer ist da? Was machen die Personen?",
+    "prompt": "Schreiben Sie drei Sätze: Wie gefällt Ihnen Ihr Studium? Was ist schwer?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2342,7 +2342,7 @@
   },
   {
     "id": "de:writing:a1g60",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Geld. Wie fühlen Sie sich?",
+    "prompt": "Schreiben Sie drei Sätze: Sparen Sie Geld? Wofür?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2365,7 +2365,7 @@
   },
   {
     "id": "de:writing:a1g61",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Wohnung. Was ist wichtig für Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Was ist in Ihrer Wohnung wichtig? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2388,7 +2388,7 @@
   },
   {
     "id": "de:writing:a1g62",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Stadt. Was passiert?",
+    "prompt": "Schreiben Sie drei Sätze: Was gefällt Ihnen in Ihrer Stadt? Wo gehen Sie hin?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2411,7 +2411,7 @@
   },
   {
     "id": "de:writing:a1g63",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Dorf. Geben Sie eine Information.",
+    "prompt": "Schreiben Sie drei Sätze: Möchten Sie auf dem Dorf leben? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2434,7 +2434,7 @@
   },
   {
     "id": "de:writing:a1g64",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Umwelt. Mögen Sie es? Warum?",
+    "prompt": "Schreiben Sie drei Sätze: Was können Sie zu Hause für die Umwelt tun?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2457,7 +2457,7 @@
   },
   {
     "id": "de:writing:a1g65",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Wetter. Was ist das?",
+    "prompt": "Schreiben Sie drei Sätze: Welches Wetter mögen Sie? Was machen Sie bei Regen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2480,7 +2480,7 @@
   },
   {
     "id": "de:writing:a1g66",
-    "prompt": "Schreiben Sie drei einfache Sätze über das Thema Klima. Was machen Sie zuerst?",
+    "prompt": "Schreiben Sie drei Sätze: Was wissen Sie über das Klima? Woher?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2503,7 +2503,7 @@
   },
   {
     "id": "de:writing:a1g67",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Reise. Was wissen Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Wie planen Sie eine Reise? Was nehmen Sie mit?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2526,7 +2526,7 @@
   },
   {
     "id": "de:writing:a1g68",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Urlaub. Was mögen Sie? Was mögen Sie nicht?",
+    "prompt": "Schreiben Sie drei Sätze: Wo waren Sie im letzten Urlaub? Wie war es?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2549,7 +2549,7 @@
   },
   {
     "id": "de:writing:a1g69",
-    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund über das Thema Hotel. Stellen Sie eine Frage.",
+    "prompt": "Schreiben Sie drei Sätze: Was ist Ihnen im Hotel wichtig? Was brauchen Sie nicht?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2572,7 +2572,7 @@
   },
   {
     "id": "de:writing:a1g70",
-    "prompt": "Schreiben Sie eine kurze Nachricht an Ihre Kursleitung über das Thema Verkehr. Fragen Sie nach Information.",
+    "prompt": "Schreiben Sie drei Sätze: Wie ist der Verkehr in Ihrer Stadt? Wann ist es voll?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2595,7 +2595,7 @@
   },
   {
     "id": "de:writing:a1g71",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Technik. Wer ist da? Was machen die Personen?",
+    "prompt": "Schreiben Sie drei Sätze: Welche Technik möchten Sie lernen? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2618,7 +2618,7 @@
   },
   {
     "id": "de:writing:a1g72",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Internet. Wie fühlen Sie sich?",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie nicht im Internet? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2664,7 +2664,7 @@
   },
   {
     "id": "de:writing:a1g74",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Handy. Was passiert?",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie morgens mit dem Handy? Was möchten Sie ändern?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2687,7 +2687,7 @@
   },
   {
     "id": "de:writing:a1g75",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Musik. Geben Sie eine Information.",
+    "prompt": "Schreiben Sie drei Sätze: Welche Musik mögen Sie nicht? Was hören Sie stattdessen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2710,7 +2710,7 @@
   },
   {
     "id": "de:writing:a1g76",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Kino. Mögen Sie es? Warum?",
+    "prompt": "Schreiben Sie drei Sätze: Welchen Film mögen Sie? Worum geht es?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2733,7 +2733,7 @@
   },
   {
     "id": "de:writing:a1g77",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Fernsehen. Was ist das?",
+    "prompt": "Schreiben Sie drei Sätze: Sehen Sie lieber Fernsehen oder Videos? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2756,7 +2756,7 @@
   },
   {
     "id": "de:writing:a1g78",
-    "prompt": "Schreiben Sie drei einfache Sätze über das Thema Lesen. Was machen Sie zuerst?",
+    "prompt": "Schreiben Sie drei Sätze: Wo lesen Sie gern? Morgens oder abends?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2779,7 +2779,7 @@
   },
   {
     "id": "de:writing:a1g79",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Kultur. Was wissen Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Welche Kultur mögen Sie? Musik, Filme oder Museen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2802,7 +2802,7 @@
   },
   {
     "id": "de:writing:a1g80",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Feste. Was mögen Sie? Was mögen Sie nicht?",
+    "prompt": "Schreiben Sie drei Sätze: Welches Fest mögen Sie nicht? Warum?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2825,7 +2825,7 @@
   },
   {
     "id": "de:writing:a1g81",
-    "prompt": "Schreiben Sie eine kurze Nachricht an einen Freund über das Thema Essen. Stellen Sie eine Frage.",
+    "prompt": "Schreiben Sie drei Sätze: Was essen Sie in der Mittagspause? Wo?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2848,7 +2848,7 @@
   },
   {
     "id": "de:writing:a1g82",
-    "prompt": "Schreiben Sie eine kurze Nachricht an Ihre Kursleitung über das Thema Kochen. Fragen Sie nach Information.",
+    "prompt": "Schreiben Sie drei Sätze: Was kochen Sie am Wochenende? Für wen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2871,7 +2871,7 @@
   },
   {
     "id": "de:writing:a1g83",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Kleidung. Wer ist da? Was machen die Personen?",
+    "prompt": "Schreiben Sie drei Sätze: Was tragen Sie im Winter? Was im Sommer?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2894,7 +2894,7 @@
   },
   {
     "id": "de:writing:a1g84",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Einkaufen. Wie fühlen Sie sich?",
+    "prompt": "Schreiben Sie drei Sätze: Wann kaufen Sie ein? Mit wem?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2917,7 +2917,7 @@
   },
   {
     "id": "de:writing:a1g85",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Freizeit. Was ist wichtig für Sie?",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie am Sonntag? Mit wem?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2940,7 +2940,7 @@
   },
   {
     "id": "de:writing:a1g86",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Bewegung. Was passiert?",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie für Ihre Bewegung? Wie oft?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2963,7 +2963,7 @@
   },
   {
     "id": "de:writing:a1g87",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Schlaf. Geben Sie eine Information.",
+    "prompt": "Schreiben Sie drei Sätze: Was machen Sie vor dem Schlafen? Wie fühlen Sie sich?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2986,7 +2986,7 @@
   },
   {
     "id": "de:writing:a1g88",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Stress. Mögen Sie es? Warum?",
+    "prompt": "Schreiben Sie drei Sätze: Wann haben Sie Stress? Was hilft Ihnen?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3009,7 +3009,7 @@
   },
   {
     "id": "de:writing:a1g89",
-    "prompt": "Schreiben Sie drei Sätze über das Thema Freundschaft. Was ist das?",
+    "prompt": "Schreiben Sie drei Sätze: Wie oft sehen Sie Ihre Freunde? Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3032,7 +3032,7 @@
   },
   {
     "id": "de:writing:a1g90",
-    "prompt": "Schreiben Sie drei einfache Sätze über das Thema Nachbarschaft. Was machen Sie zuerst?",
+    "prompt": "Schreiben Sie drei Sätze: Wie sind Ihre Nachbarn? Helfen Sie einander?",
     "level": "A1",
     "curated": true,
     "track": "general",
