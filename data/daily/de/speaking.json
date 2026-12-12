@@ -6950,7 +6950,7 @@
   },
   {
     "id": "de:speaking:c1e1",
-    "prompt": "Analysieren Sie das Thema Gesundheit in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Warum erkranken arme Menschen häufiger? Nennen Sie zwei Erklärungen und eine politische Konsequenz.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -6967,7 +6967,7 @@
   },
   {
     "id": "de:speaking:c1e2",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Ernährung? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Ernährung: Darf der Staat in Essensentscheidungen eingreifen? Wägen Sie Freiheit und Schutz ab.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -6984,7 +6984,7 @@
   },
   {
     "id": "de:speaking:c1e3",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Sport. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Ein Sportverband will Dopingtests ausweiten. Welche Nebenwirkungen hätte das für Freizeitsportler?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7001,7 +7001,7 @@
   },
   {
     "id": "de:speaking:c1e4",
-    "prompt": "Analysieren Sie das Thema Familie in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Was leistet die Familie heute, was kann sie nicht mehr leisten? Bewerten Sie zwei Funktionen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7018,7 +7018,7 @@
   },
   {
     "id": "de:speaking:c1e5",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Freunde? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Freundschaft: Wo beginnt Kontrolle? Diskutieren Sie an einem Beispiel.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7035,7 +7035,7 @@
   },
   {
     "id": "de:speaking:c1e6",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Arbeit. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Vier-Tage-Woche: Welche Branchen profitieren, welche geraten unter Druck?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7052,7 +7052,7 @@
   },
   {
     "id": "de:speaking:c1e7",
-    "prompt": "Analysieren Sie das Thema Schule in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Reproduziert Schule soziale Ungleichheit? Nennen Sie zwei Mechanismen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7069,7 +7069,7 @@
   },
   {
     "id": "de:speaking:c1e8",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Ausbildung? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Warum wählen Jugendliche seltener eine Ausbildung? Analysieren Sie zwei Ursachen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7086,7 +7086,7 @@
   },
   {
     "id": "de:speaking:c1e9",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Studium. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Eine Universität schafft Noten ab. Welche Folgen für Leistung und Gerechtigkeit erwarten Sie?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7103,7 +7103,7 @@
   },
   {
     "id": "de:speaking:c1e10",
-    "prompt": "Analysieren Sie das Thema Geld in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Geld: Welche zwei Beziehungen verändert Geld, wenn es knapp wird?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7120,7 +7120,7 @@
   },
   {
     "id": "de:speaking:c1e11",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Wohnung? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Wie hängen Miete und politische Macht zusammen? Nennen Sie zwei Zusammenhänge.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7137,7 +7137,7 @@
   },
   {
     "id": "de:speaking:c1e12",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Stadt. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Eine Stadt enteignet leerstehenden Wohnraum. Bewerten Sie Nutzen und Risiken.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7154,7 +7154,7 @@
   },
   {
     "id": "de:speaking:c1e13",
-    "prompt": "Analysieren Sie das Thema Dorf in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Dorf: Zukunftsort oder Nostalgie? Begründen Sie mit zwei Trends.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7171,7 +7171,7 @@
   },
   {
     "id": "de:speaking:c1e14",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Umwelt? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Warum folgt auf Umweltwissen so wenig Handeln? Analysieren Sie zwei Erklärungen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7188,7 +7188,7 @@
   },
   {
     "id": "de:speaking:c1e15",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Wetter. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Ein Klimaanpassungsprogramm wird gekürzt. Welche Folgen erwarten Sie für Städte?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7205,7 +7205,7 @@
   },
   {
     "id": "de:speaking:c1e16",
-    "prompt": "Analysieren Sie das Thema Klima in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Wer trägt historische Verantwortung für den Klimawandel? Bewerten Sie zwei Positionen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7222,7 +7222,7 @@
   },
   {
     "id": "de:speaking:c1e17",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Reise? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Wann wird Reisen zu Aneignung? Diskutieren Sie mit einem Beispiel.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7239,7 +7239,7 @@
   },
   {
     "id": "de:speaking:c1e18",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Urlaub. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Ein Urlaubsort begrenzt die Bettenzahl. Bewerten Sie die Maßnahme.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7256,7 +7256,7 @@
   },
   {
     "id": "de:speaking:c1e19",
-    "prompt": "Analysieren Sie das Thema Hotel in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Was macht Gastlichkeit heute unmöglich? Nennen Sie zwei Spannungen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7273,7 +7273,7 @@
   },
   {
     "id": "de:speaking:c1e20",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Verkehr? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Wie lässt sich Mobilität gerecht finanzieren? Nennen Sie zwei Modelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7290,7 +7290,7 @@
   },
   {
     "id": "de:speaking:c1e21",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Technik. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Eine Firma automatisiert Entscheidungen. Welche Kontrollrechte brauchen Betroffene?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7307,7 +7307,7 @@
   },
   {
     "id": "de:speaking:c1e22",
-    "prompt": "Analysieren Sie das Thema Internet in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Internet: Marktplatz oder Infrastruktur? Begründen Sie mit zwei Folgen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7324,7 +7324,7 @@
   },
   {
     "id": "de:speaking:c1e23",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema sozialen Medien? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Wie verändert Aufmerksamkeit politische Öffentlichkeit? Analysieren Sie zwei Folgen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7341,7 +7341,7 @@
   },
   {
     "id": "de:speaking:c1e24",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Handy. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Eine Schule verbietet Handys vollständig. Bewerten Sie die Folgen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7358,7 +7358,7 @@
   },
   {
     "id": "de:speaking:c1e25",
-    "prompt": "Analysieren Sie das Thema Musik in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Kann Musik politisch wirken, ohne Propaganda zu sein? Nennen Sie ein Beispiel.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7375,7 +7375,7 @@
   },
   {
     "id": "de:speaking:c1e26",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Kino? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Warum sterben manche Filmgenres, andere nicht? Analysieren Sie zwei Gründe.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7392,7 +7392,7 @@
   },
   {
     "id": "de:speaking:c1e27",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Fernsehen. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Ein öffentlich-rechtlicher Sender wird privatisiert. Bewerten Sie Chancen und Risiken.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7409,7 +7409,7 @@
   },
   {
     "id": "de:speaking:c1e28",
-    "prompt": "Analysieren Sie das Thema Lesen in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Was bedeutet Lesen für Demokratie? Nennen Sie zwei Argumente.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7426,7 +7426,7 @@
   },
   {
     "id": "de:speaking:c1e29",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Kultur? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Wer entscheidet, was Kultur ist? Diskutieren Sie zwei Instanzen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7443,7 +7443,7 @@
   },
   {
     "id": "de:speaking:c1e30",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Feste. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Ein Fest wird für Touristen umgestaltet. Bewerten Sie Folgen für Einheimische.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7460,7 +7460,7 @@
   },
   {
     "id": "de:speaking:c1e31",
-    "prompt": "Analysieren Sie das Thema Essen in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Essen: Kulturelles Erbe oder Marktprodukt? Begründen Sie.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7477,7 +7477,7 @@
   },
   {
     "id": "de:speaking:c1e32",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Kochen? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Wo verschwindet Handwerk durch Convenience? Analysieren Sie zwei Folgen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7494,7 +7494,7 @@
   },
   {
     "id": "de:speaking:c1e33",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Kleidung. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Eine Firma erlaubt nur noch Firmenkleidung. Welche Folgen hat das für Identität und Gleichheit?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7511,7 +7511,7 @@
   },
   {
     "id": "de:speaking:c1e34",
-    "prompt": "Analysieren Sie das Thema Einkaufen in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Wie verändert Onlinehandel die Innenstadt? Nennen Sie zwei Mechanismen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7528,7 +7528,7 @@
   },
   {
     "id": "de:speaking:c1e35",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Freizeit? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Warum wird Erholung zur Arbeit? Analysieren Sie zwei Paradoxien.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7545,7 +7545,7 @@
   },
   {
     "id": "de:speaking:c1e36",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Bewegung. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Eine Stadt priorisiert Radwege. Bewerten Sie Gewinner und Verlierer.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7562,7 +7562,7 @@
   },
   {
     "id": "de:speaking:c1e37",
-    "prompt": "Analysieren Sie das Thema Schlaf in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Schlafmangel: Individuelles oder strukturelles Problem? Begründen Sie.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7579,7 +7579,7 @@
   },
   {
     "id": "de:speaking:c1e38",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Stress? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Warum wird Selbstoptimierung zum Zwang? Diskutieren Sie zwei Erklärungen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7596,7 +7596,7 @@
   },
   {
     "id": "de:speaking:c1e39",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Freundschaft. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Drei Freunde streiten über eine gemeinsame Rechnung. Welche Lösung wäre gerecht?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7613,7 +7613,7 @@
   },
   {
     "id": "de:speaking:c1e40",
-    "prompt": "Analysieren Sie das Thema Nachbarschaft in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Was leistet Nachbarschaft, was überfordert sie? Nennen Sie zwei Beispiele.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7630,7 +7630,7 @@
   },
   {
     "id": "de:speaking:c1e41",
-    "prompt": "Welche widerstreitenden Werte zeigt das Thema Ehrenamt? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Wann wird Ehrenamt zur Ausbeutung? Analysieren Sie zwei Kriterien.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7647,7 +7647,7 @@
   },
   {
     "id": "de:speaking:c1e42",
-    "prompt": "Entwerfen Sie ein Szenario zum Thema Politik. Welche Maßnahmen wären sinnvoll, und welche Nebenwirkungen müssten Sie begrenzen?",
+    "prompt": "Wahlalter 16: Welche zwei Folgen für Parteien und Jugendliche erwarten Sie?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7664,7 +7664,7 @@
   },
   {
     "id": "de:speaking:c1e43",
-    "prompt": "Analysieren Sie das Thema Bildung in einem kurzen Vortrag. Welche Ursachen und Folgen sind zentral, und wie bewerten Sie sie?",
+    "prompt": "Bildet Schule für Mündigkeit oder Verwertbarkeit? Bewerten Sie.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7681,7 +7681,7 @@
   },
   {
     "id": "de:speaking:c1g1",
-    "prompt": "Entwickeln Sie fünf Thesen zum Thema Gesundheit. Welche wäre am produktivsten zu prüfen, und warum?",
+    "prompt": "Welche fünf Gesundheitsannahmen würden Sie prüfen? Begründen Sie die erste.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7697,7 +7697,7 @@
   },
   {
     "id": "de:speaking:c1g2",
-    "prompt": "Analysieren Sie die Voraussetzungen zum Thema Ernährung. Welche halten der Kritik stand?",
+    "prompt": "Welche Bedingungen müssen erfüllt sein, damit Ernährungsempfehlungen wirken?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7713,7 +7713,7 @@
   },
   {
     "id": "de:speaking:c1g3",
-    "prompt": "Beschreiben Sie Kontinuität und Bruch zum Thema Sport. Was gehört zum Diskurs und was zur Wirklichkeit?",
+    "prompt": "Sport: Nennen Sie zwei Diskurse und zwei Wirklichkeiten, die auseinanderfallen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7729,7 +7729,7 @@
   },
   {
     "id": "de:speaking:c1g4",
-    "prompt": "Vergleichen Sie zwei Denktraditionen zum Thema Familie. Welche Werte stehen dahinter?",
+    "prompt": "Familie: Stellen Sie zwei Denktraditionen gegenüber und benennen Sie ihre Werte.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7745,7 +7745,7 @@
   },
   {
     "id": "de:speaking:c1g5",
-    "prompt": "Diskutieren Sie: Ist das Thema Freunde Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
+    "prompt": "Freundschaft: Warum reicht die Alternative Fortschritt/Rückschritt nicht aus?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7761,7 +7761,7 @@
   },
   {
     "id": "de:speaking:c1g6",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Arbeit, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
+    "prompt": "Arbeit: Schildern Sie ein Erlebnis, das Ihre Sicht erschüttert hat, und die Unterscheidung dahinter.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7777,7 +7777,7 @@
   },
   {
     "id": "de:speaking:c1g7",
-    "prompt": "Sie verhandeln zum Thema Schule mit Parteien, die gegensätzliche Interessen haben. Welcher Kompromiss wäre vertretbar, und zu welchem Preis?",
+    "prompt": "Schule: Sie verhandeln mit Eltern, Lehrern und Schülern. Welcher Kompromiss ist vertretbar?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7793,7 +7793,7 @@
   },
   {
     "id": "de:speaking:c1g8",
-    "prompt": "Entwerfen Sie eine politische Maßnahme zum Thema Ausbildung. Welche Nebenwirkungen müssen verhindert werden?",
+    "prompt": "Ausbildung: Welche Reform würde die Abbruchquote senken, und welche Nebenwirkung hätte sie?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7809,7 +7809,7 @@
   },
   {
     "id": "de:speaking:c1g9",
-    "prompt": "Formulieren Sie drei Forschungsfragen zum Thema Studium. Welche Methode könnte sie beantworten?",
+    "prompt": "Studium: Welche drei Fragen würden Sie zur Studienwahl untersuchen, und mit welcher Methode?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7825,7 +7825,7 @@
   },
   {
     "id": "de:speaking:c1g10",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Geld. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
+    "prompt": "Geld: Welche zwei Werte geraten in Konflikt, wenn man spart?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7841,7 +7841,7 @@
   },
   {
     "id": "de:speaking:c1g11",
-    "prompt": "Präsentieren Sie eine kritische Analyse zum Thema Wohnung. Welche Schlüsse sind belastbar und welche vorläufig?",
+    "prompt": "Wohnung: Trennen Sie belastbare Schlüsse von vorläufigen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7857,7 +7857,7 @@
   },
   {
     "id": "de:speaking:c1g12",
-    "prompt": "Benennen Sie drei Paradoxien zum Thema Stadt. Wie lassen sie sich erklären, ohne sie zu vereinfachen?",
+    "prompt": "Stadt: Warum ist die Stadt gleichzeitig offen und ausgrenzend? Nennen Sie zwei Erklärungen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7873,7 +7873,7 @@
   },
   {
     "id": "de:speaking:c1g13",
-    "prompt": "Entwickeln Sie fünf Thesen zum Thema Dorf. Welche wäre am produktivsten zu prüfen, und warum?",
+    "prompt": "Dorf: Was verschwindet zuerst, wenn junge Menschen wegziehen?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7889,7 +7889,7 @@
   },
   {
     "id": "de:speaking:c1g14",
-    "prompt": "Analysieren Sie die Voraussetzungen zum Thema Umwelt. Welche halten der Kritik stand?",
+    "prompt": "Umwelt: Welche Voraussetzungen von Umweltpolitik halten der Kritik stand?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7905,7 +7905,7 @@
   },
   {
     "id": "de:speaking:c1g15",
-    "prompt": "Beschreiben Sie Kontinuität und Bruch zum Thema Wetter. Was gehört zum Diskurs und was zur Wirklichkeit?",
+    "prompt": "Wetter: Welche zwei Beobachtungen widersprechen dem Alltagsgefühl?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7921,7 +7921,7 @@
   },
   {
     "id": "de:speaking:c1g16",
-    "prompt": "Vergleichen Sie zwei Denktraditionen zum Thema Klima. Welche Werte stehen dahinter?",
+    "prompt": "Klima: Welche zwei Werte stehen hinter der Debatte um Verantwortung?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7937,7 +7937,7 @@
   },
   {
     "id": "de:speaking:c1g17",
-    "prompt": "Diskutieren Sie: Ist das Thema Reise Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
+    "prompt": "Reise: Wann wird Reisen zur Flucht vor Verantwortung?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7953,7 +7953,7 @@
   },
   {
     "id": "de:speaking:c1g18",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Urlaub, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
+    "prompt": "Urlaub: Welche Begegnung hat Ihre Erwartung an Erholung verändert?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7969,7 +7969,7 @@
   },
   {
     "id": "de:speaking:c1g19",
-    "prompt": "Sie verhandeln zum Thema Hotel mit Parteien, die gegensätzliche Interessen haben. Welcher Kompromiss wäre vertretbar, und zu welchem Preis?",
+    "prompt": "Hotel: Sie verhandeln mit Gästen und Betreibern. Welcher Kompromiss ist vertretbar?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7985,7 +7985,7 @@
   },
   {
     "id": "de:speaking:c1g20",
-    "prompt": "Entwerfen Sie eine politische Maßnahme zum Thema Verkehr. Welche Nebenwirkungen müssen verhindert werden?",
+    "prompt": "Verkehr: Welche Maßnahme würde den Verkehr fairer machen, und wer würde verlieren?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8001,7 +8001,7 @@
   },
   {
     "id": "de:speaking:c1g21",
-    "prompt": "Formulieren Sie drei Forschungsfragen zum Thema Technik. Welche Methode könnte sie beantworten?",
+    "prompt": "Technik: Welche drei Fragen würden Sie zur Verantwortung von Algorithmen stellen?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8017,7 +8017,7 @@
   },
   {
     "id": "de:speaking:c1g22",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Internet. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
+    "prompt": "Internet: Welche zwei Werte stehen bei Netzsperren gegeneinander?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8033,7 +8033,7 @@
   },
   {
     "id": "de:speaking:c1g23",
-    "prompt": "Präsentieren Sie eine kritische Analyse zum Thema sozialen Medien. Welche Schlüsse sind belastbar und welche vorläufig?",
+    "prompt": "Soziale Medien: Trennen Sie belastbare Schlüsse von vorläufigen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8049,7 +8049,7 @@
   },
   {
     "id": "de:speaking:c1g24",
-    "prompt": "Benennen Sie drei Paradoxien zum Thema Handy. Wie lassen sie sich erklären, ohne sie zu vereinfachen?",
+    "prompt": "Handy: Warum ist das Handy gleichzeitig Werkzeug und Störung? Nennen Sie zwei Erklärungen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8065,7 +8065,7 @@
   },
   {
     "id": "de:speaking:c1g25",
-    "prompt": "Entwickeln Sie fünf Thesen zum Thema Musik. Welche wäre am produktivsten zu prüfen, und warum?",
+    "prompt": "Musik: Welche zwei Entwicklungen haben den Musikmarkt am stärksten verändert?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8081,7 +8081,7 @@
   },
   {
     "id": "de:speaking:c1g26",
-    "prompt": "Analysieren Sie die Voraussetzungen zum Thema Kino. Welche halten der Kritik stand?",
+    "prompt": "Kino: Welche Voraussetzungen von Filmkritik halten der Kritik stand?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8097,7 +8097,7 @@
   },
   {
     "id": "de:speaking:c1g27",
-    "prompt": "Beschreiben Sie Kontinuität und Bruch zum Thema Fernsehen. Was gehört zum Diskurs und was zur Wirklichkeit?",
+    "prompt": "Fernsehen: Was bleibt, wenn Streaming das lineare Programm verdrängt?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8113,7 +8113,7 @@
   },
   {
     "id": "de:speaking:c1g28",
-    "prompt": "Vergleichen Sie zwei Denktraditionen zum Thema Lesen. Welche Werte stehen dahinter?",
+    "prompt": "Lesen: Welche zwei Werte stehen hinter der Debatte um den Kanon?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8129,7 +8129,7 @@
   },
   {
     "id": "de:speaking:c1g29",
-    "prompt": "Diskutieren Sie: Ist das Thema Kultur Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
+    "prompt": "Kultur: Wann wird Kulturpolitik zur Zensur?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8145,7 +8145,7 @@
   },
   {
     "id": "de:speaking:c1g30",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Feste, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
+    "prompt": "Feste: Welches Fest hat Ihre Sicht auf Gemeinschaft verändert?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8161,7 +8161,7 @@
   },
   {
     "id": "de:speaking:c1g31",
-    "prompt": "Sie verhandeln zum Thema Essen mit Parteien, die gegensätzliche Interessen haben. Welcher Kompromiss wäre vertretbar, und zu welchem Preis?",
+    "prompt": "Essen: Sie verhandeln mit Gastronomen und Gästen. Welcher Kompromiss ist vertretbar?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8177,7 +8177,7 @@
   },
   {
     "id": "de:speaking:c1g32",
-    "prompt": "Entwerfen Sie eine politische Maßnahme zum Thema Kochen. Welche Nebenwirkungen müssen verhindert werden?",
+    "prompt": "Kochen: Welche Maßnahme würde Kantinenessen verbessern, und welche Nebenwirkung hätte sie?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8193,7 +8193,7 @@
   },
   {
     "id": "de:speaking:c1g33",
-    "prompt": "Formulieren Sie drei Forschungsfragen zum Thema Kleidung. Welche Methode könnte sie beantworten?",
+    "prompt": "Kleidung: Welche drei Fragen würden Sie zur Kleiderordnung in Schulen stellen?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8209,7 +8209,7 @@
   },
   {
     "id": "de:speaking:c1g34",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Einkaufen. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
+    "prompt": "Einkaufen: Welche zwei Werte stehen bei Rabattschlachten gegeneinander?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8225,7 +8225,7 @@
   },
   {
     "id": "de:speaking:c1g35",
-    "prompt": "Präsentieren Sie eine kritische Analyse zum Thema Freizeit. Welche Schlüsse sind belastbar und welche vorläufig?",
+    "prompt": "Freizeit: Trennen Sie belastbare Schlüsse von vorläufigen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8241,7 +8241,7 @@
   },
   {
     "id": "de:speaking:c1g36",
-    "prompt": "Benennen Sie drei Paradoxien zum Thema Bewegung. Wie lassen sie sich erklären, ohne sie zu vereinfachen?",
+    "prompt": "Bewegung: Warum sitzen Menschen trotz besseren Wissens zu viel? Nennen Sie zwei Erklärungen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8257,7 +8257,7 @@
   },
   {
     "id": "de:speaking:c1g37",
-    "prompt": "Entwickeln Sie fünf Thesen zum Thema Schlaf. Welche wäre am produktivsten zu prüfen, und warum?",
+    "prompt": "Schlaf: Welche zwei Entwicklungen haben den Schlaf in Städten verändert?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8273,7 +8273,7 @@
   },
   {
     "id": "de:speaking:c1g38",
-    "prompt": "Analysieren Sie die Voraussetzungen zum Thema Stress. Welche halten der Kritik stand?",
+    "prompt": "Stress: Welche Voraussetzungen von Stressprävention halten der Kritik stand?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8289,7 +8289,7 @@
   },
   {
     "id": "de:speaking:c1g39",
-    "prompt": "Beschreiben Sie Kontinuität und Bruch zum Thema Freundschaft. Was gehört zum Diskurs und was zur Wirklichkeit?",
+    "prompt": "Freundschaft: Was hält Freundschaften heute zusammen, was früher?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8305,7 +8305,7 @@
   },
   {
     "id": "de:speaking:c1g40",
-    "prompt": "Vergleichen Sie zwei Denktraditionen zum Thema Nachbarschaft. Welche Werte stehen dahinter?",
+    "prompt": "Nachbarschaft: Vergleichen Sie zwei Denktraditionen und ihre Werte.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8321,7 +8321,7 @@
   },
   {
     "id": "de:speaking:c1g41",
-    "prompt": "Diskutieren Sie: Ist das Thema Ehrenamt Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
+    "prompt": "Ehrenamt: Wann wird Engagement zur Pflicht? Diskutieren Sie.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8337,7 +8337,7 @@
   },
   {
     "id": "de:speaking:c1g42",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Politik, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
+    "prompt": "Politik: Welche Begegnung hat Ihr Bild von Politik verändert?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8353,7 +8353,7 @@
   },
   {
     "id": "de:speaking:c1g43",
-    "prompt": "Sie verhandeln zum Thema Bildung mit Parteien, die gegensätzliche Interessen haben. Welcher Kompromiss wäre vertretbar, und zu welchem Preis?",
+    "prompt": "Bildung: Sie verhandeln mit Eltern, Lehrern und Politik. Welcher Kompromiss ist vertretbar?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8369,7 +8369,7 @@
   },
   {
     "id": "de:speaking:c1g44",
-    "prompt": "Entwerfen Sie eine politische Maßnahme zum Thema Sprache. Welche Nebenwirkungen müssen verhindert werden?",
+    "prompt": "Sprache: Welche Maßnahme würde Minderheitensprachen stärken, und welche Nebenwirkung hätte sie?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8385,7 +8385,7 @@
   },
   {
     "id": "de:speaking:c1g45",
-    "prompt": "Formulieren Sie drei Forschungsfragen zum Thema Migration. Welche Methode könnte sie beantworten?",
+    "prompt": "Migration: Welche drei Fragen würden Sie zur Integration stellen?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8401,7 +8401,7 @@
   },
   {
     "id": "de:speaking:c1g46",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Vielfalt. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
+    "prompt": "Vielfalt: Welche zwei Werte stehen bei Quoten gegeneinander?",
     "level": "C1",
     "curated": true,
     "track": "general",
