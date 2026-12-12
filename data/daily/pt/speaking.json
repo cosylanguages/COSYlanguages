@@ -6966,7 +6966,7 @@
   },
   {
     "id": "pt:speaking:c1e1",
-    "prompt": "Analise a saúde numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Exponha como a saúde se tornou uma questão de mérito e critique essa ideia.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -6983,7 +6983,7 @@
   },
   {
     "id": "pt:speaking:c1e2",
-    "prompt": "Que valores em conflito revela a alimentação? Desenvolva uma posição matizada.",
+    "prompt": "Que valores entram em conflito quando se regula a alimentação?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7000,7 +7000,7 @@
   },
   {
     "id": "pt:speaking:c1e3",
-    "prompt": "Desenhe um cenário sobre o desporto. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma política de desporto para todos e os seus efeitos perversos.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7017,7 +7017,7 @@
   },
   {
     "id": "pt:speaking:c1e4",
-    "prompt": "Analise a família numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise a família como instituição em transformação.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7034,7 +7034,7 @@
   },
   {
     "id": "pt:speaking:c1e5",
-    "prompt": "Que valores em conflito revela os amigos? Desenvolva uma posição matizada.",
+    "prompt": "A amizade pode ser medida? Discuta os limites da quantificação.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7051,7 +7051,7 @@
   },
   {
     "id": "pt:speaking:c1e6",
-    "prompt": "Desenhe um cenário sobre o trabalho. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma organização de trabalho com autonomia e controlo, e os seus limites.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7068,7 +7068,7 @@
   },
   {
     "id": "pt:speaking:c1e7",
-    "prompt": "Analise a escola numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise o papel da escola na reprodução das desigualdades.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7085,7 +7085,7 @@
   },
   {
     "id": "pt:speaking:c1e8",
-    "prompt": "Que valores em conflito revela a formação? Desenvolva uma posição matizada.",
+    "prompt": "Que valores estão em jogo na formação profissional?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7102,7 +7102,7 @@
   },
   {
     "id": "pt:speaking:c1e9",
-    "prompt": "Desenhe um cenário sobre os estudos. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe um sistema de bolsas e os seus efeitos perversos.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7119,7 +7119,7 @@
   },
   {
     "id": "pt:speaking:c1e10",
-    "prompt": "Analise o dinheiro numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise a função social do dinheiro.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7136,7 +7136,7 @@
   },
   {
     "id": "pt:speaking:c1e11",
-    "prompt": "Que valores em conflito revela a habitação? Desenvolva uma posição matizada.",
+    "prompt": "Que conflito de valores atravessa a habitação?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7153,7 +7153,7 @@
   },
   {
     "id": "pt:speaking:c1e12",
-    "prompt": "Desenhe um cenário sobre a cidade. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma cidade acessível e os seus custos.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7170,7 +7170,7 @@
   },
   {
     "id": "pt:speaking:c1e13",
-    "prompt": "Analise a aldeia numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise o que a aldeia representa no imaginário urbano.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7187,7 +7187,7 @@
   },
   {
     "id": "pt:speaking:c1e14",
-    "prompt": "Que valores em conflito revela o ambiente? Desenvolva uma posição matizada.",
+    "prompt": "Que valores estão em jogo na proteção do ambiente?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7204,7 +7204,7 @@
   },
   {
     "id": "pt:speaking:c1e15",
-    "prompt": "Desenhe um cenário sobre o tempo. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma política de tempo de trabalho e os seus riscos.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7221,7 +7221,7 @@
   },
   {
     "id": "pt:speaking:c1e16",
-    "prompt": "Analise o clima numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise o clima como questão de justiça.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7238,7 +7238,7 @@
   },
   {
     "id": "pt:speaking:c1e17",
-    "prompt": "Que valores em conflito revela as viagens? Desenvolva uma posição matizada.",
+    "prompt": "Que valores entram em conflito quando se viaja?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7255,7 +7255,7 @@
   },
   {
     "id": "pt:speaking:c1e18",
-    "prompt": "Desenhe um cenário sobre as férias. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe um turismo que proteja as comunidades.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7272,7 +7272,7 @@
   },
   {
     "id": "pt:speaking:c1e19",
-    "prompt": "Analise o hotel numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise a hotelaria como relação de poder.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7289,7 +7289,7 @@
   },
   {
     "id": "pt:speaking:c1e20",
-    "prompt": "Que valores em conflito revela os transportes? Desenvolva uma posição matizada.",
+    "prompt": "Que conflito de valores atravessa os transportes?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7306,7 +7306,7 @@
   },
   {
     "id": "pt:speaking:c1e21",
-    "prompt": "Desenhe um cenário sobre a tecnologia. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma política tecnológica e os seus efeitos perversos.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7323,7 +7323,7 @@
   },
   {
     "id": "pt:speaking:c1e22",
-    "prompt": "Analise a internet numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise a internet como infraestrutura política.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7340,7 +7340,7 @@
   },
   {
     "id": "pt:speaking:c1e23",
-    "prompt": "Que valores em conflito revela as redes sociais? Desenvolva uma posição matizada.",
+    "prompt": "Que valores estão em jogo nas redes sociais?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7357,7 +7357,7 @@
   },
   {
     "id": "pt:speaking:c1e24",
-    "prompt": "Desenhe um cenário sobre o telemóvel. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma regra para o telemóvel e os seus limites.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7374,7 +7374,7 @@
   },
   {
     "id": "pt:speaking:c1e25",
-    "prompt": "Analise a música numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise a música como forma de poder.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7391,7 +7391,7 @@
   },
   {
     "id": "pt:speaking:c1e26",
-    "prompt": "Que valores em conflito revela o cinema? Desenvolva uma posição matizada.",
+    "prompt": "Que valores entram em conflito no cinema?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7408,7 +7408,7 @@
   },
   {
     "id": "pt:speaking:c1e27",
-    "prompt": "Desenhe um cenário sobre a televisão. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Analise a televisão como espaço de memória coletiva.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7425,7 +7425,7 @@
   },
   {
     "id": "pt:speaking:c1e28",
-    "prompt": "Analise a leitura numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise a leitura como prática social.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7442,7 +7442,7 @@
   },
   {
     "id": "pt:speaking:c1e29",
-    "prompt": "Que valores em conflito revela a cultura? Desenvolva uma posição matizada.",
+    "prompt": "Que conflito de valores atravessa a cultura?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7459,7 +7459,7 @@
   },
   {
     "id": "pt:speaking:c1e30",
-    "prompt": "Desenhe um cenário sobre as festas. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma festa que inclua sem apagar conflitos.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7476,7 +7476,7 @@
   },
   {
     "id": "pt:speaking:c1e31",
-    "prompt": "Analise a comida numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise a comida como marcador de classe.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7493,7 +7493,7 @@
   },
   {
     "id": "pt:speaking:c1e32",
-    "prompt": "Que valores em conflito revela a cozinha? Desenvolva uma posição matizada.",
+    "prompt": "Que valores estão em jogo na cozinha?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7510,7 +7510,7 @@
   },
   {
     "id": "pt:speaking:c1e33",
-    "prompt": "Desenhe um cenário sobre a roupa. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma política de roupa e os seus limites.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7527,7 +7527,7 @@
   },
   {
     "id": "pt:speaking:c1e34",
-    "prompt": "Analise as compras numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise o consumo como forma de cidadania.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7544,7 +7544,7 @@
   },
   {
     "id": "pt:speaking:c1e35",
-    "prompt": "Que valores em conflito revela o tempo livre? Desenvolva uma posição matizada.",
+    "prompt": "Que conflito de valores atravessa o tempo livre?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7561,7 +7561,7 @@
   },
   {
     "id": "pt:speaking:c1e36",
-    "prompt": "Desenhe um cenário sobre o exercício. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma política de exercício para idosos e os seus riscos.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7578,7 +7578,7 @@
   },
   {
     "id": "pt:speaking:c1e37",
-    "prompt": "Analise o sono numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise o sono como questão social.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7595,7 +7595,7 @@
   },
   {
     "id": "pt:speaking:c1e38",
-    "prompt": "Que valores em conflito revela o stress? Desenvolva uma posição matizada.",
+    "prompt": "Que valores estão em jogo no stress?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7612,7 +7612,7 @@
   },
   {
     "id": "pt:speaking:c1e39",
-    "prompt": "Desenhe um cenário sobre a amizade. Que medidas seriam razoáveis e que efeitos secundários teriam de ser limitados?",
+    "prompt": "Desenhe uma política de amizade? Discuta os limites.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7629,7 +7629,7 @@
   },
   {
     "id": "pt:speaking:c1e40",
-    "prompt": "Analise o bairro numa breve exposição. Que causas e consequências são centrais e como as avalia?",
+    "prompt": "Analise o bairro como espaço de negociação.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7646,7 +7646,7 @@
   },
   {
     "id": "pt:speaking:c1e41",
-    "prompt": "Que valores em conflito revela o voluntariado? Desenvolva uma posição matizada.",
+    "prompt": "Que conflito de valores atravessa o voluntariado?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7663,7 +7663,7 @@
   },
   {
     "id": "pt:speaking:c1g1",
-    "prompt": "Formule cinco teses sobre a saúde. Qual seria mais produtivo testar e porquê?",
+    "prompt": "Formule cinco teses sobre a saúde. Qual testaria primeiro?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7679,7 +7679,7 @@
   },
   {
     "id": "pt:speaking:c1g2",
-    "prompt": "Analise os pressupostos da alimentação. Quais resistem à crítica?",
+    "prompt": "Analise os pressupostos da alimentação. Quais resistem?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7695,7 +7695,7 @@
   },
   {
     "id": "pt:speaking:c1g3",
-    "prompt": "Descreva continuidades e ruturas no desporto. O que pertence ao discurso e o que pertence à realidade?",
+    "prompt": "Mostre como o desporto passou de prática a espetáculo.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7711,7 +7711,7 @@
   },
   {
     "id": "pt:speaking:c1g4",
-    "prompt": "Compare duas tradições de pensamento sobre a família. Que valores as separam?",
+    "prompt": "Compare duas tradições de pensamento sobre a família.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7727,7 +7727,7 @@
   },
   {
     "id": "pt:speaking:c1g5",
-    "prompt": "Debata: os amigos é progresso ou retrocesso? Vá além da oposição.",
+    "prompt": "Debata a amizade para além da oposição.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7743,7 +7743,7 @@
   },
   {
     "id": "pt:speaking:c1g6",
-    "prompt": "Conte uma experiência sobre o trabalho que abalou a sua visão. Que distinção descobriu?",
+    "prompt": "Conte um conflito de trabalho em que descobriu uma distinção nova.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7759,7 +7759,7 @@
   },
   {
     "id": "pt:speaking:c1g7",
-    "prompt": "Negocie sobre a escola com partes de interesses opostos. Que concessão seria aceitável e a que preço?",
+    "prompt": "Negocie o currículo escolar entre famílias e professores.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7775,7 +7775,7 @@
   },
   {
     "id": "pt:speaking:c1g8",
-    "prompt": "Desenhe uma política pública sobre a formação. Que efeitos perversos devem ser evitados?",
+    "prompt": "Desenhe uma política de formação para trabalhadores mais velhos.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7791,7 +7791,7 @@
   },
   {
     "id": "pt:speaking:c1g9",
-    "prompt": "Formule três perguntas de investigação sobre os estudos. Que método poderia respondê-las?",
+    "prompt": "Que hipóteses sobre o abandono escolar ainda não foram testadas?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7807,7 +7807,7 @@
   },
   {
     "id": "pt:speaking:c1g10",
-    "prompt": "Elabore uma estratégia sobre o dinheiro. Que valores a guiam e que sacrifícios exige?",
+    "prompt": "Elabore uma estratégia financeira para uma família jovem.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7823,7 +7823,7 @@
   },
   {
     "id": "pt:speaking:c1g11",
-    "prompt": "Apresente uma análise crítica sobre a habitação. Que conclusões são sólidas e quais são provisórias?",
+    "prompt": "Analise a habitação como forma de acumulação.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7839,7 +7839,7 @@
   },
   {
     "id": "pt:speaking:c1g12",
-    "prompt": "Aponte três paradoxos sobre a cidade. Como explicá-los sem os simplificar?",
+    "prompt": "Aponte três paradoxos da cidade.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7855,7 +7855,7 @@
   },
   {
     "id": "pt:speaking:c1g13",
-    "prompt": "Formule cinco teses sobre a aldeia. Qual seria mais produtivo testar e porquê?",
+    "prompt": "Mostre como a aldeia passou de comunidade a paisagem.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7871,7 +7871,7 @@
   },
   {
     "id": "pt:speaking:c1g14",
-    "prompt": "Analise os pressupostos do ambiente. Quais resistem à crítica?",
+    "prompt": "Analise os pressupostos do ambiente.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7887,7 +7887,7 @@
   },
   {
     "id": "pt:speaking:c1g15",
-    "prompt": "Descreva continuidades e ruturas no tempo. O que pertence ao discurso e o que pertence à realidade?",
+    "prompt": "Mostre como o tempo passou de ciclo a recurso.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7903,7 +7903,7 @@
   },
   {
     "id": "pt:speaking:c1g16",
-    "prompt": "Compare duas tradições de pensamento sobre o clima. Que valores as separam?",
+    "prompt": "Compare duas tradições sobre o clima.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7919,7 +7919,7 @@
   },
   {
     "id": "pt:speaking:c1g17",
-    "prompt": "Debata: as viagens é progresso ou retrocesso? Vá além da oposição.",
+    "prompt": "Debata as viagens para além da oposição.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7935,7 +7935,7 @@
   },
   {
     "id": "pt:speaking:c1g18",
-    "prompt": "Conte uma experiência sobre as férias que abalou a sua visão. Que distinção descobriu?",
+    "prompt": "Conte umas férias em que descobriu uma distinção sobre turismo.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7951,7 +7951,7 @@
   },
   {
     "id": "pt:speaking:c1g19",
-    "prompt": "Negocie sobre o hotel com partes de interesses opostos. Que concessão seria aceitável e a que preço?",
+    "prompt": "Negocie o hotel entre interesses opostos.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7967,7 +7967,7 @@
   },
   {
     "id": "pt:speaking:c1g20",
-    "prompt": "Desenhe uma política pública sobre os transportes. Que efeitos perversos devem ser evitados?",
+    "prompt": "Desenhe transportes para aldeias isoladas.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7983,7 +7983,7 @@
   },
   {
     "id": "pt:speaking:c1g21",
-    "prompt": "Formule três perguntas de investigação sobre a tecnologia. Que método poderia respondê-las?",
+    "prompt": "Formule três perguntas de investigação sobre tecnologia.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7999,7 +7999,7 @@
   },
   {
     "id": "pt:speaking:c1g22",
-    "prompt": "Elabore uma estratégia sobre a internet. Que valores a guiam e que sacrifícios exige?",
+    "prompt": "Elabore uma estratégia para a internet e os seus valores.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8015,7 +8015,7 @@
   },
   {
     "id": "pt:speaking:c1g23",
-    "prompt": "Apresente uma análise crítica sobre as redes sociais. Que conclusões são sólidas e quais são provisórias?",
+    "prompt": "Analise as redes sociais como infraestrutura de atenção.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8031,7 +8031,7 @@
   },
   {
     "id": "pt:speaking:c1g24",
-    "prompt": "Aponte três paradoxos sobre o telemóvel. Como explicá-los sem os simplificar?",
+    "prompt": "Aponte três paradoxos do telemóvel.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8047,7 +8047,7 @@
   },
   {
     "id": "pt:speaking:c1g25",
-    "prompt": "Formule cinco teses sobre a música. Qual seria mais produtivo testar e porquê?",
+    "prompt": "Mostre como a música passou de ritual a playlist.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8063,7 +8063,7 @@
   },
   {
     "id": "pt:speaking:c1g26",
-    "prompt": "Analise os pressupostos do cinema. Quais resistem à crítica?",
+    "prompt": "Analise os pressupostos do cinema.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8079,7 +8079,7 @@
   },
   {
     "id": "pt:speaking:c1g27",
-    "prompt": "Descreva continuidades e ruturas na televisão. O que pertence ao discurso e o que pertence à realidade?",
+    "prompt": "Descreva continuidades e ruturas na televisão.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8095,7 +8095,7 @@
   },
   {
     "id": "pt:speaking:c1g28",
-    "prompt": "Compare duas tradições de pensamento sobre a leitura. Que valores as separam?",
+    "prompt": "Compare duas tradições sobre a leitura.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8111,7 +8111,7 @@
   },
   {
     "id": "pt:speaking:c1g29",
-    "prompt": "Debata: a cultura é progresso ou retrocesso? Vá além da oposição.",
+    "prompt": "Debata a cultura para além da oposição.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8127,7 +8127,7 @@
   },
   {
     "id": "pt:speaking:c1g30",
-    "prompt": "Conte uma experiência sobre as festas que abalou a sua visão. Que distinção descobriu?",
+    "prompt": "Conte uma festa em que descobriu uma distinção sobre comunidade.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8143,7 +8143,7 @@
   },
   {
     "id": "pt:speaking:c1g31",
-    "prompt": "Negocie sobre a comida com partes de interesses opostos. Que concessão seria aceitável e a que preço?",
+    "prompt": "Negocie a comida entre produtores e consumidores.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8159,7 +8159,7 @@
   },
   {
     "id": "pt:speaking:c1g32",
-    "prompt": "Desenhe uma política pública sobre a cozinha. Que efeitos perversos devem ser evitados?",
+    "prompt": "Desenhe uma política de cozinha escolar e os seus limites.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8175,7 +8175,7 @@
   },
   {
     "id": "pt:speaking:c1g33",
-    "prompt": "Formule três perguntas de investigação sobre a roupa. Que método poderia respondê-las?",
+    "prompt": "Como investigaria o impacto da moda rápida?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8191,7 +8191,7 @@
   },
   {
     "id": "pt:speaking:c1g34",
-    "prompt": "Elabore uma estratégia sobre as compras. Que valores a guiam e que sacrifícios exige?",
+    "prompt": "Elabore uma estratégia de compras para reduzir desperdício.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8207,7 +8207,7 @@
   },
   {
     "id": "pt:speaking:c1g35",
-    "prompt": "Apresente uma análise crítica sobre o tempo livre. Que conclusões são sólidas e quais são provisórias?",
+    "prompt": "Analise o tempo livre como forma de consumo.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8223,7 +8223,7 @@
   },
   {
     "id": "pt:speaking:c1g36",
-    "prompt": "Aponte três paradoxos sobre o exercício. Como explicá-los sem os simplificar?",
+    "prompt": "Aponte três paradoxos do exercício.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8239,7 +8239,7 @@
   },
   {
     "id": "pt:speaking:c1g37",
-    "prompt": "Formule cinco teses sobre o sono. Qual seria mais produtivo testar e porquê?",
+    "prompt": "Mostre como o sono passou de necessidade a performance.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8255,7 +8255,7 @@
   },
   {
     "id": "pt:speaking:c1g38",
-    "prompt": "Analise os pressupostos do stress. Quais resistem à crítica?",
+    "prompt": "Analise os pressupostos do stress.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8271,7 +8271,7 @@
   },
   {
     "id": "pt:speaking:c1g39",
-    "prompt": "Descreva continuidades e ruturas na amizade. O que pertence ao discurso e o que pertence à realidade?",
+    "prompt": "Descreva continuidades e ruturas na amizade.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8287,7 +8287,7 @@
   },
   {
     "id": "pt:speaking:c1g40",
-    "prompt": "Compare duas tradições de pensamento sobre o bairro. Que valores as separam?",
+    "prompt": "Compare duas tradições sobre o bairro.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8303,7 +8303,7 @@
   },
   {
     "id": "pt:speaking:c1g41",
-    "prompt": "Debata: o voluntariado é progresso ou retrocesso? Vá além da oposição.",
+    "prompt": "Debata o voluntariado para além da oposição.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8319,7 +8319,7 @@
   },
   {
     "id": "pt:speaking:c1g42",
-    "prompt": "Conte uma experiência sobre a política que abalou a sua visão. Que distinção descobriu?",
+    "prompt": "Conte uma experiência política que abalou a sua visão.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8335,7 +8335,7 @@
   },
   {
     "id": "pt:speaking:c1g43",
-    "prompt": "Negocie sobre a educação com partes de interesses opostos. Que concessão seria aceitável e a que preço?",
+    "prompt": "Negocie a educação entre escola pública e privada.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8351,7 +8351,7 @@
   },
   {
     "id": "pt:speaking:c1g44",
-    "prompt": "Desenhe uma política pública sobre a língua. Que efeitos perversos devem ser evitados?",
+    "prompt": "Desenhe uma política para línguas minoritárias.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8367,7 +8367,7 @@
   },
   {
     "id": "pt:speaking:c1g45",
-    "prompt": "Formule três perguntas de investigação sobre a migração. Que método poderia respondê-las?",
+    "prompt": "Que dados faltam para entender a integração de migrantes?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8383,7 +8383,7 @@
   },
   {
     "id": "pt:speaking:c1g46",
-    "prompt": "Elabore uma estratégia sobre a diversidade. Que valores a guiam e que sacrifícios exige?",
+    "prompt": "Elabore um plano de inclusão para uma empresa.",
     "level": "C1",
     "curated": true,
     "track": "general",
