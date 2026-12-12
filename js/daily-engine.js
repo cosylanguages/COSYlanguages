@@ -196,9 +196,17 @@
     }
 
     // Wheels: a deterministic daily set of prompts; the learner spins to pick one.
+    function wheelUrl(element, lang) {
+        var url = fill(element.url, { lang: lang });
+        if (!lang || lang === 'en') return url;
+        return url.replace(/\/wheels\/([^/]+)\.json$/, '/wheels/' + lang + '/$1.json');
+    }
+
     function resolveWheel(element, ctx) {
-        var url = fill(element.url, { lang: ctx.lang });
-        return fetchJSON(url).then(function (data) {
+        var fallback = fill(element.url, { lang: ctx.lang });
+        var url = wheelUrl(element, ctx.lang);
+        var request = url === fallback ? fetchJSON(url) : fetchJSON(url).catch(function () { return fetchJSON(fallback); });
+        return request.then(function (data) {
             var wanted = [ctx.band];
             if (ctx.band === 'b1' || ctx.band === 'b2') wanted.push('b1-b2');
             if (ctx.band === 'c1' || ctx.band === 'c2') wanted.push('c1-c2');
@@ -210,9 +218,13 @@
             for (var i = 0; i < size; i++) picks.push(pool[(start + i) % pool.length]);
             return card(element, {
                 id: picks[0].id,
+                title: ctx.lang !== 'en' && data.lang === ctx.lang ? (data.title || element.title) : element.title,
                 band: ctx.band,
                 headword: picks[0].prompt,
-                body: picks.length + ' prompts today',
+                follow_ups: picks[0].follow_ups || [],
+                extra: picks[0],
+                en_only: ctx.lang !== 'en' && data.lang === 'en',
+                wheel_count: picks.length,
                 wheel: picks,
                 pool_size: pool.length,
                 source: { repo: element.owner, url: url, id: picks[0].id }
@@ -350,7 +362,9 @@
             tz: opts.tz
         };
         if (element.status !== 'live') return Promise.resolve(card(element, { status: 'planned', body: element.notes }));
-        if (element.languages && element.languages.indexOf(ctx.lang) === -1)
+        // Club wheels are English-language speaking practice, so they stay available
+        // whatever target language the daily board is set to.
+        if (element.mode !== 'wheel' && element.languages && element.languages.indexOf(ctx.lang) === -1)
             return Promise.resolve(card(element, { status: 'unavailable', body: 'Not published for ' + ctx.lang }));
         if (element.mode === 'pool') return resolvePool(element, ctx);
         if (element.mode === 'calendar') return resolveCalendar(element, ctx);

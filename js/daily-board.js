@@ -26,6 +26,8 @@
         'speaking', 'writing',
         'word', 'idiom', 'verb', 'verb-prep', 'phrasal-verb',
         'fact', 'celebration', 'science', 'music', 'film',
+        'wheel-mind-matters', 'wheel-debates', 'wheel-science', 'wheel-quotes',
+        'wheel-karaoke', 'wheel-films', 'wheel-life',
         'conjugation-drill', 'preposition-drill'
     ];
 
@@ -52,6 +54,8 @@
         word: 'book', noun: 'book', adjective: 'palette', idiom: 'chat',
         verb: 'letter', 'verb-prep': 'puzzle', 'phrasal-verb': 'link',
         fact: 'fact', celebration: 'spark', science: 'fact', music: 'palette', film: 'spark',
+        'wheel-mind-matters': 'fact', 'wheel-debates': 'chat', 'wheel-science': 'fact',
+        'wheel-quotes': 'chat', 'wheel-karaoke': 'speak', 'wheel-films': 'palette', 'wheel-life': 'spark',
         'conjugation-drill': 'puzzle', 'preposition-drill': 'puzzle'
     };
 
@@ -60,10 +64,60 @@
         return '<span class="daily-board-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">' + svg + '</svg></span>';
     }
 
+    var CLUB_GROUP_LABEL = {
+        en: 'Speaking clubs', fr: 'Clubs de conversation', it: 'Club di conversazione',
+        ru: 'Разговорные клубы', el: 'Λέσχες συνομιλίας', de: 'Gesprächsclubs',
+        es: 'Clubes de conversación', pt: 'Clubes de conversa', hy: 'Զրույցի ակումբներ',
+        ka: 'საუბრის კლუბები', tt: 'Сөйләшү клублары', ba: 'Һөйләшеү клубтары',
+        cv: 'Калаҫу клубӗсем', br: 'Kluboù komz'
+    };
+
+    var PROMPTS_TODAY = {
+        en: '{n} prompts today', fr: '{n} invitations aujourd’hui', it: '{n} spunti oggi',
+        ru: '{n} вопросов на сегодня', el: '{n} προτροπές σήμερα', de: '{n} Impulse für heute',
+        es: '{n} propuestas para hoy', pt: '{n} propostas para hoje', hy: '{n} առաջարկ այսօր',
+        ka: '{n} შეთავაზება დღეს', tt: 'Бүген {n} сорау', ba: 'Бөгөн {n} һорау',
+        cv: 'Паян {n} ыйту', br: '{n} goulenn hiziv'
+    };
+
+    var FOLLOW_UPS = {
+        en: 'Follow-up questions', fr: 'Questions de suivi', it: 'Domande di follow-up',
+        ru: 'Дополнительные вопросы', el: 'Ερωτήσεις συνέχειας', de: 'Weiterführende Fragen',
+        es: 'Preguntas de seguimiento', pt: 'Perguntas de seguimento', hy: 'Հետագա հարցեր',
+        ka: 'შემდგომი კითხვები', tt: 'Өстәмә сораулар', ba: 'Өҫтәмә һорауҙар',
+        cv: 'Хушма ыйтусем', br: 'Goulennoù ouzhpenn'
+    };
+
+    var LISTEN = {
+        en: 'Listen', fr: 'Écouter', it: 'Ascolta', ru: 'Слушать', el: 'Ακρόαση',
+        de: 'Anhören', es: 'Escuchar', pt: 'Ouvir', hy: 'Լսել', ka: 'მოსმენა',
+        tt: 'Тыңлау', ba: 'Тыңлау', cv: 'Итле', br: 'Selaou'
+    };
+
+    var DONE = {
+        en: 'Done', fr: 'Fait', it: 'Fatto', ru: 'Готово', el: 'Έτοιμο',
+        de: 'Fertig', es: 'Hecho', pt: 'Concluído', hy: 'Կատարված', ka: 'შესრულებული',
+        tt: 'Булды', ba: 'Бөттө', cv: 'Пӗтернӗ', br: 'Echu'
+    };
+
+    var MARK_DONE = {
+        en: 'Mark done', fr: 'Marquer fait', it: 'Segna fatto', ru: 'Отметить', el: 'Σημείωση',
+        de: 'Als erledigt markieren', es: 'Marcar hecho', pt: 'Marcar como concluído',
+        hy: 'Նշել կատարված', ka: 'მონიშნე შესრულებული', tt: 'Билгеләү', ba: 'Билдәләү',
+        cv: 'Паллӑ тунӑ', br: 'Merkañ echu'
+    };
+
+    var OPEN_IN = {
+        en: 'Open in', fr: 'Ouvrir dans', it: 'Apri in', ru: 'Открыть в', el: 'Άνοιγμα στο',
+        de: 'Öffnen in', es: 'Abrir en', pt: 'Abrir em', hy: 'Բացել', ka: 'გახსნა',
+        tt: 'Ачу', ba: 'Асыу', cv: 'Уҫас', br: 'Digeriñ e'
+    };
+
     var GROUPS = [
         { id: 'speak', icon: 'speak', title: 'Speak & write', ids: ['speaking', 'writing'] },
         { id: 'words', icon: 'book', title: 'Words & structures', ids: ['word', 'idiom', 'verb', 'verb-prep', 'phrasal-verb'] },
         { id: 'culture', icon: 'fact', title: 'Culture & play', ids: ['fact', 'celebration', 'science', 'music', 'film'] },
+        { id: 'clubs', icon: 'chat', title: 'Speaking clubs', ids: ['wheel-mind-matters', 'wheel-debates', 'wheel-science', 'wheel-quotes', 'wheel-karaoke', 'wheel-films', 'wheel-life'] },
         { id: 'drills', icon: 'puzzle', title: 'Drills', ids: ['conjugation-drill', 'preposition-drill'] }
     ];
 
@@ -89,7 +143,7 @@
             progress: 'Daily pass', complete: 'Daily pass complete', done: 'Done', markDone: 'Mark done', listen: 'Listen', open: 'Open in',
             translation: 'Translation', tip: 'Tip', sounds: 'Sounds', followUps: 'Follow-up questions',
             loading: 'Loading today’s cards…', empty: 'No cards for this language and level yet.',
-            copied: 'Link copied', copy: 'Copy link', groups: { speak: 'Speak & write', words: 'Words & structures', pronounce: 'Pronunciation', culture: 'Culture & play', drills: 'Drills' }
+            copied: 'Link copied', copy: 'Copy link', groups: { speak: 'Speak & write', words: 'Words & structures', pronounce: 'Pronunciation', culture: 'Culture & play', clubs: 'Speaking clubs', drills: 'Drills' }
         },
         fr: {
             title: 'Aujourd’hui dans COSYlanguages', sub: 'Une seule passe quotidienne dans tout l’écosystème. Chaque carte reste dans le dépôt qui la publie.',
@@ -97,7 +151,7 @@
             progress: 'Passe quotidienne', complete: 'Passe quotidienne terminée', done: 'Fait', markDone: 'Marquer fait', listen: 'Écouter', open: 'Ouvrir dans',
             translation: 'Traduction', tip: 'Conseil', sounds: 'Sons', followUps: 'Questions de suivi',
             loading: 'Chargement des cartes du jour…', empty: 'Pas encore de cartes pour cette langue et ce niveau.',
-            copied: 'Lien copié', copy: 'Copier le lien', groups: { speak: 'Parler et écrire', words: 'Mots et structures', pronounce: 'Prononciation', culture: 'Culture et jeu', drills: 'Exercices' }
+            copied: 'Lien copié', copy: 'Copier le lien', groups: { speak: 'Parler et écrire', words: 'Mots et structures', pronounce: 'Prononciation', culture: 'Culture et jeu', clubs: 'Clubs de conversation', drills: 'Exercices' }
         },
         it: {
             title: 'Oggi in COSYlanguages', sub: 'Un unico passaggio quotidiano in tutto l’ecosistema. Ogni scheda resta nel repository che la pubblica.',
@@ -105,7 +159,7 @@
             progress: 'Pass quotidiano', complete: 'Pass quotidiano completato', done: 'Fatto', markDone: 'Segna fatto', listen: 'Ascolta', open: 'Apri in',
             translation: 'Traduzione', tip: 'Consiglio', sounds: 'Suoni', followUps: 'Domande di follow-up',
             loading: 'Caricamento delle schede di oggi…', empty: 'Nessuna scheda per questa lingua e questo livello.',
-            copied: 'Link copiato', copy: 'Copia link', groups: { speak: 'Parlare e scrivere', words: 'Parole e strutture', pronounce: 'Pronuncia', culture: 'Cultura e gioco', drills: 'Esercizi' }
+            copied: 'Link copiato', copy: 'Copia link', groups: { speak: 'Parlare e scrivere', words: 'Parole e strutture', pronounce: 'Pronuncia', culture: 'Cultura e gioco', clubs: 'Club di conversazione', drills: 'Esercizi' }
         },
         ru: {
             title: 'Сегодня в COSYlanguages', sub: 'Один ежедневный проход по всей экосистеме. Каждая карточка остаётся в своём репозитории.',
@@ -113,7 +167,7 @@
             progress: 'Дневной прогресс', complete: 'Дневной прогресс завершён', done: 'Готово', markDone: 'Отметить', listen: 'Слушать', open: 'Открыть в',
             translation: 'Перевод', tip: 'Совет', sounds: 'Звуки', followUps: 'Дополнительные вопросы',
             loading: 'Загрузка карточек на сегодня…', empty: 'Для этого языка и уровня пока нет карточек.',
-            copied: 'Ссылка скопирована', copy: 'Копировать ссылку', groups: { speak: 'Говорение и письмо', words: 'Слова и структуры', pronounce: 'Произношение', culture: 'Культура и игра', drills: 'Упражнения' }
+            copied: 'Ссылка скопирована', copy: 'Копировать ссылку', groups: { speak: 'Говорение и письмо', words: 'Слова и структуры', pronounce: 'Произношение', culture: 'Культура и игра', clubs: 'Разговорные клубы', drills: 'Упражнения' }
         },
         el: {
             title: 'Σήμερα στο COSYlanguages', sub: 'Ένα καθημερινό πέρασμα σε όλο το οικοσύστημα. Κάθε κάρτα μένει στο αποθετήριο που τη δημοσιεύει.',
@@ -121,7 +175,7 @@
             progress: 'Ημερήσια πρόοδος', complete: 'Η ημερήσια πρόοδος ολοκληρώθηκε', done: 'Έτοιμο', markDone: 'Σημείωση', listen: 'Ακρόαση', open: 'Άνοιγμα στο',
             translation: 'Μετάφραση', tip: 'Συμβουλή', sounds: 'Ήχοι', followUps: 'Ερωτήσεις συνέχειας',
             loading: 'Φόρτωση των σημερινών καρτών…', empty: 'Δεν υπάρχουν ακόμη κάρτες για αυτή τη γλώσσα και επίπεδο.',
-            copied: 'Ο σύνδεσμος αντιγράφηκε', copy: 'Αντιγραφή συνδέσμου', groups: { speak: 'Ομιλία και γραφή', words: 'Λέξεις και δομές', pronounce: 'Προφορά', culture: 'Πολιτισμός και παιχνίδι', drills: 'Ασκήσεις' }
+            copied: 'Ο σύνδεσμος αντιγράφηκε', copy: 'Αντιγραφή συνδέσμου', groups: { speak: 'Ομιλία και γραφή', words: 'Λέξεις και δομές', pronounce: 'Προφορά', culture: 'Πολιτισμός και παιχνίδι', clubs: 'Λέσχες συνομιλίας', drills: 'Ασκήσεις' }
         }
     };
 
@@ -159,7 +213,9 @@
 
     function ownerUrl(card) {
         var render = card.render || {};
-        return HOST_URL[render.host] || HOST_URL[card.owner] || '';
+        var base = HOST_URL[render.host] || HOST_URL[card.owner] || '';
+        if (base && render.route) return base.split('#')[0].replace(/\/$/, '') + render.route;
+        return base;
     }
 
     function chip(label, value) {
@@ -184,10 +240,11 @@
         return out.length ? '<div class="daily-card-chips">' + out.join('') + '</div>' : '';
     }
 
-    function followUps(card, t) {
+    function followUps(card, t, state) {
         var list = card.follow_ups || (card.extra && card.extra.follow_ups) || [];
         if (!Array.isArray(list) || !list.length) return '';
-        return '<div class="daily-card-followups"><p>' + esc(t.followUps) + '</p><ul>' +
+        var label = FOLLOW_UPS[state.lang] || t.followUps;
+        return '<div class="daily-card-followups"><p>' + esc(label) + '</p><ul>' +
             list.map(function (q) { return '<li>' + esc(q) + '</li>'; }).join('') + '</ul></div>';
     }
 
@@ -201,6 +258,9 @@
         var level = card.level || e.level || '';
         var headword = card.headword || '';
         var body = card.body || '';
+        if (card.wheel_count) {
+            body = (PROMPTS_TODAY[state.lang] || '{n} prompts today').replace('{n}', card.wheel_count);
+        }
         var translation = card.translation || e.translation || '';
         var tip = card.tip || e.tip || '';
         var done = engine.isDone(card.element, state.dateKey, doneScope(state));
@@ -211,7 +271,7 @@
             '<div class="daily-card-top">' +
                 '<span class="daily-card-icon" aria-hidden="true">' + icon(ELEMENT_ICON[card.element] || 'fact') + '</span>' +
                 '<div class="daily-card-heading"><h3>' + esc(card.title || card.element) + '</h3><p>' + esc(card.owner || '') + '</p></div>' +
-                (level ? '<span class="daily-card-level">' + esc(level) + '</span>' : '') +
+                (level ? '<span class="daily-card-level">' + esc(level) + '</span>' : (card.en_only ? '<span class="daily-card-level" title="English">EN</span>' : '')) +
             '</div>' +
             '<div class="daily-card-body">' +
                 (headword ? '<p class="daily-card-headword">' + esc(headword) + '</p>' : '') +
@@ -219,25 +279,27 @@
                 extraChips(card, t) +
                 (translation ? '<details class="daily-card-translation"><summary>' + esc(t.translation) + '</summary><p>' + esc(translation) + '</p></details>' : '') +
                 (tip ? '<p class="daily-card-tip">' + icon('fact') + ' ' + esc(tip) + '</p>' : '') +
-                followUps(card, t) +
+                followUps(card, t, state) +
             '</div>' +
             '<div class="daily-card-actions">' +
-                (speech ? '<button type="button" class="daily-card-btn" data-listen data-speak="' + attr(speech) + '">' + icon('listen') + ' ' + esc(t.listen) + '</button>' : '') +
-                '<button type="button" class="daily-card-btn daily-card-done" data-done aria-pressed="' + String(done) + '">' + (done ? '✓ ' + esc(t.done) : '○ ' + esc(t.markDone)) + '</button>' +
-                (url ? '<a class="daily-card-link" href="' + attr(url) + '" target="_blank" rel="noopener noreferrer">' + esc(t.open) + ' ' + esc(linkOwner) + ' ↗</a>' : '') +
+                (speech ? '<button type="button" class="daily-card-btn" data-listen data-speak="' + attr(speech) + '">' + icon('listen') + ' ' + esc(LISTEN[state.lang] || t.listen) + '</button>' : '') +
+                '<button type="button" class="daily-card-btn daily-card-done" data-done aria-pressed="' + String(done) + '">' + (done ? '✓ ' + esc(DONE[state.lang] || t.done) : '○ ' + esc(MARK_DONE[state.lang] || t.markDone)) + '</button>' +
+                (url ? '<a class="daily-card-link" href="' + attr(url) + '" target="_blank" rel="noopener noreferrer">' + esc(OPEN_IN[state.lang] || t.open) + ' ' + esc(linkOwner) + ' ↗</a>' : '') +
             '</div>' +
         '</article>';
     }
 
     function groupsFor(cards, state) {
         if (state.customElements) return [{ id: 'today', icon: 'spark', title: strings(state.lang).title, cards: cards }];
+        var t = strings(state.lang);
         var used = {};
         var out = [];
         GROUPS.forEach(function (g) {
             var list = cards.filter(function (c) { return g.ids.indexOf(c.element) !== -1; });
             if (!list.length) return;
             list.forEach(function (c) { used[c.element] = true; });
-            out.push({ id: g.id, icon: g.icon, title: g.title, cards: list });
+            var title = g.id === 'clubs' ? (CLUB_GROUP_LABEL[state.lang] || t.groups.clubs) : g.title;
+            out.push({ id: g.id, icon: g.icon, title: title, cards: list });
         });
         var rest = cards.filter(function (c) { return !used[c.element]; });
         if (rest.length) out.push({ id: 'more', icon: 'spark', title: 'More today', cards: rest });
@@ -295,7 +357,7 @@
         var groups = groupsFor(state.cards, state);
         body.innerHTML = groups.map(function (g) {
             return '<section class="daily-board-group" data-group="' + attr(g.id) + '">' +
-                '<h2>' + icon(g.icon) + ' ' + esc(t.groups[g.id] || g.title) + '</h2>' +
+                '<h2>' + icon(g.icon) + ' ' + esc(g.id === 'clubs' ? g.title : (t.groups[g.id] || g.title)) + '</h2>' +
                 '<div class="daily-board-grid">' + g.cards.map(function (c) { return cardHTML(c, state); }).join('') + '</div>' +
             '</section>';
         }).join('');
@@ -313,7 +375,8 @@
             var btn = card.querySelector('[data-done]');
             if (btn) {
                 btn.setAttribute('aria-pressed', String(done));
-                btn.innerHTML = done ? '✓ ' + esc(strings(state.lang).done) : '○ ' + esc(strings(state.lang).markDone);
+                var t = strings(state.lang);
+                btn.innerHTML = done ? '✓ ' + esc(DONE[state.lang] || t.done) : '○ ' + esc(MARK_DONE[state.lang] || t.markDone);
             }
         });
     }

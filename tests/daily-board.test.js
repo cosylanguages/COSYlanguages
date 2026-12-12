@@ -4,6 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const BOARD = fs.readFileSync(path.join(__dirname, '../js/daily-board.js'), 'utf8');
+const ENGINE = fs.readFileSync(path.join(__dirname, '../js/daily-engine.js'), 'utf8');
 const DAILY_HTML = fs.readFileSync(path.join(__dirname, '../daily/index.html'), 'utf8');
 const DIRECTORY = fs.readFileSync(path.join(__dirname, '../js/daily-directory.js'), 'utf8');
 const ECOSYSTEM = fs.readFileSync(path.join(__dirname, '../js/ecosystem-strip.js'), 'utf8');
@@ -72,4 +73,24 @@ test('board done state is scoped to the selected language and level', () => {
     assert.match(BOARD, /engine\.isDone\(card\.element, state\.dateKey, doneScope\(state\)\)/);
     assert.match(BOARD, /engine\.progress\(ids, state\.dateKey, doneScope\(state\)\)/);
     assert.match(BOARD, /engine\.markDone\(id, state\.dateKey, next, doneScope\(state\)\)/);
+});
+
+test('daily board includes the seven speaking-club daily wheels', () => {
+    for (const id of ['wheel-mind-matters', 'wheel-debates', 'wheel-science', 'wheel-quotes', 'wheel-karaoke', 'wheel-films', 'wheel-life']) {
+        assert.match(BOARD, new RegExp("'" + id + "'"));
+    }
+    assert.match(BOARD, /id: 'clubs'/);
+});
+
+test('speaking-club wheels stay available for every daily-board language', () => {
+    assert.match(ENGINE, /element\.mode !== 'wheel'/);
+    assert.match(BOARD, /CLUB_GROUP_LABEL/);
+    assert.match(BOARD, /en_only/);
+});
+
+test('localized club wheels are requested with an English fallback', () => {
+    assert.match(ENGINE, /\/wheels\/.*\/\$1\.json/);
+    assert.match(ENGINE, /fetchJSON\(url\)\.catch/);
+    assert.match(BOARD, /PROMPTS_TODAY/);
+    assert.match(BOARD, /FOLLOW_UPS/);
 });
