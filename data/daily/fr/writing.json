@@ -7552,8 +7552,8 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème décrivez-vous ?",
-      "Quelle solution proposez-vous ?",
+      "Qu'est-ce qui a changé ?",
+      "Pourquoi ?",
       "Quel exemple l'illustre ?"
     ]
   },
@@ -7828,8 +7828,8 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème décrivez-vous ?",
-      "Quelle solution proposez-vous ?",
+      "Qu'est-ce qui a changé ?",
+      "Pourquoi ?",
       "Quel exemple l'illustre ?"
     ]
   },
