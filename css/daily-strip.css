@@ -380,6 +380,20 @@
     color: var(--cosy-color-sage-dark, #375742);
 }
 
+.daily-strip-journal-occasion {
+    display: inline-flex;
+    align-items: center;
+    margin: 0.45rem 0 0;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    background: var(--cosy-signal-soft, #DFFAF8);
+    color: var(--cosy-signal-ink, #087A80);
+    font-family: var(--font-sans);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
 .daily-strip-journal .daily-strip-followups {
     background: transparent;
     border-left-color: var(--cosy-signal-soft, #DFFAF8);
