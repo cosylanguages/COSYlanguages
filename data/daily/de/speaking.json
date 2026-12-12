@@ -2714,7 +2714,7 @@
   },
   {
     "id": "de:speaking:a2e1",
-    "prompt": "Stellen Sie sich vor und sprechen Sie zum Thema Gesundheit. Was ist Ihnen wichtig?",
+    "prompt": "Erzählen Sie von einem Tag, an dem Sie krank waren. Was haben Sie gemacht und wer hat Ihnen geholfen?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2731,7 +2731,7 @@
   },
   {
     "id": "de:speaking:a2e2",
-    "prompt": "Beschreiben Sie zum Thema Ernährung Ihre Erfahrung. Was haben Sie gemacht?",
+    "prompt": "Was haben Sie gestern gegessen? Beschreiben Sie Ihr Frühstück und Ihr Abendessen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2748,7 +2748,7 @@
   },
   {
     "id": "de:speaking:a2e3",
-    "prompt": "Was denken Sie zum Thema Sport? Sagen Sie Ihre Meinung mit einem Beispiel.",
+    "prompt": "Welchen Sport haben Sie als Kind gemacht? Warum haben Sie aufgehört oder weitergemacht?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2765,7 +2765,7 @@
   },
   {
     "id": "de:speaking:a2e4",
-    "prompt": "Machen Sie einen Vorschlag zum Thema Familie. Was sagen Sie?",
+    "prompt": "Beschreiben Sie ein Familienfest, das Sie gut kennen. Wer kommt und was machen Sie zusammen?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2782,7 +2782,7 @@
   },
   {
     "id": "de:speaking:a2e5",
-    "prompt": "Planen Sie etwas zum Thema Freunde. Was machen Sie zuerst und was danach?",
+    "prompt": "Erzählen Sie von einem Freund, den Sie lange kennen. Wie haben Sie sich kennengelernt?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2799,7 +2799,7 @@
   },
   {
     "id": "de:speaking:a2e6",
-    "prompt": "Stellen Sie sich vor und sprechen Sie zum Thema Arbeit. Was ist Ihnen wichtig?",
+    "prompt": "Beschreiben Sie Ihren Arbeitsweg oder Ihren Lernalltag. Was machen Sie morgens zuerst?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2816,7 +2816,7 @@
   },
   {
     "id": "de:speaking:a2e7",
-    "prompt": "Beschreiben Sie zum Thema Schule Ihre Erfahrung. Was haben Sie gemacht?",
+    "prompt": "Wie war Ihre Schule? Erzählen Sie von einem Lehrer, an den Sie sich erinnern.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "de:speaking:a2e8",
-    "prompt": "Was denken Sie zum Thema Ausbildung? Sagen Sie Ihre Meinung mit einem Beispiel.",
+    "prompt": "Welche Ausbildung haben Sie gemacht oder möchten Sie machen? Was war schwer?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2850,7 +2850,7 @@
   },
   {
     "id": "de:speaking:a2e9",
-    "prompt": "Machen Sie einen Vorschlag zum Thema Studium. Was sagen Sie?",
+    "prompt": "Was studieren Sie oder was möchten Sie studieren? Warum haben Sie dieses Fach gewählt?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2867,7 +2867,7 @@
   },
   {
     "id": "de:speaking:a2e10",
-    "prompt": "Planen Sie etwas zum Thema Geld. Was machen Sie zuerst und was danach?",
+    "prompt": "Was haben Sie letzte Woche gekauft? War es teuer oder günstig?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2884,7 +2884,7 @@
   },
   {
     "id": "de:speaking:a2e11",
-    "prompt": "Stellen Sie sich vor und sprechen Sie zum Thema Wohnung. Was ist Ihnen wichtig?",
+    "prompt": "Beschreiben Sie Ihre Wohnung und Ihr Lieblingszimmer. Was haben Sie selbst eingerichtet?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2901,7 +2901,7 @@
   },
   {
     "id": "de:speaking:a2e12",
-    "prompt": "Beschreiben Sie zum Thema Stadt Ihre Erfahrung. Was haben Sie gemacht?",
+    "prompt": "Beschreiben Sie einen Ort in Ihrer Stadt, den Sie oft besuchen. Warum gehen Sie dorthin?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2918,7 +2918,7 @@
   },
   {
     "id": "de:speaking:a2e13",
-    "prompt": "Was denken Sie zum Thema Dorf? Sagen Sie Ihre Meinung mit einem Beispiel.",
+    "prompt": "Waren Sie schon einmal auf dem Dorf? Erzählen Sie, wie es dort war.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2935,7 +2935,7 @@
   },
   {
     "id": "de:speaking:a2e14",
-    "prompt": "Machen Sie einen Vorschlag zum Thema Umwelt. Was sagen Sie?",
+    "prompt": "Was haben Sie in den letzten Wochen für die Umwelt getan? Erzählen Sie von einer Aktion.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2952,7 +2952,7 @@
   },
   {
     "id": "de:speaking:a2e15",
-    "prompt": "Planen Sie etwas zum Thema Wetter. Was machen Sie zuerst und was danach?",
+    "prompt": "Wie war das Wetter am Wochenende? Was haben Sie deshalb gemacht?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2969,7 +2969,7 @@
   },
   {
     "id": "de:speaking:a2e16",
-    "prompt": "Stellen Sie sich vor und sprechen Sie zum Thema Klima. Was ist Ihnen wichtig?",
+    "prompt": "Was bedeutet Klimawandel für Sie? Sagen Sie Ihre Meinung mit einem Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2986,7 +2986,7 @@
   },
   {
     "id": "de:speaking:a2e17",
-    "prompt": "Beschreiben Sie zum Thema Reise Ihre Erfahrung. Was haben Sie gemacht?",
+    "prompt": "Erzählen Sie von einer Reise, die Ihnen gefallen hat. Wohin sind Sie gefahren und mit wem?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3003,7 +3003,7 @@
   },
   {
     "id": "de:speaking:a2e18",
-    "prompt": "Was denken Sie zum Thema Urlaub? Sagen Sie Ihre Meinung mit einem Beispiel.",
+    "prompt": "Wie war Ihr letzter Urlaub? Was war schön und was war nicht so gut?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3020,7 +3020,7 @@
   },
   {
     "id": "de:speaking:a2e19",
-    "prompt": "Machen Sie einen Vorschlag zum Thema Hotel. Was sagen Sie?",
+    "prompt": "Beschreiben Sie ein Hotel, in dem Sie waren. Wie war das Zimmer und der Service?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3037,7 +3037,7 @@
   },
   {
     "id": "de:speaking:a2e20",
-    "prompt": "Planen Sie etwas zum Thema Verkehr. Was machen Sie zuerst und was danach?",
+    "prompt": "Wie kommen Sie normalerweise zur Arbeit oder zur Schule? Was machen Sie bei Regen?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3054,7 +3054,7 @@
   },
   {
     "id": "de:speaking:a2e21",
-    "prompt": "Stellen Sie sich vor und sprechen Sie zum Thema Technik. Was ist Ihnen wichtig?",
+    "prompt": "Welches Gerät benutzen Sie am meisten? Erklären Sie, was Sie damit machen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3071,7 +3071,7 @@
   },
   {
     "id": "de:speaking:a2e22",
-    "prompt": "Beschreiben Sie zum Thema Internet Ihre Erfahrung. Was haben Sie gemacht?",
+    "prompt": "Wie oft sind Sie im Internet? Was machen Sie dort und was möchten Sie ändern?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3088,7 +3088,7 @@
   },
   {
     "id": "de:speaking:a2e23",
-    "prompt": "Was denken Sie zum Thema sozialen Medien? Sagen Sie Ihre Meinung mit einem Beispiel.",
+    "prompt": "Welche sozialen Medien benutzen Sie? Was gefällt Ihnen und was stört Sie?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3105,7 +3105,7 @@
   },
   {
     "id": "de:speaking:a2e24",
-    "prompt": "Machen Sie einen Vorschlag zum Thema Handy. Was sagen Sie?",
+    "prompt": "Wann benutzen Sie Ihr Handy? Erzählen Sie von einer Situation, in der es geholfen hat.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3122,7 +3122,7 @@
   },
   {
     "id": "de:speaking:a2e25",
-    "prompt": "Planen Sie etwas zum Thema Musik. Was machen Sie zuerst und was danach?",
+    "prompt": "Welche Musik hören Sie, wenn Sie traurig sind? Warum hilft sie Ihnen?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3139,7 +3139,7 @@
   },
   {
     "id": "de:speaking:a2e26",
-    "prompt": "Stellen Sie sich vor und sprechen Sie zum Thema Kino. Was ist Ihnen wichtig?",
+    "prompt": "Erzählen Sie von einem Film, den Sie gesehen haben. Worum ging es und wie fanden Sie ihn?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3156,7 +3156,7 @@
   },
   {
     "id": "de:speaking:a2e27",
-    "prompt": "Beschreiben Sie zum Thema Fernsehen Ihre Erfahrung. Was haben Sie gemacht?",
+    "prompt": "Welche Sendung haben Sie zuletzt gesehen? Erzählen Sie, worum es ging.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3173,7 +3173,7 @@
   },
   {
     "id": "de:speaking:a2e28",
-    "prompt": "Was denken Sie zum Thema Lesen? Sagen Sie Ihre Meinung mit einem Beispiel.",
+    "prompt": "Was haben Sie zuletzt gelesen? War es ein Buch, eine Zeitschrift oder etwas anderes?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3190,7 +3190,7 @@
   },
   {
     "id": "de:speaking:a2e29",
-    "prompt": "Machen Sie einen Vorschlag zum Thema Kultur. Was sagen Sie?",
+    "prompt": "Was ist Kultur für Sie? Erzählen Sie von einem Museum, einem Konzert oder einem Fest.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3207,7 +3207,7 @@
   },
   {
     "id": "de:speaking:a2e30",
-    "prompt": "Planen Sie etwas zum Thema Feste. Was machen Sie zuerst und was danach?",
+    "prompt": "Welches Fest feiern Sie mit Ihrer Familie? Was machen Sie an diesem Tag?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3224,7 +3224,7 @@
   },
   {
     "id": "de:speaking:a2e31",
-    "prompt": "Stellen Sie sich vor und sprechen Sie zum Thema Essen. Was ist Ihnen wichtig?",
+    "prompt": "Was essen Sie gern zum Mittagessen? Erzählen Sie, wer es kocht und wann Sie essen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "de:speaking:a2e32",
-    "prompt": "Beschreiben Sie zum Thema Kochen Ihre Erfahrung. Was haben Sie gemacht?",
+    "prompt": "Können Sie kochen? Beschreiben Sie ein Gericht, das Sie gut machen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3258,7 +3258,7 @@
   },
   {
     "id": "de:speaking:a2e33",
-    "prompt": "Was denken Sie zum Thema Kleidung? Sagen Sie Ihre Meinung mit einem Beispiel.",
+    "prompt": "Was tragen Sie gern? Beschreiben Sie Ihre Lieblingskleidung und wann Sie sie tragen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3275,7 +3275,7 @@
   },
   {
     "id": "de:speaking:a2e34",
-    "prompt": "Machen Sie einen Vorschlag zum Thema Einkaufen. Was sagen Sie?",
+    "prompt": "Wo kaufen Sie Kleidung oder Lebensmittel? Warum gehen Sie gerade dorthin?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3292,7 +3292,7 @@
   },
   {
     "id": "de:speaking:a2e35",
-    "prompt": "Planen Sie etwas zum Thema Freizeit. Was machen Sie zuerst und was danach?",
+    "prompt": "Was machen Sie am liebsten in Ihrer Freizeit? Erzählen Sie von einem schönen Tag.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3309,7 +3309,7 @@
   },
   {
     "id": "de:speaking:a2e36",
-    "prompt": "Stellen Sie sich vor und sprechen Sie zum Thema Bewegung. Was ist Ihnen wichtig?",
+    "prompt": "Was machen Sie, um fit zu bleiben? Erzählen Sie von Ihrer Bewegung diese Woche.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3326,7 +3326,7 @@
   },
   {
     "id": "de:speaking:a2e37",
-    "prompt": "Beschreiben Sie zum Thema Schlaf Ihre Erfahrung. Was haben Sie gemacht?",
+    "prompt": "Wie schlafen Sie normalerweise? Was machen Sie, wenn Sie nicht schlafen können?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3343,7 +3343,7 @@
   },
   {
     "id": "de:speaking:a2g1",
-    "prompt": "Nennen Sie fünf Ideen zum Thema Gesundheit. Welche möchten Sie ausprobieren und warum?",
+    "prompt": "Was bedeutet Gesundheit für Sie? Nennen Sie zwei Dinge, die Sie für Ihre Gesundheit tun.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3359,7 +3359,7 @@
   },
   {
     "id": "de:speaking:a2g2",
-    "prompt": "Was sind die wichtigsten Gründe zum Thema Ernährung? Erklären Sie zwei.",
+    "prompt": "Was essen Sie gern und was mögen Sie nicht? Erklären Sie Ihre Wahl mit einem Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3375,7 +3375,7 @@
   },
   {
     "id": "de:speaking:a2g3",
-    "prompt": "Beschreiben Sie Ihre Erfahrung zum Thema Sport. Was hat sich verändert?",
+    "prompt": "Welchen Sport mögen Sie? Sagen Sie, ob Sie ihn selbst machen oder im Fernsehen sehen.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3391,7 +3391,7 @@
   },
   {
     "id": "de:speaking:a2g4",
-    "prompt": "Vergleichen Sie zwei Meinungen zum Thema Familie. Welche finden Sie besser und warum?",
+    "prompt": "Wie wichtig ist Familie für Sie? Erzählen Sie von einer schönen gemeinsamen Zeit.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3407,7 +3407,7 @@
   },
   {
     "id": "de:speaking:a2g5",
-    "prompt": "Manche sagen, das Thema Freunde ist sehr wichtig. Was denken Sie?",
+    "prompt": "Was macht einen guten Freund aus? Nennen Sie zwei Eigenschaften und ein Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3423,7 +3423,7 @@
   },
   {
     "id": "de:speaking:a2g6",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Arbeit. Was haben Sie daraus gelernt?",
+    "prompt": "Was gefällt Ihnen an Ihrer Arbeit oder Ihrem Kurs? Was würden Sie gern ändern?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3439,7 +3439,7 @@
   },
   {
     "id": "de:speaking:a2g7",
-    "prompt": "Sie möchten jemanden zum Thema Schule überzeugen. Welches Argument nennen Sie zuerst?",
+    "prompt": "Was haben Sie in der Schule gelernt, das Sie heute noch brauchen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3455,7 +3455,7 @@
   },
   {
     "id": "de:speaking:a2g8",
-    "prompt": "Sie haben ein Problem zum Thema Ausbildung. Was tun Sie zuerst und warum?",
+    "prompt": "Was ist Ihnen in einer Ausbildung wichtig: Praxis oder Theorie? Sagen Sie Ihre Meinung.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3471,7 +3471,7 @@
   },
   {
     "id": "de:speaking:a2g9",
-    "prompt": "Stellen Sie drei Fragen zum Thema Studium. Welche Antwort möchten Sie hören?",
+    "prompt": "Möchten Sie studieren? Warum oder warum nicht?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3487,7 +3487,7 @@
   },
   {
     "id": "de:speaking:a2g10",
-    "prompt": "Planen Sie etwas zum Thema Geld. Was brauchen Sie und wann machen Sie es?",
+    "prompt": "Wofür geben Sie gern Geld aus? Wofür geben Sie kein Geld aus?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3503,7 +3503,7 @@
   },
   {
     "id": "de:speaking:a2g11",
-    "prompt": "Präsentieren Sie Ihre Meinung zum Thema Wohnung. Nennen Sie zwei Gründe. Warum ist das so?",
+    "prompt": "Wie möchten Sie wohnen? Beschreiben Sie Ihre Traumwohnung.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3519,7 +3519,7 @@
   },
   {
     "id": "de:speaking:a2g12",
-    "prompt": "Nennen Sie drei Probleme zum Thema Stadt. Welches ist am wichtigsten und warum?",
+    "prompt": "Was ist in Ihrer Stadt besser als auf dem Dorf? Nennen Sie zwei Dinge.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3535,7 +3535,7 @@
   },
   {
     "id": "de:speaking:a2g13",
-    "prompt": "Nennen Sie fünf Ideen zum Thema Dorf. Welche möchten Sie ausprobieren und warum?",
+    "prompt": "Was ist auf dem Dorf besser als in der Stadt? Nennen Sie zwei Dinge.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3551,7 +3551,7 @@
   },
   {
     "id": "de:speaking:a2g14",
-    "prompt": "Was sind die wichtigsten Gründe zum Thema Umwelt? Erklären Sie zwei.",
+    "prompt": "Welche Umweltidee finden Sie am besten? Erklären Sie, warum sie helfen kann.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3567,7 +3567,7 @@
   },
   {
     "id": "de:speaking:a2g15",
-    "prompt": "Beschreiben Sie Ihre Erfahrung zum Thema Wetter. Was hat sich verändert?",
+    "prompt": "Welches Wetter mögen Sie am liebsten? Warum?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3583,7 +3583,7 @@
   },
   {
     "id": "de:speaking:a2g16",
-    "prompt": "Vergleichen Sie zwei Meinungen zum Thema Klima. Welche finden Sie besser und warum?",
+    "prompt": "Was denken Sie über den Klimawandel? Was sollte die Politik tun?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3599,7 +3599,7 @@
   },
   {
     "id": "de:speaking:a2g17",
-    "prompt": "Manche sagen, das Thema Reise ist sehr wichtig. Was denken Sie?",
+    "prompt": "Wohin möchten Sie reisen? Was möchten Sie dort sehen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3615,7 +3615,7 @@
   },
   {
     "id": "de:speaking:a2g18",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Urlaub. Was haben Sie daraus gelernt?",
+    "prompt": "Was ist ein guter Urlaub für Sie: Strand, Berge oder Stadt? Warum?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3631,7 +3631,7 @@
   },
   {
     "id": "de:speaking:a2g19",
-    "prompt": "Sie möchten jemanden zum Thema Hotel überzeugen. Welches Argument nennen Sie zuerst?",
+    "prompt": "Wie war Ihr letztes Hotelzimmer? Was hat Ihnen gefallen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3647,7 +3647,7 @@
   },
   {
     "id": "de:speaking:a2g20",
-    "prompt": "Sie haben ein Problem zum Thema Verkehr. Was tun Sie zuerst und warum?",
+    "prompt": "Wie ist der Verkehr in Ihrer Stadt? Was könnte besser sein?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3663,7 +3663,7 @@
   },
   {
     "id": "de:speaking:a2g21",
-    "prompt": "Stellen Sie drei Fragen zum Thema Technik. Welche Antwort möchten Sie hören?",
+    "prompt": "Welche Technik möchten Sie nicht mehr benutzen? Warum?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3679,7 +3679,7 @@
   },
   {
     "id": "de:speaking:a2g22",
-    "prompt": "Planen Sie etwas zum Thema Internet. Was brauchen Sie und wann machen Sie es?",
+    "prompt": "Wie hat das Internet Ihr Leben verändert? Nennen Sie ein Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3695,7 +3695,7 @@
   },
   {
     "id": "de:speaking:a2g23",
-    "prompt": "Präsentieren Sie Ihre Meinung zum Thema sozialen Medien. Nennen Sie zwei Gründe. Warum ist das so?",
+    "prompt": "Sind soziale Medien gut oder schlecht? Sagen Sie Ihre Meinung mit einem Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3711,7 +3711,7 @@
   },
   {
     "id": "de:speaking:a2g24",
-    "prompt": "Nennen Sie drei Probleme zum Thema Handy. Welches ist am wichtigsten und warum?",
+    "prompt": "Was macht Ihr Handy alles? Was können Sie ohne Handy nicht machen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3727,7 +3727,7 @@
   },
   {
     "id": "de:speaking:a2g25",
-    "prompt": "Nennen Sie fünf Ideen zum Thema Musik. Welche möchten Sie ausprobieren und warum?",
+    "prompt": "Welche Musik mögen Sie? Wann hören Sie sie und warum?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3743,7 +3743,7 @@
   },
   {
     "id": "de:speaking:a2g26",
-    "prompt": "Was sind die wichtigsten Gründe zum Thema Kino? Erklären Sie zwei.",
+    "prompt": "Gehen Sie gern ins Kino? Warum oder warum nicht?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3759,7 +3759,7 @@
   },
   {
     "id": "de:speaking:a2g27",
-    "prompt": "Beschreiben Sie Ihre Erfahrung zum Thema Fernsehen. Was hat sich verändert?",
+    "prompt": "Sehen Sie lieber kurze Videos oder lange Filme? Warum?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3775,7 +3775,7 @@
   },
   {
     "id": "de:speaking:a2g28",
-    "prompt": "Vergleichen Sie zwei Meinungen zum Thema Lesen. Welche finden Sie besser und warum?",
+    "prompt": "Lesen Sie lieber Bücher oder Zeitschriften? Warum?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3791,7 +3791,7 @@
   },
   {
     "id": "de:speaking:a2g29",
-    "prompt": "Manche sagen, das Thema Kultur ist sehr wichtig. Was denken Sie?",
+    "prompt": "Welches kulturelle Erlebnis hatten Sie zuletzt? Beschreiben Sie es.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3807,7 +3807,7 @@
   },
   {
     "id": "de:speaking:a2g30",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Feste. Was haben Sie daraus gelernt?",
+    "prompt": "Welches Fest ist Ihnen wichtig? Wie feiern Sie es?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3823,7 +3823,7 @@
   },
   {
     "id": "de:speaking:a2g31",
-    "prompt": "Sie möchten jemanden zum Thema Essen überzeugen. Welches Argument nennen Sie zuerst?",
+    "prompt": "Was ist Ihr Lieblingsessen? Können Sie es selbst kochen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3839,7 +3839,7 @@
   },
   {
     "id": "de:speaking:a2g32",
-    "prompt": "Sie haben ein Problem zum Thema Kochen. Was tun Sie zuerst und warum?",
+    "prompt": "Was kochen Sie oft? Erklären Sie kurz, wie Sie es machen.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3855,7 +3855,7 @@
   },
   {
     "id": "de:speaking:a2g33",
-    "prompt": "Stellen Sie drei Fragen zum Thema Kleidung. Welche Antwort möchten Sie hören?",
+    "prompt": "Was tragen Sie gern und was tragen Sie nie? Warum?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3871,7 +3871,7 @@
   },
   {
     "id": "de:speaking:a2g34",
-    "prompt": "Planen Sie etwas zum Thema Einkaufen. Was brauchen Sie und wann machen Sie es?",
+    "prompt": "Kaufen Sie lieber im Geschäft oder im Internet? Warum?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3887,7 +3887,7 @@
   },
   {
     "id": "de:speaking:a2g35",
-    "prompt": "Präsentieren Sie Ihre Meinung zum Thema Freizeit. Nennen Sie zwei Gründe. Warum ist das so?",
+    "prompt": "Was machen Sie am Wochenende gern? Mit wem?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3903,7 +3903,7 @@
   },
   {
     "id": "de:speaking:a2g36",
-    "prompt": "Nennen Sie drei Probleme zum Thema Bewegung. Welches ist am wichtigsten und warum?",
+    "prompt": "Wie viel Bewegung brauchen Sie? Was machen Sie, um sich zu bewegen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3919,7 +3919,7 @@
   },
   {
     "id": "de:speaking:a2g37",
-    "prompt": "Nennen Sie fünf Ideen zum Thema Schlaf. Welche möchten Sie ausprobieren und warum?",
+    "prompt": "Wie wichtig ist Schlaf für Sie? Was machen Sie vor dem Schlafen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3935,7 +3935,7 @@
   },
   {
     "id": "de:speaking:a2g38",
-    "prompt": "Was sind die wichtigsten Gründe zum Thema Stress? Erklären Sie zwei.",
+    "prompt": "Was macht Ihnen Stress? Wie gehen Sie damit um?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3951,7 +3951,7 @@
   },
   {
     "id": "de:speaking:a2g39",
-    "prompt": "Beschreiben Sie Ihre Erfahrung zum Thema Freundschaft. Was hat sich verändert?",
+    "prompt": "Was ist Freundschaft für Sie? Erzählen Sie von einem guten Freund.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3967,7 +3967,7 @@
   },
   {
     "id": "de:speaking:a2g40",
-    "prompt": "Vergleichen Sie zwei Meinungen zum Thema Nachbarschaft. Welche finden Sie besser und warum?",
+    "prompt": "Wie wichtig sind Nachbarn? Helfen Sie einander?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3983,7 +3983,7 @@
   },
   {
     "id": "de:speaking:a2g41",
-    "prompt": "Manche sagen, das Thema Ehrenamt ist sehr wichtig. Was denken Sie?",
+    "prompt": "Würden Sie ein Ehrenamt machen? Was würden Sie gern machen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3999,7 +3999,7 @@
   },
   {
     "id": "de:speaking:a2g42",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Politik. Was haben Sie daraus gelernt?",
+    "prompt": "Interessieren Sie sich für Politik? Warum oder warum nicht?",
     "level": "A2",
     "curated": true,
     "track": "general",
