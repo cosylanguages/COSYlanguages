@@ -5483,7 +5483,7 @@
   },
   {
     "id": "de:speaking:b2e1",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Gesundheit. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Ist Gesundheit eine private oder eine öffentliche Aufgabe? Nennen Sie zwei Folgen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5500,7 +5500,7 @@
   },
   {
     "id": "de:speaking:b2e2",
-    "prompt": "Was spricht für und gegen das Thema Ernährung? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Ernährung zwischen Genuss und Verantwortung: Entwickeln Sie eine differenzierte Position.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5517,7 +5517,7 @@
   },
   {
     "id": "de:speaking:b2e3",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Sport. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Ein Sportverein verliert Mitglieder. Welche Maßnahmen wären sinnvoll, welche Risiken entstehen?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5534,7 +5534,7 @@
   },
   {
     "id": "de:speaking:b2e4",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Familie. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Wie verändert sich Familie in Ihrer Gesellschaft? Nennen Sie Ursachen und bewerten Sie zwei Folgen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5551,7 +5551,7 @@
   },
   {
     "id": "de:speaking:b2e5",
-    "prompt": "Was spricht für und gegen das Thema Freunde? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Sind Freunde eine Ressource oder eine Verpflichtung? Wägen Sie ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5568,7 +5568,7 @@
   },
   {
     "id": "de:speaking:b2e6",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Arbeit. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Vier-Tage-Woche in Ihrem Betrieb. Welche Chancen und Risiken sehen Sie?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5585,7 +5585,7 @@
   },
   {
     "id": "de:speaking:b2e7",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Schule. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Was leistet Schule, was überfordert sie? Bewerten Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5602,7 +5602,7 @@
   },
   {
     "id": "de:speaking:b2e8",
-    "prompt": "Was spricht für und gegen das Thema Ausbildung? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Ausbildung oder Akademisierung: Welchen Weg sollte die Politik fördern? Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5619,7 +5619,7 @@
   },
   {
     "id": "de:speaking:b2e9",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Studium. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Studiengebühren werden eingeführt. Welche Folgen erwarten Sie, welche Maßnahmen mildern sie?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5636,7 +5636,7 @@
   },
   {
     "id": "de:speaking:b2e10",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Geld. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Geld: Tabu oder Werkzeug? Begründen Sie Ihre Sicht mit zwei Beispielen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5653,7 +5653,7 @@
   },
   {
     "id": "de:speaking:b2e11",
-    "prompt": "Was spricht für und gegen das Thema Wohnung? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Wie beeinflusst Wohnen die Chancen von Menschen? Nennen Sie zwei Mechanismen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5670,7 +5670,7 @@
   },
   {
     "id": "de:speaking:b2e12",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Stadt. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Eine Stadt will Autos aus dem Zentrum verbannen. Bewerten Sie Chancen und Risiken.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5687,7 +5687,7 @@
   },
   {
     "id": "de:speaking:b2e13",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Dorf. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Hat das Dorf eine Zukunft? Begründen Sie mit zwei Trends.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5704,7 +5704,7 @@
   },
   {
     "id": "de:speaking:b2e14",
-    "prompt": "Was spricht für und gegen das Thema Umwelt? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Umweltschutz zwischen Verzicht und Innovation: Welche Strategie überzeugt Sie?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5721,7 +5721,7 @@
   },
   {
     "id": "de:speaking:b2e15",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Wetter. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Ein Extremwetterereignis trifft Ihre Region. Welche Maßnahmen wären sinnvoll?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5738,7 +5738,7 @@
   },
   {
     "id": "de:speaking:b2e16",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Klima. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Wer trägt die Verantwortung für den Klimawandel? Bewerten Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5755,7 +5755,7 @@
   },
   {
     "id": "de:speaking:b2e17",
-    "prompt": "Was spricht für und gegen das Thema Reise? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Reisen zwischen Bildung und Belastung: Entwickeln Sie eine differenzierte Position.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5772,7 +5772,7 @@
   },
   {
     "id": "de:speaking:b2e18",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Urlaub. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Ein Urlaubsort leidet unter Massentourismus. Welche Lösung schlagen Sie vor?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5789,7 +5789,7 @@
   },
   {
     "id": "de:speaking:b2e19",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Hotel. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Was macht ein Hotel zukunftsfähig? Nennen Sie zwei Kriterien.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5806,7 +5806,7 @@
   },
   {
     "id": "de:speaking:b2e20",
-    "prompt": "Was spricht für und gegen das Thema Verkehr? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Verkehrswende: Was spricht dafür, was dagegen? Entwickeln Sie eine Position.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5823,7 +5823,7 @@
   },
   {
     "id": "de:speaking:b2e21",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Technik. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Eine Firma führt Überwachungstechnik ein. Bewerten Sie Nutzen und Risiken.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5840,7 +5840,7 @@
   },
   {
     "id": "de:speaking:b2e22",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Internet. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Ist das Internet ein öffentlicher Raum? Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5857,7 +5857,7 @@
   },
   {
     "id": "de:speaking:b2e23",
-    "prompt": "Was spricht für und gegen das Thema sozialen Medien? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Soziale Medien zwischen Demokratie und Kommerz: Wägen Sie zwei Perspektiven ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5874,7 +5874,7 @@
   },
   {
     "id": "de:speaking:b2e24",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Handy. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Handys werden in Schulen verboten. Welche Folgen erwarten Sie?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5891,7 +5891,7 @@
   },
   {
     "id": "de:speaking:b2e25",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Musik. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Kann Musik politisch sein? Nennen Sie ein Beispiel.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5908,7 +5908,7 @@
   },
   {
     "id": "de:speaking:b2e26",
-    "prompt": "Was spricht für und gegen das Thema Kino? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Kino zwischen Kunst und Markt: Entwickeln Sie eine differenzierte Position.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5925,7 +5925,7 @@
   },
   {
     "id": "de:speaking:b2e27",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Fernsehen. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Ein öffentlich-rechtlicher Sender verliert Geld. Welche Maßnahmen wären sinnvoll?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5942,7 +5942,7 @@
   },
   {
     "id": "de:speaking:b2e28",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Lesen. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Warum lesen manche Menschen nicht? Nennen Sie Ursachen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5959,7 +5959,7 @@
   },
   {
     "id": "de:speaking:b2e29",
-    "prompt": "Was spricht für und gegen das Thema Kultur? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Kultur zwischen Pflicht und Luxus: Wägen Sie ab und bewerten Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5976,7 +5976,7 @@
   },
   {
     "id": "de:speaking:b2e30",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Feste. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Ein Stadtfest wird kommerzialisiert. Welche Folgen sehen Sie?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5993,7 +5993,7 @@
   },
   {
     "id": "de:speaking:b2e31",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Essen. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Was bedeutet Essen für die Identität? Nennen Sie zwei Beispiele.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6010,7 +6010,7 @@
   },
   {
     "id": "de:speaking:b2e32",
-    "prompt": "Was spricht für und gegen das Thema Kochen? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Kochen zwischen Tradition und Convenience: Entwickeln Sie eine Position.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6027,7 +6027,7 @@
   },
   {
     "id": "de:speaking:b2e33",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Kleidung. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Eine Schule führt Schuluniformen ein. Bewerten Sie Chancen und Risiken.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6044,7 +6044,7 @@
   },
   {
     "id": "de:speaking:b2e34",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Einkaufen. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Wie verändert Onlinehandel die Innenstädte? Bewerten Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6061,7 +6061,7 @@
   },
   {
     "id": "de:speaking:b2e35",
-    "prompt": "Was spricht für und gegen das Thema Freizeit? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Freizeit zwischen Erholung und Leistungsdruck: Wägen Sie ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6078,7 +6078,7 @@
   },
   {
     "id": "de:speaking:b2e36",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Bewegung. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Eine Stadt baut Radwege auf Kosten von Parkplätzen. Bewerten Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6095,7 +6095,7 @@
   },
   {
     "id": "de:speaking:b2e37",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Schlaf. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Ist Schlafmangel ein gesellschaftliches Problem? Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6112,7 +6112,7 @@
   },
   {
     "id": "de:speaking:b2e38",
-    "prompt": "Was spricht für und gegen das Thema Stress? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Stress zwischen individueller Verantwortung und Arbeitsbedingungen: Entwickeln Sie eine Position.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6129,7 +6129,7 @@
   },
   {
     "id": "de:speaking:b2e39",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Freundschaft. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Ein Freundschaftsnetzwerk zerbricht an einem Streit. Welche Lösung schlagen Sie vor?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6146,7 +6146,7 @@
   },
   {
     "id": "de:speaking:b2e40",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Nachbarschaft. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Was leistet Nachbarschaft in Krisen? Nennen Sie zwei Beispiele.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6163,7 +6163,7 @@
   },
   {
     "id": "de:speaking:b2e41",
-    "prompt": "Was spricht für und gegen das Thema Ehrenamt? Entwickeln Sie eine differenzierte Position.",
+    "prompt": "Ehrenamt zwischen Engagement und Ausbeutung: Wägen Sie ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6180,7 +6180,7 @@
   },
   {
     "id": "de:speaking:b2e42",
-    "prompt": "Beschreiben Sie ein Szenario zum Thema Politik. Welche Maßnahmen wären sinnvoll und welche Risiken bestehen?",
+    "prompt": "Szenario: Eine Regierung senkt das Wahlalter. Bewerten Sie Chancen und Risiken.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6197,7 +6197,7 @@
   },
   {
     "id": "de:speaking:b2e43",
-    "prompt": "Halten Sie einen kurzen Vortrag zum Thema Bildung. Nennen Sie Ursachen, Folgen und Ihre Bewertung.",
+    "prompt": "Halten Sie einen Kurzvortrag: Bildet Schule für das Leben oder für Prüfungen? Bewerten Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6214,7 +6214,7 @@
   },
   {
     "id": "de:speaking:b2g1",
-    "prompt": "Entwickeln Sie fünf Hypothesen zum Thema Gesundheit. Welche wäre am interessantesten zu prüfen?",
+    "prompt": "Nennen Sie fünf Gesundheitsmythen. Welchen würden Sie zuerst widerlegen?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6230,7 +6230,7 @@
   },
   {
     "id": "de:speaking:b2g2",
-    "prompt": "Analysieren Sie die Ursachen zum Thema Ernährung. Welche Ursache wird oft übersehen?",
+    "prompt": "Warum ernähren sich manche Menschen schlechter, obwohl sie es besser wissen? Nennen Sie zwei Erklärungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6246,7 +6246,7 @@
   },
   {
     "id": "de:speaking:b2g3",
-    "prompt": "Beschreiben Sie den Wandel zum Thema Sport. Was ist geblieben und was hat sich verändert?",
+    "prompt": "Wie hat sich der Sport in den letzten zwanzig Jahren verändert? Nennen Sie zwei Entwicklungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6262,7 +6262,7 @@
   },
   {
     "id": "de:speaking:b2g4",
-    "prompt": "Vergleichen Sie zwei Positionen zum Thema Familie. Welche Werte stehen dahinter?",
+    "prompt": "Zwei Familienmodelle im Vergleich: Welche Werte priorisieren sie?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6278,7 +6278,7 @@
   },
   {
     "id": "de:speaking:b2g5",
-    "prompt": "Diskutieren Sie: Ist das Thema Freunde eher Chance oder Risiko? Begründen Sie differenziert.",
+    "prompt": "Kann Freundschaft zur Belastung werden? Erklären Sie mit einem Beispiel.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6294,7 +6294,7 @@
   },
   {
     "id": "de:speaking:b2g6",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Arbeit, das Ihre Sicht verändert hat. Was war der Auslöser?",
+    "prompt": "Beschreiben Sie eine Begegnung bei der Arbeit, die Ihre Haltung verändert hat.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6310,7 +6310,7 @@
   },
   {
     "id": "de:speaking:b2g7",
-    "prompt": "Sie verhandeln zum Thema Schule mit einer Person, die andere Interessen hat. Welchen Kompromiss schlagen Sie vor?",
+    "prompt": "Sie verhandeln mit der Schulleitung über kleinere Klassen. Welchen Kompromiss schlagen Sie vor?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6326,7 +6326,7 @@
   },
   {
     "id": "de:speaking:b2g8",
-    "prompt": "Entwickeln Sie eine Lösung zum Thema Ausbildung. Welche Nebenwirkungen müssen Sie beachten?",
+    "prompt": "Ein Ausbildungsbetrieb klagt über fehlende Bewerber. Welche Lösung empfehlen Sie?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6342,7 +6342,7 @@
   },
   {
     "id": "de:speaking:b2g9",
-    "prompt": "Formulieren Sie drei Forschungsfragen zum Thema Studium. Welche Methode würde sie beantworten?",
+    "prompt": "Welche drei Fragen würden Sie zur Studienwahl stellen? Welche Daten würden Sie sammeln?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6358,7 +6358,7 @@
   },
   {
     "id": "de:speaking:b2g10",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Geld. Welche Prioritäten setzen Sie und warum?",
+    "prompt": "Wie würden Sie mit unerwartetem Geld umgehen? Nennen Sie drei Prioritäten.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6374,7 +6374,7 @@
   },
   {
     "id": "de:speaking:b2g11",
-    "prompt": "Präsentieren Sie eine kritische Analyse zum Thema Wohnung. Welche Schlüsse sind sicher und welche vorläufig?",
+    "prompt": "Was erklärt die steigenden Mieten? Welche Schlüsse sind belegt, welche spekulativ?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6390,7 +6390,7 @@
   },
   {
     "id": "de:speaking:b2g12",
-    "prompt": "Benennen Sie drei Paradoxien zum Thema Stadt. Wie lassen sie sich erklären?",
+    "prompt": "Warum wachsen Städte und schrumpfen zugleich? Erklären Sie das Paradox.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6406,7 +6406,7 @@
   },
   {
     "id": "de:speaking:b2g13",
-    "prompt": "Entwickeln Sie fünf Hypothesen zum Thema Dorf. Welche wäre am interessantesten zu prüfen?",
+    "prompt": "Welche Zukunft hat das Dorf? Nennen Sie zwei Szenarien.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6422,7 +6422,7 @@
   },
   {
     "id": "de:speaking:b2g14",
-    "prompt": "Analysieren Sie die Ursachen zum Thema Umwelt. Welche Ursache wird oft übersehen?",
+    "prompt": "Warum bleibt Umweltschutz oft folgenlos? Nennen Sie zwei Ursachen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6438,7 +6438,7 @@
   },
   {
     "id": "de:speaking:b2g15",
-    "prompt": "Beschreiben Sie den Wandel zum Thema Wetter. Was ist geblieben und was hat sich verändert?",
+    "prompt": "Wie verändert der Klimawandel das Wetter in Ihrer Region? Nennen Sie zwei Beobachtungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6454,7 +6454,7 @@
   },
   {
     "id": "de:speaking:b2g16",
-    "prompt": "Vergleichen Sie zwei Positionen zum Thema Klima. Welche Werte stehen dahinter?",
+    "prompt": "Zwei Klimapolitiken im Vergleich: Welche Werte stehen dahinter?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6470,7 +6470,7 @@
   },
   {
     "id": "de:speaking:b2g17",
-    "prompt": "Diskutieren Sie: Ist das Thema Reise eher Chance oder Risiko? Begründen Sie differenziert.",
+    "prompt": "Kann Tourismus eine Region zerstören? Erklären Sie mit einem Beispiel.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6486,7 +6486,7 @@
   },
   {
     "id": "de:speaking:b2g18",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Urlaub, das Ihre Sicht verändert hat. Was war der Auslöser?",
+    "prompt": "Erzählen Sie von einer Reise, nach der Sie anders dachten.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6502,7 +6502,7 @@
   },
   {
     "id": "de:speaking:b2g19",
-    "prompt": "Sie verhandeln zum Thema Hotel mit einer Person, die andere Interessen hat. Welchen Kompromiss schlagen Sie vor?",
+    "prompt": "Sie verhandeln mit einem Hotel über eine Entschädigung. Welchen Kompromiss schlagen Sie vor?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6518,7 +6518,7 @@
   },
   {
     "id": "de:speaking:b2g20",
-    "prompt": "Entwickeln Sie eine Lösung zum Thema Verkehr. Welche Nebenwirkungen müssen Sie beachten?",
+    "prompt": "Wie lässt sich der Verkehr in einer Stadt fairer organisieren? Nennen Sie zwei Maßnahmen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6534,7 +6534,7 @@
   },
   {
     "id": "de:speaking:b2g21",
-    "prompt": "Formulieren Sie drei Forschungsfragen zum Thema Technik. Welche Methode würde sie beantworten?",
+    "prompt": "Welche drei Fragen würden Sie zur Technikfolgenabschätzung stellen? Welche Methode hilft?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6550,7 +6550,7 @@
   },
   {
     "id": "de:speaking:b2g22",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Internet. Welche Prioritäten setzen Sie und warum?",
+    "prompt": "Wie sollte ein Staat das Internet regulieren? Nennen Sie zwei Prinzipien.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6566,7 +6566,7 @@
   },
   {
     "id": "de:speaking:b2g23",
-    "prompt": "Präsentieren Sie eine kritische Analyse zum Thema sozialen Medien. Welche Schlüsse sind sicher und welche vorläufig?",
+    "prompt": "Was macht soziale Medien demokratiefähig oder demokratiegefährdend? Wägen Sie ab.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6582,7 +6582,7 @@
   },
   {
     "id": "de:speaking:b2g24",
-    "prompt": "Benennen Sie drei Paradoxien zum Thema Handy. Wie lassen sie sich erklären?",
+    "prompt": "Warum machen Handys süchtig und nützlich zugleich? Erklären Sie den Widerspruch.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6598,7 +6598,7 @@
   },
   {
     "id": "de:speaking:b2g25",
-    "prompt": "Entwickeln Sie fünf Hypothesen zum Thema Musik. Welche wäre am interessantesten zu prüfen?",
+    "prompt": "Welche fünf Musikrichtungen würden Sie erforschen? Welche Frage ist am spannendsten?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6614,7 +6614,7 @@
   },
   {
     "id": "de:speaking:b2g26",
-    "prompt": "Analysieren Sie die Ursachen zum Thema Kino. Welche Ursache wird oft übersehen?",
+    "prompt": "Warum gehen weniger Menschen ins Kino? Nennen Sie zwei Erklärungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6630,7 +6630,7 @@
   },
   {
     "id": "de:speaking:b2g27",
-    "prompt": "Beschreiben Sie den Wandel zum Thema Fernsehen. Was ist geblieben und was hat sich verändert?",
+    "prompt": "Wie verändert Streaming das Fernsehen? Nennen Sie zwei Folgen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6646,7 +6646,7 @@
   },
   {
     "id": "de:speaking:b2g28",
-    "prompt": "Vergleichen Sie zwei Positionen zum Thema Lesen. Welche Werte stehen dahinter?",
+    "prompt": "Zwei Lesekulturen im Vergleich: Welche Werte stehen dahinter?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6662,7 +6662,7 @@
   },
   {
     "id": "de:speaking:b2g29",
-    "prompt": "Diskutieren Sie: Ist das Thema Kultur eher Chance oder Risiko? Begründen Sie differenziert.",
+    "prompt": "Ist Kultur ein Menschenrecht? Begründen Sie mit zwei Argumenten.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6678,7 +6678,7 @@
   },
   {
     "id": "de:speaking:b2g30",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Feste, das Ihre Sicht verändert hat. Was war der Auslöser?",
+    "prompt": "Beschreiben Sie ein Fest, das Ihre Sicht auf Tradition verändert hat.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6694,7 +6694,7 @@
   },
   {
     "id": "de:speaking:b2g31",
-    "prompt": "Sie verhandeln zum Thema Essen mit einer Person, die andere Interessen hat. Welchen Kompromiss schlagen Sie vor?",
+    "prompt": "Sie verhandeln über ein gemeinsames Essen mit unterschiedlichen Erwartungen. Welchen Kompromiss schlagen Sie vor?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6710,7 +6710,7 @@
   },
   {
     "id": "de:speaking:b2g32",
-    "prompt": "Entwickeln Sie eine Lösung zum Thema Kochen. Welche Nebenwirkungen müssen Sie beachten?",
+    "prompt": "Warum gelingt Kochen manchmal nicht? Nennen Sie zwei Ursachen und eine Lösung.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6726,7 +6726,7 @@
   },
   {
     "id": "de:speaking:b2g33",
-    "prompt": "Formulieren Sie drei Forschungsfragen zum Thema Kleidung. Welche Methode würde sie beantworten?",
+    "prompt": "Welche drei Fragen würden Sie zur Kleidung in der Arbeitswelt stellen? Welche Methode hilft?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6742,7 +6742,7 @@
   },
   {
     "id": "de:speaking:b2g34",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Einkaufen. Welche Prioritäten setzen Sie und warum?",
+    "prompt": "Wie würden Sie nachhaltiger einkaufen? Nennen Sie drei Prioritäten.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6758,7 +6758,7 @@
   },
   {
     "id": "de:speaking:b2g35",
-    "prompt": "Präsentieren Sie eine kritische Analyse zum Thema Freizeit. Welche Schlüsse sind sicher und welche vorläufig?",
+    "prompt": "Was bedeutet Freizeit in einer Leistungsgesellschaft? Analysieren Sie zwei Widersprüche.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6774,7 +6774,7 @@
   },
   {
     "id": "de:speaking:b2g36",
-    "prompt": "Benennen Sie drei Paradoxien zum Thema Bewegung. Wie lassen sie sich erklären?",
+    "prompt": "Warum bewegen sich manche Menschen viel und andere wenig? Nennen Sie zwei Erklärungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6790,7 +6790,7 @@
   },
   {
     "id": "de:speaking:b2g37",
-    "prompt": "Entwickeln Sie fünf Hypothesen zum Thema Schlaf. Welche wäre am interessantesten zu prüfen?",
+    "prompt": "Welche fünf Schlafmythen kennen Sie? Welche halten sich am hartnäckigsten?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6806,7 +6806,7 @@
   },
   {
     "id": "de:speaking:b2g38",
-    "prompt": "Analysieren Sie die Ursachen zum Thema Stress. Welche Ursache wird oft übersehen?",
+    "prompt": "Warum ist Stress für manche produktiv und für andere zerstörerisch? Erklären Sie.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6822,7 +6822,7 @@
   },
   {
     "id": "de:speaking:b2g39",
-    "prompt": "Beschreiben Sie den Wandel zum Thema Freundschaft. Was ist geblieben und was hat sich verändert?",
+    "prompt": "Wie verändert sich Freundschaft im digitalen Zeitalter? Nennen Sie zwei Entwicklungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6838,7 +6838,7 @@
   },
   {
     "id": "de:speaking:b2g40",
-    "prompt": "Vergleichen Sie zwei Positionen zum Thema Nachbarschaft. Welche Werte stehen dahinter?",
+    "prompt": "Zwei Nachbarschaftsmodelle im Vergleich: Welche Werte stehen dahinter?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6854,7 +6854,7 @@
   },
   {
     "id": "de:speaking:b2g41",
-    "prompt": "Diskutieren Sie: Ist das Thema Ehrenamt eher Chance oder Risiko? Begründen Sie differenziert.",
+    "prompt": "Kann Ehrenamt zur Ausbeutung werden? Erklären Sie mit einem Beispiel.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6870,7 +6870,7 @@
   },
   {
     "id": "de:speaking:b2g42",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Politik, das Ihre Sicht verändert hat. Was war der Auslöser?",
+    "prompt": "Nennen Sie ein politisches Ereignis, das Ihre Haltung verändert hat, und erklären Sie warum.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6886,7 +6886,7 @@
   },
   {
     "id": "de:speaking:b2g43",
-    "prompt": "Sie verhandeln zum Thema Bildung mit einer Person, die andere Interessen hat. Welchen Kompromiss schlagen Sie vor?",
+    "prompt": "Sie verhandeln über eine Bildungsreform mit unterschiedlichen Interessen. Welchen Kompromiss schlagen Sie vor?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6902,7 +6902,7 @@
   },
   {
     "id": "de:speaking:b2g44",
-    "prompt": "Entwickeln Sie eine Lösung zum Thema Sprache. Welche Nebenwirkungen müssen Sie beachten?",
+    "prompt": "Warum lernen manche Menschen Sprachen leichter? Nennen Sie zwei Erklärungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6918,7 +6918,7 @@
   },
   {
     "id": "de:speaking:b2g45",
-    "prompt": "Formulieren Sie drei Forschungsfragen zum Thema Migration. Welche Methode würde sie beantworten?",
+    "prompt": "Was müsste eine Studie zur Migration untersuchen? Nennen Sie drei Schwerpunkte.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6934,7 +6934,7 @@
   },
   {
     "id": "de:speaking:b2g46",
-    "prompt": "Entwickeln Sie eine Strategie zum Thema Vielfalt. Welche Prioritäten setzen Sie und warum?",
+    "prompt": "Wie kann Vielfalt in einer Organisation gelingen? Nennen Sie zwei Bedingungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
