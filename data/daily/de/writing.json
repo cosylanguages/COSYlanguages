@@ -7402,7 +7402,7 @@
   },
   {
     "id": "de:writing:b2e1",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Gesundheit. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Sollte Gesundheit stärker öffentlich finanziert werden? Nennen Sie zwei Argumente und ein Gegenargument.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7426,7 +7426,7 @@
   },
   {
     "id": "de:writing:b2e2",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Ernährung. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an eine Ernährungsberatung: Sie möchten einen Termin. Schildern Sie zwei Gründe.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7450,7 +7450,7 @@
   },
   {
     "id": "de:writing:b2e3",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Sport. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht für einen Sportverein: Warum sinken die Mitgliederzahlen? Nennen Sie zwei Ursachen und zwei Maßnahmen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7474,7 +7474,7 @@
   },
   {
     "id": "de:writing:b2e4",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Familie. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Ist die Familie heute überfordert? Wägen Sie zwei Perspektiven ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7498,7 +7498,7 @@
   },
   {
     "id": "de:writing:b2e5",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Freunde. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Sind Freundschaften heute oberflächlicher? Nehmen Sie Stellung.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7522,7 +7522,7 @@
   },
   {
     "id": "de:writing:b2e6",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Arbeit. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an den Arbeitgeber: Sie möchten mobiles Arbeiten. Begründen Sie und gehen Sie auf eine Ablehnung ein.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7546,7 +7546,7 @@
   },
   {
     "id": "de:writing:b2e7",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Schule. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über ein Schulprojekt: Beschreiben Sie Ausgangslage, Ablauf und Ergebnis.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7570,7 +7570,7 @@
   },
   {
     "id": "de:writing:b2e8",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Ausbildung. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Braucht Deutschland mehr berufliche Bildung? Begründen Sie Ihre Empfehlung.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7594,7 +7594,7 @@
   },
   {
     "id": "de:writing:b2e9",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Studium. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Studiengebühren – welches Modell wäre fair? Nennen Sie zwei Kriterien.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7618,7 +7618,7 @@
   },
   {
     "id": "de:writing:b2e10",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Geld. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an eine Bank: Sie möchten einen Kredit. Erklären Sie Ihren Plan und mögliche Risiken.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7642,7 +7642,7 @@
   },
   {
     "id": "de:writing:b2e11",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Wohnung. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über den Wohnungsmarkt: Nennen Sie zwei Ursachen der Mietsteigerung und eine Maßnahme.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7666,7 +7666,7 @@
   },
   {
     "id": "de:writing:b2e12",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Stadt. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Autofreie Innenstädte – ja oder nein? Wägen Sie ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7690,7 +7690,7 @@
   },
   {
     "id": "de:writing:b2e13",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Dorf. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Hat das Dorf eine Zukunft? Vertreten Sie eine klare Position.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7714,7 +7714,7 @@
   },
   {
     "id": "de:writing:b2e14",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Umwelt. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an eine Umweltbehörde: Sie möchten ein Projekt fördern lassen. Beschreiben Sie Nutzen und Kosten.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7738,7 +7738,7 @@
   },
   {
     "id": "de:writing:b2e15",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Wetter. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über ein Extremwetterereignis: Schildern Sie Folgen und Maßnahmen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7762,7 +7762,7 @@
   },
   {
     "id": "de:writing:b2e16",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Klima. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Wer soll den Klimaschutz bezahlen? Nennen Sie zwei Modelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7786,7 +7786,7 @@
   },
   {
     "id": "de:writing:b2e17",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Reise. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Wie viel Tourismus verträgt eine Region? Diskutieren Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7810,7 +7810,7 @@
   },
   {
     "id": "de:writing:b2e18",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Urlaub. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an ein Reiseunternehmen: Sie beschweren sich über eine Reise. Schildern Sie das Problem und Ihr Ziel.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7834,7 +7834,7 @@
   },
   {
     "id": "de:writing:b2e19",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Hotel. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über ein Hotelprojekt: Beschreiben Sie Plan, Zielgruppe und Risiken.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7858,7 +7858,7 @@
   },
   {
     "id": "de:writing:b2e20",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Verkehr. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Sollte der öffentliche Verkehr kostenlos sein? Wägen Sie ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7882,7 +7882,7 @@
   },
   {
     "id": "de:writing:b2e21",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Technik. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Technik im Alltag – wo ziehen Sie die Grenze? Nennen Sie zwei Beispiele.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7906,7 +7906,7 @@
   },
   {
     "id": "de:writing:b2e22",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Internet. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an einen Internetanbieter: Sie kündigen wegen schlechter Leistung. Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7930,7 +7930,7 @@
   },
   {
     "id": "de:writing:b2e23",
-    "prompt": "Schreiben Sie einen Bericht zum Thema sozialen Medien. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über die Wirkung sozialer Medien auf Jugendliche: Nennen Sie zwei Befunde und eine Empfehlung.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7954,7 +7954,7 @@
   },
   {
     "id": "de:writing:b2e24",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Handy. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Handyverbot an Schulen – sinnvoll? Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7978,7 +7978,7 @@
   },
   {
     "id": "de:writing:b2e25",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Musik. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Darf Musik politisch sein? Nennen Sie ein Beispiel.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8002,7 +8002,7 @@
   },
   {
     "id": "de:writing:b2e26",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Kino. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an ein Kino: Sie planen eine Veranstaltung. Fragen Sie nach Konditionen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8026,7 +8026,7 @@
   },
   {
     "id": "de:writing:b2e27",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Fernsehen. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über den Wandel des Fernsehens: Nennen Sie zwei Veränderungen und eine Folge.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8050,7 +8050,7 @@
   },
   {
     "id": "de:writing:b2e28",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Lesen. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Lesen Jugendliche zu wenig? Nennen Sie Ursachen und Maßnahmen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8074,7 +8074,7 @@
   },
   {
     "id": "de:writing:b2e29",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Kultur. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Ist Kultur ein Luxus? Vertreten Sie eine Position.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8098,7 +8098,7 @@
   },
   {
     "id": "de:writing:b2e30",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Feste. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an die Stadt: Sie beantragen eine Genehmigung für ein Fest. Nennen Sie Ablauf und Sicherheitsplan.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8122,7 +8122,7 @@
   },
   {
     "id": "de:writing:b2e31",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Essen. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht: Warum greifen Jugendliche zu Fast Food? Nennen Sie zwei Ursachen und eine Gegenmaßnahme.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8146,7 +8146,7 @@
   },
   {
     "id": "de:writing:b2e32",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Kochen. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Ist Kochen eine Kulturtechnik? Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8170,7 +8170,7 @@
   },
   {
     "id": "de:writing:b2e33",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Kleidung. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Sollen Schulen Uniformen vorschreiben? Diskutieren Sie zwei Folgen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8194,7 +8194,7 @@
   },
   {
     "id": "de:writing:b2e34",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Einkaufen. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an einen Hersteller: Ein Gerät ist nach zwei Wochen defekt. Fordern Sie Reparatur oder Ersatz.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8218,7 +8218,7 @@
   },
   {
     "id": "de:writing:b2e35",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Freizeit. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über Freizeitverhalten: Nennen Sie zwei Trends und ihre Folgen.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8242,7 +8242,7 @@
   },
   {
     "id": "de:writing:b2e36",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Bewegung. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Braucht es mehr Bewegungspflichten? Wägen Sie ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8266,7 +8266,7 @@
   },
   {
     "id": "de:writing:b2e37",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Schlaf. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Ist Schlafmangel ein gesellschaftliches Problem? Nehmen Sie Stellung.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8290,7 +8290,7 @@
   },
   {
     "id": "de:writing:b2e38",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Stress. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an den Arbeitgeber: Sie bitten um eine Gefährdungsbeurteilung wegen Stress. Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8314,7 +8314,7 @@
   },
   {
     "id": "de:writing:b2e39",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Freundschaft. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über ein Freundschaftsprojekt: Beschreiben Sie Ziel, Ablauf und Wirkung.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8338,7 +8338,7 @@
   },
   {
     "id": "de:writing:b2e40",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Nachbarschaft. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Wie wichtig ist Nachbarschaft? Nennen Sie zwei Beispiele.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8362,7 +8362,7 @@
   },
   {
     "id": "de:writing:b2e41",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Ehrenamt. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Ehrenamt zwischen Engagement und Ausbeutung. Diskutieren Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8386,7 +8386,7 @@
   },
   {
     "id": "de:writing:b2e42",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Politik. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an eine Partei: Sie fordern mehr Transparenz. Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8410,7 +8410,7 @@
   },
   {
     "id": "de:writing:b2e43",
-    "prompt": "Schreiben Sie einen Bericht zum Thema Bildung. Beschreiben Sie Ausgangslage, Maßnahmen und erwartete Ergebnisse.",
+    "prompt": "Bericht über ein Bildungsprojekt: Nennen Sie Ausgangslage, Maßnahme und Ergebnis.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8434,7 +8434,7 @@
   },
   {
     "id": "de:writing:b2e44",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Sprache. Wägen Sie zwei Perspektiven ab und begründen Sie Ihre Empfehlung.",
+    "prompt": "Stellungnahme: Sollte jeder zwei Fremdsprachen lernen? Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8458,7 +8458,7 @@
   },
   {
     "id": "de:writing:b2e45",
-    "prompt": "Schreiben Sie einen Forumsbeitrag zum Thema Migration. Vertreten Sie eine klare Position und setzen Sie sich mit einer Gegenposition auseinander.",
+    "prompt": "Forumsbeitrag: Migration als Chance oder Belastung? Wägen Sie ab.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8482,7 +8482,7 @@
   },
   {
     "id": "de:writing:b2e46",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Vielfalt. Erläutern Sie Ihr Anliegen, begründen Sie es und gehen Sie auf eine mögliche Ablehnung ein.",
+    "prompt": "Formelle E-Mail an eine Stiftung: Sie bitten um Förderung für ein Vielfaltsprojekt. Erklären Sie den Bedarf.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8506,7 +8506,7 @@
   },
   {
     "id": "de:writing:b2g1",
-    "prompt": "Beschreiben Sie die Entwicklung zum Thema Gesundheit und erklären Sie, welche Faktoren sie beeinflusst haben.",
+    "prompt": "Wie hat sich die Gesundheit in Ihrer Region entwickelt? Nennen Sie zwei Ursachen und eine Folge.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8529,7 +8529,7 @@
   },
   {
     "id": "de:writing:b2g2",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Ernährung, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
+    "prompt": "Welches Essenserlebnis hat Ihre Haltung verändert? Beschreiben Sie den Moment.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8552,7 +8552,7 @@
   },
   {
     "id": "de:writing:b2g3",
-    "prompt": "Schreiben Sie einen analytischen Text zum Thema Sport. Trennen Sie Fakten, Interpretationen und offene Fragen.",
+    "prompt": "Was hat den Sport in den letzten Jahren verändert? Nennen Sie zwei Entwicklungen und eine offene Frage.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8575,7 +8575,7 @@
   },
   {
     "id": "de:writing:b2g4",
-    "prompt": "Schreiben Sie einen überzeugenden Text zum Thema Familie. Nehmen Sie das stärkste Gegenargument auf und entkräften Sie es.",
+    "prompt": "Welches Familienmodell überzeugt Sie? Nennen Sie zwei Gründe und ein Gegenargument.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8598,7 +8598,7 @@
   },
   {
     "id": "de:writing:b2g5",
-    "prompt": "Erklären Sie die Mechanismen zum Thema Freunde und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
+    "prompt": "Was hält eine Freundschaft über Jahre zusammen? Nennen Sie zwei Bedingungen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8621,7 +8621,7 @@
   },
   {
     "id": "de:writing:b2g6",
-    "prompt": "Schreiben Sie einen Leitfaden zum Thema Arbeit. Definieren Sie Kriterien, Schritte und Risiken.",
+    "prompt": "Beschreiben Sie, wie ein neuer Kollege den ersten Arbeitstag erlebt. Nennen Sie zwei Stolpersteine.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8644,7 +8644,7 @@
   },
   {
     "id": "de:writing:b2g7",
-    "prompt": "Fassen Sie eine Debatte zum Thema Schule zusammen und zeigen Sie den Kern des Konflikts.",
+    "prompt": "Schule: Welche zwei Erwartungen prallen aufeinander? Benennen Sie den Konflikt.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8667,7 +8667,7 @@
   },
   {
     "id": "de:writing:b2g8",
-    "prompt": "Schreiben Sie eine kritische Bewertung zum Thema Ausbildung. Ordnen Sie Ihre Position in bestehende Debatten ein.",
+    "prompt": "Ausbildung: Was müsste sich ändern, damit mehr Jugendliche einen Abschluss schaffen?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8690,7 +8690,7 @@
   },
   {
     "id": "de:writing:b2g9",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Studium. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
+    "prompt": "Brief an einen Freund: Warum haben Sie sich für oder gegen ein Studium entschieden?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8713,7 +8713,7 @@
   },
   {
     "id": "de:writing:b2g10",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Geld. Vertreten Sie eine Minderheitenposition und antizipieren Sie Einwände.",
+    "prompt": "Geld: Welche Regel würden Sie einführen, auch wenn sie unpopulär ist? Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8736,7 +8736,7 @@
   },
   {
     "id": "de:writing:b2g11",
-    "prompt": "Schreiben Sie eine Szene zum Thema Wohnung, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
+    "prompt": "Szene: Zwei Mitbewohner streiten über die Miete. Ein Dritter bemerkt den Denkfehler, sagt aber nichts.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8759,7 +8759,7 @@
   },
   {
     "id": "de:writing:b2g12",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Stadt. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
+    "prompt": "Tagebuch: Ein Umzug innerhalb der Stadt hat Ihre Sicht auf das Wohnen verändert.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8782,7 +8782,7 @@
   },
   {
     "id": "de:writing:b2g13",
-    "prompt": "Beschreiben Sie die Entwicklung zum Thema Dorf und erklären Sie, welche Faktoren sie beeinflusst haben.",
+    "prompt": "Dorfleben: Was ist in den letzten Jahren verschwunden, was neu entstanden?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8805,7 +8805,7 @@
   },
   {
     "id": "de:writing:b2g14",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Umwelt, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
+    "prompt": "Beschreiben Sie einen Moment, in dem Ihnen ein Umweltproblem plötzlich klar wurde.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8828,7 +8828,7 @@
   },
   {
     "id": "de:writing:b2g15",
-    "prompt": "Schreiben Sie einen analytischen Text zum Thema Wetter. Trennen Sie Fakten, Interpretationen und offene Fragen.",
+    "prompt": "Wetter: Welche zwei Veränderungen beobachten Sie, und was bleibt unklar?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8851,7 +8851,7 @@
   },
   {
     "id": "de:writing:b2g16",
-    "prompt": "Schreiben Sie einen überzeugenden Text zum Thema Klima. Nehmen Sie das stärkste Gegenargument auf und entkräften Sie es.",
+    "prompt": "Welche Klimapolitik überzeugt Sie? Nennen Sie zwei Gründe und ein Gegenargument.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8874,7 +8874,7 @@
   },
   {
     "id": "de:writing:b2g17",
-    "prompt": "Erklären Sie die Mechanismen zum Thema Reise und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
+    "prompt": "Reisen: Was treibt Menschen fort, und wo stößt die Erklärung an Grenzen?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8897,7 +8897,7 @@
   },
   {
     "id": "de:writing:b2g18",
-    "prompt": "Schreiben Sie einen Leitfaden zum Thema Urlaub. Definieren Sie Kriterien, Schritte und Risiken.",
+    "prompt": "Was macht einen guten Urlaub aus? Nennen Sie drei Kriterien und ein Risiko.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8920,7 +8920,7 @@
   },
   {
     "id": "de:writing:b2g19",
-    "prompt": "Fassen Sie eine Debatte zum Thema Hotel zusammen und zeigen Sie den Kern des Konflikts.",
+    "prompt": "Hoteldebatte: Zwei Erwartungen stehen gegeneinander. Benennen Sie den Kern.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8943,7 +8943,7 @@
   },
   {
     "id": "de:writing:b2g20",
-    "prompt": "Schreiben Sie eine kritische Bewertung zum Thema Verkehr. Ordnen Sie Ihre Position in bestehende Debatten ein.",
+    "prompt": "Verkehr: Welche zwei Maßnahmen würden Sie sofort umsetzen, welche aufschieben?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8966,7 +8966,7 @@
   },
   {
     "id": "de:writing:b2g21",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Technik. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
+    "prompt": "Brief an einen Freund: Welche Technik hat Ihren Alltag verbessert, welche belastet ihn?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8989,7 +8989,7 @@
   },
   {
     "id": "de:writing:b2g22",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Internet. Vertreten Sie eine Minderheitenposition und antizipieren Sie Einwände.",
+    "prompt": "Internet: Welche Regulierung halten Sie für nötig, auch wenn sie Freiheit kostet?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9012,7 +9012,7 @@
   },
   {
     "id": "de:writing:b2g23",
-    "prompt": "Schreiben Sie eine Szene zum Thema sozialen Medien, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
+    "prompt": "Szene: Zwei Freunde streiten über ein Onlinefoto. Erst später merken sie, dass sie von verschiedenen Bildern sprechen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9035,7 +9035,7 @@
   },
   {
     "id": "de:writing:b2g24",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Handy. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
+    "prompt": "Tagebuch: Ein Tag ohne Handy hat Ihnen etwas gezeigt. Beschreiben Sie es.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9058,7 +9058,7 @@
   },
   {
     "id": "de:writing:b2g25",
-    "prompt": "Beschreiben Sie die Entwicklung zum Thema Musik und erklären Sie, welche Faktoren sie beeinflusst haben.",
+    "prompt": "Musik: Welche zwei Veränderungen fallen Ihnen auf, und was folgt daraus?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9081,7 +9081,7 @@
   },
   {
     "id": "de:writing:b2g26",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Kino, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
+    "prompt": "Beschreiben Sie einen Film, nach dem Sie anders über ein Thema dachten.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9104,7 +9104,7 @@
   },
   {
     "id": "de:writing:b2g27",
-    "prompt": "Schreiben Sie einen analytischen Text zum Thema Fernsehen. Trennen Sie Fakten, Interpretationen und offene Fragen.",
+    "prompt": "Fernsehen: Zwei Entwicklungen und eine Frage, die offen bleibt.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9127,7 +9127,7 @@
   },
   {
     "id": "de:writing:b2g28",
-    "prompt": "Schreiben Sie einen überzeugenden Text zum Thema Lesen. Nehmen Sie das stärkste Gegenargument auf und entkräften Sie es.",
+    "prompt": "Warum lesen manche Menschen viel? Nennen Sie zwei Gründe und ein Gegenargument.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9150,7 +9150,7 @@
   },
   {
     "id": "de:writing:b2g29",
-    "prompt": "Erklären Sie die Mechanismen zum Thema Kultur und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
+    "prompt": "Kultur: Warum streiten Menschen über sie? Nennen Sie zwei Gründe.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9173,7 +9173,7 @@
   },
   {
     "id": "de:writing:b2g30",
-    "prompt": "Schreiben Sie einen Leitfaden zum Thema Feste. Definieren Sie Kriterien, Schritte und Risiken.",
+    "prompt": "Ein Fest planen: Nennen Sie drei Entscheidungen und ein Risiko.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9196,7 +9196,7 @@
   },
   {
     "id": "de:writing:b2g31",
-    "prompt": "Fassen Sie eine Debatte zum Thema Essen zusammen und zeigen Sie den Kern des Konflikts.",
+    "prompt": "Essensdebatte: Gesundheit oder Genuss? Zeigen Sie, wo die Positionen aneinander vorbeigehen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9219,7 +9219,7 @@
   },
   {
     "id": "de:writing:b2g32",
-    "prompt": "Schreiben Sie eine kritische Bewertung zum Thema Kochen. Ordnen Sie Ihre Position in bestehende Debatten ein.",
+    "prompt": "Kochkurs: Was hat Ihnen gefallen, was würden Sie ändern?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9242,7 +9242,7 @@
   },
   {
     "id": "de:writing:b2g33",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Kleidung. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
+    "prompt": "Brief an eine Freundin: Warum kleiden Sie sich heute anders als früher?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9265,7 +9265,7 @@
   },
   {
     "id": "de:writing:b2g34",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Einkaufen. Vertreten Sie eine Minderheitenposition und antizipieren Sie Einwände.",
+    "prompt": "Einkaufen: Welche Gewohnheit würden Sie ändern, auch wenn sie bequem ist?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9288,7 +9288,7 @@
   },
   {
     "id": "de:writing:b2g35",
-    "prompt": "Schreiben Sie eine Szene zum Thema Freizeit, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
+    "prompt": "Szene: Zwei Freunde streiten über ihre Freizeit. Erst später merken sie, dass sie unterschiedliche Wünsche meinen.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9311,7 +9311,7 @@
   },
   {
     "id": "de:writing:b2g36",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Bewegung. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
+    "prompt": "Tagebuch: Ein langer Spaziergang hat Ihre Meinung zur Bewegung verändert.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9334,7 +9334,7 @@
   },
   {
     "id": "de:writing:b2g37",
-    "prompt": "Beschreiben Sie die Entwicklung zum Thema Schlaf und erklären Sie, welche Faktoren sie beeinflusst haben.",
+    "prompt": "Schlaf: Zwei Veränderungen in Ihrem Leben und was sie bewirkt haben.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9357,7 +9357,7 @@
   },
   {
     "id": "de:writing:b2g38",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Stress, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
+    "prompt": "Beschreiben Sie eine Woche, in der Stress Sie überrascht hat, und Ihre Reaktion.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9380,7 +9380,7 @@
   },
   {
     "id": "de:writing:b2g39",
-    "prompt": "Schreiben Sie einen analytischen Text zum Thema Freundschaft. Trennen Sie Fakten, Interpretationen und offene Fragen.",
+    "prompt": "Freundschaft: Zwei Beobachtungen und eine Frage, die offen bleibt.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9403,7 +9403,7 @@
   },
   {
     "id": "de:writing:b2g40",
-    "prompt": "Schreiben Sie einen überzeugenden Text zum Thema Nachbarschaft. Nehmen Sie das stärkste Gegenargument auf und entkräften Sie es.",
+    "prompt": "Warum sind gute Nachbarn wichtig? Nennen Sie zwei Gründe und ein Gegenargument.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9426,7 +9426,7 @@
   },
   {
     "id": "de:writing:b2g41",
-    "prompt": "Erklären Sie die Mechanismen zum Thema Ehrenamt und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
+    "prompt": "Ehrenamt: Warum engagieren sich manche, andere nicht? Nennen Sie zwei Gründe.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9449,7 +9449,7 @@
   },
   {
     "id": "de:writing:b2g42",
-    "prompt": "Schreiben Sie einen Leitfaden zum Thema Politik. Definieren Sie Kriterien, Schritte und Risiken.",
+    "prompt": "Wie informiert man sich politisch? Nennen Sie drei Kriterien und ein Risiko.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9472,7 +9472,7 @@
   },
   {
     "id": "de:writing:b2g43",
-    "prompt": "Fassen Sie eine Debatte zum Thema Bildung zusammen und zeigen Sie den Kern des Konflikts.",
+    "prompt": "Bildungsdebatte: Leistung oder Chancengleichheit? Zeigen Sie den Kern des Streits.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9495,7 +9495,7 @@
   },
   {
     "id": "de:writing:b2g44",
-    "prompt": "Schreiben Sie eine kritische Bewertung zum Thema Sprache. Ordnen Sie Ihre Position in bestehende Debatten ein.",
+    "prompt": "Sprachkurs: Was hat Ihnen geholfen, was nicht?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9518,7 +9518,7 @@
   },
   {
     "id": "de:writing:b2g45",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Migration. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
+    "prompt": "Brief an einen Freund: Welche Begegnung hat Ihre Sicht auf Migration verändert?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9541,7 +9541,7 @@
   },
   {
     "id": "de:writing:b2g46",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Vielfalt. Vertreten Sie eine Minderheitenposition und antizipieren Sie Einwände.",
+    "prompt": "Vielfalt: Welche Maßnahme würden Sie vorschlagen, auch wenn sie Widerstand erzeugt?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9564,7 +9564,7 @@
   },
   {
     "id": "de:writing:b2g47",
-    "prompt": "Schreiben Sie eine Szene zum Thema Tradition, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
+    "prompt": "Szene: Zwei Personen streiten über eine Tradition. Jeder meint etwas anderes. Zeigen Sie das Missverständnis.",
     "level": "B2",
     "curated": true,
     "track": "general",
