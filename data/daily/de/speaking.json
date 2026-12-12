@@ -4015,7 +4015,7 @@
   },
   {
     "id": "de:speaking:b1e1",
-    "prompt": "Präsentieren Sie das Thema Gesundheit. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Was bedeutet Gesundheit für Sie? Erzählen Sie von einer Erfahrung und begründen Sie Ihre Sicht mit zwei Punkten.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4032,7 +4032,7 @@
   },
   {
     "id": "de:speaking:b1e2",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Ernährung planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Beschreiben Sie, wie Sie sich gesünder ernähren könnten. Welche Schritte wären realistisch?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4049,7 +4049,7 @@
   },
   {
     "id": "de:speaking:b1e3",
-    "prompt": "Diskutieren Sie das Thema Sport. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Ist Sport Pflicht oder Freizeit? Wägen Sie beide Seiten ab und sagen Sie Ihre Meinung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4066,7 +4066,7 @@
   },
   {
     "id": "de:speaking:b1e4",
-    "prompt": "Präsentieren Sie das Thema Familie. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Wie hat sich Ihre Familie verändert? Berichten Sie von einem Beispiel und erklären Sie, was Ihnen wichtig ist.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4083,7 +4083,7 @@
   },
   {
     "id": "de:speaking:b1e5",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Freunde planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Planen Sie ein Treffen mit Freunden: Wann, wo und was? Was dürfte nicht fehlen?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4100,7 +4100,7 @@
   },
   {
     "id": "de:speaking:b1e6",
-    "prompt": "Diskutieren Sie das Thema Arbeit. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Arbeit oder Freizeit – was hat Vorrang? Nennen Sie je ein Argument und entscheiden Sie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4117,7 +4117,7 @@
   },
   {
     "id": "de:speaking:b1e7",
-    "prompt": "Präsentieren Sie das Thema Schule. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Welche Erfahrung aus der Schule hat Sie geprägt? Erklären Sie, warum.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4134,7 +4134,7 @@
   },
   {
     "id": "de:speaking:b1e8",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Ausbildung planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Welche Bedingungen braucht eine gute Ausbildung? Nennen Sie zwei und ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4151,7 +4151,7 @@
   },
   {
     "id": "de:speaking:b1e9",
-    "prompt": "Diskutieren Sie das Thema Studium. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Studium oder Ausbildung: Was würden Sie jungen Menschen raten? Begründen Sie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4168,7 +4168,7 @@
   },
   {
     "id": "de:speaking:b1e10",
-    "prompt": "Präsentieren Sie das Thema Geld. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Wie gehen Sie mit Geld um? Erzählen Sie von einer Entscheidung und was Sie gelernt haben.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4185,7 +4185,7 @@
   },
   {
     "id": "de:speaking:b1e11",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Wohnung planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Worauf achten Sie bei einer Wohnung? Nennen Sie zwei Kriterien und erklären Sie Ihre Wahl.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4202,7 +4202,7 @@
   },
   {
     "id": "de:speaking:b1e12",
-    "prompt": "Diskutieren Sie das Thema Stadt. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Stadt oder Dorf: Wo würden Sie lieber leben? Vergleichen Sie zwei Aspekte.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4219,7 +4219,7 @@
   },
   {
     "id": "de:speaking:b1e13",
-    "prompt": "Präsentieren Sie das Thema Dorf. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Was gefällt Ihnen am Dorfleben? Berichten Sie von einer Begegnung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4236,7 +4236,7 @@
   },
   {
     "id": "de:speaking:b1e14",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Umwelt planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Was können Nachbarn gemeinsam für die Umwelt tun? Schlagen Sie zwei Aktionen vor.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4253,7 +4253,7 @@
   },
   {
     "id": "de:speaking:b1e15",
-    "prompt": "Diskutieren Sie das Thema Wetter. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Wie beeinflusst das Wetter Ihre Stimmung? Geben Sie ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4270,7 +4270,7 @@
   },
   {
     "id": "de:speaking:b1e16",
-    "prompt": "Präsentieren Sie das Thema Klima. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Was bedeutet Klimawandel für Ihre Region? Nennen Sie eine Folge und Ihre Meinung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4287,7 +4287,7 @@
   },
   {
     "id": "de:speaking:b1e17",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Reise planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Wie planen Sie eine Reise? Beschreiben Sie drei Schritte.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4304,7 +4304,7 @@
   },
   {
     "id": "de:speaking:b1e18",
-    "prompt": "Diskutieren Sie das Thema Urlaub. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Strand oder Berge: Welcher Urlaub passt zu Ihnen? Begründen Sie mit zwei Gründen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4321,7 +4321,7 @@
   },
   {
     "id": "de:speaking:b1e19",
-    "prompt": "Präsentieren Sie das Thema Hotel. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Was erwarten Sie von einem guten Hotel? Nennen Sie zwei Dinge und ein negatives Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4338,7 +4338,7 @@
   },
   {
     "id": "de:speaking:b1e20",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Verkehr planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Was stört Sie am Verkehr in Ihrer Stadt? Schlagen Sie eine Verbesserung vor.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4355,7 +4355,7 @@
   },
   {
     "id": "de:speaking:b1e21",
-    "prompt": "Diskutieren Sie das Thema Technik. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Macht Technik das Leben leichter? Nennen Sie ein Beispiel dafür und eines dagegen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4372,7 +4372,7 @@
   },
   {
     "id": "de:speaking:b1e22",
-    "prompt": "Präsentieren Sie das Thema Internet. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Was machen Sie täglich im Internet? Nennen Sie zwei Veränderungen in Ihrem Alltag.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4389,7 +4389,7 @@
   },
   {
     "id": "de:speaking:b1e23",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema sozialen Medien planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Was sollte man Jugendlichen über soziale Medien sagen? Formulieren Sie zwei Ratschläge.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4406,7 +4406,7 @@
   },
   {
     "id": "de:speaking:b1e24",
-    "prompt": "Diskutieren Sie das Thema Handy. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Handy im Unterricht: Wie würden Sie die Regel gestalten? Begründen Sie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4423,7 +4423,7 @@
   },
   {
     "id": "de:speaking:b1e25",
-    "prompt": "Präsentieren Sie das Thema Musik. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Welche Musik begleitet Sie im Alltag? Erzählen Sie, wann und warum.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4440,7 +4440,7 @@
   },
   {
     "id": "de:speaking:b1e26",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Kino planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Was brauchen Sie für einen schönen Abend im Kino? Beschreiben Sie zwei Dinge.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4457,7 +4457,7 @@
   },
   {
     "id": "de:speaking:b1e27",
-    "prompt": "Diskutieren Sie das Thema Fernsehen. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Fernsehen oder Streaming: Was nutzen Sie lieber? Vergleichen Sie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4474,7 +4474,7 @@
   },
   {
     "id": "de:speaking:b1e28",
-    "prompt": "Präsentieren Sie das Thema Lesen. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Welches Buch hat Sie beeindruckt? Erzählen Sie kurz, warum.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4491,7 +4491,7 @@
   },
   {
     "id": "de:speaking:b1e29",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Kultur planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Was gehört für Sie zu Kultur? Nennen Sie zwei Beispiele und erklären Sie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4508,7 +4508,7 @@
   },
   {
     "id": "de:speaking:b1e30",
-    "prompt": "Diskutieren Sie das Thema Feste. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Sind Feste heute zu kommerziell? Nehmen Sie Stellung mit einem Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4525,7 +4525,7 @@
   },
   {
     "id": "de:speaking:b1e31",
-    "prompt": "Präsentieren Sie das Thema Essen. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Was bedeutet Essen für Sie? Erzählen Sie von einem Gericht und einer Erinnerung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4542,7 +4542,7 @@
   },
   {
     "id": "de:speaking:b1e32",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Kochen planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Wie haben Sie kochen gelernt? Beschreiben Sie einen Schritt, der geholfen hat.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4559,7 +4559,7 @@
   },
   {
     "id": "de:speaking:b1e33",
-    "prompt": "Diskutieren Sie das Thema Kleidung. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Sagt Kleidung etwas über Menschen? Nennen Sie ein Argument dafür und eines dagegen.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4576,7 +4576,7 @@
   },
   {
     "id": "de:speaking:b1e34",
-    "prompt": "Präsentieren Sie das Thema Einkaufen. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Wie kaufen Sie heute anders ein als früher? Geben Sie ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4593,7 +4593,7 @@
   },
   {
     "id": "de:speaking:b1e35",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Freizeit planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Wie gewinnen Sie mehr Freizeit? Nennen Sie zwei Ideen und eine Schwierigkeit.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4610,7 +4610,7 @@
   },
   {
     "id": "de:speaking:b1e36",
-    "prompt": "Diskutieren Sie das Thema Bewegung. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Reicht Bewegung im Alltag? Bewerten Sie mit einem Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4627,7 +4627,7 @@
   },
   {
     "id": "de:speaking:b1e37",
-    "prompt": "Präsentieren Sie das Thema Schlaf. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Wie erholen Sie sich nach einer schlechten Nacht? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4644,7 +4644,7 @@
   },
   {
     "id": "de:speaking:b1e38",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Stress planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Was hilft Ihnen gegen Stress? Nennen Sie zwei Methoden und eine, die nicht funktioniert.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4661,7 +4661,7 @@
   },
   {
     "id": "de:speaking:b1e39",
-    "prompt": "Diskutieren Sie das Thema Freundschaft. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Braucht man viele Freunde? Wägen Sie ab und sagen Sie Ihre Meinung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4678,7 +4678,7 @@
   },
   {
     "id": "de:speaking:b1e40",
-    "prompt": "Präsentieren Sie das Thema Nachbarschaft. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Wie wichtig sind Nachbarn? Erzählen Sie von einer guten oder schlechten Erfahrung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4695,7 +4695,7 @@
   },
   {
     "id": "de:speaking:b1e41",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Ehrenamt planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Welches Ehrenamt würden Sie ausüben? Begründen Sie Ihre Wahl.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4712,7 +4712,7 @@
   },
   {
     "id": "de:speaking:b1e42",
-    "prompt": "Diskutieren Sie das Thema Politik. Nennen Sie Argumente dafür und dagegen und sagen Sie Ihre Meinung.",
+    "prompt": "Sollten junge Menschen Politik machen? Nennen Sie zwei Argumente und Ihre Position.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4729,7 +4729,7 @@
   },
   {
     "id": "de:speaking:b1e43",
-    "prompt": "Präsentieren Sie das Thema Bildung. Berichten Sie von Ihrer Erfahrung und nennen Sie zwei Gründe für Ihre Meinung.",
+    "prompt": "Was hat Ihnen Bildung gebracht? Erzählen Sie von einem Kurs oder einer Person.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4746,7 +4746,7 @@
   },
   {
     "id": "de:speaking:b1e44",
-    "prompt": "Beschreiben Sie, wie Sie eine Aktivität zum Thema Sprache planen würden. Was ist wichtig, und welche Schritte schlagen Sie vor?",
+    "prompt": "Wie lernt man eine Sprache am besten? Nennen Sie zwei Methoden und Ihre Erfahrung.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4763,7 +4763,7 @@
   },
   {
     "id": "de:speaking:b1g1",
-    "prompt": "Sammeln Sie fünf Ideen zum Thema Gesundheit. Welche ist für Sie am wichtigsten und warum?",
+    "prompt": "Fünf Ideen für mehr Gesundheit: Welche würden Sie sofort umsetzen und warum?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4779,7 +4779,7 @@
   },
   {
     "id": "de:speaking:b1g2",
-    "prompt": "Analysieren Sie zwei Gründe zum Thema Ernährung. Welcher überzeugt Sie mehr?",
+    "prompt": "Warum essen viele Menschen ungesund? Nennen Sie zwei Gründe und bewerten Sie sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4795,7 +4795,7 @@
   },
   {
     "id": "de:speaking:b1g3",
-    "prompt": "Beschreiben Sie eine Erfahrung zum Thema Sport. Was war damals anders als heute?",
+    "prompt": "Welche Sportart hat Ihre Meinung verändert? Beschreiben Sie den Moment.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4811,7 +4811,7 @@
   },
   {
     "id": "de:speaking:b1g4",
-    "prompt": "Vergleichen Sie zwei Meinungen zum Thema Familie. Wo stimmen sie überein und wo nicht?",
+    "prompt": "Zwei Meinungen zur Familie: Wo liegen die größten Unterschiede?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4827,7 +4827,7 @@
   },
   {
     "id": "de:speaking:b1g5",
-    "prompt": "Diskutieren Sie das Thema Freunde. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
+    "prompt": "Sind Freunde wichtiger als Familie? Nennen Sie je ein Argument und entscheiden Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4843,7 +4843,7 @@
   },
   {
     "id": "de:speaking:b1g6",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Arbeit. Was war der Wendepunkt?",
+    "prompt": "Erzählen Sie von einem Wendepunkt im Arbeitsleben. Was hat sich danach geändert?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4859,7 +4859,7 @@
   },
   {
     "id": "de:speaking:b1g7",
-    "prompt": "Sie möchten jemanden zum Thema Schule überzeugen. Wie beginnen Sie das Gespräch, und was sagen Sie?",
+    "prompt": "Wie würden Sie jemanden überzeugen, der Schule ablehnt? Beginnen Sie mit einer Frage.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4875,7 +4875,7 @@
   },
   {
     "id": "de:speaking:b1g8",
-    "prompt": "Sie haben ein Problem zum Thema Ausbildung. Welche Lösung schlagen Sie vor und warum?",
+    "prompt": "Welche Lösung sehen Sie für ein Problem in der Ausbildung? Begründen Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4891,7 +4891,7 @@
   },
   {
     "id": "de:speaking:b1g9",
-    "prompt": "Formulieren Sie drei Fragen zum Thema Studium. Welche Frage wäre am schwierigsten zu beantworten?",
+    "prompt": "Drei Fragen zum Studium: Welche wäre im Vorstellungsgespräch am schwierigsten?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4907,7 +4907,7 @@
   },
   {
     "id": "de:speaking:b1g10",
-    "prompt": "Planen Sie ein Projekt zum Thema Geld. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
+    "prompt": "Planen Sie ein Projekt zum Thema Geld: Was brauchen Sie zuerst?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4923,7 +4923,7 @@
   },
   {
     "id": "de:speaking:b1g11",
-    "prompt": "Präsentieren Sie Ihre Position zum Thema Wohnung. Nennen Sie zwei Argumente und ein Beispiel. Was ist Ihr wichtigster Punkt?",
+    "prompt": "Wohnungssuche: Nennen Sie zwei Argumente für Ihre Position und ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4939,7 +4939,7 @@
   },
   {
     "id": "de:speaking:b1g12",
-    "prompt": "Nennen Sie drei Herausforderungen zum Thema Stadt. Welche sollte zuerst gelöst werden und warum?",
+    "prompt": "Drei Herausforderungen in der Stadt: Welche ist die dringendste?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4955,7 +4955,7 @@
   },
   {
     "id": "de:speaking:b1g13",
-    "prompt": "Sammeln Sie fünf Ideen zum Thema Dorf. Welche ist für Sie am wichtigsten und warum?",
+    "prompt": "Fünf Ideen für das Dorfleben: Welche wäre am schnellsten umsetzbar?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4971,7 +4971,7 @@
   },
   {
     "id": "de:speaking:b1g14",
-    "prompt": "Analysieren Sie zwei Gründe zum Thema Umwelt. Welcher überzeugt Sie mehr?",
+    "prompt": "Zwei Ursachen von Umweltproblemen: Welche ist schwerer zu lösen?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4987,7 +4987,7 @@
   },
   {
     "id": "de:speaking:b1g15",
-    "prompt": "Beschreiben Sie eine Erfahrung zum Thema Wetter. Was war damals anders als heute?",
+    "prompt": "Welche Wettererfahrung hat Ihre Meinung verändert? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5003,7 +5003,7 @@
   },
   {
     "id": "de:speaking:b1g16",
-    "prompt": "Vergleichen Sie zwei Meinungen zum Thema Klima. Wo stimmen sie überein und wo nicht?",
+    "prompt": "Zwei Meinungen zum Klima: Wo widersprechen sie sich am stärksten?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5019,7 +5019,7 @@
   },
   {
     "id": "de:speaking:b1g17",
-    "prompt": "Diskutieren Sie das Thema Reise. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
+    "prompt": "Bildet Reisen? Nennen Sie ein Argument dafür und eines dagegen.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5035,7 +5035,7 @@
   },
   {
     "id": "de:speaking:b1g18",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Urlaub. Was war der Wendepunkt?",
+    "prompt": "Erzählen Sie von einem Urlaub, der anders verlief als geplant. Was war der Wendepunkt?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5051,7 +5051,7 @@
   },
   {
     "id": "de:speaking:b1g19",
-    "prompt": "Sie möchten jemanden zum Thema Hotel überzeugen. Wie beginnen Sie das Gespräch, und was sagen Sie?",
+    "prompt": "Wie überzeugen Sie jemanden, der Hotels ablehnt? Beginnen Sie mit einem Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5067,7 +5067,7 @@
   },
   {
     "id": "de:speaking:b1g20",
-    "prompt": "Sie haben ein Problem zum Thema Verkehr. Welche Lösung schlagen Sie vor und warum?",
+    "prompt": "Welche Lösung schlagen Sie für ein Verkehrsproblem vor? Begründen Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5083,7 +5083,7 @@
   },
   {
     "id": "de:speaking:b1g21",
-    "prompt": "Formulieren Sie drei Fragen zum Thema Technik. Welche Frage wäre am schwierigsten zu beantworten?",
+    "prompt": "Welche drei Fragen zur Technik würden Sie einem Experten stellen?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5099,7 +5099,7 @@
   },
   {
     "id": "de:speaking:b1g22",
-    "prompt": "Planen Sie ein Projekt zum Thema Internet. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
+    "prompt": "Planen Sie ein Internetprojekt: Welche Ressourcen brauchen Sie?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5115,7 +5115,7 @@
   },
   {
     "id": "de:speaking:b1g23",
-    "prompt": "Präsentieren Sie Ihre Position zum Thema sozialen Medien. Nennen Sie zwei Argumente und ein Beispiel. Was ist Ihr wichtigster Punkt?",
+    "prompt": "Soziale Medien: Nennen Sie zwei Argumente für Ihre Position und ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5131,7 +5131,7 @@
   },
   {
     "id": "de:speaking:b1g24",
-    "prompt": "Nennen Sie drei Herausforderungen zum Thema Handy. Welche sollte zuerst gelöst werden und warum?",
+    "prompt": "Drei Probleme mit dem Handy: Welches betrifft Sie am meisten?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5147,7 +5147,7 @@
   },
   {
     "id": "de:speaking:b1g25",
-    "prompt": "Sammeln Sie fünf Ideen zum Thema Musik. Welche ist für Sie am wichtigsten und warum?",
+    "prompt": "Fünf Ideen zur Musik: Welche würden Sie einem Kind empfehlen?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5163,7 +5163,7 @@
   },
   {
     "id": "de:speaking:b1g26",
-    "prompt": "Analysieren Sie zwei Gründe zum Thema Kino. Welcher überzeugt Sie mehr?",
+    "prompt": "Zwei Gründe für einen Kinobesuch: Welcher überzeugt Sie mehr?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5179,7 +5179,7 @@
   },
   {
     "id": "de:speaking:b1g27",
-    "prompt": "Beschreiben Sie eine Erfahrung zum Thema Fernsehen. Was war damals anders als heute?",
+    "prompt": "Welche Fernsehsendung hat Ihre Meinung verändert? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5195,7 +5195,7 @@
   },
   {
     "id": "de:speaking:b1g28",
-    "prompt": "Vergleichen Sie zwei Meinungen zum Thema Lesen. Wo stimmen sie überein und wo nicht?",
+    "prompt": "Zwei Meinungen zum Lesen: Wo stimmen sie überein?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5211,7 +5211,7 @@
   },
   {
     "id": "de:speaking:b1g29",
-    "prompt": "Diskutieren Sie das Thema Kultur. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
+    "prompt": "Ist Kultur Pflicht oder Luxus? Nennen Sie je ein Argument.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5227,7 +5227,7 @@
   },
   {
     "id": "de:speaking:b1g30",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Feste. Was war der Wendepunkt?",
+    "prompt": "Erzählen Sie von einem Fest, das schiefging. Was war der Wendepunkt?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5243,7 +5243,7 @@
   },
   {
     "id": "de:speaking:b1g31",
-    "prompt": "Sie möchten jemanden zum Thema Essen überzeugen. Wie beginnen Sie das Gespräch, und was sagen Sie?",
+    "prompt": "Wie überzeugen Sie jemanden, der Essen für Nebensache hält? Beginnen Sie mit einer Frage.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5259,7 +5259,7 @@
   },
   {
     "id": "de:speaking:b1g32",
-    "prompt": "Sie haben ein Problem zum Thema Kochen. Welche Lösung schlagen Sie vor und warum?",
+    "prompt": "Was tun Sie, wenn ein Gericht beim Kochen misslingt? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5275,7 +5275,7 @@
   },
   {
     "id": "de:speaking:b1g33",
-    "prompt": "Formulieren Sie drei Fragen zum Thema Kleidung. Welche Frage wäre am schwierigsten zu beantworten?",
+    "prompt": "Was würden Sie jemanden zur Kleidung fragen, der beruflich damit arbeitet?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5291,7 +5291,7 @@
   },
   {
     "id": "de:speaking:b1g34",
-    "prompt": "Planen Sie ein Projekt zum Thema Einkaufen. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
+    "prompt": "Planen Sie ein Einkaufsprojekt: Welche Schritte sind nötig?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5307,7 +5307,7 @@
   },
   {
     "id": "de:speaking:b1g35",
-    "prompt": "Präsentieren Sie Ihre Position zum Thema Freizeit. Nennen Sie zwei Argumente und ein Beispiel. Was ist Ihr wichtigster Punkt?",
+    "prompt": "Freizeit: Nennen Sie zwei Argumente für Ihre Position und ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5323,7 +5323,7 @@
   },
   {
     "id": "de:speaking:b1g36",
-    "prompt": "Nennen Sie drei Herausforderungen zum Thema Bewegung. Welche sollte zuerst gelöst werden und warum?",
+    "prompt": "Drei Herausforderungen bei Bewegung: Welche ist am größten?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5339,7 +5339,7 @@
   },
   {
     "id": "de:speaking:b1g37",
-    "prompt": "Sammeln Sie fünf Ideen zum Thema Schlaf. Welche ist für Sie am wichtigsten und warum?",
+    "prompt": "Fünf Ideen für besseren Schlaf: Welche probieren Sie zuerst?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5355,7 +5355,7 @@
   },
   {
     "id": "de:speaking:b1g38",
-    "prompt": "Analysieren Sie zwei Gründe zum Thema Stress. Welcher überzeugt Sie mehr?",
+    "prompt": "Zwei Ursachen von Stress: Welche betrifft Sie persönlich?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5371,7 +5371,7 @@
   },
   {
     "id": "de:speaking:b1g39",
-    "prompt": "Beschreiben Sie eine Erfahrung zum Thema Freundschaft. Was war damals anders als heute?",
+    "prompt": "Welche Freundschaft hat Sie geprägt? Erzählen Sie von einer Situation.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5387,7 +5387,7 @@
   },
   {
     "id": "de:speaking:b1g40",
-    "prompt": "Vergleichen Sie zwei Meinungen zum Thema Nachbarschaft. Wo stimmen sie überein und wo nicht?",
+    "prompt": "Zwei Meinungen zur Nachbarschaft: Wo liegen die Unterschiede?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5403,7 +5403,7 @@
   },
   {
     "id": "de:speaking:b1g41",
-    "prompt": "Diskutieren Sie das Thema Ehrenamt. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
+    "prompt": "Ist Ehrenamt Pflicht? Nennen Sie je ein Argument und Ihre Position.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5419,7 +5419,7 @@
   },
   {
     "id": "de:speaking:b1g42",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Politik. Was war der Wendepunkt?",
+    "prompt": "Erzählen Sie von einem politischen Ereignis, das Sie beschäftigt hat.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5435,7 +5435,7 @@
   },
   {
     "id": "de:speaking:b1g43",
-    "prompt": "Sie möchten jemanden zum Thema Bildung überzeugen. Wie beginnen Sie das Gespräch, und was sagen Sie?",
+    "prompt": "Wie überzeugen Sie jemanden, der Bildung für Privatsache hält? Beginnen Sie mit einem Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5451,7 +5451,7 @@
   },
   {
     "id": "de:speaking:b1g44",
-    "prompt": "Sie haben ein Problem zum Thema Sprache. Welche Lösung schlagen Sie vor und warum?",
+    "prompt": "Was tun Sie, wenn Sie ein Wort in einer Fremdsprache nicht verstehen?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5467,7 +5467,7 @@
   },
   {
     "id": "de:speaking:b1g45",
-    "prompt": "Formulieren Sie drei Fragen zum Thema Migration. Welche Frage wäre am schwierigsten zu beantworten?",
+    "prompt": "Welche drei Fragen zur Migration würden Sie in einer Diskussion stellen?",
     "level": "B1",
     "curated": true,
     "track": "general",
