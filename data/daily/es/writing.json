@@ -985,7 +985,7 @@
   },
   {
     "id": "es:writing:a1g1",
-    "prompt": "Escriba tres frases sobre la salud. ¿Qué es importante para usted?",
+    "prompt": "Escriba tres frases sobre cómo cuida su salud.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1031,7 +1031,7 @@
   },
   {
     "id": "es:writing:a1g3",
-    "prompt": "Escriba tres frases sobre el deporte. Dé una información.",
+    "prompt": "Escriba qué deporte le gusta y cuándo lo hace.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": "es:writing:a1g4",
-    "prompt": "Escriba tres frases sobre la familia. ¿Le gusta? ¿Por qué?",
+    "prompt": "Escriba cómo se llama su madre o padre y qué hace.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1077,7 +1077,7 @@
   },
   {
     "id": "es:writing:a1g5",
-    "prompt": "Escriba tres frases sobre los amigos. ¿Qué es?",
+    "prompt": "Escriba cómo es su mejor amigo.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1100,7 +1100,7 @@
   },
   {
     "id": "es:writing:a1g6",
-    "prompt": "Escriba tres frases sencillas sobre el trabajo. ¿Qué hace primero?",
+    "prompt": "Escriba qué hace en su trabajo o en clase.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1123,7 +1123,7 @@
   },
   {
     "id": "es:writing:a1g7",
-    "prompt": "Escriba tres frases sobre la escuela. ¿Qué sabe?",
+    "prompt": "Escriba tres cosas que hay en su escuela.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1146,7 +1146,7 @@
   },
   {
     "id": "es:writing:a1g8",
-    "prompt": "Escriba tres frases sobre la formación. ¿Qué le gusta? ¿Qué no le gusta?",
+    "prompt": "Escriba qué estudia y qué le gusta.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1169,7 +1169,7 @@
   },
   {
     "id": "es:writing:a1g9",
-    "prompt": "Escriba un mensaje corto a un amigo sobre los estudios. Haga una pregunta.",
+    "prompt": "Escriba a un amigo qué asignatura estudia.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1192,7 +1192,7 @@
   },
   {
     "id": "es:writing:a1g10",
-    "prompt": "Escriba un mensaje corto a su profesor sobre el dinero. Pida información.",
+    "prompt": "Escriba un mensaje a su profesor para pedir información.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1215,7 +1215,7 @@
   },
   {
     "id": "es:writing:a1g11",
-    "prompt": "Escriba tres frases sobre la vivienda. ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Escriba qué muebles hay en su salón.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1238,7 +1238,7 @@
   },
   {
     "id": "es:writing:a1g12",
-    "prompt": "Escriba tres frases sobre la ciudad. ¿Cómo se siente?",
+    "prompt": "Escriba cómo se siente en su ciudad.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1261,7 +1261,7 @@
   },
   {
     "id": "es:writing:a1g13",
-    "prompt": "Escriba tres frases sobre el pueblo. ¿Qué es importante para usted?",
+    "prompt": "Escriba tres frases sobre su pueblo.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1307,7 +1307,7 @@
   },
   {
     "id": "es:writing:a1g15",
-    "prompt": "Escriba tres frases sobre el tiempo. Dé una información.",
+    "prompt": "Escriba qué tiempo hace hoy.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1330,7 +1330,7 @@
   },
   {
     "id": "es:writing:a1g16",
-    "prompt": "Escriba tres frases sobre el clima. ¿Le gusta? ¿Por qué?",
+    "prompt": "Escriba si le gusta el frío o el calor y por qué.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1353,7 +1353,7 @@
   },
   {
     "id": "es:writing:a1g17",
-    "prompt": "Escriba tres frases sobre los viajes. ¿Qué es?",
+    "prompt": "Escriba tres frases sobre un viaje.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1376,7 +1376,7 @@
   },
   {
     "id": "es:writing:a1g18",
-    "prompt": "Escriba tres frases sencillas sobre las vacaciones. ¿Qué hace primero?",
+    "prompt": "Escriba qué hace en las vacaciones.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1422,7 +1422,7 @@
   },
   {
     "id": "es:writing:a1g20",
-    "prompt": "Escriba tres frases sobre el transporte. ¿Qué le gusta? ¿Qué no le gusta?",
+    "prompt": "Escriba cómo va al trabajo o a clase.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1445,7 +1445,7 @@
   },
   {
     "id": "es:writing:a1g21",
-    "prompt": "Escriba un mensaje corto a un amigo sobre la tecnología. Haga una pregunta.",
+    "prompt": "Escriba a un amigo qué aplicación usa más.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1468,7 +1468,7 @@
   },
   {
     "id": "es:writing:a1g22",
-    "prompt": "Escriba un mensaje corto a su profesor sobre internet. Pida información.",
+    "prompt": "Escriba un mensaje a su profesor sobre internet.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1491,7 +1491,7 @@
   },
   {
     "id": "es:writing:a1g23",
-    "prompt": "Escriba tres frases sobre las redes sociales. ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Escriba qué red social usa y para qué.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1514,7 +1514,7 @@
   },
   {
     "id": "es:writing:a1g24",
-    "prompt": "Escriba tres frases sobre el móvil. ¿Cómo se siente?",
+    "prompt": "Escriba cómo se siente cuando usa el móvil.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "es:writing:a1g25",
-    "prompt": "Escriba tres frases sobre la música. ¿Qué es importante para usted?",
+    "prompt": "Escriba tres frases sobre la música que le gusta.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1560,7 +1560,7 @@
   },
   {
     "id": "es:writing:a1g26",
-    "prompt": "Escriba tres frases sobre el cine. ¿Qué pasa?",
+    "prompt": "Escriba qué pasa en una película que le gusta.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1583,7 +1583,7 @@
   },
   {
     "id": "es:writing:a1g27",
-    "prompt": "Escriba tres frases sobre la televisión. Dé una información.",
+    "prompt": "Escriba qué programa ve con su familia.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1606,7 +1606,7 @@
   },
   {
     "id": "es:writing:a1g28",
-    "prompt": "Escriba tres frases sobre la lectura. ¿Le gusta? ¿Por qué?",
+    "prompt": "Escriba el título de un libro que le gusta.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1629,7 +1629,7 @@
   },
   {
     "id": "es:writing:a1g29",
-    "prompt": "Escriba tres frases sobre la cultura. ¿Qué es?",
+    "prompt": "Escriba qué es la cultura para usted.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1652,7 +1652,7 @@
   },
   {
     "id": "es:writing:a1g30",
-    "prompt": "Escriba tres frases sencillas sobre las fiestas. ¿Qué hace primero?",
+    "prompt": "Escriba qué hace primero en una fiesta.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1675,7 +1675,7 @@
   },
   {
     "id": "es:writing:a1g31",
-    "prompt": "Escriba tres frases sobre la comida. ¿Qué sabe?",
+    "prompt": "Escriba tres frases sobre su comida favorita.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1698,7 +1698,7 @@
   },
   {
     "id": "es:writing:a1g32",
-    "prompt": "Escriba tres frases sobre la cocina. ¿Qué le gusta? ¿Qué no le gusta?",
+    "prompt": "Escriba qué le gusta y qué no de cocinar.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1721,7 +1721,7 @@
   },
   {
     "id": "es:writing:a1g33",
-    "prompt": "Escriba un mensaje corto a un amigo sobre la ropa. Haga una pregunta.",
+    "prompt": "Escriba qué ropa lleva los fines de semana.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1744,7 +1744,7 @@
   },
   {
     "id": "es:writing:a1g34",
-    "prompt": "Escriba un mensaje corto a su profesor sobre las compras. Pida información.",
+    "prompt": "Escriba a su profesor qué compró ayer.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1790,7 +1790,7 @@
   },
   {
     "id": "es:writing:a1g36",
-    "prompt": "Escriba tres frases sobre el ejercicio. ¿Cómo se siente?",
+    "prompt": "Escriba cómo se siente después de hacer ejercicio.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1813,7 +1813,7 @@
   },
   {
     "id": "es:writing:a1g37",
-    "prompt": "Escriba tres frases sobre el sueño. ¿Qué es importante para usted?",
+    "prompt": "Escriba tres frases sobre cómo duerme.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1836,7 +1836,7 @@
   },
   {
     "id": "es:writing:a1g38",
-    "prompt": "Escriba tres frases sobre el estrés. ¿Qué pasa?",
+    "prompt": "Escriba qué pasa cuando tiene estrés.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1859,7 +1859,7 @@
   },
   {
     "id": "es:writing:a1g39",
-    "prompt": "Escriba tres frases sobre la amistad. Dé una información.",
+    "prompt": "Escriba tres frases sobre la amistad.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1882,7 +1882,7 @@
   },
   {
     "id": "es:writing:a1g40",
-    "prompt": "Escriba tres frases sobre el barrio. ¿Le gusta? ¿Por qué?",
+    "prompt": "Escriba si le gusta su barrio y por qué.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1928,7 +1928,7 @@
   },
   {
     "id": "es:writing:a1g42",
-    "prompt": "Escriba tres frases sencillas sobre la política. ¿Qué hace primero?",
+    "prompt": "Escriba qué hace primero para informarse sobre política.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1974,7 +1974,7 @@
   },
   {
     "id": "es:writing:a1g44",
-    "prompt": "Escriba tres frases sobre la lengua. ¿Qué le gusta? ¿Qué no le gusta?",
+    "prompt": "Escriba qué le gusta y qué no de su lengua.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1997,7 +1997,7 @@
   },
   {
     "id": "es:writing:a1g45",
-    "prompt": "Escriba un mensaje corto a un amigo sobre la migración. Haga una pregunta.",
+    "prompt": "Escriba de qué país viene un amigo suyo.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2020,7 +2020,7 @@
   },
   {
     "id": "es:writing:a1g46",
-    "prompt": "Escriba un mensaje corto a su profesor sobre la diversidad. Pida información.",
+    "prompt": "Escriba un mensaje a su profesor sobre la diversidad.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2043,7 +2043,7 @@
   },
   {
     "id": "es:writing:a1g47",
-    "prompt": "Escriba tres frases sobre la tradición. ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Escriba tres frases sobre una tradición.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "es:writing:a1g49",
-    "prompt": "Escriba tres frases sobre el futuro. ¿Qué es importante para usted?",
+    "prompt": "Escriba tres frases sobre su futuro.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2112,7 +2112,7 @@
   },
   {
     "id": "es:writing:a1g50",
-    "prompt": "Escriba tres frases sobre la felicidad. ¿Qué pasa?",
+    "prompt": "Escriba qué pasa cuando es feliz.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2135,7 +2135,7 @@
   },
   {
     "id": "es:writing:a1g51",
-    "prompt": "Escriba tres frases sobre la salud. Dé una información.",
+    "prompt": "Escriba tres frases sobre cómo está hoy.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2158,7 +2158,7 @@
   },
   {
     "id": "es:writing:a1g52",
-    "prompt": "Escriba tres frases sobre la alimentación. ¿Le gusta? ¿Por qué?",
+    "prompt": "Escriba si le gusta su alimentación y por qué.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2181,7 +2181,7 @@
   },
   {
     "id": "es:writing:a1g53",
-    "prompt": "Escriba tres frases sobre el deporte. ¿Qué es?",
+    "prompt": "Escriba qué deporte ve en la televisión.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2204,7 +2204,7 @@
   },
   {
     "id": "es:writing:a1g54",
-    "prompt": "Escriba tres frases sencillas sobre la familia. ¿Qué hace primero?",
+    "prompt": "Escriba qué hace primero en un día con su familia.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2227,7 +2227,7 @@
   },
   {
     "id": "es:writing:a1g55",
-    "prompt": "Escriba tres frases sobre los amigos. ¿Qué sabe?",
+    "prompt": "Escriba qué sabe sobre sus amigos.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2250,7 +2250,7 @@
   },
   {
     "id": "es:writing:a1g56",
-    "prompt": "Escriba tres frases sobre el trabajo. ¿Qué le gusta? ¿Qué no le gusta?",
+    "prompt": "Escriba qué le gusta y qué no de su trabajo.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2273,7 +2273,7 @@
   },
   {
     "id": "es:writing:a1g57",
-    "prompt": "Escriba un mensaje corto a un amigo sobre la escuela. Haga una pregunta.",
+    "prompt": "Escriba a un amigo qué profesor le gusta más.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2296,7 +2296,7 @@
   },
   {
     "id": "es:writing:a1g58",
-    "prompt": "Escriba un mensaje corto a su profesor sobre la formación. Pida información.",
+    "prompt": "Escriba a su profesor qué curso quiere hacer.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2319,7 +2319,7 @@
   },
   {
     "id": "es:writing:a1g59",
-    "prompt": "Escriba tres frases sobre los estudios. ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Escriba tres frases sobre sus estudios.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2342,7 +2342,7 @@
   },
   {
     "id": "es:writing:a1g60",
-    "prompt": "Escriba tres frases sobre el dinero. ¿Cómo se siente?",
+    "prompt": "Escriba cómo se siente con el dinero.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2365,7 +2365,7 @@
   },
   {
     "id": "es:writing:a1g61",
-    "prompt": "Escriba tres frases sobre la vivienda. ¿Qué es importante para usted?",
+    "prompt": "Escriba tres frases sobre su vivienda.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2388,7 +2388,7 @@
   },
   {
     "id": "es:writing:a1g62",
-    "prompt": "Escriba tres frases sobre la ciudad. ¿Qué pasa?",
+    "prompt": "Escriba qué pasa un día normal en su ciudad.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2411,7 +2411,7 @@
   },
   {
     "id": "es:writing:a1g63",
-    "prompt": "Escriba tres frases sobre el pueblo. Dé una información.",
+    "prompt": "Escriba una información sobre su pueblo.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2434,7 +2434,7 @@
   },
   {
     "id": "es:writing:a1g64",
-    "prompt": "Escriba tres frases sobre el medio ambiente. ¿Le gusta? ¿Por qué?",
+    "prompt": "Escriba si le gusta el medio ambiente y por qué.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2457,7 +2457,7 @@
   },
   {
     "id": "es:writing:a1g65",
-    "prompt": "Escriba tres frases sobre el tiempo. ¿Qué es?",
+    "prompt": "Escriba qué tiempo hace en su estación favorita.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2480,7 +2480,7 @@
   },
   {
     "id": "es:writing:a1g66",
-    "prompt": "Escriba tres frases sencillas sobre el clima. ¿Qué hace primero?",
+    "prompt": "Escriba qué hace primero cuando hace frío.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2503,7 +2503,7 @@
   },
   {
     "id": "es:writing:a1g67",
-    "prompt": "Escriba tres frases sobre los viajes. ¿Qué sabe?",
+    "prompt": "Escriba qué sabe sobre los viajes.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2526,7 +2526,7 @@
   },
   {
     "id": "es:writing:a1g68",
-    "prompt": "Escriba tres frases sobre las vacaciones. ¿Qué le gusta? ¿Qué no le gusta?",
+    "prompt": "Escriba qué le gusta y qué no de las vacaciones.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2549,7 +2549,7 @@
   },
   {
     "id": "es:writing:a1g69",
-    "prompt": "Escriba un mensaje corto a un amigo sobre el hotel. Haga una pregunta.",
+    "prompt": "Escriba un mensaje a un amigo sobre un hotel.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2572,7 +2572,7 @@
   },
   {
     "id": "es:writing:a1g70",
-    "prompt": "Escriba un mensaje corto a su profesor sobre el transporte. Pida información.",
+    "prompt": "Escriba un mensaje a su profesor sobre el transporte.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2595,7 +2595,7 @@
   },
   {
     "id": "es:writing:a1g71",
-    "prompt": "Escriba tres frases sobre la tecnología. ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Escriba tres frases sobre la tecnología.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2618,7 +2618,7 @@
   },
   {
     "id": "es:writing:a1g72",
-    "prompt": "Escriba tres frases sobre internet. ¿Cómo se siente?",
+    "prompt": "Escriba cómo se siente cuando usa internet.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2641,7 +2641,7 @@
   },
   {
     "id": "es:writing:a1g73",
-    "prompt": "Escriba tres frases sobre las redes sociales. ¿Qué es importante para usted?",
+    "prompt": "Escriba qué publica usted en las redes sociales.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2664,7 +2664,7 @@
   },
   {
     "id": "es:writing:a1g74",
-    "prompt": "Escriba tres frases sobre el móvil. ¿Qué pasa?",
+    "prompt": "Escriba qué pasa cuando usa el móvil.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2687,7 +2687,7 @@
   },
   {
     "id": "es:writing:a1g75",
-    "prompt": "Escriba tres frases sobre la música. Dé una información.",
+    "prompt": "Escriba una información sobre su música.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2710,7 +2710,7 @@
   },
   {
     "id": "es:writing:a1g76",
-    "prompt": "Escriba tres frases sobre el cine. ¿Le gusta? ¿Por qué?",
+    "prompt": "Escriba el nombre de una película que recomienda.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2756,7 +2756,7 @@
   },
   {
     "id": "es:writing:a1g78",
-    "prompt": "Escriba tres frases sencillas sobre la lectura. ¿Qué hace primero?",
+    "prompt": "Escriba qué hace primero cuando lee.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2779,7 +2779,7 @@
   },
   {
     "id": "es:writing:a1g79",
-    "prompt": "Escriba tres frases sobre la cultura. ¿Qué sabe?",
+    "prompt": "Escriba qué sabe sobre la cultura.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2802,7 +2802,7 @@
   },
   {
     "id": "es:writing:a1g80",
-    "prompt": "Escriba tres frases sobre las fiestas. ¿Qué le gusta? ¿Qué no le gusta?",
+    "prompt": "Escriba qué le gusta y qué no de las fiestas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2825,7 +2825,7 @@
   },
   {
     "id": "es:writing:a1g81",
-    "prompt": "Escriba un mensaje corto a un amigo sobre la comida. Haga una pregunta.",
+    "prompt": "Escriba qué desayuna normalmente.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2848,7 +2848,7 @@
   },
   {
     "id": "es:writing:a1g82",
-    "prompt": "Escriba un mensaje corto a su profesor sobre la cocina. Pida información.",
+    "prompt": "Escriba a su profesor qué receta sabe cocinar.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2871,7 +2871,7 @@
   },
   {
     "id": "es:writing:a1g83",
-    "prompt": "Escriba tres frases sobre la ropa. ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Escriba tres frases sobre la ropa.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2894,7 +2894,7 @@
   },
   {
     "id": "es:writing:a1g84",
-    "prompt": "Escriba tres frases sobre las compras. ¿Cómo se siente?",
+    "prompt": "Escriba cómo se siente cuando compra.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2917,7 +2917,7 @@
   },
   {
     "id": "es:writing:a1g85",
-    "prompt": "Escriba tres frases sobre el tiempo libre. ¿Qué es importante para usted?",
+    "prompt": "Escriba tres frases sobre su tiempo libre.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2940,7 +2940,7 @@
   },
   {
     "id": "es:writing:a1g86",
-    "prompt": "Escriba tres frases sobre el ejercicio. ¿Qué pasa?",
+    "prompt": "Escriba qué pasa cuando hace ejercicio.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2963,7 +2963,7 @@
   },
   {
     "id": "es:writing:a1g87",
-    "prompt": "Escriba tres frases sobre el sueño. Dé una información.",
+    "prompt": "Escriba una información sobre el sueño.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2986,7 +2986,7 @@
   },
   {
     "id": "es:writing:a1g88",
-    "prompt": "Escriba tres frases sobre el estrés. ¿Le gusta? ¿Por qué?",
+    "prompt": "Escriba qué hace cuando está nervioso.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3009,7 +3009,7 @@
   },
   {
     "id": "es:writing:a1g89",
-    "prompt": "Escriba tres frases sobre la amistad. ¿Qué es?",
+    "prompt": "Escriba qué es la amistad para usted.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3032,7 +3032,7 @@
   },
   {
     "id": "es:writing:a1g90",
-    "prompt": "Escriba tres frases sencillas sobre el barrio. ¿Qué hace primero?",
+    "prompt": "Escriba qué hace primero en su barrio.",
     "level": "A1",
     "curated": true,
     "track": "general",
