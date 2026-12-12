@@ -329,7 +329,7 @@
   },
   {
     "id": "en:writing:wx7",
-    "prompt": "Write a postcard from a holiday. Say where you are, who you are with, what the weather is like and what you did yesterday.",
+    "prompt": "Write a postcard from a holiday that did not go as planned. Say what happened, how you handled it and what you still enjoyed.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -346,9 +346,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "Where are you staying?",
-      "What did you do yesterday?",
-      "What will you do before you leave?"
+      "What went wrong?",
+      "How did you handle it?",
+      "What did you still enjoy?"
     ]
   },
   {
@@ -1188,7 +1188,7 @@
   },
   {
     "id": "en:writing:wgx3",
-    "prompt": "Write three sentences about today: what you did, what you ate and how you feel.",
+    "prompt": "Write a short paragraph about today: what you did this morning, what you ate at lunch and how you feel this evening. Add one thing you want to do tomorrow.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -1204,9 +1204,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "What did you eat today?",
-      "How do you feel now?",
-      "What will you do after dinner?"
+      "What did you do this morning?",
+      "What did you eat at lunch?",
+      "How do you feel this evening?"
     ]
   },
   {
@@ -1303,7 +1303,7 @@
   },
   {
     "id": "en:writing:wgx8",
-    "prompt": "Explain how to get from your home to the nearest station in five steps. Use phrases such as “turn left”, “go straight” and “next to”.",
+    "prompt": "Write directions from your home to the nearest station for someone who does not know your area. Include two landmarks and one warning about a difficult turn.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -1319,9 +1319,9 @@
       "You started and finished the message politely."
     ],
     "follow_ups": [
-      "How long does the walk take?",
-      "What is next to the station?",
-      "Which landmark will you mention first?"
+      "What is the first step?",
+      "Which landmark helps?",
+      "What warning do you give?"
     ]
   },
   {
@@ -3655,7 +3655,7 @@
   },
   {
     "id": "en:writing:x7",
-    "prompt": "Write a message to a friend thanking them for a weekend visit.",
+    "prompt": "Write a message to a friend thanking them for a weekend visit. Mention two things you enjoyed and suggest meeting again.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3672,9 +3672,9 @@
       "You checked spelling, capital letters and full stops."
     ],
     "follow_ups": [
-      "What was your favourite part of the weekend?",
-      "What did you enjoy most about their hospitality?",
-      "When will you invite them back, and what would you plan?"
+      "What two things did you enjoy?",
+      "Why did you enjoy them?",
+      "When could you meet again?"
     ]
   },
   {
@@ -3727,7 +3727,7 @@
   },
   {
     "id": "en:writing:x10",
-    "prompt": "Write a note to a colleague asking to swap a work shift.",
+    "prompt": "Write a note to a colleague asking to swap a work shift. Explain why you need the change and suggest a day that suits you.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3744,9 +3744,9 @@
       "You checked spelling, capital letters and full stops."
     ],
     "follow_ups": [
-      "Which shift do you need to change, and why?",
-      "Which shift can you offer in return?",
-      "When would be the best time to confirm the swap?"
+      "Why do you need the change?",
+      "Which day do you suggest?",
+      "How do you ask politely?"
     ]
   },
   {
@@ -4063,7 +4063,7 @@
   },
   {
     "id": "en:writing:x24",
-    "prompt": "Write a postcard from a city break in another country. Say where you are, what you have seen and what you will do tomorrow.",
+    "prompt": "Write a postcard from a city break. Explain what surprised you, what you recommend and what you will do on your last day.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4080,9 +4080,9 @@
       "You checked spelling, capital letters and full stops."
     ],
     "follow_ups": [
-      "Which city are you visiting, and what did you see first?",
-      "What local food have you tried?",
-      "What would you recommend for a short visit?"
+      "What surprised you?",
+      "What do you recommend?",
+      "What will you do on your last day?"
     ]
   },
   {
@@ -4111,7 +4111,7 @@
   },
   {
     "id": "en:writing:x26",
-    "prompt": "Write a message to a friend about a train delay.",
+    "prompt": "Write a message to a friend explaining that your train is delayed. Say how long you will be and what they should do meanwhile.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4129,8 +4129,8 @@
     ],
     "follow_ups": [
       "How long is the delay?",
-      "Where are you waiting now?",
-      "What new arrival time should your friend expect?"
+      "What should your friend do?",
+      "When will you arrive?"
     ]
   },
   {
@@ -4159,7 +4159,7 @@
   },
   {
     "id": "en:writing:x28",
-    "prompt": "Write a note to your neighbour about noise late at night.",
+    "prompt": "Write a note to your neighbour about noise late at night. Explain the problem politely and suggest a solution.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4176,14 +4176,14 @@
       "You checked spelling, capital letters and full stops."
     ],
     "follow_ups": [
-      "When does the noise usually start?",
-      "Which room in your home is most affected?",
-      "What would you like your neighbour to change?"
+      "What is the problem?",
+      "How do you explain it politely?",
+      "What solution do you suggest?"
     ]
   },
   {
     "id": "en:writing:x29",
-    "prompt": "Write a message to a friend about losing your keys.",
+    "prompt": "Write a message to a friend asking for help because you have lost your keys. Explain where you are and what you need.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4200,9 +4200,9 @@
       "You checked spelling, capital letters and full stops."
     ],
     "follow_ups": [
-      "Where do you think you lost them?",
-      "What have you already checked?",
-      "What will you do if you cannot find them?"
+      "Where are you?",
+      "What do you need?",
+      "Who can help?"
     ]
   },
   {
@@ -4375,7 +4375,7 @@
   },
   {
     "id": "en:writing:x37",
-    "prompt": "Write a message inviting a friend to try a new hobby with you.",
+    "prompt": "Write a message inviting a friend to try a new hobby with you. Explain why you think they would enjoy it and suggest a first step.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4392,9 +4392,9 @@
       "You checked spelling, capital letters and full stops."
     ],
     "follow_ups": [
-      "Which detail about message inviting a friend to try a new hobby with you would you put first?",
-      "What else could you add about message inviting a friend to try a new hobby with you?",
-      "What would a reader want to know about message inviting a friend to try a new hobby with you?"
+      "What hobby do you suggest?",
+      "Why would your friend enjoy it?",
+      "What is the first step?"
     ]
   },
   {
@@ -4514,7 +4514,7 @@
   },
   {
     "id": "en:writing:gy6",
-    "prompt": "Write short directions from your home to the nearest station. Use four or five steps and include landmarks.",
+    "prompt": "Write directions from your home to the nearest station for a visitor. Include four steps, two landmarks and one warning about a difficult turn.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4529,9 +4529,9 @@
       "You checked spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about how to get from your home to the station would you put first?",
-      "What else could you add about how to get from your home to the station?",
-      "What would a reader want to know about how to get from your home to the station?"
+      "What is the first step?",
+      "Which two landmarks do you use?",
+      "What warning do you give?"
     ],
     "task": "Write a short directions in answer to the question."
   },
@@ -5135,7 +5135,7 @@
   },
   {
     "id": "en:writing:gy33",
-    "prompt": "Write a short message to a friend who is ill. Ask how they are, offer help and say you hope they feel better soon.",
+    "prompt": "Write a message to a friend who is ill. Ask how they are, offer two specific kinds of help and suggest a time to visit.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5150,9 +5150,9 @@
       "You checked spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a message to a friend who is ill would you put first?",
-      "What else could you add about a message to a friend who is ill?",
-      "What would a reader want to know about a message to a friend who is ill?"
+      "How is your friend?",
+      "What two kinds of help do you offer?",
+      "When could you visit?"
     ],
     "task": "Write a short message in answer to the question."
   },
@@ -5506,7 +5506,7 @@
   },
   {
     "id": "en:writing:b1e4",
-    "prompt": "Write a short story that begins: 'When I opened the door, I could not believe my eyes.'",
+    "prompt": "Write a short story that begins: 'The message had been waiting for three days.' Include a misunderstanding and a reversal.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5523,9 +5523,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "What did the character see when the door opened?",
-      "How did the character react, and why?",
-      "What detail would make the surprise believable?"
+      "What is the misunderstanding?",
+      "How does the reversal work?",
+      "How does the story end?"
     ]
   },
   {
@@ -5983,7 +5983,7 @@
   },
   {
     "id": "en:writing:b1g4",
-    "prompt": "Write a short story about a day when everything went wrong. Say what happened, how you felt and how it ended.",
+    "prompt": "Write a short story about a day when everything went wrong. Include a moment when you had to choose between two options and explain how it ended.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5999,9 +5999,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a day when everything went wrong would you check first?",
-      "What could you add about a day when everything went wrong to make it clearer?",
-      "What would a reader ask about a day when everything went wrong?"
+      "What choice did you face?",
+      "What did you choose?",
+      "How did it end?"
     ]
   },
   {
@@ -6029,7 +6029,7 @@
   },
   {
     "id": "en:writing:b1g6",
-    "prompt": "Summarise a news story you read this week. Give the main idea and two important details.",
+    "prompt": "Summarise a news story you read this week. Distinguish the main idea from two supporting details and say why the story matters.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6045,14 +6045,14 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a news story from this week would you check first?",
-      "What could you add about a news story from this week to make it clearer?",
-      "What would a reader ask about a news story from this week?"
+      "What is the main idea?",
+      "Which two details support it?",
+      "Why does it matter?"
     ]
   },
   {
     "id": "en:writing:b1g7",
-    "prompt": "Write a review of a shop you use often. Say what it sells, what the service is like and whether it is good value.",
+    "prompt": "Write a review of a shop you use often. Compare it with another shop and explain which you prefer and why.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6068,9 +6068,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a shop you use often would you check first?",
-      "What could you add about a shop you use often to make it clearer?",
-      "What would a reader ask about a shop you use often?"
+      "Which two shops do you compare?",
+      "Which do you prefer?",
+      "Why?"
     ]
   },
   {
@@ -6422,7 +6422,7 @@
   },
   {
     "id": "en:writing:b1e13",
-    "prompt": "Write an email to a neighbour explaining that you will be away for a week. Ask them to water your plants and tell them how to contact you.",
+    "prompt": "Write an email to a neighbour explaining that you will be away for a week. Explain what you need, how they can reach you in an emergency and when you return.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6439,14 +6439,14 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "How long will you be away, and where are you going?",
-      "What exactly do you need your neighbour to do?",
-      "How can your neighbour contact you while you are away?"
+      "What do you need?",
+      "How can they reach you?",
+      "When do you return?"
     ]
   },
   {
     "id": "en:writing:b1e14",
-    "prompt": "Write an email to a friend about a film you saw together. Say what you liked, what you did not like, and whether you would recommend it.",
+    "prompt": "Write an email to a friend about a film you saw together. Compare it with another film and explain which one you would recommend.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6463,9 +6463,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "Which part of the film would you mention first, and why?",
-      "How would you explain what you did not like without sounding too negative?",
-      "What would make your friend want to watch it, or avoid it?"
+      "Which two films do you compare?",
+      "Which one do you recommend?",
+      "Why?"
     ]
   },
   {
@@ -6494,7 +6494,7 @@
   },
   {
     "id": "en:writing:b1e16",
-    "prompt": "Write an email to a friend who is moving to your city. Give advice about transport, shopping, and meeting people.",
+    "prompt": "Write an email to a friend who is moving to your city. Recommend two neighbourhoods, explain what each is like and warn them about one common mistake.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6511,9 +6511,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "Which transport advice would help your friend most?",
-      "Where should your friend shop, and why?",
-      "How can your friend meet people in the city?"
+      "Which two neighbourhoods do you recommend?",
+      "What is each one like?",
+      "What mistake do you warn about?"
     ]
   },
   {
@@ -6662,7 +6662,7 @@
   },
   {
     "id": "en:writing:b1e23",
-    "prompt": "Write a short story that begins: 'When I opened the door, I knew something had changed.'",
+    "prompt": "Write a short story that begins: 'When I opened the door, I knew something had changed.' Include a detail that only becomes clear at the end.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6679,14 +6679,14 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "What had changed when the character opened the door?",
-      "How did the character find out what had happened?",
-      "What detail would make the change feel real?"
+      "What has changed?",
+      "Which detail becomes clear at the end?",
+      "How does the story end?"
     ]
   },
   {
     "id": "en:writing:b1e24",
-    "prompt": "Write a short story about a journey that did not go as planned. Include what happened and how it ended.",
+    "prompt": "Write a short story about a journey that did not go as planned. Include a decision you regret and what you learned.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6703,9 +6703,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "What problem interrupted the journey?",
-      "How did the character solve the problem?",
-      "How did the journey end?"
+      "What was the decision?",
+      "Why do you regret it?",
+      "What did you learn?"
     ]
   },
   {
@@ -6830,7 +6830,7 @@
   },
   {
     "id": "en:writing:b1e30",
-    "prompt": "Write a review of a book you have read recently. Say what it is about, what you liked, and who might enjoy it.",
+    "prompt": "Write a review of a book you have read recently. Compare it with another book on a similar theme and explain which one you would recommend.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6847,9 +6847,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "What is the book's main subject?",
-      "What did you like best?",
-      "Who might enjoy it, and why?"
+      "Which two books do you compare?",
+      "Which one do you recommend?",
+      "Why?"
     ]
   },
   {
@@ -6878,7 +6878,7 @@
   },
   {
     "id": "en:writing:b1e32",
-    "prompt": "Write a review of a day trip you took. Say where you went, what you did, and whether you recommend it.",
+    "prompt": "Write a review of a day trip you took. Say where you went, what you did, whether it was good value and who would enjoy it.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6895,9 +6895,9 @@
       "You made a clear recommendation."
     ],
     "follow_ups": [
-      "Where did you go, and what did you do?",
-      "What was the best part of the day?",
-      "Would you recommend it, and why?"
+      "Where did you go?",
+      "Was it good value?",
+      "Who would enjoy it?"
     ]
   },
   {
@@ -6974,7 +6974,7 @@
   },
   {
     "id": "en:writing:b1e36",
-    "prompt": "Write an email to a hotel asking about a room for a family celebration. Ask about dates, facilities, and meals.",
+    "prompt": "Write an email to a hotel asking about a room for a family celebration. Ask about dates, facilities, meals and the cancellation policy.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6991,9 +6991,9 @@
       "You used a friendly or polite tone."
     ],
     "follow_ups": [
-      "Which dates do you need, and for how many people?",
-      "Which facilities matter most for the celebration?",
-      "What would you ask about meals?"
+      "What dates do you ask about?",
+      "Which facilities matter?",
+      "What is the cancellation policy?"
     ]
   },
   {
@@ -7261,7 +7261,7 @@
   },
   {
     "id": "en:writing:b1g12",
-    "prompt": "Write a short blog post about a day when everything went wrong. Tell the story and what you learned.",
+    "prompt": "Write a short blog post about a day when everything went wrong. Tell the story, explain what you would do differently and what you learned.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7277,9 +7277,9 @@
       "You included a clear ending."
     ],
     "follow_ups": [
-      "Which part of the day went wrong first?",
-      "How did you react at the time?",
-      "What did you learn from the day?"
+      "What went wrong?",
+      "What would you do differently?",
+      "What did you learn?"
     ]
   },
   {
@@ -8043,7 +8043,7 @@
   },
   {
     "id": "en:writing:b1g46",
-    "prompt": "Write a journal entry about what you are looking forward to next month and why.",
+    "prompt": "Write a journal entry about what you are looking forward to next month. Explain what you need to do before then and what could go wrong.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8059,9 +8059,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What are you looking forward to next month?",
-      "Why does it matter to you?",
-      "What do you need to prepare?"
+      "What are you looking forward to?",
+      "What must you do first?",
+      "What could go wrong?"
     ]
   },
   {

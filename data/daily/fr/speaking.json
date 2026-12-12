@@ -1941,7 +1941,7 @@
   },
   {
     "id": "fr:speaking:x6",
-    "prompt": "Racontez une sortie culturelle que vous avez aimée. Où êtes-vous allé, avec qui, et qu'avez-vous découvert ?",
+    "prompt": "Racontez une sortie culturelle qui vous a fait changer d'avis sur un art ou une tradition. Qu'est-ce qui a été décisif ?",
     "topic": "Les loisirs et les pratiques culturelles",
     "level": "B1",
     "curated": true,
@@ -1953,9 +1953,9 @@
     "prep_seconds": 600,
     "speak_seconds": 180,
     "follow_ups": [
-      "Y retourneriez-vous ?",
-      "Quelle sortie conseilleriez-vous à un ami ?",
-      "Qu’est-ce qui vous a le plus marqué dans cette sortie ?"
+      "Quelle sortie racontez-vous ?",
+      "Sur quel art ou quelle tradition avez-vous changé d'avis ?",
+      "Qu'est-ce qui a été décisif ?"
     ]
   },
   {
@@ -5474,7 +5474,7 @@
   },
   {
     "id": "fr:speaking:b1e1",
-    "prompt": "Parlez de votre vie professionnelle ou de vos études. Qu'est-ce qui compte le plus pour vous, et pourquoi ?",
+    "prompt": "Présentez deux évolutions marquantes de votre vie professionnelle ou de vos études. Laquelle change le plus votre quotidien, et pourquoi ?",
     "topic": "la vie professionnelle",
     "level": "B1",
     "curated": true,
@@ -5485,14 +5485,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel rôle la vie professionnelle joue-t-elle dans votre vie ?",
-      "Qu’est-ce qui a changé dans votre travail ?",
-      "Que faudrait-il améliorer dans la vie professionnelle ?"
+      "Quelles deux évolutions présentez-vous ?",
+      "Laquelle change le plus votre quotidien ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e2",
-    "prompt": "Décrivez votre expérience des études supérieures. Qu'avez-vous appris sur vous-même ?",
+    "prompt": "Revenez sur une expérience des études supérieures qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
     "topic": "les études supérieures",
     "level": "B1",
     "curated": true,
@@ -5503,14 +5503,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel souvenir gardez-vous de vos études supérieures ?",
-      "Qu’avez-vous appris pendant vos études ?",
-      "Que changeriez-vous dans vos études ?"
+      "Quelle expérience racontez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?"
     ]
   },
   {
     "id": "fr:speaking:b1e3",
-    "prompt": "Que faites-vous pour rester en bonne santé ? Donnez un exemple et expliquez pourquoi cela marche pour vous.",
+    "prompt": "Expliquez ce que vos habitudes de santé ont changé dans votre façon de vivre. Qu'est-ce qui vous semble le plus important ?",
     "topic": "la santé au quotidien",
     "level": "B1",
     "curated": true,
@@ -5521,14 +5521,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Que faites-vous pour rester en bonne santé ?",
-      "Quel exemple de santé quotidienne citez-vous ?",
-      "Que faudrait-il améliorer dans l’accès aux soins ?"
+      "Qu'est-ce que cela a changé ?",
+      "Qu'est-ce qui compte le plus ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1e4",
-    "prompt": "Certaines personnes parlent beaucoup de l'alimentation aujourd'hui. Qu'en pensez-vous ?",
+    "prompt": "On parle de plus en plus de l'alimentation. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
     "topic": "l'alimentation",
     "level": "B1",
     "curated": true,
@@ -5539,14 +5539,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Parle-t-on plus de l’alimentation qu’avant ?",
-      "Qu’est-ce qui a changé dans vos habitudes alimentaires ?",
-      "Quel conseil donneriez-vous pour mieux manger ?"
+      "Est-ce un progrès du débat ?",
+      "Quelle mode cela peut-il masquer ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1e5",
-    "prompt": "Quels conseils donneriez-vous à quelqu'un qui veut commencer le sport pour être en meilleure santé ?",
+    "prompt": "Que conseilleriez-vous à une personne qui hésite à commencer le sport ? Donnez deux conseils et expliquez lequel est le plus utile.",
     "topic": "le sport et la santé",
     "level": "B1",
     "curated": true,
@@ -5557,14 +5557,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel conseil donneriez-vous à un débutant en sport ?",
-      "Quel sport conseilleriez-vous à un enfant ?",
-      "Comment garder la motivation pour le sport ?"
+      "Quels deux conseils donnez-vous ?",
+      "Lequel est le plus utile ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e6",
-    "prompt": "Parlez des voyages dans votre vie. Qu'est-ce que voyager vous apporte, et pourquoi ?",
+    "prompt": "Prenez position : « Voyager change vraiment notre façon de voir le monde. » Quelle objection devez-vous reconnaître ?",
     "topic": "les voyages",
     "level": "B1",
     "curated": true,
@@ -5575,14 +5575,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel rôle les voyages jouent-ils dans votre vie ?",
-      "Quel voyage vous a le plus marqué ?",
-      "Que faudrait-il améliorer dans les voyages aujourd’hui ?"
+      "Quelle position défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e7",
-    "prompt": "Décrivez une expérience touristique que vous avez vécue. Qu'avez-vous appris ?",
+    "prompt": "Revenez sur une expérience touristique qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
     "topic": "le tourisme",
     "level": "B1",
     "curated": true,
@@ -5593,14 +5593,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle expérience du tourisme racontez-vous ?",
-      "Qu’avez-vous appris sur le tourisme ?",
-      "Quel effet le tourisme a-t-il sur votre région ?"
+      "Quelle expérience racontez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?"
     ]
   },
   {
     "id": "fr:speaking:b1e8",
-    "prompt": "Que pensez-vous de l'environnement dans votre région ? Donnez un exemple et expliquez votre point de vue.",
+    "prompt": "Quelle idée reçue sur l'environnement dans votre région faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
     "topic": "l'environnement",
     "level": "B1",
     "curated": true,
@@ -5611,14 +5611,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel problème environnemental vous préoccupe le plus ?",
-      "Quel exemple d’action environnementale citez-vous ?",
-      "Que faudrait-il faire en priorité ?"
+      "Quelle idée reçue corrigez-vous ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e9",
-    "prompt": "Certaines personnes pensent qu'on parle plus du recyclage qu'avant. Qu'en pensez-vous ?",
+    "prompt": "On parle de plus en plus du recyclage. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
     "topic": "le recyclage",
     "level": "B1",
     "curated": true,
@@ -5629,14 +5629,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Parle-t-on plus du recyclage qu’avant ?",
-      "Que recyclez-vous chez vous ?",
-      "Qu’est-ce qui rend le recyclage difficile ?"
+      "Est-ce un progrès du débat ?",
+      "Quelle mode cela peut-il masquer ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1e10",
-    "prompt": "Quels conseils donneriez-vous à quelqu'un qui veut mieux utiliser les transports en commun ?",
+    "prompt": "Que conseilleriez-vous à une personne qui hésite à utiliser les transports en commun ? Donnez deux conseils et expliquez lequel est le plus utile.",
     "topic": "les transports",
     "level": "B1",
     "curated": true,
@@ -5647,14 +5647,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel conseil donneriez-vous à quelqu’un qui découvre les transports en commun ?",
-      "Quel transport conseillez-vous dans votre ville ?",
-      "Que faudrait-il améliorer dans les transports ?"
+      "Quels deux conseils donnez-vous ?",
+      "Lequel est le plus utile ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e11",
-    "prompt": "Parlez de la technologie dans votre vie. Quel rôle joue-t-elle, et pourquoi ?",
+    "prompt": "Présentez deux évolutions marquantes de la technologie dans votre vie. Laquelle change le plus votre quotidien, et pourquoi ?",
     "topic": "la technologie",
     "level": "B1",
     "curated": true,
@@ -5665,14 +5665,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel rôle la technologie joue-t-elle dans votre vie ?",
-      "Quel outil numérique utilisez-vous le plus ?",
-      "Que faudrait-il améliorer dans la technologie ?"
+      "Quelles deux évolutions présentez-vous ?",
+      "Laquelle change le plus votre quotidien ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e12",
-    "prompt": "Décrivez votre expérience des réseaux sociaux. Qu'avez-vous appris ?",
+    "prompt": "Revenez sur une expérience des réseaux sociaux qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
     "topic": "les réseaux sociaux",
     "level": "B1",
     "curated": true,
@@ -5683,14 +5683,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle expérience des réseaux sociaux racontez-vous ?",
-      "Qu’avez-vous appris sur vous-même ?",
-      "Quel effet les réseaux sociaux ont-ils sur les jeunes ?"
+      "Quelle expérience racontez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?"
     ]
   },
   {
     "id": "fr:speaking:b1e13",
-    "prompt": "Que pensez-vous de la vie en ligne ? Donnez un exemple et expliquez votre point de vue.",
+    "prompt": "Quelle idée reçue sur la vie en ligne faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
     "topic": "la vie en ligne",
     "level": "B1",
     "curated": true,
@@ -5701,14 +5701,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel usage du numérique vous semble le plus utile, et pourquoi ?",
-      "Quel exemple de vie en ligne citez-vous ?",
-      "Que faudrait-il améliorer dans la vie en ligne ?"
+      "Quelle idée reçue corrigez-vous ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e14",
-    "prompt": "Certaines personnes pensent qu'on parle plus des médias qu'avant. Qu'en pensez-vous ?",
+    "prompt": "On parle de plus en plus des médias. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
     "topic": "les médias",
     "level": "B1",
     "curated": true,
@@ -5719,14 +5719,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Parle-t-on plus des médias qu’avant ?",
-      "Quel média utilisez-vous le plus ?",
-      "Comment repérez-vous une fausse information ?"
+      "Est-ce un progrès du débat ?",
+      "Quelle mode cela peut-il masquer ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1e15",
-    "prompt": "Quels conseils donneriez-vous à quelqu'un qui veut découvrir la culture de votre région ?",
+    "prompt": "Que conseilleriez-vous à une personne qui hésite à découvrir la culture de votre région ? Donnez deux conseils et expliquez lequel est le plus utile.",
     "topic": "la culture",
     "level": "B1",
     "curated": true,
@@ -5737,14 +5737,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel conseil donneriez-vous à quelqu’un qui découvre la culture ?",
-      "Quel événement culturel conseillez-vous ?",
-      "Comment rendre la culture plus accessible ?"
+      "Quels deux conseils donnez-vous ?",
+      "Lequel est le plus utile ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e16",
-    "prompt": "Parlez de la musique dans votre vie. Quel rôle joue-t-elle, et pourquoi ?",
+    "prompt": "Prenez position : « La musique joue un rôle essentiel dans nos vies. » Quelle objection devez-vous reconnaître ?",
     "topic": "la musique",
     "level": "B1",
     "curated": true,
@@ -5755,14 +5755,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel rôle la musique joue-t-elle dans votre vie ?",
-      "Quel style musical écoutez-vous le plus ?",
-      "Quel concert vous a marqué ?"
+      "Quelle position défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e17",
-    "prompt": "Décrivez votre expérience du cinéma. Qu'avez-vous appris ?",
+    "prompt": "Revenez sur une expérience du cinéma qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
     "topic": "le cinéma",
     "level": "B1",
     "curated": true,
@@ -5773,14 +5773,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle expérience du cinéma racontez-vous ?",
-      "Qu’avez-vous appris sur le cinéma ?",
-      "Quel film conseilleriez-vous ?"
+      "Quelle expérience racontez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?"
     ]
   },
   {
     "id": "fr:speaking:b1e18",
-    "prompt": "Que pensez-vous de la lecture ? Donnez un exemple et expliquez votre point de vue.",
+    "prompt": "Quelle idée reçue sur la lecture faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
     "topic": "la lecture",
     "level": "B1",
     "curated": true,
@@ -5791,14 +5791,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel genre de livres lisez-vous le plus souvent ?",
-      "Quel livre vous a marqué ?",
-      "Comment donner le goût de lire ?"
+      "Quelle idée reçue corrigez-vous ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e19",
-    "prompt": "Certaines personnes pensent qu'on parle plus des loisirs qu'avant. Qu'en pensez-vous ?",
+    "prompt": "On parle de plus en plus des loisirs. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
     "topic": "les loisirs",
     "level": "B1",
     "curated": true,
@@ -5809,14 +5809,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Parle-t-on plus des loisirs qu’avant ?",
-      "Quel loisir choisissez-vous pour vous reposer ?",
-      "Quel loisir conseilleriez-vous à un adulte fatigué ?"
+      "Est-ce un progrès du débat ?",
+      "Quelle mode cela peut-il masquer ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1e20",
-    "prompt": "Quels conseils donneriez-vous à quelqu'un qui veut faire du bénévolat ?",
+    "prompt": "Que conseilleriez-vous à une personne qui hésite à faire du bénévolat ? Donnez deux conseils et expliquez lequel est le plus utile.",
     "topic": "le bénévolat",
     "level": "B1",
     "curated": true,
@@ -5827,14 +5827,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel conseil donneriez-vous à quelqu’un qui découvre le bénévolat ?",
-      "Quel bénévolat conseillez-vous ?",
-      "Comment recruter plus de bénévoles ?"
+      "Quels deux conseils donnez-vous ?",
+      "Lequel est le plus utile ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e21",
-    "prompt": "Parlez de la vie associative dans votre vie. Quel rôle joue-t-elle, et pourquoi ?",
+    "prompt": "Présentez deux évolutions marquantes de la vie associative dans votre vie. Laquelle change le plus votre quotidien, et pourquoi ?",
     "topic": "la vie associative",
     "level": "B1",
     "curated": true,
@@ -5845,14 +5845,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel rôle la vie associative joue-t-elle dans votre vie ?",
-      "Quelle association connaissez-vous ?",
-      "Comment faire vivre une association locale ?"
+      "Quelles deux évolutions présentez-vous ?",
+      "Laquelle change le plus votre quotidien ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e22",
-    "prompt": "Décrivez votre expérience de la famille. Qu'avez-vous appris ?",
+    "prompt": "Revenez sur une expérience de la famille qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
     "topic": "la famille",
     "level": "B1",
     "curated": true,
@@ -5863,14 +5863,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle expérience de la famille racontez-vous ?",
-      "Qu’avez-vous appris dans votre famille ?",
-      "Comment mieux partager les tâches familiales ?"
+      "Quelle expérience racontez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?"
     ]
   },
   {
     "id": "fr:speaking:b1e23",
-    "prompt": "Que pensez-vous de l'amitié ? Donnez un exemple et expliquez votre point de vue.",
+    "prompt": "Quelle idée reçue sur l'amitié faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
     "topic": "les amis",
     "level": "B1",
     "curated": true,
@@ -5881,14 +5881,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment avez-vous rencontré votre meilleur ami ?",
-      "Quel exemple d’amitié citez-vous ?",
-      "Comment garder ses amis avec le temps ?"
+      "Quelle idée reçue corrigez-vous ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e24",
-    "prompt": "Certaines personnes pensent qu'on parle plus du logement qu'avant. Qu'en pensez-vous ?",
+    "prompt": "On parle de plus en plus du logement. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
     "topic": "le logement",
     "level": "B1",
     "curated": true,
@@ -5899,14 +5899,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Parle-t-on plus du logement qu’avant ?",
-      "Quel problème de logement connaissez-vous ?",
-      "Quel conseil donneriez-vous à un jeune qui cherche un logement ?"
+      "Est-ce un progrès du débat ?",
+      "Quelle mode cela peut-il masquer ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1e25",
-    "prompt": "Quels conseils donneriez-vous à quelqu'un qui veut mieux profiter de sa ville ?",
+    "prompt": "Que conseilleriez-vous à une personne qui hésite à mieux profiter de sa ville ? Donnez deux conseils et expliquez lequel est le plus utile.",
     "topic": "la ville",
     "level": "B1",
     "curated": true,
@@ -5917,14 +5917,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel conseil donneriez-vous à quelqu’un qui découvre votre ville ?",
-      "Quel endroit de votre ville conseillez-vous ?",
-      "Comment rendre votre ville plus agréable ?"
+      "Quels deux conseils donnez-vous ?",
+      "Lequel est le plus utile ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e26",
-    "prompt": "Parlez de la campagne dans votre vie. Quel rôle joue-t-elle, et pourquoi ?",
+    "prompt": "Prenez position : « La vie à la campagne est plus saine qu'en ville. » Quelle objection devez-vous reconnaître ?",
     "topic": "la campagne",
     "level": "B1",
     "curated": true,
@@ -5935,14 +5935,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel rôle la campagne joue-t-elle dans votre vie ?",
-      "Quel souvenir de la campagne gardez-vous ?",
-      "Quels services manquent à la campagne ?"
+      "Quelle position défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e27",
-    "prompt": "Décrivez votre expérience de l'argent. Qu'avez-vous appris ?",
+    "prompt": "Revenez sur une expérience de l'argent qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
     "topic": "l'argent",
     "level": "B1",
     "curated": true,
@@ -5953,14 +5953,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle expérience de l’argent racontez-vous ?",
-      "Qu’avez-vous appris sur l’argent ?",
-      "Quel conseil donneriez-vous à un jeune sur l’argent ?"
+      "Quelle expérience racontez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?"
     ]
   },
   {
     "id": "fr:speaking:b1e28",
-    "prompt": "Que pensez-vous du travail ? Donnez un exemple et expliquez votre point de vue.",
+    "prompt": "Quelle idée reçue sur le travail faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
     "topic": "le travail",
     "level": "B1",
     "curated": true,
@@ -5971,14 +5971,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel est le meilleur conseil professionnel que vous ayez reçu ?",
-      "Quel exemple de travail citez-vous ?",
-      "Comment améliorer la vie au travail ?"
+      "Quelle idée reçue corrigez-vous ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e29",
-    "prompt": "Certaines personnes pensent qu'on parle plus du chômage qu'avant. Qu'en pensez-vous ?",
+    "prompt": "On parle de plus en plus du chômage. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
     "topic": "le chômage",
     "level": "B1",
     "curated": true,
@@ -5989,14 +5989,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Parle-t-on plus du chômage qu’avant ?",
-      "Quelles sont les causes du chômage ?",
-      "Que faudrait-il faire pour aider les chômeurs ?"
+      "Est-ce un progrès du débat ?",
+      "Quelle mode cela peut-il masquer ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1e30",
-    "prompt": "Quels conseils donneriez-vous à quelqu'un qui veut se former tout au long de sa vie ?",
+    "prompt": "Que conseilleriez-vous à une personne qui hésite à se former tout au long de sa vie ? Donnez deux conseils et expliquez lequel est le plus utile.",
     "topic": "la formation",
     "level": "B1",
     "curated": true,
@@ -6007,14 +6007,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel conseil donneriez-vous à quelqu’un qui découvre la formation ?",
-      "Quelle formation conseillez-vous ?",
-      "Comment choisir une formation utile ?"
+      "Quels deux conseils donnez-vous ?",
+      "Lequel est le plus utile ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e31",
-    "prompt": "Parlez de l'école dans votre vie. Quel rôle joue-t-elle, et pourquoi ?",
+    "prompt": "Présentez deux évolutions marquantes de l'école dans votre vie. Laquelle change le plus votre quotidien, et pourquoi ?",
     "topic": "l'école",
     "level": "B1",
     "curated": true,
@@ -6025,14 +6025,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quel rôle l’école joue-t-elle dans votre vie ?",
-      "Quel souvenir d’école gardez-vous ?",
-      "Que faudrait-il améliorer à l’école ?"
+      "Quelles deux évolutions présentez-vous ?",
+      "Laquelle change le plus votre quotidien ?",
+      "Pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e32",
-    "prompt": "Décrivez votre expérience des langues. Qu'avez-vous appris ?",
+    "prompt": "Revenez sur une expérience des langues qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
     "topic": "les langues",
     "level": "B1",
     "curated": true,
@@ -6043,14 +6043,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle expérience des langues racontez-vous ?",
-      "Qu’avez-vous appris en apprenant une langue ?",
-      "Quel conseil donneriez-vous à un débutant en langue ?"
+      "Quelle expérience racontez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?"
     ]
   },
   {
     "id": "fr:speaking:b1g1",
-    "prompt": "Trouvez cinq critères pour choisir un bon travail. Lequel est le plus important pour vous, et pourquoi ?",
+    "prompt": "Classez cinq critères pour choisir un bon travail. Justifiez votre classement et expliquez quel critère est le plus contestable.",
     "topic": "la vie professionnelle",
     "level": "B1",
     "curated": true,
@@ -6060,14 +6060,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel changement professionnel vous semble le plus important ?",
-      "Qui est le plus touché par ce changement ?",
-      "Quel serait l’argument contraire ?"
+      "Quels critères retenez-vous ?",
+      "Pourquoi ce classement ?",
+      "Quel critère est le plus contestable ?"
     ]
   },
   {
     "id": "fr:speaking:b1g2",
-    "prompt": "Pourquoi certains jeunes choisissent-ils des études longues ? Donnez deux raisons et expliquez laquelle vous semble la plus forte.",
+    "prompt": "Analysez les causes des études longues chez les jeunes. Laquelle est la plus structurelle, et pourquoi ?",
     "topic": "les études supérieures",
     "level": "B1",
     "curated": true,
@@ -6077,14 +6077,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle cause des études supérieures est la plus importante ?",
-      "Qui est le plus concerné par cette cause ?",
-      "Que faudrait-il améliorer dans les études supérieures ?"
+      "Quelle cause est la plus structurelle ?",
+      "Pourquoi ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g3",
-    "prompt": "Décrivez une journée où vous avez pris soin de votre santé. Qu'avez-vous fait et qu'avez-vous ressenti ?",
+    "prompt": "Décrivez une journée où vous avez pris soin de votre santé. Qu'est-ce que cela vous a appris sur vos habitudes ?",
     "topic": "la santé au quotidien",
     "level": "B1",
     "curated": true,
@@ -6094,14 +6094,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qu’est-ce qui a changé dans votre santé ces dernières années ?",
-      "Avez-vous observé ce changement autour de vous ?",
-      "Que faudrait-il améliorer dans le système de santé ?"
+      "Qu'avez-vous appris sur vous-même ?",
+      "Qu'est-ce qui a changé dans votre regard ?",
+      "Quel exemple illustre votre propos ?"
     ]
   },
   {
     "id": "fr:speaking:b1g4",
-    "prompt": "Comparez manger à la maison et manger au restaurant. Quels sont les avantages de chaque option ?",
+    "prompt": "Comparez deux solutions pour mieux manger : cuisiner à la maison ou choisir des plats préparés. Laquelle est la plus réaliste, et pourquoi ?",
     "topic": "l'alimentation",
     "level": "B1",
     "curated": true,
@@ -6111,14 +6111,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel point de vue sur l’alimentation vous convainc ?",
-      "Quel serait l’argument contraire sur l’alimentation ?",
-      "Comment répondriez-vous à une opinion différente sur l’alimentation ?"
+      "Quelle solution est la plus juste ?",
+      "Pourquoi ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g5",
-    "prompt": "Certaines personnes pensent qu'il faut faire du sport tous les jours pour être en bonne santé. Qu'en pensez-vous ?",
+    "prompt": "Discutez l'idée qu'il faut faire du sport tous les jours pour être en bonne santé. Quelle est la meilleure objection ?",
     "topic": "le sport et la santé",
     "level": "B1",
     "curated": true,
@@ -6128,14 +6128,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Accorde-t-on trop d’importance au sport aujourd’hui ?",
-      "Quelle conséquence le sport peut-il avoir sur la santé ?",
-      "Comment répondriez-vous à une critique du sport ?"
+      "Quelle est la meilleure objection ?",
+      "Comment y répondez-vous ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1g6",
-    "prompt": "Racontez un voyage qui vous a changé. Où êtes-vous allé et qu'avez-vous appris ?",
+    "prompt": "Racontez un voyage qui a changé votre façon de voir une culture. Qu'est-ce qui a été décisif ?",
     "topic": "les voyages",
     "level": "B1",
     "curated": true,
@@ -6145,14 +6145,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel voyage vous a le plus appris ?",
-      "Qu’avez-vous appris de ce voyage ?",
-      "Que diriez-vous à une personne qui n’aime pas voyager ?"
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?",
+      "Quelle distinction avez-vous découverte ?"
     ]
   },
   {
     "id": "fr:speaking:b1g7",
-    "prompt": "Vous travaillez à l'office de tourisme. Un visiteur vous demande quoi faire en une journée. Que lui conseillez-vous ?",
+    "prompt": "Vous travaillez à l'office de tourisme. Un visiteur veut découvrir la région en une journée : que lui conseillez-vous, et pourquoi ?",
     "topic": "le tourisme",
     "level": "B1",
     "curated": true,
@@ -6162,14 +6162,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quels lieux conseillez-vous pour une journée ?",
-      "Comment organiser cette journée sans trop marcher ?",
-      "Où le visiteur peut-il manger ?"
+      "Quels arguments utilisez-vous ?",
+      "Comment répondez-vous à la réticence ?",
+      "Quelle concession faites-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g8",
-    "prompt": "Votre quartier veut réduire ses déchets. Proposez deux actions et expliquez comment mesurer leur effet.",
+    "prompt": "Proposez deux actions pour réduire les déchets de votre quartier, puis expliquez leur principal effet secondaire.",
     "topic": "l'environnement",
     "level": "B1",
     "curated": true,
@@ -6179,14 +6179,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle action environnementale feriez-vous d’abord ?",
-      "Quel indicateur montrerait que l’action fonctionne ?",
-      "Quel problème environnemental est le plus difficile à résoudre ?"
+      "Quelle solution proposez-vous ?",
+      "Quel effet secondaire faut-il prévoir ?",
+      "Comment mesurer le résultat ?"
     ]
   },
   {
     "id": "fr:speaking:b1g9",
-    "prompt": "Posez trois questions à une personne sur ses habitudes de recyclage. Quelles réponses vous intéressent le plus ?",
+    "prompt": "Préparez trois questions pour comprendre les habitudes de recyclage d'une personne. Pourquoi ces questions plutôt que d'autres ?",
     "topic": "le recyclage",
     "level": "B1",
     "curated": true,
@@ -6196,14 +6196,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelles trois questions posez-vous sur le recyclage ?",
-      "Quelle réponse vous intéresse le plus ?",
-      "Que faudrait-il améliorer dans le recyclage ?"
+      "Pourquoi ces questions ?",
+      "Quelle réponse attendez-vous ?",
+      "Quel biais faut-il éviter ?"
     ]
   },
   {
     "id": "fr:speaking:b1g10",
-    "prompt": "Planifiez un trajet en transports en commun pour aller au travail ou à l'école. Quelles informations vérifiez-vous avant de partir ?",
+    "prompt": "Élaborez un plan pour un trajet quotidien en transports en commun. Quelles étapes sont indispensables, et lesquelles peuvent attendre ?",
     "topic": "les transports",
     "level": "B1",
     "curated": true,
@@ -6213,14 +6213,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle action sur les transports proposez-vous ?",
-      "De quoi auriez-vous besoin pour la réaliser ?",
-      "Qui est le plus concerné par cette action ?"
+      "Quelles étapes sont indispensables ?",
+      "Lesquelles peuvent attendre ?",
+      "Quel résultat attendez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g11",
-    "prompt": "Présentez les avantages et les inconvénients d'une technologie que vous utilisez. Quel est votre point de vue ?",
+    "prompt": "Présentez un point de vue argumenté sur les avantages et les inconvénients d'une technologie que vous utilisez. Quelle objection devez-vous anticiper ?",
     "topic": "la technologie",
     "level": "B1",
     "curated": true,
@@ -6230,14 +6230,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel est votre premier argument sur la technologie ?",
-      "Qui est le plus concerné par ce point ?",
-      "Comment répondriez-vous à une critique de la technologie ?"
+      "Quel point de vue défendez-vous ?",
+      "Quelle objection anticipez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g12",
-    "prompt": "Identifiez trois risques des réseaux sociaux. Lequel est le plus sérieux, et pourquoi ?",
+    "prompt": "Identifiez trois risques des réseaux sociaux. Lequel est le plus difficile à traiter, et pourquoi ?",
     "topic": "les réseaux sociaux",
     "level": "B1",
     "curated": true,
@@ -6247,14 +6247,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel enjeu des réseaux sociaux est le plus important ?",
-      "Qui est le plus concerné par cet enjeu ?",
-      "Quelle conséquence les réseaux sociaux ont-ils sur les jeunes ?"
+      "Lequel est le plus difficile à traiter ?",
+      "Pourquoi ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g13",
-    "prompt": "Trouvez cinq habitudes pour une vie en ligne plus saine. Laquelle voulez-vous adopter, et pourquoi ?",
+    "prompt": "Classez cinq habitudes pour une vie en ligne plus saine. Justifiez votre classement et expliquez laquelle est la plus difficile à tenir.",
     "topic": "la vie en ligne",
     "level": "B1",
     "curated": true,
@@ -6264,14 +6264,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle idée pour la vie en ligne choisiriez-vous d’abord ?",
-      "Qui est le plus concerné par cette idée ?",
-      "Que diriez-vous à une personne qui n’est pas d’accord ?"
+      "Quels critères retenez-vous ?",
+      "Pourquoi ce classement ?",
+      "Quel critère est le plus contestable ?"
     ]
   },
   {
     "id": "fr:speaking:b1g14",
-    "prompt": "Pourquoi les gens font-ils confiance aux médias ? Donnez deux raisons et expliquez laquelle est la plus importante.",
+    "prompt": "Analysez les causes de la confiance dans les médias. Laquelle est la plus structurelle, et pourquoi ?",
     "topic": "les médias",
     "level": "B1",
     "curated": true,
@@ -6281,14 +6281,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle cause des médias est la plus importante ?",
-      "Qui est le plus concerné par les médias ?",
-      "Pouvez-vous préciser votre analyse des médias ?"
+      "Quelle cause est la plus structurelle ?",
+      "Pourquoi ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g15",
-    "prompt": "Décrivez une expérience culturelle qui vous a marqué. Où étiez-vous et qu'avez-vous découvert ?",
+    "prompt": "Décrivez une expérience culturelle qui vous a marqué. Qu'est-ce que cela vous a appris sur vos goûts ?",
     "topic": "la culture",
     "level": "B1",
     "curated": true,
@@ -6298,14 +6298,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qu’est-ce qui a changé dans votre rapport à la culture ?",
-      "Qui est le plus concerné par ce changement ?",
-      "Quel problème culturel est le plus difficile à résoudre ?"
+      "Qu'avez-vous appris sur vous-même ?",
+      "Qu'est-ce qui a changé dans votre regard ?",
+      "Quel exemple illustre votre propos ?"
     ]
   },
   {
     "id": "fr:speaking:b1g16",
-    "prompt": "Comparez écouter de la musique seul et aller à un concert. Qu'est-ce qui est différent ?",
+    "prompt": "Comparez deux façons d'écouter de la musique : seul ou en concert. Laquelle vous apporte le plus, et pourquoi ?",
     "topic": "la musique",
     "level": "B1",
     "curated": true,
@@ -6315,14 +6315,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel point de vue sur la musique vous convainc ?",
-      "Que faudrait-il améliorer dans l’enseignement musical ?",
-      "Avez-vous observé ce changement musical autour de vous ?"
+      "Quelle solution est la plus juste ?",
+      "Pourquoi ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g17",
-    "prompt": "Certaines personnes préfèrent regarder des films à la maison plutôt qu'au cinéma. Qu'en pensez-vous ?",
+    "prompt": "Discutez l'idée que le cinéma à la maison remplace le cinéma en salle. Quelle est la meilleure objection ?",
     "topic": "le cinéma",
     "level": "B1",
     "curated": true,
@@ -6332,14 +6332,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Accorde-t-on trop d’importance au cinéma ?",
-      "Que faudrait-il améliorer dans l’industrie du cinéma ?",
-      "Comment répondriez-vous à une critique du cinéma ?"
+      "Quelle est la meilleure objection ?",
+      "Comment y répondez-vous ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1g18",
-    "prompt": "Racontez comment un livre vous a marqué. Quel livre était-ce et pourquoi ?",
+    "prompt": "Racontez comment un livre a changé votre façon de penser. Qu'est-ce qui a été décisif ?",
     "topic": "la lecture",
     "level": "B1",
     "curated": true,
@@ -6349,14 +6349,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle expérience de lecture vous a marqué ?",
-      "Qu’avez-vous appris de cette lecture ?",
-      "Quelle conséquence la lecture peut-elle avoir ?"
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?",
+      "Quelle distinction avez-vous découverte ?"
     ]
   },
   {
     "id": "fr:speaking:b1g19",
-    "prompt": "Un ami dit qu'il n'a pas le temps d'avoir un loisir. Que lui répondez-vous pour le convaincre ?",
+    "prompt": "Un ami dit qu'il n'a pas le temps d'avoir un loisir. Que lui répondez-vous pour le convaincre, et comment répondez-vous à sa réticence ?",
     "topic": "les loisirs",
     "level": "B1",
     "curated": true,
@@ -6366,14 +6366,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel argument défendriez-vous d’abord sur les loisirs ?",
-      "Quelle objection sur les loisirs est la plus difficile ?",
-      "Que diriez-vous à quelqu’un qui méprise les loisirs ?"
+      "Quels arguments utilisez-vous ?",
+      "Comment répondez-vous à la réticence ?",
+      "Quelle concession faites-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g20",
-    "prompt": "Une association cherche des bénévoles. Comment pourriez-vous l'aider avec le temps dont vous disposez ?",
+    "prompt": "Proposez une façon d'aider une association avec le temps dont vous disposez, puis expliquez le principal effet secondaire.",
     "topic": "le bénévolat",
     "level": "B1",
     "curated": true,
@@ -6383,14 +6383,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle action pour le bénévolat feriez-vous d’abord ?",
-      "Comment mesureriez-vous l’impact du bénévolat ?",
-      "Pouvez-vous préciser votre action pour le bénévolat ?"
+      "Quelle solution proposez-vous ?",
+      "Quel effet secondaire faut-il prévoir ?",
+      "Comment mesurer le résultat ?"
     ]
   },
   {
     "id": "fr:speaking:b1g21",
-    "prompt": "Posez trois questions à un bénévole sur son engagement. Quelles réponses vous surprennent ?",
+    "prompt": "Préparez trois questions pour comprendre l'engagement d'un bénévole. Pourquoi ces questions plutôt que d'autres ?",
     "topic": "la vie associative",
     "level": "B1",
     "curated": true,
@@ -6400,14 +6400,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelles trois questions posez-vous à un bénévole ?",
-      "Quelle réponse vous surprend le plus ?",
-      "Pourquoi ce bénévole s'engage-t-il ?"
+      "Pourquoi ces questions ?",
+      "Quelle réponse attendez-vous ?",
+      "Quel biais faut-il éviter ?"
     ]
   },
   {
     "id": "fr:speaking:b1g22",
-    "prompt": "Planifiez une journée pour passer du temps avec votre famille. Que ferez-vous et qui invitez-vous ?",
+    "prompt": "Élaborez un plan pour une journée en famille. Quelles étapes sont indispensables, et lesquelles peuvent attendre ?",
     "topic": "la famille",
     "level": "B1",
     "curated": true,
@@ -6417,14 +6417,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle action sur la famille proposez-vous ?",
-      "De quoi auriez-vous besoin pour cette action familiale ?",
-      "Comment répondriez-vous à une critique de votre action familiale ?"
+      "Quelles étapes sont indispensables ?",
+      "Lesquelles peuvent attendre ?",
+      "Quel résultat attendez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g23",
-    "prompt": "Présentez l'importance de l'amitié dans votre vie. Quels sont vos trois arguments principaux ?",
+    "prompt": "Présentez un point de vue argumenté sur l'importance de l'amitié. Quelle objection devez-vous anticiper ?",
     "topic": "les amis",
     "level": "B1",
     "curated": true,
@@ -6434,14 +6434,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel est votre premier argument sur les amis ?",
-      "Avez-vous observé cette évolution des amitiés ?",
-      "Quelle conséquence l’amitié a-t-elle sur la santé ?"
+      "Quel point de vue défendez-vous ?",
+      "Quelle objection anticipez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g24",
-    "prompt": "Identifiez trois critères importants pour choisir un logement. Lequel est le plus important, et pourquoi ?",
+    "prompt": "Identifiez trois critères pour choisir un logement. Lequel est le plus difficile à concilier avec les autres, et pourquoi ?",
     "topic": "le logement",
     "level": "B1",
     "curated": true,
@@ -6451,14 +6451,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel enjeu du logement est le plus important ?",
-      "Avez-vous observé la crise du logement autour de vous ?",
-      "Que diriez-vous à quelqu’un qui nie la crise du logement ?"
+      "Lequel est le plus difficile à traiter ?",
+      "Pourquoi ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g25",
-    "prompt": "Trouvez cinq idées pour améliorer la vie dans votre ville. Laquelle proposez-vous en premier, et pourquoi ?",
+    "prompt": "Classez cinq idées pour améliorer la vie dans votre ville. Justifiez votre classement et expliquez laquelle est la plus contestable.",
     "topic": "la ville",
     "level": "B1",
     "curated": true,
@@ -6468,14 +6468,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle idée pour la ville choisiriez-vous d’abord ?",
-      "Avez-vous observé ce changement urbain autour de vous ?",
-      "Pouvez-vous préciser votre idée pour la ville ?"
+      "Quels critères retenez-vous ?",
+      "Pourquoi ce classement ?",
+      "Quel critère est le plus contestable ?"
     ]
   },
   {
     "id": "fr:speaking:b1g26",
-    "prompt": "Pourquoi certaines personnes quittent-elles la ville pour la campagne ? Donnez deux raisons.",
+    "prompt": "Analysez les causes du départ de certaines personnes vers la campagne. Laquelle est la plus structurelle, et pourquoi ?",
     "topic": "la campagne",
     "level": "B1",
     "curated": true,
@@ -6485,14 +6485,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle cause de la campagne est la plus importante ?",
-      "Avez-vous observé ce changement à la campagne ?",
-      "Quel problème rural est le plus difficile ?"
+      "Quelle cause est la plus structurelle ?",
+      "Pourquoi ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g27",
-    "prompt": "Décrivez comment vous gérez votre argent au quotidien. Qu'est-ce qui est facile et qu'est-ce qui est difficile ?",
+    "prompt": "Décrivez comment vous gérez votre argent au quotidien. Qu'est-ce que cela vous a appris sur vos priorités ?",
     "topic": "l'argent",
     "level": "B1",
     "curated": true,
@@ -6502,14 +6502,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qu’est-ce qui a changé dans votre rapport à l’argent ?",
-      "Comment répondriez-vous à une opinion différente sur l’argent ?",
-      "Quelle conséquence l’argent a-t-il sur les relations ?"
+      "Qu'avez-vous appris sur vous-même ?",
+      "Qu'est-ce qui a changé dans votre regard ?",
+      "Quel exemple illustre votre propos ?"
     ]
   },
   {
     "id": "fr:speaking:b1g28",
-    "prompt": "Comparez le travail en bureau et le télétravail. Quels sont les avantages et les inconvénients de chacun ?",
+    "prompt": "Comparez deux solutions pour travailler : au bureau ou à distance. Laquelle est la plus juste, et pourquoi ?",
     "topic": "le travail",
     "level": "B1",
     "curated": true,
@@ -6519,14 +6519,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel point de vue sur le travail vous convainc ?",
-      "Comment répondriez-vous à une critique du travail ?",
-      "Que diriez-vous à quelqu’un qui idéalise le travail ?"
+      "Quelle solution est la plus juste ?",
+      "Pourquoi ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g29",
-    "prompt": "Certaines personnes pensent que le chômage est surtout une question de motivation. Qu'en pensez-vous ?",
+    "prompt": "Discutez l'idée que le chômage est surtout une question de motivation. Quelle est la meilleure objection ?",
     "topic": "le chômage",
     "level": "B1",
     "curated": true,
@@ -6536,14 +6536,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Accorde-t-on trop d’importance au chômage ?",
-      "Comment répondriez-vous à une opinion différente sur le chômage ?",
-      "Pouvez-vous préciser votre point de vue sur le chômage ?"
+      "Quelle est la meilleure objection ?",
+      "Comment y répondez-vous ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1g30",
-    "prompt": "Racontez une formation qui vous a aidé. Qu'avez-vous appris et comment l'avez-vous utilisé ?",
+    "prompt": "Racontez une formation qui a changé votre façon de travailler. Qu'est-ce qui a été décisif ?",
     "topic": "la formation",
     "level": "B1",
     "curated": true,
@@ -6553,14 +6553,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle expérience de formation vous a marqué ?",
-      "Qu’avez-vous appris de cette formation ?",
-      "Quel problème de formation est le plus difficile ?"
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?",
+      "Quelle distinction avez-vous découverte ?"
     ]
   },
   {
     "id": "fr:speaking:b1g31",
-    "prompt": "Vous parlez à un parent inquiet de la rentrée de son enfant. Que lui dites-vous pour le rassurer ?",
+    "prompt": "Vous parlez à un parent inquiet de la rentrée de son enfant. Que lui dites-vous pour le rassurer, et comment répondez-vous à ses craintes ?",
     "topic": "l'école",
     "level": "B1",
     "curated": true,
@@ -6570,14 +6570,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qu'est-ce qui inquiète souvent les parents à la rentrée ?",
-      "Comment rassurer un parent sur l'adaptation de son enfant ?",
-      "Que peut faire l'école pour faciliter la rentrée ?"
+      "Quels arguments utilisez-vous ?",
+      "Comment répondez-vous à la réticence ?",
+      "Quelle concession faites-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g32",
-    "prompt": "Vous voulez progresser en français mais vous manquez de temps. Que feriez-vous d'abord ?",
+    "prompt": "Proposez une méthode pour progresser en français malgré un emploi du temps chargé, puis expliquez son principal effet secondaire.",
     "topic": "les langues",
     "level": "B1",
     "curated": true,
@@ -6587,14 +6587,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle action pour les langues feriez-vous d’abord ?",
-      "Comment mesureriez-vous les progrès en langues ?",
-      "Pouvez-vous préciser votre action pour les langues ?"
+      "Quelle solution proposez-vous ?",
+      "Quel effet secondaire faut-il prévoir ?",
+      "Comment mesurer le résultat ?"
     ]
   },
   {
     "id": "fr:speaking:b1g33",
-    "prompt": "Posez trois questions à une personne qui a déménagé dans un autre pays. Quelles réponses vous intéressent le plus ?",
+    "prompt": "Préparez trois questions pour comprendre le parcours d'une personne qui a déménagé dans un autre pays. Pourquoi ces questions plutôt que d'autres ?",
     "topic": "l'immigration",
     "level": "B1",
     "curated": true,
@@ -6604,14 +6604,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle question vous posez sur l’immigration ?",
-      "Quelle réponse sur l’immigration vous surprend ?",
-      "Quel défi migratoire est le plus difficile ?"
+      "Pourquoi ces questions ?",
+      "Quelle réponse attendez-vous ?",
+      "Quel biais faut-il éviter ?"
     ]
   },
   {
     "id": "fr:speaking:b1g34",
-    "prompt": "Planifiez une activité pour découvrir différentes cultures dans votre quartier. Que proposez-vous ?",
+    "prompt": "Élaborez un plan pour découvrir différentes cultures dans votre quartier. Quelles étapes sont indispensables, et lesquelles peuvent attendre ?",
     "topic": "la diversité",
     "level": "B1",
     "curated": true,
@@ -6621,14 +6621,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle action sur la diversité proposez-vous ?",
-      "De quoi auriez-vous besoin pour cette action sur la diversité ?",
-      "Pouvez-vous préciser votre idée sur la diversité ?"
+      "Quelles étapes sont indispensables ?",
+      "Lesquelles peuvent attendre ?",
+      "Quel résultat attendez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g35",
-    "prompt": "Présentez une tradition de votre région. Pourquoi est-elle importante pour vous ?",
+    "prompt": "Présentez un point de vue argumenté sur l'importance d'une tradition de votre région. Quelle objection devez-vous anticiper ?",
     "topic": "les traditions",
     "level": "B1",
     "curated": true,
@@ -6638,14 +6638,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel est votre premier argument sur les traditions ?",
-      "Que diriez-vous à quelqu’un qui rejette les traditions ?",
-      "Quel conflit de traditions est le plus difficile ?"
+      "Quel point de vue défendez-vous ?",
+      "Quelle objection anticipez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g36",
-    "prompt": "Identifiez trois éléments importants d'une fête réussie. Lequel compte le plus, et pourquoi ?",
+    "prompt": "Identifiez trois éléments d'une fête réussie. Lequel est le plus difficile à réunir, et pourquoi ?",
     "topic": "les fêtes",
     "level": "B1",
     "curated": true,
@@ -6655,14 +6655,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel enjeu des fêtes est le plus important ?",
-      "Pouvez-vous préciser votre idée sur les fêtes ?",
-      "Quel problème de fête est le plus difficile ?"
+      "Lequel est le plus difficile à traiter ?",
+      "Pourquoi ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g37",
-    "prompt": "Trouvez cinq plats de votre région à faire découvrir à un touriste. Lequel conseillez-vous d'abord ?",
+    "prompt": "Classez cinq plats de votre région à faire découvrir à un touriste. Justifiez votre classement et expliquez lequel est le plus surprenant.",
     "topic": "la gastronomie",
     "level": "B1",
     "curated": true,
@@ -6672,14 +6672,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle idée pour la gastronomie choisiriez-vous d’abord ?",
-      "Qui est le plus concerné par la gastronomie ?",
-      "Que faudrait-il améliorer dans la gastronomie ?"
+      "Quels critères retenez-vous ?",
+      "Pourquoi ce classement ?",
+      "Quel critère est le plus contestable ?"
     ]
   },
   {
     "id": "fr:speaking:b1g38",
-    "prompt": "Pourquoi les gens ont-ils parfois du mal à agir pour le climat ? Donnez deux raisons.",
+    "prompt": "Analysez les causes de la difficulté à agir pour le climat. Laquelle est la plus structurelle, et pourquoi ?",
     "topic": "le climat",
     "level": "B1",
     "curated": true,
@@ -6689,14 +6689,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle cause du climat est la plus importante ?",
-      "Qui est le plus concerné par le climat ?",
-      "Avez-vous observé les effets du climat autour de vous ?"
+      "Quelle cause est la plus structurelle ?",
+      "Pourquoi ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g39",
-    "prompt": "Décrivez les énergies que vous utilisez chez vous. Qu'est-ce que vous pourriez changer ?",
+    "prompt": "Décrivez les énergies que vous utilisez chez vous. Qu'est-ce que cela vous a appris sur ce que vous pourriez changer ?",
     "topic": "l'énergie",
     "level": "B1",
     "curated": true,
@@ -6706,14 +6706,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qu’est-ce qui a changé dans votre rapport à l’énergie ?",
-      "Qui est le plus concerné par la transition énergétique ?",
-      "Comment répondriez-vous à une critique de l’énergie ?"
+      "Qu'avez-vous appris sur vous-même ?",
+      "Qu'est-ce qui a changé dans votre regard ?",
+      "Quel exemple illustre votre propos ?"
     ]
   },
   {
     "id": "fr:speaking:b1g40",
-    "prompt": "Comparez la pollution en ville et à la campagne. Quelles sont les différences ?",
+    "prompt": "Comparez deux solutions contre la pollution : agir en ville ou à la campagne. Laquelle est la plus juste, et pourquoi ?",
     "topic": "la pollution",
     "level": "B1",
     "curated": true,
@@ -6723,14 +6723,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quel point de vue sur la pollution vous convainc ?",
-      "Qui est le plus concerné par la pollution ?",
-      "Quelle conséquence la pollution a-t-elle sur la santé ?"
+      "Quelle solution est la plus juste ?",
+      "Pourquoi ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g41",
-    "prompt": "Certaines personnes pensent qu'il faut limiter les voitures en ville. Qu'en pensez-vous ?",
+    "prompt": "Discutez l'idée qu'il faut limiter les voitures en ville. Quelle est la meilleure objection ?",
     "topic": "la mobilité",
     "level": "B1",
     "curated": true,
@@ -6740,14 +6740,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Accorde-t-on trop d’importance à la mobilité ?",
-      "Qui est le plus concerné par la mobilité ?",
-      "Que diriez-vous à quelqu’un qui critique la mobilité ?"
+      "Quelle est la meilleure objection ?",
+      "Comment y répondez-vous ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:b1g42",
-    "prompt": "Racontez comment le numérique a changé une habitude de votre vie. Qu'avez-vous appris ?",
+    "prompt": "Racontez comment le numérique a changé une habitude de votre vie. Qu'est-ce qui a été décisif ?",
     "topic": "le numérique",
     "level": "B1",
     "curated": true,
@@ -6757,14 +6757,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle expérience du numérique vous a marqué ?",
-      "Qu’avez-vous appris de cette expérience ?",
-      "Pouvez-vous préciser votre expérience du numérique ?"
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'est-ce que cela a changé ?",
+      "Quelle distinction avez-vous découverte ?"
     ]
   },
   {
     "id": "fr:speaking:b1g43",
-    "prompt": "Vous devez expliquer à un enfant pourquoi une publicité peut être trompeuse. Que lui dites-vous ?",
+    "prompt": "Vous devez expliquer à un enfant pourquoi une publicité peut être trompeuse. Que lui dites-vous, et comment répondez-vous à ses questions ?",
     "topic": "la publicité",
     "level": "B1",
     "curated": true,
@@ -6774,14 +6774,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Comment expliquer simplement qu'une publicité peut exagérer ?",
-      "Quel exemple de publicité trompeuse donneriez-vous ?",
-      "Que peut faire un enfant pour ne pas se laisser influencer ?"
+      "Quels arguments utilisez-vous ?",
+      "Comment répondez-vous à la réticence ?",
+      "Quelle concession faites-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1g44",
-    "prompt": "Vous voulez acheter moins mais mieux. Quelles trois habitudes changez-vous ?",
+    "prompt": "Proposez trois habitudes pour acheter moins mais mieux, puis expliquez leur principal effet secondaire.",
     "topic": "la consommation",
     "level": "B1",
     "curated": true,
@@ -6791,14 +6791,14 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle action pour la consommation feriez-vous d’abord ?",
-      "Comment mesureriez-vous l’impact de la consommation ?",
-      "Avez-vous observé cette consommation autour de vous ?"
+      "Quelle solution proposez-vous ?",
+      "Quel effet secondaire faut-il prévoir ?",
+      "Comment mesurer le résultat ?"
     ]
   },
   {
     "id": "fr:speaking:b1g45",
-    "prompt": "Posez trois questions à une personne sur son temps libre. Quelles réponses vous surprennent ?",
+    "prompt": "Préparez trois questions pour comprendre l'usage du temps libre d'une personne. Pourquoi ces questions plutôt que d'autres ?",
     "topic": "le temps libre",
     "level": "B1",
     "curated": true,
@@ -6808,9 +6808,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quelle question vous posez sur le temps libre ?",
-      "Quelle réponse sur le temps libre vous surprend ?",
-      "Comment répondriez-vous à une opinion différente sur le temps libre ?"
+      "Pourquoi ces questions ?",
+      "Quelle réponse attendez-vous ?",
+      "Quel biais faut-il éviter ?"
     ]
   },
   {

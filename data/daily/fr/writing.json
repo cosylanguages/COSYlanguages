@@ -6816,7 +6816,7 @@
   },
   {
     "id": "fr:writing:b1e6",
-    "prompt": "Écrivez un courriel à un ami pour lui parler d'un voyage qui vous a marqué. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour lui raconter un voyage qui vous a marqué. Décrivez un moment précis, expliquez ce que vous en avez appris et demandez-lui s'il a vécu une expérience semblable.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6833,9 +6833,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est votre point de vue sur les voyages ?",
-      "Quelle question posez-vous sur les destinations ?",
-      "Quelle question posez-vous sur le budget du voyage ?"
+      "Quel moment précis racontez-vous ?",
+      "Qu'avez-vous appris ?",
+      "Quelle question posez-vous à votre ami ?"
     ]
   },
   {
@@ -7008,7 +7008,7 @@
   },
   {
     "id": "fr:writing:b1e14",
-    "prompt": "Écrivez un courriel à un ami au sujet des médias. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami au sujet des médias. Comparez deux sources d'information que vous utilisez et demandez-lui laquelle il préfère.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7025,9 +7025,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est votre point de vue sur les médias ?",
-      "Quelle question posez-vous sur la presse écrite ?",
-      "Quelle question posez-vous sur les réseaux ?"
+      "Quelles deux sources comparez-vous ?",
+      "Laquelle préférez-vous ?",
+      "Pourquoi ?"
     ]
   },
   {
@@ -7104,7 +7104,7 @@
   },
   {
     "id": "fr:writing:b1e18",
-    "prompt": "Écrivez un courriel à un ami pour lui recommander un livre. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour lui recommander un livre. Résumez brièvement l'histoire, expliquez pourquoi il pourrait l'aimer et demandez-lui ce qu'il lit en ce moment.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7121,9 +7121,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est votre point de vue sur la lecture ?",
-      "Quelle question posez-vous sur les romans ?",
-      "Quelle question posez-vous sur les bibliothèques ?"
+      "Quel livre recommandez-vous ?",
+      "Pourquoi votre ami pourrait-il l'aimer ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -7200,7 +7200,7 @@
   },
   {
     "id": "fr:writing:b1e22",
-    "prompt": "Écrivez un courriel à un ami au sujet de votre famille. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami au sujet de votre famille. Racontez un épisode précis, expliquez ce qu'il vous a appris et posez-lui une question sur sa propre famille.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7217,9 +7217,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est votre point de vue sur la famille ?",
-      "Quelle question posez-vous sur les repas de famille ?",
-      "Quelle question posez-vous sur les vacances en famille ?"
+      "Quel épisode racontez-vous ?",
+      "Qu'avez-vous appris ?",
+      "Quelle question posez-vous sur sa famille ?"
     ]
   },
   {
@@ -7743,7 +7743,7 @@
   },
   {
     "id": "fr:writing:b1g10",
-    "prompt": "Écrivez un message formel à la mairie pour demander une amélioration des transports. Présentez votre demande et justifiez-la.",
+    "prompt": "Écrivez un message formel à la mairie pour demander une amélioration des transports. Décrivez un problème précis, proposez une solution et expliquez son bénéfice pour les habitants.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7759,9 +7759,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle demande faites-vous sur les transports ?",
-      "Pourquoi cette demande est-elle nécessaire ?",
-      "Quand attendez-vous une réponse de la mairie ?"
+      "Quel problème décrivez-vous ?",
+      "Quelle solution proposez-vous ?",
+      "Quel bénéfice attendez-vous ?"
     ]
   },
   {
@@ -7904,7 +7904,7 @@
   },
   {
     "id": "fr:writing:b1g17",
-    "prompt": "Expliquez pourquoi le cinéma attire encore autant de spectateurs. Donnez un exemple.",
+    "prompt": "Expliquez pourquoi le cinéma attire encore autant de spectateurs. Distinguez les raisons liées au film et celles liées à l'expérience de la salle.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7920,9 +7920,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle est la cause principale du succès du cinéma ?",
-      "Quelle conséquence le cinéma a-t-il sur la culture ?",
-      "Quel film illustre votre propos ?"
+      "Quelles raisons liées au film ?",
+      "Quelles raisons liées à la salle ?",
+      "Quelle est la plus importante ?"
     ]
   },
   {
