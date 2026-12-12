@@ -1786,7 +1786,7 @@
   },
   {
     "id": "en:writing:wx51",
-    "prompt": "Write the words for six things in a bathroom. Then write a sentence with three of them.",
+    "prompt": "Write the words for six things in a bathroom. Then use three of them in one sentence about your morning.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2062,7 +2062,7 @@
   },
   {
     "id": "en:writing:wx63",
-    "prompt": "Write the words for six things in a bedroom. Then write a sentence with three of them.",
+    "prompt": "List six things you can see in a bedroom. Then write a sentence using three of them.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2269,7 +2269,7 @@
   },
   {
     "id": "en:writing:wx72",
-    "prompt": "Write five sentences about your favourite app: what it is, when you use it, why you like it.",
+    "prompt": "Write five sentences about an app you use every day: what it does, when you use it, and why it helps you.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2292,7 +2292,7 @@
   },
   {
     "id": "en:writing:wx73",
-    "prompt": "Write an invitation to a film evening at your home: day, time, address and what to bring.",
+    "prompt": "Write an invitation to a film evening at home. Give the day, the time, your address and one thing guests should bring.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2338,7 +2338,7 @@
   },
   {
     "id": "en:writing:wx75",
-    "prompt": "Write the words for six things in a living room. Then write a sentence with three of them.",
+    "prompt": "Name six things in a living room. Then write one sentence with three of them.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -4560,7 +4560,7 @@
   },
   {
     "id": "en:writing:gy8",
-    "prompt": "Write a short review of a film you watched recently. Say what it is about, what you liked and who should watch it.",
+    "prompt": "Write a short review of a film you watched recently. Say what happens, what you liked and who should watch it.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5112,7 +5112,7 @@
   },
   {
     "id": "en:writing:gy32",
-    "prompt": "Write a short review of a book you read recently. Say what it is about, what you liked and who should read it.",
+    "prompt": "Write a short review of a book you read recently. Explain its story, what worked for you and who should read it.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -9731,7 +9731,7 @@
   },
   {
     "id": "en:writing:c1e1",
-    "prompt": "Write an essay discussing whether remote work should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Is remote work a private convenience or a public issue? Argue both sides and defend a qualified conclusion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9748,9 +9748,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which group benefits most if remote work is treated as a public priority?",
-      "Which argument for remote work do you find weakest?",
-      "What would a sceptical employer say about your conclusion?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
@@ -9779,7 +9779,7 @@
   },
   {
     "id": "en:writing:c1e3",
-    "prompt": "Write a report for a local authority evaluating the impact of tourism on your area. Present findings and recommend action.",
+    "prompt": "Write a report for a local authority on the effects of tourism in your area. Present two findings and recommend one action.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9796,14 +9796,14 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "Which impact of tourism is best supported by local evidence?",
-      "Which group in the local area is most affected?",
-      "Which recommendation would the authority find easiest to act on?"
+      "What are your main findings?",
+      "What action do you recommend?",
+      "What evidence supports it?"
     ]
   },
   {
     "id": "en:writing:c1e4",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with urbanisation. Evaluate its argument and presentation.",
+    "prompt": "Review a book, film or exhibition about urbanisation. Assess what it shows well and what it simplifies.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9820,14 +9820,14 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which argument in the book, film or exhibition is strongest?",
-      "How does its presentation affect the argument?",
-      "Who would benefit most from engaging with it?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1e5",
-    "prompt": "Write a letter to a newspaper arguing that automation needs urgent public attention. Anticipate the strongest objection.",
+    "prompt": "Write a letter to a newspaper arguing that automation deserves urgent public attention. Answer the strongest objection.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9844,14 +9844,14 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which group of workers needs public attention first, and why?",
-      "Which objection from business is strongest, and how do you answer it?",
-      "What specific policy would you ask the newspaper's readers to support?"
+      "What is your main argument?",
+      "Which objection do you answer?",
+      "What action do you ask for?"
     ]
   },
   {
     "id": "en:writing:c1e6",
-    "prompt": "Write an essay discussing whether higher education should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Should higher education be funded as a public good? Weigh the case for access against the case for individual benefit.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9868,9 +9868,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which public benefit of higher education is strongest?",
-      "Which argument for higher education do you find hardest to dismiss?",
-      "What would a critic from vocational training say?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
@@ -9923,7 +9923,7 @@
   },
   {
     "id": "en:writing:c1e9",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with mass media. Evaluate its argument and presentation.",
+    "prompt": "Review a work about mass media. Evaluate its evidence, its argument and its blind spots.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9940,14 +9940,14 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which claim about mass media is most convincing?",
-      "How does the work's form shape its argument?",
-      "What would a reader who distrusts the media ask first?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1e10",
-    "prompt": "Write a letter to a newspaper arguing that cultural heritage needs urgent public attention. Anticipate the strongest objection.",
+    "prompt": "Write a letter to a newspaper arguing that cultural heritage needs public protection. Anticipate the cost objection.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9964,14 +9964,14 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which part of cultural heritage needs public attention most, and why?",
-      "Which objection from a taxpayer is strongest, and how do you answer it?",
-      "What specific action would you ask readers to take?"
+      "What is your main argument?",
+      "Which objection do you answer?",
+      "What action do you ask for?"
     ]
   },
   {
     "id": "en:writing:c1e11",
-    "prompt": "Write an essay discussing whether volunteering should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Can volunteering be a public priority without becoming unpaid labour? Discuss and reach a reasoned position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9988,14 +9988,14 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which public benefit of volunteering is strongest?",
-      "Which argument for volunteering do you find hardest to dismiss?",
-      "What would a critic who prefers paid work say?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
     "id": "en:writing:c1e12",
-    "prompt": "Write a proposal for a community organisation explaining how it could support lifelong learning in your area. Include aims, practical steps and expected benefits.",
+    "prompt": "Write a proposal for a community organisation to support lifelong learning. Set out aims, three steps and the benefit you expect.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10012,9 +10012,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which group would gain most from lifelong learning?",
-      "Which practical step would make lifelong learning easier to start?",
-      "Which barrier would the organisation need to address first?"
+      "What are your aims?",
+      "What practical steps do you propose?",
+      "What benefit do you expect?"
     ]
   },
   {
@@ -10043,7 +10043,7 @@
   },
   {
     "id": "en:writing:c1e14",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with consumer culture. Evaluate its argument and presentation.",
+    "prompt": "Review a work about consumer culture. Does it explain the problem or only describe it?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10060,14 +10060,14 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which argument about consumer culture is strongest?",
-      "How does the work's presentation make that argument persuasive or weak?",
-      "What would a reader from a different income background notice?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1e15",
-    "prompt": "Write a letter to a newspaper arguing that immigration needs urgent public attention. Anticipate the strongest objection.",
+    "prompt": "Write a letter to a newspaper arguing that immigration policy needs urgent public scrutiny. Address the strongest counterargument.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10084,14 +10084,14 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which aspect of immigration needs public attention most, and why?",
-      "Which objection is strongest, and how do you answer it?",
-      "What specific change would you ask readers to support?"
+      "What is your main argument?",
+      "Which objection do you answer?",
+      "What action do you ask for?"
     ]
   },
   {
     "id": "en:writing:c1e16",
-    "prompt": "Write an essay discussing whether renewable energy should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Is renewable energy a technical choice or a political one? Present two perspectives and defend your own.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10108,14 +10108,14 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which public benefit of renewable energy is strongest?",
-      "Which argument for renewable energy do you find hardest to dismiss?",
-      "What would a critic worried about cost say?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
     "id": "en:writing:c1e17",
-    "prompt": "Write a proposal for a community organisation explaining how it could improve public transport in your area. Include aims, practical steps and expected benefits.",
+    "prompt": "Write a proposal for a community organisation to improve public transport. Explain the aim, two practical steps and one risk.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10132,9 +10132,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which transport problem should the organisation address first?",
-      "Which practical step would improve access soonest?",
-      "How would the organisation measure success?"
+      "What are your aims?",
+      "What practical steps do you propose?",
+      "What benefit do you expect?"
     ]
   },
   {
@@ -10163,7 +10163,7 @@
   },
   {
     "id": "en:writing:c1e19",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with standardised testing. Evaluate its argument and presentation.",
+    "prompt": "Review a work about standardised testing. Assess its case and its treatment of opposing views.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10180,14 +10180,14 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which argument about standardised testing is strongest?",
-      "How does the work's presentation affect your judgement?",
-      "What would a teacher who relies on tests say?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1e20",
-    "prompt": "Write a letter to a newspaper arguing that workplace surveillance needs urgent public attention. Anticipate the strongest objection.",
+    "prompt": "Write a letter to a newspaper arguing that workplace surveillance needs public limits. Answer the security objection.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10204,14 +10204,14 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which form of surveillance needs public attention first, and why?",
-      "Which objection from employers is strongest, and how do you answer it?",
-      "What legal safeguard would you ask readers to support?"
+      "What is your main argument?",
+      "Which objection do you answer?",
+      "What action do you ask for?"
     ]
   },
   {
     "id": "en:writing:c1e21",
-    "prompt": "Write an essay discussing whether fast fashion should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Should fast fashion be regulated as a public problem? Consider freedom of choice and collective harm.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10228,14 +10228,14 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which public cost of fast fashion is strongest?",
-      "Which argument against fast fashion do you find hardest to dismiss?",
-      "What would a critic worried about jobs say?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
     "id": "en:writing:c1e22",
-    "prompt": "Write a proposal for a community organisation explaining how it could reduce food waste in your area. Include aims, practical steps and expected benefits.",
+    "prompt": "Write a proposal for a community organisation to reduce food waste. Include aims, partners and how you would measure success.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10252,14 +10252,14 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which stage of food waste should the organisation target first?",
-      "Which practical step would reduce waste soonest?",
-      "Which partner would the organisation need to involve?"
+      "What are your aims?",
+      "What practical steps do you propose?",
+      "What benefit do you expect?"
     ]
   },
   {
     "id": "en:writing:c1e23",
-    "prompt": "Write a report for a local authority evaluating the impact of social housing policy in your area. Present findings and recommend action.",
+    "prompt": "Write a report for a local authority on social housing policy in your area. Set out the evidence and recommend a change.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10276,14 +10276,14 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "Which impact of social housing is best supported by evidence?",
-      "Which group is most affected by the current shortage?",
-      "Which recommendation would be fairest and most feasible?"
+      "What are your main findings?",
+      "What action do you recommend?",
+      "What evidence supports it?"
     ]
   },
   {
     "id": "en:writing:c1e24",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with youth unemployment. Evaluate its argument and presentation.",
+    "prompt": "Review a work about youth unemployment. What does it reveal, and what does it leave out?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10300,14 +10300,14 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which argument about youth unemployment is strongest?",
-      "How does the work's style influence how you judge its argument?",
-      "What would a young person affected by unemployment say?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1e25",
-    "prompt": "Write a letter to a newspaper arguing that ageing populations need urgent public attention. Anticipate the strongest objection.",
+    "prompt": "Write a letter to a newspaper arguing that ageing populations need urgent public planning. Anticipate the fiscal objection.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10324,14 +10324,14 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which aspect of ageing populations needs public attention first, and why?",
-      "Which objection from taxpayers is strongest, and how do you answer it?",
-      "What specific policy would you ask readers to support?"
+      "What is your main argument?",
+      "Which objection do you answer?",
+      "What action do you ask for?"
     ]
   },
   {
     "id": "en:writing:c1e26",
-    "prompt": "Write an essay discussing whether climate policy should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Can climate policy be both ambitious and fair? Discuss the tension and reach a reasoned conclusion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10348,9 +10348,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which public benefit of climate policy is strongest?",
-      "Which argument for climate policy do you find hardest to dismiss?",
-      "What would a critic worried about short-term costs say?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
@@ -10403,7 +10403,7 @@
   },
   {
     "id": "en:writing:c1e29",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with platform economies. Evaluate its argument and presentation.",
+    "prompt": "Review a work about platform economies. Evaluate its analysis of power and its proposed remedies.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10420,14 +10420,14 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which argument about platform economies is strongest?",
-      "How does the work's form shape your view of platform economies?",
-      "What would a platform worker say about the work's conclusion?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1e30",
-    "prompt": "Write a letter to a newspaper arguing that public broadcasting needs urgent public attention. Anticipate the strongest objection.",
+    "prompt": "Write a letter to a newspaper arguing that public broadcasting deserves public support. Answer the market objection.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10444,14 +10444,14 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which public benefit of public broadcasting is strongest?",
-      "Which objection from a commercial broadcaster is strongest, and how do you answer it?",
-      "What funding model would you ask readers to support?"
+      "What is your main argument?",
+      "Which objection do you answer?",
+      "What action do you ask for?"
     ]
   },
   {
     "id": "en:writing:c1e31",
-    "prompt": "Write an essay discussing whether local journalism should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Is local journalism a public good that markets cannot sustain? Argue the case and answer the strongest objection.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10468,14 +10468,14 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which public benefit of local journalism is strongest?",
-      "Which argument for local journalism do you find hardest to dismiss?",
-      "What would a reader who no longer buys a local paper say?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
     "id": "en:writing:c1e32",
-    "prompt": "Write a proposal for a community organisation explaining how it could make sports funding fairer in your area. Include aims, practical steps and expected benefits.",
+    "prompt": "Write a proposal for a community organisation to make sports funding fairer. Set out criteria, steps and expected effects.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10492,14 +10492,14 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which group would benefit most from more sports funding?",
-      "Which practical step would increase participation soonest?",
-      "How would the organisation balance elite and grassroots sport?"
+      "What are your aims?",
+      "What practical steps do you propose?",
+      "What benefit do you expect?"
     ]
   },
   {
     "id": "en:writing:c1e33",
-    "prompt": "Write a report for a local authority evaluating the impact of cultural funding in your area. Present findings and recommend action.",
+    "prompt": "Write a report for a local authority on cultural funding in your area. Explain what the money achieves and what it misses.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10516,14 +10516,14 @@
       "You made clear recommendations."
     ],
     "follow_ups": [
-      "Which impact of cultural funding is best supported by evidence?",
-      "Which group is most affected by the funding decision?",
-      "Which recommendation would protect both excellence and access?"
+      "What are your main findings?",
+      "What action do you recommend?",
+      "What evidence supports it?"
     ]
   },
   {
     "id": "en:writing:c1e34",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with freedom of expression. Evaluate its argument and presentation.",
+    "prompt": "Review a work about freedom of expression. Where is its argument strongest, and where does it overreach?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10540,14 +10540,14 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which argument about freedom of expression is strongest?",
-      "How does the work's tone affect how persuasive it feels?",
-      "What would a reader who prioritises community safety say?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1e35",
-    "prompt": "Write a letter to a newspaper arguing that press regulation needs urgent public attention. Anticipate the strongest objection.",
+    "prompt": "Write a letter to a newspaper arguing that press regulation needs public debate. Anticipate the free-press objection.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10564,14 +10564,14 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which harm from the press needs public attention first, and why?",
-      "Which objection from journalists is strongest, and how do you answer it?",
-      "What safeguard would you ask readers to support?"
+      "What is your main argument?",
+      "Which objection do you answer?",
+      "What action do you ask for?"
     ]
   },
   {
     "id": "en:writing:c1e36",
-    "prompt": "Write an essay discussing whether data harvesting should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Should data harvesting be treated as a public priority or a matter of individual consent? Discuss.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10588,14 +10588,14 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which public harm from data harvesting is strongest?",
-      "Which argument against data harvesting do you find hardest to dismiss?",
-      "What would a critic from the technology industry say?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
     "id": "en:writing:c1e37",
-    "prompt": "Write a proposal for a community organisation explaining how it could support gig workers in your area. Include aims, practical steps and expected benefits.",
+    "prompt": "Write a proposal for a community organisation to support gig workers. Explain the need, two actions and one limitation.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10612,9 +10612,9 @@
       "You explained the expected benefits."
     ],
     "follow_ups": [
-      "Which problem in gig work should the organisation address first?",
-      "Which practical step would improve security soonest?",
-      "Which group of gig workers is most vulnerable?"
+      "What are your aims?",
+      "What practical steps do you propose?",
+      "What benefit do you expect?"
     ]
   },
   {
@@ -10643,7 +10643,7 @@
   },
   {
     "id": "en:writing:c1e39",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with prison reform. Evaluate its argument and presentation.",
+    "prompt": "Review a work about prison reform. Assess its evidence and its moral argument.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10660,14 +10660,14 @@
       "You reached a clear judgement."
     ],
     "follow_ups": [
-      "Which argument about prison reform is strongest?",
-      "How does the work's structure affect your judgement of prison reform?",
-      "What would a prison officer say about the work's conclusion?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1e40",
-    "prompt": "Write a letter to a newspaper arguing that civic education needs urgent public attention. Anticipate the strongest objection.",
+    "prompt": "Write a letter to a newspaper arguing that civic education needs urgent attention. Answer the objection that it is indoctrination.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10684,14 +10684,14 @@
       "You maintained an appropriate register."
     ],
     "follow_ups": [
-      "Which gap in civic education needs public attention first, and why?",
-      "Which objection from schools is strongest, and how do you answer it?",
-      "What civic education reform would you ask readers to back?"
+      "What is your main argument?",
+      "Which objection do you answer?",
+      "What action do you ask for?"
     ]
   },
   {
     "id": "en:writing:c1e41",
-    "prompt": "Write an essay discussing whether heritage tourism should be treated as a public priority. Present two perspectives and reach a reasoned conclusion.",
+    "prompt": "Can heritage tourism preserve a place and also damage it? Present two perspectives and reach a conclusion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10708,9 +10708,9 @@
       "Register and tone stay consistent throughout."
     ],
     "follow_ups": [
-      "Which public benefit of heritage tourism is strongest?",
-      "Which argument for heritage tourism do you find hardest to dismiss?",
-      "What would a local resident worried about overcrowding say?"
+      "What two perspectives do you present?",
+      "Which do you defend?",
+      "What is your conclusion?"
     ]
   },
   {
@@ -10739,7 +10739,7 @@
   },
   {
     "id": "en:writing:c1g1",
-    "prompt": "Write an article describing how remote work has changed life in your community. Explain what has been gained and what has been lost.",
+    "prompt": "Write an article on how remote work has changed your community. Balance the gains against the losses.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10755,14 +10755,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What has remote work gained for your community?",
-      "What has it cost local businesses or workers?",
-      "Which group has benefited least, and why?"
+      "What has changed?",
+      "What has been gained and lost?",
+      "Which example illustrates it?"
     ]
   },
   {
     "id": "en:writing:c1g2",
-    "prompt": "Write a case study about a community or organisation that made a decision about social media. What happened, and what did it reveal?",
+    "prompt": "Write a case study of a community or organisation that made a decision about social media. Explain the decision and what it revealed.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10778,14 +10778,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What did the decision reveal about the people involved?",
-      "What would a sceptical reader question about your account?"
+      "What decision was made?",
+      "What happened next?",
+      "What did it reveal?"
     ]
   },
   {
     "id": "en:writing:c1g3",
-    "prompt": "Write a briefing note for new staff explaining the main issues around tourism in your area. What should they know first?",
+    "prompt": "Write a briefing note for new staff on tourism in your area. What should they understand before they act?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10801,14 +10801,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What should readers know first about tourism?",
-      "Which group carries the hidden cost of tourism?",
-      "What evidence would show tourism is being managed well?"
+      "What are the main issues?",
+      "What should new staff know first?",
+      "What should they avoid?"
     ]
   },
   {
     "id": "en:writing:c1g4",
-    "prompt": "Write a proposal persuading a local decision-maker to act on urbanisation. Address the strongest objection.",
+    "prompt": "Write a proposal persuading a local decision-maker to act on urbanisation. Begin with the strongest objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10824,14 +10824,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What urbanisation action are you asking them to take?",
-      "Which objection to urbanisation would you answer first?",
-      "How would you answer the objection to urbanisation?"
+      "What are your aims?",
+      "What practical steps do you propose?",
+      "What benefit do you expect?"
     ]
   },
   {
     "id": "en:writing:c1g5",
-    "prompt": "Explain the trade-offs involved in automation for an intelligent general reader. Use concrete examples.",
+    "prompt": "What are the real trade-offs of automation? Explain them to a general reader using one workplace and one public-service example.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10847,9 +10847,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which trade-off in automation matters most, and why?",
-      "Who gains and who loses from automation?",
-      "What would a reader who fears automation say?"
+      "What has changed?",
+      "What has been gained and lost?",
+      "Which example illustrates it?"
     ]
   },
   {
@@ -10900,7 +10900,7 @@
   },
   {
     "id": "en:writing:c1g8",
-    "prompt": "Write a critical review of a policy, service or publication concerned with advertising. Evaluate its aims, methods and effects.",
+    "prompt": "Review a policy or publication on advertising. What does it try to achieve, and where does it fall short?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10916,14 +10916,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which advertising policy or publication did you choose?",
-      "Which advertising claim in it is weakest, and why?",
-      "Which claim would a fair assessment question first?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1g9",
-    "prompt": "Write a message to a colleague explaining your view on mass media and inviting a considered response.",
+    "prompt": "Write to a colleague about your view of mass media. Invite a considered reply.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10939,9 +10939,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is your view on mass media?",
-      "Which part of your mass media view would a colleague challenge?",
-      "What response do you hope to get about mass media?"
+      "What is your view?",
+      "What do you ask your colleague to consider?",
+      "What response do you invite?"
     ]
   },
   {
@@ -10969,7 +10969,7 @@
   },
   {
     "id": "en:writing:c1g11",
-    "prompt": "Write a short scene in which two people disagree about volunteering without naming it directly. Show the disagreement through what they say and do.",
+    "prompt": "Write a scene where two people disagree about volunteering without naming it. Show the disagreement through their actions.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10985,9 +10985,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What volunteering issue are the two people disagreeing about?",
-      "Which character makes the better volunteering case?",
-      "Which question about volunteering remains open at the end?"
+      "What is the disagreement really about?",
+      "Which detail reveals it?",
+      "Why is it not named?"
     ]
   },
   {
@@ -11015,7 +11015,7 @@
   },
   {
     "id": "en:writing:c1g13",
-    "prompt": "Write an article describing how digital privacy has changed in your community. Explain what has been gained and what has been lost.",
+    "prompt": "How has digital privacy changed in your community? Give one gain and one loss, and explain which matters more.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11031,14 +11031,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What has digital privacy gained in your community?",
-      "What has it lost?",
-      "Which change matters most to ordinary people?"
+      "What has changed?",
+      "What has been gained and lost?",
+      "Which example illustrates it?"
     ]
   },
   {
     "id": "en:writing:c1g14",
-    "prompt": "Write a case study about a community or organisation that made a decision about consumer culture. What happened, and what did it reveal?",
+    "prompt": "Write a case study of a community or organisation that made a decision about consumer culture. What happened, and what did it show?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11054,14 +11054,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What did the decision reveal about values?",
-      "What would a sceptical reader question about consumer culture?"
+      "What decision was made?",
+      "What happened next?",
+      "What did it reveal?"
     ]
   },
   {
     "id": "en:writing:c1g15",
-    "prompt": "Write a briefing note for new staff explaining the main issues around immigration in your area. What should they know first?",
+    "prompt": "Write a briefing note for new staff on immigration in your area. What should they know first?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11077,9 +11077,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What should readers know first about immigration?",
-      "Which concern is most often exaggerated?",
-      "What evidence would show integration is working?"
+      "What are the main issues?",
+      "What should new staff know first?",
+      "What should they avoid?"
     ]
   },
   {
@@ -11176,7 +11176,7 @@
   },
   {
     "id": "en:writing:c1g20",
-    "prompt": "Write a critical review of a policy, service or publication concerned with workplace surveillance. Evaluate its aims, methods and effects.",
+    "prompt": "Review a policy or service concerned with workplace surveillance. Weigh its stated aims against its effects on workers.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11192,14 +11192,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which workplace surveillance policy or publication did you choose?",
-      "Which surveillance claim in it is weakest, and why?",
-      "Which claim would a careful reader question first?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1g21",
-    "prompt": "Write a message to a colleague explaining your view on fast fashion and inviting a considered response.",
+    "prompt": "Write to a colleague about your view of fast fashion. Invite a considered response.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11215,14 +11215,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is your view on fast fashion?",
-      "Which part of your fast fashion view would a colleague challenge?",
-      "What response do you hope to get about fast fashion?"
+      "What is your view?",
+      "What do you ask your colleague to consider?",
+      "What response do you invite?"
     ]
   },
   {
     "id": "en:writing:c1g22",
-    "prompt": "Write a formal message to an organisation about food waste. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message about food waste. State the issue, the impact and what you want.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11238,14 +11238,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is the issue with food waste?",
-      "What impact does food waste have?",
-      "What exactly do you want them to do about food waste?"
+      "What is the issue?",
+      "What is its impact?",
+      "What do you want done?"
     ]
   },
   {
     "id": "en:writing:c1g23",
-    "prompt": "Write a short scene in which two people disagree about social housing without naming it directly. Show the disagreement through what they say and do.",
+    "prompt": "Write a scene where two people disagree about social housing without naming it. Let their assumptions about home reveal the conflict.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11261,9 +11261,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What social housing issue are they disagreeing about?",
-      "Which character makes the better housing case?",
-      "Which question about social housing remains open?"
+      "What is the disagreement really about?",
+      "Which detail reveals it?",
+      "Why is it not named?"
     ]
   },
   {
@@ -11291,7 +11291,7 @@
   },
   {
     "id": "en:writing:c1g25",
-    "prompt": "Write an article describing how ageing populations have changed life in your community. Explain what has been gained and what has been lost.",
+    "prompt": "Write an article on how ageing populations have changed your community. Balance what has been gained against what has been lost.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11307,14 +11307,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What has ageing gained your community?",
-      "What has it cost?",
-      "Which group carries the heaviest burden?"
+      "What has changed?",
+      "What has been gained and lost?",
+      "Which example illustrates it?"
     ]
   },
   {
     "id": "en:writing:c1g26",
-    "prompt": "Write a case study about a community or organisation that made a decision about climate policy. What happened, and what did it reveal?",
+    "prompt": "Write a case study of a community or organisation that made a decision about climate policy. What did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11330,9 +11330,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What did the decision reveal about priorities?",
-      "What would a sceptical reader question about climate policy?"
+      "What decision was made?",
+      "What happened next?",
+      "What did it reveal?"
     ]
   },
   {
@@ -11383,7 +11383,7 @@
   },
   {
     "id": "en:writing:c1g29",
-    "prompt": "Explain the trade-offs involved in platform economies for an intelligent general reader. Use concrete examples.",
+    "prompt": "Who gains and who loses from platform economies? Explain the trade-offs with two concrete examples.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11399,9 +11399,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which trade-off in platform economies matters most?",
-      "Who gains and who loses from platform work?",
-      "What would a platform owner say about your argument?"
+      "What has changed?",
+      "What has been gained and lost?",
+      "Which example illustrates it?"
     ]
   },
   {
@@ -11452,7 +11452,7 @@
   },
   {
     "id": "en:writing:c1g32",
-    "prompt": "Write a critical review of a policy, service or publication concerned with sports funding. Evaluate its aims, methods and effects.",
+    "prompt": "Assess a policy or publication on sports funding. Which groups does it serve, and which does it overlook?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11468,14 +11468,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which decision did you choose to assess?",
-      "Which sports funding claim in it is weakest?",
-      "Which claim would a careful assessment question first?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
     "id": "en:writing:c1g33",
-    "prompt": "Write a message to a colleague explaining your view on cultural funding and inviting a considered response.",
+    "prompt": "Write to a colleague about your view of cultural funding. Invite a considered reply.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11491,14 +11491,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is your view on cultural funding?",
-      "Which part of your cultural funding view would a colleague challenge?",
-      "What response do you hope to get about cultural funding?"
+      "What is your view?",
+      "What do you ask your colleague to consider?",
+      "What response do you invite?"
     ]
   },
   {
     "id": "en:writing:c1g34",
-    "prompt": "Write a formal message to an organisation about freedom of expression. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message about freedom of expression. State the issue, the impact and what you want.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11514,14 +11514,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What is the issue with freedom of expression?",
-      "What impact does the free expression issue have?",
-      "What exactly do you want them to do about free expression?"
+      "What is the issue?",
+      "What is its impact?",
+      "What do you want done?"
     ]
   },
   {
     "id": "en:writing:c1g35",
-    "prompt": "Write a short scene in which two people disagree about press regulation without naming it directly. Show the disagreement through what they say and do.",
+    "prompt": "Write a scene where two people disagree about press regulation without naming it. Show the conflict through what they expect from the press.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11537,9 +11537,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What press regulation issue are they disagreeing about?",
-      "Which character makes the better press case?",
-      "Which press regulation question remains open?"
+      "What is the disagreement really about?",
+      "Which detail reveals it?",
+      "Why is it not named?"
     ]
   },
   {
@@ -11567,7 +11567,7 @@
   },
   {
     "id": "en:writing:c1g37",
-    "prompt": "Write an article describing how gig work has changed in your community. Explain what has been gained and what has been lost.",
+    "prompt": "What has gig work changed in your community? Set out one benefit and one cost, and say who bears each.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11583,14 +11583,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What has gig work gained your community?",
-      "What has it cost workers?",
-      "Which group is most exposed to gig work?"
+      "What has changed?",
+      "What has been gained and lost?",
+      "Which example illustrates it?"
     ]
   },
   {
     "id": "en:writing:c1g38",
-    "prompt": "Write a case study about a community or organisation that made a decision about universal basic income. What happened, and what did it reveal?",
+    "prompt": "Write a case study of a community or organisation that made a decision about universal basic income. What happened, and what did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11606,14 +11606,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What did the decision reveal about work and security?",
-      "What would a sceptical reader question about basic income?"
+      "What decision was made?",
+      "What happened next?",
+      "What did it reveal?"
     ]
   },
   {
     "id": "en:writing:c1g39",
-    "prompt": "Write a briefing note for new staff explaining the main issues around prison reform. What should they know first?",
+    "prompt": "Write a briefing note for new staff on prison reform. What should they know first?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11629,9 +11629,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What should readers know first about prison reform?",
-      "Which group is most affected by reform?",
-      "What evidence would show reform is working?"
+      "What are the main issues?",
+      "What should new staff know first?",
+      "What should they avoid?"
     ]
   },
   {
@@ -11652,14 +11652,14 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What civic education action are you asking them to take?",
-      "What is the strongest objection to civic education?",
-      "How would you answer the objection to civic education?"
+      "What are your aims?",
+      "What practical steps do you propose?",
+      "What benefit do you expect?"
     ]
   },
   {
     "id": "en:writing:c1g41",
-    "prompt": "Explain the trade-offs involved in heritage tourism for an intelligent general reader. Use concrete examples.",
+    "prompt": "Can heritage tourism pay for preservation without turning a place into a stage? Explain the trade-offs with two examples.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11675,9 +11675,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which trade-off in heritage tourism matters most?",
-      "Who gains and who loses from tourism?",
-      "What would a resident say about your argument?"
+      "What has changed?",
+      "What has been gained and lost?",
+      "Which example illustrates it?"
     ]
   },
   {
@@ -11728,7 +11728,7 @@
   },
   {
     "id": "en:writing:c1g44",
-    "prompt": "Write a critical review of a policy, service or publication concerned with intellectual property. Evaluate its aims, methods and effects.",
+    "prompt": "Review a policy or publication on intellectual property. Does it protect creators, consumers, or both?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11744,9 +11744,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "Which measure did you choose to assess?",
-      "Which property claim in it is weakest?",
-      "Which claim would a fair appraisal question first?"
+      "What does the work argue?",
+      "What are its strengths and blind spots?",
+      "Who should read or watch it?"
     ]
   },
   {
@@ -11797,7 +11797,7 @@
   },
   {
     "id": "en:writing:c1g47",
-    "prompt": "Write a short scene in which two people disagree about language policy without naming it directly. Show the disagreement through what they say and do.",
+    "prompt": "Write a scene where two people disagree about language policy without naming it. Reveal the conflict through how they correct each other.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11813,9 +11813,9 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What language policy issue are they disagreeing about?",
-      "Which character makes the better language case?",
-      "Which language policy question remains open?"
+      "What is the disagreement really about?",
+      "Which detail reveals it?",
+      "Why is it not named?"
     ]
   },
   {
@@ -11891,7 +11891,7 @@
   },
   {
     "id": "en:writing:c2e3",
-    "prompt": "Review a book, film or exhibition on the attention economy as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a work on the attention economy. Does it diagnose a live controversy or merely describe it? Judge what it can and cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11915,7 +11915,7 @@
   },
   {
     "id": "en:writing:c2e4",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of declining trust in experts. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute on the risks and opportunities of declining trust in experts. Recommend one course of action and its main safeguard.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11932,14 +11932,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk to epistemic trust is most urgent, and why?",
-      "Which opportunity could rebuild trust without centralising authority?",
-      "What would make your trust-building recommendation credible to a policy institute?"
+      "What are the risks?",
+      "What are the opportunities?",
+      "What action do you recommend?"
     ]
   },
   {
     "id": "en:writing:c2e5",
-    "prompt": "Write a letter to a public body arguing that its approach to cultural appropriation is inadequate. Propose a principled alternative.",
+    "prompt": "Write to a public body arguing that its approach to cultural appropriation is too crude. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11956,9 +11956,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach is most inadequate, and why?",
-      "What principle should guide a fairer approach?",
-      "Which objection from artists or communities is strongest, and how do you answer it?"
+      "What is inadequate about the current approach?",
+      "What principled alternative do you propose?",
+      "Which objection do you anticipate?"
     ]
   },
   {
@@ -11987,7 +11987,7 @@
   },
   {
     "id": "en:writing:c2e7",
-    "prompt": "Write an article for a serious magazine analysing why intergenerational fairness attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Why does intergenerational fairness provoke such strong reactions? Analyse the values beneath the disagreement.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12004,14 +12004,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to intergenerational fairness is most justified, and why?",
-      "Which example shows the conflict between present and future needs?",
-      "What would a measured conclusion need to concede to the present generation?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2e8",
-    "prompt": "Review a book, film or exhibition on the right to be forgotten as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a book, film or exhibition on the right to be forgotten. Which side of the controversy does it make visible, and which does it avoid?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12083,7 +12083,7 @@
   },
   {
     "id": "en:writing:c2e11",
-    "prompt": "Write an essay examining whether synthetic media exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Synthetic media is said to threaten truth and creativity at once. Is that a real contradiction in our values, or a useful warning? Argue.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12100,14 +12100,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does synthetic media expose?",
-      "Which of the two perspectives on synthetic media is stronger, and why?",
-      "What would a reader who prioritises free expression say?"
+      "What contradiction do you examine?",
+      "Which two perspectives do you present?",
+      "What conclusion do you reach?"
     ]
   },
   {
     "id": "en:writing:c2e12",
-    "prompt": "Write an article for a serious magazine analysing why climate reparations attract such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Why are climate reparations so contested? Explain the interests and moral assumptions at stake.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12124,14 +12124,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to climate reparations is most justified, and why?",
-      "Which example shows the difficulty of assigning responsibility?",
-      "What would a measured conclusion need to concede to critics?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2e13",
-    "prompt": "Review a book, film or exhibition on platform monopolies as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a work on platform monopolies. Assess its account of power and the remedies it proposes.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12179,7 +12179,7 @@
   },
   {
     "id": "en:writing:c2e15",
-    "prompt": "Write a letter to a public body arguing that its approach to the meaning of work is inadequate. Propose a principled alternative.",
+    "prompt": "Write to a public body arguing that its approach to the meaning of work ignores a key dimension. Offer a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12196,9 +12196,9 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach to the meaning of work is most inadequate?",
-      "What principle should guide policy when paid work no longer provides meaning?",
-      "Which objection from employers is strongest when work loses its meaning, and how do you answer it?"
+      "What is inadequate about the current approach?",
+      "What principled alternative do you propose?",
+      "Which objection do you anticipate?"
     ]
   },
   {
@@ -12227,7 +12227,7 @@
   },
   {
     "id": "en:writing:c2e17",
-    "prompt": "Write an article for a serious magazine analysing why genetic privacy attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "What makes genetic privacy a flashpoint? Analyse the fears and promises that shape the debate.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12244,14 +12244,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to genetic privacy is most justified, and why?",
-      "Which example shows the gap between individual consent and family risk?",
-      "What would a measured conclusion need to concede to insurers or researchers?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2e18",
-    "prompt": "Review a book, film or exhibition on autonomous weapons as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a work on autonomous weapons. Evaluate how it handles responsibility when no one is clearly accountable.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12299,7 +12299,7 @@
   },
   {
     "id": "en:writing:c2e20",
-    "prompt": "Write a letter to a public body arguing that its approach to public reason is inadequate. Propose a principled alternative.",
+    "prompt": "Write to a public body arguing that its approach to public reason is too narrow. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12316,14 +12316,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach to public reason is most inadequate?",
-      "What principle should guide public argument when citizens disagree on basic values?",
-      "Which objection from religious or cultural communities is strongest, and how do you answer it?"
+      "What is inadequate about the current approach?",
+      "What principled alternative do you propose?",
+      "Which objection do you anticipate?"
     ]
   },
   {
     "id": "en:writing:c2e21",
-    "prompt": "Write an essay examining whether historical memory exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "We ask historical memory to settle debts and to heal wounds. Can it do both? Examine the tension and reach a conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12340,14 +12340,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does historical memory expose?",
-      "Which of the two perspectives on memory is stronger, and why?",
-      "What would a reader who says memory should be left to historians say?"
+      "What contradiction do you examine?",
+      "Which two perspectives do you present?",
+      "What conclusion do you reach?"
     ]
   },
   {
     "id": "en:writing:c2e22",
-    "prompt": "Write an article for a serious magazine analysing why language extinction attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Why does language extinction provoke strong reactions? Explain what is really being defended.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12364,14 +12364,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to language extinction is most justified, and why?",
-      "Which example shows the tension between preservation and adaptation?",
-      "What would a measured conclusion need to concede to speakers who choose a dominant language?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2e23",
-    "prompt": "Review a book, film or exhibition on aesthetic value as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a work on aesthetic value. Does it defend a standard of judgment or only describe competing tastes?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12395,7 +12395,7 @@
   },
   {
     "id": "en:writing:c2e24",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of declining institutional trust. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute on declining institutional trust. Distinguish the risks from the opportunities and recommend a measured response.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12412,14 +12412,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk to institutional trust is most urgent, and why?",
-      "Which opportunity could rebuild trust without demanding deference?",
-      "What would make your trust-repair recommendation credible to a policy institute?"
+      "What are the risks?",
+      "What are the opportunities?",
+      "What action do you recommend?"
     ]
   },
   {
     "id": "en:writing:c2e25",
-    "prompt": "Write a letter to a public body arguing that its approach to the limits of expertise is inadequate. Propose a principled alternative.",
+    "prompt": "Write to a public body arguing that its approach to the limits of expertise is inconsistent. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12436,14 +12436,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach to expertise is most inadequate?",
-      "What principle should guide the relationship between experts and citizens?",
-      "Which objection from experts is strongest, and how do you answer it?"
+      "What is inadequate about the current approach?",
+      "What principled alternative do you propose?",
+      "Which objection do you anticipate?"
     ]
   },
   {
     "id": "en:writing:c2e26",
-    "prompt": "Write an essay examining whether campus free speech exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Campus free speech is defended as liberty and limited as harm prevention. Is that a contradiction or a necessary balance?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12460,14 +12460,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does campus free speech expose?",
-      "Which of the two perspectives on campus speech is stronger, and why?",
-      "What would a reader who prioritises a safe campus say?"
+      "What contradiction do you examine?",
+      "Which two perspectives do you present?",
+      "What conclusion do you reach?"
     ]
   },
   {
     "id": "en:writing:c2e27",
-    "prompt": "Write an article for a serious magazine analysing why the future of intimacy attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Why is the future of intimacy so charged? Analyse the competing visions of a good life.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12484,14 +12484,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to the future of intimacy is most justified, and why?",
-      "Which example shows the tension between protection and privacy?",
-      "What would a measured conclusion need to concede to critics of regulation?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2e28",
-    "prompt": "Review a book, film or exhibition on consumer sovereignty as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a work on consumer sovereignty. Test its claim that choice can discipline markets.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12563,7 +12563,7 @@
   },
   {
     "id": "en:writing:c2e31",
-    "prompt": "Write an essay examining whether the politics of nostalgia exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Nostalgia is accused of falsifying the past and praised for preserving it. Which view is more defensible?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12580,14 +12580,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does nostalgia expose?",
-      "Which of the two perspectives on nostalgia is stronger, and why?",
-      "What would a reader who says nostalgia is mostly harmless say?"
+      "What contradiction do you examine?",
+      "Which two perspectives do you present?",
+      "What conclusion do you reach?"
     ]
   },
   {
     "id": "en:writing:c2e32",
-    "prompt": "Write an article for a serious magazine analysing why the ethics of storytelling attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Why does the ethics of storytelling attract such strong reactions? Explain what is at stake for writers and readers.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12604,14 +12604,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to the ethics of storytelling is most justified, and why?",
-      "Which example shows the tension between truth and engagement?",
-      "What would a measured conclusion need to concede to storytellers?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2e33",
-    "prompt": "Review a book, film or exhibition on digital sovereignty as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a work on digital sovereignty. What does it reveal about who controls data, and what does it leave unresolved?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12659,7 +12659,7 @@
   },
   {
     "id": "en:writing:c2e35",
-    "prompt": "Write a letter to a public body arguing that its approach to the moral status of animals is inadequate. Propose a principled alternative.",
+    "prompt": "Write to a public body arguing that its approach to the moral status of animals is inadequate. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12676,14 +12676,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach to animal welfare is most inadequate?",
-      "What principle should guide policy when animal and human interests conflict?",
-      "Which objection from farmers or researchers is strongest, and how do you answer it?"
+      "What is inadequate about the current approach?",
+      "What principled alternative do you propose?",
+      "Which objection do you anticipate?"
     ]
   },
   {
     "id": "en:writing:c2e36",
-    "prompt": "Write an essay examining whether the distribution of attention exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Attention is treated as a resource, a right and a commodity. Do these descriptions contradict each other?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12700,14 +12700,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does the distribution of attention expose?",
-      "Which of the two perspectives on attention is stronger, and why?",
-      "What would a reader who says attention is a private matter say?"
+      "What contradiction do you examine?",
+      "Which two perspectives do you present?",
+      "What conclusion do you reach?"
     ]
   },
   {
     "id": "en:writing:c2e37",
-    "prompt": "Write an article for a serious magazine analysing why the future of friendship attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Why is the future of friendship so contested? Analyse the social changes behind the anxiety.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12724,14 +12724,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to the future of friendship is most justified, and why?",
-      "Which example shows how digital contact has changed friendship?",
-      "What would a measured conclusion need to concede to those who see no crisis?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2e38",
-    "prompt": "Review a book, film or exhibition on the authority of science as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a work on the authority of science. Does it earn public trust, or merely demand it?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12779,7 +12779,7 @@
   },
   {
     "id": "en:writing:c2e40",
-    "prompt": "Write a letter to a public body arguing that its approach to the ownership of data is inadequate. Propose a principled alternative.",
+    "prompt": "Write to a public body arguing that its approach to the ownership of data is unjust. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12796,14 +12796,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach to data ownership is most inadequate?",
-      "What principle should guide the allocation of data rights?",
-      "Which objection from technology companies is strongest, and how do you answer it?"
+      "What is inadequate about the current approach?",
+      "What principled alternative do you propose?",
+      "Which objection do you anticipate?"
     ]
   },
   {
     "id": "en:writing:c2e41",
-    "prompt": "Write an essay examining whether the meaning of merit exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Merit is praised as fair and criticised as a fiction. Can the idea survive its own contradictions?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12820,14 +12820,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does merit expose?",
-      "Which of the two perspectives on merit is stronger, and why?",
-      "What would a reader who says merit is mostly luck say?"
+      "What contradiction do you examine?",
+      "Which two perspectives do you present?",
+      "What conclusion do you reach?"
     ]
   },
   {
     "id": "en:writing:c2e42",
-    "prompt": "Write an article for a serious magazine analysing why the limits of empathy attract such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Why do the limits of empathy attract such strong reactions? Explain the political stakes.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12844,14 +12844,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to the limits of empathy is most justified, and why?",
-      "Which example shows empathy failing or succeeding in public life?",
-      "What would a measured conclusion need to concede to critics of empathy?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2e43",
-    "prompt": "Review a book, film or exhibition on the ethics of humour as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
+    "prompt": "Review a work on the ethics of humour. Does it draw a defensible line, or only catalogue offences?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12899,7 +12899,7 @@
   },
   {
     "id": "en:writing:c2e45",
-    "prompt": "Write a letter to a public body arguing that its approach to the idea of progress is inadequate. Propose a principled alternative.",
+    "prompt": "Write to a public body arguing that its approach to the idea of progress is uncritical. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12916,14 +12916,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach to progress is most inadequate?",
-      "What principle should guide a fairer idea of progress?",
-      "Which objection from economic growth advocates is strongest, and how do you answer it?"
+      "What is inadequate about the current approach?",
+      "What principled alternative do you propose?",
+      "Which objection do you anticipate?"
     ]
   },
   {
     "id": "en:writing:c2e46",
-    "prompt": "Write an essay examining whether the idea of the common good exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "The common good is invoked by both solidarity and exclusion. Does the idea still have a coherent meaning?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12940,14 +12940,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does the common good expose?",
-      "Which of the two perspectives on the common good is stronger, and why?",
-      "What would a reader who prioritises individual liberty say?"
+      "What contradiction do you examine?",
+      "Which two perspectives do you present?",
+      "What conclusion do you reach?"
     ]
   },
   {
     "id": "en:writing:c2g1",
-    "prompt": "Write an analytical article on the contested meaning of the role of luck in success. Show how different groups define it and what is at stake.",
+    "prompt": "What does luck in success mean to different groups? Show how the definition changes what people owe one another.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12963,9 +12963,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How do different groups define the issue?",
-      "What is at stake in the definition?",
-      "What does the framing obscure?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
@@ -12993,7 +12993,7 @@
   },
   {
     "id": "en:writing:c2g3",
-    "prompt": "Draft a briefing note that maps the unresolved tensions in the attention economy. Separate what is settled, what is contested and what is unknowable.",
+    "prompt": "Draft a briefing note on the attention economy. Separate what is settled, what is contested and what cannot yet be known.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13016,7 +13016,7 @@
   },
   {
     "id": "en:writing:c2g4",
-    "prompt": "Write a proposal that reframes trust in expert advice as a question of institutional design. Anticipate the objection that your proposal merely displaces the problem.",
+    "prompt": "Propose a reform that treats trust in expert advice as a problem of institutional design. Answer the objection that it only moves the problem elsewhere.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13033,8 +13033,8 @@
     ],
     "follow_ups": [
       "What institutional design do you propose?",
-      "Which objection do you anticipate?",
-      "How does it avoid displacing the problem?"
+      "What objection do you anticipate?",
+      "How do you answer it?"
     ]
   },
   {
@@ -13062,7 +13062,7 @@
   },
   {
     "id": "en:writing:c2g6",
-    "prompt": "Write guidance for a team facing a dilemma about restorative justice. Give a decision procedure, two hard cases and a rule for when to stop.",
+    "prompt": "A team must decide whether to pursue restorative justice in a case with unwilling victims. Set out a decision procedure, two hard cases and a stopping rule.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13078,9 +13078,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What decision procedure do you recommend?",
-      "Which hard case tests it?",
-      "When should the team stop?"
+      "What is the decision procedure?",
+      "Which two hard cases do you use?",
+      "What is the stopping rule?"
     ]
   },
   {
@@ -13108,7 +13108,7 @@
   },
   {
     "id": "en:writing:c2g8",
-    "prompt": "Review a book or report on the right to be forgotten as a contribution to a live controversy. Assess what it adds, what it ignores and what it cannot settle.",
+    "prompt": "Review a book or report on the right to be forgotten. What does it add to the controversy, and what does it ignore?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13124,14 +13124,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What does the work add?",
-      "What does it ignore?",
+      "What does the work make visible?",
+      "What does it leave out?",
       "What can it not settle?"
     ]
   },
   {
     "id": "en:writing:c2g9",
-    "prompt": "Write a message to a colleague who holds the opposite view on universal basic services. Concede what is valid in their position before explaining where you cannot follow them.",
+    "prompt": "Write to a colleague who opposes universal basic services. Concede the strongest point in their position, then explain where you cannot follow them.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13147,14 +13147,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is valid in the other view?",
-      "Where can you not follow it?",
-      "What question do you leave open?"
+      "What is your colleague's position?",
+      "What do you concede?",
+      "Where can you not follow them?"
     ]
   },
   {
     "id": "en:writing:c2g10",
-    "prompt": "Write a formal message that puts a precise question about neurotechnology to an organisation. Explain why the answer matters and what you will do with it.",
+    "prompt": "Write a formal message to a research body asking one precise question about neurotechnology. Say why the answer matters and how you will use it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13177,7 +13177,7 @@
   },
   {
     "id": "en:writing:c2g11",
-    "prompt": "Write a short scene in which two people argue about synthetic media, but the real disagreement is about who has the right to speak. Do not name synthetic media.",
+    "prompt": "Write a scene where two people argue about synthetic media, but the real disagreement is about who has the right to speak. Do not name synthetic media.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13194,13 +13194,13 @@
     ],
     "follow_ups": [
       "What is the stated argument?",
-      "Who has the right to speak?",
-      "How does the scene show the real disagreement?"
+      "What is the real disagreement?",
+      "Which detail reveals it?"
     ]
   },
   {
     "id": "en:writing:c2g12",
-    "prompt": "Write a reflective journal entry in which you reconstruct the moment your view on climate reparations became unstable. Do not resolve it.",
+    "prompt": "Your journal, the day you stopped being sure about climate reparations. Reconstruct what shook your certainty, without resolving it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13216,14 +13216,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What made your view unstable?",
-      "What did you not resolve?",
-      "What question remains?"
+      "What became unstable?",
+      "What triggered it?",
+      "Why not resolve it?"
     ]
   },
   {
     "id": "en:writing:c2g13",
-    "prompt": "Write an analytical article on the contested meaning of platform monopolies. Show how different groups define it and what is at stake.",
+    "prompt": "What do platform monopolies mean to different groups? Show how the definition shapes the remedies proposed.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13239,14 +13239,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How do different groups define the issue?",
-      "What is at stake in the definition?",
-      "What does the framing obscure?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2g14",
-    "prompt": "Reconstruct a decision that tested civic virtue in a community as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
+    "prompt": "Reconstruct a decision that tested civic virtue in a community. Identify the actors, the constraints and the point where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13262,14 +13262,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Who acted?",
-      "What constraint shaped the decision?",
+      "Who were the actors?",
+      "What constraints shaped the decision?",
       "Where does accountability become unclear?"
     ]
   },
   {
     "id": "en:writing:c2g15",
-    "prompt": "Draft a briefing note that maps the unresolved tensions in the meaning of work. Separate what is settled, what is contested and what is unknowable.",
+    "prompt": "Draft a briefing note on the meaning of work. Mark the boundary between evidence, interpretation and speculation.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13292,7 +13292,7 @@
   },
   {
     "id": "en:writing:c2g16",
-    "prompt": "Write a proposal that reframes deliberative democracy as a question of institutional design. Anticipate the objection that your proposal merely displaces the problem.",
+    "prompt": "Propose a reform that strengthens deliberative democracy through institutional design. Answer the objection that it merely displaces the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13309,8 +13309,8 @@
     ],
     "follow_ups": [
       "What institutional design do you propose?",
-      "Which objection do you anticipate?",
-      "How does it avoid displacing the problem?"
+      "What objection do you anticipate?",
+      "How do you answer it?"
     ]
   },
   {
@@ -13338,7 +13338,7 @@
   },
   {
     "id": "en:writing:c2g18",
-    "prompt": "Write guidance for a team facing a dilemma about autonomous weapons. Give a decision procedure, two hard cases and a rule for when to stop.",
+    "prompt": "A team must decide when autonomous weapons may be used. Set out a decision procedure, two hard cases and a stopping rule.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13354,14 +13354,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What decision procedure do you recommend?",
-      "Which hard case tests it?",
-      "When should the team stop?"
+      "What is the decision procedure?",
+      "Which two hard cases do you use?",
+      "What is the stopping rule?"
     ]
   },
   {
     "id": "en:writing:c2g19",
-    "prompt": "Summarise the debate on an ethics of care by distinguishing empirical disagreement from normative disagreement. Keep it to about 240 words.",
+    "prompt": "In about 240 words, summarise the ethics-of-care debate. Mark clearly where the disagreement is about facts and where it is about values.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13377,14 +13377,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What empirical disagreement remains?",
-      "What normative disagreement remains?",
-      "What is the unresolved question?"
+      "What is the empirical disagreement?",
+      "What is the normative disagreement?",
+      "What remains open?"
     ]
   },
   {
     "id": "en:writing:c2g20",
-    "prompt": "Review a book or report on public reason as a contribution to a live controversy. Assess what it adds, what it ignores and what it cannot settle.",
+    "prompt": "Review a book or report on public reason. Does it clarify the disagreement or merely restate one side?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13400,14 +13400,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What does the work add?",
-      "What does it ignore?",
+      "What does the work make visible?",
+      "What does it leave out?",
       "What can it not settle?"
     ]
   },
   {
     "id": "en:writing:c2g21",
-    "prompt": "Write a message to a colleague who holds the opposite view on historical memory. Concede what is valid in their position before explaining where you cannot follow them.",
+    "prompt": "Write to a colleague who reads historical memory differently. Concede what is valid in their view before explaining your disagreement.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13423,14 +13423,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is valid in the other view?",
-      "Where can you not follow it?",
-      "What question do you leave open?"
+      "What is your colleague's position?",
+      "What do you concede?",
+      "Where can you not follow them?"
     ]
   },
   {
     "id": "en:writing:c2g22",
-    "prompt": "Write a formal message that puts a precise question about language extinction to an organisation. Explain why the answer matters and what you will do with it.",
+    "prompt": "Write a formal message to a language agency asking one precise question about language extinction. Say why the answer matters and how you will use it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13453,7 +13453,7 @@
   },
   {
     "id": "en:writing:c2g23",
-    "prompt": "Write a short scene in which two people argue about aesthetic value, but the real disagreement is about who has the right to speak. Do not name aesthetic value.",
+    "prompt": "Write a scene where two people argue about aesthetic value, but the real disagreement is about who has the right to judge. Do not name aesthetic value.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13470,13 +13470,13 @@
     ],
     "follow_ups": [
       "What is the stated argument?",
-      "Who has the right to speak?",
-      "How does the scene show the real disagreement?"
+      "What is the real disagreement?",
+      "Which detail reveals it?"
     ]
   },
   {
     "id": "en:writing:c2g24",
-    "prompt": "Write a reflective journal entry in which you reconstruct the moment your view on institutional trust became unstable. Do not resolve it.",
+    "prompt": "Your journal, the day your trust in an institution cracked. Reconstruct the moment without concluding.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13492,14 +13492,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What made your view unstable?",
-      "What did you not resolve?",
-      "What question remains?"
+      "What became unstable?",
+      "What triggered it?",
+      "Why not resolve it?"
     ]
   },
   {
     "id": "en:writing:c2g25",
-    "prompt": "Write an analytical article on the contested meaning of the limits of expertise. Show how different groups define it and what is at stake.",
+    "prompt": "What do the limits of expertise mean to different groups? Show how the definition changes public trust.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13515,9 +13515,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How do different groups define the issue?",
-      "What is at stake in the definition?",
-      "What does the framing obscure?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
@@ -13545,7 +13545,7 @@
   },
   {
     "id": "en:writing:c2g27",
-    "prompt": "Draft a briefing note that maps the unresolved tensions in the future of intimacy. Separate what is settled, what is contested and what is unknowable.",
+    "prompt": "Draft a briefing note on the future of intimacy. Distinguish the known trends from the open questions.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13568,7 +13568,7 @@
   },
   {
     "id": "en:writing:c2g28",
-    "prompt": "Write a proposal that reframes consumer sovereignty as a question of institutional design. Anticipate the objection that your proposal merely displaces the problem.",
+    "prompt": "Propose a reform that makes consumer sovereignty work through institutional design. Answer the objection that it only relocates the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13585,8 +13585,8 @@
     ],
     "follow_ups": [
       "What institutional design do you propose?",
-      "Which objection do you anticipate?",
-      "How does it avoid displacing the problem?"
+      "What objection do you anticipate?",
+      "How do you answer it?"
     ]
   },
   {
@@ -13637,7 +13637,7 @@
   },
   {
     "id": "en:writing:c2g31",
-    "prompt": "Summarise the debate on the politics of nostalgia by distinguishing empirical disagreement from normative disagreement. Keep it to about 240 words.",
+    "prompt": "Write a 240-word summary of the politics of nostalgia. Show which disagreements could be settled by evidence and which could not.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13653,14 +13653,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What empirical disagreement remains?",
-      "What normative disagreement remains?",
-      "What is the unresolved question?"
+      "What is the empirical disagreement?",
+      "What is the normative disagreement?",
+      "What remains open?"
     ]
   },
   {
     "id": "en:writing:c2g32",
-    "prompt": "Review a book or report on the ethics of storytelling as a contribution to a live controversy. Assess what it adds, what it ignores and what it cannot settle.",
+    "prompt": "Review a book or report on the ethics of storytelling. Assess what it adds to the debate and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13676,14 +13676,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What does the work add?",
-      "What does it ignore?",
+      "What does the work make visible?",
+      "What does it leave out?",
       "What can it not settle?"
     ]
   },
   {
     "id": "en:writing:c2g33",
-    "prompt": "Write a message to a colleague who holds the opposite view on digital sovereignty. Concede what is valid in their position before explaining where you cannot follow them.",
+    "prompt": "Write to a colleague who rejects digital sovereignty. Concede the strongest point in their position, then explain where you cannot follow them.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13699,14 +13699,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is valid in the other view?",
-      "Where can you not follow it?",
-      "What question do you leave open?"
+      "What is your colleague's position?",
+      "What do you concede?",
+      "Where can you not follow them?"
     ]
   },
   {
     "id": "en:writing:c2g34",
-    "prompt": "Write a formal message that puts a precise question about the purpose of education to an organisation. Explain why the answer matters and what you will do with it.",
+    "prompt": "Write a formal message to a school board asking one precise question about the purpose of education. Say why the answer matters and how you will use it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13752,7 +13752,7 @@
   },
   {
     "id": "en:writing:c2g36",
-    "prompt": "Write a reflective journal entry in which you reconstruct the moment your view on the distribution of attention became unstable. Do not resolve it.",
+    "prompt": "Your journal, the day you noticed how attention was being distributed around you. Reconstruct what changed, without resolving it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13768,14 +13768,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What made your view unstable?",
-      "What did you not resolve?",
-      "What question remains?"
+      "What became unstable?",
+      "What triggered it?",
+      "Why not resolve it?"
     ]
   },
   {
     "id": "en:writing:c2g37",
-    "prompt": "Write an analytical article on the contested meaning of friendship. Show how different groups define it and what is at stake.",
+    "prompt": "What does friendship mean to different groups? Show how the definition shapes expectations and obligations.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13791,14 +13791,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How do different groups define the issue?",
-      "What is at stake in the definition?",
-      "What does the framing obscure?"
+      "Why does the issue provoke strong reactions?",
+      "What values are at stake?",
+      "What is your measured conclusion?"
     ]
   },
   {
     "id": "en:writing:c2g38",
-    "prompt": "Reconstruct a decision that tested the authority of science as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
+    "prompt": "Reconstruct a decision that tested the authority of science. Identify the actors, the constraints and the point where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13814,14 +13814,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Who acted?",
-      "What constraint shaped the decision?",
+      "Who were the actors?",
+      "What constraints shaped the decision?",
       "Where does accountability become unclear?"
     ]
   },
   {
     "id": "en:writing:c2g39",
-    "prompt": "Draft a briefing note that maps the unresolved tensions in predictive decision-making. Separate what is settled, what is contested and what is unknowable.",
+    "prompt": "Draft a briefing note on predictive decision-making. Separate the technical consensus from the ethical disputes.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13844,7 +13844,7 @@
   },
   {
     "id": "en:writing:c2g40",
-    "prompt": "Write a proposal that reframes data ownership as a question of institutional design. Anticipate the objection that your proposal merely displaces the problem.",
+    "prompt": "Propose a reform that treats data ownership as a question of institutional design. Answer the objection that it merely displaces the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13861,8 +13861,8 @@
     ],
     "follow_ups": [
       "What institutional design do you propose?",
-      "Which objection do you anticipate?",
-      "How does it avoid displacing the problem?"
+      "What objection do you anticipate?",
+      "How do you answer it?"
     ]
   },
   {
@@ -13890,7 +13890,7 @@
   },
   {
     "id": "en:writing:c2g42",
-    "prompt": "Write guidance for a team facing a dilemma about the limits of empathy. Give a decision procedure, two hard cases and a rule for when to stop.",
+    "prompt": "A team must decide how far empathy should guide a public decision. Set out a decision procedure, two hard cases and a stopping rule.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13906,14 +13906,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What decision procedure do you recommend?",
-      "Which hard case tests it?",
-      "When should the team stop?"
+      "What is the decision procedure?",
+      "Which two hard cases do you use?",
+      "What is the stopping rule?"
     ]
   },
   {
     "id": "en:writing:c2g43",
-    "prompt": "Summarise the debate on the ethics of humour by distinguishing empirical disagreement from normative disagreement. Keep it to about 240 words.",
+    "prompt": "In about 240 words, map the ethics of humour. Separate the questions research can answer from the questions it cannot.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13929,14 +13929,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What empirical disagreement remains?",
-      "What normative disagreement remains?",
-      "What is the unresolved question?"
+      "What is the empirical disagreement?",
+      "What is the normative disagreement?",
+      "What remains open?"
     ]
   },
   {
     "id": "en:writing:c2g44",
-    "prompt": "Review a book or report on public memory projects as a contribution to a live controversy. Assess what it adds, what it ignores and what it cannot settle.",
+    "prompt": "Review a book or report on public memory projects. Does it show what memory work can and cannot achieve?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13952,14 +13952,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What does the work add?",
-      "What does it ignore?",
+      "What does the work make visible?",
+      "What does it leave out?",
       "What can it not settle?"
     ]
   },
   {
     "id": "en:writing:c2g45",
-    "prompt": "Write a message to a colleague who holds the opposite view on the idea of progress. Concede what is valid in their position before explaining where you cannot follow them.",
+    "prompt": "Write to a colleague who believes in progress. Concede what is valid in their view before explaining your doubts.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13975,14 +13975,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is valid in the other view?",
-      "Where can you not follow it?",
-      "What question do you leave open?"
+      "What is your colleague's position?",
+      "What do you concede?",
+      "Where can you not follow them?"
     ]
   },
   {
     "id": "en:writing:c2g46",
-    "prompt": "Write a formal message that puts a precise question about the common good to an organisation. Explain why the answer matters and what you will do with it.",
+    "prompt": "Write a formal message to a civic organisation asking one precise question about the common good. Say why the answer matters and how you will use it.",
     "level": "C2",
     "curated": true,
     "track": "general",
