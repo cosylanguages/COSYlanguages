@@ -11843,7 +11843,7 @@
   },
   {
     "id": "pt:writing:c2e1",
-    "prompt": "Escreva um ensaio sobre a saúde. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: a saúde entre direito e responsabilidade. Desconstrua a oposição.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11867,7 +11867,7 @@
   },
   {
     "id": "pt:writing:c2e2",
-    "prompt": "Escreva uma carta aberta sobre a alimentação. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: defenda um imposto sobre bebidas açucaradas.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11891,7 +11891,7 @@
   },
   {
     "id": "pt:writing:c2e3",
-    "prompt": "Escreva uma crítica substantiva sobre o desporto. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: o culto ao rendimento desportivo e os seus custos.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11915,7 +11915,7 @@
   },
   {
     "id": "pt:writing:c2e4",
-    "prompt": "Escreva um parecer sobre a família. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários para a família em 2050.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11939,7 +11939,7 @@
   },
   {
     "id": "pt:writing:c2e5",
-    "prompt": "Escreva um ensaio sobre os amigos. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: a amizade como reconhecimento.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11963,7 +11963,7 @@
   },
   {
     "id": "pt:writing:c2e6",
-    "prompt": "Escreva uma carta aberta sobre o trabalho. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: o que esconde a palavra flexibilidade.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11987,7 +11987,7 @@
   },
   {
     "id": "pt:writing:c2e7",
-    "prompt": "Escreva uma crítica substantiva sobre a escola. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: a escola que promete igualdade.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12011,7 +12011,7 @@
   },
   {
     "id": "pt:writing:c2e8",
-    "prompt": "Escreva um parecer sobre a formação. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: que formação protege os trabalhadores da automação?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12035,7 +12035,7 @@
   },
   {
     "id": "pt:writing:c2e9",
-    "prompt": "Escreva um ensaio sobre os estudos. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: que mérito deve guiar a universidade?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12059,7 +12059,7 @@
   },
   {
     "id": "pt:writing:c2e10",
-    "prompt": "Escreva uma carta aberta sobre o dinheiro. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: o dinheiro pode ser neutro?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12083,7 +12083,7 @@
   },
   {
     "id": "pt:writing:c2e11",
-    "prompt": "Escreva uma crítica substantiva sobre a habitação. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: a linguagem da especulação imobiliária.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12107,7 +12107,7 @@
   },
   {
     "id": "pt:writing:c2e12",
-    "prompt": "Escreva um parecer sobre a cidade. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários para o centro sem carros.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12131,7 +12131,7 @@
   },
   {
     "id": "pt:writing:c2e13",
-    "prompt": "Escreva um ensaio sobre a aldeia. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: a nostalgia do rural.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12155,7 +12155,7 @@
   },
   {
     "id": "pt:writing:c2e14",
-    "prompt": "Escreva uma carta aberta sobre o ambiente. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: chamar recurso à natureza.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12179,7 +12179,7 @@
   },
   {
     "id": "pt:writing:c2e15",
-    "prompt": "Escreva uma crítica substantiva sobre o tempo. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: a aceleração e a experiência do tempo.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12203,7 +12203,7 @@
   },
   {
     "id": "pt:writing:c2e16",
-    "prompt": "Escreva um parecer sobre o clima. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários de adaptação climática.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12227,7 +12227,7 @@
   },
   {
     "id": "pt:writing:c2e17",
-    "prompt": "Escreva um ensaio sobre as viagens. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: poder e turismo.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12251,7 +12251,7 @@
   },
   {
     "id": "pt:writing:c2e18",
-    "prompt": "Escreva uma carta aberta sobre as férias. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: o ideal de descanso que vendemos.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12275,7 +12275,7 @@
   },
   {
     "id": "pt:writing:c2e19",
-    "prompt": "Escreva uma crítica substantiva sobre o hotel. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: a hospitalidade que se compra.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12299,7 +12299,7 @@
   },
   {
     "id": "pt:writing:c2e20",
-    "prompt": "Escreva um parecer sobre os transportes. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários de mobilidade gratuita.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12323,7 +12323,7 @@
   },
   {
     "id": "pt:writing:c2e21",
-    "prompt": "Escreva um ensaio sobre a tecnologia. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: a responsabilidade que a automação apaga.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12347,7 +12347,7 @@
   },
   {
     "id": "pt:writing:c2e22",
-    "prompt": "Escreva uma carta aberta sobre a internet. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: comunidade numa plataforma.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12371,7 +12371,7 @@
   },
   {
     "id": "pt:writing:c2e23",
-    "prompt": "Escreva uma crítica substantiva sobre as redes sociais. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: o reconhecimento nas redes sociais.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12395,7 +12395,7 @@
   },
   {
     "id": "pt:writing:c2e24",
-    "prompt": "Escreva um parecer sobre o telemóvel. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários para regular o telemóvel.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12419,7 +12419,7 @@
   },
   {
     "id": "pt:writing:c2e25",
-    "prompt": "Escreva um ensaio sobre a música. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: autenticidade e artista.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12443,7 +12443,7 @@
   },
   {
     "id": "pt:writing:c2e26",
-    "prompt": "Escreva uma carta aberta sobre o cinema. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: a memória que o cinema deve guardar.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12467,7 +12467,7 @@
   },
   {
     "id": "pt:writing:c2e27",
-    "prompt": "Escreva uma crítica substantiva sobre a televisão. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: o público que o algoritmo produz.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12491,7 +12491,7 @@
   },
   {
     "id": "pt:writing:c2e28",
-    "prompt": "Escreva um parecer sobre a leitura. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários para a leitura escolar.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12515,7 +12515,7 @@
   },
   {
     "id": "pt:writing:c2e29",
-    "prompt": "Escreva um ensaio sobre a cultura. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: o que se exclui ao definir cultura.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12539,7 +12539,7 @@
   },
   {
     "id": "pt:writing:c2e30",
-    "prompt": "Escreva uma carta aberta sobre as festas. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: a comunidade que uma festa inventa.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12563,7 +12563,7 @@
   },
   {
     "id": "pt:writing:c2e31",
-    "prompt": "Escreva uma crítica substantiva sobre a comida. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: a identidade que se cozinha.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12587,7 +12587,7 @@
   },
   {
     "id": "pt:writing:c2e32",
-    "prompt": "Escreva um parecer sobre a cozinha. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários para o saber culinário.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12611,7 +12611,7 @@
   },
   {
     "id": "pt:writing:c2e33",
-    "prompt": "Escreva um ensaio sobre a roupa. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: o corpo que a moda espera.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12635,7 +12635,7 @@
   },
   {
     "id": "pt:writing:c2e34",
-    "prompt": "Escreva uma carta aberta sobre as compras. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: a cidadania que o consumo constrói.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12659,7 +12659,7 @@
   },
   {
     "id": "pt:writing:c2e35",
-    "prompt": "Escreva uma crítica substantiva sobre o tempo livre. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: a produtividade escondida no lazer.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12683,7 +12683,7 @@
   },
   {
     "id": "pt:writing:c2e36",
-    "prompt": "Escreva um parecer sobre o exercício. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários para o exercício obrigatório.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12707,7 +12707,7 @@
   },
   {
     "id": "pt:writing:c2e37",
-    "prompt": "Escreva um ensaio sobre o sono. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: a patologização do sono.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12731,7 +12731,7 @@
   },
   {
     "id": "pt:writing:c2e38",
-    "prompt": "Escreva uma carta aberta sobre o stress. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: a individualização do stress.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12755,7 +12755,7 @@
   },
   {
     "id": "pt:writing:c2e39",
-    "prompt": "Escreva uma crítica substantiva sobre a amizade. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: o que esperamos de um amigo.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12779,7 +12779,7 @@
   },
   {
     "id": "pt:writing:c2e40",
-    "prompt": "Escreva um parecer sobre o bairro. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários para a vida de bairro.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12803,7 +12803,7 @@
   },
   {
     "id": "pt:writing:c2e41",
-    "prompt": "Escreva um ensaio sobre o voluntariado. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: o Estado que se retira com o voluntariado.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12827,7 +12827,7 @@
   },
   {
     "id": "pt:writing:c2e42",
-    "prompt": "Escreva uma carta aberta sobre a política. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: a desafeição do linguajar técnico.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12851,7 +12851,7 @@
   },
   {
     "id": "pt:writing:c2e43",
-    "prompt": "Escreva uma crítica substantiva sobre a educação. Avalie os pressupostos de uma tese dominante e proponha uma reformulação.",
+    "prompt": "Crítica: formar para a incerteza.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12875,7 +12875,7 @@
   },
   {
     "id": "pt:writing:c2e44",
-    "prompt": "Escreva um parecer sobre a língua. Elabore três cenários, as suas condições e os seus riscos éticos.",
+    "prompt": "Parecer: três cenários para uma política linguística.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12899,7 +12899,7 @@
   },
   {
     "id": "pt:writing:c2e45",
-    "prompt": "Escreva um ensaio sobre a migração. Construa um problema, examine duas respostas opostas e proponha uma superação argumentada.",
+    "prompt": "Ensaio: a migração reduzida a números.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12923,7 +12923,7 @@
   },
   {
     "id": "pt:writing:c2e46",
-    "prompt": "Escreva uma carta aberta sobre a diversidade. Tome posição perante um público hostil sem caricaturar os seus argumentos.",
+    "prompt": "Carta aberta: diversidade e coesão.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12947,7 +12947,7 @@
   },
   {
     "id": "pt:writing:c2g1",
-    "prompt": "Analise a transformação da saúde e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Que três dados faltam para entender a saúde desigual?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12970,7 +12970,7 @@
   },
   {
     "id": "pt:writing:c2g2",
-    "prompt": "Conte uma experiência sobre a alimentação em que o seu juízo dependia de um ponto cego. Como percebeu?",
+    "prompt": "Conte a refeição em que percebeu que a sua alimentação era privilégio.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12993,7 +12993,7 @@
   },
   {
     "id": "pt:writing:c2g3",
-    "prompt": "Redija uma nota crítica sobre o desporto. Separe o estabelecido, o discutido e o principal indecidível.",
+    "prompt": "Que evidência sustenta a ideia de que o desporto integra?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13016,7 +13016,7 @@
   },
   {
     "id": "pt:writing:c2g4",
-    "prompt": "Redija um ensaio argumentativo sobre a família. Faça da objeção mais forte o motor da sua argumentação.",
+    "prompt": "Ensaio persuasivo: defenda a adoção por pessoas solteiras.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13039,7 +13039,7 @@
   },
   {
     "id": "pt:writing:c2g5",
-    "prompt": "Explique os mecanismos dos amigos e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
+    "prompt": "Explique a amizade como retroação e os seus limites.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13062,7 +13062,7 @@
   },
   {
     "id": "pt:writing:c2g6",
-    "prompt": "Desenhe um quadro de avaliação sobre o trabalho. Justifique os critérios e delimite o seu alcance.",
+    "prompt": "Quadro de avaliação do trabalho: critérios e alcance.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13085,7 +13085,7 @@
   },
   {
     "id": "pt:writing:c2g7",
-    "prompt": "Sintetize uma controvérsia sobre a escola e mostre o que separa os campos para além dos desacordos factuais.",
+    "prompt": "Sintetize uma controvérsia escolar.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13108,7 +13108,7 @@
   },
   {
     "id": "pt:writing:c2g8",
-    "prompt": "Escreva uma crítica profunda sobre a formação. Situe a sua tese no campo de interpretações rivais.",
+    "prompt": "Crítica da formação: situe a sua tese.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13131,7 +13131,7 @@
   },
   {
     "id": "pt:writing:c2g9",
-    "prompt": "Escreva a um amigo sobre os estudos. Torne compreensível como se deslocou uma convicção.",
+    "prompt": "Mensagem a um amigo: uma convicção que mudou.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13154,7 +13154,7 @@
   },
   {
     "id": "pt:writing:c2g10",
-    "prompt": "Dirija uma mensagem formal sobre o dinheiro a uma instituição. Defenda uma posição minoritária e antecipe objeções.",
+    "prompt": "Mensagem formal: defenda um rendimento básico para estudantes.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13177,7 +13177,7 @@
   },
   {
     "id": "pt:writing:c2g11",
-    "prompt": "Escreva uma cena em que duas personagens descobrem que a sua disputa sobre a habitação oculta um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Cena: dois sócios discutem se vendem a empresa.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13200,7 +13200,7 @@
   },
   {
     "id": "pt:writing:c2g12",
-    "prompt": "Escreva uma página de diário sobre a cidade. Volte a uma certeza abandonada e ao que a protegia.",
+    "prompt": "Diário: a cidade que deixou de lhe parecer sua.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13223,7 +13223,7 @@
   },
   {
     "id": "pt:writing:c2g13",
-    "prompt": "Analise a transformação da aldeia e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Que três dados faltam para entender o êxodo rural?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13246,7 +13246,7 @@
   },
   {
     "id": "pt:writing:c2g14",
-    "prompt": "Conte uma experiência sobre o ambiente em que o seu juízo dependia de um ponto cego. Como percebeu?",
+    "prompt": "Conte uma experiência ambiental que revelou um ponto cego.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13269,7 +13269,7 @@
   },
   {
     "id": "pt:writing:c2g15",
-    "prompt": "Redija uma nota crítica sobre o tempo. Separe o estabelecido, o discutido e o principal indecidível.",
+    "prompt": "Que evidência sustenta a ideia de que o tempo é dinheiro?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13292,7 +13292,7 @@
   },
   {
     "id": "pt:writing:c2g16",
-    "prompt": "Redija um ensaio argumentativo sobre o clima. Faça da objeção mais forte o motor da sua argumentação.",
+    "prompt": "Ensaio persuasivo: defenda um imposto sobre o querosene.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13315,7 +13315,7 @@
   },
   {
     "id": "pt:writing:c2g17",
-    "prompt": "Explique os mecanismos das viagens e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
+    "prompt": "Explique o turismo como retroação e os seus limites.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13338,7 +13338,7 @@
   },
   {
     "id": "pt:writing:c2g18",
-    "prompt": "Desenhe um quadro de avaliação sobre as férias. Justifique os critérios e delimite o seu alcance.",
+    "prompt": "Como avaliaria uma pousada rural? Defina critérios.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13361,7 +13361,7 @@
   },
   {
     "id": "pt:writing:c2g19",
-    "prompt": "Sintetize uma controvérsia sobre o hotel e mostre o que separa os campos para além dos desacordos factuais.",
+    "prompt": "Sintetize uma controvérsia hoteleira.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13384,7 +13384,7 @@
   },
   {
     "id": "pt:writing:c2g20",
-    "prompt": "Escreva uma crítica profunda sobre os transportes. Situe a sua tese no campo de interpretações rivais.",
+    "prompt": "Crítica dos transportes: situe a sua tese.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13407,7 +13407,7 @@
   },
   {
     "id": "pt:writing:c2g21",
-    "prompt": "Escreva a um amigo sobre a tecnologia. Torne compreensível como se deslocou uma convicção.",
+    "prompt": "Mensagem a um amigo: uma convicção sobre tecnologia.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13430,7 +13430,7 @@
   },
   {
     "id": "pt:writing:c2g22",
-    "prompt": "Dirija uma mensagem formal sobre a internet a uma instituição. Defenda uma posição minoritária e antecipe objeções.",
+    "prompt": "Mensagem formal: defenda uma minoria sobre internet.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13453,7 +13453,7 @@
   },
   {
     "id": "pt:writing:c2g23",
-    "prompt": "Escreva uma cena em que duas personagens descobrem que a sua disputa sobre as redes sociais oculta um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Cena: dois vizinhos discutem a instalação de painéis solares.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13476,7 +13476,7 @@
   },
   {
     "id": "pt:writing:c2g24",
-    "prompt": "Escreva uma página de diário sobre o telemóvel. Volte a uma certeza abandonada e ao que a protegia.",
+    "prompt": "Diário: o dia em que desligou o telemóvel.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13499,7 +13499,7 @@
   },
   {
     "id": "pt:writing:c2g25",
-    "prompt": "Analise a transformação da música e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Que três dados faltam para entender o gosto musical?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13522,7 +13522,7 @@
   },
   {
     "id": "pt:writing:c2g26",
-    "prompt": "Conte uma experiência sobre o cinema em que o seu juízo dependia de um ponto cego. Como percebeu?",
+    "prompt": "Conte um filme que revelou um ponto cego.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13545,7 +13545,7 @@
   },
   {
     "id": "pt:writing:c2g27",
-    "prompt": "Redija uma nota crítica sobre a televisão. Separe o estabelecido, o discutido e o principal indecidível.",
+    "prompt": "Separe na televisão o estabelecido e o indecidível.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13568,7 +13568,7 @@
   },
   {
     "id": "pt:writing:c2g28",
-    "prompt": "Redija um ensaio argumentativo sobre a leitura. Faça da objeção mais forte o motor da sua argumentação.",
+    "prompt": "Ensaio persuasivo sobre leitura.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13591,7 +13591,7 @@
   },
   {
     "id": "pt:writing:c2g29",
-    "prompt": "Explique os mecanismos da cultura e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
+    "prompt": "Explique a cultura como retroação.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13614,7 +13614,7 @@
   },
   {
     "id": "pt:writing:c2g30",
-    "prompt": "Desenhe um quadro de avaliação sobre as festas. Justifique os critérios e delimite o seu alcance.",
+    "prompt": "Quadro de avaliação de uma tradição local.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13637,7 +13637,7 @@
   },
   {
     "id": "pt:writing:c2g31",
-    "prompt": "Sintetize uma controvérsia sobre a comida e mostre o que separa os campos para além dos desacordos factuais.",
+    "prompt": "Sintetize uma controvérsia gastronómica.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13660,7 +13660,7 @@
   },
   {
     "id": "pt:writing:c2g32",
-    "prompt": "Escreva uma crítica profunda sobre a cozinha. Situe a sua tese no campo de interpretações rivais.",
+    "prompt": "Crítica da cozinha: situe a sua tese.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13683,7 +13683,7 @@
   },
   {
     "id": "pt:writing:c2g33",
-    "prompt": "Escreva a um amigo sobre a roupa. Torne compreensível como se deslocou uma convicção.",
+    "prompt": "Mensagem a um amigo: porque deixou de seguir tendências.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13706,7 +13706,7 @@
   },
   {
     "id": "pt:writing:c2g34",
-    "prompt": "Dirija uma mensagem formal sobre as compras a uma instituição. Defenda uma posição minoritária e antecipe objeções.",
+    "prompt": "Mensagem formal: defenda uma minoria sobre compras.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13729,7 +13729,7 @@
   },
   {
     "id": "pt:writing:c2g35",
-    "prompt": "Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tempo livre oculta um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Cena: dois irmãos discutem quem cuida dos pais.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13752,7 +13752,7 @@
   },
   {
     "id": "pt:writing:c2g36",
-    "prompt": "Escreva uma página de diário sobre o exercício. Volte a uma certeza abandonada e ao que a protegia.",
+    "prompt": "Diário: o dia em que o corpo disse basta.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13775,7 +13775,7 @@
   },
   {
     "id": "pt:writing:c2g37",
-    "prompt": "Analise a transformação do sono e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Que três dados faltam para entender a insónia?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13798,7 +13798,7 @@
   },
   {
     "id": "pt:writing:c2g38",
-    "prompt": "Conte uma experiência sobre o stress em que o seu juízo dependia de um ponto cego. Como percebeu?",
+    "prompt": "Conte uma experiência de stress que revelou um ponto cego.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13821,7 +13821,7 @@
   },
   {
     "id": "pt:writing:c2g39",
-    "prompt": "Redija uma nota crítica sobre a amizade. Separe o estabelecido, o discutido e o principal indecidível.",
+    "prompt": "Separe na amizade o estabelecido e o indecidível.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13844,7 +13844,7 @@
   },
   {
     "id": "pt:writing:c2g40",
-    "prompt": "Redija um ensaio argumentativo sobre o bairro. Faça da objeção mais forte o motor da sua argumentação.",
+    "prompt": "Ensaio persuasivo sobre o bairro.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13867,7 +13867,7 @@
   },
   {
     "id": "pt:writing:c2g41",
-    "prompt": "Explique os mecanismos do voluntariado e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
+    "prompt": "Explique como o voluntariado pode esconder trabalho não pago.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13890,7 +13890,7 @@
   },
   {
     "id": "pt:writing:c2g42",
-    "prompt": "Desenhe um quadro de avaliação sobre a política. Justifique os critérios e delimite o seu alcance.",
+    "prompt": "Quadro de avaliação da informação política.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13913,7 +13913,7 @@
   },
   {
     "id": "pt:writing:c2g43",
-    "prompt": "Sintetize uma controvérsia sobre a educação e mostre o que separa os campos para além dos desacordos factuais.",
+    "prompt": "Sintetize uma controvérsia educativa.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13936,7 +13936,7 @@
   },
   {
     "id": "pt:writing:c2g44",
-    "prompt": "Escreva uma crítica profunda sobre a língua. Situe a sua tese no campo de interpretações rivais.",
+    "prompt": "Crítica de uma campanha linguística.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13959,7 +13959,7 @@
   },
   {
     "id": "pt:writing:c2g45",
-    "prompt": "Escreva a um amigo sobre a migração. Torne compreensível como se deslocou uma convicção.",
+    "prompt": "Mensagem a um amigo: o que o fez repensar a fronteira.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13982,7 +13982,7 @@
   },
   {
     "id": "pt:writing:c2g46",
-    "prompt": "Dirija uma mensagem formal sobre a diversidade a uma instituição. Defenda uma posição minoritária e antecipe objeções.",
+    "prompt": "Mensagem formal: defenda uma minoria sobre diversidade.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14005,7 +14005,7 @@
   },
   {
     "id": "pt:writing:c2g47",
-    "prompt": "Escreva uma cena em que duas personagens descobrem que a sua disputa sobre a tradição oculta um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Cena: duas primas discutem vender a casa da avó.",
     "level": "C2",
     "curated": true,
     "track": "general",

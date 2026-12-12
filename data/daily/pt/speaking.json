@@ -8399,7 +8399,7 @@
   },
   {
     "id": "pt:speaking:c2e1",
-    "prompt": "Questione os fundamentos da saúde. Que pressupostos devem ser repensados?",
+    "prompt": "A saúde tornou-se um dever moral? Desconstrua a tese e mostre o seu custo.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8416,7 +8416,7 @@
   },
   {
     "id": "pt:speaking:c2e2",
-    "prompt": "Formule um problema sobre a alimentação e mostre porque não admite uma resposta simples.",
+    "prompt": "A alimentação entre prazer e culpa: formule a aporia e proponha uma saída.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8433,7 +8433,7 @@
   },
   {
     "id": "pt:speaking:c2e3",
-    "prompt": "Proponha uma interpretação original do desporto e teste-a com duas objeções.",
+    "prompt": "O desporto promete igualdade e produz hierarquia. Analise o paradoxo.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8450,7 +8450,7 @@
   },
   {
     "id": "pt:speaking:c2e4",
-    "prompt": "Questione os fundamentos da família. Que pressupostos devem ser repensados?",
+    "prompt": "A família é uma escolha ou uma herança? Desloque os termos.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8467,7 +8467,7 @@
   },
   {
     "id": "pt:speaking:c2e5",
-    "prompt": "Formule um problema sobre os amigos e mostre porque não admite uma resposta simples.",
+    "prompt": "A amizade pode ser exigente sem se tornar controlo?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8484,7 +8484,7 @@
   },
   {
     "id": "pt:speaking:c2e6",
-    "prompt": "Proponha uma interpretação original do trabalho e teste-a com duas objeções.",
+    "prompt": "O trabalho dignifica ou apenas ocupa? Confronte duas tradições.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8501,7 +8501,7 @@
   },
   {
     "id": "pt:speaking:c2e7",
-    "prompt": "Questione os fundamentos da escola. Que pressupostos devem ser repensados?",
+    "prompt": "A escola ensina a pensar ou a obedecer? Problematize.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8518,7 +8518,7 @@
   },
   {
     "id": "pt:speaking:c2e8",
-    "prompt": "Formule um problema sobre a formação e mostre porque não admite uma resposta simples.",
+    "prompt": "A formação profissional é um direito ou uma adaptação ao mercado?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8535,7 +8535,7 @@
   },
   {
     "id": "pt:speaking:c2e9",
-    "prompt": "Proponha uma interpretação original dos estudos e teste-a com duas objeções.",
+    "prompt": "Estudar serve para quê? Construa uma resposta que resista à crítica.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8552,7 +8552,7 @@
   },
   {
     "id": "pt:speaking:c2e10",
-    "prompt": "Questione os fundamentos do dinheiro. Que pressupostos devem ser repensados?",
+    "prompt": "O dinheiro é neutro? Mostre o que a neutralidade esconde.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8569,7 +8569,7 @@
   },
   {
     "id": "pt:speaking:c2e11",
-    "prompt": "Formule um problema sobre a habitação e mostre porque não admite uma resposta simples.",
+    "prompt": "A habitação é um direito ou um ativo? Analise a incompatibilidade.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8586,7 +8586,7 @@
   },
   {
     "id": "pt:speaking:c2e12",
-    "prompt": "Proponha uma interpretação original da cidade e teste-a com duas objeções.",
+    "prompt": "A cidade pode ser justa sem ser lenta? Confronte os valores.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8603,7 +8603,7 @@
   },
   {
     "id": "pt:speaking:c2e13",
-    "prompt": "Questione os fundamentos da aldeia. Que pressupostos devem ser repensados?",
+    "prompt": "A aldeia é memória ou abandono? Desconstrua a nostalgia.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8620,7 +8620,7 @@
   },
   {
     "id": "pt:speaking:c2e14",
-    "prompt": "Formule um problema sobre o ambiente e mostre porque não admite uma resposta simples.",
+    "prompt": "O ambiente é um bem comum? Mostre quem fica de fora.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8637,7 +8637,7 @@
   },
   {
     "id": "pt:speaking:c2e15",
-    "prompt": "Proponha uma interpretação original do tempo e teste-a com duas objeções.",
+    "prompt": "O tempo é recurso ou relação? Compare as consequências.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8654,7 +8654,7 @@
   },
   {
     "id": "pt:speaking:c2e16",
-    "prompt": "Questione os fundamentos do clima. Que pressupostos devem ser repensados?",
+    "prompt": "A justiça climática exige sacrifícios desiguais? Argumente.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8671,7 +8671,7 @@
   },
   {
     "id": "pt:speaking:c2e17",
-    "prompt": "Formule um problema sobre as viagens e mostre porque não admite uma resposta simples.",
+    "prompt": "Viajar é um direito? Problematize o privilégio.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8688,7 +8688,7 @@
   },
   {
     "id": "pt:speaking:c2e18",
-    "prompt": "Proponha uma interpretação original das férias e teste-a com duas objeções.",
+    "prompt": "O turismo pode ser justo? Mostre os limites da ideia.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8705,7 +8705,7 @@
   },
   {
     "id": "pt:speaking:c2e19",
-    "prompt": "Questione os fundamentos do hotel. Que pressupostos devem ser repensados?",
+    "prompt": "A hotelaria é hospitalidade ou indústria? Analise a diferença.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8722,7 +8722,7 @@
   },
   {
     "id": "pt:speaking:c2e20",
-    "prompt": "Formule um problema sobre os transportes e mostre porque não admite uma resposta simples.",
+    "prompt": "Transportes gratuitos: justiça ou ilusão? Desloque o debate.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8739,7 +8739,7 @@
   },
   {
     "id": "pt:speaking:c2e21",
-    "prompt": "Proponha uma interpretação original da tecnologia e teste-a com duas objeções.",
+    "prompt": "A tecnologia liberta ou captura? Confronte duas leituras.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8756,7 +8756,7 @@
   },
   {
     "id": "pt:speaking:c2e22",
-    "prompt": "Questione os fundamentos da internet. Que pressupostos devem ser repensados?",
+    "prompt": "A internet é uma infraestrutura pública? Argumente.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8773,7 +8773,7 @@
   },
   {
     "id": "pt:speaking:c2e23",
-    "prompt": "Formule um problema sobre as redes sociais e mostre porque não admite uma resposta simples.",
+    "prompt": "As redes sociais são espaço público ou negócio? Mostre a ambiguidade.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8790,7 +8790,7 @@
   },
   {
     "id": "pt:speaking:c2e24",
-    "prompt": "Proponha uma interpretação original do telemóvel e teste-a com duas objeções.",
+    "prompt": "Proibir o telemóvel resolve a atenção? Critique a medida.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8807,7 +8807,7 @@
   },
   {
     "id": "pt:speaking:c2e25",
-    "prompt": "Questione os fundamentos da música. Que pressupostos devem ser repensados?",
+    "prompt": "A música pode ser política sem ser propaganda?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8824,7 +8824,7 @@
   },
   {
     "id": "pt:speaking:c2e26",
-    "prompt": "Formule um problema sobre o cinema e mostre porque não admite uma resposta simples.",
+    "prompt": "O cinema é arte ou indústria? Mostre o que a oposição esconde.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8841,7 +8841,7 @@
   },
   {
     "id": "pt:speaking:c2e27",
-    "prompt": "Proponha uma interpretação original da televisão e teste-a com duas objeções.",
+    "prompt": "A televisão pública ainda faz sentido? Argumente.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8858,7 +8858,7 @@
   },
   {
     "id": "pt:speaking:c2e28",
-    "prompt": "Questione os fundamentos da leitura. Que pressupostos devem ser repensados?",
+    "prompt": "A leitura é resistência ou privilégio? Problematize.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8875,7 +8875,7 @@
   },
   {
     "id": "pt:speaking:c2e29",
-    "prompt": "Formule um problema sobre a cultura e mostre porque não admite uma resposta simples.",
+    "prompt": "A cultura é um bem comum? Mostre os limites.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8892,7 +8892,7 @@
   },
   {
     "id": "pt:speaking:c2e30",
-    "prompt": "Proponha uma interpretação original das festas e teste-a com duas objeções.",
+    "prompt": "A festa inclui ou exclui? Analise a ambiguidade.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8909,7 +8909,7 @@
   },
   {
     "id": "pt:speaking:c2e31",
-    "prompt": "Questione os fundamentos da comida. Que pressupostos devem ser repensados?",
+    "prompt": "A comida é identidade ou classe? Desconstrua.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8926,7 +8926,7 @@
   },
   {
     "id": "pt:speaking:c2e32",
-    "prompt": "Formule um problema sobre a cozinha e mostre porque não admite uma resposta simples.",
+    "prompt": "A cozinha é tradição ou inovação? Confronte.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8943,7 +8943,7 @@
   },
   {
     "id": "pt:speaking:c2e33",
-    "prompt": "Proponha uma interpretação original da roupa e teste-a com duas objeções.",
+    "prompt": "A moda é expressão ou exploração? Argumente.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8960,7 +8960,7 @@
   },
   {
     "id": "pt:speaking:c2e34",
-    "prompt": "Questione os fundamentos das compras. Que pressupostos devem ser repensados?",
+    "prompt": "O consumo é cidadania? Mostre o que a ideia esconde.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8977,7 +8977,7 @@
   },
   {
     "id": "pt:speaking:c2e35",
-    "prompt": "Formule um problema sobre o tempo livre e mostre porque não admite uma resposta simples.",
+    "prompt": "O tempo livre é direito ou mercado? Desloque.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8994,7 +8994,7 @@
   },
   {
     "id": "pt:speaking:c2e36",
-    "prompt": "Proponha uma interpretação original do exercício e teste-a com duas objeções.",
+    "prompt": "O exercício é saúde ou performance? Critique.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9011,7 +9011,7 @@
   },
   {
     "id": "pt:speaking:c2e37",
-    "prompt": "Questione os fundamentos do sono. Que pressupostos devem ser repensados?",
+    "prompt": "O sono é natural ou social? Problematize.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9028,7 +9028,7 @@
   },
   {
     "id": "pt:speaking:c2e38",
-    "prompt": "Formule um problema sobre o stress e mostre porque não admite uma resposta simples.",
+    "prompt": "O stress é individual ou coletivo? Argumente.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9045,7 +9045,7 @@
   },
   {
     "id": "pt:speaking:c2e39",
-    "prompt": "Proponha uma interpretação original da amizade e teste-a com duas objeções.",
+    "prompt": "A amizade é política? Mostre os limites.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9062,7 +9062,7 @@
   },
   {
     "id": "pt:speaking:c2e40",
-    "prompt": "Questione os fundamentos do bairro. Que pressupostos devem ser repensados?",
+    "prompt": "O bairro é comunidade ou mercado? Analise.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9079,7 +9079,7 @@
   },
   {
     "id": "pt:speaking:c2e41",
-    "prompt": "Formule um problema sobre o voluntariado e mostre porque não admite uma resposta simples.",
+    "prompt": "O voluntariado é solidariedade ou substituto? Critique.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9096,7 +9096,7 @@
   },
   {
     "id": "pt:speaking:c2e42",
-    "prompt": "Proponha uma interpretação original da política e teste-a com duas objeções.",
+    "prompt": "A política é conflito ou gestão? Desloque.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9113,7 +9113,7 @@
   },
   {
     "id": "pt:speaking:c2e43",
-    "prompt": "Questione os fundamentos da educação. Que pressupostos devem ser repensados?",
+    "prompt": "A educação é emancipação ou reprodução? Confronte.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9130,7 +9130,7 @@
   },
   {
     "id": "pt:speaking:c2e44",
-    "prompt": "Formule um problema sobre a língua e mostre porque não admite uma resposta simples.",
+    "prompt": "A língua é poder? Mostre as consequências.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9147,7 +9147,7 @@
   },
   {
     "id": "pt:speaking:c2e45",
-    "prompt": "Proponha uma interpretação original da migração e teste-a com duas objeções.",
+    "prompt": "A migração é oportunidade ou perda? Problematize.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9164,7 +9164,7 @@
   },
   {
     "id": "pt:speaking:c2g1",
-    "prompt": "Formule cinco conjeturas sobre a saúde. Qual seria mais fecunda para a investigação e porquê?",
+    "prompt": "Que três pressupostos da saúde merecem crítica?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9180,7 +9180,7 @@
   },
   {
     "id": "pt:speaking:c2g2",
-    "prompt": "Analise a genealogia dos discursos sobre a alimentação. A que interesses servem?",
+    "prompt": "Como se construiu o discurso sobre alimentação? A quem serve?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9196,7 +9196,7 @@
   },
   {
     "id": "pt:speaking:c2g3",
-    "prompt": "Descreva os paradoxos do desporto na sua sociedade. Como coexistem sem se resolverem?",
+    "prompt": "Que paradoxos do desporto coexistem sem solução?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9212,7 +9212,7 @@
   },
   {
     "id": "pt:speaking:c2g4",
-    "prompt": "Compare duas tradições intelectuais sobre a família. O que oferece cada uma que a outra ignora?",
+    "prompt": "Que tradição familiar ilumina o que a outra ignora?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9228,7 +9228,7 @@
   },
   {
     "id": "pt:speaking:c2g5",
-    "prompt": "Os amigos: emancipação ou nova forma de controlo? Desloque os termos do debate.",
+    "prompt": "A amizade emancipa ou controla? Desloque a pergunta.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9244,7 +9244,7 @@
   },
   {
     "id": "pt:speaking:c2g6",
-    "prompt": "Conte uma experiência sobre o trabalho que abalou um quadro que considerava evidente. O que reconstruiu depois?",
+    "prompt": "Conte a reunião em que percebeu que o consenso era uma ilusão.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9260,7 +9260,7 @@
   },
   {
     "id": "pt:speaking:c2g7",
-    "prompt": "Negocie sobre a escola num conflito em que cada parte invoca um princípio legítimo. Como sair sem trair esses princípios?",
+    "prompt": "Negocie a escola entre famílias que invocam direitos diferentes.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9276,7 +9276,7 @@
   },
   {
     "id": "pt:speaking:c2g8",
-    "prompt": "Desenhe uma reforma sobre a formação. Que efeitos perversos evitar e em que condições seria reversível?",
+    "prompt": "Desenhe uma reforma da formação e o seu principal risco.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9292,7 +9292,7 @@
   },
   {
     "id": "pt:speaking:c2g9",
-    "prompt": "Formule três hipóteses rivais sobre os estudos. Que observação permitiria distingui-las?",
+    "prompt": "Que três hipóteses rivais explicam o abandono escolar?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9308,7 +9308,7 @@
   },
   {
     "id": "pt:speaking:c2g10",
-    "prompt": "Elabore uma estratégia sobre o dinheiro. Que sacrifícios impõe e como justificá-los?",
+    "prompt": "Que sacrifícios uma estratégia financeira justa exige?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9324,7 +9324,7 @@
   },
   {
     "id": "pt:speaking:c2g11",
-    "prompt": "Apresente uma tese contraintuitiva sobre a habitação. O que a torna defensável e onde atinge o seu limite?",
+    "prompt": "Defenda que a habitação não deve ser um investimento.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9340,7 +9340,7 @@
   },
   {
     "id": "pt:speaking:c2g12",
-    "prompt": "Aponte três aporias da cidade. Como pode uma sociedade viver com elas sem as negar?",
+    "prompt": "Que três aporias a cidade produz?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9356,7 +9356,7 @@
   },
   {
     "id": "pt:speaking:c2g13",
-    "prompt": "Formule cinco conjeturas sobre a aldeia. Qual seria mais fecunda para a investigação e porquê?",
+    "prompt": "Que três ideias sobre a aldeia merecem ser abandonadas?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9372,7 +9372,7 @@
   },
   {
     "id": "pt:speaking:c2g14",
-    "prompt": "Analise a genealogia dos discursos sobre o ambiente. A que interesses servem?",
+    "prompt": "Como o discurso ambiental serve interesses?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9388,7 +9388,7 @@
   },
   {
     "id": "pt:speaking:c2g15",
-    "prompt": "Descreva os paradoxos do tempo na sua sociedade. Como coexistem sem se resolverem?",
+    "prompt": "Que paradoxos do tempo organizam a sua vida?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9404,7 +9404,7 @@
   },
   {
     "id": "pt:speaking:c2g16",
-    "prompt": "Compare duas tradições intelectuais sobre o clima. O que oferece cada uma que a outra ignora?",
+    "prompt": "Que tradição climática ilumina o que a outra ignora?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9420,7 +9420,7 @@
   },
   {
     "id": "pt:speaking:c2g17",
-    "prompt": "As viagens: emancipação ou nova forma de controlo? Desloque os termos do debate.",
+    "prompt": "Viajar emancipa ou controla? Desloque.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9436,7 +9436,7 @@
   },
   {
     "id": "pt:speaking:c2g18",
-    "prompt": "Conte uma experiência sobre as férias que abalou um quadro que considerava evidente. O que reconstruiu depois?",
+    "prompt": "Conte umas férias que desmontaram uma evidência.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9452,7 +9452,7 @@
   },
   {
     "id": "pt:speaking:c2g19",
-    "prompt": "Negocie sobre o hotel num conflito em que cada parte invoca um princípio legítimo. Como sair sem trair esses princípios?",
+    "prompt": "Negocie o hotel entre hóspedes e trabalhadores em greve.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9468,7 +9468,7 @@
   },
   {
     "id": "pt:speaking:c2g20",
-    "prompt": "Desenhe uma reforma sobre os transportes. Que efeitos perversos evitar e em que condições seria reversível?",
+    "prompt": "Desenhe transportes gratuitos e o seu custo político.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9484,7 +9484,7 @@
   },
   {
     "id": "pt:speaking:c2g21",
-    "prompt": "Formule três hipóteses rivais sobre a tecnologia. Que observação permitiria distingui-las?",
+    "prompt": "Que três hipóteses rivais explicam a dependência tecnológica?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9500,7 +9500,7 @@
   },
   {
     "id": "pt:speaking:c2g22",
-    "prompt": "Elabore uma estratégia sobre a internet. Que sacrifícios impõe e como justificá-los?",
+    "prompt": "Que sacrifícios uma internet justa exige?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9516,7 +9516,7 @@
   },
   {
     "id": "pt:speaking:c2g23",
-    "prompt": "Apresente uma tese contraintuitiva sobre as redes sociais. O que a torna defensável e onde atinge o seu limite?",
+    "prompt": "Defenda uma tese contraintuitiva sobre redes sociais.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9532,7 +9532,7 @@
   },
   {
     "id": "pt:speaking:c2g24",
-    "prompt": "Aponte três aporias do telemóvel. Como pode uma sociedade viver com elas sem as negar?",
+    "prompt": "Que três aporias o telemóvel produz?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9548,7 +9548,7 @@
   },
   {
     "id": "pt:speaking:c2g25",
-    "prompt": "Formule cinco conjeturas sobre a música. Qual seria mais fecunda para a investigação e porquê?",
+    "prompt": "Que mito sobre a música ainda organiza a vida das pessoas?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9564,7 +9564,7 @@
   },
   {
     "id": "pt:speaking:c2g26",
-    "prompt": "Analise a genealogia dos discursos sobre o cinema. A que interesses servem?",
+    "prompt": "Como o discurso cinematográfico serve interesses?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9580,7 +9580,7 @@
   },
   {
     "id": "pt:speaking:c2g27",
-    "prompt": "Descreva os paradoxos da televisão na sua sociedade. Como coexistem sem se resolverem?",
+    "prompt": "Que paradoxos da televisão coexistem?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9596,7 +9596,7 @@
   },
   {
     "id": "pt:speaking:c2g28",
-    "prompt": "Compare duas tradições intelectuais sobre a leitura. O que oferece cada uma que a outra ignora?",
+    "prompt": "Que tradição de leitura ilumina o que a outra ignora?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9612,7 +9612,7 @@
   },
   {
     "id": "pt:speaking:c2g29",
-    "prompt": "A cultura: emancipação ou nova forma de controlo? Desloque os termos do debate.",
+    "prompt": "A cultura emancipa ou controla? Desloque.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9628,7 +9628,7 @@
   },
   {
     "id": "pt:speaking:c2g30",
-    "prompt": "Conte uma experiência sobre as festas que abalou um quadro que considerava evidente. O que reconstruiu depois?",
+    "prompt": "Conte uma festa que desmontou uma evidência.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9644,7 +9644,7 @@
   },
   {
     "id": "pt:speaking:c2g31",
-    "prompt": "Negocie sobre a comida num conflito em que cada parte invoca um princípio legítimo. Como sair sem trair esses princípios?",
+    "prompt": "Media a disputa entre restaurantes e moradores sobre o ruído.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9660,7 +9660,7 @@
   },
   {
     "id": "pt:speaking:c2g32",
-    "prompt": "Desenhe uma reforma sobre a cozinha. Que efeitos perversos evitar e em que condições seria reversível?",
+    "prompt": "Desenhe uma cozinha pública e o seu principal risco.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9676,7 +9676,7 @@
   },
   {
     "id": "pt:speaking:c2g33",
-    "prompt": "Formule três hipóteses rivais sobre a roupa. Que observação permitiria distingui-las?",
+    "prompt": "Que três hipóteses rivais explicam a moda rápida?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9692,7 +9692,7 @@
   },
   {
     "id": "pt:speaking:c2g34",
-    "prompt": "Elabore uma estratégia sobre as compras. Que sacrifícios impõe e como justificá-los?",
+    "prompt": "Que sacrifícios um consumo justo exige?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9708,7 +9708,7 @@
   },
   {
     "id": "pt:speaking:c2g35",
-    "prompt": "Apresente uma tese contraintuitiva sobre o tempo livre. O que a torna defensável e onde atinge o seu limite?",
+    "prompt": "Defenda uma tese contraintuitiva sobre tempo livre.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9724,7 +9724,7 @@
   },
   {
     "id": "pt:speaking:c2g36",
-    "prompt": "Aponte três aporias do exercício. Como pode uma sociedade viver com elas sem as negar?",
+    "prompt": "Que três aporias o exercício produz?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9740,7 +9740,7 @@
   },
   {
     "id": "pt:speaking:c2g37",
-    "prompt": "Formule cinco conjeturas sobre o sono. Qual seria mais fecunda para a investigação e porquê?",
+    "prompt": "Que crença sobre o sono resiste à evidência?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9756,7 +9756,7 @@
   },
   {
     "id": "pt:speaking:c2g38",
-    "prompt": "Analise a genealogia dos discursos sobre o stress. A que interesses servem?",
+    "prompt": "Como o discurso do stress serve interesses?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9772,7 +9772,7 @@
   },
   {
     "id": "pt:speaking:c2g39",
-    "prompt": "Descreva os paradoxos da amizade na sua sociedade. Como coexistem sem se resolverem?",
+    "prompt": "Que paradoxos da amizade coexistem?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9788,7 +9788,7 @@
   },
   {
     "id": "pt:speaking:c2g40",
-    "prompt": "Compare duas tradições intelectuais sobre o bairro. O que oferece cada uma que a outra ignora?",
+    "prompt": "Que tradição sobre o bairro ilumina o que a outra ignora?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9804,7 +9804,7 @@
   },
   {
     "id": "pt:speaking:c2g41",
-    "prompt": "O voluntariado: emancipação ou nova forma de controlo? Desloque os termos do debate.",
+    "prompt": "O voluntariado emancipa ou controla? Desloque.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9820,7 +9820,7 @@
   },
   {
     "id": "pt:speaking:c2g42",
-    "prompt": "Conte uma experiência sobre a política que abalou um quadro que considerava evidente. O que reconstruiu depois?",
+    "prompt": "Conte um debate político que desmontou uma evidência.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9836,7 +9836,7 @@
   },
   {
     "id": "pt:speaking:c2g43",
-    "prompt": "Negocie sobre a educação num conflito em que cada parte invoca um princípio legítimo. Como sair sem trair esses princípios?",
+    "prompt": "Proponha um acordo entre professores e empresas sobre estágios.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9852,7 +9852,7 @@
   },
   {
     "id": "pt:speaking:c2g44",
-    "prompt": "Desenhe uma reforma sobre a língua. Que efeitos perversos evitar e em que condições seria reversível?",
+    "prompt": "Desenhe uma reforma linguística e os seus riscos.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9868,7 +9868,7 @@
   },
   {
     "id": "pt:speaking:c2g45",
-    "prompt": "Formule três hipóteses rivais sobre a migração. Que observação permitiria distingui-las?",
+    "prompt": "Que três hipóteses rivais explicam a migração?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9884,7 +9884,7 @@
   },
   {
     "id": "pt:speaking:c2g46",
-    "prompt": "Elabore uma estratégia sobre a diversidade. Que sacrifícios impõe e como justificá-los?",
+    "prompt": "Que sacrifícios uma diversidade justa exige?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9900,7 +9900,7 @@
   },
   {
     "id": "pt:speaking:c2g47",
-    "prompt": "Apresente uma tese contraintuitiva sobre a tradição. O que a torna defensável e onde atinge o seu limite?",
+    "prompt": "Defenda que a tradição não deve ser museificada.",
     "level": "C2",
     "curated": true,
     "track": "general",
