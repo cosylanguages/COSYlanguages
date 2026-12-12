@@ -71,7 +71,7 @@
   },
   {
     "id": "en:writing:c4",
-    "prompt": "Compose a brief message inviting a friend for coffee or a weekend walk.",
+    "prompt": "Write a brief message inviting a friend for coffee or a weekend walk. Say when and where to meet.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3583,7 +3583,7 @@
   },
   {
     "id": "en:writing:x4",
-    "prompt": "Write a postcard from a holiday by the sea.",
+    "prompt": "Write a postcard to a friend from a holiday by the sea. Say where you are, what the weather is like and what you did yesterday.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3631,7 +3631,7 @@
   },
   {
     "id": "en:writing:x6",
-    "prompt": "Write a note to your family about dinner tonight.",
+    "prompt": "Write a note to your family about dinner tonight. Say what you are cooking, what time to eat and what they should buy.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3991,7 +3991,7 @@
   },
   {
     "id": "en:writing:x21",
-    "prompt": "Write an email to a gym to cancel your membership.",
+    "prompt": "Write an email to a gym to cancel your membership. Say who you are, why you are cancelling and when you want it to stop.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4063,7 +4063,7 @@
   },
   {
     "id": "en:writing:x24",
-    "prompt": "Write a postcard from a city break in another country.",
+    "prompt": "Write a postcard from a city break in another country. Say where you are, what you have seen and what you will do tomorrow.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4399,7 +4399,7 @@
   },
   {
     "id": "en:writing:gy1",
-    "prompt": "What would you write about your neighbourhood in the morning? Write a short description of 50-70 words.",
+    "prompt": "Write a short description of your neighbourhood in the morning for a local website. Say what you can see, who is outside and how it feels.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4422,7 +4422,7 @@
   },
   {
     "id": "en:writing:gy2",
-    "prompt": "What would you write about a journey that did not go to plan? Write a short story of 60-80 words.",
+    "prompt": "Write a short story about a journey that did not go to plan. Say where you were going, what happened and how you felt.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4445,7 +4445,7 @@
   },
   {
     "id": "en:writing:gy3",
-    "prompt": "What would you write about a club or class someone could join? Write a short notice of 40-60 words.",
+    "prompt": "Write a short notice for a club or class that people can join. Say what it is, when it meets and how to join.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4468,7 +4468,7 @@
   },
   {
     "id": "en:writing:gy4",
-    "prompt": "What would you write about a friend to visit your town? Write a short message of 40-60 words.",
+    "prompt": "Write a short message inviting a friend to visit your town. Say when to come, what you will do together and what they should bring.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4491,7 +4491,7 @@
   },
   {
     "id": "en:writing:gy5",
-    "prompt": "What would you write about how you make your favourite breakfast? Write a short explanation of 50-70 words.",
+    "prompt": "Write a short explanation of how you make your favourite breakfast. List the ingredients and the steps.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4514,7 +4514,7 @@
   },
   {
     "id": "en:writing:gy6",
-    "prompt": "What would you write about how to get from your home to the station? Write a short directions of 40-60 words.",
+    "prompt": "Write short directions from your home to the nearest station. Use four or five steps and include landmarks.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "en:writing:gy7",
-    "prompt": "What would you write about the main ideas in a short article you read? Write a short summary of 40-60 words.",
+    "prompt": "Write a short summary of a short article you read. Give the main idea and two important details.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4560,7 +4560,7 @@
   },
   {
     "id": "en:writing:gy8",
-    "prompt": "What would you write about a film you watched recently? Write a short review of 50-70 words.",
+    "prompt": "Write a short review of a film you watched recently. Say what it is about, what you liked and who should watch it.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4583,7 +4583,7 @@
   },
   {
     "id": "en:writing:gy9",
-    "prompt": "What would you write about a message to a friend who is moving away? Write a short message of 40-60 words.",
+    "prompt": "Write a short message to a friend who is moving away. Say how you feel, thank them for a memory and wish them well.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4606,7 +4606,7 @@
   },
   {
     "id": "en:writing:gy10",
-    "prompt": "What would you write about an email asking a company for help? Write a short email of 40-60 words.",
+    "prompt": "Write a short email to a company asking for help. Explain the problem, say what you need and ask when they will reply.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4629,7 +4629,7 @@
   },
   {
     "id": "en:writing:gy11",
-    "prompt": "What would you write about a short story about a door that would not open? Write a short story of 60-80 words.",
+    "prompt": "Write a short story about a door that would not open. Say where you were, what you tried and how it ended.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4652,7 +4652,7 @@
   },
   {
     "id": "en:writing:gy12",
-    "prompt": "What would you write about what you did yesterday, for your journal? Write a short journal of 40-60 words.",
+    "prompt": "Write a short journal entry about what you did yesterday. Say where you went, who you saw and how you felt.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4675,7 +4675,7 @@
   },
   {
     "id": "en:writing:gy13",
-    "prompt": "What would you write about a room in your home? Write a short description of 50-70 words.",
+    "prompt": "Write a short description of a room in your home. Say what is in it, where things are and what you do there.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4698,7 +4698,7 @@
   },
   {
     "id": "en:writing:gy14",
-    "prompt": "What would you write about a time you helped someone? Write a short story of 60-80 words.",
+    "prompt": "Write a short story about a time you helped someone. Say who needed help, what you did and how they reacted.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4721,7 +4721,7 @@
   },
   {
     "id": "en:writing:gy15",
-    "prompt": "What would you write about a local event people should know about? Write a short notice of 40-60 words.",
+    "prompt": "Write a short notice about a local event. Say what it is, when and where it happens and who can come.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4744,7 +4744,7 @@
   },
   {
     "id": "en:writing:gy16",
-    "prompt": "What would you write about a friend to try a new café? Write a short message of 40-60 words.",
+    "prompt": "Write a short message inviting a friend to try a new café. Say where it is, what you can order and when to meet.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4767,7 +4767,7 @@
   },
   {
     "id": "en:writing:gy17",
-    "prompt": "What would you write about why you like a particular season? Write a short explanation of 50-70 words.",
+    "prompt": "Write a short explanation of why you like a particular season. Give two reasons and one thing you do then.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4790,7 +4790,7 @@
   },
   {
     "id": "en:writing:gy18",
-    "prompt": "What would you write about how to cook a simple dinner? Write a short instructions of 40-60 words.",
+    "prompt": "Write short instructions for cooking a simple dinner. List the ingredients and four steps.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4813,7 +4813,7 @@
   },
   {
     "id": "en:writing:gy19",
-    "prompt": "What would you write about the story in a news item you heard? Write a short summary of 40-60 words.",
+    "prompt": "Write a short summary of a news item you heard. Say what happened, where and why it matters.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4836,7 +4836,7 @@
   },
   {
     "id": "en:writing:gy20",
-    "prompt": "What would you write about a shop or service you use often? Write a short review of 50-70 words.",
+    "prompt": "Write a short review of a shop or service you use often. Say what you buy there, what the staff are like and whether you recommend it.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4859,7 +4859,7 @@
   },
   {
     "id": "en:writing:gy21",
-    "prompt": "What would you write about a message to a friend about a small problem? Write a short message of 40-60 words.",
+    "prompt": "Write a short message to a friend about a small problem. Explain what happened and ask for advice.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4882,7 +4882,7 @@
   },
   {
     "id": "en:writing:gy22",
-    "prompt": "What would you write about an email to a course provider about a timetable? Write a short email of 40-60 words.",
+    "prompt": "Write a short email to a course provider asking about the timetable. Say which course you want and ask about days and times.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4905,7 +4905,7 @@
   },
   {
     "id": "en:writing:gy23",
-    "prompt": "What would you write about a short story about a surprising phone call? Write a short story of 60-80 words.",
+    "prompt": "Write a short story about a surprising phone call. Say who called, what they said and what happened next.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4928,7 +4928,7 @@
   },
   {
     "id": "en:writing:gy24",
-    "prompt": "What would you write about what made you smile this week, for your journal? Write a short journal of 40-60 words.",
+    "prompt": "Write a short journal entry about what made you smile this week. Say what happened and why it made you happy.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4951,7 +4951,7 @@
   },
   {
     "id": "en:writing:gy25",
-    "prompt": "What would you write about your favourite place to relax? Write a short description of 50-70 words.",
+    "prompt": "Write a short description of your favourite place to relax. Say where it is, what you can see and why you like it.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4974,7 +4974,7 @@
   },
   {
     "id": "en:writing:gy26",
-    "prompt": "What would you write about a day you will always remember? Write a short story of 60-80 words.",
+    "prompt": "Write a short story about a day you will always remember. Say where you were, who was there and what happened.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4997,7 +4997,7 @@
   },
   {
     "id": "en:writing:gy27",
-    "prompt": "What would you write about a new bus route in your area? Write a short notice of 40-60 words.",
+    "prompt": "Write a short notice about a new bus route in your area. Say where it goes, when it runs and who it helps.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5020,7 +5020,7 @@
   },
   {
     "id": "en:writing:gy28",
-    "prompt": "What would you write about a friend to come to a family meal? Write a short message of 40-60 words.",
+    "prompt": "Write a short message inviting a friend to a family meal. Say when it is, what you will eat and what they should bring.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5043,7 +5043,7 @@
   },
   {
     "id": "en:writing:gy29",
-    "prompt": "What would you write about how you learn new words? Write a short explanation of 50-70 words.",
+    "prompt": "Write a short explanation of how you learn new words. Say what you do, when you do it and why it helps.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5066,7 +5066,7 @@
   },
   {
     "id": "en:writing:gy30",
-    "prompt": "What would you write about how to use a washing machine? Write a short instructions of 40-60 words.",
+    "prompt": "Write short instructions for using a washing machine. Give four steps and one safety tip.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5089,7 +5089,7 @@
   },
   {
     "id": "en:writing:gy31",
-    "prompt": "What would you write about the main points of a conversation you had? Write a short summary of 40-60 words.",
+    "prompt": "Write a short summary of a conversation you had. Say who you spoke to, what you talked about and what you decided.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5112,7 +5112,7 @@
   },
   {
     "id": "en:writing:gy32",
-    "prompt": "What would you write about a book you read recently? Write a short review of 50-70 words.",
+    "prompt": "Write a short review of a book you read recently. Say what it is about, what you liked and who should read it.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5135,7 +5135,7 @@
   },
   {
     "id": "en:writing:gy33",
-    "prompt": "What would you write about a message to a friend who is ill? Write a short message of 40-60 words.",
+    "prompt": "Write a short message to a friend who is ill. Ask how they are, offer help and say you hope they feel better soon.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5158,7 +5158,7 @@
   },
   {
     "id": "en:writing:gy34",
-    "prompt": "What would you write about an email to a landlord about a repair? Write a short email of 40-60 words.",
+    "prompt": "Write a short email to your landlord about a repair. Say what is broken, how long it has been a problem and when you are free.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5181,7 +5181,7 @@
   },
   {
     "id": "en:writing:gy35",
-    "prompt": "What would you write about a short story about a lost umbrella? Write a short story of 60-80 words.",
+    "prompt": "Write a short story about a lost umbrella. Say where it was lost, who found it and what happened next.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5204,7 +5204,7 @@
   },
   {
     "id": "en:writing:gy36",
-    "prompt": "What would you write about what you are looking forward to, for your journal? Write a short journal of 40-60 words.",
+    "prompt": "Write a short journal entry about what you are looking forward to. Say what it is, when it will happen and why you are excited.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5227,7 +5227,7 @@
   },
   {
     "id": "en:writing:gy37",
-    "prompt": "What would you write about the view from your window? Write a short description of 50-70 words.",
+    "prompt": "Write a short description of the view from your window. Say what you can see, what is happening and how it makes you feel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5250,7 +5250,7 @@
   },
   {
     "id": "en:writing:gy38",
-    "prompt": "What would you write about a time you tried something new? Write a short story of 60-80 words.",
+    "prompt": "Write a short story about a time you tried something new. Say what you tried, how you felt and what you learned.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5273,7 +5273,7 @@
   },
   {
     "id": "en:writing:gy39",
-    "prompt": "What would you write about a change to opening hours at a local shop? Write a short notice of 40-60 words.",
+    "prompt": "Write a short notice about a change to opening hours at a local shop. Say what the new hours are, when they start and why.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5296,7 +5296,7 @@
   },
   {
     "id": "en:writing:gy40",
-    "prompt": "What would you write about a friend to join a weekend walk? Write a short message of 40-60 words.",
+    "prompt": "Write a short message inviting a friend to join a weekend walk. Say where you will go, when you will meet and what to bring.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5319,7 +5319,7 @@
   },
   {
     "id": "en:writing:gy41",
-    "prompt": "What would you write about why you chose your current job or course? Write a short explanation of 50-70 words.",
+    "prompt": "Write a short explanation of why you chose your current job or course. Give two reasons and say what you enjoy about it.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5342,7 +5342,7 @@
   },
   {
     "id": "en:writing:gy42",
-    "prompt": "What would you write about how to send a parcel? Write a short instructions of 40-60 words.",
+    "prompt": "Write short instructions for sending a parcel. Give four steps and say what to do if something goes wrong.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5365,7 +5365,7 @@
   },
   {
     "id": "en:writing:gy43",
-    "prompt": "What would you write about the main idea of a podcast episode? Write a short summary of 40-60 words.",
+    "prompt": "Write a short summary of a podcast episode you heard. Say what it was about, the main idea and one detail you remember.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5388,7 +5388,7 @@
   },
   {
     "id": "en:writing:gy44",
-    "prompt": "What would you write about a restaurant you would recommend? Write a short review of 50-70 words.",
+    "prompt": "Write a short review of a restaurant you would recommend. Say what you ate, what the service was like and why you recommend it.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5411,7 +5411,7 @@
   },
   {
     "id": "en:writing:gy45",
-    "prompt": "What would you write about a message to a friend about a day out? Write a short message of 40-60 words.",
+    "prompt": "Write a short message to a friend about a day out. Say where you went, what you did and what you enjoyed most.",
     "level": "A2",
     "curated": true,
     "track": "general",
