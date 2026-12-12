@@ -2041,7 +2041,7 @@
   },
   {
     "id": "fr:writing:jA236",
-    "prompt": "Entrée de journal : Racontez une journée où tout a mal tourné. Utilisez le passé composé et au moins trois indicateurs de temps.",
+    "prompt": "Cher journal, aujourd'hui je raconte une journée où tout a mal tourné. J'utilise le passé composé et au moins trois indicateurs de temps.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2209,7 +2209,7 @@
   },
   {
     "id": "fr:writing:jA243",
-    "prompt": "Entrée de journal : Écrivez un courriel à un hôtel pour demander une chambre pour deux nuits. Posez des questions sur le prix, le petit-déjeuner et le parking.",
+    "prompt": "Cher journal, aujourd'hui j'écris un courriel à un hôtel pour demander une chambre pour deux nuits. Je pose des questions sur le prix, le petit-déjeuner et le parking.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -3145,7 +3145,7 @@
   },
   {
     "id": "fr:writing:jB132",
-    "prompt": "Entrée de journal : Écrivez un texte pour le site de votre quartier afin de convaincre les habitants de rejoindre un club. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Cher journal, aujourd'hui j'écris un texte pour le site de mon quartier afin de convaincre les habitants de rejoindre un club. Je donne trois raisons et je réponds à une objection.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3169,7 +3169,7 @@
   },
   {
     "id": "fr:writing:jB133",
-    "prompt": "Entrée de journal : Écrivez une lettre de réclamation à une entreprise au sujet d'une livraison en retard. Décrivez le problème, la gêne causée et le dédommagement attendu.",
+    "prompt": "Cher journal, aujourd'hui j'écris une lettre de réclamation à une entreprise au sujet d'une livraison en retard. Je décris le problème, la gêne causée et le dédommagement attendu.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3193,7 +3193,7 @@
   },
   {
     "id": "fr:writing:jB134",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Proposez cinq façons de rendre votre rue ou votre quartier plus agréable. Que changerait chacune ? À qui profiterait-elle ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « je propose cinq façons de rendre votre rue ou mon quartier plus agréable. Que changerait chacune ? À qui profiterait-elle ? » Qu'est-ce qui me vient à l'esprit ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3505,7 +3505,7 @@
   },
   {
     "id": "fr:writing:jB147",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Rédigez un guide pratique pour mieux gérer la lecture. Utilisez des étapes claires. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Rédigez un guide pratique pour mieux gérer la lecture. J'utilise des étapes claires. » Qu'est-ce qui me vient à l'esprit ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "fr:writing:jB148",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Rédigez un guide pratique pour mieux gérer la formation. Utilisez des étapes claires. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Rédigez un guide pratique pour mieux gérer la formation. J'utilise des étapes claires. » Qu'est-ce qui me vient à l'esprit ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "fr:writing:jB221",
-    "prompt": "Cher journal, je veux décrire un lieu qui compte pour je, avec des détails sensoriels (vue, sons, odeurs) et expliquez pourquoi il compte. Quel détail je veux retenir ?",
+    "prompt": "Cher journal, je veux décrire un lieu qui compte pour je, avec des détails sensoriels (vue, sons, odeurs) et j'explique pourquoi il compte. Quel détail je veux retenir ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4153,7 +4153,7 @@
   },
   {
     "id": "fr:writing:jB224",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Proposez cinq mesures concrètes pour la vie professionnelle. Laquelle serait la plus réaliste, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « je propose cinq mesures concrètes pour la vie professionnelle. Laquelle serait la plus réaliste, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4177,7 +4177,7 @@
   },
   {
     "id": "fr:writing:jB225",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Proposez cinq mesures concrètes pour la vie en ligne. Laquelle serait la plus réaliste, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « je propose cinq mesures concrètes pour la vie en ligne. Laquelle serait la plus réaliste, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "fr:writing:jB229",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Proposez cinq mesures concrètes pour la ville. Laquelle serait la plus réaliste, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « je propose cinq mesures concrètes pour la ville. Laquelle serait la plus réaliste, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": "fr:writing:jB230",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Proposez cinq mesures concrètes pour la gastronomie. Laquelle serait la plus réaliste, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « je propose cinq mesures concrètes pour la gastronomie. Laquelle serait la plus réaliste, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4441,7 +4441,7 @@
   },
   {
     "id": "fr:writing:jB236",
-    "prompt": "Entrée de journal : Écrivez trois idées principales sur le sommeil et expliquez pourquoi chacune compte, en une centaine de mots. Utilisez vos propres mots.",
+    "prompt": "Cher journal, aujourd'hui j'écris trois idées principales sur le sommeil et j'explique pourquoi chacune compte, en une centaine de mots. J'utilise mes propres mots.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4465,7 +4465,7 @@
   },
   {
     "id": "fr:writing:jB237",
-    "prompt": "Entrée de journal : Décrivez un lieu qui compte pour vous, avec des détails sensoriels (vue, sons, odeurs) et expliquez pourquoi il compte.",
+    "prompt": "Cher journal, aujourd'hui je décris un lieu qui compte pour vous, avec des détails sensoriels (vue, sons, odeurs) et j'explique pourquoi il compte.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4489,7 +4489,7 @@
   },
   {
     "id": "fr:writing:jB238",
-    "prompt": "Entrée de journal : Quels acteurs ont gagné et quels acteurs ont perdu avec les transformations de la vie professionnelle ? Analysez les tensions.",
+    "prompt": "Cher journal, aujourd'hui Quels acteurs ont gagné et quels acteurs ont perdu avec les transformations de la vie professionnelle ? J'analyse les tensions.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "fr:writing:jB240",
-    "prompt": "Entrée de journal : Racontez le moment où votre jugement sur les études supérieures a changé. Quel argument ou quelle expérience a été décisif ?",
+    "prompt": "Cher journal, aujourd'hui je raconte le moment où votre jugement sur les études supérieures a changé. Quel argument ou quelle expérience a été décisif ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "fr:writing:jB241",
-    "prompt": "Entrée de journal : Rédigez une note d'information sur les habitudes de santé. Séparez les faits établis, les incertitudes et les controverses.",
+    "prompt": "Cher journal, aujourd'hui Rédigez une note d'information sur les habitudes de santé. Séparez les faits établis, les incertitudes et les controverses.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": "fr:writing:jB244",
-    "prompt": "Entrée de journal : Rédigez un plaidoyer sur la lutte contre le gaspillage alimentaire qui intègre l'objection la plus forte à votre thèse, puis expliquez pourquoi elle ne l'annule pas.",
+    "prompt": "Cher journal, aujourd'hui Rédigez un plaidoyer sur la lutte contre le gaspillage alimentaire qui intègre l'objection la plus forte à votre thèse, puis j'explique pourquoi elle ne l'annule pas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4657,7 +4657,7 @@
   },
   {
     "id": "fr:writing:jB245",
-    "prompt": "Entrée de journal : Pourquoi le sport produit-il des effets inattendus ? Analysez un mécanisme et montrez où l'explication courante se trompe.",
+    "prompt": "Cher journal, aujourd'hui Pourquoi le sport produit-il des effets inattendus ? J'analyse un mécanisme et montrez où l'explication courante se trompe.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4753,7 +4753,7 @@
   },
   {
     "id": "fr:writing:jB249",
-    "prompt": "Entrée de journal : Concevez une méthode pour préparer un voyage responsable qui explicite les critères de décision et les cas où la méthode ne s'applique pas.",
+    "prompt": "Cher journal, aujourd'hui Concevez une méthode pour préparer un voyage responsable qui explicite les critères de décision et les cas où la méthode ne s'applique pas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -5641,7 +5641,7 @@
   },
   {
     "id": "fr:writing:jC136",
-    "prompt": "Entrée de journal : Rédigez une tribune pour défendre l'interdiction des voitures dans le centre de votre ville. Répondez à l'argument contraire le plus fort.",
+    "prompt": "Cher journal, aujourd'hui Rédigez une tribune pour défendre l'interdiction des voitures dans le centre de ma ville. Je réponds à l'argument contraire le plus fort.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "fr:writing:jC137",
-    "prompt": "Entrée de journal : Écrivez une scène de retrouvailles où deux personnages parlent de tout sauf de ce qui les sépare. Le lecteur doit deviner ce qui les sépare.",
+    "prompt": "Cher journal, aujourd'hui j'écris une scène de retrouvailles où deux personnages parlent de tout sauf de ce qui les sépare. Le lecteur doit deviner ce qui les sépare.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5737,7 +5737,7 @@
   },
   {
     "id": "fr:writing:jC140",
-    "prompt": "Entrée de journal : Décrivez les transformations du rapport au travail en distinguant les tendances structurelles des effets de mode.",
+    "prompt": "Cher journal, aujourd'hui je décris les transformations du rapport au travail en distinguant les tendances structurelles des effets de mode.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "fr:writing:jC142",
-    "prompt": "Entrée de journal : Racontez un épisode qui a ébranlé votre conception du mérite scolaire. Quelle nuance en avez-vous tirée ?",
+    "prompt": "Cher journal, aujourd'hui je raconte un épisode qui a ébranlé votre conception du mérite scolaire. Quelle nuance en avez-vous tirée ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "fr:writing:jC143",
-    "prompt": "Entrée de journal : Éclairez la décision publique sur les inégalités sociales de santé : présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Cher journal, aujourd'hui Éclairez la décision publique sur les inégalités sociales de santé : présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5833,7 +5833,7 @@
   },
   {
     "id": "fr:writing:jC144",
-    "prompt": "Entrée de journal : Prenez la défense d'une politique alimentaire fondée sur la justice sociale, en intégrant la meilleure objection.",
+    "prompt": "Cher journal, aujourd'hui Prenez la défense d'une politique alimentaire fondée sur la justice sociale, en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5857,7 +5857,7 @@
   },
   {
     "id": "fr:writing:jC145",
-    "prompt": "Entrée de journal : Expliquez la construction sociale de la performance sportive et ses effets systémiques. Montrez les limites de l'explication.",
+    "prompt": "Cher journal, aujourd'hui j'explique la construction sociale de la performance sportive et ses effets systémiques. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5881,7 +5881,7 @@
   },
   {
     "id": "fr:writing:jC146",
-    "prompt": "Entrée de journal : Concevez un cadre d'évaluation de l'impact social d'un projet touristique. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Cher journal, aujourd'hui Concevez un cadre d'évaluation de l'impact social d'un projet touristique. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5905,7 +5905,7 @@
   },
   {
     "id": "fr:writing:jC147",
-    "prompt": "Entrée de journal : Confrontez deux positions sur la patrimonialisation des centres historiques, sans caricaturer leurs désaccords.",
+    "prompt": "Cher journal, aujourd'hui Confrontez deux positions sur la patrimonialisation des centres historiques, sans caricaturer leurs désaccords.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5953,7 +5953,7 @@
   },
   {
     "id": "fr:writing:jC149",
-    "prompt": "Entrée de journal : Évaluez la portée et les limites de la notion de croissance verte. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Cher journal, aujourd'hui Évaluez la portée et les limites de la notion de croissance verte. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -7177,7 +7177,7 @@
   },
   {
     "id": "fr:writing:jC250",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Les espaces publics devraient-ils rester sans publicité ? Défendez votre position, puis répondez à l'objection la plus forte. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Les espaces publics devraient-ils rester sans publicité ? Je défends ma position, puis je réponds à l'objection la plus forte. » Qu'est-ce qui me vient à l'esprit ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
