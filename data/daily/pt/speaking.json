@@ -1418,7 +1418,7 @@
   },
   {
     "id": "pt:speaking:a1g1",
-    "prompt": "Diga três ideias sobre a saúde. De qual gosta?",
+    "prompt": "Que três coisas faz para cuidar da saúde?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1450,7 +1450,7 @@
   },
   {
     "id": "pt:speaking:a1g3",
-    "prompt": "Fale sobre o desporto. Diga três frases. O que é importante para si?",
+    "prompt": "Que desporto gosta de ver? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1466,7 +1466,7 @@
   },
   {
     "id": "pt:speaking:a1g4",
-    "prompt": "Compare duas coisas sobre a família. De qual gosta?",
+    "prompt": "Fale da sua família. Quem são e o que fazem?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1482,7 +1482,7 @@
   },
   {
     "id": "pt:speaking:a1g5",
-    "prompt": "O que pensa sobre os amigos? Diga três frases.",
+    "prompt": "Como é o seu melhor amigo? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1514,7 +1514,7 @@
   },
   {
     "id": "pt:speaking:a1g7",
-    "prompt": "Quer fazer algo sobre a escola. O que diz? Use três frases.",
+    "prompt": "O que gosta na sua escola? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1530,7 +1530,7 @@
   },
   {
     "id": "pt:speaking:a1g8",
-    "prompt": "Tem um problema pequeno sobre a formação. O que diz? Quem ajuda?",
+    "prompt": "Tem um problema no curso. A quem pede ajuda?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1546,7 +1546,7 @@
   },
   {
     "id": "pt:speaking:a1g9",
-    "prompt": "Faça três perguntas simples sobre os estudos. Qual é importante?",
+    "prompt": "Faça três perguntas a um estudante novo.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1562,7 +1562,7 @@
   },
   {
     "id": "pt:speaking:a1g10",
-    "prompt": "Planeie algo sobre o dinheiro. Quando? Onde? Com quem?",
+    "prompt": "O que compra com o seu dinheiro? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1578,7 +1578,7 @@
   },
   {
     "id": "pt:speaking:a1g11",
-    "prompt": "Fale sobre a habitação. O que é importante para si?",
+    "prompt": "Como é a sua casa? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1610,7 +1610,7 @@
   },
   {
     "id": "pt:speaking:a1g13",
-    "prompt": "Diga três ideias sobre a aldeia. De qual gosta?",
+    "prompt": "O que há na sua aldeia? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1642,7 +1642,7 @@
   },
   {
     "id": "pt:speaking:a1g15",
-    "prompt": "Fale sobre o tempo. Diga três frases. O que é importante para si?",
+    "prompt": "Que tempo faz hoje? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1658,7 +1658,7 @@
   },
   {
     "id": "pt:speaking:a1g16",
-    "prompt": "Compare duas coisas sobre o clima. De qual gosta?",
+    "prompt": "Gosta mais de frio ou de calor? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1674,7 +1674,7 @@
   },
   {
     "id": "pt:speaking:a1g17",
-    "prompt": "O que pensa sobre as viagens? Diga três frases.",
+    "prompt": "Onde gostaria de viajar? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1690,7 +1690,7 @@
   },
   {
     "id": "pt:speaking:a1g18",
-    "prompt": "Conte três frases sobre as férias. O que faz?",
+    "prompt": "O que faz nas férias? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1706,7 +1706,7 @@
   },
   {
     "id": "pt:speaking:a1g19",
-    "prompt": "Quer fazer algo sobre o hotel. O que diz? Use três frases.",
+    "prompt": "Como é o seu hotel ideal? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1722,7 +1722,7 @@
   },
   {
     "id": "pt:speaking:a1g20",
-    "prompt": "Tem um problema pequeno sobre os transportes. O que diz? Quem ajuda?",
+    "prompt": "Como vai para o trabalho ou para a escola?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1738,7 +1738,7 @@
   },
   {
     "id": "pt:speaking:a1g21",
-    "prompt": "Faça três perguntas simples sobre a tecnologia. Qual é importante?",
+    "prompt": "Que tecnologia usa todos os dias? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1754,7 +1754,7 @@
   },
   {
     "id": "pt:speaking:a1g22",
-    "prompt": "Planeie algo sobre a internet. Quando? Onde? Com quem?",
+    "prompt": "Para que usa a internet? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1802,7 +1802,7 @@
   },
   {
     "id": "pt:speaking:a1g25",
-    "prompt": "Diga três ideias sobre a música. De qual gosta?",
+    "prompt": "Que música ouve? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1818,7 +1818,7 @@
   },
   {
     "id": "pt:speaking:a1g26",
-    "prompt": "Gosta do cinema? Diga sim ou não e uma razão.",
+    "prompt": "Gosta de cinema? Diga porquê.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1834,7 +1834,7 @@
   },
   {
     "id": "pt:speaking:a1g27",
-    "prompt": "Fale sobre a televisão. Diga três frases. O que é importante para si?",
+    "prompt": "Que programa vê na televisão? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1850,7 +1850,7 @@
   },
   {
     "id": "pt:speaking:a1g28",
-    "prompt": "Compare duas coisas sobre a leitura. De qual gosta?",
+    "prompt": "Gosta de ler? Que livros gosta?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1882,7 +1882,7 @@
   },
   {
     "id": "pt:speaking:a1g30",
-    "prompt": "Conte três frases sobre as festas. O que faz?",
+    "prompt": "O que faz numa festa? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1898,7 +1898,7 @@
   },
   {
     "id": "pt:speaking:a1g31",
-    "prompt": "Quer fazer algo sobre a comida. O que diz? Use três frases.",
+    "prompt": "Qual é a sua comida favorita? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1914,7 +1914,7 @@
   },
   {
     "id": "pt:speaking:a1g32",
-    "prompt": "Tem um problema pequeno sobre a cozinha. O que diz? Quem ajuda?",
+    "prompt": "Sabe cozinhar? O que faz na cozinha?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1930,7 +1930,7 @@
   },
   {
     "id": "pt:speaking:a1g33",
-    "prompt": "Faça três perguntas simples sobre a roupa. Qual é importante?",
+    "prompt": "Que roupa veste no fim de semana? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1946,7 +1946,7 @@
   },
   {
     "id": "pt:speaking:a1g34",
-    "prompt": "Planeie algo sobre as compras. Quando? Onde? Com quem?",
+    "prompt": "Onde compra roupa? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1994,7 +1994,7 @@
   },
   {
     "id": "pt:speaking:a1g37",
-    "prompt": "Diga três ideias sobre o sono. De qual gosta?",
+    "prompt": "Como dorme? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2026,7 +2026,7 @@
   },
   {
     "id": "pt:speaking:a1g39",
-    "prompt": "Fale sobre a amizade. Diga três frases. O que é importante para si?",
+    "prompt": "O que faz com os seus amigos? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2042,7 +2042,7 @@
   },
   {
     "id": "pt:speaking:a1g40",
-    "prompt": "Compare duas coisas sobre o bairro. De qual gosta?",
+    "prompt": "O que há no seu bairro? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2074,7 +2074,7 @@
   },
   {
     "id": "pt:speaking:a1g42",
-    "prompt": "Conte três frases sobre a política. O que faz?",
+    "prompt": "Fala de política com a família? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2090,7 +2090,7 @@
   },
   {
     "id": "pt:speaking:a1g43",
-    "prompt": "Quer fazer algo sobre a educação. O que diz? Use três frases.",
+    "prompt": "O que aprendeu na escola? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2106,7 +2106,7 @@
   },
   {
     "id": "pt:speaking:a1g44",
-    "prompt": "Tem um problema pequeno sobre a língua. O que diz? Quem ajuda?",
+    "prompt": "Que línguas fala? Quer aprender outra?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2122,7 +2122,7 @@
   },
   {
     "id": "pt:speaking:a1g45",
-    "prompt": "Faça três perguntas simples sobre a migração. Qual é importante?",
+    "prompt": "Conhece alguém de outro país? Conte três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2138,7 +2138,7 @@
   },
   {
     "id": "pt:speaking:a1g46",
-    "prompt": "Planeie algo sobre a diversidade. Quando? Onde? Com quem?",
+    "prompt": "O que é diversidade para si? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2154,7 +2154,7 @@
   },
   {
     "id": "pt:speaking:a1g47",
-    "prompt": "Fale sobre a tradição. O que é importante para si?",
+    "prompt": "Que tradição gosta? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2186,7 +2186,7 @@
   },
   {
     "id": "pt:speaking:a1g49",
-    "prompt": "Diga três ideias sobre o futuro. De qual gosta?",
+    "prompt": "O que quer fazer no futuro? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2202,7 +2202,7 @@
   },
   {
     "id": "pt:speaking:a1g50",
-    "prompt": "Gosta da felicidade? Diga sim ou não e uma razão.",
+    "prompt": "O que o faz feliz? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2218,7 +2218,7 @@
   },
   {
     "id": "pt:speaking:a1g51",
-    "prompt": "Fale sobre a saúde. Diga três frases. O que é importante para si?",
+    "prompt": "Como está hoje? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2234,7 +2234,7 @@
   },
   {
     "id": "pt:speaking:a1g52",
-    "prompt": "Compare duas coisas sobre a alimentação. De qual gosta?",
+    "prompt": "O que come num dia normal? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2250,7 +2250,7 @@
   },
   {
     "id": "pt:speaking:a1g53",
-    "prompt": "O que pensa sobre o desporto? Diga três frases.",
+    "prompt": "Que desporto pratica? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2266,7 +2266,7 @@
   },
   {
     "id": "pt:speaking:a1g54",
-    "prompt": "Conte três frases sobre a família. O que faz?",
+    "prompt": "O que faz com a família ao domingo?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2282,7 +2282,7 @@
   },
   {
     "id": "pt:speaking:a1g55",
-    "prompt": "Quer fazer algo sobre os amigos. O que diz? Use três frases.",
+    "prompt": "Como conheceu os seus amigos? Conte três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2298,7 +2298,7 @@
   },
   {
     "id": "pt:speaking:a1g56",
-    "prompt": "Tem um problema pequeno sobre o trabalho. O que diz? Quem ajuda?",
+    "prompt": "O que gosta no seu trabalho? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2314,7 +2314,7 @@
   },
   {
     "id": "pt:speaking:a1g57",
-    "prompt": "Faça três perguntas simples sobre a escola. Qual é importante?",
+    "prompt": "Que matérias tem na escola? Diga três.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2330,7 +2330,7 @@
   },
   {
     "id": "pt:speaking:a1g58",
-    "prompt": "Planeie algo sobre a formação. Quando? Onde? Com quem?",
+    "prompt": "Que curso quer fazer? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2378,7 +2378,7 @@
   },
   {
     "id": "pt:speaking:a1g61",
-    "prompt": "Diga três ideias sobre a habitação. De qual gosta?",
+    "prompt": "Quem mora consigo? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2394,7 +2394,7 @@
   },
   {
     "id": "pt:speaking:a1g62",
-    "prompt": "Gosta da cidade? Diga sim ou não e uma razão.",
+    "prompt": "O que gosta na sua cidade? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2410,7 +2410,7 @@
   },
   {
     "id": "pt:speaking:a1g63",
-    "prompt": "Fale sobre a aldeia. Diga três frases. O que é importante para si?",
+    "prompt": "Como é a vida na sua aldeia? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2426,7 +2426,7 @@
   },
   {
     "id": "pt:speaking:a1g64",
-    "prompt": "Compare duas coisas sobre o ambiente. De qual gosta?",
+    "prompt": "O que faz para proteger o ambiente? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2442,7 +2442,7 @@
   },
   {
     "id": "pt:speaking:a1g65",
-    "prompt": "O que pensa sobre o tempo? Diga três frases.",
+    "prompt": "Que estação do ano gosta mais? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2458,7 +2458,7 @@
   },
   {
     "id": "pt:speaking:a1g66",
-    "prompt": "Conte três frases sobre o clima. O que faz?",
+    "prompt": "O que faz quando chove? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2474,7 +2474,7 @@
   },
   {
     "id": "pt:speaking:a1g67",
-    "prompt": "Quer fazer algo sobre as viagens. O que diz? Use três frases.",
+    "prompt": "Qual foi a sua melhor viagem? Conte três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2490,7 +2490,7 @@
   },
   {
     "id": "pt:speaking:a1g68",
-    "prompt": "Tem um problema pequeno sobre as férias. O que diz? Quem ajuda?",
+    "prompt": "O que leva nas férias? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2506,7 +2506,7 @@
   },
   {
     "id": "pt:speaking:a1g69",
-    "prompt": "Faça três perguntas simples sobre o hotel. Qual é importante?",
+    "prompt": "O que pede num hotel? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2602,7 +2602,7 @@
   },
   {
     "id": "pt:speaking:a1g75",
-    "prompt": "Fale sobre a música. Diga três frases. O que é importante para si?",
+    "prompt": "Que música ouve quando está triste? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2618,7 +2618,7 @@
   },
   {
     "id": "pt:speaking:a1g76",
-    "prompt": "Compare duas coisas sobre o cinema. De qual gosta?",
+    "prompt": "Qual foi o último filme que viu? Gostou?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2650,7 +2650,7 @@
   },
   {
     "id": "pt:speaking:a1g78",
-    "prompt": "Conte três frases sobre a leitura. O que faz?",
+    "prompt": "Onde lê? Diga três frases.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2666,7 +2666,7 @@
   },
   {
     "id": "pt:speaking:a1g79",
-    "prompt": "Quer fazer algo sobre a cultura. O que diz? Use três frases.",
+    "prompt": "Que festa tradicional conhece? Conte três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2682,7 +2682,7 @@
   },
   {
     "id": "pt:speaking:a1g80",
-    "prompt": "Tem um problema pequeno sobre as festas. O que diz? Quem ajuda?",
+    "prompt": "O que come numa festa? Diga três coisas.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2698,7 +2698,7 @@
   },
   {
     "id": "pt:speaking:a1g81",
-    "prompt": "Faça três perguntas simples sobre a comida. Qual é importante?",
+    "prompt": "Qual é o seu restaurante favorito? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2714,7 +2714,7 @@
   },
   {
     "id": "pt:speaking:a2e1",
-    "prompt": "Apresente-se e fale sobre a saúde. O que é importante para si?",
+    "prompt": "Fale da sua saúde: o que faz bem e o que quer mudar?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2731,7 +2731,7 @@
   },
   {
     "id": "pt:speaking:a2e2",
-    "prompt": "Descreva uma experiência sobre a alimentação. O que fez?",
+    "prompt": "Conte uma experiência sobre alimentação que mudou algo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2748,7 +2748,7 @@
   },
   {
     "id": "pt:speaking:a2e3",
-    "prompt": "O que pensa sobre o desporto? Dê a sua opinião com um exemplo.",
+    "prompt": "Porque é importante o desporto para si? Dê um exemplo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2765,7 +2765,7 @@
   },
   {
     "id": "pt:speaking:a2e4",
-    "prompt": "Faça uma proposta sobre a família. O que faria?",
+    "prompt": "Proponha uma ideia para passar mais tempo com a família.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2782,7 +2782,7 @@
   },
   {
     "id": "pt:speaking:a2e5",
-    "prompt": "Apresente-se e fale sobre os amigos. O que é importante para si?",
+    "prompt": "Conte como conheceu um bom amigo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2799,7 +2799,7 @@
   },
   {
     "id": "pt:speaking:a2e6",
-    "prompt": "Descreva uma experiência sobre o trabalho. O que fez?",
+    "prompt": "Descreva o seu primeiro dia num trabalho.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2816,7 +2816,7 @@
   },
   {
     "id": "pt:speaking:a2e7",
-    "prompt": "O que pensa sobre a escola? Dê a sua opinião com um exemplo.",
+    "prompt": "O que mudaria na sua escola? Explique porquê.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "pt:speaking:a2e8",
-    "prompt": "Faça uma proposta sobre a formação. O que faria?",
+    "prompt": "Proponha um curso de formação útil para o seu bairro.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2850,7 +2850,7 @@
   },
   {
     "id": "pt:speaking:a2e9",
-    "prompt": "Apresente-se e fale sobre os estudos. O que é importante para si?",
+    "prompt": "O que estuda e porque escolheu esse curso?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2867,7 +2867,7 @@
   },
   {
     "id": "pt:speaking:a2e10",
-    "prompt": "Descreva uma experiência sobre o dinheiro. O que fez?",
+    "prompt": "Conte como poupou dinheiro para algo importante.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2884,7 +2884,7 @@
   },
   {
     "id": "pt:speaking:a2e11",
-    "prompt": "O que pensa sobre a habitação? Dê a sua opinião com um exemplo.",
+    "prompt": "Prefere viver numa casa ou num apartamento? Dê duas razões.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2901,7 +2901,7 @@
   },
   {
     "id": "pt:speaking:a2e12",
-    "prompt": "Faça uma proposta sobre a cidade. O que faria?",
+    "prompt": "Proponha uma melhoria para a sua cidade.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2918,7 +2918,7 @@
   },
   {
     "id": "pt:speaking:a2e13",
-    "prompt": "Apresente-se e fale sobre a aldeia. O que é importante para si?",
+    "prompt": "Do que gosta em viver numa aldeia?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2935,7 +2935,7 @@
   },
   {
     "id": "pt:speaking:a2e14",
-    "prompt": "Descreva uma experiência sobre o ambiente. O que fez?",
+    "prompt": "Que pequeno gesto faz pelo ambiente todos os dias?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2952,7 +2952,7 @@
   },
   {
     "id": "pt:speaking:a2e15",
-    "prompt": "O que pensa sobre o tempo? Dê a sua opinião com um exemplo.",
+    "prompt": "Que tempo gosta mais? Conte uma memória.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2969,7 +2969,7 @@
   },
   {
     "id": "pt:speaking:a2e16",
-    "prompt": "Faça uma proposta sobre o clima. O que faria?",
+    "prompt": "Proponha algo para proteger o clima na sua cidade.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -2986,7 +2986,7 @@
   },
   {
     "id": "pt:speaking:a2e17",
-    "prompt": "Apresente-se e fale sobre as viagens. O que é importante para si?",
+    "prompt": "Conte uma viagem de que se lembra bem.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3003,7 +3003,7 @@
   },
   {
     "id": "pt:speaking:a2e18",
-    "prompt": "Descreva uma experiência sobre as férias. O que fez?",
+    "prompt": "Descreva umas férias difíceis.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3020,7 +3020,7 @@
   },
   {
     "id": "pt:speaking:a2e19",
-    "prompt": "O que pensa sobre o hotel? Dê a sua opinião com um exemplo.",
+    "prompt": "O que precisa um bom hotel? Dê dois exemplos.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3037,7 +3037,7 @@
   },
   {
     "id": "pt:speaking:a2e20",
-    "prompt": "Faça uma proposta sobre os transportes. O que faria?",
+    "prompt": "Que transporte usa mais? Explique porquê.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3054,7 +3054,7 @@
   },
   {
     "id": "pt:speaking:a2e21",
-    "prompt": "Apresente-se e fale sobre a tecnologia. O que é importante para si?",
+    "prompt": "Que aparelho usa mais em casa? Conte para quê.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3071,7 +3071,7 @@
   },
   {
     "id": "pt:speaking:a2e22",
-    "prompt": "Descreva uma experiência sobre a internet. O que fez?",
+    "prompt": "Conte um problema com internet e como o resolveu.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3088,7 +3088,7 @@
   },
   {
     "id": "pt:speaking:a2e23",
-    "prompt": "O que pensa sobre as redes sociais? Dê a sua opinião com um exemplo.",
+    "prompt": "Que redes sociais usa e para quê?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3105,7 +3105,7 @@
   },
   {
     "id": "pt:speaking:a2e24",
-    "prompt": "Faça uma proposta sobre o telemóvel. O que faria?",
+    "prompt": "Proponha uma regra para usar o telemóvel na aula.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3122,7 +3122,7 @@
   },
   {
     "id": "pt:speaking:a2e25",
-    "prompt": "Apresente-se e fale sobre a música. O que é importante para si?",
+    "prompt": "Que canção ouve quando precisa de ânimo?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3139,7 +3139,7 @@
   },
   {
     "id": "pt:speaking:a2e26",
-    "prompt": "Descreva uma experiência sobre o cinema. O que fez?",
+    "prompt": "Conte um filme de que gostou e porquê.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3156,7 +3156,7 @@
   },
   {
     "id": "pt:speaking:a2e27",
-    "prompt": "O que pensa sobre a televisão? Dê a sua opinião com um exemplo.",
+    "prompt": "Que programa de televisão não gosta? Explique.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3173,7 +3173,7 @@
   },
   {
     "id": "pt:speaking:a2e28",
-    "prompt": "Faça uma proposta sobre a leitura. O que faria?",
+    "prompt": "Proponha um livro para um amigo. Porquê?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3190,7 +3190,7 @@
   },
   {
     "id": "pt:speaking:a2e29",
-    "prompt": "Apresente-se e fale sobre a cultura. O que é importante para si?",
+    "prompt": "Que cultura lhe interessa mais? Conte algo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3207,7 +3207,7 @@
   },
   {
     "id": "pt:speaking:a2e30",
-    "prompt": "Descreva uma experiência sobre as festas. O que fez?",
+    "prompt": "Descreva uma festa que correu mal.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3224,7 +3224,7 @@
   },
   {
     "id": "pt:speaking:a2e31",
-    "prompt": "O que pensa sobre a comida? Dê a sua opinião com um exemplo.",
+    "prompt": "Que comida não gosta? Dê uma razão.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "pt:speaking:a2e32",
-    "prompt": "Faça uma proposta sobre a cozinha. O que faria?",
+    "prompt": "Proponha um prato fácil de cozinhar.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3258,7 +3258,7 @@
   },
   {
     "id": "pt:speaking:a2e33",
-    "prompt": "Apresente-se e fale sobre a roupa. O que é importante para si?",
+    "prompt": "Que roupa veste para uma entrevista? Explique.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3275,7 +3275,7 @@
   },
   {
     "id": "pt:speaking:a2e34",
-    "prompt": "Descreva uma experiência sobre as compras. O que fez?",
+    "prompt": "Conte uma compra de que se arrepende.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3292,7 +3292,7 @@
   },
   {
     "id": "pt:speaking:a2e35",
-    "prompt": "O que pensa sobre o tempo livre? Dê a sua opinião com um exemplo.",
+    "prompt": "O que faz no tempo livre? Dê dois exemplos.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3309,7 +3309,7 @@
   },
   {
     "id": "pt:speaking:a2e36",
-    "prompt": "Faça uma proposta sobre o exercício. O que faria?",
+    "prompt": "Proponha uma rotina de exercício para uma semana.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3326,7 +3326,7 @@
   },
   {
     "id": "pt:speaking:a2e37",
-    "prompt": "Apresente-se e fale sobre o sono. O que é importante para si?",
+    "prompt": "Dorme bem? Conte o que o ajuda.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3343,7 +3343,7 @@
   },
   {
     "id": "pt:speaking:a2g1",
-    "prompt": "Dê cinco ideias sobre a saúde. Qual quer experimentar e porquê?",
+    "prompt": "Dê cinco ideias para melhorar a saúde. Qual experimentaria primeiro?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3359,7 +3359,7 @@
   },
   {
     "id": "pt:speaking:a2g2",
-    "prompt": "Quais são as razões mais importantes sobre a alimentação? Explique duas.",
+    "prompt": "Explique duas razões pelas quais come o que come.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3375,7 +3375,7 @@
   },
   {
     "id": "pt:speaking:a2g3",
-    "prompt": "Descreva a sua experiência sobre o desporto. O que mudou?",
+    "prompt": "Como mudou a sua forma de fazer desporto?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3391,7 +3391,7 @@
   },
   {
     "id": "pt:speaking:a2g4",
-    "prompt": "Compare duas opiniões sobre a família. Qual lhe parece melhor e porquê?",
+    "prompt": "Compare dois estilos de família. Qual prefere?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3407,7 +3407,7 @@
   },
   {
     "id": "pt:speaking:a2g5",
-    "prompt": "Algumas pessoas dizem que os amigos é muito importante. O que pensa?",
+    "prompt": "Os amigos são importantes? Dê duas razões.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3423,7 +3423,7 @@
   },
   {
     "id": "pt:speaking:a2g6",
-    "prompt": "Conte uma história sobre o trabalho. O que aprendeu?",
+    "prompt": "Conte como encontrou o seu último trabalho.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3439,7 +3439,7 @@
   },
   {
     "id": "pt:speaking:a2g7",
-    "prompt": "Quer convencer alguém sobre a escola. Que argumento usa primeiro?",
+    "prompt": "Convença um amigo a fazer um curso consigo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3455,7 +3455,7 @@
   },
   {
     "id": "pt:speaking:a2g8",
-    "prompt": "Tem um problema sobre a formação. O que faz primeiro e porquê?",
+    "prompt": "Inscreveu-se num curso errado. O que faz agora?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3471,7 +3471,7 @@
   },
   {
     "id": "pt:speaking:a2g9",
-    "prompt": "Faça três perguntas sobre os estudos. Que resposta gostaria de ouvir?",
+    "prompt": "Que três dados precisa para entender os estudos?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3487,7 +3487,7 @@
   },
   {
     "id": "pt:speaking:a2g10",
-    "prompt": "Planeie algo sobre o dinheiro. Do que precisa e quando o faz?",
+    "prompt": "Planeie uma poupança para uma viagem. Do que precisa?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3503,7 +3503,7 @@
   },
   {
     "id": "pt:speaking:a2g11",
-    "prompt": "Apresente a sua opinião sobre a habitação. Dê duas razões. Qual é a mais importante?",
+    "prompt": "Apresente a sua opinião sobre habitação com dois argumentos.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3519,7 +3519,7 @@
   },
   {
     "id": "pt:speaking:a2g12",
-    "prompt": "Diga três problemas sobre a cidade. Qual é o mais importante e porquê?",
+    "prompt": "Diga três problemas da sua cidade. Qual o incomoda mais?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3535,7 +3535,7 @@
   },
   {
     "id": "pt:speaking:a2g13",
-    "prompt": "Dê cinco ideias sobre a aldeia. Qual quer experimentar e porquê?",
+    "prompt": "Dê cinco ideias para melhorar a sua aldeia.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3551,7 +3551,7 @@
   },
   {
     "id": "pt:speaking:a2g14",
-    "prompt": "Quais são as razões mais importantes sobre o ambiente? Explique duas.",
+    "prompt": "Explique duas razões para reciclar.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3567,7 +3567,7 @@
   },
   {
     "id": "pt:speaking:a2g15",
-    "prompt": "Descreva a sua experiência sobre o tempo. O que mudou?",
+    "prompt": "Como mudou o tempo na sua região?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3583,7 +3583,7 @@
   },
   {
     "id": "pt:speaking:a2g16",
-    "prompt": "Compare duas opiniões sobre o clima. Qual lhe parece melhor e porquê?",
+    "prompt": "Compare o clima de dois lugares. Qual prefere?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3599,7 +3599,7 @@
   },
   {
     "id": "pt:speaking:a2g17",
-    "prompt": "Algumas pessoas dizem que as viagens é muito importante. O que pensa?",
+    "prompt": "Porque viaja as pessoas? Dê duas razões.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3615,7 +3615,7 @@
   },
   {
     "id": "pt:speaking:a2g18",
-    "prompt": "Conte uma história sobre as férias. O que aprendeu?",
+    "prompt": "Descreva um dia de férias que não esquece.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3631,7 +3631,7 @@
   },
   {
     "id": "pt:speaking:a2g19",
-    "prompt": "Quer convencer alguém sobre o hotel. Que argumento usa primeiro?",
+    "prompt": "Convença a sua família a escolher um hotel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3647,7 +3647,7 @@
   },
   {
     "id": "pt:speaking:a2g20",
-    "prompt": "Tem um problema sobre os transportes. O que faz primeiro e porquê?",
+    "prompt": "Proponha uma solução para o trânsito da sua cidade.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3663,7 +3663,7 @@
   },
   {
     "id": "pt:speaking:a2g21",
-    "prompt": "Faça três perguntas sobre a tecnologia. Que resposta gostaria de ouvir?",
+    "prompt": "Pergunte a um amigo como usa a tecnologia em casa.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3679,7 +3679,7 @@
   },
   {
     "id": "pt:speaking:a2g22",
-    "prompt": "Planeie algo sobre a internet. Do que precisa e quando o faz?",
+    "prompt": "Planeie uma semana sem internet. Do que precisa?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3695,7 +3695,7 @@
   },
   {
     "id": "pt:speaking:a2g23",
-    "prompt": "Apresente a sua opinião sobre as redes sociais. Dê duas razões. Qual é a mais importante?",
+    "prompt": "Apresente a sua opinião sobre redes sociais com dois argumentos.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3711,7 +3711,7 @@
   },
   {
     "id": "pt:speaking:a2g24",
-    "prompt": "Diga três problemas sobre o telemóvel. Qual é o mais importante e porquê?",
+    "prompt": "Diga três problemas do telemóvel. Qual é o pior?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3727,7 +3727,7 @@
   },
   {
     "id": "pt:speaking:a2g25",
-    "prompt": "Dê cinco ideias sobre a música. Qual quer experimentar e porquê?",
+    "prompt": "Dê cinco ideias para ouvir música nova.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3743,7 +3743,7 @@
   },
   {
     "id": "pt:speaking:a2g26",
-    "prompt": "Quais são as razões mais importantes sobre o cinema? Explique duas.",
+    "prompt": "Explique duas razões pelas quais vai ao cinema.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3759,7 +3759,7 @@
   },
   {
     "id": "pt:speaking:a2g27",
-    "prompt": "Descreva a sua experiência sobre a televisão. O que mudou?",
+    "prompt": "Como mudou a televisão na sua casa?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3775,7 +3775,7 @@
   },
   {
     "id": "pt:speaking:a2g28",
-    "prompt": "Compare duas opiniões sobre a leitura. Qual lhe parece melhor e porquê?",
+    "prompt": "Compare ler em papel e no ecrã.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3791,7 +3791,7 @@
   },
   {
     "id": "pt:speaking:a2g29",
-    "prompt": "Algumas pessoas dizem que a cultura é muito importante. O que pensa?",
+    "prompt": "Porque é importante a cultura? Dê um exemplo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3807,7 +3807,7 @@
   },
   {
     "id": "pt:speaking:a2g30",
-    "prompt": "Conte uma história sobre as festas. O que aprendeu?",
+    "prompt": "Conte como organizou uma festa inesquecível.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3823,7 +3823,7 @@
   },
   {
     "id": "pt:speaking:a2g31",
-    "prompt": "Quer convencer alguém sobre a comida. Que argumento usa primeiro?",
+    "prompt": "Convença um amigo a provar uma comida nova.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3839,7 +3839,7 @@
   },
   {
     "id": "pt:speaking:a2g32",
-    "prompt": "Tem um problema sobre a cozinha. O que faz primeiro e porquê?",
+    "prompt": "Que faz quando falta um ingrediente na cozinha?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3855,7 +3855,7 @@
   },
   {
     "id": "pt:speaking:a2g33",
-    "prompt": "Faça três perguntas sobre a roupa. Que resposta gostaria de ouvir?",
+    "prompt": "Pergunte a um amigo que roupa leva nas férias.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3871,7 +3871,7 @@
   },
   {
     "id": "pt:speaking:a2g34",
-    "prompt": "Planeie algo sobre as compras. Do que precisa e quando o faz?",
+    "prompt": "Planeie uma compra importante. Do que precisa?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3887,7 +3887,7 @@
   },
   {
     "id": "pt:speaking:a2g35",
-    "prompt": "Apresente a sua opinião sobre o tempo livre. Dê duas razões. Qual é a mais importante?",
+    "prompt": "Apresente a sua opinião sobre o tempo livre com dois argumentos.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3903,7 +3903,7 @@
   },
   {
     "id": "pt:speaking:a2g36",
-    "prompt": "Diga três problemas sobre o exercício. Qual é o mais importante e porquê?",
+    "prompt": "Recomende exercício para alguém que trabalha sentado.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3919,7 +3919,7 @@
   },
   {
     "id": "pt:speaking:a2g37",
-    "prompt": "Dê cinco ideias sobre o sono. Qual quer experimentar e porquê?",
+    "prompt": "Dê cinco ideias para dormir melhor.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3935,7 +3935,7 @@
   },
   {
     "id": "pt:speaking:a2g38",
-    "prompt": "Quais são as razões mais importantes sobre o stress? Explique duas.",
+    "prompt": "Explique duas causas de stress na sua vida.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3951,7 +3951,7 @@
   },
   {
     "id": "pt:speaking:a2g39",
-    "prompt": "Descreva a sua experiência sobre a amizade. O que mudou?",
+    "prompt": "Como mudou uma amizade importante?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3967,7 +3967,7 @@
   },
   {
     "id": "pt:speaking:a2g40",
-    "prompt": "Compare duas opiniões sobre o bairro. Qual lhe parece melhor e porquê?",
+    "prompt": "Compare dois bairros. Qual é melhor para viver?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3983,7 +3983,7 @@
   },
   {
     "id": "pt:speaking:a2g41",
-    "prompt": "Algumas pessoas dizem que o voluntariado é muito importante. O que pensa?",
+    "prompt": "O voluntariado é importante? Dê duas razões.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -3999,7 +3999,7 @@
   },
   {
     "id": "pt:speaking:a2g42",
-    "prompt": "Conte uma história sobre a política. O que aprendeu?",
+    "prompt": "Conte uma conversa sobre política que recorda.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4015,7 +4015,7 @@
   },
   {
     "id": "pt:speaking:a2g43",
-    "prompt": "Quer convencer alguém sobre a educação. Que argumento usa primeiro?",
+    "prompt": "Convença alguém a estudar outra língua.",
     "level": "A2",
     "curated": true,
     "track": "general",
