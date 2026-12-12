@@ -4365,7 +4365,7 @@
   },
   {
     "id": "it:speaking:b1e4",
-    "prompt": "Alcune persone pensano che sull'alimentazione si parli più di prima. Cosa ne pensi?",
+    "prompt": "Molte persone parlano più di alimentazione oggi. Secondo te è un cambiamento positivo? Porta un esempio.",
     "topic": "l'alimentazione",
     "level": "B1",
     "curated": true,
@@ -4419,7 +4419,7 @@
   },
   {
     "id": "it:speaking:b1e7",
-    "prompt": "Descrivi la tua esperienza del turismo. Che cosa hai imparato?",
+    "prompt": "Racconta un viaggio che ti ha insegnato qualcosa sul turismo. Cosa hai capito?",
     "topic": "il turismo",
     "level": "B1",
     "curated": true,
@@ -4437,7 +4437,7 @@
   },
   {
     "id": "it:speaking:b1e8",
-    "prompt": "Che cosa pensi dell'ambiente? Fai un esempio e spiega il tuo punto di vista.",
+    "prompt": "Che cosa pensi dell'ambiente nella tua città? Fai un esempio e spiega la tua posizione.",
     "topic": "l'ambiente",
     "level": "B1",
     "curated": true,
@@ -4473,7 +4473,7 @@
   },
   {
     "id": "it:speaking:b1e10",
-    "prompt": "Che consiglio daresti a una persona che si interessa dei trasporti?",
+    "prompt": "Quali mezzi di trasporto consiglieresti a chi vuole lasciare l'auto? Spiega perché.",
     "topic": "i trasporti",
     "level": "B1",
     "curated": true,
@@ -4491,7 +4491,7 @@
   },
   {
     "id": "it:speaking:b1e11",
-    "prompt": "Parla della tecnologia. Che ruolo ha nella tua vita, e perché?",
+    "prompt": "Che ruolo ha la tecnologia nella tua giornata? Racconta un esempio concreto.",
     "topic": "la tecnologia",
     "level": "B1",
     "curated": true,
@@ -4545,7 +4545,7 @@
   },
   {
     "id": "it:speaking:b1e14",
-    "prompt": "Alcune persone pensano che sui media si parli più di prima. Cosa ne pensi?",
+    "prompt": "Molte persone si informano solo sui social. Cosa ne pensi dei media oggi?",
     "topic": "i media",
     "level": "B1",
     "curated": true,
@@ -4563,7 +4563,7 @@
   },
   {
     "id": "it:speaking:b1e15",
-    "prompt": "Che consiglio daresti a una persona che si interessa della cultura?",
+    "prompt": "Una persona vuole avvicinarsi alla cultura della tua città. Cosa le consiglieresti?",
     "topic": "la cultura",
     "level": "B1",
     "curated": true,
@@ -4581,7 +4581,7 @@
   },
   {
     "id": "it:speaking:b1e16",
-    "prompt": "Parla della musica. Che ruolo ha nella tua vita, e perché?",
+    "prompt": "Quale musica ascolti quando vuoi cambiare umore? Racconta un episodio.",
     "topic": "la musica",
     "level": "B1",
     "curated": true,
@@ -4599,7 +4599,7 @@
   },
   {
     "id": "it:speaking:b1e17",
-    "prompt": "Descrivi la tua esperienza del cinema. Che cosa hai imparato?",
+    "prompt": "Racconta un film che ti ha fatto riflettere. Cosa hai imparato?",
     "topic": "il cinema",
     "level": "B1",
     "curated": true,
@@ -4617,7 +4617,7 @@
   },
   {
     "id": "it:speaking:b1e18",
-    "prompt": "Che cosa pensi della lettura? Fai un esempio e spiega il tuo punto di vista.",
+    "prompt": "Perché molte persone leggono meno oggi? Racconta un esempio e spiega la tua idea.",
     "topic": "la lettura",
     "level": "B1",
     "curated": true,
@@ -4689,7 +4689,7 @@
   },
   {
     "id": "it:speaking:b1e22",
-    "prompt": "Descrivi la tua esperienza della famiglia. Che cosa hai imparato?",
+    "prompt": "Racconta un momento che ti ha insegnato qualcosa sulla famiglia.",
     "topic": "la famiglia",
     "level": "B1",
     "curated": true,
@@ -4707,7 +4707,7 @@
   },
   {
     "id": "it:speaking:b1e23",
-    "prompt": "Che cosa pensi degli amici? Fai un esempio e spiega il tuo punto di vista.",
+    "prompt": "Che cosa pensi dell'amicizia? Fai un esempio e spiega la tua posizione.",
     "topic": "gli amici",
     "level": "B1",
     "curated": true,
@@ -4725,7 +4725,7 @@
   },
   {
     "id": "it:speaking:b1e24",
-    "prompt": "Alcune persone pensano che sulla casa si parli più di prima. Cosa ne pensi?",
+    "prompt": "Oggi si parla molto di case e affitti. Cosa ne pensi?",
     "topic": "la casa",
     "level": "B1",
     "curated": true,
@@ -4743,7 +4743,7 @@
   },
   {
     "id": "it:speaking:b1e25",
-    "prompt": "Che consiglio daresti a una persona che si interessa della città?",
+    "prompt": "Una persona vuole trasferirsi nella tua città. Che consiglio le daresti?",
     "topic": "la città",
     "level": "B1",
     "curated": true,
@@ -4761,7 +4761,7 @@
   },
   {
     "id": "it:speaking:b1e26",
-    "prompt": "Parla della campagna. Che ruolo ha nella tua vita, e perché?",
+    "prompt": "Perché sempre più persone si trasferiscono in campagna? Racconta un esempio.",
     "topic": "la campagna",
     "level": "B1",
     "curated": true,
@@ -4779,7 +4779,7 @@
   },
   {
     "id": "it:speaking:b1e27",
-    "prompt": "Descrivi la tua esperienza dei soldi. Che cosa hai imparato?",
+    "prompt": "Racconta un'esperienza che ti ha insegnato qualcosa sui soldi.",
     "topic": "i soldi",
     "level": "B1",
     "curated": true,
@@ -4797,7 +4797,7 @@
   },
   {
     "id": "it:speaking:b1e28",
-    "prompt": "Che cosa pensi del lavoro? Fai un esempio e spiega il tuo punto di vista.",
+    "prompt": "Come è cambiato il lavoro nella tua zona? Racconta un esempio e spiega la tua idea.",
     "topic": "il lavoro",
     "level": "B1",
     "curated": true,
@@ -4815,7 +4815,7 @@
   },
   {
     "id": "it:speaking:b1e29",
-    "prompt": "Alcune persone pensano che sulla disoccupazione si parli più di prima. Cosa ne pensi?",
+    "prompt": "Molti giovani faticano a trovare lavoro. Cosa ne pensi della disoccupazione?",
     "topic": "la disoccupazione",
     "level": "B1",
     "curated": true,
@@ -4833,7 +4833,7 @@
   },
   {
     "id": "it:speaking:b1e30",
-    "prompt": "Che consiglio daresti a una persona che si interessa della formazione?",
+    "prompt": "Un adulto vuole ricominciare a studiare. Che consiglio gli daresti sulla formazione?",
     "topic": "la formazione",
     "level": "B1",
     "curated": true,
@@ -4851,7 +4851,7 @@
   },
   {
     "id": "it:speaking:b1e31",
-    "prompt": "Parla della scuola. Che ruolo ha nella tua vita, e perché?",
+    "prompt": "Che ruolo ha avuto la scuola nella tua vita? Racconta un esempio.",
     "topic": "la scuola",
     "level": "B1",
     "curated": true,
@@ -4869,7 +4869,7 @@
   },
   {
     "id": "it:speaking:b1e32",
-    "prompt": "Descrivi la tua esperienza delle lingue. Che cosa hai imparato?",
+    "prompt": "Racconta un'esperienza che ti ha insegnato qualcosa sulle lingue.",
     "topic": "le lingue",
     "level": "B1",
     "curated": true,
@@ -4887,7 +4887,7 @@
   },
   {
     "id": "it:speaking:b1e33",
-    "prompt": "Che cosa pensi dell'immigrazione? Fai un esempio e spiega il tuo punto di vista.",
+    "prompt": "Quali effetti ha l'immigrazione sulla tua città? Racconta un esempio concreto.",
     "topic": "l'immigrazione",
     "level": "B1",
     "curated": true,
@@ -4905,7 +4905,7 @@
   },
   {
     "id": "it:speaking:b1e34",
-    "prompt": "Alcune persone pensano che sulla diversità si parli più di prima. Cosa ne pensi?",
+    "prompt": "Oggi si parla molto di diversità. Cosa ne pensi?",
     "topic": "la diversità",
     "level": "B1",
     "curated": true,
@@ -4923,7 +4923,7 @@
   },
   {
     "id": "it:speaking:b1e35",
-    "prompt": "Che consiglio daresti a una persona che si interessa delle tradizioni?",
+    "prompt": "Una persona vuole conoscere le tradizioni locali. Cosa le consiglieresti?",
     "topic": "le tradizioni",
     "level": "B1",
     "curated": true,
@@ -4941,7 +4941,7 @@
   },
   {
     "id": "it:speaking:b1e36",
-    "prompt": "Parla delle feste. Che ruolo ha nella tua vita, e perché?",
+    "prompt": "Come sono cambiate le feste nella tua zona? Racconta un episodio.",
     "topic": "le feste",
     "level": "B1",
     "curated": true,
@@ -4959,7 +4959,7 @@
   },
   {
     "id": "it:speaking:b1e37",
-    "prompt": "Descrivi la tua esperienza della gastronomia. Che cosa hai imparato?",
+    "prompt": "Racconta un piatto o un'esperienza gastronomica che ti ha insegnato qualcosa.",
     "topic": "la gastronomia",
     "level": "B1",
     "curated": true,
@@ -4977,7 +4977,7 @@
   },
   {
     "id": "it:speaking:b1e38",
-    "prompt": "Che cosa pensi del clima? Fai un esempio e spiega il tuo punto di vista.",
+    "prompt": "Che cosa pensi del clima che cambia? Fai un esempio e spiega la tua posizione.",
     "topic": "il clima",
     "level": "B1",
     "curated": true,
@@ -4995,7 +4995,7 @@
   },
   {
     "id": "it:speaking:b1e39",
-    "prompt": "Alcune persone pensano che sull'energia si parli più di prima. Cosa ne pensi?",
+    "prompt": "Oggi si parla molto di energia. Cosa ne pensi?",
     "topic": "l'energia",
     "level": "B1",
     "curated": true,
@@ -5013,7 +5013,7 @@
   },
   {
     "id": "it:speaking:b1g1",
-    "prompt": "Proponi cinque idee sulla vita professionale. Da quale inizieresti, e perché?",
+    "prompt": "Proponi cinque modi per migliorare la vita professionale nella tua città. Da quale inizieresti?",
     "topic": "la vita professionale",
     "level": "B1",
     "curated": true,
@@ -5064,7 +5064,7 @@
   },
   {
     "id": "it:speaking:b1g4",
-    "prompt": "Confronta due punti di vista sull'alimentazione. Quale ti convince di più, e perché?",
+    "prompt": "Confronta due modi di mangiare: tradizionale e moderno. Quale ti convince di più?",
     "topic": "l'alimentazione",
     "level": "B1",
     "curated": true,
@@ -5098,7 +5098,7 @@
   },
   {
     "id": "it:speaking:b1g6",
-    "prompt": "Racconta un'esperienza legata ai viaggi. Che cosa hai imparato?",
+    "prompt": "Racconta un viaggio che ti ha cambiato qualcosa. Cosa hai imparato?",
     "topic": "i viaggi",
     "level": "B1",
     "curated": true,
@@ -5115,7 +5115,7 @@
   },
   {
     "id": "it:speaking:b1g7",
-    "prompt": "Immagina di spiegare il turismo a un gruppo scettico. Cosa diresti, e come risponderesti alle obiezioni?",
+    "prompt": "Spiega a un gruppo scettico perché il turismo può aiutare un paese. Rispondi alle obiezioni.",
     "topic": "il turismo",
     "level": "B1",
     "curated": true,
@@ -5132,7 +5132,7 @@
   },
   {
     "id": "it:speaking:b1g8",
-    "prompt": "Devi migliorare la situazione dell'ambiente. Cosa faresti prima, e come misureresti il risultato?",
+    "prompt": "Come ridurresti i rifiuti nel tuo quartiere? Descrivi i primi passi e un modo per misurare il risultato.",
     "topic": "l'ambiente",
     "level": "B1",
     "curated": true,
@@ -5183,7 +5183,7 @@
   },
   {
     "id": "it:speaking:b1g11",
-    "prompt": "Presenta il tuo punto di vista sulla tecnologia. Quali sono i tuoi tre argomenti principali?",
+    "prompt": "Presenta la tua posizione sulla tecnologia in tre argomenti.",
     "topic": "la tecnologia",
     "level": "B1",
     "curated": true,
@@ -5217,7 +5217,7 @@
   },
   {
     "id": "it:speaking:b1g13",
-    "prompt": "Proponi cinque idee sulla vita online. Da quale inizieresti, e perché?",
+    "prompt": "Proponi cinque idee per usare meglio il tempo online. Da quale inizieresti?",
     "topic": "la vita online",
     "level": "B1",
     "curated": true,
@@ -5234,7 +5234,7 @@
   },
   {
     "id": "it:speaking:b1g14",
-    "prompt": "Analizza le cause dei media. Quale è la più importante, e perché?",
+    "prompt": "Analizza le cause della disinformazione. Quale è la più importante?",
     "topic": "i media",
     "level": "B1",
     "curated": true,
@@ -5251,7 +5251,7 @@
   },
   {
     "id": "it:speaking:b1g15",
-    "prompt": "Descrivi il tuo rapporto con la cultura. Che cosa è cambiato per te?",
+    "prompt": "Come è cambiato il tuo modo di vivere la cultura negli anni? Racconta un esempio.",
     "topic": "la cultura",
     "level": "B1",
     "curated": true,
@@ -5268,7 +5268,7 @@
   },
   {
     "id": "it:speaking:b1g16",
-    "prompt": "Confronta due punti di vista sulla musica. Quale ti convince di più, e perché?",
+    "prompt": "Confronta due generi musicali. Quale ti convince di più e perché?",
     "topic": "la musica",
     "level": "B1",
     "curated": true,
@@ -5285,7 +5285,7 @@
   },
   {
     "id": "it:speaking:b1g17",
-    "prompt": "Alcune persone pensano che si dia troppa importanza al cinema. Cosa ne pensi?",
+    "prompt": "Alcune persone pensano che il cinema dia troppa importanza alla spettacolarità. Cosa ne pensi?",
     "topic": "il cinema",
     "level": "B1",
     "curated": true,
@@ -5302,7 +5302,7 @@
   },
   {
     "id": "it:speaking:b1g18",
-    "prompt": "Racconta un'esperienza legata alla lettura. Che cosa hai imparato?",
+    "prompt": "Racconta un libro che ti ha insegnato qualcosa. Cosa hai capito?",
     "topic": "la lettura",
     "level": "B1",
     "curated": true,
@@ -5336,7 +5336,7 @@
   },
   {
     "id": "it:speaking:b1g20",
-    "prompt": "Devi migliorare la situazione del volontariato. Cosa faresti prima, e come misureresti il risultato?",
+    "prompt": "Vuoi aumentare i volontari nel tuo quartiere. Cosa faresti prima e come misureresti il risultato?",
     "topic": "il volontariato",
     "level": "B1",
     "curated": true,
@@ -5370,7 +5370,7 @@
   },
   {
     "id": "it:speaking:b1g22",
-    "prompt": "Organizza un'azione sulla famiglia. Cosa farai prima, e di cosa avrai bisogno?",
+    "prompt": "Organizza una giornata per la tua famiglia. Cosa farai prima e di cosa avrai bisogno?",
     "topic": "la famiglia",
     "level": "B1",
     "curated": true,
@@ -5387,7 +5387,7 @@
   },
   {
     "id": "it:speaking:b1g23",
-    "prompt": "Presenta il tuo punto di vista sugli amici. Quali sono i tuoi tre argomenti principali?",
+    "prompt": "Presenta la tua idea di amicizia in tre argomenti.",
     "topic": "gli amici",
     "level": "B1",
     "curated": true,
@@ -5404,7 +5404,7 @@
   },
   {
     "id": "it:speaking:b1g24",
-    "prompt": "Individua tre problemi della casa. Quale è il più importante, e perché?",
+    "prompt": "Individua tre problemi della tua casa. Quale è il più urgente e perché?",
     "topic": "la casa",
     "level": "B1",
     "curated": true,
@@ -5421,7 +5421,7 @@
   },
   {
     "id": "it:speaking:b1g25",
-    "prompt": "Proponi cinque idee sulla città. Da quale inizieresti, e perché?",
+    "prompt": "Proponi cinque idee per migliorare la tua città. Da quale inizieresti?",
     "topic": "la città",
     "level": "B1",
     "curated": true,
@@ -5438,7 +5438,7 @@
   },
   {
     "id": "it:speaking:b1g26",
-    "prompt": "Analizza le cause della campagna. Quale è la più importante, e perché?",
+    "prompt": "Analizza le cause dello spopolamento delle campagne. Quale è la più importante?",
     "topic": "la campagna",
     "level": "B1",
     "curated": true,
@@ -5472,7 +5472,7 @@
   },
   {
     "id": "it:speaking:b1g28",
-    "prompt": "Confronta due punti di vista sul lavoro. Quale ti convince di più, e perché?",
+    "prompt": "Confronta due modi di lavorare: in ufficio e da casa. Quale ti convince di più?",
     "topic": "il lavoro",
     "level": "B1",
     "curated": true,
@@ -5489,7 +5489,7 @@
   },
   {
     "id": "it:speaking:b1g29",
-    "prompt": "Alcune persone pensano che si dia troppa importanza alla disoccupazione. Cosa ne pensi?",
+    "prompt": "Alcune persone pensano che la disoccupazione sia solo un problema economico. Cosa ne pensi?",
     "topic": "la disoccupazione",
     "level": "B1",
     "curated": true,
@@ -5523,7 +5523,7 @@
   },
   {
     "id": "it:speaking:b1g31",
-    "prompt": "Immagina di spiegare la scuola a un gruppo scettico. Cosa diresti, e come risponderesti alle obiezioni?",
+    "prompt": "Spiega a un gruppo scettico perché la scuola deve cambiare. Rispondi alle obiezioni.",
     "topic": "la scuola",
     "level": "B1",
     "curated": true,
@@ -5540,7 +5540,7 @@
   },
   {
     "id": "it:speaking:b1g32",
-    "prompt": "Devi migliorare la situazione delle lingue. Cosa faresti prima, e come misureresti il risultato?",
+    "prompt": "Vuoi migliorare l'insegnamento delle lingue nella tua scuola. Cosa faresti prima e come misureresti il risultato?",
     "topic": "le lingue",
     "level": "B1",
     "curated": true,
@@ -5574,7 +5574,7 @@
   },
   {
     "id": "it:speaking:b1g34",
-    "prompt": "Organizza un'azione sulla diversità. Cosa farai prima, e di cosa avrai bisogno?",
+    "prompt": "Organizza un evento sulla diversità nel tuo quartiere. Cosa farai prima e di cosa avrai bisogno?",
     "topic": "la diversità",
     "level": "B1",
     "curated": true,
@@ -5591,7 +5591,7 @@
   },
   {
     "id": "it:speaking:b1g35",
-    "prompt": "Presenta il tuo punto di vista sulle tradizioni. Quali sono i tuoi tre argomenti principali?",
+    "prompt": "Presenta la tua posizione sulle tradizioni in tre argomenti.",
     "topic": "le tradizioni",
     "level": "B1",
     "curated": true,
@@ -5608,7 +5608,7 @@
   },
   {
     "id": "it:speaking:b1g36",
-    "prompt": "Individua tre problemi delle feste. Quale è il più importante, e perché?",
+    "prompt": "Individua tre problemi delle feste locali. Quale è il più importante e perché?",
     "topic": "le feste",
     "level": "B1",
     "curated": true,
@@ -5625,7 +5625,7 @@
   },
   {
     "id": "it:speaking:b1g37",
-    "prompt": "Proponi cinque idee sulla gastronomia. Da quale inizieresti, e perché?",
+    "prompt": "Proponi cinque idee per valorizzare la gastronomia locale. Da quale inizieresti?",
     "topic": "la gastronomia",
     "level": "B1",
     "curated": true,
@@ -5642,7 +5642,7 @@
   },
   {
     "id": "it:speaking:b1g38",
-    "prompt": "Analizza le cause del clima. Quale è la più importante, e perché?",
+    "prompt": "Analizza le cause degli eventi climatici estremi. Quale è la più importante?",
     "topic": "il clima",
     "level": "B1",
     "curated": true,
@@ -5659,7 +5659,7 @@
   },
   {
     "id": "it:speaking:b1g39",
-    "prompt": "Descrivi il tuo rapporto con l'energia. Che cosa è cambiato per te?",
+    "prompt": "Descrivi il tuo rapporto con l'energia. Cosa è cambiato negli anni?",
     "topic": "l'energia",
     "level": "B1",
     "curated": true,
@@ -5676,7 +5676,7 @@
   },
   {
     "id": "it:speaking:b1g40",
-    "prompt": "Confronta due punti di vista sull'inquinamento. Quale ti convince di più, e perché?",
+    "prompt": "Confronta due soluzioni all'inquinamento. Quale ti convince di più e perché?",
     "topic": "l'inquinamento",
     "level": "B1",
     "curated": true,
@@ -5710,7 +5710,7 @@
   },
   {
     "id": "it:speaking:b1g42",
-    "prompt": "Racconta un'esperienza legata al digitale. Che cosa hai imparato?",
+    "prompt": "Racconta un'esperienza legata al digitale. Cosa hai imparato?",
     "topic": "il digitale",
     "level": "B1",
     "curated": true,
@@ -5727,7 +5727,7 @@
   },
   {
     "id": "it:speaking:b1g43",
-    "prompt": "Immagina di spiegare la pubblicità a un gruppo scettico. Cosa diresti, e come risponderesti alle obiezioni?",
+    "prompt": "Spiega a un gruppo scettico come funziona la pubblicità. Rispondi alle obiezioni.",
     "topic": "la pubblicità",
     "level": "B1",
     "curated": true,
@@ -5744,7 +5744,7 @@
   },
   {
     "id": "it:speaking:b1g44",
-    "prompt": "Devi migliorare la situazione del consumo. Cosa faresti prima, e come misureresti il risultato?",
+    "prompt": "Vuoi ridurre il consumo nel tuo quartiere. Cosa faresti prima e come misureresti il risultato?",
     "topic": "il consumo",
     "level": "B1",
     "curated": true,

@@ -5153,7 +5153,7 @@
   },
   {
     "id": "it:writing:b1e1",
-    "prompt": "Scrivi un saggio sulla vita professionale. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: il lavoro deve dare sicurezza o soddisfazione? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5177,7 +5177,7 @@
   },
   {
     "id": "it:writing:b1e2",
-    "prompt": "Scrivi un'email a un amico sugli studi universitari. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che sta scegliendo l'università. Racconta la tua esperienza e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5201,7 +5201,7 @@
   },
   {
     "id": "it:writing:b1e3",
-    "prompt": "Scrivi un articolo sulla salute quotidiana. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come mantenere la salute ogni giorno. Indica due problemi e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5225,7 +5225,7 @@
   },
   {
     "id": "it:writing:b1e4",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sull'alimentazione. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un libro o un programma sull'alimentazione. Valuta il messaggio e come è presentato.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5249,7 +5249,7 @@
   },
   {
     "id": "it:writing:b1e5",
-    "prompt": "Scrivi un saggio sullo sport e la salute. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: lo sport fa bene solo al corpo? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5273,7 +5273,7 @@
   },
   {
     "id": "it:writing:b1e6",
-    "prompt": "Scrivi un'email a un amico sui viaggi. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che vuole fare un viaggio lungo. Racconta la tua esperienza e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5297,7 +5297,7 @@
   },
   {
     "id": "it:writing:b1e7",
-    "prompt": "Scrivi un articolo sul turismo. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo sui problemi del turismo di massa. Proponi una soluzione concreta.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5321,7 +5321,7 @@
   },
   {
     "id": "it:writing:b1e8",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sull'ambiente. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un film o un libro sull'ambiente. Valuta il messaggio e la presentazione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5345,7 +5345,7 @@
   },
   {
     "id": "it:writing:b1e9",
-    "prompt": "Scrivi un saggio sulla raccolta differenziata. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: la raccolta differenziata funziona davvero? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5369,7 +5369,7 @@
   },
   {
     "id": "it:writing:b1e10",
-    "prompt": "Scrivi un'email a un amico sui trasporti. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che vuole lasciare l'auto. Racconta come ti muovi tu e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5393,7 +5393,7 @@
   },
   {
     "id": "it:writing:b1e11",
-    "prompt": "Scrivi un articolo sulla tecnologia. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come la tecnologia cambia il lavoro. Indica un problema e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5417,7 +5417,7 @@
   },
   {
     "id": "it:writing:b1e12",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sui social network. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un documentario sui social network. Quale immagine della rete offre e quanto è convincente?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5441,7 +5441,7 @@
   },
   {
     "id": "it:writing:b1e13",
-    "prompt": "Scrivi un saggio sulla vita online. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: la vita online ci avvicina o ci allontana? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5465,7 +5465,7 @@
   },
   {
     "id": "it:writing:b1e14",
-    "prompt": "Scrivi un'email a un amico sui media. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che non si fida dei media. Spiega come ti informi e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5489,7 +5489,7 @@
   },
   {
     "id": "it:writing:b1e15",
-    "prompt": "Scrivi un articolo sulla cultura. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come rendere la cultura più accessibile. Indica due problemi e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5513,7 +5513,7 @@
   },
   {
     "id": "it:writing:b1e16",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sulla musica. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un concerto o un album. Valuta il messaggio e come è presentato.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5537,7 +5537,7 @@
   },
   {
     "id": "it:writing:b1e17",
-    "prompt": "Scrivi un saggio sul cinema. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: il cinema deve divertire o far pensare? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5561,7 +5561,7 @@
   },
   {
     "id": "it:writing:b1e18",
-    "prompt": "Scrivi un'email a un amico sulla lettura. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che ha smesso di leggere. Racconta un libro che ti ha riavvicinato alla lettura e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5585,7 +5585,7 @@
   },
   {
     "id": "it:writing:b1e19",
-    "prompt": "Scrivi un articolo sulle attività del tempo libero. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come il tempo libero è cambiato negli ultimi anni. Indica un problema e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5609,7 +5609,7 @@
   },
   {
     "id": "it:writing:b1e20",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sul volontariato. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un progetto di volontariato. Valuta i punti forti e i limiti.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5633,7 +5633,7 @@
   },
   {
     "id": "it:writing:b1e21",
-    "prompt": "Scrivi un saggio sulla vita associativa. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: è importante partecipare alla vita del quartiere? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5657,7 +5657,7 @@
   },
   {
     "id": "it:writing:b1e22",
-    "prompt": "Scrivi un'email a un amico sulla famiglia. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che vive lontano dalla famiglia. Racconta come mantieni i contatti e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5681,7 +5681,7 @@
   },
   {
     "id": "it:writing:b1e23",
-    "prompt": "Scrivi un articolo sugli amici. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come coltivare le amicizie da adulti. Indica due problemi e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5705,7 +5705,7 @@
   },
   {
     "id": "it:writing:b1e24",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sulla casa. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un libro o un programma sulla casa. Valuta il messaggio e la presentazione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5729,7 +5729,7 @@
   },
   {
     "id": "it:writing:b1e25",
-    "prompt": "Scrivi un saggio sulla città. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: è meglio vivere in centro o in periferia? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5753,7 +5753,7 @@
   },
   {
     "id": "it:writing:b1e26",
-    "prompt": "Scrivi un'email a un amico sulla campagna. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che vuole trasferirsi in campagna. Racconta la tua esperienza e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5777,7 +5777,7 @@
   },
   {
     "id": "it:writing:b1e27",
-    "prompt": "Scrivi un articolo sui soldi. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come gestire i soldi in famiglia. Indica due problemi e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5801,7 +5801,7 @@
   },
   {
     "id": "it:writing:b1e28",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sul lavoro. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un libro o un film sul lavoro. Valuta il messaggio e la presentazione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5825,7 +5825,7 @@
   },
   {
     "id": "it:writing:b1e29",
-    "prompt": "Scrivi un saggio sulla disoccupazione. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: chi deve aiutare chi perde il lavoro? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5849,7 +5849,7 @@
   },
   {
     "id": "it:writing:b1e30",
-    "prompt": "Scrivi un'email a un amico sulla formazione. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che vuole ricominciare a studiare. Racconta la tua esperienza e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5873,7 +5873,7 @@
   },
   {
     "id": "it:writing:b1e31",
-    "prompt": "Scrivi un articolo sulla scuola. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su cosa manca alla scuola di oggi. Indica due problemi e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5897,7 +5897,7 @@
   },
   {
     "id": "it:writing:b1e32",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sulle lingue. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un corso o un'app per imparare le lingue. Valuta i punti forti e i limiti.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5921,7 +5921,7 @@
   },
   {
     "id": "it:writing:b1e33",
-    "prompt": "Scrivi un saggio sull'immigrazione. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: come cambia un quartiere con l'immigrazione? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5945,7 +5945,7 @@
   },
   {
     "id": "it:writing:b1e34",
-    "prompt": "Scrivi un'email a un amico sulla diversità. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che ha dubbi sulla diversità. Spiega la tua posizione e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5969,7 +5969,7 @@
   },
   {
     "id": "it:writing:b1e35",
-    "prompt": "Scrivi un articolo sulle tradizioni. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come mantenere vive le tradizioni. Indica due problemi e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5993,7 +5993,7 @@
   },
   {
     "id": "it:writing:b1e36",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sulle feste. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci una festa o un documentario sulle feste. Valuta il messaggio e la presentazione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6017,7 +6017,7 @@
   },
   {
     "id": "it:writing:b1e37",
-    "prompt": "Scrivi un saggio sulla gastronomia. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: la cucina locale deve restare uguale o cambiare? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6041,7 +6041,7 @@
   },
   {
     "id": "it:writing:b1e38",
-    "prompt": "Scrivi un'email a un amico sul clima. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che non crede nel cambiamento climatico. Spiega le tue ragioni e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6065,7 +6065,7 @@
   },
   {
     "id": "it:writing:b1e39",
-    "prompt": "Scrivi un articolo sull'energia. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come risparmiare energia in casa. Indica due problemi e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6089,7 +6089,7 @@
   },
   {
     "id": "it:writing:b1e40",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sull'inquinamento. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un libro o un documentario sull'inquinamento. Valuta il messaggio e la presentazione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6113,7 +6113,7 @@
   },
   {
     "id": "it:writing:b1e41",
-    "prompt": "Scrivi un saggio sulla mobilità. Presenta due punti di vista e dai la tua opinione.",
+    "prompt": "Scrivi un saggio: le città devono limitare le auto? Presenta due punti di vista e la tua opinione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6137,7 +6137,7 @@
   },
   {
     "id": "it:writing:b1e42",
-    "prompt": "Scrivi un'email a un amico sul digitale. Spiega il tuo punto di vista e fai due domande.",
+    "prompt": "Scrivi a un amico che vuole proteggere i suoi dati. Racconta cosa fai tu e fagli due domande.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6161,7 +6161,7 @@
   },
   {
     "id": "it:writing:b1e43",
-    "prompt": "Scrivi un articolo sulla pubblicità. Spiega i problemi e proponi una soluzione.",
+    "prompt": "Scrivi un articolo su come difendersi dalla pubblicità ingannevole. Indica due problemi e proponi una soluzione.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6185,7 +6185,7 @@
   },
   {
     "id": "it:writing:b1e44",
-    "prompt": "Scrivi la recensione di un libro, di un film o di una trasmissione sul consumo. Valuta il messaggio e la presentazione.",
+    "prompt": "Recensisci un'iniziativa contro lo spreco. Funziona davvero o resta un gesto simbolico?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6209,7 +6209,7 @@
   },
   {
     "id": "it:writing:b1g1",
-    "prompt": "Descrivi l'evoluzione della vita professionale nel tuo paese. Che cosa è cambiato, e perché?",
+    "prompt": "Come sono cambiate le professioni nel tuo paese negli ultimi anni? Fai un esempio.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6255,7 +6255,7 @@
   },
   {
     "id": "it:writing:b1g3",
-    "prompt": "Scrivi un testo informativo sulla salute quotidiana per gli abitanti del tuo quartiere. Dai le informazioni essenziali.",
+    "prompt": "Scrivi un testo informativo sui servizi sanitari del quartiere. Indica dove andare e chi contattare.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6278,7 +6278,7 @@
   },
   {
     "id": "it:writing:b1g4",
-    "prompt": "Scrivi un testo per convincere i vicini a interessarsi all'alimentazione. Porta tre ragioni e rispondi a un'obiezione.",
+    "prompt": "Scrivi un testo per convincere i vicini a mangiare più prodotti locali. Porta tre ragioni e rispondi a un'obiezione.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6324,7 +6324,7 @@
   },
   {
     "id": "it:writing:b1g6",
-    "prompt": "Scrivi una guida pratica per gestire meglio i viaggi. Usa passaggi chiari.",
+    "prompt": "Scrivi una guida pratica per organizzare un viaggio con poco budget. Usa passaggi chiari.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6347,7 +6347,7 @@
   },
   {
     "id": "it:writing:b1g7",
-    "prompt": "Riassumi in poche frasi gli argomenti a favore e contro turismo.",
+    "prompt": "Riassumi in poche frasi gli argomenti a favore e contro il turismo nella tua zona.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6370,7 +6370,7 @@
   },
   {
     "id": "it:writing:b1g8",
-    "prompt": "Scrivi una recensione sull'ambiente. Valuta i punti forti e i limiti.",
+    "prompt": "Recensisci un'iniziativa ecologica del tuo quartiere. Valuta i punti forti e i limiti.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6393,7 +6393,7 @@
   },
   {
     "id": "it:writing:b1g9",
-    "prompt": "Scrivi un messaggio a un amico sulla raccolta differenziata. Spiega la tua opinione e invitalo a rispondere.",
+    "prompt": "Scrivi a un amico cosa ti ha spinto a separare i rifiuti. Chiedigli cosa ne pensa.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6416,7 +6416,7 @@
   },
   {
     "id": "it:writing:b1g10",
-    "prompt": "Scrivi un messaggio formale sui trasporti. Presenta la richiesta e giustificala.",
+    "prompt": "Scrivi al comune per chiedere più corse degli autobus. Presenta la richiesta e giustificala.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6439,7 +6439,7 @@
   },
   {
     "id": "it:writing:b1g11",
-    "prompt": "Scrivi una breve scena in cui due persone discutono della tecnologia senza essere d'accordo.",
+    "prompt": "Scrivi una scena in cui due colleghi discutono dell'uso della tecnologia al lavoro. Mostra le due posizioni.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6462,7 +6462,7 @@
   },
   {
     "id": "it:writing:b1g12",
-    "prompt": "Scrivi una pagina di diario sul tuo rapporto con i social network. Che cosa hai capito di te?",
+    "prompt": "Scrivi una pagina di diario su come i social network cambiano il tuo umore. Cosa hai capito di te?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6485,7 +6485,7 @@
   },
   {
     "id": "it:writing:b1g13",
-    "prompt": "Descrivi l'evoluzione della vita online nel tuo paese. Che cosa è cambiato, e perché?",
+    "prompt": "Come è cambiato il modo di comunicare online nel tuo paese? Fai un esempio.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6508,7 +6508,7 @@
   },
   {
     "id": "it:writing:b1g14",
-    "prompt": "Racconta un'esperienza legata ai media. Che cosa hai imparato?",
+    "prompt": "Racconta una notizia che ti ha fatto dubitare di una fonte. Cosa hai capito?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6531,7 +6531,7 @@
   },
   {
     "id": "it:writing:b1g15",
-    "prompt": "Scrivi un testo informativo sulla cultura per gli abitanti del tuo quartiere. Dai le informazioni essenziali.",
+    "prompt": "Scrivi un testo informativo sugli eventi culturali del quartiere. Dai le informazioni essenziali.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6554,7 +6554,7 @@
   },
   {
     "id": "it:writing:b1g16",
-    "prompt": "Scrivi un testo per convincere i vicini a interessarsi alla musica. Porta tre ragioni e rispondi a un'obiezione.",
+    "prompt": "Scrivi un testo per convincere i vicini a sostenere la scuola di musica. Porta tre ragioni e rispondi a un'obiezione.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6600,7 +6600,7 @@
   },
   {
     "id": "it:writing:b1g18",
-    "prompt": "Scrivi una guida pratica per gestire meglio la lettura. Usa passaggi chiari.",
+    "prompt": "Scrivi una guida pratica per leggere più spesso. Usa passaggi chiari.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6646,7 +6646,7 @@
   },
   {
     "id": "it:writing:b1g20",
-    "prompt": "Scrivi una recensione sul volontariato. Valuta i punti forti e i limiti.",
+    "prompt": "Racconta un'esperienza di volontariato e spiega cosa ha funzionato e cosa no.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6669,7 +6669,7 @@
   },
   {
     "id": "it:writing:b1g21",
-    "prompt": "Scrivi un messaggio a un amico sulla vita associativa. Spiega la tua opinione e invitalo a rispondere.",
+    "prompt": "Scrivi a un amico perché hai iniziato a partecipare alla vita del quartiere. Chiedigli se partecipa anche lui.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6692,7 +6692,7 @@
   },
   {
     "id": "it:writing:b1g22",
-    "prompt": "Scrivi un messaggio formale sulla famiglia. Presenta la richiesta e giustificala.",
+    "prompt": "Scrivi all'amministrazione per chiedere uno spazio per le famiglie. Presenta la richiesta e giustificala.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6715,7 +6715,7 @@
   },
   {
     "id": "it:writing:b1g23",
-    "prompt": "Scrivi una breve scena in cui due persone discutono degli amici senza essere d'accordo.",
+    "prompt": "Scrivi una scena in cui due amici discutono di un favore difficile. Mostra le due posizioni.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6738,7 +6738,7 @@
   },
   {
     "id": "it:writing:b1g24",
-    "prompt": "Scrivi una pagina di diario sul tuo rapporto con la casa. Che cosa hai capito di te?",
+    "prompt": "Scrivi una pagina di diario su cosa significa casa per te. Cosa hai capito di te?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6761,7 +6761,7 @@
   },
   {
     "id": "it:writing:b1g25",
-    "prompt": "Descrivi l'evoluzione della città nel tuo paese. Che cosa è cambiato, e perché?",
+    "prompt": "Descrivi come è cambiata la tua città negli ultimi dieci anni. Cosa è cambiato e perché?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6784,7 +6784,7 @@
   },
   {
     "id": "it:writing:b1g26",
-    "prompt": "Racconta un'esperienza legata alla campagna. Che cosa hai imparato?",
+    "prompt": "Racconta un'esperienza in campagna che ti ha insegnato qualcosa. Cosa hai imparato?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6807,7 +6807,7 @@
   },
   {
     "id": "it:writing:b1g27",
-    "prompt": "Scrivi un testo informativo sui soldi per gli abitanti del tuo quartiere. Dai le informazioni essenziali.",
+    "prompt": "Scrivi un testo informativo su come aprire un conto in banca. Indica i documenti e i passaggi.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6830,7 +6830,7 @@
   },
   {
     "id": "it:writing:b1g28",
-    "prompt": "Scrivi un testo per convincere i vicini a interessarsi al lavoro. Porta tre ragioni e rispondi a un'obiezione.",
+    "prompt": "Scrivi un testo per convincere i vicini a sostenere le imprese locali. Porta tre ragioni e rispondi a un'obiezione.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6876,7 +6876,7 @@
   },
   {
     "id": "it:writing:b1g30",
-    "prompt": "Scrivi una guida pratica per gestire meglio la formazione. Usa passaggi chiari.",
+    "prompt": "Scrivi una guida pratica per scegliere un corso. Usa passaggi chiari.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6899,7 +6899,7 @@
   },
   {
     "id": "it:writing:b1g31",
-    "prompt": "Riassumi in poche frasi gli argomenti a favore e contro scuola.",
+    "prompt": "Riassumi in poche frasi gli argomenti a favore e contro la scuola a tempo pieno.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6922,7 +6922,7 @@
   },
   {
     "id": "it:writing:b1g32",
-    "prompt": "Scrivi una recensione sulle lingue. Valuta i punti forti e i limiti.",
+    "prompt": "Confronta due metodi per imparare le lingue: quale preferisci e perché?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6945,7 +6945,7 @@
   },
   {
     "id": "it:writing:b1g33",
-    "prompt": "Scrivi un messaggio a un amico sull'immigrazione. Spiega la tua opinione e invitalo a rispondere.",
+    "prompt": "Scrivi a un amico come l'immigrazione ha cambiato il tuo quartiere. Chiedigli cosa ne pensa.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6968,7 +6968,7 @@
   },
   {
     "id": "it:writing:b1g34",
-    "prompt": "Scrivi un messaggio formale sulla diversità. Presenta la richiesta e giustificala.",
+    "prompt": "Scrivi al comune per proporre un evento sulla diversità. Presenta la richiesta e giustificala.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6991,7 +6991,7 @@
   },
   {
     "id": "it:writing:b1g35",
-    "prompt": "Scrivi una breve scena in cui due persone discutono delle tradizioni senza essere d'accordo.",
+    "prompt": "Scrivi una scena in cui due persone discutono di una tradizione locale. Mostra le due posizioni.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7014,7 +7014,7 @@
   },
   {
     "id": "it:writing:b1g36",
-    "prompt": "Scrivi una pagina di diario sul tuo rapporto con le feste. Che cosa hai capito di te?",
+    "prompt": "Scrivi una pagina di diario su una festa che ti ha deluso. Cosa hai capito di te?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7037,7 +7037,7 @@
   },
   {
     "id": "it:writing:b1g37",
-    "prompt": "Descrivi l'evoluzione della gastronomia nel tuo paese. Che cosa è cambiato, e perché?",
+    "prompt": "Descrivi come è cambiata la gastronomia nel tuo paese. Cosa è cambiato e perché?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7060,7 +7060,7 @@
   },
   {
     "id": "it:writing:b1g38",
-    "prompt": "Racconta un'esperienza legata al clima. Che cosa hai imparato?",
+    "prompt": "Racconta un'esperienza legata a un evento climatico. Cosa hai imparato?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7083,7 +7083,7 @@
   },
   {
     "id": "it:writing:b1g39",
-    "prompt": "Scrivi un testo informativo sull'energia per gli abitanti del tuo quartiere. Dai le informazioni essenziali.",
+    "prompt": "Scrivi un testo informativo su come risparmiare energia per gli abitanti del quartiere. Dai le informazioni essenziali.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7106,7 +7106,7 @@
   },
   {
     "id": "it:writing:b1g40",
-    "prompt": "Scrivi un testo per convincere i vicini a interessarsi all'inquinamento. Porta tre ragioni e rispondi a un'obiezione.",
+    "prompt": "Scrivi un testo per convincere i vicini a ridurre i rifiuti. Porta tre ragioni e rispondi a un'obiezione.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7152,7 +7152,7 @@
   },
   {
     "id": "it:writing:b1g42",
-    "prompt": "Scrivi una guida pratica per gestire meglio il digitale. Usa passaggi chiari.",
+    "prompt": "Scrivi una guida pratica per proteggere i dati personali. Usa passaggi chiari.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7198,7 +7198,7 @@
   },
   {
     "id": "it:writing:b1g44",
-    "prompt": "Scrivi una recensione sul consumo. Valuta i punti forti e i limiti.",
+    "prompt": "Recensisci un'iniziativa contro lo spreco. Valuta i punti forti e i limiti.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7221,7 +7221,7 @@
   },
   {
     "id": "it:writing:b1g45",
-    "prompt": "Scrivi un messaggio a un amico sul tempo libero. Spiega la tua opinione e invitalo a rispondere.",
+    "prompt": "Scrivi a un amico come è cambiato il tuo tempo libero. Chiedigli cosa fa lui.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7244,7 +7244,7 @@
   },
   {
     "id": "it:writing:b1g46",
-    "prompt": "Scrivi un messaggio formale sul sonno. Presenta la richiesta e giustificala.",
+    "prompt": "Scrivi al condominio per chiedere più silenzio di notte. Presenta la richiesta e giustificala.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7267,7 +7267,7 @@
   },
   {
     "id": "it:writing:b1g47",
-    "prompt": "Scrivi una breve scena in cui due persone discutono dello stress senza essere d'accordo.",
+    "prompt": "Scrivi una scena in cui due colleghi discutono dello stress al lavoro. Mostra le due posizioni.",
     "level": "B1",
     "curated": true,
     "track": "general",
