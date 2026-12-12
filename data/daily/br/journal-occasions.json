@@ -1,260 +1,10 @@
 [
   {
-    "id": "br:journal:occasion:monday",
+    "id": "br:journal:occasion:monday:1",
     "occasion": "monday",
     "occasionLabel": "Lun",
     "level": "all",
     "prompt": "Deizlevr, hiziv eo Lun. Petra a fell din eus ar sizhun-mañ?",
-    "follow_ups": [
-      "Petra a fell din derc'hel eus an dra-mañ?",
-      "Penaos en em santis?",
-      "Petra a lavarfen d'ur mignon?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:friday",
-    "occasion": "friday",
-    "occasionLabel": "Gwener",
-    "level": "all",
-    "prompt": "Deizlevr, hiziv eo Gwener. Petra a yeas mat ar sizhun-mañ, ha petra a fell din lezel war-lerc'h?",
-    "follow_ups": [
-      "Petra zo cheñchet en doare ma welan an dra-se?",
-      "Petra zo souezhet ac'hanon?",
-      "Petra a fell din amprouiñ da c'houde?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:saturday",
-    "occasion": "saturday",
-    "occasionLabel": "Sadorn",
-    "level": "all",
-    "prompt": "Deizlevr, hiziv eo Sadorn. Petra am eus graet hiziv, ha penaos en em santan?",
-    "follow_ups": [
-      "Peseurt lodenn zo pouezusañ evidon?",
-      "Petra a fell din derc'hel eus an dra-se?",
-      "Petra a rafen disheñvel ar wech a zeu?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:sunday",
-    "occasion": "sunday",
-    "occasionLabel": "Sul",
-    "level": "all",
-    "prompt": "Deizlevr, hiziv eo Sul. Petra a c'hortozan gant imor ar sizhun a zeu?",
-    "follow_ups": [
-      "Petra a rafen en un doare all?",
-      "Peseurt munud a fell din derc'hel?",
-      "Penaos eo liammet se ouzh ma sizhun?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:month_start",
-    "occasion": "month_start",
-    "occasionLabel": "derou ar miz",
-    "level": "all",
-    "prompt": "Deizlevr, ur miz nevez a grog. Petra a fell din ober ar miz-mañ?",
-    "follow_ups": [
-      "Petra a lavarfen d'un den a sant ar memes tra?",
-      "Peseurt munud bihan ne fell ket din ankounac'haat?",
-      "Petra a fell din kompren gwelloc'h?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:month_end",
-    "occasion": "month_end",
-    "occasionLabel": "diwezh ar miz",
-    "level": "all",
-    "prompt": "Deizlevr, ar miz a zo o vont da benn. Petra am eus desket, ha petra a fell din echuiñ?",
-    "follow_ups": [
-      "Penaos en em santis?",
-      "Petra a lavarfen d'ur mignon?",
-      "Petra a fell din kas ganin warc'hoazh?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:year_start",
-    "occasion": "year_start",
-    "occasionLabel": "derou ar bloaz",
-    "level": "all",
-    "prompt": "Deizlevr, ur bloaz nevez a grog. Petra a esperan evit ar bloaz-mañ?",
-    "follow_ups": [
-      "Petra zo souezhet ac'hanon?",
-      "Petra a fell din amprouiñ da c'houde?",
-      "Gant piv e c'hellfen komz diwar-benn se?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:year_end",
-    "occasion": "year_end",
-    "occasionLabel": "diwezh ar bloaz",
-    "level": "all",
-    "prompt": "Deizlevr, ar bloaz a zo o vont da benn. Petra a fell din derc'hel, ha petra a fell din lezel war-lerc'h?",
-    "follow_ups": [
-      "Petra a fell din derc'hel eus an dra-se?",
-      "Petra a rafen disheñvel ar wech a zeu?",
-      "Eus petra on trugarekaat hiziv?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:spring_start",
-    "occasion": "spring_start",
-    "occasionLabel": "derou an nevez-amzer",
-    "level": "all",
-    "prompt": "Deizlevr, an nevez-amzer a grog. Petra a seblant nevez em buhez?",
-    "follow_ups": [
-      "Peseurt munud a fell din derc'hel?",
-      "Penaos eo liammet se ouzh ma sizhun?",
-      "Petra a fell din lezel da vont?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:spring_end",
-    "occasion": "spring_end",
-    "occasionLabel": "diwezh an nevez-amzer",
-    "level": "all",
-    "prompt": "Deizlevr, an nevez-amzer a zo o vont da benn. Petra am eus karet, ha petra a fell din kas ganin d'an hañv?",
-    "follow_ups": [
-      "Peseurt munud bihan ne fell ket din ankounac'haat?",
-      "Petra a fell din kompren gwelloc'h?",
-      "Petra a zeskan diwar ma fenn?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Enskrivadenn deizlevr",
-    "genre": "Deizlevr",
-    "checklist": [
-      "Skrivet em eus en unan eus ar cʼhentañ gour.",
-      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
-      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
-    ]
-  },
-  {
-    "id": "br:journal:occasion:summer_start",
-    "occasion": "summer_start",
-    "occasionLabel": "derou an hañv",
-    "level": "all",
-    "prompt": "Deizlevr, an hañv a grog. Petra a fell din ober en deizioù tomm?",
     "follow_ups": [
       "Petra a lavarfen d'ur mignon?",
       "Petra a fell din kas ganin warc'hoazh?",
@@ -275,11 +25,61 @@
     ]
   },
   {
-    "id": "br:journal:occasion:summer_end",
-    "occasion": "summer_end",
-    "occasionLabel": "diwezh an hañv",
+    "id": "br:journal:occasion:monday:2",
+    "occasion": "monday",
+    "occasionLabel": "Lun",
     "level": "all",
-    "prompt": "Deizlevr, an hañv a zo o vont da benn. Petra eo ar pep gwellañ, ha petra a fell din derc'hel?",
+    "prompt": "Deizlevr, hiziv eo Lun. Petra a fell din eus ar sizhun-mañ? Petra a lavarfen d'ur mignon?",
+    "follow_ups": [
+      "Petra a lavarfen d'ur mignon diwar-benn se?",
+      "Petra zo cheñchet en doare ma welan an dra-se?",
+      "Petra zo souezhet ac'hanon?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:monday:3",
+    "occasion": "monday",
+    "occasionLabel": "Lun",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Lun. Petra a fell din eus ar sizhun-mañ? Petra a fell din kas ganin warc'hoazh?",
+    "follow_ups": [
+      "Petra zo souezhet ac'hanon?",
+      "Petra a fell din amprouiñ da c'houde?",
+      "Gant piv e c'hellfen komz diwar-benn se?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:friday:1",
+    "occasion": "friday",
+    "occasionLabel": "Gwener",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Gwener. Petra a yeas mat ar sizhun-mañ, ha petra a fell din lezel war-lerc'h?",
     "follow_ups": [
       "Petra a fell din amprouiñ da c'houde?",
       "Gant piv e c'hellfen komz diwar-benn se?",
@@ -300,11 +100,61 @@
     ]
   },
   {
-    "id": "br:journal:occasion:autumn_start",
-    "occasion": "autumn_start",
-    "occasionLabel": "derou an diskar-amzer",
+    "id": "br:journal:occasion:friday:2",
+    "occasion": "friday",
+    "occasionLabel": "Gwener",
     "level": "all",
-    "prompt": "Deizlevr, an diskar-amzer a grog. Petra a cheñch en-dro din?",
+    "prompt": "Deizlevr, hiziv eo Gwener. Petra a yeas mat ar sizhun-mañ, ha petra a fell din lezel war-lerc'h? Petra a fell din cheñch ar wech a zeu?",
+    "follow_ups": [
+      "Petra a fell din cheñch ar wech a zeu?",
+      "Peseurt lodenn zo pouezusañ evidon?",
+      "Petra a fell din derc'hel eus an dra-se?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:friday:3",
+    "occasion": "friday",
+    "occasionLabel": "Gwener",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Gwener. Petra a yeas mat ar sizhun-mañ, ha petra a fell din lezel war-lerc'h? Peseurt lodenn zo pouezusañ evidon?",
+    "follow_ups": [
+      "Petra a fell din derc'hel eus an dra-se?",
+      "Petra a rafen disheñvel ar wech a zeu?",
+      "Eus petra on trugarekaat hiziv?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:saturday:1",
+    "occasion": "saturday",
+    "occasionLabel": "Sadorn",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Sadorn. Petra am eus graet hiziv, ha penaos en em santan?",
     "follow_ups": [
       "Petra a rafen disheñvel ar wech a zeu?",
       "Eus petra on trugarekaat hiziv?",
@@ -325,11 +175,61 @@
     ]
   },
   {
-    "id": "br:journal:occasion:autumn_end",
-    "occasion": "autumn_end",
-    "occasionLabel": "diwezh an diskar-amzer",
+    "id": "br:journal:occasion:saturday:2",
+    "occasion": "saturday",
+    "occasionLabel": "Sadorn",
     "level": "all",
-    "prompt": "Deizlevr, an diskar-amzer a zo o vont da benn. Eus petra on trugarekaat a-raok ar goañv?",
+    "prompt": "Deizlevr, hiziv eo Sadorn. Petra am eus graet hiziv, ha penaos en em santan? Peseurt munud a fell din derc'hel?",
+    "follow_ups": [
+      "Petra am eus desket diwar ma fenn?",
+      "Petra a rafen en un doare all?",
+      "Peseurt munud a fell din derc'hel?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:saturday:3",
+    "occasion": "saturday",
+    "occasionLabel": "Sadorn",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Sadorn. Petra am eus graet hiziv, ha penaos en em santan? Penaos eo liammet se ouzh ma sizhun?",
+    "follow_ups": [
+      "Peseurt munud a fell din derc'hel?",
+      "Penaos eo liammet se ouzh ma sizhun?",
+      "Petra a fell din lezel da vont?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:sunday:1",
+    "occasion": "sunday",
+    "occasionLabel": "Sul",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Sul. Petra a c'hortozan gant imor ar sizhun a zeu?",
     "follow_ups": [
       "Penaos eo liammet se ouzh ma sizhun?",
       "Petra a fell din lezel da vont?",
@@ -350,11 +250,61 @@
     ]
   },
   {
-    "id": "br:journal:occasion:winter_start",
-    "occasion": "winter_start",
-    "occasionLabel": "derou ar goañv",
+    "id": "br:journal:occasion:sunday:2",
+    "occasion": "sunday",
+    "occasionLabel": "Sul",
     "level": "all",
-    "prompt": "Deizlevr, ar goañv a grog. Petra a fell din ober er mizioù sioul?",
+    "prompt": "Deizlevr, hiziv eo Sul. Petra a c'hortozan gant imor ar sizhun a zeu? Petra a zeskan diwar ma fenn?",
+    "follow_ups": [
+      "Petra en deus lakaet ac'hanon da c'hoarzhin?",
+      "Petra a lavarfen d'un den a sant ar memes tra?",
+      "Peseurt munud bihan ne fell ket din ankounac'haat?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:sunday:3",
+    "occasion": "sunday",
+    "occasionLabel": "Sul",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Sul. Petra a c'hortozan gant imor ar sizhun a zeu? Petra a fell din derc'hel eus an dra-mañ?",
+    "follow_ups": [
+      "Peseurt munud bihan ne fell ket din ankounac'haat?",
+      "Petra a fell din kompren gwelloc'h?",
+      "Petra a zeskan diwar ma fenn?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:month_start:1",
+    "occasion": "month_start",
+    "occasionLabel": "derou ar miz",
+    "level": "all",
+    "prompt": "Deizlevr, ur miz nevez a grog. Petra a fell din ober ar miz-mañ?",
     "follow_ups": [
       "Petra a fell din kompren gwelloc'h?",
       "Petra a zeskan diwar ma fenn?",
@@ -375,11 +325,11 @@
     ]
   },
   {
-    "id": "br:journal:occasion:winter_end",
-    "occasion": "winter_end",
-    "occasionLabel": "diwezh ar goañv",
+    "id": "br:journal:occasion:month_end:1",
+    "occasion": "month_end",
+    "occasionLabel": "diwezh ar miz",
     "level": "all",
-    "prompt": "Deizlevr, ar goañv a zo o vont da benn. Petra on prest da lezel war-lerc'h?",
+    "prompt": "Deizlevr, ar miz a zo o vont da benn. Petra am eus desket, ha petra a fell din echuiñ?",
     "follow_ups": [
       "Petra a fell din kas ganin warc'hoazh?",
       "Petra a lavarfen d'ur mignon diwar-benn se?",
@@ -400,11 +350,11 @@
     ]
   },
   {
-    "id": "br:journal:occasion:halloween",
-    "occasion": "halloween",
-    "occasionLabel": "Halloween",
+    "id": "br:journal:occasion:year_start:1",
+    "occasion": "year_start",
+    "occasionLabel": "derou ar bloaz",
     "level": "all",
-    "prompt": "Deizlevr, hiziv eo Halloween. Peseurt aon a fell din talañ outañ, pe peseurt eñvorenn a laka ac'hanon da c'hoarzhin?",
+    "prompt": "Deizlevr, ur bloaz nevez a grog. Petra a esperan evit ar bloaz-mañ?",
     "follow_ups": [
       "Gant piv e c'hellfen komz diwar-benn se?",
       "Petra a fell din cheñch ar wech a zeu?",
@@ -425,11 +375,11 @@
     ]
   },
   {
-    "id": "br:journal:occasion:christmas",
-    "occasion": "christmas",
-    "occasionLabel": "Nedeleg",
+    "id": "br:journal:occasion:year_end:1",
+    "occasion": "year_end",
+    "occasionLabel": "diwezh ar bloaz",
     "level": "all",
-    "prompt": "Deizlevr, hiziv eo Nedeleg. Da biv a fell din trugarekaat, ha petra a ra deiz ispisial?",
+    "prompt": "Deizlevr, ar bloaz a zo o vont da benn. Petra a fell din derc'hel, ha petra a fell din lezel war-lerc'h?",
     "follow_ups": [
       "Eus petra on trugarekaat hiziv?",
       "Petra am eus desket diwar ma fenn?",
@@ -450,11 +400,11 @@
     ]
   },
   {
-    "id": "br:journal:occasion:valentines",
-    "occasion": "valentines",
-    "occasionLabel": "Gouel Sant-Valentin",
+    "id": "br:journal:occasion:spring_start:1",
+    "occasion": "spring_start",
+    "occasionLabel": "derou an nevez-amzer",
     "level": "all",
-    "prompt": "Deizlevr, hiziv eo Gouel Sant-Valentin. Piv pe petra a garan, ha penaos e tiskouezan?",
+    "prompt": "Deizlevr, an nevez-amzer a grog. Petra a seblant nevez em buhez?",
     "follow_ups": [
       "Petra a fell din lezel da vont?",
       "Petra en deus lakaet ac'hanon da c'hoarzhin?",
@@ -475,15 +425,790 @@
     ]
   },
   {
-    "id": "br:journal:occasion:new_years_eve",
+    "id": "br:journal:occasion:spring_start:2",
+    "occasion": "spring_start",
+    "occasionLabel": "derou an nevez-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an nevez-amzer a grog. Petra a seblant nevez em buhez? Peseurt lodenn zo pouezusañ evidon?",
+    "follow_ups": [
+      "Petra a lavarfen d'un den a sant ar memes tra?",
+      "Peseurt munud bihan ne fell ket din ankounac'haat?",
+      "Petra a fell din kompren gwelloc'h?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:spring_start:3",
+    "occasion": "spring_start",
+    "occasionLabel": "derou an nevez-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an nevez-amzer a grog. Petra a seblant nevez em buhez? Petra a fell din derc'hel eus an dra-se?",
+    "follow_ups": [
+      "Petra a fell din kompren gwelloc'h?",
+      "Petra a zeskan diwar ma fenn?",
+      "Petra a fell din derc'hel eus an dra-mañ?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:spring_end:1",
+    "occasion": "spring_end",
+    "occasionLabel": "diwezh an nevez-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an nevez-amzer a zo o vont da benn. Petra am eus karet, ha petra a fell din kas ganin d'an hañv?",
+    "follow_ups": [
+      "Petra a zeskan diwar ma fenn?",
+      "Petra a fell din derc'hel eus an dra-mañ?",
+      "Penaos en em santis?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:spring_end:2",
+    "occasion": "spring_end",
+    "occasionLabel": "diwezh an nevez-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an nevez-amzer a zo o vont da benn. Petra am eus karet, ha petra a fell din kas ganin d'an hañv? Penaos eo liammet se ouzh ma sizhun?",
+    "follow_ups": [
+      "Penaos en em santis?",
+      "Petra a lavarfen d'ur mignon?",
+      "Petra a fell din kas ganin warc'hoazh?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:spring_end:3",
+    "occasion": "spring_end",
+    "occasionLabel": "diwezh an nevez-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an nevez-amzer a zo o vont da benn. Petra am eus karet, ha petra a fell din kas ganin d'an hañv? Petra a fell din lezel da vont?",
+    "follow_ups": [
+      "Petra a fell din kas ganin warc'hoazh?",
+      "Petra a lavarfen d'ur mignon diwar-benn se?",
+      "Petra zo cheñchet en doare ma welan an dra-se?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:summer_start:1",
+    "occasion": "summer_start",
+    "occasionLabel": "derou an hañv",
+    "level": "all",
+    "prompt": "Deizlevr, an hañv a grog. Petra a fell din ober en deizioù tomm?",
+    "follow_ups": [
+      "Petra a lavarfen d'ur mignon diwar-benn se?",
+      "Petra zo cheñchet en doare ma welan an dra-se?",
+      "Petra zo souezhet ac'hanon?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:summer_start:2",
+    "occasion": "summer_start",
+    "occasionLabel": "derou an hañv",
+    "level": "all",
+    "prompt": "Deizlevr, an hañv a grog. Petra a fell din ober en deizioù tomm? Petra a fell din derc'hel eus an dra-mañ?",
+    "follow_ups": [
+      "Petra zo souezhet ac'hanon?",
+      "Petra a fell din amprouiñ da c'houde?",
+      "Gant piv e c'hellfen komz diwar-benn se?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:summer_start:3",
+    "occasion": "summer_start",
+    "occasionLabel": "derou an hañv",
+    "level": "all",
+    "prompt": "Deizlevr, an hañv a grog. Petra a fell din ober en deizioù tomm? Penaos en em santis?",
+    "follow_ups": [
+      "Gant piv e c'hellfen komz diwar-benn se?",
+      "Petra a fell din cheñch ar wech a zeu?",
+      "Peseurt lodenn zo pouezusañ evidon?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:summer_end:1",
+    "occasion": "summer_end",
+    "occasionLabel": "diwezh an hañv",
+    "level": "all",
+    "prompt": "Deizlevr, an hañv a zo o vont da benn. Petra eo ar pep gwellañ, ha petra a fell din derc'hel?",
+    "follow_ups": [
+      "Petra a fell din cheñch ar wech a zeu?",
+      "Peseurt lodenn zo pouezusañ evidon?",
+      "Petra a fell din derc'hel eus an dra-se?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:summer_end:2",
+    "occasion": "summer_end",
+    "occasionLabel": "diwezh an hañv",
+    "level": "all",
+    "prompt": "Deizlevr, an hañv a zo o vont da benn. Petra eo ar pep gwellañ, ha petra a fell din derc'hel? Petra a fell din amprouiñ da c'houde?",
+    "follow_ups": [
+      "Petra a fell din derc'hel eus an dra-se?",
+      "Petra a rafen disheñvel ar wech a zeu?",
+      "Eus petra on trugarekaat hiziv?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:summer_end:3",
+    "occasion": "summer_end",
+    "occasionLabel": "diwezh an hañv",
+    "level": "all",
+    "prompt": "Deizlevr, an hañv a zo o vont da benn. Petra eo ar pep gwellañ, ha petra a fell din derc'hel? Gant piv e c'hellfen komz diwar-benn se?",
+    "follow_ups": [
+      "Eus petra on trugarekaat hiziv?",
+      "Petra am eus desket diwar ma fenn?",
+      "Petra a rafen en un doare all?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:autumn_start:1",
+    "occasion": "autumn_start",
+    "occasionLabel": "derou an diskar-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an diskar-amzer a grog. Petra a cheñch en-dro din?",
+    "follow_ups": [
+      "Petra am eus desket diwar ma fenn?",
+      "Petra a rafen en un doare all?",
+      "Peseurt munud a fell din derc'hel?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:autumn_start:2",
+    "occasion": "autumn_start",
+    "occasionLabel": "derou an diskar-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an diskar-amzer a grog. Petra a cheñch en-dro din? Petra am eus desket diwar ma fenn?",
+    "follow_ups": [
+      "Peseurt munud a fell din derc'hel?",
+      "Penaos eo liammet se ouzh ma sizhun?",
+      "Petra a fell din lezel da vont?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:autumn_start:3",
+    "occasion": "autumn_start",
+    "occasionLabel": "derou an diskar-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an diskar-amzer a grog. Petra a cheñch en-dro din? Petra a rafen en un doare all?",
+    "follow_ups": [
+      "Petra a fell din lezel da vont?",
+      "Petra en deus lakaet ac'hanon da c'hoarzhin?",
+      "Petra a lavarfen d'un den a sant ar memes tra?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:autumn_end:1",
+    "occasion": "autumn_end",
+    "occasionLabel": "diwezh an diskar-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an diskar-amzer a zo o vont da benn. Eus petra on trugarekaat a-raok ar goañv?",
+    "follow_ups": [
+      "Petra en deus lakaet ac'hanon da c'hoarzhin?",
+      "Petra a lavarfen d'un den a sant ar memes tra?",
+      "Peseurt munud bihan ne fell ket din ankounac'haat?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:autumn_end:2",
+    "occasion": "autumn_end",
+    "occasionLabel": "diwezh an diskar-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an diskar-amzer a zo o vont da benn. Eus petra on trugarekaat a-raok ar goañv? Peseurt munud bihan ne fell ket din ankounac'haat?",
+    "follow_ups": [
+      "Peseurt munud bihan ne fell ket din ankounac'haat?",
+      "Petra a fell din kompren gwelloc'h?",
+      "Petra a zeskan diwar ma fenn?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:autumn_end:3",
+    "occasion": "autumn_end",
+    "occasionLabel": "diwezh an diskar-amzer",
+    "level": "all",
+    "prompt": "Deizlevr, an diskar-amzer a zo o vont da benn. Eus petra on trugarekaat a-raok ar goañv? Petra a fell din kompren gwelloc'h?",
+    "follow_ups": [
+      "Petra a zeskan diwar ma fenn?",
+      "Petra a fell din derc'hel eus an dra-mañ?",
+      "Penaos en em santis?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:winter_start:1",
+    "occasion": "winter_start",
+    "occasionLabel": "derou ar goañv",
+    "level": "all",
+    "prompt": "Deizlevr, ar goañv a grog. Petra a fell din ober er mizioù sioul?",
+    "follow_ups": [
+      "Petra a fell din derc'hel eus an dra-mañ?",
+      "Penaos en em santis?",
+      "Petra a lavarfen d'ur mignon?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:winter_start:2",
+    "occasion": "winter_start",
+    "occasionLabel": "derou ar goañv",
+    "level": "all",
+    "prompt": "Deizlevr, ar goañv a grog. Petra a fell din ober er mizioù sioul? Petra a lavarfen d'ur mignon diwar-benn se?",
+    "follow_ups": [
+      "Petra a lavarfen d'ur mignon?",
+      "Petra a fell din kas ganin warc'hoazh?",
+      "Petra a lavarfen d'ur mignon diwar-benn se?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:winter_start:3",
+    "occasion": "winter_start",
+    "occasionLabel": "derou ar goañv",
+    "level": "all",
+    "prompt": "Deizlevr, ar goañv a grog. Petra a fell din ober er mizioù sioul? Petra zo cheñchet en doare ma welan an dra-se?",
+    "follow_ups": [
+      "Petra a lavarfen d'ur mignon diwar-benn se?",
+      "Petra zo cheñchet en doare ma welan an dra-se?",
+      "Petra zo souezhet ac'hanon?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:winter_end:1",
+    "occasion": "winter_end",
+    "occasionLabel": "diwezh ar goañv",
+    "level": "all",
+    "prompt": "Deizlevr, ar goañv a zo o vont da benn. Petra on prest da lezel war-lerc'h?",
+    "follow_ups": [
+      "Petra zo cheñchet en doare ma welan an dra-se?",
+      "Petra zo souezhet ac'hanon?",
+      "Petra a fell din amprouiñ da c'houde?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:winter_end:2",
+    "occasion": "winter_end",
+    "occasionLabel": "diwezh ar goañv",
+    "level": "all",
+    "prompt": "Deizlevr, ar goañv a zo o vont da benn. Petra on prest da lezel war-lerc'h? Petra a fell din derc'hel eus an dra-se?",
+    "follow_ups": [
+      "Petra a fell din amprouiñ da c'houde?",
+      "Gant piv e c'hellfen komz diwar-benn se?",
+      "Petra a fell din cheñch ar wech a zeu?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:winter_end:3",
+    "occasion": "winter_end",
+    "occasionLabel": "diwezh ar goañv",
+    "level": "all",
+    "prompt": "Deizlevr, ar goañv a zo o vont da benn. Petra on prest da lezel war-lerc'h? Petra a rafen disheñvel ar wech a zeu?",
+    "follow_ups": [
+      "Petra a fell din cheñch ar wech a zeu?",
+      "Peseurt lodenn zo pouezusañ evidon?",
+      "Petra a fell din derc'hel eus an dra-se?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:halloween:1",
+    "occasion": "halloween",
+    "occasionLabel": "Halloween",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Halloween. Peseurt aon a fell din talañ outañ, pe peseurt eñvorenn a laka ac'hanon da c'hoarzhin?",
+    "follow_ups": [
+      "Peseurt lodenn zo pouezusañ evidon?",
+      "Petra a fell din derc'hel eus an dra-se?",
+      "Petra a rafen disheñvel ar wech a zeu?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:christmas:1",
+    "occasion": "christmas",
+    "occasionLabel": "Nedeleg",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Nedeleg. Da biv a fell din trugarekaat, ha petra a ra deiz ispisial?",
+    "follow_ups": [
+      "Petra a rafen en un doare all?",
+      "Peseurt munud a fell din derc'hel?",
+      "Penaos eo liammet se ouzh ma sizhun?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:valentines:1",
+    "occasion": "valentines",
+    "occasionLabel": "Gouel Sant-Valentin",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Gouel Sant-Valentin. Piv pe petra a garan, ha penaos e tiskouezan?",
+    "follow_ups": [
+      "Petra a lavarfen d'un den a sant ar memes tra?",
+      "Peseurt munud bihan ne fell ket din ankounac'haat?",
+      "Petra a fell din kompren gwelloc'h?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:new_years_eve:1",
     "occasion": "new_years_eve",
     "occasionLabel": "Noz ar Bloaz Nevez",
     "level": "all",
     "prompt": "Deizlevr, hiziv eo Noz ar Bloaz Nevez. Petra a fell din derc'hel eus ar bloaz-mañ, ha petra a esperan evit ar bloaz a zeu?",
     "follow_ups": [
-      "Petra a zeskan diwar ma fenn?",
-      "Petra a fell din derc'hel eus an dra-mañ?",
-      "Penaos en em santis?"
+      "Penaos en em santis?",
+      "Petra a lavarfen d'ur mignon?",
+      "Petra a fell din kas ganin warc'hoazh?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:easter:1",
+    "occasion": "easter",
+    "occasionLabel": "Pask",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Pask. Petra a dalvez an deiz-mañ evidon, ha petra a fell din lidañ?",
+    "follow_ups": [
+      "Petra zo souezhet ac'hanon?",
+      "Petra a fell din amprouiñ da c'houde?",
+      "Gant piv e c'hellfen komz diwar-benn se?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:mothers_day:1",
+    "occasion": "mothers_day",
+    "occasionLabel": "Gouel ar mammoù",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Gouel ar mammoù. Petra a fell din trugarekaat va mamm, pe petra a dalvez mammerezh evidon?",
+    "follow_ups": [
+      "Petra a fell din derc'hel eus an dra-se?",
+      "Petra a rafen disheñvel ar wech a zeu?",
+      "Eus petra on trugarekaat hiziv?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:fathers_day:1",
+    "occasion": "fathers_day",
+    "occasionLabel": "Gouel an tadoù",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Gouel an tadoù. Petra a fell din trugarekaat va zad, pe petra a dalvez taderezh evidon?",
+    "follow_ups": [
+      "Peseurt munud a fell din derc'hel?",
+      "Penaos eo liammet se ouzh ma sizhun?",
+      "Petra a fell din lezel da vont?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:earth_day:1",
+    "occasion": "earth_day",
+    "occasionLabel": "Deiz an Douar",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Deiz an Douar. Petra a fell din ober evit ar blanedenn, ha petra a brizan en natur?",
+    "follow_ups": [
+      "Peseurt munud bihan ne fell ket din ankounac'haat?",
+      "Petra a fell din kompren gwelloc'h?",
+      "Petra a zeskan diwar ma fenn?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Enskrivadenn deizlevr",
+    "genre": "Deizlevr",
+    "checklist": [
+      "Skrivet em eus en unan eus ar cʼhentañ gour.",
+      "Lakaet em eus petra a cʼhoarvezas ha penaos en em santis.",
+      "Gwiriet em eus an amzerioù tremenet hag a-vremañ."
+    ]
+  },
+  {
+    "id": "br:journal:occasion:womens_day:1",
+    "occasion": "womens_day",
+    "occasionLabel": "Devezh etrebroadel ar merc'hed",
+    "level": "all",
+    "prompt": "Deizlevr, hiziv eo Devezh etrebroadel ar merc'hed. Peseurt maouezed o deus stummet va buhez, ha petra a fell din lidañ?",
+    "follow_ups": [
+      "Petra a lavarfen d'ur mignon?",
+      "Petra a fell din kas ganin warc'hoazh?",
+      "Petra a lavarfen d'ur mignon diwar-benn se?"
     ],
     "word_min": 40,
     "word_max": 70,

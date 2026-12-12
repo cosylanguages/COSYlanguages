@@ -4,6 +4,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const { occasionForDate, westernEaster, orthodoxEaster } = require('../js/journal-occasions.js');
 
 const ROOT = path.join(__dirname, '..');
 const LANGUAGES = ['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
@@ -12,18 +13,29 @@ const OCCASIONS = [
     'month_start', 'month_end', 'year_start', 'year_end',
     'spring_start', 'spring_end', 'summer_start', 'summer_end',
     'autumn_start', 'autumn_end', 'winter_start', 'winter_end',
-    'halloween', 'christmas', 'valentines', 'new_years_eve'
+    'halloween', 'christmas', 'valentines', 'new_years_eve',
+    'easter', 'mothers_day', 'fathers_day', 'earth_day', 'womens_day'
 ];
+const VARIADIC = new Set([
+    'monday', 'friday', 'saturday', 'sunday',
+    'spring_start', 'spring_end', 'summer_start', 'summer_end',
+    'autumn_start', 'autumn_end', 'winter_start', 'winter_end'
+]);
+
+const day = (year, month, date) => new Date(year, month - 1, date, 12);
 
 test('every language ships the full date-specific journal bank', () => {
     for (const lang of LANGUAGES) {
         const file = path.join(ROOT, 'data', 'daily', lang, 'journal-occasions.json');
         assert.ok(fs.existsSync(file), `${lang}: missing journal-occasions.json`);
         const cards = JSON.parse(fs.readFileSync(file, 'utf8'));
-        assert.equal(cards.length, OCCASIONS.length, `${lang}: expected ${OCCASIONS.length} occasion cards`);
-        assert.deepEqual(cards.map((card) => card.occasion), OCCASIONS, `${lang}: occasion order`);
+        assert.equal(cards.length, 49, `${lang}: expected 49 occasion cards`);
         assert.equal(new Set(cards.map((card) => card.id)).size, cards.length, `${lang}: duplicate ids`);
         assert.equal(new Set(cards.map((card) => card.prompt)).size, cards.length, `${lang}: duplicate prompts`);
+        for (const occasion of OCCASIONS) {
+            const matching = cards.filter((card) => card.occasion === occasion);
+            assert.equal(matching.length, VARIADIC.has(occasion) ? 3 : 1, `${lang} ${occasion}: card count`);
+        }
         for (const card of cards) {
             assert.equal(card.track, 'journal', `${card.id}: track`);
             assert.equal(card.activity, 'journal', `${card.id}: activity`);
@@ -38,70 +50,65 @@ test('every language ships the full date-specific journal bank', () => {
     }
 });
 
-// Mirrors OCCASION_RULES in js/daily-strip.js. The strip is a classic script,
-// so the rule order is asserted against the same date cases here.
-function occasionForDate(date) {
-    const d = new Date(`${date}T12:00:00`);
-    const lastDay = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate();
-    const rules = [
-        ['christmas', d.getMonth() === 11 && d.getDate() === 25],
-        ['halloween', d.getMonth() === 9 && d.getDate() === 31],
-        ['valentines', d.getMonth() === 1 && d.getDate() === 14],
-        ['new_years_eve', d.getMonth() === 11 && d.getDate() === 31],
-        ['year_start', d.getMonth() === 0 && d.getDate() <= 3],
-        ['year_end', d.getMonth() === 11 && d.getDate() >= 29],
-        ['spring_start', d.getMonth() === 2 && d.getDate() <= 7],
-        ['spring_end', d.getMonth() === 4 && d.getDate() >= 25],
-        ['summer_start', d.getMonth() === 5 && d.getDate() <= 7],
-        ['summer_end', d.getMonth() === 7 && d.getDate() >= 25],
-        ['autumn_start', d.getMonth() === 8 && d.getDate() <= 7],
-        ['autumn_end', d.getMonth() === 10 && d.getDate() >= 24],
-        ['winter_start', d.getMonth() === 11 && d.getDate() <= 7],
-        ['winter_end', d.getMonth() === 1 && d.getDate() >= 22],
-        ['month_start', d.getDate() <= 3],
-        ['month_end', d.getDate() >= lastDay - 2],
-        ['monday', d.getDay() === 1],
-        ['friday', d.getDay() === 5],
-        ['saturday', d.getDay() === 6],
-        ['sunday', d.getDay() === 0]
-    ];
-    const match = rules.find(([, ok]) => ok);
-    return match ? match[0] : '';
-}
+test('the movable and civic dates resolve for each language', () => {
+    const western = westernEaster(2026);
+    assert.deepEqual([western.getFullYear(), western.getMonth(), western.getDate()], [2026, 3, 5]);
+    const orthodox = orthodoxEaster(2026);
+    assert.deepEqual([orthodox.getFullYear(), orthodox.getMonth(), orthodox.getDate()], [2026, 3, 12]);
 
-test('the date rules pick the expected occasion, including overlapping days', () => {
     const cases = [
-        ['2026-12-25', 'christmas'],
-        ['2026-10-31', 'halloween'],
-        ['2026-02-14', 'valentines'],
-        ['2026-12-31', 'new_years_eve'],
-        ['2026-01-02', 'year_start'],
-        ['2026-12-30', 'year_end'],
-        ['2026-03-03', 'spring_start'],
-        ['2026-05-28', 'spring_end'],
-        ['2026-06-03', 'summer_start'],
-        ['2026-08-28', 'summer_end'],
-        ['2026-09-03', 'autumn_start'],
-        ['2026-11-27', 'autumn_end'],
-        ['2026-12-03', 'winter_start'],
-        ['2026-02-24', 'winter_end'],
-        ['2026-04-02', 'month_start'],
-        ['2026-04-29', 'month_end'],
-        ['2026-04-06', 'monday'],
-        ['2026-04-10', 'friday'],
-        ['2026-04-11', 'saturday'],
-        ['2026-04-12', 'sunday']
+        ['2026-12-25', 'en', 'christmas'],
+        ['2026-10-31', 'en', 'halloween'],
+        ['2026-02-14', 'en', 'valentines'],
+        ['2026-12-31', 'en', 'new_years_eve'],
+        ['2026-01-02', 'en', 'year_start'],
+        ['2026-12-30', 'en', 'year_end'],
+        ['2026-03-03', 'en', 'spring_start'],
+        ['2026-05-28', 'en', 'spring_end'],
+        ['2026-06-03', 'en', 'summer_start'],
+        ['2026-08-28', 'en', 'summer_end'],
+        ['2026-09-03', 'en', 'autumn_start'],
+        ['2026-11-27', 'en', 'autumn_end'],
+        ['2026-12-03', 'en', 'winter_start'],
+        ['2026-02-24', 'en', 'winter_end'],
+        ['2026-04-02', 'en', 'month_start'],
+        ['2026-04-29', 'en', 'month_end'],
+        ['2026-04-06', 'en', 'monday'],
+        ['2026-04-10', 'en', 'friday'],
+        ['2026-04-11', 'en', 'saturday'],
+        ['2026-04-12', 'en', 'sunday'],
+        ['2026-04-05', 'en', 'easter'],
+        ['2026-04-12', 'ru', 'easter'],
+        ['2026-04-12', 'el', 'easter'],
+        ['2026-05-10', 'en', 'mothers_day'],
+        ['2026-05-31', 'fr', 'mothers_day'],
+        ['2026-05-03', 'es', 'mothers_day'],
+        ['2026-05-03', 'pt', 'mothers_day'],
+        ['2026-11-29', 'ru', 'mothers_day'],
+        ['2026-06-21', 'en', 'fathers_day'],
+        ['2026-03-19', 'it', 'fathers_day'],
+        ['2026-03-19', 'es', 'fathers_day'],
+        ['2026-03-19', 'pt', 'fathers_day'],
+        ['2026-05-14', 'de', 'fathers_day'],
+        ['2026-10-18', 'ru', 'fathers_day'],
+        ['2026-04-22', 'en', 'earth_day'],
+        ['2026-03-08', 'en', 'womens_day']
     ];
-    for (const [date, expected] of cases) {
-        assert.equal(occasionForDate(date), expected, date);
+    for (const [date, lang, expected] of cases) {
+        const [year, month, dateNumber] = date.split('-').map(Number);
+        assert.equal(occasionForDate(day(year, month, dateNumber), lang), expected, `${date} ${lang}`);
     }
 });
 
-test('the strip loads the occasion bank and every rule has a matching card', () => {
+test('the strip loads the occasion module and bank', () => {
     const strip = fs.readFileSync(path.join(ROOT, 'js', 'daily-strip.js'), 'utf8');
     assert.match(strip, /fetchJournalOccasions/);
     assert.match(strip, /journal-occasions\.json/);
+    assert.match(strip, /COSY_JOURNAL_OCCASIONS/);
+    const module = fs.readFileSync(path.join(ROOT, 'js', 'journal-occasions.js'), 'utf8');
     for (const occasion of OCCASIONS) {
-        assert.ok(strip.includes(`'${occasion}'`), `daily-strip.js: missing ${occasion} rule`);
+        assert.ok(module.includes(`'${occasion}'`), `journal-occasions.js: missing ${occasion} rule`);
     }
+    const shell = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
+    assert.match(shell, /\.\/js\/journal-occasions\.js/);
 });

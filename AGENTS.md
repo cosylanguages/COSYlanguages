@@ -906,18 +906,26 @@ over-long timers and short C2 writing cards.
 
 ### Date-aware journal occasions
 
-`data/daily/<lang>/journal-occasions.json` holds 20 occasion cards per language
-(`level: "all"`, `occasion`, `occasionLabel`, three follow-ups). The Journal tab
-shows the matching card only on that date, replacing the normal rotation. The set
-is Monday, Friday, Saturday and Sunday; beginning/end of month; beginning/end of
-year; beginning/end of spring, summer, autumn and winter; Halloween, Christmas,
-Valentine's Day and New Year's Eve. `OCCASION_RULES` and `occasionForDate()` in
-`js/daily-strip.js` choose the day: holidays first, then season boundaries, then
-month/year boundaries, then weekdays. Seasons are meteorological and Northern
-Hemisphere; "beginning" is the first seven days and "end" the last seven. The base
-bank stays 50 cards per level; the occasion bank is separate. Bump
-`cosy_journal_v12_<lang>` when the base bank changes and
-`cosy_journal_occasions_v1_<lang>` when the occasion bank changes. Tests:
+`data/daily/<lang>/journal-occasions.json` holds 49 occasion cards per language
+(`level: "all"`, `occasion`, `occasionLabel`, three follow-ups). Monday, Friday,
+Saturday, Sunday and the eight season boundaries have three variants each; the
+month/year boundaries, holidays and civic days have one. The Journal tab picks a
+variant by day of year, so a weekday or season does not repeat the same prompt
+every time. The set is Monday, Friday, Saturday and Sunday; beginning/end of month;
+beginning/end of year; beginning/end of spring, summer, autumn and winter;
+Halloween, Christmas, Valentine's Day, New Year's Eve, Easter, Mother's Day,
+Father's Day, Earth Day and International Women's Day. `js/journal-occasions.js`
+owns the date rules and is loaded before `js/daily-strip.js`; it is in the service
+worker shell. Priority: movable/civic days, then holidays, then season boundaries,
+then month/year boundaries, then weekdays. Easter follows the Western calendar
+except `el`, `ru` and `ka` (Orthodox). Mother's Day is the second Sunday of May
+except `fr` (last Sunday of May), `es`/`pt` (first Sunday) and `ru` (last Sunday of
+November). Father's Day is the third Sunday of June except `it`/`es`/`pt` (19
+March), `de` (Ascension) and `ru` (third Sunday of October). Seasons are
+meteorological and Northern Hemisphere; "beginning" is the first seven days and
+"end" the last seven. The base bank stays 50 cards per level; the occasion bank is
+separate. Bump `cosy_journal_v12_<lang>` when the base bank changes and
+`cosy_journal_occasions_v2_<lang>` when the occasion bank changes. Tests:
 `tests/journal-occasions.test.js`.
 
 ## Band guide file (localized control labels, `data/daily/<lang>/band-guide.json`)

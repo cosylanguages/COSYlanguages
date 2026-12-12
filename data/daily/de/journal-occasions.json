@@ -1,135 +1,10 @@
 [
   {
-    "id": "de:journal:occasion:monday",
+    "id": "de:journal:occasion:monday:1",
     "occasion": "monday",
     "occasionLabel": "Montag",
     "level": "all",
     "prompt": "Liebes Tagebuch, heute ist Montag. Was wünsche ich mir von dieser Woche?",
-    "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:friday",
-    "occasion": "friday",
-    "occasionLabel": "Freitag",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, heute ist Freitag. Was ist diese Woche gut gelaufen, und was möchte ich hinter mir lassen?",
-    "follow_ups": [
-      "Was hat sich in meiner Sicht darauf verändert?",
-      "Was hat mich überrascht?",
-      "Was möchte ich als Nächstes ausprobieren?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:saturday",
-    "occasion": "saturday",
-    "occasionLabel": "Samstag",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, heute ist Samstag. Was habe ich heute gemacht, und wie fühle ich mich?",
-    "follow_ups": [
-      "Was ist für mich der wichtigste Teil?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:sunday",
-    "occasion": "sunday",
-    "occasionLabel": "Sonntag",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, heute ist Sonntag. Worauf freue ich mich nächste Woche?",
-    "follow_ups": [
-      "Was hat mich zum Lächeln gebracht?",
-      "Was würde ich jemandem sagen, dem es genauso geht?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:month_start",
-    "occasion": "month_start",
-    "occasionLabel": "Monatsanfang",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, ein neuer Monat beginnt. Was möchte ich diesen Monat tun?",
-    "follow_ups": [
-      "Was würde ich anders machen?",
-      "Was lerne ich über mich selbst?",
-      "Was möchte ich loslassen?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:month_end",
-    "occasion": "month_end",
-    "occasionLabel": "Monatsende",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, der Monat endet. Was habe ich gelernt, und was möchte ich abschließen?",
     "follow_ups": [
       "Was würde ich einem Freund erzählen?",
       "Was möchte ich mit in den morgigen Tag nehmen?",
@@ -150,111 +25,11 @@
     ]
   },
   {
-    "id": "de:journal:occasion:year_start",
-    "occasion": "year_start",
-    "occasionLabel": "Jahresanfang",
+    "id": "de:journal:occasion:monday:2",
+    "occasion": "monday",
+    "occasionLabel": "Montag",
     "level": "all",
-    "prompt": "Liebes Tagebuch, ein neues Jahr beginnt. Was erhoffe ich mir für dieses Jahr?",
-    "follow_ups": [
-      "Was möchte ich als Nächstes ausprobieren?",
-      "Mit wem könnte ich darüber sprechen?",
-      "Was möchte ich beim nächsten Mal ändern?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:year_end",
-    "occasion": "year_end",
-    "occasionLabel": "Jahresende",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, das Jahr endet. Was möchte ich behalten, und was möchte ich hinter mir lassen?",
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Welches Detail möchte ich behalten?",
-      "Wie hängt das mit meiner Woche zusammen?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:spring_start",
-    "occasion": "spring_start",
-    "occasionLabel": "Frühlingsanfang",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, der Frühling beginnt. Was fühlt sich neu in meinem Leben an?",
-    "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Was möchte ich besser verstehen?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:spring_end",
-    "occasion": "spring_end",
-    "occasionLabel": "Frühlingsende",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, der Frühling endet. Was habe ich genossen, und was möchte ich in den Sommer mitnehmen?",
-    "follow_ups": [
-      "Was möchte ich loslassen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:summer_start",
-    "occasion": "summer_start",
-    "occasionLabel": "Sommeranfang",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, der Sommer beginnt. Was möchte ich an den warmen Tagen tun?",
+    "prompt": "Liebes Tagebuch, heute ist Montag. Was wünsche ich mir von dieser Woche? Was würde ich einem Freund erzählen?",
     "follow_ups": [
       "Was würde ich einem Freund darüber erzählen?",
       "Was hat sich in meiner Sicht darauf verändert?",
@@ -275,111 +50,11 @@
     ]
   },
   {
-    "id": "de:journal:occasion:summer_end",
-    "occasion": "summer_end",
-    "occasionLabel": "Sommerende",
+    "id": "de:journal:occasion:monday:3",
+    "occasion": "monday",
+    "occasionLabel": "Montag",
     "level": "all",
-    "prompt": "Liebes Tagebuch, der Sommer endet. Was war der schönste Teil, und was möchte ich behalten?",
-    "follow_ups": [
-      "Was möchte ich beim nächsten Mal ändern?",
-      "Was ist für mich der wichtigste Teil?",
-      "Wofür bin ich heute dankbar?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:autumn_start",
-    "occasion": "autumn_start",
-    "occasionLabel": "Herbstanfang",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, der Herbst beginnt. Was verändert sich um mich herum?",
-    "follow_ups": [
-      "Wie hängt das mit meiner Woche zusammen?",
-      "Was hat mich zum Lächeln gebracht?",
-      "Was würde ich jemandem sagen, dem es genauso geht?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:autumn_end",
-    "occasion": "autumn_end",
-    "occasionLabel": "Herbstende",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, der Herbst endet. Wofür bin ich vor dem Winter dankbar?",
-    "follow_ups": [
-      "Was möchte ich besser verstehen?",
-      "Was würde ich anders machen?",
-      "Was lerne ich über mich selbst?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:winter_start",
-    "occasion": "winter_start",
-    "occasionLabel": "Winteranfang",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, der Winter beginnt. Was möchte ich in den ruhigen Monaten tun?",
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Tagebucheintrag",
-    "genre": "Tagebuch",
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ]
-  },
-  {
-    "id": "de:journal:occasion:winter_end",
-    "occasion": "winter_end",
-    "occasionLabel": "Winterende",
-    "level": "all",
-    "prompt": "Liebes Tagebuch, der Winter endet. Was bin ich bereit, hinter mir zu lassen?",
+    "prompt": "Liebes Tagebuch, heute ist Montag. Was wünsche ich mir von dieser Woche? Was möchte ich mit in den morgigen Tag nehmen?",
     "follow_ups": [
       "Was hat mich überrascht?",
       "Was möchte ich als Nächstes ausprobieren?",
@@ -400,11 +75,61 @@
     ]
   },
   {
-    "id": "de:journal:occasion:halloween",
-    "occasion": "halloween",
-    "occasionLabel": "Halloween",
+    "id": "de:journal:occasion:friday:1",
+    "occasion": "friday",
+    "occasionLabel": "Freitag",
     "level": "all",
-    "prompt": "Liebes Tagebuch, heute ist Halloween. Welche Angst möchte ich ansehen, oder welche Erinnerung lässt mich lächeln?",
+    "prompt": "Liebes Tagebuch, heute ist Freitag. Was ist diese Woche gut gelaufen, und was möchte ich hinter mir lassen?",
+    "follow_ups": [
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was möchte ich beim nächsten Mal ändern?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:friday:2",
+    "occasion": "friday",
+    "occasionLabel": "Freitag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Freitag. Was ist diese Woche gut gelaufen, und was möchte ich hinter mir lassen? Was möchte ich beim nächsten Mal ändern?",
+    "follow_ups": [
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Wofür bin ich heute dankbar?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:friday:3",
+    "occasion": "friday",
+    "occasionLabel": "Freitag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Freitag. Was ist diese Woche gut gelaufen, und was möchte ich hinter mir lassen? Was ist für mich der wichtigste Teil?",
     "follow_ups": [
       "Wofür bin ich heute dankbar?",
       "Was habe ich über mich gelernt?",
@@ -425,11 +150,61 @@
     ]
   },
   {
-    "id": "de:journal:occasion:christmas",
-    "occasion": "christmas",
-    "occasionLabel": "Weihnachten",
+    "id": "de:journal:occasion:saturday:1",
+    "occasion": "saturday",
+    "occasionLabel": "Samstag",
     "level": "all",
-    "prompt": "Liebes Tagebuch, heute ist Weihnachten. Wem möchte ich danken, und was macht diesen Tag besonders?",
+    "prompt": "Liebes Tagebuch, heute ist Samstag. Was habe ich heute gemacht, und wie fühle ich mich?",
+    "follow_ups": [
+      "Was habe ich über mich gelernt?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:saturday:2",
+    "occasion": "saturday",
+    "occasionLabel": "Samstag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Samstag. Was habe ich heute gemacht, und wie fühle ich mich? Was würde ich jemandem sagen, dem es genauso geht?",
+    "follow_ups": [
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:saturday:3",
+    "occasion": "saturday",
+    "occasionLabel": "Samstag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Samstag. Was habe ich heute gemacht, und wie fühle ich mich? Welches kleine Detail möchte ich nicht vergessen?",
     "follow_ups": [
       "Was würde ich jemandem sagen, dem es genauso geht?",
       "Welches kleine Detail möchte ich nicht vergessen?",
@@ -450,11 +225,61 @@
     ]
   },
   {
-    "id": "de:journal:occasion:valentines",
-    "occasion": "valentines",
-    "occasionLabel": "Valentinstag",
+    "id": "de:journal:occasion:sunday:1",
+    "occasion": "sunday",
+    "occasionLabel": "Sonntag",
     "level": "all",
-    "prompt": "Liebes Tagebuch, heute ist Valentinstag. Wen oder was liebe ich, und wie zeige ich es?",
+    "prompt": "Liebes Tagebuch, heute ist Sonntag. Worauf freue ich mich nächste Woche?",
+    "follow_ups": [
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Was möchte ich besser verstehen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:sunday:2",
+    "occasion": "sunday",
+    "occasionLabel": "Sonntag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Sonntag. Worauf freue ich mich nächste Woche? Was möchte ich davon behalten?",
+    "follow_ups": [
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Was lerne ich über mich selbst?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:sunday:3",
+    "occasion": "sunday",
+    "occasionLabel": "Sonntag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Sonntag. Worauf freue ich mich nächste Woche? Wie hat es sich angefühlt?",
     "follow_ups": [
       "Was lerne ich über mich selbst?",
       "Was möchte ich loslassen?",
@@ -475,15 +300,915 @@
     ]
   },
   {
-    "id": "de:journal:occasion:new_years_eve",
+    "id": "de:journal:occasion:month_start:1",
+    "occasion": "month_start",
+    "occasionLabel": "Monatsanfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, ein neuer Monat beginnt. Was möchte ich diesen Monat tun?",
+    "follow_ups": [
+      "Was möchte ich loslassen?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:month_end:1",
+    "occasion": "month_end",
+    "occasionLabel": "Monatsende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Monat endet. Was habe ich gelernt, und was möchte ich abschließen?",
+    "follow_ups": [
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was hat mich überrascht?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:year_start:1",
+    "occasion": "year_start",
+    "occasionLabel": "Jahresanfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, ein neues Jahr beginnt. Was erhoffe ich mir für dieses Jahr?",
+    "follow_ups": [
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Wofür bin ich heute dankbar?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:year_end:1",
+    "occasion": "year_end",
+    "occasionLabel": "Jahresende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, das Jahr endet. Was möchte ich behalten, und was möchte ich hinter mir lassen?",
+    "follow_ups": [
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:spring_start:1",
+    "occasion": "spring_start",
+    "occasionLabel": "Frühlingsanfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Frühling beginnt. Was fühlt sich neu in meinem Leben an?",
+    "follow_ups": [
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Was lerne ich über mich selbst?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:spring_start:2",
+    "occasion": "spring_start",
+    "occasionLabel": "Frühlingsanfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Frühling beginnt. Was fühlt sich neu in meinem Leben an? Was habe ich über mich gelernt?",
+    "follow_ups": [
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was möchte ich davon behalten?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:spring_start:3",
+    "occasion": "spring_start",
+    "occasionLabel": "Frühlingsanfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Frühling beginnt. Was fühlt sich neu in meinem Leben an? Welches Detail möchte ich behalten?",
+    "follow_ups": [
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:spring_end:1",
+    "occasion": "spring_end",
+    "occasionLabel": "Frühlingsende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Frühling endet. Was habe ich genossen, und was möchte ich in den Sommer mitnehmen?",
+    "follow_ups": [
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:spring_end:2",
+    "occasion": "spring_end",
+    "occasionLabel": "Frühlingsende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Frühling endet. Was habe ich genossen, und was möchte ich in den Sommer mitnehmen? Was möchte ich besser verstehen?",
+    "follow_ups": [
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:spring_end:3",
+    "occasion": "spring_end",
+    "occasionLabel": "Frühlingsende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Frühling endet. Was habe ich genossen, und was möchte ich in den Sommer mitnehmen? Was würde ich anders machen?",
+    "follow_ups": [
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:summer_start:1",
+    "occasion": "summer_start",
+    "occasionLabel": "Sommeranfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Sommer beginnt. Was möchte ich an den warmen Tagen tun?",
+    "follow_ups": [
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:summer_start:2",
+    "occasion": "summer_start",
+    "occasionLabel": "Sommeranfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Sommer beginnt. Was möchte ich an den warmen Tagen tun? Was möchte ich mit in den morgigen Tag nehmen?",
+    "follow_ups": [
+      "Mit wem könnte ich darüber sprechen?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:summer_start:3",
+    "occasion": "summer_start",
+    "occasionLabel": "Sommeranfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Sommer beginnt. Was möchte ich an den warmen Tagen tun? Was würde ich einem Freund darüber erzählen?",
+    "follow_ups": [
+      "Was ist für mich der wichtigste Teil?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:summer_end:1",
+    "occasion": "summer_end",
+    "occasionLabel": "Sommerende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Sommer endet. Was war der schönste Teil, und was möchte ich behalten?",
+    "follow_ups": [
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Welches Detail möchte ich behalten?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:summer_end:2",
+    "occasion": "summer_end",
+    "occasionLabel": "Sommerende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Sommer endet. Was war der schönste Teil, und was möchte ich behalten? Was ist für mich der wichtigste Teil?",
+    "follow_ups": [
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich zum Lächeln gebracht?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:summer_end:3",
+    "occasion": "summer_end",
+    "occasionLabel": "Sommerende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Sommer endet. Was war der schönste Teil, und was möchte ich behalten? Wofür bin ich heute dankbar?",
+    "follow_ups": [
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:autumn_start:1",
+    "occasion": "autumn_start",
+    "occasionLabel": "Herbstanfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Herbst beginnt. Was verändert sich um mich herum?",
+    "follow_ups": [
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:autumn_start:2",
+    "occasion": "autumn_start",
+    "occasionLabel": "Herbstanfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Herbst beginnt. Was verändert sich um mich herum? Welches kleine Detail möchte ich nicht vergessen?",
+    "follow_ups": [
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:autumn_start:3",
+    "occasion": "autumn_start",
+    "occasionLabel": "Herbstanfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Herbst beginnt. Was verändert sich um mich herum? Was würde ich beim nächsten Mal anders machen?",
+    "follow_ups": [
+      "Was würde ich anders machen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:autumn_end:1",
+    "occasion": "autumn_end",
+    "occasionLabel": "Herbstende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Herbst endet. Wofür bin ich vor dem Winter dankbar?",
+    "follow_ups": [
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was möchte ich davon behalten?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:autumn_end:2",
+    "occasion": "autumn_end",
+    "occasionLabel": "Herbstende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Herbst endet. Wofür bin ich vor dem Winter dankbar? Wie hat es sich angefühlt?",
+    "follow_ups": [
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:autumn_end:3",
+    "occasion": "autumn_end",
+    "occasionLabel": "Herbstende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Herbst endet. Wofür bin ich vor dem Winter dankbar? Was würde ich einem Freund erzählen?",
+    "follow_ups": [
+      "Was würde ich einem Freund erzählen?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:winter_start:1",
+    "occasion": "winter_start",
+    "occasionLabel": "Winteranfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Winter beginnt. Was möchte ich in den ruhigen Monaten tun?",
+    "follow_ups": [
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:winter_start:2",
+    "occasion": "winter_start",
+    "occasionLabel": "Winteranfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Winter beginnt. Was möchte ich in den ruhigen Monaten tun? Mit wem könnte ich darüber sprechen?",
+    "follow_ups": [
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:winter_start:3",
+    "occasion": "winter_start",
+    "occasionLabel": "Winteranfang",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Winter beginnt. Was möchte ich in den ruhigen Monaten tun? Was möchte ich beim nächsten Mal ändern?",
+    "follow_ups": [
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was möchte ich beim nächsten Mal ändern?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:winter_end:1",
+    "occasion": "winter_end",
+    "occasionLabel": "Winterende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Winter endet. Was bin ich bereit, hinter mir zu lassen?",
+    "follow_ups": [
+      "Mit wem könnte ich darüber sprechen?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:winter_end:2",
+    "occasion": "winter_end",
+    "occasionLabel": "Winterende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Winter endet. Was bin ich bereit, hinter mir zu lassen? Was hat mich zum Lächeln gebracht?",
+    "follow_ups": [
+      "Was ist für mich der wichtigste Teil?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:winter_end:3",
+    "occasion": "winter_end",
+    "occasionLabel": "Winterende",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, der Winter endet. Was bin ich bereit, hinter mir zu lassen? Was würde ich jemandem sagen, dem es genauso geht?",
+    "follow_ups": [
+      "Was habe ich über mich gelernt?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:halloween:1",
+    "occasion": "halloween",
+    "occasionLabel": "Halloween",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Halloween. Welche Angst möchte ich ansehen, oder welche Erinnerung lässt mich lächeln?",
+    "follow_ups": [
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich zum Lächeln gebracht?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:christmas:1",
+    "occasion": "christmas",
+    "occasionLabel": "Weihnachten",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Weihnachten. Wem möchte ich danken, und was macht diesen Tag besonders?",
+    "follow_ups": [
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:valentines:1",
+    "occasion": "valentines",
+    "occasionLabel": "Valentinstag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Valentinstag. Wen oder was liebe ich, und wie zeige ich es?",
+    "follow_ups": [
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:new_years_eve:1",
     "occasion": "new_years_eve",
     "occasionLabel": "Silvester",
     "level": "all",
     "prompt": "Liebes Tagebuch, heute ist Silvester. Was möchte ich von diesem Jahr behalten, und was erhoffe ich mir für nächstes Jahr?",
     "follow_ups": [
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:easter:1",
+    "occasion": "easter",
+    "occasionLabel": "Ostern",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Ostern. Was bedeutet dieser Tag für mich, und was möchte ich feiern?",
+    "follow_ups": [
+      "Was ist für mich der wichtigste Teil?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:mothers_day:1",
+    "occasion": "mothers_day",
+    "occasionLabel": "Muttertag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Muttertag. Wofür möchte ich meiner Mutter danken, und was bedeutet Mutterschaft für mich?",
+    "follow_ups": [
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:fathers_day:1",
+    "occasion": "fathers_day",
+    "occasionLabel": "Vatertag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Vatertag. Wofür möchte ich meinem Vater danken, und was bedeutet Vaterschaft für mich?",
+    "follow_ups": [
+      "Was würde ich anders machen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:earth_day:1",
+    "occasion": "earth_day",
+    "occasionLabel": "Tag der Erde",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist der Tag der Erde. Was möchte ich für den Planeten tun, und was schätze ich in der Natur?",
+    "follow_ups": [
+      "Was würde ich einem Freund erzählen?",
       "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was würde ich einem Freund darüber erzählen?",
-      "Was hat sich in meiner Sicht darauf verändert?"
+      "Was würde ich einem Freund darüber erzählen?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Tagebucheintrag",
+    "genre": "Tagebuch",
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ]
+  },
+  {
+    "id": "de:journal:occasion:womens_day:1",
+    "occasion": "womens_day",
+    "occasionLabel": "Internationaler Frauentag",
+    "level": "all",
+    "prompt": "Liebes Tagebuch, heute ist Internationaler Frauentag. Welche Frauen haben mein Leben geprägt, und was möchte ich feiern?",
+    "follow_ups": [
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ],
     "word_min": 40,
     "word_max": 70,

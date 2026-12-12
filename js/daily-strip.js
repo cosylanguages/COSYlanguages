@@ -250,7 +250,7 @@
     // moment (weekday, month or season boundary, holiday). They are shown only
     // on the matching day, in place of the normal journal rotation.
     async function fetchJournalOccasions(lang) {
-        const cacheKey = `cosy_journal_occasions_v1_${lang}`;
+        const cacheKey = `cosy_journal_occasions_v2_${lang}`;
         try {
             const cached = sessionStorage.getItem(cacheKey);
             if (cached) {
@@ -278,34 +278,11 @@
         return null;
     }
 
-    // Specific holidays win over season and month boundaries, which in turn win
-    // over the regular weekday prompts. A date can match several rules.
-    const OCCASION_RULES = [
-        { id: 'christmas', test: (d) => d.getMonth() === 11 && d.getDate() === 25 },
-        { id: 'halloween', test: (d) => d.getMonth() === 9 && d.getDate() === 31 },
-        { id: 'valentines', test: (d) => d.getMonth() === 1 && d.getDate() === 14 },
-        { id: 'new_years_eve', test: (d) => d.getMonth() === 11 && d.getDate() === 31 },
-        { id: 'year_start', test: (d) => d.getMonth() === 0 && d.getDate() <= 3 },
-        { id: 'year_end', test: (d) => d.getMonth() === 11 && d.getDate() >= 29 },
-        { id: 'spring_start', test: (d) => d.getMonth() === 2 && d.getDate() <= 7 },
-        { id: 'spring_end', test: (d) => d.getMonth() === 4 && d.getDate() >= 25 },
-        { id: 'summer_start', test: (d) => d.getMonth() === 5 && d.getDate() <= 7 },
-        { id: 'summer_end', test: (d) => d.getMonth() === 7 && d.getDate() >= 25 },
-        { id: 'autumn_start', test: (d) => d.getMonth() === 8 && d.getDate() <= 7 },
-        { id: 'autumn_end', test: (d) => d.getMonth() === 10 && d.getDate() >= 24 },
-        { id: 'winter_start', test: (d) => d.getMonth() === 11 && d.getDate() <= 7 },
-        { id: 'winter_end', test: (d) => d.getMonth() === 1 && d.getDate() >= 22 },
-        { id: 'month_start', test: (d) => d.getDate() <= 3 },
-        { id: 'month_end', test: (d) => d.getDate() >= new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - 2 },
-        { id: 'monday', test: (d) => d.getDay() === 1 },
-        { id: 'friday', test: (d) => d.getDay() === 5 },
-        { id: 'saturday', test: (d) => d.getDay() === 6 },
-        { id: 'sunday', test: (d) => d.getDay() === 0 }
-    ];
-
-    function occasionForDate(date = new Date()) {
-        const rule = OCCASION_RULES.find(({ test }) => test(date));
-        return rule ? rule.id : '';
+    // Date rules live in js/journal-occasions.js so the same pure logic can be
+    // tested in Node. A missing module leaves the regular rotation in place.
+    function occasionForDate(date = new Date(), lang = 'en') {
+        const api = typeof window !== 'undefined' && window.COSY_JOURNAL_OCCASIONS;
+        return api && typeof api.occasionForDate === 'function' ? api.occasionForDate(date, lang) : '';
     }
 
     // The band guides ship in English inside this file; data/daily/<lang>/band-guide.json carries the same
@@ -1184,8 +1161,13 @@
                 if (config.id === 'writing' && this.writingTrackForLevel() === 'journal') {
                     const journalList = await fetchJournalData(this.lang);
                     const occasionList = await fetchJournalOccasions(this.lang);
-                    const occasionId = occasionForDate();
-                    const occasionCard = occasionList && occasionList.find((card) => card && card.occasion === occasionId && card.track === 'journal');
+                    const occasionId = occasionForDate(new Date(), this.lang);
+                    const occasionVariants = occasionList
+                        ? occasionList.filter((card) => card && card.occasion === occasionId && card.track === 'journal')
+                        : [];
+                    const occasionCard = occasionVariants.length
+                        ? occasionVariants[getDayOfYear() % occasionVariants.length]
+                        : null;
                     if (occasionCard) {
                         // A date-specific entry replaces the normal rotation for the day.
                         remoteList = [occasionCard];
