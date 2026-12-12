@@ -4630,7 +4630,7 @@
   },
   {
     "id": "fr:writing:a2e1",
-    "prompt": "Décrivez la routine du matin. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez votre routine du matin. Dites ce que vous faites et ce que vous aimez.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4654,7 +4654,7 @@
   },
   {
     "id": "fr:writing:a2e2",
-    "prompt": "Racontez une expérience liée aux vacances. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez un souvenir de vacances. Où étiez-vous, qu'avez-vous fait et comment vous êtes-vous senti ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4678,7 +4678,7 @@
   },
   {
     "id": "fr:writing:a2e3",
-    "prompt": "Écrivez un courriel à un ami au sujet de la ville. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour lui parler de votre ville. Dites ce qu'il faut visiter et posez-lui deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4702,7 +4702,7 @@
   },
   {
     "id": "fr:writing:a2e4",
-    "prompt": "Écrivez un message à un ami au sujet du plat préféré. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour l'inviter à manger votre plat préféré. Dites quand et ce qu'il faut apporter.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4726,7 +4726,7 @@
   },
   {
     "id": "fr:writing:a2e5",
-    "prompt": "Décrivez un film. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez un film que vous aimez. Dites de quoi il parle et pourquoi vous le recommandez.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4750,7 +4750,7 @@
   },
   {
     "id": "fr:writing:a2e6",
-    "prompt": "Racontez une expérience liée à un lieu à visiter. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez une visite dans un lieu intéressant. Où êtes-vous allé et qu'avez-vous aimé ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4774,7 +4774,7 @@
   },
   {
     "id": "fr:writing:a2e7",
-    "prompt": "Écrivez un courriel à un ami au sujet du quartier. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour lui parler de votre quartier. Dites ce qu'il y a près de chez vous et posez deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4798,7 +4798,7 @@
   },
   {
     "id": "fr:writing:a2e8",
-    "prompt": "Écrivez un message à un ami au sujet d'une journée typique. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour raconter votre journée. Dites ce que vous avez fait et proposez de vous voir.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4822,7 +4822,7 @@
   },
   {
     "id": "fr:writing:a2e9",
-    "prompt": "Décrivez les amis. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez vos amis. Dites qui ils sont et ce que vous faites ensemble.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4846,7 +4846,7 @@
   },
   {
     "id": "fr:writing:a2e10",
-    "prompt": "Racontez une expérience liée à une fête de famille. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez une fête de famille. Où était-ce, qui était là et qu'avez-vous mangé ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4870,7 +4870,7 @@
   },
   {
     "id": "fr:writing:a2e11",
-    "prompt": "Écrivez un courriel à un ami au sujet des courses. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour lui parler de vos courses. Dites où vous allez et posez deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4894,7 +4894,7 @@
   },
   {
     "id": "fr:writing:a2e12",
-    "prompt": "Écrivez un message à un ami au sujet du temps. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour parler du temps. Dites quel temps il fait et proposez une activité.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4918,7 +4918,7 @@
   },
   {
     "id": "fr:writing:a2e13",
-    "prompt": "Décrivez le sport. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez le sport que vous aimez. Dites quand vous le pratiquez et pourquoi vous l'aimez.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4942,7 +4942,7 @@
   },
   {
     "id": "fr:writing:a2e14",
-    "prompt": "Racontez une expérience liée à la musique. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez un moment musical. Où étiez-vous, qu'avez-vous écouté et comment était-ce ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4966,7 +4966,7 @@
   },
   {
     "id": "fr:writing:a2e15",
-    "prompt": "Écrivez un courriel à un ami au sujet de la lecture. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour lui parler d'un livre. Dites pourquoi vous l'avez aimé et posez deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4990,7 +4990,7 @@
   },
   {
     "id": "fr:writing:a2e16",
-    "prompt": "Écrivez un message à un ami au sujet du bénévolat. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour l'inviter à faire du bénévolat avec vous. Dites où et quand.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5014,7 +5014,7 @@
   },
   {
     "id": "fr:writing:a2e17",
-    "prompt": "Décrivez les transports en commun. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez les transports en commun dans votre ville. Dites ce que vous utilisez et pourquoi.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5038,7 +5038,7 @@
   },
   {
     "id": "fr:writing:a2e18",
-    "prompt": "Racontez une expérience liée aux habitudes saines. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez une journée où vous avez eu de bonnes habitudes. Qu'avez-vous fait et comment vous êtes-vous senti ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5062,7 +5062,7 @@
   },
   {
     "id": "fr:writing:a2e19",
-    "prompt": "Écrivez un courriel à un ami au sujet du recyclage. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour expliquer comment vous recyclez. Posez-lui deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5086,7 +5086,7 @@
   },
   {
     "id": "fr:writing:a2e20",
-    "prompt": "Écrivez un message à un ami au sujet de internet. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour parler de votre usage d'Internet. Dites ce que vous faites et proposez de l'aider.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5104,13 +5104,13 @@
     ],
     "follow_ups": [
       "Quelle application ouvrez-vous le plus ?",
-      "Qu’est-ce que vous faites en ligne ?",
-      "Quand voulez-vous vous retrouver en ligne ?"
+      "Qu'est-ce que vous faites en ligne ?",
+      "Comment pouvez-vous aider votre ami avec Internet ?"
     ]
   },
   {
     "id": "fr:writing:a2e21",
-    "prompt": "Décrivez l'argent de poche. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez ce que vous faites avec votre argent de poche. Dites ce que vous achetez et pourquoi.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5134,7 +5134,7 @@
   },
   {
     "id": "fr:writing:a2e22",
-    "prompt": "Racontez une expérience liée au logement. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez un déménagement ou un changement de logement. Où êtes-vous allé et comment était-ce ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5158,7 +5158,7 @@
   },
   {
     "id": "fr:writing:a2e23",
-    "prompt": "Écrivez un courriel à un ami au sujet des voisins. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour parler de vos voisins. Dites comment ils sont et posez deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5182,7 +5182,7 @@
   },
   {
     "id": "fr:writing:a2e24",
-    "prompt": "Écrivez un message à un ami au sujet d'un souvenir d'enfance. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour raconter un souvenir d'enfance. Dites ce qui s'est passé et proposez de vous voir.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5206,7 +5206,7 @@
   },
   {
     "id": "fr:writing:a2e25",
-    "prompt": "Décrivez les projets d'avenir. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez vos projets d'avenir. Dites ce que vous voulez faire et pourquoi.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5230,7 +5230,7 @@
   },
   {
     "id": "fr:writing:a2e26",
-    "prompt": "Racontez une expérience liée aux règles au travail ou en formation. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez une expérience avec une règle au travail ou en formation. Qu'est-ce qui s'est passé et comment vous êtes-vous senti ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5254,7 +5254,7 @@
   },
   {
     "id": "fr:writing:a2e27",
-    "prompt": "Écrivez un courriel à un ami au sujet d'une célébration. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour parler d'une célébration. Dites ce que vous avez fait et posez deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5278,7 +5278,7 @@
   },
   {
     "id": "fr:writing:a2e28",
-    "prompt": "Écrivez un message à un ami au sujet de la cuisine. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour l'inviter à cuisiner avec vous. Dites ce que vous allez préparer et quand.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5302,7 +5302,7 @@
   },
   {
     "id": "fr:writing:a2e29",
-    "prompt": "Décrivez l'exercice physique. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez votre exercice physique préféré. Dites quand vous le faites et pourquoi.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5326,7 +5326,7 @@
   },
   {
     "id": "fr:writing:a2e30",
-    "prompt": "Racontez une expérience liée à un passe-temps. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez comment vous avez commencé un passe-temps. Qu'avez-vous fait et qu'avez-vous ressenti ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5350,7 +5350,7 @@
   },
   {
     "id": "fr:writing:a2e31",
-    "prompt": "Écrivez un courriel à un ami au sujet de aider les autres. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour parler d'une action d'aide. Dites ce que vous avez fait et posez deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5374,7 +5374,7 @@
   },
   {
     "id": "fr:writing:a2e32",
-    "prompt": "Écrivez un message à un ami au sujet d'un choix difficile. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour raconter un choix difficile. Dites ce que vous avez choisi et proposez de parler.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5398,7 +5398,7 @@
   },
   {
     "id": "fr:writing:a2e33",
-    "prompt": "Décrivez la technologie. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez votre usage de la technologie. Dites ce que vous utilisez et pourquoi.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5422,7 +5422,7 @@
   },
   {
     "id": "fr:writing:a2e34",
-    "prompt": "Racontez une expérience liée à une fête locale. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez une fête locale. Où était-ce, qu'avez-vous fait et qu'avez-vous aimé ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5446,7 +5446,7 @@
   },
   {
     "id": "fr:writing:a2e35",
-    "prompt": "Écrivez un courriel à un ami au sujet des voyages. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour parler d'un voyage. Dites où vous êtes allé et posez deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5470,7 +5470,7 @@
   },
   {
     "id": "fr:writing:a2e36",
-    "prompt": "Écrivez un message à un ami au sujet de la nourriture de rue. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour l'inviter à goûter de la nourriture de rue. Dites où et quand.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5494,7 +5494,7 @@
   },
   {
     "id": "fr:writing:a2e37",
-    "prompt": "Décrivez les animaux. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez un animal que vous aimez. Dites comment il est et pourquoi vous l'aimez.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5518,7 +5518,7 @@
   },
   {
     "id": "fr:writing:a2e38",
-    "prompt": "Racontez une expérience liée aux saisons. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez une journée dans votre saison préférée. Qu'avez-vous fait et comment vous êtes-vous senti ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5542,7 +5542,7 @@
   },
   {
     "id": "fr:writing:a2e39",
-    "prompt": "Écrivez un courriel à un ami au sujet des études. Expliquez pourquoi vous écrivez et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour parler de vos études. Dites ce que vous étudiez et posez deux questions.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5566,7 +5566,7 @@
   },
   {
     "id": "fr:writing:a2e40",
-    "prompt": "Écrivez un message à un ami au sujet du travail. Donnez deux informations et proposez une rencontre.",
+    "prompt": "Écrivez un message à un ami pour parler de votre travail. Dites ce que vous faites et proposez de vous voir.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5590,7 +5590,7 @@
   },
   {
     "id": "fr:writing:a2e41",
-    "prompt": "Décrivez les loisirs. Dites ce que vous aimez et pourquoi.",
+    "prompt": "Décrivez vos loisirs. Dites ce que vous faites et pourquoi vous aimez cela.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5614,7 +5614,7 @@
   },
   {
     "id": "fr:writing:a2e42",
-    "prompt": "Racontez une expérience liée aux livres. Dites ce qui s'est passé et comment vous vous êtes senti.",
+    "prompt": "Racontez un souvenir lié à un livre. Quel livre était-ce et pourquoi vous vous en souvenez ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5638,7 +5638,7 @@
   },
   {
     "id": "fr:writing:a2g1",
-    "prompt": "Décrivez la routine du matin dans votre vie. Expliquez ce qui est important pour vous.",
+    "prompt": "Décrivez votre routine du matin dans un court article. Expliquez ce qui vous aide à bien commencer la journée.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5661,7 +5661,7 @@
   },
   {
     "id": "fr:writing:a2g2",
-    "prompt": "Racontez une expérience liée aux vacances. Utilisez le passé composé et trois indicateurs de temps.",
+    "prompt": "Racontez un souvenir de vacances. Utilisez le passé composé et trois indicateurs de temps.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5684,7 +5684,7 @@
   },
   {
     "id": "fr:writing:a2g3",
-    "prompt": "Écrivez un petit texte pour informer vos voisins au sujet de la ville. Donnez les informations essentielles.",
+    "prompt": "Écrivez un message à vos voisins pour donner trois informations utiles sur votre ville : un marché, un bus et un lieu à visiter.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5700,14 +5700,14 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quelle information devez-vous annoncer à vos voisins ?",
-      "Quand cette information s’applique-t-elle ?",
-      "Qui devez-vous prévenir en premier ?"
+      "Quelles trois informations donnez-vous à vos voisins ?",
+      "Quand le marché et le bus sont-ils disponibles ?",
+      "Quel lieu de votre ville conseillez-vous ?"
     ]
   },
   {
     "id": "fr:writing:a2g4",
-    "prompt": "Écrivez un message pour convaincre un ami de découvrir le plat préféré. Donnez deux raisons.",
+    "prompt": "Écrivez un message pour convaincre un ami de goûter votre plat préféré. Donnez deux raisons.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5730,7 +5730,7 @@
   },
   {
     "id": "fr:writing:a2g5",
-    "prompt": "Expliquez l'importance d'un film dans votre quotidien. Donnez un exemple.",
+    "prompt": "Expliquez pourquoi un film vous a marqué. Donnez un exemple de scène.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5753,7 +5753,7 @@
   },
   {
     "id": "fr:writing:a2g6",
-    "prompt": "Écrivez des instructions simples pour un lieu à visiter. Utilisez d'abord, ensuite et enfin.",
+    "prompt": "Écrivez des instructions simples pour visiter un lieu près de chez vous. Utilisez d'abord, ensuite et enfin.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5776,7 +5776,7 @@
   },
   {
     "id": "fr:writing:a2g7",
-    "prompt": "Résumez en quelques phrases ce que vous avez appris sur le quartier.",
+    "prompt": "Résumez en quelques phrases ce que vous aimez dans votre quartier et ce qui manque.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5799,7 +5799,7 @@
   },
   {
     "id": "fr:writing:a2g8",
-    "prompt": "Écrivez un avis sur une journée typique. Dites ce que vous avez aimé et ce que vous n'avez pas aimé.",
+    "prompt": "Écrivez un avis sur votre journée typique. Dites ce que vous aimez et ce que vous changeriez.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5822,7 +5822,7 @@
   },
   {
     "id": "fr:writing:a2g9",
-    "prompt": "Écrivez un message à un ami au sujet des amis. Posez-lui deux questions.",
+    "prompt": "Écrivez un message à un ami pour parler de vos amis. Posez-lui deux questions.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5845,7 +5845,7 @@
   },
   {
     "id": "fr:writing:a2g10",
-    "prompt": "Écrivez un message formel au sujet d'une fête de famille. Expliquez votre demande poliment.",
+    "prompt": "Écrivez un message formel à un restaurant pour réserver une table pour une fête de famille. Donnez la date, le nombre de personnes et une demande.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5863,12 +5863,12 @@
     "follow_ups": [
       "Quelle demande faites-vous pour la fête de famille ?",
       "Quand la fête a-t-elle lieu ?",
-      "Qui doit répondre à votre message ?"
+      "Quand attendez-vous une réponse ?"
     ]
   },
   {
     "id": "fr:writing:a2g11",
-    "prompt": "Écrivez une petite scène sur les courses. Décrivez le lieu et une personne.",
+    "prompt": "Écrivez une petite scène dans un marché. Décrivez le lieu et une personne qui achète des fruits.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5891,7 +5891,7 @@
   },
   {
     "id": "fr:writing:a2g12",
-    "prompt": "Écrivez une page de journal sur le temps. Dites ce que vous pensez et comment vous vous sentez.",
+    "prompt": "Écrivez une page de journal sur une journée de pluie. Dites ce que vous avez fait et comment vous vous êtes senti.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5937,7 +5937,7 @@
   },
   {
     "id": "fr:writing:a2g14",
-    "prompt": "Racontez une expérience liée à la musique. Utilisez le passé composé et trois indicateurs de temps.",
+    "prompt": "Racontez un moment où la musique vous a aidé. Utilisez le passé composé et trois indicateurs de temps.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5960,7 +5960,7 @@
   },
   {
     "id": "fr:writing:a2g15",
-    "prompt": "Écrivez un petit texte pour informer vos voisins au sujet de la lecture. Donnez les informations essentielles.",
+    "prompt": "Écrivez un message à vos voisins pour partager trois conseils de lecture.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5983,7 +5983,7 @@
   },
   {
     "id": "fr:writing:a2g16",
-    "prompt": "Écrivez un message pour convaincre un ami de découvrir le bénévolat. Donnez deux raisons.",
+    "prompt": "Écrivez un message pour convaincre un ami de faire du bénévolat avec vous. Donnez deux raisons.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6006,7 +6006,7 @@
   },
   {
     "id": "fr:writing:a2g17",
-    "prompt": "Expliquez l'importance des transports en commun dans votre quotidien. Donnez un exemple.",
+    "prompt": "Expliquez comment utiliser les transports en commun dans votre ville. Donnez un exemple.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6029,7 +6029,7 @@
   },
   {
     "id": "fr:writing:a2g18",
-    "prompt": "Écrivez des instructions simples pour les habitudes saines. Utilisez d'abord, ensuite et enfin.",
+    "prompt": "Écrivez des instructions simples pour une habitude saine. Utilisez d'abord, ensuite et enfin.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6052,7 +6052,7 @@
   },
   {
     "id": "fr:writing:a2g19",
-    "prompt": "Résumez en quelques phrases ce que vous avez appris sur le recyclage.",
+    "prompt": "Résumez en quelques phrases comment recycler à la maison.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6075,7 +6075,7 @@
   },
   {
     "id": "fr:writing:a2g20",
-    "prompt": "Écrivez un avis sur internet. Dites ce que vous avez aimé et ce que vous n'avez pas aimé.",
+    "prompt": "Écrivez un avis sur un site internet que vous utilisez. Dites ce qui est bien et moins bien.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6091,14 +6091,14 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Qu’est-ce que vous aimez sur internet ?",
-      "Qu’est-ce que vous n’aimez pas ?",
-      "Comment utilisez-vous internet plus prudemment ?"
+      "Quel site internet présentez-vous ?",
+      "Qu'est-ce qui est bien sur ce site ?",
+      "Qu'est-ce qui est moins bien ?"
     ]
   },
   {
     "id": "fr:writing:a2g21",
-    "prompt": "Écrivez un message à un ami au sujet de l'argent de poche. Posez-lui deux questions.",
+    "prompt": "Écrivez un message à un ami pour parler de l'argent de poche. Posez-lui deux questions.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6121,7 +6121,7 @@
   },
   {
     "id": "fr:writing:a2g22",
-    "prompt": "Écrivez un message formel au sujet du logement. Expliquez votre demande poliment.",
+    "prompt": "Écrivez un message formel à un propriétaire pour demander des informations sur un appartement. Posez trois questions.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6144,7 +6144,7 @@
   },
   {
     "id": "fr:writing:a2g23",
-    "prompt": "Écrivez une petite scène sur les voisins. Décrivez le lieu et une personne.",
+    "prompt": "Écrivez une petite scène dans un immeuble. Décrivez le lieu et deux voisins.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6160,9 +6160,9 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel lieu du quartier réunit les voisins ?",
-      "Qui est le voisin que vous décrivez ?",
-      "Qu’est-ce qui se passe entre les voisins ?"
+      "Quel lieu de l'immeuble décrivez-vous ?",
+      "Qui sont les deux voisins ?",
+      "Qu'est-ce qui se passe entre eux ?"
     ]
   },
   {
@@ -6190,7 +6190,7 @@
   },
   {
     "id": "fr:writing:a2g25",
-    "prompt": "Décrivez les projets d'avenir dans votre vie. Expliquez ce qui est important pour vous.",
+    "prompt": "Décrivez vos projets d'avenir dans un court article. Expliquez ce qui est important pour vous.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6213,7 +6213,7 @@
   },
   {
     "id": "fr:writing:a2g26",
-    "prompt": "Racontez une expérience liée aux règles au travail ou en formation. Utilisez le passé composé et trois indicateurs de temps.",
+    "prompt": "Racontez une expérience avec une règle au travail ou en formation. Utilisez le passé composé et trois indicateurs de temps.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6236,7 +6236,7 @@
   },
   {
     "id": "fr:writing:a2g27",
-    "prompt": "Écrivez un petit texte pour informer vos voisins au sujet d'une célébration. Donnez les informations essentielles.",
+    "prompt": "Écrivez un message à vos voisins pour les informer d'une célébration. Donnez la date, l'heure et ce qui va se passer.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6259,7 +6259,7 @@
   },
   {
     "id": "fr:writing:a2g28",
-    "prompt": "Écrivez un message pour convaincre un ami de découvrir la cuisine. Donnez deux raisons.",
+    "prompt": "Écrivez un message pour convaincre un ami de cuisiner avec vous. Donnez deux raisons.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6282,7 +6282,7 @@
   },
   {
     "id": "fr:writing:a2g29",
-    "prompt": "Expliquez l'importance de l'exercice physique dans votre quotidien. Donnez un exemple.",
+    "prompt": "Expliquez pourquoi l'exercice physique est important pour vous. Donnez un exemple.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6305,7 +6305,7 @@
   },
   {
     "id": "fr:writing:a2g30",
-    "prompt": "Écrivez des instructions simples pour un passe-temps. Utilisez d'abord, ensuite et enfin.",
+    "prompt": "Écrivez des instructions simples pour commencer un passe-temps. Utilisez d'abord, ensuite et enfin.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6328,7 +6328,7 @@
   },
   {
     "id": "fr:writing:a2g31",
-    "prompt": "Résumez en quelques phrases ce que vous avez appris sur aider les autres.",
+    "prompt": "Résumez en quelques phrases une action d'aide que vous avez faite ou vue.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6351,7 +6351,7 @@
   },
   {
     "id": "fr:writing:a2g32",
-    "prompt": "Écrivez un avis sur un choix difficile. Dites ce que vous avez aimé et ce que vous n'avez pas aimé.",
+    "prompt": "Écrivez un avis sur un choix difficile que vous avez fait. Dites ce que vous avez aimé et ce que vous regrettez.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6374,7 +6374,7 @@
   },
   {
     "id": "fr:writing:a2g33",
-    "prompt": "Écrivez un message à un ami au sujet de la technologie. Posez-lui deux questions.",
+    "prompt": "Écrivez un message à un ami pour parler de la technologie. Posez-lui deux questions.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6397,7 +6397,7 @@
   },
   {
     "id": "fr:writing:a2g34",
-    "prompt": "Écrivez un message formel au sujet d'une fête locale. Expliquez votre demande poliment.",
+    "prompt": "Écrivez un message formel à la mairie pour demander des informations sur une fête locale. Expliquez votre demande poliment.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6420,7 +6420,7 @@
   },
   {
     "id": "fr:writing:a2g35",
-    "prompt": "Écrivez une petite scène sur les voyages. Décrivez le lieu et une personne.",
+    "prompt": "Écrivez une petite scène dans un train. Décrivez le lieu et une personne.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6436,14 +6436,14 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel élément du décor ouvre votre récit ?",
-      "Qui voyage avec vous ?",
-      "Qu’est-ce que vous emportez dans vos bagages ?"
+      "Quel détail du train remarque-t-on d'abord ?",
+      "Qui est la personne que vous décrivez ?",
+      "Où va cette personne ?"
     ]
   },
   {
     "id": "fr:writing:a2g36",
-    "prompt": "Écrivez une page de journal sur la nourriture de rue. Dites ce que vous pensez et comment vous vous sentez.",
+    "prompt": "Écrivez une page de journal sur un repas de rue. Dites ce que vous avez mangé et comment vous vous êtes senti.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6459,14 +6459,14 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quel plat de rue voulez-vous décrire ?",
-      "Quel stand conseillez-vous ?",
-      "Pourquoi cette nourriture est-elle populaire ?"
+      "Quel plat de rue avez-vous mangé ?",
+      "Où l'avez-vous acheté ?",
+      "Comment vous êtes-vous senti après ce repas ?"
     ]
   },
   {
     "id": "fr:writing:a2g37",
-    "prompt": "Décrivez les animaux dans votre vie. Expliquez ce qui est important pour vous.",
+    "prompt": "Décrivez un animal dans votre vie. Expliquez ce qui est important pour vous.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6489,7 +6489,7 @@
   },
   {
     "id": "fr:writing:a2g38",
-    "prompt": "Racontez une expérience liée aux saisons. Utilisez le passé composé et trois indicateurs de temps.",
+    "prompt": "Racontez une expérience liée à votre saison préférée. Utilisez le passé composé et trois indicateurs de temps.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6512,7 +6512,7 @@
   },
   {
     "id": "fr:writing:a2g39",
-    "prompt": "Écrivez un petit texte pour informer vos voisins au sujet des études. Donnez les informations essentielles.",
+    "prompt": "Écrivez un message à vos voisins pour donner trois informations sur vos études.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6528,14 +6528,14 @@
       "Vous avez commencé et terminé le message poliment."
     ],
     "follow_ups": [
-      "Quelle information donnez-vous sur les études ?",
-      "Où peut-on étudier dans le quartier ?",
-      "Quand les cours commencent-ils ?"
+      "Quelles trois informations donnez-vous sur vos études ?",
+      "Où étudiez-vous ?",
+      "Quand avez-vous cours ?"
     ]
   },
   {
     "id": "fr:writing:a2g40",
-    "prompt": "Écrivez un message pour convaincre un ami de découvrir le travail. Donnez deux raisons.",
+    "prompt": "Écrivez un message pour convaincre un ami de découvrir votre travail. Donnez deux raisons.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6558,7 +6558,7 @@
   },
   {
     "id": "fr:writing:a2g41",
-    "prompt": "Expliquez l'importance des loisirs dans votre quotidien. Donnez un exemple.",
+    "prompt": "Expliquez l'importance d'un loisir dans votre quotidien. Donnez un exemple.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6581,7 +6581,7 @@
   },
   {
     "id": "fr:writing:a2g42",
-    "prompt": "Écrivez des instructions simples pour les livres. Utilisez d'abord, ensuite et enfin.",
+    "prompt": "Écrivez des instructions simples pour choisir un livre. Utilisez d'abord, ensuite et enfin.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6604,7 +6604,7 @@
   },
   {
     "id": "fr:writing:a2g43",
-    "prompt": "Résumez en quelques phrases ce que vous avez appris sur les jeux.",
+    "prompt": "Résumez en quelques phrases un jeu que vous aimez et expliquez pourquoi.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6627,7 +6627,7 @@
   },
   {
     "id": "fr:writing:a2g44",
-    "prompt": "Écrivez un avis sur la famille. Dites ce que vous avez aimé et ce que vous n'avez pas aimé.",
+    "prompt": "Écrivez un avis sur une réunion de famille. Dites ce que vous avez aimé et ce que vous n'avez pas aimé.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6650,7 +6650,7 @@
   },
   {
     "id": "fr:writing:a2g45",
-    "prompt": "Écrivez un message à un ami au sujet des amis d'enfance. Posez-lui deux questions.",
+    "prompt": "Écrivez un message à un ami pour parler d'un ami d'enfance. Posez-lui deux questions.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6673,7 +6673,7 @@
   },
   {
     "id": "fr:writing:a2g46",
-    "prompt": "Écrivez un message formel au sujet des vacances à la mer. Expliquez votre demande poliment.",
+    "prompt": "Écrivez un message formel à un hôtel au bord de la mer pour demander des informations. Posez trois questions.",
     "level": "A2",
     "curated": true,
     "track": "general",
