@@ -10167,7 +10167,7 @@
   },
   {
     "id": "fr:writing:b2g35",
-    "prompt": "Écrivez une scène où deux personnages semblent parler de les traditions, mais où le vrai conflit porte sur ce qui compte comme preuve.",
+    "prompt": "Écrivez une scène où deux personnages semblent parler des traditions, mais où le vrai conflit porte sur ce qui compte comme preuve.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10443,7 +10443,7 @@
   },
   {
     "id": "fr:writing:b2g47",
-    "prompt": "Écrivez une scène où deux personnages semblent parler de le stress, mais où le vrai conflit porte sur ce qui compte comme preuve.",
+    "prompt": "Écrivez une scène où deux personnages semblent parler du stress, mais où le vrai conflit porte sur ce qui compte comme preuve.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -12289,7 +12289,7 @@
   },
   {
     "id": "fr:writing:c2e1",
-    "prompt": "Rédigez une dissertation sur la vie professionnelle. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "Le travail doit-il être une source de sens ou seulement un moyen de vivre ? Confrontez deux réponses et proposez un dépassement argumenté.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12306,14 +12306,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur la vie professionnelle construisez-vous ?",
-      "Quelle première réponse opposée sur la vie professionnelle examinez-vous ?",
-      "Quel dépassement argumenté sur la vie professionnelle proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e2",
-    "prompt": "Rédigez une lettre ouverte sur les études supérieures. Prenez position en vous adressant à un public hostile, sans caricaturer ses arguments.",
+    "prompt": "Écrivez une lettre ouverte à un ministère pour défendre une réforme de l'accès aux études supérieures. Prenez position sans caricaturer vos adversaires.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12330,14 +12330,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position défendez-vous sur les études supérieures devant un public hostile ?",
-      "Quel argument hostile sur les études supérieures refusez-vous de caricaturer ?",
-      "Comment répondez-vous à ce public hostile sur les études supérieures ?"
+      "À qui adressez-vous la lettre ?",
+      "Quelle position défendez-vous ?",
+      "Quelle objection adverse reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e3",
-    "prompt": "Rédigez un essai critique sur la santé au quotidien. Évaluez les présupposés d'une thèse dominante et proposez une reformulation.",
+    "prompt": "La santé est-elle devenue une affaire de responsabilité individuelle ? Évaluez les présupposés de cette thèse et proposez une reformulation.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12354,14 +12354,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel présupposé de la thèse dominante sur la santé au quotidien évaluez-vous ?",
-      "Quelle reformulation de la santé au quotidien proposez-vous ?",
-      "Quelle limite de votre reformulation de la santé au quotidien reconnaissez-vous ?"
+      "Quelle thèse dominante évaluez-vous ?",
+      "Quels présupposés critiquez-vous ?",
+      "Quelle reformulation proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e4",
-    "prompt": "Rédigez un rapport prospectif sur l'alimentation. Élaborez trois scénarios, leurs conditions et leurs risques éthiques.",
+    "prompt": "Comment pourrait-on manger en 2050 ? Rédigez un rapport qui imagine trois avenirs et les choix éthiques qu'ils imposeraient.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12378,14 +12378,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel premier scénario pour l’alimentation élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario de l’alimentation possible ?",
-      "Quel risque éthique ce scénario de l’alimentation comporte-t-il ?"
+      "Quels trois scénarios proposez-vous ?",
+      "Quelles conditions les rendent possibles ?",
+      "Quels risques éthiques signalez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e5",
-    "prompt": "Rédigez une dissertation sur le sport et la santé. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "Le sport émancipe-t-il ou discipline-t-il ? Construisez un problème, examinez deux thèses opposées et dépassez-les.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12402,14 +12402,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur le sport et la santé construisez-vous ?",
-      "Quelle première réponse opposée sur le sport et la santé examinez-vous ?",
-      "Quel dépassement argumenté sur le sport et la santé proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e6",
-    "prompt": "Rédigez une lettre ouverte sur les voyages. Prenez position en vous adressant à un public hostile, sans caricaturer ses arguments.",
+    "prompt": "Adressez une lettre ouverte à un office de tourisme : défendez un tourisme qui ne chasse pas les habitants, en reconnaissant les intérêts des professionnels.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12426,14 +12426,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position défendez-vous sur les voyages devant un public hostile ?",
-      "Quel argument hostile sur les voyages refusez-vous de caricaturer ?",
-      "Comment répondez-vous à ce public hostile sur les voyages ?"
+      "À qui adressez-vous la lettre ?",
+      "Quelle position défendez-vous ?",
+      "Quelle objection adverse reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e7",
-    "prompt": "Rédigez un essai critique sur le tourisme. Évaluez les présupposés d'une thèse dominante et proposez une reformulation.",
+    "prompt": "Le tourisme de masse est-il une fatalité économique ? Critiquez les présupposés de cette évidence et montrez ce qu'elle protège.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12450,14 +12450,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel présupposé de la thèse dominante sur le tourisme évaluez-vous ?",
-      "Quelle reformulation du tourisme proposez-vous ?",
-      "Quelle limite de votre reformulation du tourisme reconnaissez-vous ?"
+      "Quelle thèse dominante évaluez-vous ?",
+      "Quels présupposés critiquez-vous ?",
+      "Quelle reformulation proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e8",
-    "prompt": "Rédigez un rapport prospectif sur l'environnement. Élaborez trois scénarios, leurs conditions et leurs risques éthiques.",
+    "prompt": "Rédigez un rapport prospectif sur la politique environnementale de votre région. Comparez trois avenirs possibles et ce que chacun exigerait de renoncer.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12474,14 +12474,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel premier scénario pour l’environnement élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario de l’environnement possible ?",
-      "Quel risque éthique ce scénario de l’environnement comporte-t-il ?"
+      "Quels trois scénarios proposez-vous ?",
+      "Quelles conditions les rendent possibles ?",
+      "Quels risques éthiques signalez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e9",
-    "prompt": "Rédigez une dissertation sur le recyclage. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "Le recyclage est-il une solution ou un alibi ? Montrez ce que chaque réponse permet de penser et ce qu'elle occulte.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12498,14 +12498,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur le recyclage construisez-vous ?",
-      "Quelle première réponse opposée sur le recyclage examinez-vous ?",
-      "Quel dépassement argumenté sur le recyclage proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e10",
-    "prompt": "Rédigez une lettre ouverte sur les transports. Prenez position en vous adressant à un public hostile, sans caricaturer ses arguments.",
+    "prompt": "Écrivez à un élu pour défendre la gratuité des transports. Votre lettre doit répondre d'avance à l'objection du coût.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12522,14 +12522,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position défendez-vous sur les transports devant un public hostile ?",
-      "Quel argument hostile sur les transports refusez-vous de caricaturer ?",
-      "Comment répondez-vous à ce public hostile sur les transports ?"
+      "À qui adressez-vous la lettre ?",
+      "Quelle position défendez-vous ?",
+      "Quelle objection adverse reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e11",
-    "prompt": "Rédigez un essai critique sur la technologie. Évaluez les présupposés d'une thèse dominante et proposez une reformulation.",
+    "prompt": "La technologie nous libère-t-elle ou nous rend-elle dépendants ? Examinez les présupposés des deux thèses et reformulez le problème.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12546,14 +12546,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel présupposé de la thèse dominante sur la technologie évaluez-vous ?",
-      "Quelle reformulation de la technologie proposez-vous ?",
-      "Quelle limite de votre reformulation de la technologie reconnaissez-vous ?"
+      "Quelle thèse dominante évaluez-vous ?",
+      "Quels présupposés critiquez-vous ?",
+      "Quelle reformulation proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e12",
-    "prompt": "Rédigez un rapport prospectif sur les réseaux sociaux. Élaborez trois scénarios, leurs conditions et leurs risques éthiques.",
+    "prompt": "Rédigez un rapport prospectif sur l'avenir des réseaux sociaux. Comparez trois trajectoires et ce qui les rendrait plausibles ou dangereuses.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12570,14 +12570,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel premier scénario pour les réseaux sociaux élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario des réseaux sociaux possible ?",
-      "Quel risque éthique ce scénario des réseaux sociaux comporte-t-il ?"
+      "Quels trois scénarios proposez-vous ?",
+      "Quelles conditions les rendent possibles ?",
+      "Quels risques éthiques signalez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e13",
-    "prompt": "Rédigez une dissertation sur la vie en ligne. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "La vie en ligne change-t-elle ce que nous appelons présence ? Confrontez deux conceptions et proposez une synthèse critique.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12594,14 +12594,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur la vie en ligne construisez-vous ?",
-      "Quelle première réponse opposée sur la vie en ligne examinez-vous ?",
-      "Quel dépassement argumenté sur la vie en ligne proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e14",
-    "prompt": "Rédigez une lettre ouverte sur les médias. Prenez position en vous adressant à un public hostile, sans caricaturer ses arguments.",
+    "prompt": "Prenez la plume pour défendre l'indépendance des médias dans une lettre ouverte à une rédaction. Ne caricaturez pas les contraintes économiques.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12618,14 +12618,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position défendez-vous sur les médias devant un public hostile ?",
-      "Quel argument hostile sur les médias refusez-vous de caricaturer ?",
-      "Comment répondez-vous à ce public hostile sur les médias ?"
+      "À qui adressez-vous la lettre ?",
+      "Quelle position défendez-vous ?",
+      "Quelle objection adverse reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e15",
-    "prompt": "Rédigez un essai critique sur la culture. Évaluez les présupposés d'une thèse dominante et proposez une reformulation.",
+    "prompt": "La culture doit-elle être protégée de la marchandisation ? Évaluez les présupposés de cette opposition et proposez une troisième voie.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12642,14 +12642,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel présupposé de la thèse dominante sur la culture évaluez-vous ?",
-      "Quelle reformulation de la culture proposez-vous ?",
-      "Quelle limite de votre reformulation de la culture reconnaissez-vous ?"
+      "Quelle thèse dominante évaluez-vous ?",
+      "Quels présupposés critiquez-vous ?",
+      "Quelle reformulation proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e16",
-    "prompt": "Rédigez un rapport prospectif sur la musique. Élaborez trois scénarios, leurs conditions et leurs risques éthiques.",
+    "prompt": "Rédigez un rapport prospectif sur la place de la musique dans l'éducation. Proposez trois évolutions possibles et ce qui les rendrait réalistes.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12666,14 +12666,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel premier scénario pour la musique élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario de la musique possible ?",
-      "Quel risque éthique ce scénario de la musique comporte-t-il ?"
+      "Quels trois scénarios proposez-vous ?",
+      "Quelles conditions les rendent possibles ?",
+      "Quels risques éthiques signalez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e17",
-    "prompt": "Rédigez une dissertation sur le cinéma. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "Le cinéma est-il un art de masse ou un art moyen ? Analysez les deux positions et montrez ce qu'elles présupposent.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12690,14 +12690,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur le cinéma construisez-vous ?",
-      "Quelle première réponse opposée sur le cinéma examinez-vous ?",
-      "Quel dépassement argumenté sur le cinéma proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e18",
-    "prompt": "Rédigez une lettre ouverte sur la lecture. Prenez position en vous adressant à un public hostile, sans caricaturer ses arguments.",
+    "prompt": "Adressez une lettre ouverte à une bibliothèque pour défendre le droit de lire des œuvres contestées. Distinguez le désaccord légitime de la censure.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12714,14 +12714,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position défendez-vous sur la lecture devant un public hostile ?",
-      "Quel argument hostile sur la lecture refusez-vous de caricaturer ?",
-      "Comment répondez-vous à ce public hostile sur la lecture ?"
+      "À qui adressez-vous la lettre ?",
+      "Quelle position défendez-vous ?",
+      "Quelle objection adverse reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e19",
-    "prompt": "Rédigez un essai critique sur les loisirs. Évaluez les présupposés d'une thèse dominante et proposez une reformulation.",
+    "prompt": "Le loisir est-il un droit ou un privilège ? Critiquez les présupposés de la question et reformulez-la.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12738,14 +12738,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel présupposé de la thèse dominante sur les loisirs évaluez-vous ?",
-      "Quelle reformulation des loisirs proposez-vous ?",
-      "Quelle limite de votre reformulation des loisirs reconnaissez-vous ?"
+      "Quelle thèse dominante évaluez-vous ?",
+      "Quels présupposés critiquez-vous ?",
+      "Quelle reformulation proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e20",
-    "prompt": "Rédigez un rapport prospectif sur le bénévolat. Élaborez trois scénarios, leurs conditions et leurs risques éthiques.",
+    "prompt": "Rédigez un rapport prospectif sur l'avenir du bénévolat. Décrivez trois avenirs possibles et les tensions éthiques qu'ils feraient apparaître.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12762,14 +12762,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel premier scénario pour le bénévolat élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario du bénévolat possible ?",
-      "Quel risque éthique ce scénario du bénévolat comporte-t-il ?"
+      "Quels trois scénarios proposez-vous ?",
+      "Quelles conditions les rendent possibles ?",
+      "Quels risques éthiques signalez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e21",
-    "prompt": "Rédigez une dissertation sur la vie associative. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "La vie associative est-elle un laboratoire démocratique ou un substitut à l'État ? Construisez une problématique et dépassez l'alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12786,14 +12786,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur la vie associative construisez-vous ?",
-      "Quelle première réponse opposée sur la vie associative examinez-vous ?",
-      "Quel dépassement argumenté sur la vie associative proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e22",
-    "prompt": "Rédigez une lettre ouverte sur la famille. Prenez position en vous adressant à un public hostile, sans caricaturer ses arguments.",
+    "prompt": "Écrivez à un conseil départemental pour défendre une politique familiale plus inclusive. Anticipez les objections juridiques et budgétaires.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12810,14 +12810,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position défendez-vous sur la famille devant un public hostile ?",
-      "Quel argument hostile sur la famille refusez-vous de caricaturer ?",
-      "Comment répondez-vous à ce public hostile sur la famille ?"
+      "À qui adressez-vous la lettre ?",
+      "Quelle position défendez-vous ?",
+      "Quelle objection adverse reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e23",
-    "prompt": "Rédigez un essai critique sur les amis. Évaluez les présupposés d'une thèse dominante et proposez une reformulation.",
+    "prompt": "L'amitié peut-elle être une relation politique ? Évaluez ce que cette thèse suppose et ce qu'elle risque d'ignorer.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12834,14 +12834,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel présupposé de la thèse dominante sur les amis évaluez-vous ?",
-      "Quelle reformulation des amis proposez-vous ?",
-      "Quelle limite de votre reformulation des amis reconnaissez-vous ?"
+      "Quelle thèse dominante évaluez-vous ?",
+      "Quels présupposés critiquez-vous ?",
+      "Quelle reformulation proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e24",
-    "prompt": "Rédigez un rapport prospectif sur le logement. Élaborez trois scénarios, leurs conditions et leurs risques éthiques.",
+    "prompt": "La crise du logement dans votre ville peut-elle prendre trois directions différentes ? Rédigez un rapport qui décrit chaque issue et les compromis qu'elle exigerait.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12858,14 +12858,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel premier scénario pour le logement élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario du logement possible ?",
-      "Quel risque éthique ce scénario du logement comporte-t-il ?"
+      "Quels trois scénarios proposez-vous ?",
+      "Quelles conditions les rendent possibles ?",
+      "Quels risques éthiques signalez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e25",
-    "prompt": "Rédigez une dissertation sur la ville. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "La ville doit-elle être pensée pour les habitants ou pour les flux ? Confrontez les deux modèles et proposez une issue argumentée.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12882,14 +12882,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur la ville construisez-vous ?",
-      "Quelle première réponse opposée sur la ville examinez-vous ?",
-      "Quel dépassement argumenté sur la ville proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e26",
-    "prompt": "Rédigez une lettre ouverte sur la campagne. Prenez position en vous adressant à un public hostile, sans caricaturer ses arguments.",
+    "prompt": "Rédigez une lettre ouverte à un élu pour défendre les services publics en milieu rural. Répondez à l'argument de la rentabilité.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12906,14 +12906,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position défendez-vous sur la campagne devant un public hostile ?",
-      "Quel argument hostile sur la campagne refusez-vous de caricaturer ?",
-      "Comment répondez-vous à ce public hostile sur la campagne ?"
+      "À qui adressez-vous la lettre ?",
+      "Quelle position défendez-vous ?",
+      "Quelle objection adverse reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e27",
-    "prompt": "Rédigez un essai critique sur l'argent. Évaluez les présupposés d'une thèse dominante et proposez une reformulation.",
+    "prompt": "L'argent est-il un langage social ou une fiction collective ? Critiquez les présupposés de cette dualité et proposez une reformulation.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12930,14 +12930,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel présupposé de la thèse dominante sur l’argent évaluez-vous ?",
-      "Quelle reformulation de l’argent proposez-vous ?",
-      "Quelle limite de votre reformulation de l’argent reconnaissez-vous ?"
+      "Quelle thèse dominante évaluez-vous ?",
+      "Quels présupposés critiquez-vous ?",
+      "Quelle reformulation proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e28",
-    "prompt": "Rédigez un rapport prospectif sur le travail. Élaborez trois scénarios, leurs conditions et leurs risques éthiques.",
+    "prompt": "Rédigez un rapport sur les trois avenirs possibles du travail dans votre secteur. Pour chacun, indiquez ce qui devrait changer dès aujourd'hui.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12954,14 +12954,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel premier scénario pour le travail élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario du travail possible ?",
-      "Quel risque éthique ce scénario du travail comporte-t-il ?"
+      "Quels trois scénarios proposez-vous ?",
+      "Quelles conditions les rendent possibles ?",
+      "Quels risques éthiques signalez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e29",
-    "prompt": "Rédigez une dissertation sur le chômage. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "Le chômage de masse est-il une fatalité économique ou un choix politique ? Examinez les deux thèses et montrez leur point aveugle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12978,14 +12978,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur le chômage construisez-vous ?",
-      "Quelle première réponse opposée sur le chômage examinez-vous ?",
-      "Quel dépassement argumenté sur le chômage proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e30",
-    "prompt": "Rédigez une lettre ouverte sur la formation. Prenez position en vous adressant à un public hostile, sans caricaturer ses arguments.",
+    "prompt": "Adressez une lettre ouverte à une entreprise pour défendre le droit à la formation continue. Montrez ce que l'entreprise y gagne aussi.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -13002,14 +13002,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position défendez-vous sur la formation devant un public hostile ?",
-      "Quel argument hostile sur la formation refusez-vous de caricaturer ?",
-      "Comment répondez-vous à ce public hostile sur la formation ?"
+      "À qui adressez-vous la lettre ?",
+      "Quelle position défendez-vous ?",
+      "Quelle objection adverse reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e31",
-    "prompt": "Rédigez un essai critique sur l'école. Évaluez les présupposés d'une thèse dominante et proposez une reformulation.",
+    "prompt": "L'école doit-elle transmettre un héritage ou préparer à l'avenir ? Évaluez les présupposés de cette alternative et reformulez-la.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -13026,14 +13026,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel présupposé de la thèse dominante sur l’école évaluez-vous ?",
-      "Quelle reformulation de l’école proposez-vous ?",
-      "Quelle limite de votre reformulation de l’école reconnaissez-vous ?"
+      "Quelle thèse dominante évaluez-vous ?",
+      "Quels présupposés critiquez-vous ?",
+      "Quelle reformulation proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e32",
-    "prompt": "Rédigez un rapport prospectif sur les langues. Élaborez trois scénarios, leurs conditions et leurs risques éthiques.",
+    "prompt": "Quels avenirs pour les langues de votre région ? Rédigez un rapport qui distingue trois trajectoires et les dilemmes de chacune.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -13050,14 +13050,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel premier scénario pour les langues élaborez-vous ?",
-      "Quelles conditions rendraient ce scénario des langues possible ?",
-      "Quel risque éthique ce scénario des langues comporte-t-il ?"
+      "Quels trois scénarios proposez-vous ?",
+      "Quelles conditions les rendent possibles ?",
+      "Quels risques éthiques signalez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2e33",
-    "prompt": "Rédigez une dissertation sur l'immigration. Construisez un problème, examinez deux réponses opposées et proposez un dépassement argumenté.",
+    "prompt": "Les politiques migratoires doivent-elles viser l'intégration ou la diversité ? Construisez un problème et proposez un dépassement.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -13074,14 +13074,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel problème sur l’immigration construisez-vous ?",
-      "Quelle première réponse opposée sur l’immigration examinez-vous ?",
-      "Quel dépassement argumenté sur l’immigration proposez-vous ?"
+      "Quel problème construisez-vous ?",
+      "Quelles deux réponses opposez-vous ?",
+      "Quel dépassement proposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g1",
-    "prompt": "Décrivez la transformation de la vie professionnelle en montrant comment les catégories disponibles rendent certains phénomènes invisibles.",
+    "prompt": "La vie professionnelle est souvent racontée comme une course. Montrez ce que cette métaphore laisse dans l'ombre.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13097,14 +13097,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle catégorie disponible rend invisible un aspect de la vie professionnelle ?",
-      "Quel phénomène de la vie professionnelle échappe aux catégories actuelles ?",
-      "Quelle conséquence cette invisibilité a-t-elle sur la vie professionnelle ?"
+      "Quelles catégories rendent certains phénomènes invisibles ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g2",
-    "prompt": "Racontez un épisode lié aux études supérieures où votre jugement s'est révélé tributaire d'un angle mort. Comment l'avez-vous découvert ?",
+    "prompt": "Racontez le moment des études supérieures où vous avez compris que votre jugement dépendait d'un angle mort. Comment l'avez-vous découvert ?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13120,14 +13120,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel angle mort a faussé votre jugement sur les études supérieures ?",
-      "Comment avez-vous découvert cet angle mort sur les études supérieures ?",
-      "Qu’est-ce que cette découverte a changé dans votre récit sur les études supérieures ?"
+      "Quel épisode racontez-vous ?",
+      "Quel angle mort avez-vous découvert ?",
+      "Qu'avez-vous reconstruit ensuite ?"
     ]
   },
   {
     "id": "fr:writing:c2g3",
-    "prompt": "Rédigez une note critique sur la santé au quotidien. Distinguez ce qui est établi, contesté et inconnaissable.",
+    "prompt": "Qu'est-ce qui est établi, contesté ou inconnaissable dans la santé au quotidien ? Rédigez une note critique.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13143,14 +13143,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui est établi sur la santé au quotidien ?",
-      "Qu’est-ce qui reste contesté sur la santé au quotidien ?",
-      "Qu’est-ce qui demeure inconnaissable sur la santé au quotidien ?"
+      "Qu'est-ce qui est établi ?",
+      "Qu'est-ce qui est contesté ?",
+      "Qu'est-ce qui reste inconnaissable ?"
     ]
   },
   {
     "id": "fr:writing:c2g4",
-    "prompt": "Rédigez un essai persuasif sur l'alimentation. Faites de la meilleure objection le moteur de votre argumentation.",
+    "prompt": "Défendez une réforme de l'alimentation en partant de la meilleure objection qu'on peut lui opposer.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13166,14 +13166,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle meilleure objection à l’alimentation sert de moteur à votre essai ?",
-      "Comment votre thèse sur l’alimentation se transforme-t-elle face à cette objection ?",
-      "Quel exemple rend votre essai sur l’alimentation convaincant ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection intégrez-vous ?",
+      "Comment la surmontez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g5",
-    "prompt": "Expliquez les mécanismes du sport et la santé et leurs effets de rétroaction. Montrez pourquoi une explication simple serait trompeuse.",
+    "prompt": "Le lien entre sport et santé résiste-t-il aux explications simples ? Analysez ses effets de rétroaction.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13189,14 +13189,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme de rétroaction caractérise le sport et la santé ?",
-      "Pourquoi une explication simple du sport et la santé serait-elle trompeuse ?",
-      "Quel effet de rétroaction du sport et la santé est le plus difficile à saisir ?"
+      "Quel mécanisme analysez-vous ?",
+      "Quel effet de rétroaction montrez-vous ?",
+      "Pourquoi une explication simple serait-elle trompeuse ?"
     ]
   },
   {
     "id": "fr:writing:c2g6",
-    "prompt": "Rédigez un cadre d'évaluation pour les voyages. Justifiez les critères et exposez leurs limites.",
+    "prompt": "Proposez un cadre pour évaluer un projet de voyage. Justifiez vos critères et exposez leurs limites.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13212,14 +13212,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation des voyages justifiez-vous ?",
-      "Quelle limite de ce critère sur les voyages exposez-vous ?",
-      "Comment testeriez-vous ce cadre sur un voyage réel ?"
+      "Quels critères retenez-vous ?",
+      "Comment les justifiez-vous ?",
+      "Quelles limites exposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g7",
-    "prompt": "Synthétisez un débat sur le tourisme en montrant ce qui oppose les camps au-delà des désaccords factuels.",
+    "prompt": "Synthétisez le débat sur le tourisme en montrant ce qui oppose les camps au-delà des désaccords factuels.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13235,14 +13235,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui oppose les camps sur le tourisme au-delà des faits ?",
-      "Quel désaccord de valeurs sur le tourisme restituez-vous ?",
-      "Quelle lecture critique du tourisme proposez-vous ?"
+      "Quel désaccord de fond oppose les camps ?",
+      "Qu'est-ce qui dépasse les désaccords factuels ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g8",
-    "prompt": "Rédigez une critique substantielle sur l'environnement. Situez votre thèse dans un paysage d'interprétations concurrentes.",
+    "prompt": "Critiquez une politique environnementale en la situant dans un paysage d'interprétations concurrentes.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13258,14 +13258,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle interprétation concurrente de l’environnement situez-vous ?",
-      "Quelle thèse sur l’environnement défendez-vous dans ce paysage ?",
-      "Quelle objection votre analyse laisse-t-elle de côté ?"
+      "Quelle thèse situez-vous ?",
+      "Quelles interprétations concurrentes existent ?",
+      "Quelle limite reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g9",
-    "prompt": "Écrivez un message à un ami au sujet du recyclage. Faites évoluer une conviction en révélant ce qui l'a fragilisée.",
+    "prompt": "Racontez à un ami le jour où vous avez douté du recyclage. Ne lui dites pas quoi en conclure.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13281,14 +13281,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle conviction sur le recyclage s’est fragilisée ?",
-      "Qu’est-ce qui a fragilisé cette conviction sur le recyclage ?",
-      "Comment votre conviction sur le recyclage a-t-elle évolué ?"
+      "Quelle conviction évolue ?",
+      "Qu'est-ce qui l'a fragilisée ?",
+      "Quelle question laissez-vous ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g10",
-    "prompt": "Rédigez un message formel au sujet des transports. Défendez une position minoritaire en anticipant les objections institutionnelles.",
+    "prompt": "Écrivez au conseil municipal pour défendre une mesure impopulaire sur les transports. Anticipez les objections budgétaires.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13304,14 +13304,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position minoritaire défendez-vous sur les transports ?",
-      "Quelle objection institutionnelle aux transports anticipez-vous ?",
-      "Quelle réponse opposez-vous à l’objection institutionnelle sur les transports ?"
+      "Quelle position minoritaire défendez-vous ?",
+      "Quelle objection institutionnelle anticipez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g11",
-    "prompt": "Écrivez une scène où deux personnages défendent la même valeur mais en tirent des conclusions opposées sur la technologie. Ne tranchez pas.",
+    "prompt": "Écrivez une scène où deux personnages partagent la même valeur mais en tirent des conclusions opposées sur la technologie. Ne tranchez pas.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13327,14 +13327,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle valeur partagent-ils ?",
+      "Quelle valeur partagent les personnages ?",
       "Quelles conclusions opposées en tirent-ils ?",
       "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:c2g12",
-    "prompt": "Écrivez une page de journal au sujet des réseaux sociaux. Revenez sur une certitude abandonnée et ce qu'elle protégeait.",
+    "prompt": "Tenez la page de journal du jour où vous avez abandonné une certitude sur les réseaux sociaux. Dites ce qu'elle protégeait.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13350,14 +13350,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle certitude sur les réseaux sociaux avez-vous abandonnée ?",
-      "Que protégeait cette certitude sur les réseaux sociaux ?",
-      "Qu’est-ce que cet abandon a changé en vous ?"
+      "Quelle certitude avez-vous abandonnée ?",
+      "Que protégeait-elle ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g13",
-    "prompt": "Décrivez la transformation de la vie en ligne en montrant comment les catégories disponibles rendent certains phénomènes invisibles.",
+    "prompt": "Peut-on encore distinguer la vie en ligne de la vie tout court ? Rédigez un essai qui interroge cette distinction.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13373,14 +13373,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle catégorie disponible rend invisible un aspect de la vie en ligne ?",
-      "Quel phénomène de la vie en ligne échappe aux catégories actuelles ?",
-      "Quelle conséquence cette invisibilité a-t-elle sur la vie en ligne ?"
+      "Quelles catégories rendent certains phénomènes invisibles ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g14",
-    "prompt": "Racontez un épisode lié aux médias où votre jugement s'est révélé tributaire d'un angle mort. Comment l'avez-vous découvert ?",
+    "prompt": "Quel épisode vous a montré que votre jugement sur les médias était tributaire d'un angle mort ? Racontez.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13396,14 +13396,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel angle mort a faussé votre jugement sur les médias ?",
-      "Comment avez-vous découvert cet angle mort sur les médias ?",
-      "Qu’est-ce que cette découverte a changé dans votre récit sur les médias ?"
+      "Quel épisode racontez-vous ?",
+      "Quel angle mort avez-vous découvert ?",
+      "Qu'avez-vous reconstruit ensuite ?"
     ]
   },
   {
     "id": "fr:writing:c2g15",
-    "prompt": "Rédigez une note critique sur la culture. Distinguez ce qui est établi, contesté et inconnaissable.",
+    "prompt": "Rédigez une note critique sur la place de la culture. Votre texte doit distinguer les acquis des points aveugles.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13419,14 +13419,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui est établi sur la culture ?",
-      "Qu’est-ce qui reste contesté sur la culture ?",
-      "Qu’est-ce qui demeure inconnaissable sur la culture ?"
+      "Qu'est-ce qui est établi ?",
+      "Qu'est-ce qui est contesté ?",
+      "Qu'est-ce qui reste inconnaissable ?"
     ]
   },
   {
     "id": "fr:writing:c2g16",
-    "prompt": "Rédigez un essai persuasif sur la musique. Faites de la meilleure objection le moteur de votre argumentation.",
+    "prompt": "La musique peut-elle changer une société ? Défendez une thèse en commençant par l'objection la plus forte.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13442,14 +13442,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle meilleure objection à la musique sert de moteur à votre essai ?",
-      "Comment votre thèse sur la musique se transforme-t-elle face à cette objection ?",
-      "Quel exemple rend votre essai sur la musique convaincant ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection intégrez-vous ?",
+      "Comment la surmontez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g17",
-    "prompt": "Expliquez les mécanismes du cinéma et leurs effets de rétroaction. Montrez pourquoi une explication simple serait trompeuse.",
+    "prompt": "Pourquoi le cinéma produit-il des effets que ses créateurs ne contrôlent pas ? Analysez les mécanismes en jeu.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13465,14 +13465,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme de rétroaction caractérise le cinéma ?",
-      "Pourquoi une explication simple du cinéma serait-elle trompeuse ?",
-      "Quel effet de rétroaction du cinéma est le plus difficile à saisir ?"
+      "Quel mécanisme analysez-vous ?",
+      "Quel effet de rétroaction montrez-vous ?",
+      "Pourquoi une explication simple serait-elle trompeuse ?"
     ]
   },
   {
     "id": "fr:writing:c2g18",
-    "prompt": "Rédigez un cadre d'évaluation pour la lecture. Justifiez les critères et exposez leurs limites.",
+    "prompt": "Comment évaluer un programme de lecture ? Proposez des critères, justifiez-les et montrez ce qu'ils laissent de côté.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13488,14 +13488,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation de la lecture justifiez-vous ?",
-      "Quelle limite de ce critère sur la lecture exposez-vous ?",
-      "Comment testeriez-vous ce cadre sur un texte réel ?"
+      "Quels critères retenez-vous ?",
+      "Comment les justifiez-vous ?",
+      "Quelles limites exposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g19",
-    "prompt": "Synthétisez un débat sur les loisirs en montrant ce qui oppose les camps au-delà des désaccords factuels.",
+    "prompt": "Quels désaccords de fond traversent le débat sur les loisirs ? Rédigez une synthèse critique.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13511,14 +13511,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui oppose les camps sur les loisirs au-delà des faits ?",
-      "Quel désaccord de valeurs sur les loisirs restituez-vous ?",
-      "Quelle lecture critique des loisirs proposez-vous ?"
+      "Quel désaccord de fond oppose les camps ?",
+      "Qu'est-ce qui dépasse les désaccords factuels ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g20",
-    "prompt": "Rédigez une critique substantielle sur le bénévolat. Situez votre thèse dans un paysage d'interprétations concurrentes.",
+    "prompt": "Quelles interprétations concurrentes du bénévolat s'affrontent ? Rédigez une critique qui prenne position.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13534,14 +13534,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle interprétation concurrente du bénévolat situez-vous ?",
-      "Quelle thèse sur le bénévolat défendez-vous dans ce paysage ?",
-      "Quel contre-argument votre analyse néglige-t-elle ?"
+      "Quelle thèse situez-vous ?",
+      "Quelles interprétations concurrentes existent ?",
+      "Quelle limite reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g21",
-    "prompt": "Écrivez un message à un ami au sujet de la vie associative. Racontez le moment où vous avez compris que votre engagement pouvait avoir un coût, sans conclure à sa place.",
+    "prompt": "Écrivez à un ami qui envisage de s'engager. Racontez ce que votre engagement vous a coûté, sans l'en dissuader.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13557,14 +13557,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel moment racontez-vous ?",
-      "Quel coût avez-vous découvert ?",
+      "Quelle conviction évolue ?",
+      "Qu'est-ce qui l'a fragilisée ?",
       "Quelle question laissez-vous ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g22",
-    "prompt": "Rédigez un message formel au sujet de la famille. Défendez une position minoritaire en anticipant les objections institutionnelles.",
+    "prompt": "Écrivez une note formelle à une association familiale pour défendre une position minoritaire sur les modèles familiaux. Anticipez les objections de représentativité.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13580,14 +13580,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position minoritaire défendez-vous sur la famille ?",
-      "Quelle objection institutionnelle à la famille anticipez-vous ?",
-      "Quelle réponse opposez-vous à l’objection institutionnelle sur la famille ?"
+      "Quelle position minoritaire défendez-vous ?",
+      "Quelle objection institutionnelle anticipez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g23",
-    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur les amis masque un conflit de valeurs irréconciliable. Ne tranchez pas.",
+    "prompt": "Deux amis défendent la même idée de l'amitié mais en tirent des conduites opposées. Écrivez la scène sans trancher.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13603,14 +13603,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel conflit de valeurs irréconciliable oppose les personnages sur les amis ?",
-      "Comment ce conflit sur les amis se révèle-t-il dans le dialogue ?",
-      "Pourquoi ne tranchez-vous pas le désaccord sur les amis ?"
+      "Quelle valeur partagent les personnages ?",
+      "Quelles conclusions opposées en tirent-ils ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:c2g24",
-    "prompt": "Écrivez une page de journal au sujet du logement. Revenez sur une certitude abandonnée et ce qu'elle protégeait.",
+    "prompt": "Écrivez une page de journal sur le logement. Revenez sur une certitude que vous avez perdue et ce qu'elle vous permettait d'éviter.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13626,14 +13626,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle certitude sur le logement avez-vous abandonnée ?",
-      "Que protégeait cette certitude sur le logement ?",
-      "Qu’est-ce que cet abandon a changé dans votre rapport au logement ?"
+      "Quelle certitude avez-vous abandonnée ?",
+      "Que protégeait-elle ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g25",
-    "prompt": "Décrivez la transformation de la ville en montrant comment les catégories disponibles rendent certains phénomènes invisibles.",
+    "prompt": "La ville est souvent décrite comme un organisme. Quelles décisions cette métaphore rend-elle possibles ou impensables ?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13649,14 +13649,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle catégorie disponible rend invisible un aspect de la ville ?",
-      "Quel phénomène de la ville échappe aux catégories actuelles ?",
-      "Quelle conséquence cette invisibilité a-t-elle sur la ville ?"
+      "Quelles catégories rendent certains phénomènes invisibles ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g26",
-    "prompt": "Racontez un épisode lié à la campagne où votre jugement s'est révélé tributaire d'un angle mort. Comment l'avez-vous découvert ?",
+    "prompt": "Racontez un séjour à la campagne qui a démenti une idée que vous aviez de la vie rurale.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13672,14 +13672,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel angle mort a faussé votre jugement sur la campagne ?",
-      "Comment avez-vous découvert cet angle mort sur la campagne ?",
-      "Qu’est-ce que cette découverte a changé dans votre récit sur la campagne ?"
+      "Quel épisode racontez-vous ?",
+      "Quel angle mort avez-vous découvert ?",
+      "Qu'avez-vous reconstruit ensuite ?"
     ]
   },
   {
     "id": "fr:writing:c2g27",
-    "prompt": "Rédigez une note critique sur l'argent. Distinguez ce qui est établi, contesté et inconnaissable.",
+    "prompt": "Le rôle de l'argent fait l'objet de certitudes trompeuses. Rédigez une note critique qui sépare le solide du spéculatif.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13695,14 +13695,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui est établi sur l’argent ?",
-      "Qu’est-ce qui reste contesté sur l’argent ?",
-      "Qu’est-ce qui demeure inconnaissable sur l’argent ?"
+      "Qu'est-ce qui est établi ?",
+      "Qu'est-ce qui est contesté ?",
+      "Qu'est-ce qui reste inconnaissable ?"
     ]
   },
   {
     "id": "fr:writing:c2g28",
-    "prompt": "Rédigez un essai persuasif sur le travail. Faites de la meilleure objection le moteur de votre argumentation.",
+    "prompt": "Le travail doit-il avoir un sens ? Défendez une réponse en intégrant la meilleure objection.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13718,14 +13718,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle meilleure objection au travail sert de moteur à votre essai ?",
-      "Comment votre thèse sur le travail se transforme-t-elle face à cette objection ?",
-      "Quel exemple rend votre essai sur le travail convaincant ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection intégrez-vous ?",
+      "Comment la surmontez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g29",
-    "prompt": "Expliquez les mécanismes du chômage et leurs effets de rétroaction. Montrez pourquoi une explication simple serait trompeuse.",
+    "prompt": "Le chômage de masse a des causes qui se renforcent mutuellement. Analysez ces effets de rétroaction.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13741,14 +13741,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme de rétroaction caractérise le chômage ?",
-      "Pourquoi une explication simple du chômage serait-elle trompeuse ?",
-      "Quel effet de rétroaction du chômage est le plus difficile à saisir ?"
+      "Quel mécanisme analysez-vous ?",
+      "Quel effet de rétroaction montrez-vous ?",
+      "Pourquoi une explication simple serait-elle trompeuse ?"
     ]
   },
   {
     "id": "fr:writing:c2g30",
-    "prompt": "Rédigez un cadre d'évaluation pour la formation. Justifiez les critères et exposez leurs limites.",
+    "prompt": "Rédigez un cadre d'évaluation pour un dispositif de formation. Quels critères sont indispensables, lesquels sont discutables ?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13764,14 +13764,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation de la formation justifiez-vous ?",
-      "Quelle limite de ce critère sur la formation exposez-vous ?",
-      "Comment testeriez-vous ce cadre sur une formation réelle ?"
+      "Quels critères retenez-vous ?",
+      "Comment les justifiez-vous ?",
+      "Quelles limites exposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g31",
-    "prompt": "Synthétisez un débat sur l'école en montrant ce qui oppose les camps au-delà des désaccords factuels.",
+    "prompt": "Le débat sur l'école oppose des visions du monde autant que des faits. Synthétisez-les sans les réduire.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13787,14 +13787,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui oppose les camps sur l’école au-delà des faits ?",
-      "Quel désaccord de valeurs sur l’école restituez-vous ?",
-      "Quelle lecture critique de l’école proposez-vous ?"
+      "Quel désaccord de fond oppose les camps ?",
+      "Qu'est-ce qui dépasse les désaccords factuels ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g32",
-    "prompt": "Rédigez une critique substantielle sur les langues. Situez votre thèse dans un paysage d'interprétations concurrentes.",
+    "prompt": "Rédigez la critique d'une politique linguistique. Situez votre thèse parmi les lectures possibles.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13810,14 +13810,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle interprétation concurrente des langues situez-vous ?",
-      "Quelle thèse sur les langues défendez-vous dans ce paysage ?",
-      "Quel point aveugle votre analyse reconnaît-elle ?"
+      "Quelle thèse situez-vous ?",
+      "Quelles interprétations concurrentes existent ?",
+      "Quelle limite reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g33",
-    "prompt": "Écrivez un message à un ami au sujet de l'immigration. Faites évoluer une conviction en révélant ce qui l'a fragilisée.",
+    "prompt": "Écrivez à un ami après une conversation sur l'immigration qui vous a ébranlé. Décrivez ce qui a bougé, sans trancher.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13833,14 +13833,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle conviction sur l’immigration s’est fragilisée ?",
-      "Qu’est-ce qui a fragilisé cette conviction sur l’immigration ?",
-      "Comment votre conviction sur l’immigration a-t-elle évolué ?"
+      "Quelle conviction évolue ?",
+      "Qu'est-ce qui l'a fragilisée ?",
+      "Quelle question laissez-vous ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g34",
-    "prompt": "Rédigez un message formel au sujet de la diversité. Défendez une position minoritaire en anticipant les objections institutionnelles.",
+    "prompt": "Écrivez à une direction pour défendre une politique de diversité contestée. Anticipez les objections de rentabilité.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13856,14 +13856,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position minoritaire défendez-vous sur la diversité ?",
-      "Quelle objection institutionnelle à la diversité anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur la diversité ?"
+      "Quelle position minoritaire défendez-vous ?",
+      "Quelle objection institutionnelle anticipez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g35",
-    "prompt": "Écrivez une scène où deux personnages défendent la même valeur mais en tirent des conclusions opposées sur les traditions. Ne tranchez pas.",
+    "prompt": "Écrivez une scène où deux personnages invoquent la même tradition pour justifier des choix contraires. Ne tranchez pas.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13879,14 +13879,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle valeur partagent-ils ?",
+      "Quelle valeur partagent les personnages ?",
       "Quelles conclusions opposées en tirent-ils ?",
       "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:c2g36",
-    "prompt": "Écrivez une page de journal au sujet des fêtes. Revenez sur une certitude abandonnée et ce qu'elle protégeait.",
+    "prompt": "Une fête vous a fait changer d'avis sur ce qui rassemble. Racontez-le dans votre journal, sans conclure.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13902,14 +13902,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle certitude sur les fêtes avez-vous abandonnée ?",
-      "Que protégeait cette certitude sur les fêtes ?",
-      "Qu’est-ce que cet abandon a changé dans votre rapport aux fêtes ?"
+      "Quelle certitude avez-vous abandonnée ?",
+      "Que protégeait-elle ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g37",
-    "prompt": "Décrivez la transformation de la gastronomie en montrant comment les catégories disponibles rendent certains phénomènes invisibles.",
+    "prompt": "La gastronomie est souvent pensée comme un patrimoine. Qu'est-ce que cette catégorie fait perdre de vue ?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13925,14 +13925,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle catégorie disponible rend invisible un aspect de la gastronomie ?",
-      "Quel phénomène de la gastronomie échappe aux catégories actuelles ?",
-      "Quelle conséquence cette invisibilité a-t-elle sur la gastronomie ?"
+      "Quelles catégories rendent certains phénomènes invisibles ?",
+      "Quel exemple l'illustre ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g38",
-    "prompt": "Racontez un épisode lié au climat où votre jugement s'est révélé tributaire d'un angle mort. Comment l'avez-vous découvert ?",
+    "prompt": "Quel événement vous a fait prendre conscience d'un angle mort dans votre vision du climat ? Racontez.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13948,14 +13948,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel angle mort a faussé votre jugement sur le climat ?",
-      "Comment avez-vous découvert cet angle mort sur le climat ?",
-      "Qu’est-ce que cette découverte a changé dans votre récit sur le climat ?"
+      "Quel épisode racontez-vous ?",
+      "Quel angle mort avez-vous découvert ?",
+      "Qu'avez-vous reconstruit ensuite ?"
     ]
   },
   {
     "id": "fr:writing:c2g39",
-    "prompt": "Rédigez une note critique sur l'énergie. Distinguez ce qui est établi, contesté et inconnaissable.",
+    "prompt": "Sur la transition énergétique, que sait-on vraiment ? Rédigez une note critique en séparant les faits établis des paris.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13971,14 +13971,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui est établi sur l’énergie ?",
-      "Qu’est-ce qui reste contesté sur l’énergie ?",
-      "Qu’est-ce qui demeure inconnaissable sur l’énergie ?"
+      "Qu'est-ce qui est établi ?",
+      "Qu'est-ce qui est contesté ?",
+      "Qu'est-ce qui reste inconnaissable ?"
     ]
   },
   {
     "id": "fr:writing:c2g40",
-    "prompt": "Rédigez un essai persuasif sur la pollution. Faites de la meilleure objection le moteur de votre argumentation.",
+    "prompt": "Faut-il responsabiliser les individus ou réguler les industries pour lutter contre la pollution ? Défendez une thèse en partant de l'objection adverse.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13994,14 +13994,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle meilleure objection à la pollution sert de moteur à votre essai ?",
-      "Comment votre thèse sur la pollution se transforme-t-elle face à cette objection ?",
-      "Quel exemple rend votre essai sur la pollution convaincant ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection intégrez-vous ?",
+      "Comment la surmontez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g41",
-    "prompt": "Expliquez les mécanismes de la mobilité et leurs effets de rétroaction. Montrez pourquoi une explication simple serait trompeuse.",
+    "prompt": "La mobilité urbaine crée des dépendances qu'elle prétend résoudre. Analysez ce paradoxe.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14017,14 +14017,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme de rétroaction caractérise la mobilité ?",
-      "Pourquoi une explication simple de la mobilité serait-elle trompeuse ?",
-      "Quel effet de rétroaction de la mobilité est le plus difficile à saisir ?"
+      "Quel mécanisme analysez-vous ?",
+      "Quel effet de rétroaction montrez-vous ?",
+      "Pourquoi une explication simple serait-elle trompeuse ?"
     ]
   },
   {
     "id": "fr:writing:c2g42",
-    "prompt": "Rédigez un cadre d'évaluation pour le numérique. Justifiez les critères et exposez leurs limites.",
+    "prompt": "Un projet numérique peut-il être évalué comme un projet classique ? Proposez un cadre et ses limites.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14040,14 +14040,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation du numérique justifiez-vous ?",
-      "Quelle limite de ce critère sur le numérique exposez-vous ?",
-      "Comment testeriez-vous ce cadre sur un service numérique réel ?"
+      "Quels critères retenez-vous ?",
+      "Comment les justifiez-vous ?",
+      "Quelles limites exposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g43",
-    "prompt": "Synthétisez un débat sur la publicité en montrant ce qui oppose les camps au-delà des désaccords factuels.",
+    "prompt": "Rédigez une synthèse critique du débat sur la publicité. Votre texte doit montrer ce que les camps ne peuvent pas s'accorder.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14063,14 +14063,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui oppose les camps sur la publicité au-delà des faits ?",
-      "Quel désaccord de valeurs sur la publicité restituez-vous ?",
-      "Quelle lecture critique de la publicité proposez-vous ?"
+      "Quel désaccord de fond oppose les camps ?",
+      "Qu'est-ce qui dépasse les désaccords factuels ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g44",
-    "prompt": "Rédigez une critique substantielle sur la consommation. Situez votre thèse dans un paysage d'interprétations concurrentes.",
+    "prompt": "La société de consommation peut-elle être critiquée sans moralisme ? Rédigez une critique argumentée.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14086,14 +14086,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle interprétation concurrente de la consommation situez-vous ?",
-      "Quelle thèse sur la consommation défendez-vous dans ce paysage ?",
-      "Quelle limite de votre analyse de la consommation reconnaissez-vous ?"
+      "Quelle thèse situez-vous ?",
+      "Quelles interprétations concurrentes existent ?",
+      "Quelle limite reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g45",
-    "prompt": "Écrivez un message à un ami au sujet du temps libre. Faites évoluer une conviction en révélant ce qui l'a fragilisée.",
+    "prompt": "Écrivez à un ami sur le temps libre. Racontez une expérience qui a changé votre idée du repos, sans morale.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14109,14 +14109,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle conviction sur le temps libre s’est fragilisée ?",
-      "Qu’est-ce qui a fragilisé cette conviction sur le temps libre ?",
-      "Comment votre conviction sur le temps libre a-t-elle évolué ?"
+      "Quelle conviction évolue ?",
+      "Qu'est-ce qui l'a fragilisée ?",
+      "Quelle question laissez-vous ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c2g46",
-    "prompt": "Rédigez un message formel au sujet du sommeil. Défendez une position minoritaire en anticipant les objections institutionnelles.",
+    "prompt": "Adressez une note formelle à un employeur sur le droit au sommeil. Répondez aux objections de productivité.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14132,14 +14132,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position minoritaire défendez-vous sur le sommeil ?",
-      "Quelle objection institutionnelle au sommeil anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur le sommeil ?"
+      "Quelle position minoritaire défendez-vous ?",
+      "Quelle objection institutionnelle anticipez-vous ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c2g47",
-    "prompt": "Écrivez une scène où deux personnages défendent la même valeur mais en tirent des conclusions opposées sur le stress. Ne tranchez pas.",
+    "prompt": "Deux collègues défendent la même idée de la santé au travail mais s'opposent sur le stress. Écrivez la scène sans conclure.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14155,14 +14155,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle valeur partagent-ils ?",
+      "Quelle valeur partagent les personnages ?",
       "Quelles conclusions opposées en tirent-ils ?",
       "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:c2g48",
-    "prompt": "Écrivez une page de journal au sujet de la solidarité. Revenez sur une certitude abandonnée et ce qu'elle protégeait.",
+    "prompt": "Écrivez une page de journal sur la solidarité. Racontez le jour où vous avez cessé de croire qu'elle allait de soi.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14178,9 +14178,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle certitude sur la solidarité avez-vous abandonnée ?",
-      "Que protégeait cette certitude sur la solidarité ?",
-      "Qu’est-ce que cet abandon a changé dans votre rapport à la solidarité ?"
+      "Quelle certitude avez-vous abandonnée ?",
+      "Que protégeait-elle ?",
+      "Quelle question reste ouverte ?"
     ]
   }
 ]
