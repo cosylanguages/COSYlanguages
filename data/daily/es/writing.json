@@ -7402,7 +7402,7 @@
   },
   {
     "id": "es:writing:b2e1",
-    "prompt": "Escriba un artículo sobre la salud. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿debe el Estado financiar más la salud? Dé dos argumentos y una objeción.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7426,7 +7426,7 @@
   },
   {
     "id": "es:writing:b2e2",
-    "prompt": "Escriba una carta formal sobre la alimentación. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta formal a un servicio de nutrición: pida una cita y explique dos motivos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7450,7 +7450,7 @@
   },
   {
     "id": "es:writing:b2e3",
-    "prompt": "Escriba un informe sobre el deporte. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe para un club deportivo: ¿por qué bajan los socios? Dos causas y dos medidas.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7474,7 +7474,7 @@
   },
   {
     "id": "es:writing:b2e4",
-    "prompt": "Escriba un texto de opinión sobre la familia. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿está hoy la familia sobrecargada? Compare dos perspectivas.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7498,7 +7498,7 @@
   },
   {
     "id": "es:writing:b2e5",
-    "prompt": "Escriba un artículo sobre los amigos. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿son hoy las amistades más superficiales? Posición y contraargumento.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7522,7 +7522,7 @@
   },
   {
     "id": "es:writing:b2e6",
-    "prompt": "Escriba una carta formal sobre el trabajo. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta formal al trabajo: solicite teletrabajo y prevea una negativa.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7546,7 +7546,7 @@
   },
   {
     "id": "es:writing:b2e7",
-    "prompt": "Escriba un informe sobre la escuela. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre un proyecto escolar: situación, desarrollo y resultado.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7570,7 +7570,7 @@
   },
   {
     "id": "es:writing:b2e8",
-    "prompt": "Escriba un texto de opinión sobre la formación. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿hace falta más formación profesional? Justifique.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7594,7 +7594,7 @@
   },
   {
     "id": "es:writing:b2e9",
-    "prompt": "Escriba un artículo sobre los estudios. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿son justas las tasas universitarias? Dos argumentos en contra.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7618,7 +7618,7 @@
   },
   {
     "id": "es:writing:b2e10",
-    "prompt": "Escriba una carta formal sobre el dinero. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta formal a un banco: solicite un préstamo y explique su plan.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7642,7 +7642,7 @@
   },
   {
     "id": "es:writing:b2e11",
-    "prompt": "Escriba un informe sobre la vivienda. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre la vivienda: dos causas de la subida y una medida.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7666,7 +7666,7 @@
   },
   {
     "id": "es:writing:b2e12",
-    "prompt": "Escriba un texto de opinión sobre la ciudad. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: centros urbanos sin coches, ¿sí o no?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7690,7 +7690,7 @@
   },
   {
     "id": "es:writing:b2e13",
-    "prompt": "Escriba un artículo sobre el pueblo. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿tiene futuro el pueblo? Posición clara.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7714,7 +7714,7 @@
   },
   {
     "id": "es:writing:b2e14",
-    "prompt": "Escriba una carta formal sobre el medio ambiente. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta formal a medio ambiente: solicite apoyo para un proyecto.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7738,7 +7738,7 @@
   },
   {
     "id": "es:writing:b2e15",
-    "prompt": "Escriba un informe sobre el tiempo. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre un fenómeno extremo: consecuencias y medidas.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7762,7 +7762,7 @@
   },
   {
     "id": "es:writing:b2e16",
-    "prompt": "Escriba un texto de opinión sobre el clima. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿quién debe pagar el clima? Dos modelos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7786,7 +7786,7 @@
   },
   {
     "id": "es:writing:b2e17",
-    "prompt": "Escriba un artículo sobre los viajes. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿es un problema el turismo masivo?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7810,7 +7810,7 @@
   },
   {
     "id": "es:writing:b2e18",
-    "prompt": "Escriba una carta formal sobre las vacaciones. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta formal a una agencia: reclame un viaje y pida solución.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7834,7 +7834,7 @@
   },
   {
     "id": "es:writing:b2e19",
-    "prompt": "Escriba un informe sobre el hotel. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre un proyecto de hotel: plan, público y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7858,7 +7858,7 @@
   },
   {
     "id": "es:writing:b2e20",
-    "prompt": "Escriba un texto de opinión sobre el transporte. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿debería ser gratis el transporte público?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7882,7 +7882,7 @@
   },
   {
     "id": "es:writing:b2e21",
-    "prompt": "Escriba un artículo sobre la tecnología. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿nos vigila demasiado la tecnología?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7906,7 +7906,7 @@
   },
   {
     "id": "es:writing:b2e22",
-    "prompt": "Escriba una carta formal sobre internet. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta formal a un proveedor: cancele por mal servicio.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7930,7 +7930,7 @@
   },
   {
     "id": "es:writing:b2e23",
-    "prompt": "Escriba un informe sobre las redes sociales. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre redes sociales y jóvenes: dos datos y una recomendación.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7954,7 +7954,7 @@
   },
   {
     "id": "es:writing:b2e24",
-    "prompt": "Escriba un texto de opinión sobre el móvil. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: móvil en la escuela, ¿prohibir o educar?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7978,7 +7978,7 @@
   },
   {
     "id": "es:writing:b2e25",
-    "prompt": "Escriba un artículo sobre la música. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿puede la música ser política?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8002,7 +8002,7 @@
   },
   {
     "id": "es:writing:b2e26",
-    "prompt": "Escriba una carta formal sobre el cine. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta a un cine: proponga una sesión para estudiantes y pida condiciones.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8026,7 +8026,7 @@
   },
   {
     "id": "es:writing:b2e27",
-    "prompt": "Escriba un informe sobre la televisión. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre el cambio de la televisión: dos cambios y una consecuencia.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8050,7 +8050,7 @@
   },
   {
     "id": "es:writing:b2e28",
-    "prompt": "Escriba un texto de opinión sobre la lectura. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿leen poco los jóvenes? Causas y medidas.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8074,7 +8074,7 @@
   },
   {
     "id": "es:writing:b2e29",
-    "prompt": "Escriba un artículo sobre la cultura. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿es la cultura un lujo?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8098,7 +8098,7 @@
   },
   {
     "id": "es:writing:b2e30",
-    "prompt": "Escriba una carta formal sobre las fiestas. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta al ayuntamiento: pida una plaza para un mercadillo.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8122,7 +8122,7 @@
   },
   {
     "id": "es:writing:b2e31",
-    "prompt": "Escriba un informe sobre la comida. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre hábitos alimentarios: dos problemas y una medida.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8146,7 +8146,7 @@
   },
   {
     "id": "es:writing:b2e32",
-    "prompt": "Escriba un texto de opinión sobre la cocina. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿es cocinar una técnica cultural?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8170,7 +8170,7 @@
   },
   {
     "id": "es:writing:b2e33",
-    "prompt": "Escriba un artículo sobre la ropa. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: uniforme escolar, ¿sí o no?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8194,7 +8194,7 @@
   },
   {
     "id": "es:writing:b2e34",
-    "prompt": "Escriba una carta formal sobre las compras. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta a una tienda: un pedido llegó incompleto; pida el reembolso.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8218,7 +8218,7 @@
   },
   {
     "id": "es:writing:b2e35",
-    "prompt": "Escriba un informe sobre el tiempo libre. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre el ocio: dos tendencias y sus efectos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8242,7 +8242,7 @@
   },
   {
     "id": "es:writing:b2e36",
-    "prompt": "Escriba un texto de opinión sobre el ejercicio. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿hacen falta más obligaciones de ejercicio?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8266,7 +8266,7 @@
   },
   {
     "id": "es:writing:b2e37",
-    "prompt": "Escriba un artículo sobre el sueño. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: ¿es el insomnio un problema social?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8290,7 +8290,7 @@
   },
   {
     "id": "es:writing:b2e38",
-    "prompt": "Escriba una carta formal sobre el estrés. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta formal al trabajo: pida una evaluación de riesgos por estrés.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8314,7 +8314,7 @@
   },
   {
     "id": "es:writing:b2e39",
-    "prompt": "Escriba un informe sobre la amistad. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre un proyecto de amistad: objetivo, desarrollo y efecto.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8338,7 +8338,7 @@
   },
   {
     "id": "es:writing:b2e40",
-    "prompt": "Escriba un texto de opinión sobre el barrio. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿qué importancia tiene el barrio? Dos ejemplos.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8362,7 +8362,7 @@
   },
   {
     "id": "es:writing:b2e41",
-    "prompt": "Escriba un artículo sobre el voluntariado. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: voluntariado entre compromiso y explotación.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8386,7 +8386,7 @@
   },
   {
     "id": "es:writing:b2e42",
-    "prompt": "Escriba una carta formal sobre la política. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta formal a un partido: pida más transparencia.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8410,7 +8410,7 @@
   },
   {
     "id": "es:writing:b2e43",
-    "prompt": "Escriba un informe sobre la educación. Describa la situación, las medidas y los resultados esperados.",
+    "prompt": "Informe sobre un proyecto educativo: situación, medida y resultado.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8434,7 +8434,7 @@
   },
   {
     "id": "es:writing:b2e44",
-    "prompt": "Escriba un texto de opinión sobre la lengua. Compare dos perspectivas y justifique su recomendación.",
+    "prompt": "Opinión: ¿debería todo el mundo aprender dos lenguas?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8458,7 +8458,7 @@
   },
   {
     "id": "es:writing:b2e45",
-    "prompt": "Escriba un artículo sobre la migración. Defienda una posición clara y responda a una opinión contraria.",
+    "prompt": "Artículo: migración, ¿oportunidad o carga?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8482,7 +8482,7 @@
   },
   {
     "id": "es:writing:b2e46",
-    "prompt": "Escriba una carta formal sobre la diversidad. Explique su solicitud, justifíquela y prevea una negativa.",
+    "prompt": "Carta a una asociación: proponga un taller de diversidad para su barrio.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8506,7 +8506,7 @@
   },
   {
     "id": "es:writing:b2g1",
-    "prompt": "Describa la evolución de la salud y explique qué factores la han influido.",
+    "prompt": "Describa la evolución de la salud en su región y dos factores.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8529,7 +8529,7 @@
   },
   {
     "id": "es:writing:b2g2",
-    "prompt": "Cuente una experiencia sobre la alimentación que cambió su actitud. ¿Qué aprendió?",
+    "prompt": "Cuente qué comía de niño y cómo cambió su dieta.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8552,7 +8552,7 @@
   },
   {
     "id": "es:writing:b2g3",
-    "prompt": "Escriba un texto analítico sobre el deporte. Separe hechos, interpretaciones y preguntas abiertas.",
+    "prompt": "Analice por qué el deporte profesional mueve tanto dinero.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8575,7 +8575,7 @@
   },
   {
     "id": "es:writing:b2g4",
-    "prompt": "Escriba un texto persuasivo sobre la familia. Incluya el mejor argumento contrario y refútelo.",
+    "prompt": "¿Qué modelo de familia le parece más justo? Explique dos razones.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8598,7 +8598,7 @@
   },
   {
     "id": "es:writing:b2g5",
-    "prompt": "Explique los mecanismos de los amigos y sus consecuencias. ¿Dónde encuentra límites la explicación?",
+    "prompt": "Explique cómo funcionan las amistades y dónde falla la explicación.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8621,7 +8621,7 @@
   },
   {
     "id": "es:writing:b2g6",
-    "prompt": "Escriba una guía sobre el trabajo. Defina criterios, pasos y riesgos.",
+    "prompt": "Guía para el primer día de trabajo: criterios, pasos y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8644,7 +8644,7 @@
   },
   {
     "id": "es:writing:b2g7",
-    "prompt": "Resuma un debate sobre la escuela y muestre el núcleo del conflicto.",
+    "prompt": "Explique el conflicto entre deberes y libertad en la escuela.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8667,7 +8667,7 @@
   },
   {
     "id": "es:writing:b2g8",
-    "prompt": "Escriba una valoración crítica sobre la formación. Sitúe su posición entre las opiniones existentes.",
+    "prompt": "Valoración crítica de la formación: sitúe su posición.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8690,7 +8690,7 @@
   },
   {
     "id": "es:writing:b2g9",
-    "prompt": "Escriba un mensaje a un amigo sobre los estudios. Haga comprensible cómo ha cambiado su opinión.",
+    "prompt": "Escriba a un amigo qué le hizo cambiar de carrera.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8713,7 +8713,7 @@
   },
   {
     "id": "es:writing:b2g10",
-    "prompt": "Escriba un mensaje formal sobre el dinero. Defienda una posición minoritaria y anticipe objeciones.",
+    "prompt": "Defienda que el dinero debería enseñarse en la escuela.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8736,7 +8736,7 @@
   },
   {
     "id": "es:writing:b2g11",
-    "prompt": "Escriba una escena sobre la vivienda en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
+    "prompt": "Escena: dos vecinos descubren que su discusión sobre la vivienda es un malentendido.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8759,7 +8759,7 @@
   },
   {
     "id": "es:writing:b2g12",
-    "prompt": "Escriba una entrada de diario sobre la ciudad. ¿Qué convicción ha abandonado y qué protegía?",
+    "prompt": "Diario: qué convicción sobre la ciudad ha abandonado.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8782,7 +8782,7 @@
   },
   {
     "id": "es:writing:b2g13",
-    "prompt": "Describa la evolución del pueblo y explique qué factores la han influido.",
+    "prompt": "Cuente qué ha ganado y qué ha perdido su pueblo.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8805,7 +8805,7 @@
   },
   {
     "id": "es:writing:b2g14",
-    "prompt": "Cuente una experiencia sobre el medio ambiente que cambió su actitud. ¿Qué aprendió?",
+    "prompt": "Describa un problema ambiental de su zona y su causa.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8828,7 +8828,7 @@
   },
   {
     "id": "es:writing:b2g15",
-    "prompt": "Escriba un texto analítico sobre el tiempo. Separe hechos, interpretaciones y preguntas abiertas.",
+    "prompt": "Explique por qué el tiempo cambia el ánimo de la gente.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8851,7 +8851,7 @@
   },
   {
     "id": "es:writing:b2g16",
-    "prompt": "Escriba un texto persuasivo sobre el clima. Incluya el mejor argumento contrario y refútelo.",
+    "prompt": "Defienda una medida climática impopular en su ciudad.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8874,7 +8874,7 @@
   },
   {
     "id": "es:writing:b2g17",
-    "prompt": "Explique los mecanismos de los viajes y sus consecuencias. ¿Dónde encuentra límites la explicación?",
+    "prompt": "Analice por qué el turismo crece aunque no siempre beneficie.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8897,7 +8897,7 @@
   },
   {
     "id": "es:writing:b2g18",
-    "prompt": "Escriba una guía sobre las vacaciones. Defina criterios, pasos y riesgos.",
+    "prompt": "Guía para unas vacaciones: criterios, pasos y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8920,7 +8920,7 @@
   },
   {
     "id": "es:writing:b2g19",
-    "prompt": "Resuma un debate sobre el hotel y muestre el núcleo del conflicto.",
+    "prompt": "Explique qué hace que un hotel sea memorable.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8943,7 +8943,7 @@
   },
   {
     "id": "es:writing:b2g20",
-    "prompt": "Escriba una valoración crítica sobre el transporte. Sitúe su posición entre las opiniones existentes.",
+    "prompt": "Valoración crítica del transporte: sitúe su posición.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8966,7 +8966,7 @@
   },
   {
     "id": "es:writing:b2g21",
-    "prompt": "Escriba un mensaje a un amigo sobre la tecnología. Haga comprensible cómo ha cambiado su opinión.",
+    "prompt": "Escriba a un amigo cómo le ayuda la tecnología en el estudio.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -8989,7 +8989,7 @@
   },
   {
     "id": "es:writing:b2g22",
-    "prompt": "Escriba un mensaje formal sobre internet. Defienda una posición minoritaria y anticipe objeciones.",
+    "prompt": "Defienda que internet debería tener normas más claras.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9012,7 +9012,7 @@
   },
   {
     "id": "es:writing:b2g23",
-    "prompt": "Escriba una escena sobre las redes sociales en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
+    "prompt": "Describa cómo un malentendido en redes sociales puede crecer.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9035,7 +9035,7 @@
   },
   {
     "id": "es:writing:b2g24",
-    "prompt": "Escriba una entrada de diario sobre el móvil. ¿Qué convicción ha abandonado y qué protegía?",
+    "prompt": "Diario: qué convicción sobre el móvil ha abandonado.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9058,7 +9058,7 @@
   },
   {
     "id": "es:writing:b2g25",
-    "prompt": "Describa la evolución de la música y explique qué factores la han influido.",
+    "prompt": "Describa la evolución de la música y dos factores.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9081,7 +9081,7 @@
   },
   {
     "id": "es:writing:b2g26",
-    "prompt": "Cuente una experiencia sobre el cine que cambió su actitud. ¿Qué aprendió?",
+    "prompt": "Cuente una experiencia cinematográfica que cambió su actitud.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9104,7 +9104,7 @@
   },
   {
     "id": "es:writing:b2g27",
-    "prompt": "Escriba un texto analítico sobre la televisión. Separe hechos, interpretaciones y preguntas abiertas.",
+    "prompt": "Explique qué se pierde cuando la televisión busca solo audiencia.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9127,7 +9127,7 @@
   },
   {
     "id": "es:writing:b2g28",
-    "prompt": "Escriba un texto persuasivo sobre la lectura. Incluya el mejor argumento contrario y refútelo.",
+    "prompt": "Defienda que leer ficción ayuda a entender a los demás.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9150,7 +9150,7 @@
   },
   {
     "id": "es:writing:b2g29",
-    "prompt": "Explique los mecanismos de la cultura y sus consecuencias. ¿Dónde encuentra límites la explicación?",
+    "prompt": "¿Qué intereses hay detrás de la censura cultural?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9173,7 +9173,7 @@
   },
   {
     "id": "es:writing:b2g30",
-    "prompt": "Escriba una guía sobre las fiestas. Defina criterios, pasos y riesgos.",
+    "prompt": "Guía para organizar una fiesta: criterios, pasos y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9196,7 +9196,7 @@
   },
   {
     "id": "es:writing:b2g31",
-    "prompt": "Resuma un debate sobre la comida y muestre el núcleo del conflicto.",
+    "prompt": "¿Por qué triunfa la comida rápida pese a sus críticas?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9219,7 +9219,7 @@
   },
   {
     "id": "es:writing:b2g32",
-    "prompt": "Escriba una valoración crítica sobre la cocina. Sitúe su posición entre las opiniones existentes.",
+    "prompt": "¿Qué aprende alguien en un curso de cocina?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9242,7 +9242,7 @@
   },
   {
     "id": "es:writing:b2g33",
-    "prompt": "Escriba un mensaje a un amigo sobre la ropa. Haga comprensible cómo ha cambiado su opinión.",
+    "prompt": "Escriba a un amigo qué ropa le hace sentir seguro.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9265,7 +9265,7 @@
   },
   {
     "id": "es:writing:b2g34",
-    "prompt": "Escriba un mensaje formal sobre las compras. Defienda una posición minoritaria y anticipe objeciones.",
+    "prompt": "Defienda comprar menos y reparar más.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9288,7 +9288,7 @@
   },
   {
     "id": "es:writing:b2g35",
-    "prompt": "Escriba una escena sobre el tiempo libre en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
+    "prompt": "Describa un malentendido sobre el tiempo libre.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9311,7 +9311,7 @@
   },
   {
     "id": "es:writing:b2g36",
-    "prompt": "Escriba una entrada de diario sobre el ejercicio. ¿Qué convicción ha abandonado y qué protegía?",
+    "prompt": "Diario: qué convicción sobre el ejercicio ha abandonado.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9334,7 +9334,7 @@
   },
   {
     "id": "es:writing:b2g37",
-    "prompt": "Describa la evolución del sueño y explique qué factores la han influido.",
+    "prompt": "Explique qué factores han cambiado su sueño.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9357,7 +9357,7 @@
   },
   {
     "id": "es:writing:b2g38",
-    "prompt": "Cuente una experiencia sobre el estrés que cambió su actitud. ¿Qué aprendió?",
+    "prompt": "Cuente una experiencia de estrés que cambió su actitud.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9380,7 +9380,7 @@
   },
   {
     "id": "es:writing:b2g39",
-    "prompt": "Escriba un texto analítico sobre la amistad. Separe hechos, interpretaciones y preguntas abiertas.",
+    "prompt": "Analice por qué algunas amistades se enfrían.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9403,7 +9403,7 @@
   },
   {
     "id": "es:writing:b2g40",
-    "prompt": "Escriba un texto persuasivo sobre el barrio. Incluya el mejor argumento contrario y refútelo.",
+    "prompt": "Defienda que el barrio importa más que la ciudad.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9426,7 +9426,7 @@
   },
   {
     "id": "es:writing:b2g41",
-    "prompt": "Explique los mecanismos del voluntariado y sus consecuencias. ¿Dónde encuentra límites la explicación?",
+    "prompt": "Analice cuándo el voluntariado deja de ser libre.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9449,7 +9449,7 @@
   },
   {
     "id": "es:writing:b2g42",
-    "prompt": "Escriba una guía sobre la política. Defina criterios, pasos y riesgos.",
+    "prompt": "Guía para informarse políticamente: criterios, pasos y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9472,7 +9472,7 @@
   },
   {
     "id": "es:writing:b2g43",
-    "prompt": "Resuma un debate sobre la educación y muestre el núcleo del conflicto.",
+    "prompt": "Resuma un debate sobre educación y el núcleo del conflicto.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9495,7 +9495,7 @@
   },
   {
     "id": "es:writing:b2g44",
-    "prompt": "Escriba una valoración crítica sobre la lengua. Sitúe su posición entre las opiniones existentes.",
+    "prompt": "Valoración crítica de una app de idiomas.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9518,7 +9518,7 @@
   },
   {
     "id": "es:writing:b2g45",
-    "prompt": "Escriba un mensaje a un amigo sobre la migración. Haga comprensible cómo ha cambiado su opinión.",
+    "prompt": "Escriba a un amigo qué le hizo cambiar de opinión sobre migración.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9541,7 +9541,7 @@
   },
   {
     "id": "es:writing:b2g46",
-    "prompt": "Escriba un mensaje formal sobre la diversidad. Defienda una posición minoritaria y anticipe objeciones.",
+    "prompt": "Defienda una cuota de diversidad en las empresas.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9564,7 +9564,7 @@
   },
   {
     "id": "es:writing:b2g47",
-    "prompt": "Escriba una escena sobre la tradición en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
+    "prompt": "Escena: dos personas descubren que su discusión sobre tradición es un malentendido.",
     "level": "B2",
     "curated": true,
     "track": "general",
