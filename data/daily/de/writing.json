@@ -9587,7 +9587,7 @@
   },
   {
     "id": "de:writing:c1e1",
-    "prompt": "Schreiben Sie einen Essay zum Thema Gesundheit. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Ist Gesundheit eine Frage der Lebensführung oder der Verhältnisse? Prüfen Sie zwei Gegenpositionen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9611,7 +9611,7 @@
   },
   {
     "id": "de:writing:c1e2",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Ernährung. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Artikel fordert eine Zuckersteuer. Antworten Sie mit zwei Argumenten und einem Einwand.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9635,7 +9635,7 @@
   },
   {
     "id": "de:writing:c1e3",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Sport. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Was kosten Sportverletzungen die Gesellschaft? Trennen Sie Befunde von Deutungen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9659,7 +9659,7 @@
   },
   {
     "id": "de:writing:c1e4",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Familie. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Stellungnahme: Familienpolitik – was hilft wirklich? Nennen Sie zwei Maßnahmen und eine Nebenwirkung.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9683,7 +9683,7 @@
   },
   {
     "id": "de:writing:c1e5",
-    "prompt": "Schreiben Sie einen Essay zum Thema Freunde. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Warum sind Freundschaften heute gleichzeitig enger und fragiler? Entwickeln Sie eine These.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9707,7 +9707,7 @@
   },
   {
     "id": "de:writing:c1e6",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Arbeit. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Betrieb führt die Vier-Tage-Woche ein. Nehmen Sie Stellung und antworten Sie auf einen Einwand.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9731,7 +9731,7 @@
   },
   {
     "id": "de:writing:c1e7",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Schule. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Wie wirkt Schulwahl auf soziale Trennung? Nennen Sie zwei Befunde und eine offene Frage.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9755,7 +9755,7 @@
   },
   {
     "id": "de:writing:c1e8",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Ausbildung. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Stellungnahme: Berufsschulen stärken oder Akademiker fördern? Begründen Sie Ihre Priorität.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9779,7 +9779,7 @@
   },
   {
     "id": "de:writing:c1e9",
-    "prompt": "Schreiben Sie einen Essay zum Thema Studium. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Was bedeutet Bildung, wenn Wissen frei verfügbar ist? Prüfen Sie zwei Antworten.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9803,7 +9803,7 @@
   },
   {
     "id": "de:writing:c1e10",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Geld. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Kommentar nennt Geld ein Tabu. Widersprechen Sie mit zwei Beispielen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9827,7 +9827,7 @@
   },
   {
     "id": "de:writing:c1e11",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Wohnung. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Warum steigen Mieten schneller als Löhne? Trennen Sie Ursachen und Folgen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9851,7 +9851,7 @@
   },
   {
     "id": "de:writing:c1e12",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Stadt. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Stellungnahme: Sollten Städte autofrei werden? Wägen Sie zwei Folgen ab.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9875,7 +9875,7 @@
   },
   {
     "id": "de:writing:c1e13",
-    "prompt": "Schreiben Sie einen Essay zum Thema Dorf. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Ist das Dorf ein Ort der Gemeinschaft oder der Kontrolle? Entwickeln Sie eine Position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9899,7 +9899,7 @@
   },
   {
     "id": "de:writing:c1e14",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Umwelt. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Artikel fordert Verzicht. Antworten Sie mit einem Gegenargument und einer Bedingung.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9923,7 +9923,7 @@
   },
   {
     "id": "de:writing:c1e15",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Wetter. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Wie verändert Extremwetter die Infrastruktur? Nennen Sie zwei Befunde.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9947,7 +9947,7 @@
   },
   {
     "id": "de:writing:c1e16",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Klima. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Wer zahlt für Klimafolgen: Verursacher, Allgemeinheit oder Versicherungen? Nennen Sie zwei Folgen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9971,7 +9971,7 @@
   },
   {
     "id": "de:writing:c1e17",
-    "prompt": "Schreiben Sie einen Essay zum Thema Reise. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Reisen bildet – aber wen? Prüfen Sie zwei Perspektiven.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9995,7 +9995,7 @@
   },
   {
     "id": "de:writing:c1e18",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Urlaub. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Hotel wirbt mit Nachhaltigkeit. Prüfen Sie die Behauptung kritisch.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10019,7 +10019,7 @@
   },
   {
     "id": "de:writing:c1e19",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Hotel. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Was macht ein Hotel zukunftsfähig? Nennen Sie zwei Kriterien und eine offene Frage.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10043,7 +10043,7 @@
   },
   {
     "id": "de:writing:c1e20",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Verkehr. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Kostenloser Nahverkehr: Welche zwei Gruppen würden am meisten profitieren?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10067,7 +10067,7 @@
   },
   {
     "id": "de:writing:c1e21",
-    "prompt": "Schreiben Sie einen Essay zum Thema Technik. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Automatisierung: Fortschritt oder Kontrollverlust? Entwickeln Sie eine Antwort.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10091,7 +10091,7 @@
   },
   {
     "id": "de:writing:c1e22",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Internet. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Beitrag fordert Netzsperren. Antworten Sie mit zwei Einwänden.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10115,7 +10115,7 @@
   },
   {
     "id": "de:writing:c1e23",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema sozialen Medien. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Wie verändert Social Media die politische Sprache? Nennen Sie zwei Befunde.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10139,7 +10139,7 @@
   },
   {
     "id": "de:writing:c1e24",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Handy. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Handyverbot: Was würde es lösen, was nur verdecken?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10163,7 +10163,7 @@
   },
   {
     "id": "de:writing:c1e25",
-    "prompt": "Schreiben Sie einen Essay zum Thema Musik. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Kann Musik Politik machen? Prüfen Sie zwei Beispiele.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10187,7 +10187,7 @@
   },
   {
     "id": "de:writing:c1e26",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Kino. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Kino schließt. Nehmen Sie Stellung zur Zukunft des Kinos.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10211,7 +10211,7 @@
   },
   {
     "id": "de:writing:c1e27",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Fernsehen. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Wie verändert Streaming die Fernsehproduktion? Nennen Sie zwei Folgen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10235,7 +10235,7 @@
   },
   {
     "id": "de:writing:c1e28",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Lesen. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Stellungnahme: Sollte Literatur stärker gefördert werden? Wägen Sie ab.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10259,7 +10259,7 @@
   },
   {
     "id": "de:writing:c1e29",
-    "prompt": "Schreiben Sie einen Essay zum Thema Kultur. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Was ist Kultur wert? Entwickeln Sie eine Antwort mit zwei Argumenten.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10283,7 +10283,7 @@
   },
   {
     "id": "de:writing:c1e30",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Feste. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Fest wird kommerzialisiert. Nehmen Sie Stellung.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10307,7 +10307,7 @@
   },
   {
     "id": "de:writing:c1e31",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Essen. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Warum essen Menschen schlechter, obwohl sie es besser wissen? Nennen Sie zwei Ursachen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10331,7 +10331,7 @@
   },
   {
     "id": "de:writing:c1e32",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Kochen. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Ist Kochen ein Kulturgut? Nennen Sie zwei Argumente und ein Gegenbeispiel.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10355,7 +10355,7 @@
   },
   {
     "id": "de:writing:c1e33",
-    "prompt": "Schreiben Sie einen Essay zum Thema Kleidung. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Kleidung: Ausdruck oder Zwang? Prüfen Sie zwei Positionen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10379,7 +10379,7 @@
   },
   {
     "id": "de:writing:c1e34",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Einkaufen. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Geschäft schließt wegen Onlinehandel. Nehmen Sie Stellung.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10403,7 +10403,7 @@
   },
   {
     "id": "de:writing:c1e35",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Freizeit. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Wie verändert Homeoffice die Freizeit? Nennen Sie zwei Befunde.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10427,7 +10427,7 @@
   },
   {
     "id": "de:writing:c1e36",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Bewegung. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Bewegung am Arbeitsplatz: Welche zwei Maßnahmen wären wirksam, welche nur symbolisch?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10451,7 +10451,7 @@
   },
   {
     "id": "de:writing:c1e37",
-    "prompt": "Schreiben Sie einen Essay zum Thema Schlaf. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Ist Schlaf eine private oder politische Frage? Entwickeln Sie eine These.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10475,7 +10475,7 @@
   },
   {
     "id": "de:writing:c1e38",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Stress. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Artikel nennt Stress eine Modeerscheinung. Widersprechen Sie.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10499,7 +10499,7 @@
   },
   {
     "id": "de:writing:c1e39",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Freundschaft. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Warum brechen Freundschaften? Nennen Sie zwei Ursachen und eine offene Frage.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10523,7 +10523,7 @@
   },
   {
     "id": "de:writing:c1e40",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Nachbarschaft. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Stellungnahme: Sollten Nachbarn stärker füreinander haften? Wägen Sie ab.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10547,7 +10547,7 @@
   },
   {
     "id": "de:writing:c1e41",
-    "prompt": "Schreiben Sie einen Essay zum Thema Ehrenamt. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Ehrenamt: Engagement oder Ausbeutung? Prüfen Sie zwei Antworten.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10571,7 +10571,7 @@
   },
   {
     "id": "de:writing:c1e42",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Politik. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Politiker fordert mehr Bürgerbeteiligung. Antworten Sie mit zwei Bedingungen.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10595,7 +10595,7 @@
   },
   {
     "id": "de:writing:c1e43",
-    "prompt": "Schreiben Sie einen analytischen Bericht zum Thema Bildung. Trennen Sie Befunde, Deutungen und offene Fragen.",
+    "prompt": "Bericht: Was leistet Schule, was nicht? Nennen Sie zwei Befunde.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10619,7 +10619,7 @@
   },
   {
     "id": "de:writing:c1e44",
-    "prompt": "Schreiben Sie eine Stellungnahme zum Thema Sprache. Wägen Sie die Folgen ab und begründen Sie eine Empfehlung.",
+    "prompt": "Zwei Fremdsprachen für alle: Welche zwei Bedingungen müssten erfüllt sein?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10643,7 +10643,7 @@
   },
   {
     "id": "de:writing:c1e45",
-    "prompt": "Schreiben Sie einen Essay zum Thema Migration. Entfalten Sie ein Problem, prüfen Sie zwei Gegenpositionen und begründen Sie eine eigene Antwort.",
+    "prompt": "Essay: Migration: Bereicherung oder Belastung? Gehen Sie über den Gegensatz hinaus.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10667,7 +10667,7 @@
   },
   {
     "id": "de:writing:c1e46",
-    "prompt": "Schreiben Sie einen Leserbrief zum Thema Vielfalt. Nehmen Sie Stellung und antworten Sie auf einen erwartbaren Einwand.",
+    "prompt": "Leserbrief: Ein Projekt wirbt mit Vielfalt. Prüfen Sie die Behauptung kritisch.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10691,7 +10691,7 @@
   },
   {
     "id": "de:writing:c1g1",
-    "prompt": "Beschreiben Sie den Wandel zum Thema Gesundheit und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
+    "prompt": "Wie hat sich Gesundheit in Ihrem Umfeld verändert? Nennen Sie zwei blinde Flecken der Statistik.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10714,7 +10714,7 @@
   },
   {
     "id": "de:writing:c1g2",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Ernährung, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
+    "prompt": "Welches Ernährungserlebnis hat Ihr Urteil verändert, und welchen blinden Fleck haben Sie entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10737,7 +10737,7 @@
   },
   {
     "id": "de:writing:c1g3",
-    "prompt": "Schreiben Sie eine kritische Notiz zum Thema Sport. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
+    "prompt": "Sport: Nennen Sie zwei gesicherte Befunde und zwei umstrittene Behauptungen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10760,7 +10760,7 @@
   },
   {
     "id": "de:writing:c1g4",
-    "prompt": "Schreiben Sie einen überzeugenden Essay zum Thema Familie. Machen Sie den besten Einwand zum Motor Ihrer Argumentation.",
+    "prompt": "Familie: Welcher Einwand gegen Ihr Ideal ist am stärksten, und warum?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10783,7 +10783,7 @@
   },
   {
     "id": "de:writing:c1g5",
-    "prompt": "Erklären Sie die Mechanismen zum Thema Freunde und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
+    "prompt": "Freundschaft: Nennen Sie zwei Mechanismen und eine unerwartete Rückwirkung.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10806,7 +10806,7 @@
   },
   {
     "id": "de:writing:c1g6",
-    "prompt": "Schreiben Sie einen Bewertungsrahmen zum Thema Arbeit. Begründen Sie die Kriterien und ihre Grenzen.",
+    "prompt": "Arbeit: Nennen Sie zwei Bewertungskriterien und je eine Grenze.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10829,7 +10829,7 @@
   },
   {
     "id": "de:writing:c1g7",
-    "prompt": "Fassen Sie eine Debatte zum Thema Schule zusammen und zeigen Sie, was die Lager jenseits von Faktenstreit trennt.",
+    "prompt": "Schule: Was trennt die Lager jenseits der Fakten? Nennen Sie zwei Werte.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10852,7 +10852,7 @@
   },
   {
     "id": "de:writing:c1g8",
-    "prompt": "Schreiben Sie eine fundierte Kritik zum Thema Ausbildung. Ordnen Sie Ihre These in konkurrierende Deutungen ein.",
+    "prompt": "Ausbildung: Ordnen Sie Ihre Kritik in zwei konkurrierende Deutungen ein.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10875,7 +10875,7 @@
   },
   {
     "id": "de:writing:c1g9",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Studium. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
+    "prompt": "Studium: Welche Überzeugung haben Sie aufgegeben, und was hat sie ersetzt?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10898,7 +10898,7 @@
   },
   {
     "id": "de:writing:c1g10",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Geld. Vertreten Sie eine Minderheitenposition und antizipieren Sie institutionelle Einwände.",
+    "prompt": "Geld: Welche Minderheitenposition vertreten Sie, und welchen Einwand erwarten Sie?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10921,7 +10921,7 @@
   },
   {
     "id": "de:writing:c1g11",
-    "prompt": "Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema Wohnung einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
+    "prompt": "Wohnung: Zeigen Sie den Wertekonflikt hinter einem Mietstreit, ohne ihn zu lösen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10944,7 +10944,7 @@
   },
   {
     "id": "de:writing:c1g12",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Stadt. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
+    "prompt": "Stadt: Welche Gewissheit über das Stadtleben haben Sie verloren?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10967,7 +10967,7 @@
   },
   {
     "id": "de:writing:c1g13",
-    "prompt": "Beschreiben Sie den Wandel zum Thema Dorf und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
+    "prompt": "Dorf: Nennen Sie zwei Veränderungen, die in keiner Statistik auftauchen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10990,7 +10990,7 @@
   },
   {
     "id": "de:writing:c1g14",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Umwelt, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
+    "prompt": "Umwelt: Welcher blinde Fleck hat Ihr Urteil über ein Umweltprojekt geprägt?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11013,7 +11013,7 @@
   },
   {
     "id": "de:writing:c1g15",
-    "prompt": "Schreiben Sie eine kritische Notiz zum Thema Wetter. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
+    "prompt": "Wetter: Nennen Sie zwei gesicherte Beobachtungen und eine unbeantwortete Frage.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11036,7 +11036,7 @@
   },
   {
     "id": "de:writing:c1g16",
-    "prompt": "Schreiben Sie einen überzeugenden Essay zum Thema Klima. Machen Sie den besten Einwand zum Motor Ihrer Argumentation.",
+    "prompt": "Klima: Welcher Einwand gegen Ihre Position ist am stärksten?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11059,7 +11059,7 @@
   },
   {
     "id": "de:writing:c1g17",
-    "prompt": "Erklären Sie die Mechanismen zum Thema Reise und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
+    "prompt": "Reisen: Nennen Sie zwei Mechanismen und eine unbeabsichtigte Folge.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11082,7 +11082,7 @@
   },
   {
     "id": "de:writing:c1g18",
-    "prompt": "Schreiben Sie einen Bewertungsrahmen zum Thema Urlaub. Begründen Sie die Kriterien und ihre Grenzen.",
+    "prompt": "Urlaub: Nennen Sie zwei Kriterien für einen guten Urlaub und ihre Grenzen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11105,7 +11105,7 @@
   },
   {
     "id": "de:writing:c1g19",
-    "prompt": "Fassen Sie eine Debatte zum Thema Hotel zusammen und zeigen Sie, was die Lager jenseits von Faktenstreit trennt.",
+    "prompt": "Hotel: Welche zwei Werte stehen im Streit um Hotelpreise gegeneinander?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11128,7 +11128,7 @@
   },
   {
     "id": "de:writing:c1g20",
-    "prompt": "Schreiben Sie eine fundierte Kritik zum Thema Verkehr. Ordnen Sie Ihre These in konkurrierende Deutungen ein.",
+    "prompt": "Verkehr: Ordnen Sie Ihre These in zwei konkurrierende Deutungen ein.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11151,7 +11151,7 @@
   },
   {
     "id": "de:writing:c1g21",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Technik. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
+    "prompt": "Technik: Welche Überzeugung über Technik haben Sie revidiert?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11174,7 +11174,7 @@
   },
   {
     "id": "de:writing:c1g22",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Internet. Vertreten Sie eine Minderheitenposition und antizipieren Sie institutionelle Einwände.",
+    "prompt": "Internet: Welche unpopuläre Regulierung befürworten Sie, und warum?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11197,7 +11197,7 @@
   },
   {
     "id": "de:writing:c1g23",
-    "prompt": "Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema sozialen Medien einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
+    "prompt": "Soziale Medien: Zeigen Sie den Wertekonflikt hinter einem Streit über ein Foto.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11220,7 +11220,7 @@
   },
   {
     "id": "de:writing:c1g24",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Handy. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
+    "prompt": "Handy: Welche Gewissheit über Ihr Handy haben Sie aufgegeben?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11243,7 +11243,7 @@
   },
   {
     "id": "de:writing:c1g25",
-    "prompt": "Beschreiben Sie den Wandel zum Thema Musik und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
+    "prompt": "Musik: Nennen Sie zwei Veränderungen, die kaum jemand bemerkt.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11266,7 +11266,7 @@
   },
   {
     "id": "de:writing:c1g26",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Kino, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
+    "prompt": "Kino: Welcher blinde Fleck prägte Ihr Urteil über einen Film?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11289,7 +11289,7 @@
   },
   {
     "id": "de:writing:c1g27",
-    "prompt": "Schreiben Sie eine kritische Notiz zum Thema Fernsehen. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
+    "prompt": "Fernsehen: Nennen Sie zwei gesicherte Trends und eine offene Frage.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11312,7 +11312,7 @@
   },
   {
     "id": "de:writing:c1g28",
-    "prompt": "Schreiben Sie einen überzeugenden Essay zum Thema Lesen. Machen Sie den besten Einwand zum Motor Ihrer Argumentation.",
+    "prompt": "Lesen: Welcher Einwand gegen das Lesen ist am stärksten?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11335,7 +11335,7 @@
   },
   {
     "id": "de:writing:c1g29",
-    "prompt": "Erklären Sie die Mechanismen zum Thema Kultur und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
+    "prompt": "Kultur: Nennen Sie zwei Mechanismen und eine unerwartete Rückwirkung.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11358,7 +11358,7 @@
   },
   {
     "id": "de:writing:c1g30",
-    "prompt": "Schreiben Sie einen Bewertungsrahmen zum Thema Feste. Begründen Sie die Kriterien und ihre Grenzen.",
+    "prompt": "Feste: Nennen Sie zwei Kriterien für ein gelungenes Fest und ihre Grenzen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11381,7 +11381,7 @@
   },
   {
     "id": "de:writing:c1g31",
-    "prompt": "Fassen Sie eine Debatte zum Thema Essen zusammen und zeigen Sie, was die Lager jenseits von Faktenstreit trennt.",
+    "prompt": "Essen: Was trennt die Lager jenseits von Geschmack? Nennen Sie zwei Werte.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11404,7 +11404,7 @@
   },
   {
     "id": "de:writing:c1g32",
-    "prompt": "Schreiben Sie eine fundierte Kritik zum Thema Kochen. Ordnen Sie Ihre These in konkurrierende Deutungen ein.",
+    "prompt": "Kochen: Ordnen Sie Ihre Kritik an Convenience in zwei Deutungen ein.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11427,7 +11427,7 @@
   },
   {
     "id": "de:writing:c1g33",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Kleidung. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
+    "prompt": "Kleidung: Welche Überzeugung über Kleidung haben Sie revidiert?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11450,7 +11450,7 @@
   },
   {
     "id": "de:writing:c1g34",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Einkaufen. Vertreten Sie eine Minderheitenposition und antizipieren Sie institutionelle Einwände.",
+    "prompt": "Einkaufen: Welche unpopuläre Konsumregel befürworten Sie, und warum?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11473,7 +11473,7 @@
   },
   {
     "id": "de:writing:c1g35",
-    "prompt": "Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema Freizeit einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
+    "prompt": "Freizeit: Zeigen Sie den Wertekonflikt hinter einem Streit über Zeit.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11496,7 +11496,7 @@
   },
   {
     "id": "de:writing:c1g36",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Bewegung. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
+    "prompt": "Bewegung: Welche Gewissheit über Bewegung haben Sie aufgegeben?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11519,7 +11519,7 @@
   },
   {
     "id": "de:writing:c1g37",
-    "prompt": "Beschreiben Sie den Wandel zum Thema Schlaf und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
+    "prompt": "Schlaf: Was verändert sich, wenn eine Stadt nie schläft? Nennen Sie zwei Folgen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11542,7 +11542,7 @@
   },
   {
     "id": "de:writing:c1g38",
-    "prompt": "Erzählen Sie ein Erlebnis zum Thema Stress, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
+    "prompt": "Stress: Welcher blinde Fleck prägte Ihr Urteil über Stress?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11565,7 +11565,7 @@
   },
   {
     "id": "de:writing:c1g39",
-    "prompt": "Schreiben Sie eine kritische Notiz zum Thema Freundschaft. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
+    "prompt": "Freundschaft: Nennen Sie zwei gesicherte Befunde und eine offene Frage.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11588,7 +11588,7 @@
   },
   {
     "id": "de:writing:c1g40",
-    "prompt": "Schreiben Sie einen überzeugenden Essay zum Thema Nachbarschaft. Machen Sie den besten Einwand zum Motor Ihrer Argumentation.",
+    "prompt": "Nachbarschaft: Welcher Einwand gegen gute Nachbarschaft ist am stärksten?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11611,7 +11611,7 @@
   },
   {
     "id": "de:writing:c1g41",
-    "prompt": "Erklären Sie die Mechanismen zum Thema Ehrenamt und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
+    "prompt": "Ehrenamt: Wann kippt Engagement in Ausbeutung? Nennen Sie zwei Kriterien.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11634,7 +11634,7 @@
   },
   {
     "id": "de:writing:c1g42",
-    "prompt": "Schreiben Sie einen Bewertungsrahmen zum Thema Politik. Begründen Sie die Kriterien und ihre Grenzen.",
+    "prompt": "Politik: Nennen Sie zwei Kriterien für politische Information und ihre Grenzen.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11657,7 +11657,7 @@
   },
   {
     "id": "de:writing:c1g43",
-    "prompt": "Fassen Sie eine Debatte zum Thema Bildung zusammen und zeigen Sie, was die Lager jenseits von Faktenstreit trennt.",
+    "prompt": "Bildung: Was trennt die Lager jenseits von Fakten? Nennen Sie zwei Werte.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11680,7 +11680,7 @@
   },
   {
     "id": "de:writing:c1g44",
-    "prompt": "Schreiben Sie eine fundierte Kritik zum Thema Sprache. Ordnen Sie Ihre These in konkurrierende Deutungen ein.",
+    "prompt": "Sprache: Ordnen Sie Ihre Kritik an Sprachpolitik in zwei Deutungen ein.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11703,7 +11703,7 @@
   },
   {
     "id": "de:writing:c1g45",
-    "prompt": "Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Migration. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
+    "prompt": "Migration: Welche Überzeugung über Migration haben Sie revidiert?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11726,7 +11726,7 @@
   },
   {
     "id": "de:writing:c1g46",
-    "prompt": "Schreiben Sie eine formelle Nachricht zum Thema Vielfalt. Vertreten Sie eine Minderheitenposition und antizipieren Sie institutionelle Einwände.",
+    "prompt": "Vielfalt: Welche unpopuläre Vielfaltsmaßnahme befürworten Sie, und warum?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11749,7 +11749,7 @@
   },
   {
     "id": "de:writing:c1g47",
-    "prompt": "Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema Tradition einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
+    "prompt": "Tradition: Zeigen Sie den Wertekonflikt hinter einem Streit über Tradition.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11772,7 +11772,7 @@
   },
   {
     "id": "de:writing:c1g48",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Work-Life-Balance. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
+    "prompt": "Work-Life-Balance: Welche Gewissheit über Arbeit und Freizeit haben Sie aufgegeben?",
     "level": "C1",
     "curated": true,
     "track": "general",
