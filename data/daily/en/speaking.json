@@ -2090,7 +2090,7 @@
   },
   {
     "id": "en:speaking:g24",
-    "prompt": "Present a case for or against abolishing university tuition fees. State your position, anticipate the strongest objection, and respond to it. Should students pay for their own degrees?",
+    "prompt": "Present a case for or against abolishing university tuition fees. State your position, anticipate the strongest objection and respond to it.",
     "topic": "Argue a case",
     "level": "C1",
     "curated": true,
@@ -7356,7 +7356,7 @@
   },
   {
     "id": "en:speaking:c1e1",
-    "prompt": "Discuss the extent to which remote work shapes contemporary life. Support your view with examples.",
+    "prompt": "How has remote work changed the way people balance their jobs and their personal lives? Give examples from your own country or workplace.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7373,7 +7373,7 @@
   },
   {
     "id": "en:speaking:c1e2",
-    "prompt": "Some commentators argue that social media receives more attention than it deserves. To what extent do you agree?",
+    "prompt": "Your group is discussing how social media affects public debate. Talk together about the benefits and risks, then decide which matters more.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7390,7 +7390,7 @@
   },
   {
     "id": "en:speaking:c1e3",
-    "prompt": "Evaluate the benefits and drawbacks of tourism. Which side weighs more heavily, and why?",
+    "prompt": "What are the main benefits and drawbacks of tourism for local communities? Which side do you think is stronger, and why?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7407,7 +7407,7 @@
   },
   {
     "id": "en:speaking:c1e4",
-    "prompt": "To what extent is urbanisation changing faster than institutions can respond?",
+    "prompt": "Are cities growing faster than governments can plan for? Give examples of the pressures this creates.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7424,7 +7424,7 @@
   },
   {
     "id": "en:speaking:c1e5",
-    "prompt": "Analyse the main factors behind automation. Which factor matters most, and why?",
+    "prompt": "What are the main reasons companies invest in automation? Which reason do you think has the biggest effect on workers?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7441,7 +7441,7 @@
   },
   {
     "id": "en:speaking:c1e6",
-    "prompt": "Critically assess the claim that higher education is a force for social progress.",
+    "prompt": "To what extent does higher education really promote social mobility? Use examples to support your view.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7458,7 +7458,7 @@
   },
   {
     "id": "en:speaking:c1e7",
-    "prompt": "What ethical questions does public health policy raise? How should society answer them?",
+    "prompt": "Your group is discussing how governments should make difficult public health decisions. Talk about two ethical dilemmas, then agree on one principle that should guide them.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7475,7 +7475,7 @@
   },
   {
     "id": "en:speaking:c1e8",
-    "prompt": "Discuss whether advertising strengthens or weakens community life. Give reasons and examples.",
+    "prompt": "Does advertising bring communities together or encourage people to focus on themselves? Give examples.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7492,7 +7492,7 @@
   },
   {
     "id": "en:speaking:c1e9",
-    "prompt": "Discuss the extent to which mass media shapes contemporary life. Support your view with examples.",
+    "prompt": "How much influence do mass media still have on public opinion in an age of social media? Support your view with examples.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7509,7 +7509,7 @@
   },
   {
     "id": "en:speaking:c1e10",
-    "prompt": "Some commentators argue that cultural heritage receives more attention than it deserves. To what extent do you agree?",
+    "prompt": "Is too much public attention and money given to cultural heritage? To what extent do you agree?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7526,7 +7526,7 @@
   },
   {
     "id": "en:speaking:c1e11",
-    "prompt": "Evaluate the benefits and drawbacks of volunteering. Which side weighs more heavily, and why?",
+    "prompt": "What are the benefits and drawbacks of volunteering for the volunteer and for the community? Which side is stronger, and why?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7543,7 +7543,7 @@
   },
   {
     "id": "en:speaking:c1e12",
-    "prompt": "To what extent is lifelong learning changing faster than institutions can respond?",
+    "prompt": "Your group is discussing how education systems should adapt to lifelong learning. Talk about two changes, then agree on the most urgent.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7560,7 +7560,7 @@
   },
   {
     "id": "en:speaking:c1e13",
-    "prompt": "Analyse the main factors behind digital privacy. Which factor matters most, and why?",
+    "prompt": "What are the main threats to digital privacy today? Which one do you think is most serious, and why?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7577,7 +7577,7 @@
   },
   {
     "id": "en:speaking:c1e14",
-    "prompt": "Critically assess the claim that consumer culture is a force for social progress.",
+    "prompt": "To what extent does consumer culture improve people's lives? Critically assess the claim that it drives social progress.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7594,7 +7594,7 @@
   },
   {
     "id": "en:speaking:c1e15",
-    "prompt": "What ethical questions does immigration raise? How should society answer them?",
+    "prompt": "What ethical questions does immigration raise for host countries? How should governments respond to them?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7611,7 +7611,7 @@
   },
   {
     "id": "en:speaking:c1e16",
-    "prompt": "Discuss whether renewable energy strengthens or weakens community life. Give reasons and examples.",
+    "prompt": "Does the shift to renewable energy strengthen or weaken local communities? Give reasons and examples.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7628,7 +7628,7 @@
   },
   {
     "id": "en:speaking:c1e17",
-    "prompt": "Discuss the extent to which public transport shapes contemporary life. Support your view with examples.",
+    "prompt": "Your group is discussing how public transport shapes city life. Talk about two effects, then agree on the most important.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7645,7 +7645,7 @@
   },
   {
     "id": "en:speaking:c1e18",
-    "prompt": "Some commentators argue that online education receives more attention than it deserves. To what extent do you agree?",
+    "prompt": "Has online education received more praise than it deserves? To what extent do you agree?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7662,7 +7662,7 @@
   },
   {
     "id": "en:speaking:c1e19",
-    "prompt": "Evaluate the benefits and drawbacks of standardised testing. Which side weighs more heavily, and why?",
+    "prompt": "What are the benefits and drawbacks of standardised testing in schools? Which side weighs more heavily, and why?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7679,7 +7679,7 @@
   },
   {
     "id": "en:speaking:c1e20",
-    "prompt": "To what extent is workplace surveillance changing faster than institutions can respond?",
+    "prompt": "Is workplace surveillance developing faster than the law can control it? Give examples.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7696,7 +7696,7 @@
   },
   {
     "id": "en:speaking:c1e21",
-    "prompt": "Analyse the main factors behind fast fashion. Which factor matters most, and why?",
+    "prompt": "What are the main drivers of fast fashion? Which one matters most, and why?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7713,7 +7713,7 @@
   },
   {
     "id": "en:speaking:c1e22",
-    "prompt": "Critically assess the claim that food waste is a force for social progress.",
+    "prompt": "Your group is discussing how to reduce food waste in your community. Talk about two practical ideas, then agree on the best one.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7747,7 +7747,7 @@
   },
   {
     "id": "en:speaking:c1e24",
-    "prompt": "Discuss whether youth unemployment strengthens or weakens community life. Give reasons and examples.",
+    "prompt": "Does youth unemployment strengthen or weaken community life? Give reasons and examples.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7764,7 +7764,7 @@
   },
   {
     "id": "en:speaking:c1e25",
-    "prompt": "Discuss the extent to which ageing populations shapes contemporary life. Support your view with examples.",
+    "prompt": "How are ageing populations changing the way societies organise work, care and family life? Support your view with examples.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7781,7 +7781,7 @@
   },
   {
     "id": "en:speaking:c1e26",
-    "prompt": "Some commentators argue that climate policy receives more attention than it deserves. To what extent do you agree?",
+    "prompt": "Some people say climate policy receives more attention than it deserves compared with other urgent problems. To what extent do you agree?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7798,7 +7798,7 @@
   },
   {
     "id": "en:speaking:c1e27",
-    "prompt": "Evaluate the benefits and drawbacks of gene editing. Which side weighs more heavily, and why?",
+    "prompt": "Your group is discussing whether gene editing should be used in medicine. Talk about two benefits and two risks, then agree on one condition for its use.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7815,7 +7815,7 @@
   },
   {
     "id": "en:speaking:c1e28",
-    "prompt": "To what extent is artificial intelligence changing faster than institutions can respond?",
+    "prompt": "Is artificial intelligence developing faster than institutions can regulate it? Give examples.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7832,7 +7832,7 @@
   },
   {
     "id": "en:speaking:c1e29",
-    "prompt": "Analyse the main factors behind platform economies. Which factor matters most, and why?",
+    "prompt": "What are the main factors behind the growth of platform economies? Which factor matters most, and why?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7883,7 +7883,7 @@
   },
   {
     "id": "en:speaking:c1e32",
-    "prompt": "Discuss whether sports funding strengthens or weakens community life. Give reasons and examples.",
+    "prompt": "Your group is discussing how sports funding should be spent. Talk about two priorities, then agree on one.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7900,7 +7900,7 @@
   },
   {
     "id": "en:speaking:c1e33",
-    "prompt": "Discuss the extent to which cultural funding shapes contemporary life. Support your view with examples.",
+    "prompt": "How does public funding for the arts shape contemporary life? Support your view with examples.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7917,7 +7917,7 @@
   },
   {
     "id": "en:speaking:c1e34",
-    "prompt": "Some commentators argue that freedom of expression receives more attention than it deserves. To what extent do you agree?",
+    "prompt": "Some people argue that freedom of expression receives more attention than it deserves. To what extent do you agree?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -7934,7 +7934,7 @@
   },
   {
     "id": "en:speaking:c1g1",
-    "prompt": "Brainstorm five practical responses to remote work. Which would you defend first, and why?",
+    "prompt": "What practical changes could make remote work fairer for employees and employers? Which one would you argue for first, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7950,7 +7950,7 @@
   },
   {
     "id": "en:speaking:c1g2",
-    "prompt": "Analyse the main factors behind social media. Which is most often overlooked, and why?",
+    "prompt": "What are the main reasons social media companies design their platforms the way they do? Which reason is most often overlooked?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7966,7 +7966,7 @@
   },
   {
     "id": "en:speaking:c1g3",
-    "prompt": "Describe how tourism affects daily life in your community. What is visible, and what is hidden?",
+    "prompt": "Describe how tourism has changed daily life in a place you know. What is easy to see, and what remains hidden from visitors?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7982,7 +7982,7 @@
   },
   {
     "id": "en:speaking:c1g4",
-    "prompt": "Compare two approaches to urbanisation. Which better serves the public interest, and why?",
+    "prompt": "Compare two approaches to managing urban growth: expanding the city outwards or building upwards. Which serves the public interest better, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7998,7 +7998,7 @@
   },
   {
     "id": "en:speaking:c1g5",
-    "prompt": "Discuss the claim that automation is handled badly today. What is the strongest counterargument?",
+    "prompt": "Some people say automation is managed badly today. What is the strongest argument against that view?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8014,7 +8014,7 @@
   },
   {
     "id": "en:speaking:c1g6",
-    "prompt": "Tell the story of a decision involving higher education. What shaped the outcome, and what did it reveal?",
+    "prompt": "Tell the story of a decision someone made about their higher education. What shaped the outcome, and what did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8030,7 +8030,7 @@
   },
   {
     "id": "en:speaking:c1g7",
-    "prompt": "Imagine you must explain public health policy to a sceptical group. What would you say, and how would you answer their concerns?",
+    "prompt": "You have to explain a new public health policy to a group of sceptical residents. What would you say, and how would you answer their concerns?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8046,7 +8046,7 @@
   },
   {
     "id": "en:speaking:c1g8",
-    "prompt": "You are asked to improve how advertising is handled. What would you do first, and how would you measure success?",
+    "prompt": "You are advising a regulator on how to improve advertising standards. What would you do first, and how would you measure success?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8062,7 +8062,7 @@
   },
   {
     "id": "en:speaking:c1g9",
-    "prompt": "Ask yourself three questions about mass media. Which answer reveals most about your priorities?",
+    "prompt": "What three questions would you ask a media analyst about the influence of mass media? Which answer would tell you most?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8078,7 +8078,7 @@
   },
   {
     "id": "en:speaking:c1g10",
-    "prompt": "Plan a campaign about cultural heritage. What would you do first, and how would you know it worked?",
+    "prompt": "Plan a campaign to raise awareness of cultural heritage in your area. What would you do first, and how would you know it worked?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8094,7 +8094,7 @@
   },
   {
     "id": "en:speaking:c1g11",
-    "prompt": "Present a case about volunteering. What are your three strongest points, and what is the main risk?",
+    "prompt": "Present the case for volunteering. What are your three strongest points, and what is the main risk?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8110,7 +8110,7 @@
   },
   {
     "id": "en:speaking:c1g12",
-    "prompt": "Identify three assumptions behind lifelong learning. Which is most questionable, and why?",
+    "prompt": "Identify three assumptions behind the idea of lifelong learning. Which one is most questionable, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8126,7 +8126,7 @@
   },
   {
     "id": "en:speaking:c1g13",
-    "prompt": "Brainstorm five practical responses to digital privacy. Which would you defend first, and why?",
+    "prompt": "What practical steps could people take to protect their digital privacy? Which would you defend first, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8142,7 +8142,7 @@
   },
   {
     "id": "en:speaking:c1g14",
-    "prompt": "Analyse the main factors behind consumer culture. Which is most often overlooked, and why?",
+    "prompt": "What are the main factors that drive consumer culture? Which one is most often overlooked, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8158,7 +8158,7 @@
   },
   {
     "id": "en:speaking:c1g15",
-    "prompt": "Describe how immigration affects daily life in your community. What is visible, and what is hidden?",
+    "prompt": "Describe how immigration has changed daily life in a place you know. What is visible, and what is less obvious?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8174,7 +8174,7 @@
   },
   {
     "id": "en:speaking:c1g16",
-    "prompt": "Compare two approaches to renewable energy. Which better serves the public interest, and why?",
+    "prompt": "Compare two approaches to expanding renewable energy: large national projects or small community schemes. Which serves the public interest better, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8190,7 +8190,7 @@
   },
   {
     "id": "en:speaking:c1g17",
-    "prompt": "Discuss the claim that public transport is handled badly today. What is the strongest counterargument?",
+    "prompt": "Some people say public transport is managed badly today. What is the strongest counterargument?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8206,7 +8206,7 @@
   },
   {
     "id": "en:speaking:c1g18",
-    "prompt": "Tell the story of a decision involving online education. What shaped the outcome, and what did it reveal?",
+    "prompt": "Tell the story of a decision someone made about online education. What shaped the outcome, and what did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8222,7 +8222,7 @@
   },
   {
     "id": "en:speaking:c1g19",
-    "prompt": "Imagine you must explain standardised testing to a sceptical group. What would you say, and how would you answer their concerns?",
+    "prompt": "You have to explain standardised testing to a group of sceptical parents. What would you say, and how would you answer their concerns?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8238,7 +8238,7 @@
   },
   {
     "id": "en:speaking:c1g20",
-    "prompt": "You are asked to improve how workplace surveillance is handled. What would you do first, and how would you measure success?",
+    "prompt": "You are advising a company on how to make workplace monitoring fairer. What would you do first, and how would you measure success?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8254,7 +8254,7 @@
   },
   {
     "id": "en:speaking:c1g21",
-    "prompt": "Ask yourself three questions about fast fashion. Which answer reveals most about your priorities?",
+    "prompt": "What three questions would you ask a fashion industry insider about fast fashion? Which answer would tell you most?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8270,7 +8270,7 @@
   },
   {
     "id": "en:speaking:c1g22",
-    "prompt": "Plan a campaign about food waste. What would you do first, and how would you know it worked?",
+    "prompt": "Plan a campaign to reduce food waste in your community. What would you do first, and how would you know it worked?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8286,7 +8286,7 @@
   },
   {
     "id": "en:speaking:c1g23",
-    "prompt": "Present a case about social housing. What are your three strongest points, and what is the main risk?",
+    "prompt": "Present the case for more social housing. What are your three strongest points, and what is the main risk?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8302,7 +8302,7 @@
   },
   {
     "id": "en:speaking:c1g24",
-    "prompt": "Identify three assumptions behind youth unemployment. Which is most questionable, and why?",
+    "prompt": "Identify three assumptions behind the debate about youth unemployment. Which one is most questionable, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8318,7 +8318,7 @@
   },
   {
     "id": "en:speaking:c1g25",
-    "prompt": "Brainstorm five practical responses to ageing populations. Which would you defend first, and why?",
+    "prompt": "What practical changes could help societies adapt to ageing populations? Which would you defend first, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8334,7 +8334,7 @@
   },
   {
     "id": "en:speaking:c1g26",
-    "prompt": "Analyse the main factors behind climate policy. Which is most often overlooked, and why?",
+    "prompt": "What are the main factors behind climate policy decisions? Which one is most often overlooked, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8350,7 +8350,7 @@
   },
   {
     "id": "en:speaking:c1g27",
-    "prompt": "Describe how gene editing affects daily life in your community. What is visible, and what is hidden?",
+    "prompt": "Describe how gene editing could affect daily life in the future. What is visible in the debate, and what is less obvious?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8366,7 +8366,7 @@
   },
   {
     "id": "en:speaking:c1g28",
-    "prompt": "Compare two approaches to artificial intelligence. Which better serves the public interest, and why?",
+    "prompt": "Compare two approaches to regulating artificial intelligence: strict rules or industry self-regulation. Which serves the public interest better, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8382,7 +8382,7 @@
   },
   {
     "id": "en:speaking:c1g29",
-    "prompt": "Discuss the claim that platform economies is handled badly today. What is the strongest counterargument?",
+    "prompt": "Some people say platform economies are handled badly today. What is the strongest counterargument?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8398,7 +8398,7 @@
   },
   {
     "id": "en:speaking:c1g30",
-    "prompt": "Tell the story of a decision involving public broadcasting. What shaped the outcome, and what did it reveal?",
+    "prompt": "Tell the story of a controversial decision at a public broadcaster. What shaped the outcome, and what did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8414,7 +8414,7 @@
   },
   {
     "id": "en:speaking:c1g31",
-    "prompt": "Imagine you must explain local journalism to a sceptical group. What would you say, and how would you answer their concerns?",
+    "prompt": "You have to explain the value of local journalism to a group of sceptical investors. What would you say, and how would you answer their concerns?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8430,7 +8430,7 @@
   },
   {
     "id": "en:speaking:c1g32",
-    "prompt": "You are asked to improve how sports funding is handled. What would you do first, and how would you measure success?",
+    "prompt": "You are advising a council on how to allocate sports funding more fairly. What would you do first, and how would you measure success?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8446,7 +8446,7 @@
   },
   {
     "id": "en:speaking:c1g33",
-    "prompt": "Ask yourself three questions about cultural funding. Which answer reveals most about your priorities?",
+    "prompt": "What three questions would you ask a cultural funding expert? Which answer would tell you most?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8478,7 +8478,7 @@
   },
   {
     "id": "en:speaking:c1g35",
-    "prompt": "Present a case about press regulation. What are your three strongest points, and what is the main risk?",
+    "prompt": "Present the case for stronger press regulation. What are your three strongest points, and what is the main risk?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8494,7 +8494,7 @@
   },
   {
     "id": "en:speaking:c1g36",
-    "prompt": "Identify three assumptions behind data harvesting. Which is most questionable, and why?",
+    "prompt": "Identify three assumptions people make about data harvesting. Which one is most questionable, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8510,7 +8510,7 @@
   },
   {
     "id": "en:speaking:c1g37",
-    "prompt": "Brainstorm five practical responses to gig work. Which would you defend first, and why?",
+    "prompt": "What practical changes could improve conditions for gig workers? Which would you defend first, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8526,7 +8526,7 @@
   },
   {
     "id": "en:speaking:c1g38",
-    "prompt": "Analyse the main factors behind universal basic income. Which is most often overlooked, and why?",
+    "prompt": "What are the main arguments behind universal basic income? Which one is most often overlooked, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8542,7 +8542,7 @@
   },
   {
     "id": "en:speaking:c1g39",
-    "prompt": "Describe how prison reform affects daily life in your community. What is visible, and what is hidden?",
+    "prompt": "Describe how prison reform could affect daily life in a community. What is visible, and what is less obvious?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8558,7 +8558,7 @@
   },
   {
     "id": "en:speaking:c1g40",
-    "prompt": "Compare two approaches to civic education. Which better serves the public interest, and why?",
+    "prompt": "Compare two approaches to civic education: separate lessons or whole-school practices. Which serves the public interest better, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8574,7 +8574,7 @@
   },
   {
     "id": "en:speaking:c1g41",
-    "prompt": "Discuss the claim that heritage tourism is handled badly today. What is the strongest counterargument?",
+    "prompt": "Some people say heritage tourism is handled badly today. What is the strongest counterargument?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8590,7 +8590,7 @@
   },
   {
     "id": "en:speaking:c1g42",
-    "prompt": "Tell the story of a decision involving antibiotic resistance. What shaped the outcome, and what did it reveal?",
+    "prompt": "Tell the story of a decision a doctor or hospital made about antibiotic use. What shaped the outcome, and what did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8606,7 +8606,7 @@
   },
   {
     "id": "en:speaking:c1g43",
-    "prompt": "Imagine you must explain space exploration to a sceptical group. What would you say, and how would you answer their concerns?",
+    "prompt": "You have to explain the value of space exploration to a group of sceptical taxpayers. What would you say, and how would you answer their concerns?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8622,7 +8622,7 @@
   },
   {
     "id": "en:speaking:c1g44",
-    "prompt": "You are asked to improve how intellectual property is handled. What would you do first, and how would you measure success?",
+    "prompt": "You are advising a creative organisation on how to handle intellectual property more fairly. What would you do first, and how would you measure success?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8638,7 +8638,7 @@
   },
   {
     "id": "en:speaking:c1g45",
-    "prompt": "Ask yourself three questions about remote healthcare. Which answer reveals most about your priorities?",
+    "prompt": "What three questions would you ask a doctor about remote healthcare? Which answer would tell you most?",
     "level": "C1",
     "curated": true,
     "track": "general",
