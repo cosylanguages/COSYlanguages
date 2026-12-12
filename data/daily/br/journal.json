@@ -1465,7 +1465,7 @@
   },
   {
     "id": "br:writing:jA212",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Skrivit un istor berr diwar-benn un deiz ma yeas pep tra fall. Implijit an amzer dremenet ha teir eztaoladenn amzer d'an nebeutañ. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din skrivañ un istor berr diwar-benn un deiz ma yeas pep tra fall. Petra en deus lakaet ac'hanon da c'hoarzhin?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "br:writing:jA213",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit penaos eo cheñchet ar sujed santé en ho puhez. Petra a zo disheñvel bremañ? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ penaos eo cheñchet ar sujed santé en ma puhez. Petra a lavarfen d'un den a sant ar memes tra?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1513,7 +1513,7 @@
   },
   {
     "id": "br:writing:jA214",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Choazit ur poltred en ho pellgomz ha kontit e istor. Pelec'h eo bet tapet? Piv zo warnañ? Petra a zo c'hoarvezet a-raok hag goude? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din choaz ur poltred en ma pellgomz ha kontañ e istor. Petra a fell din cheñch ar wech a zeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1561,7 +1561,7 @@
   },
   {
     "id": "br:writing:jA216",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit penaos eo cheñchet ar sujed kêriadenn en ho puhez. Petra a zo disheñvel bremañ? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ penaos eo cheñchet ar sujed kêriadenn en ma puhez. Petra a fell din derc'hel eus an dra-se?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "br:writing:jA217",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit penaos eo cheñchet ar sujed sonerezh en ho puhez. Petra a zo disheñvel bremañ? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ penaos eo cheñchet ar sujed sonerezh en ma puhez. Petra a lavarfen d'ur mignon diwar-benn se?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1609,7 +1609,7 @@
   },
   {
     "id": "br:writing:jA218",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit penaos eo cheñchet ar sujed kousket en ho puhez. Petra a zo disheñvel bremañ? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ penaos eo cheñchet ar sujed kousket en ma puhez. Petra zo cheñchet en doare ma welan an dra-se?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1777,7 +1777,7 @@
   },
   {
     "id": "br:writing:jA225",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit ho meuz muiañ-karet: eus petra eo graet, piv a fard anezhañ ha pegoulz e tebrit anezhañ? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ ma meuz muiañ-karet: eus petra eo graet, piv a fard anezhañ ha pegoulz e tebrit anezhañ? Gant piv e c'hellfen komz diwar-benn se?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "br:writing:jA247",
-    "prompt": "Deizlevr, hiziv e fell din komz eus «vakañsoù». Petra a soñjan diwar-se?",
+    "prompt": "Deizlevr, hiziv e fell din komz eus «vakañsoù». Petra a soñjan diwar-se? Petra a lavarfen d'ur mignon diwar-benn se?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "br:writing:jA248",
-    "prompt": "Deizlevr, hiziv e fell din komz eus «gouelioù». Petra a soñjan diwar-se?",
+    "prompt": "Deizlevr, hiziv e fell din komz eus «gouelioù». Petra a soñjan diwar-se? Petra zo cheñchet en doare ma welan an dra-se?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2377,7 +2377,7 @@
   },
   {
     "id": "br:writing:jA250",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Tud zo a lavar eo ar sujed beaj pouezus-kenañ. Petra a soñjit? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, Tud zo a lavar eo ar sujed beaj pouezus-kenañ. Petra zo cheñchet en doare ma welan an dra-se?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2665,7 +2665,7 @@
   },
   {
     "id": "br:writing:jB112",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit penaos eo diorroet ar sujed santé en ho endro. Roit ur skouer. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ penaos eo diorroet ar sujed santé en ma endro. Petra en deus lakaet ac'hanon da c'hoarzhin?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2689,7 +2689,7 @@
   },
   {
     "id": "br:writing:jB113",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit penaos eo diorroet ar sujed kêriadenn en ho endro. Roit ur skouer. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ penaos eo diorroet ar sujed kêriadenn en ma endro. Petra a lavarfen d'un den a sant ar memes tra?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2713,7 +2713,7 @@
   },
   {
     "id": "br:writing:jB114",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Soñjit en ul levr, ur film pe ur c'hoari ho poa karet pa oac'h bugel. Diwar-benn petra e oa, perak e plije deoc'h ha hag-eñ e kinnigfec'h anezhañ bremañ? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, Soñjit en ul levr, ur film pe ur c'hoari ma poa karet pa oac'h bugel. Petra a fell din cheñch ar wech a zeu?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2761,7 +2761,7 @@
   },
   {
     "id": "br:writing:jB116",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit penaos eo diorroet ar sujed sonerezh en ho endro. Roit ur skouer. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ penaos eo diorroet ar sujed sonerezh en ma endro. Petra a fell din derc'hel eus an dra-se?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "br:writing:jB117",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit penaos eo diorroet ar sujed kousket en ho endro. Roit ur skouer. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ penaos eo diorroet ar sujed kousket en ma endro. Petra a lavarfen d'ur mignon diwar-benn se?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3481,7 +3481,7 @@
   },
   {
     "id": "br:writing:jB146",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Skrivit ur c'hemenn evit banell ho ti diwar-benn ur cheñchamant en deiz dastum ar poubellioù. Lavarit petra a cheñch, pegoulz e krog ha petra a rank an annezidi ober. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din skrivañ ur c'hemenn evit banell ma ti diwar-benn ur cheñchamant en deiz dastum ar poubellioù. Petra a fell din cheñch ar wech a zeu?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3505,7 +3505,7 @@
   },
   {
     "id": "br:writing:jB147",
-    "prompt": "Deizlevr, hiziv e fell din komz eus «vakañsoù». Petra a soñjan diwar-se?",
+    "prompt": "Deizlevr, hiziv e fell din komz eus «vakañsoù». Petra a soñjan diwar-se? Petra a lavarfen d'ur mignon diwar-benn se?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "br:writing:jB148",
-    "prompt": "Deizlevr, hiziv e fell din komz eus «gouelioù». Petra a soñjan diwar-se?",
+    "prompt": "Deizlevr, hiziv e fell din komz eus «gouelioù». Petra a soñjan diwar-se? Petra zo cheñchet en doare ma welan an dra-se?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3865,7 +3865,7 @@
   },
   {
     "id": "br:writing:jB212",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit diorroadur ar sujed santé ha displegit peseurt faktorioù o deus levezonet anezhañ. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ diorroadur ar sujed santé ha displegit peseurt faktorioù o deus levezonet anezhañ. Petra en deus lakaet ac'hanon da c'hoarzhin?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3889,7 +3889,7 @@
   },
   {
     "id": "br:writing:jB213",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit diorroadur ar sujed kêriadenn ha displegit peseurt faktorioù o deus levezonet anezhañ. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ diorroadur ar sujed kêriadenn ha displegit peseurt faktorioù o deus levezonet anezhañ. Petra a lavarfen d'un den a sant ar memes tra?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3913,7 +3913,7 @@
   },
   {
     "id": "br:writing:jB214",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit cheñchamant ar sujed amzer. Petra a zo chomet ha petra a zo cheñchet? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ cheñchamant ar sujed amzer. Petra a fell din cheñch ar wech a zeu?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3937,7 +3937,7 @@
   },
   {
     "id": "br:writing:jB215",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit cheñchamant ar sujed skinwel. Petra a zo chomet ha petra a zo cheñchet? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ cheñchamant ar sujed skinwel. Peseurt lodenn zo pouezusañ evidon?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3961,7 +3961,7 @@
   },
   {
     "id": "br:writing:jB216",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit diorroadur ar sujed sonerezh ha displegit peseurt faktorioù o deus levezonet anezhañ. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ diorroadur ar sujed sonerezh ha displegit peseurt faktorioù o deus levezonet anezhañ. Petra a fell din derc'hel eus an dra-se?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3985,7 +3985,7 @@
   },
   {
     "id": "br:writing:jB217",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit diorroadur ar sujed kousket ha displegit peseurt faktorioù o deus levezonet anezhañ. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ diorroadur ar sujed kousket ha displegit peseurt faktorioù o deus levezonet anezhañ. Petra a lavarfen d'ur mignon diwar-benn se?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4009,7 +4009,7 @@
   },
   {
     "id": "br:writing:jB218",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit ul lec'h a bouez evidoc'h gant munudoù santel (gweled, trouz, c'hwezh) ha displegit perak e talvez. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ ul lec'h a bouez evidoc'h gant munudoù santel (gweled, trouz, c'hwezh) ha displegit perak e talvez. Petra zo cheñchet en doare ma welan an dra-se?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4033,7 +4033,7 @@
   },
   {
     "id": "br:writing:jB219",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit cheñchamant ar sujed sport. Petra a zo chomet ha petra a zo cheñchet? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ cheñchamant ar sujed sport. Petra a fell din kompren gwelloc'h?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4057,7 +4057,7 @@
   },
   {
     "id": "br:writing:jB220",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit cheñchamant ar sujed mignoniezh. Petra a zo chomet ha petra a zo cheñchet? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ cheñchamant ar sujed mignoniezh. Petra a rafen en un doare all?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4153,7 +4153,7 @@
   },
   {
     "id": "br:writing:jB224",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit un deiz a blijas deoc'h nevez zo. Petra a rejoc'h, gant piv e oac'h ha petra a reas an deiz da vezañ mat? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ un deiz a blijas deoc'h nevez zo. Petra a fell din amprouiñ da c'houde?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -5089,7 +5089,7 @@
   },
   {
     "id": "br:writing:jC113",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit treuzfurmadur ar sujed santé ha diskouezit peseurt darvoudoù a chom dinalouet gant ar rummadoù a zo. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ treuzfurmadur ar sujed santé ha diskouezit peseurt darvoudoù a chom dinalouet gant ar rummadoù a zo. Petra a lavarfen d'un den a sant ar memes tra?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5113,7 +5113,7 @@
   },
   {
     "id": "br:writing:jC114",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit ar c'hendalc'had hag ar freuzadur er sujed amzer. Petra a zo eus ar prezegenn ha petra eus ar wirionez? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ ar c'hendalc'had hag ar freuzadur er sujed amzer. Petra a fell din cheñch ar wech a zeu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5137,7 +5137,7 @@
   },
   {
     "id": "br:writing:jC115",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit ar c'hendalc'had hag ar freuzadur er sujed skinwel. Petra a zo eus ar prezegenn ha petra eus ar wirionez? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ ar c'hendalc'had hag ar freuzadur er sujed skinwel. Peseurt lodenn zo pouezusañ evidon?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5161,7 +5161,7 @@
   },
   {
     "id": "br:writing:jC116",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit treuzfurmadur ar sujed kêriadenn ha diskouezit peseurt darvoudoù a chom dinalouet gant ar rummadoù a zo. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ treuzfurmadur ar sujed kêriadenn ha diskouezit peseurt darvoudoù a chom dinalouet gant ar rummadoù a zo. Petra a fell din derc'hel eus an dra-se?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5185,7 +5185,7 @@
   },
   {
     "id": "br:writing:jC117",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit treuzfurmadur ar sujed sonerezh ha diskouezit peseurt darvoudoù a chom dinalouet gant ar rummadoù a zo. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ treuzfurmadur ar sujed sonerezh ha diskouezit peseurt darvoudoù a chom dinalouet gant ar rummadoù a zo. Petra a lavarfen d'ur mignon diwar-benn se?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5209,7 +5209,7 @@
   },
   {
     "id": "br:writing:jC118",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit treuzfurmadur ar sujed kousket ha diskouezit peseurt darvoudoù a chom dinalouet gant ar rummadoù a zo. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ treuzfurmadur ar sujed kousket ha diskouezit peseurt darvoudoù a chom dinalouet gant ar rummadoù a zo. Petra zo cheñchet en doare ma welan an dra-se?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5233,7 +5233,7 @@
   },
   {
     "id": "br:writing:jC119",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit ar c'hendalc'had hag ar freuzadur er sujed sport. Petra a zo eus ar prezegenn ha petra eus ar wirionez? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ ar c'hendalc'had hag ar freuzadur er sujed sport. Petra a fell din kompren gwelloc'h?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5257,7 +5257,7 @@
   },
   {
     "id": "br:writing:jC120",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit ar c'hendalc'had hag ar freuzadur er sujed mignoniezh. Petra a zo eus ar prezegenn ha petra eus ar wirionez? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ ar c'hendalc'had hag ar freuzadur er sujed mignoniezh. Petra a rafen en un doare all?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5425,7 +5425,7 @@
   },
   {
     "id": "br:writing:jC127",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Skrivit un arvest berr ma tabut daou zen hep menegiñ biskoazh danvez an tabut. » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din skrivañ un arvest berr ma tabut daou zen hep menegiñ biskoazh danvez an tabut. Petra a fell din lezel da vont?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -6313,7 +6313,7 @@
   },
   {
     "id": "br:writing:jC214",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit paradoksoù ar sujed amzer en ho kevredigezh. Penaos e vevont hep bezañ diresolvet? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ paradoksoù ar sujed amzer en ma kevredigezh. Petra a fell din cheñch ar wech a zeu?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6337,7 +6337,7 @@
   },
   {
     "id": "br:writing:jC215",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit paradoksoù ar sujed skinwel en ho kevredigezh. Penaos e vevont hep bezañ diresolvet? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ paradoksoù ar sujed skinwel en ma kevredigezh. Peseurt lodenn zo pouezusañ evidon?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6433,7 +6433,7 @@
   },
   {
     "id": "br:writing:jC219",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit paradoksoù ar sujed sport en ho kevredigezh. Penaos e vevont hep bezañ diresolvet? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ paradoksoù ar sujed sport en ma kevredigezh. Petra a fell din kompren gwelloc'h?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6457,7 +6457,7 @@
   },
   {
     "id": "br:writing:jC220",
-    "prompt": "Deizlevr, hiziv e fell din skriva diwar-benn ar soñj-mañ: « Deskrivit paradoksoù ar sujed mignoniezh en ho kevredigezh. Penaos e vevont hep bezañ diresolvet? » Petra a zeu em spered pa skrivan?",
+    "prompt": "Deizlevr, e fell din deskrivañ paradoksoù ar sujed mignoniezh en ma kevredigezh. Petra a rafen en un doare all?",
     "level": "C2",
     "curated": true,
     "track": "journal",

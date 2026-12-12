@@ -27,10 +27,8 @@ test('every daily language ships journaling cards for all six levels', () => {
             const levelCards = cards.filter((card) => card.level === level);
             assert.equal(levelCards.length, 50, `${lang} ${level}: expected 50 cards`);
             assert.ok(levelCards.every((card) => card.prompt.trim().length > 0), `${lang} ${level}: empty prompt`);
-            // Journaling is a rotating diary set: a question may return, but a level
-            // must still offer a real choice of entries.
-            const minimumPrompts = level === 'A1' ? 50 : 20;
-            assert.ok(new Set(levelCards.map((card) => card.prompt.trim().toLowerCase())).size >= minimumPrompts, `${lang} ${level}: expected at least ${minimumPrompts} diary prompts`);
+            // Each level offers a distinct diary entry for every card.
+            assert.ok(new Set(levelCards.map((card) => card.prompt.trim().toLowerCase())).size >= 50, `${lang} ${level}: expected 50 unique diary prompts`);
             assert.equal(levelCards.filter((card) => card.source === 'writing').length, 30, `${lang} ${level}: expected 30 writing-sourced cards`);
             assert.equal(levelCards.filter((card) => card.source === 'speaking').length, 20, `${lang} ${level}: expected 20 speaking-sourced cards`);
             for (let group = 0; group < 10; group += 1) {

@@ -1489,7 +1489,7 @@
   },
   {
     "id": "es:writing:jA213",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa cómo ha cambiado el tema de la salud en su vida. ¿Qué es diferente ahora?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir cómo ha cambiado el tema de la salud en mi vida. ¿Qué le diría a alguien que siente lo mismo?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1561,7 +1561,7 @@
   },
   {
     "id": "es:writing:jA216",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa cómo ha cambiado el tema del pueblo en su vida. ¿Qué es diferente ahora?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir cómo ha cambiado el tema del pueblo en mi vida. ¿Qué quiero guardar de esto?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "es:writing:jA217",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa cómo ha cambiado el tema de la música en su vida. ¿Qué es diferente ahora?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir cómo ha cambiado el tema de la música en mi vida. ¿Qué le diría a un amigo sobre esto?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1609,7 +1609,7 @@
   },
   {
     "id": "es:writing:jA218",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa cómo ha cambiado el tema del sueño en su vida. ¿Qué es diferente ahora?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir cómo ha cambiado el tema del sueño en mi vida. ¿Qué ha cambiado en cómo lo veo?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1801,7 +1801,7 @@
   },
   {
     "id": "es:writing:jA226",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique el tema de los viajes con un ejemplo. ¿Por qué es importante?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar el tema de los viajes con un ejemplo. ¿Qué estoy aprendiendo sobre mí?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1825,7 +1825,7 @@
   },
   {
     "id": "es:writing:jA227",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique el tema de la cultura con un ejemplo. ¿Por qué es importante?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar el tema de la cultura con un ejemplo. ¿Qué quiero soltar?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "es:writing:jA228",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique el tema del voluntariado con un ejemplo. ¿Por qué es importante?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar el tema del voluntariado con un ejemplo. ¿Qué me hizo sonreír?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1921,7 +1921,7 @@
   },
   {
     "id": "es:writing:jA231",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique el tema de los amigos con un ejemplo. ¿Por qué es importante?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar el tema de los amigos con un ejemplo. ¿Cuál es la parte más importante para mí?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "es:writing:jA247",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto? ¿Qué le diría a un amigo sobre esto?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "es:writing:jA248",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto? ¿Qué ha cambiado en cómo lo veo?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2665,7 +2665,7 @@
   },
   {
     "id": "es:writing:jB112",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa cómo ha evolucionado el tema de la salud en su entorno. Dé un ejemplo.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir cómo ha evolucionado el tema de la salud en mi entorno. ¿Qué me hizo sonreír?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2689,7 +2689,7 @@
   },
   {
     "id": "es:writing:jB113",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa cómo ha evolucionado el tema del pueblo en su entorno. Dé un ejemplo.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir cómo ha evolucionado el tema del pueblo en mi entorno. ¿Qué le diría a alguien que siente lo mismo?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2761,7 +2761,7 @@
   },
   {
     "id": "es:writing:jB116",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa cómo ha evolucionado el tema de la música en su entorno. Dé un ejemplo.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir cómo ha evolucionado el tema de la música en mi entorno. ¿Qué quiero guardar de esto?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "es:writing:jB117",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa cómo ha evolucionado el tema del sueño en su entorno. Dé un ejemplo.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir cómo ha evolucionado el tema del sueño en mi entorno. ¿Qué le diría a un amigo sobre esto?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3001,7 +3001,7 @@
   },
   {
     "id": "es:writing:jB126",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique el tema de los viajes y sus consecuencias. ¿Por qué es importante?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar el tema de los viajes y mis consecuencias. ¿Qué estoy aprendiendo sobre mí?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3025,7 +3025,7 @@
   },
   {
     "id": "es:writing:jB127",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique el tema de la cultura y sus consecuencias. ¿Por qué es importante?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar el tema de la cultura y mis consecuencias. ¿Qué quiero soltar?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3049,7 +3049,7 @@
   },
   {
     "id": "es:writing:jB128",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique el tema del voluntariado y sus consecuencias. ¿Por qué es importante?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar el tema del voluntariado y mis consecuencias. ¿Qué me hizo sonreír?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3121,7 +3121,7 @@
   },
   {
     "id": "es:writing:jB131",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique el tema de los amigos y sus consecuencias. ¿Por qué es importante?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar el tema de los amigos y mis consecuencias. ¿Cuál es la parte más importante para mí?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3505,7 +3505,7 @@
   },
   {
     "id": "es:writing:jB147",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto? ¿Qué le diría a un amigo sobre esto?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "es:writing:jB148",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto? ¿Qué ha cambiado en cómo lo veo?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3865,7 +3865,7 @@
   },
   {
     "id": "es:writing:jB212",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa la evolución de la salud y explique qué factores la han influido.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir la evolución de la salud y explique qué factores la han influido. ¿Qué me hizo sonreír?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3889,7 +3889,7 @@
   },
   {
     "id": "es:writing:jB213",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa la evolución del pueblo y explique qué factores la han influido.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir la evolución del pueblo y explique qué factores la han influido. ¿Qué le diría a alguien que siente lo mismo?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3913,7 +3913,7 @@
   },
   {
     "id": "es:writing:jB214",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa el cambio del tiempo. ¿Qué ha permanecido y qué ha cambiado?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir el cambio del tiempo. ¿Qué quiero cambiar la próxima vez?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3937,7 +3937,7 @@
   },
   {
     "id": "es:writing:jB215",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa el cambio de la televisión. ¿Qué ha permanecido y qué ha cambiado?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir el cambio de la televisión. ¿Cuál es la parte más importante para mí?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3961,7 +3961,7 @@
   },
   {
     "id": "es:writing:jB216",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa la evolución de la música y explique qué factores la han influido.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir la evolución de la música y explique qué factores la han influido. ¿Qué quiero guardar de esto?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3985,7 +3985,7 @@
   },
   {
     "id": "es:writing:jB217",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa la evolución del sueño y explique qué factores la han influido.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir la evolución del sueño y explique qué factores la han influido. ¿Qué le diría a un amigo sobre esto?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4033,7 +4033,7 @@
   },
   {
     "id": "es:writing:jB219",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa el cambio del deporte. ¿Qué ha permanecido y qué ha cambiado?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir el cambio del deporte. ¿Qué quiero entender mejor?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4057,7 +4057,7 @@
   },
   {
     "id": "es:writing:jB220",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa el cambio de la amistad. ¿Qué ha permanecido y qué ha cambiado?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir el cambio de la amistad. ¿Qué haría de otra manera?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4225,7 +4225,7 @@
   },
   {
     "id": "es:writing:jB227",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de los viajes y sus consecuencias. ¿Dónde encuentra límites la explicación?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de los viajes y mis consecuencias. ¿Qué quiero soltar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4249,7 +4249,7 @@
   },
   {
     "id": "es:writing:jB228",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de la cultura y sus consecuencias. ¿Dónde encuentra límites la explicación?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de la cultura y mis consecuencias. ¿Qué me hizo sonreír?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4321,7 +4321,7 @@
   },
   {
     "id": "es:writing:jB231",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos del voluntariado y sus consecuencias. ¿Dónde encuentra límites la explicación?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos del voluntariado y mis consecuencias. ¿Cuál es la parte más importante para mí?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4345,7 +4345,7 @@
   },
   {
     "id": "es:writing:jB232",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de los amigos y sus consecuencias. ¿Dónde encuentra límites la explicación?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de los amigos y mis consecuencias. ¿Qué quiero guardar de esto?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -5089,7 +5089,7 @@
   },
   {
     "id": "es:writing:jC113",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa la transformación de la salud y muestre qué fenómenos quedan invisibles para las categorías disponibles.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir la transformación de la salud y muestre qué fenómenos quedan invisibles para las categorías disponibles. ¿Qué le diría a alguien que siente lo mismo?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5113,7 +5113,7 @@
   },
   {
     "id": "es:writing:jC114",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa continuidades y rupturas en el tiempo. ¿Qué pertenece al discurso y qué a la realidad?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir continuidades y rupturas en el tiempo. ¿Qué quiero cambiar la próxima vez?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5137,7 +5137,7 @@
   },
   {
     "id": "es:writing:jC115",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa continuidades y rupturas en la televisión. ¿Qué pertenece al discurso y qué a la realidad?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir continuidades y rupturas en la televisión. ¿Cuál es la parte más importante para mí?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5161,7 +5161,7 @@
   },
   {
     "id": "es:writing:jC116",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa la transformación del pueblo y muestre qué fenómenos quedan invisibles para las categorías disponibles.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir la transformación del pueblo y muestre qué fenómenos quedan invisibles para las categorías disponibles. ¿Qué quiero guardar de esto?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5185,7 +5185,7 @@
   },
   {
     "id": "es:writing:jC117",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa la transformación de la música y muestre qué fenómenos quedan invisibles para las categorías disponibles.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir la transformación de la música y muestre qué fenómenos quedan invisibles para las categorías disponibles. ¿Qué le diría a un amigo sobre esto?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5209,7 +5209,7 @@
   },
   {
     "id": "es:writing:jC118",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa la transformación del sueño y muestre qué fenómenos quedan invisibles para las categorías disponibles.» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir la transformación del sueño y muestre qué fenómenos quedan invisibles para las categorías disponibles. ¿Qué ha cambiado en cómo lo veo?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5233,7 +5233,7 @@
   },
   {
     "id": "es:writing:jC119",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa continuidades y rupturas en el deporte. ¿Qué pertenece al discurso y qué a la realidad?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir continuidades y rupturas en el deporte. ¿Qué quiero entender mejor?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5257,7 +5257,7 @@
   },
   {
     "id": "es:writing:jC120",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa continuidades y rupturas en la amistad. ¿Qué pertenece al discurso y qué a la realidad?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir continuidades y rupturas en la amistad. ¿Qué haría de otra manera?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5449,7 +5449,7 @@
   },
   {
     "id": "es:writing:jC128",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de los viajes y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de los viajes y mis efectos de retroalimentación. ¿Qué me hizo sonreír?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5521,7 +5521,7 @@
   },
   {
     "id": "es:writing:jC131",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de la cultura y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de la cultura y mis efectos de retroalimentación. ¿Cuál es la parte más importante para mí?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5545,7 +5545,7 @@
   },
   {
     "id": "es:writing:jC132",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos del voluntariado y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos del voluntariado y mis efectos de retroalimentación. ¿Qué quiero guardar de esto?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5569,7 +5569,7 @@
   },
   {
     "id": "es:writing:jC133",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de los amigos y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de los amigos y mis efectos de retroalimentación. ¿Qué le diría a un amigo sobre esto?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -6313,7 +6313,7 @@
   },
   {
     "id": "es:writing:jC214",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa las paradojas del tiempo en su sociedad. ¿Cómo coexisten sin resolverse?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir las paradojas del tiempo en mi sociedad. ¿Qué quiero cambiar la próxima vez?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6337,7 +6337,7 @@
   },
   {
     "id": "es:writing:jC215",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa las paradojas de la televisión en su sociedad. ¿Cómo coexisten sin resolverse?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir las paradojas de la televisión en mi sociedad. ¿Cuál es la parte más importante para mí?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6433,7 +6433,7 @@
   },
   {
     "id": "es:writing:jC219",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa las paradojas del deporte en su sociedad. ¿Cómo coexisten sin resolverse?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir las paradojas del deporte en mi sociedad. ¿Qué quiero entender mejor?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6457,7 +6457,7 @@
   },
   {
     "id": "es:writing:jC220",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Describa las paradojas de la amistad en su sociedad. ¿Cómo coexisten sin resolverse?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero describir las paradojas de la amistad en mi sociedad. ¿Qué haría de otra manera?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6625,7 +6625,7 @@
   },
   {
     "id": "es:writing:jC227",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de los viajes y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de los viajes y mis efectos de retroalimentación. ¿Qué quiero soltar?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6649,7 +6649,7 @@
   },
   {
     "id": "es:writing:jC228",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de la cultura y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de la cultura y mis efectos de retroalimentación. ¿Qué me hizo sonreír?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6721,7 +6721,7 @@
   },
   {
     "id": "es:writing:jC231",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos del voluntariado y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos del voluntariado y mis efectos de retroalimentación. ¿Cuál es la parte más importante para mí?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6745,7 +6745,7 @@
   },
   {
     "id": "es:writing:jC232",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Explique los mecanismos de los amigos y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?» ¿Qué me viene a la mente mientras escribo?",
+    "prompt": "Querido diario, quiero explicar los mecanismos de los amigos y mis efectos de retroalimentación. ¿Qué quiero guardar de esto?",
     "level": "C2",
     "curated": true,
     "track": "journal",
