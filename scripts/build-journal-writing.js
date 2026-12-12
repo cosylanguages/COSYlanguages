@@ -64,6 +64,12 @@ const PREFIX = {
     cv: 'Кунсерен ҫырӑвӗ: ',
     br: 'Enskrivadenn deizlevr: '
 };
+const DIARY_OPENERS = [
+    'Dear diary', 'Cher journal', 'Caro diario', 'Дорогой дневник',
+    'Αγαπημένο μου ημερολόγιο', 'Liebes Tagebuch', 'Querido diario',
+    'Querido diário', 'Սիրելի օրագիր', 'ძვირფასო დღიურო',
+    'Көндәлек', 'Кунсерен ҫырӑвӗ', 'Deizlevr'
+];
 const FOLLOW_PREFIX = {
     en: 'In your journal: ',
     fr: 'Dans votre journal : ',
@@ -162,6 +168,7 @@ function sourcePool(lang, level, slot) {
 
 function buildLanguage(lang) {
     const existing = read(lang, 'journal');
+    const existingById = new Map(existing.map((card) => [card.id, card]));
     const templateByLevel = new Map();
     for (const card of existing) {
         if (!templateByLevel.has(card.level)) templateByLevel.set(card.level, card);
@@ -210,12 +217,14 @@ function buildLanguage(lang) {
         selected.forEach(({ source, prompt }, index) => {
             const id = levelId(lang, level, index);
             if (level === 'A1' && A1_JOURNAL_OVERRIDES[id]) prompt = A1_JOURNAL_OVERRIDES[id];
+            const previous = existingById.get(id);
+            const keepDiary = previous && DIARY_OPENERS.some((opener) => String(previous.prompt || '').startsWith(opener));
             const followUps = Array.isArray(source.follow_ups) && source.follow_ups.length === 3
                 ? source.follow_ups.map((question) => withPrefix(question, FOLLOW_PREFIX[lang]))
                 : template.follow_ups;
             out.push({
                 id,
-                prompt,
+                prompt: keepDiary ? previous.prompt : prompt,
                 level,
                 curated: true,
                 track: 'journal',
@@ -227,7 +236,9 @@ function buildLanguage(lang) {
                 word_max: template.word_max,
                 write_minutes: template.write_minutes,
                 checklist: template.checklist.slice(),
-                follow_ups: followUps
+                follow_ups: keepDiary && Array.isArray(previous.follow_ups) && previous.follow_ups.length === 3
+                    ? previous.follow_ups.slice()
+                    : followUps
             });
         });
     }

@@ -1133,6 +1133,16 @@
             }
         }
 
+        journalDate() {
+            const date = new Date();
+            const options = { weekday: 'long', day: 'numeric', month: 'long' };
+            try {
+                return new Intl.DateTimeFormat(this.lang, options).format(date);
+            } catch (error) {
+                return new Intl.DateTimeFormat('en', options).format(date);
+            }
+        }
+
         renderContent() {
             this.tabs.forEach(tab => {
                 const panel = this.container.querySelector(`#${this.uniqueId}_panel_${tab.id}`);
@@ -1173,6 +1183,8 @@
                 // Speaking keeps general/exam; A1 and the general-only languages have no exam.
                 const isWritingTab = tab.id === 'writing';
                 const activeTrack = isWritingTab ? this.writingTrackForLevel() : this.track;
+                const isJournal = isWritingTab && activeTrack === 'journal';
+                panel.classList?.toggle?.('daily-strip-journal', isJournal);
                 const showTrackBar = isWritingTab
                     || (tab.id === 'speaking'
                         && normalizeBand(this.selectedLevel) !== 'a1'
@@ -1211,19 +1223,19 @@
                 // General-course cards practise the skill for its own sake: show the activity instead of an exam.
                 if (isSpeaking && !item.exam && item.activity && normalizeBand(this.selectedLevel) !== 'a1') chips.push(`<span class="daily-strip-chip daily-strip-chip-activity">${activityIcon(item.activity)} ${this.escapeHTML(this.activityLabel(ACTIVITY_LABELS, 'strip_activity_', item.activity))}</span>`);
                 if (isSpeaking && item.speakSeconds) chips.push(`<span class="daily-strip-chip">${icon('speak')} ${this.escapeHTML(chrome.speak)} ${this.escapeHTML(formatDuration(item.speakSeconds))}</span>`);
-                if (isWriting && (item.wordMin || item.wordMax)) {
+                if (isWriting && !isJournal && (item.wordMin || item.wordMax)) {
                     const target = item.wordMin && item.wordMax
                         ? `${item.wordMin}-${item.wordMax} ${chrome.words}`
                         : `${item.wordMin || item.wordMax}+ ${chrome.words}`;
                     chips.push(`<span class="daily-strip-chip">${icon('write')} ${this.escapeHTML(target)}</span>`);
                 }
-                if (isWriting && item.writeMinutes) chips.push(`<span class="daily-strip-chip">${icon('clock')} ${this.escapeHTML(item.writeMinutes)} min</span>`);
+                if (isWriting && !isJournal && item.writeMinutes) chips.push(`<span class="daily-strip-chip">${icon('clock')} ${this.escapeHTML(item.writeMinutes)} min</span>`);
                 const chipsHTML = chips.length ? `<div class="daily-strip-chips">${chips.join('')}</div>` : '';
 
                 // Both prompt tabs can carry follow-ups: speaking answers them aloud, writing uses them after writing.
                 const followUpsHTML = (isSpeaking || isWriting) && item.followUps.length ? `
                     <div class="daily-strip-followups">
-                        <span class="daily-strip-followups-label">${this.escapeHTML(chrome.followUps)}</span>
+                        <span class="daily-strip-followups-label">${this.escapeHTML(isJournal ? t('strip_journal_keep_writing', 'If you want to keep writing') : chrome.followUps)}</span>
                         <ul class="daily-strip-followups-list">
                             ${item.followUps.map(q => `<li>${this.escapeHTML(q)}</li>`).join('')}
                         </ul>
@@ -1259,6 +1271,7 @@
                     ${trackNoteHTML}
                     ${chipsHTML}
                     <div class="daily-strip-content-main" lang="${this.lang}">
+                        ${isJournal ? `<p class="daily-strip-journal-date">${this.escapeHTML(this.journalDate())}</p>` : ''}
                         <p class="daily-strip-prompt">${this.escapeHTML(item.text)}</p>
                         ${revealHTML}
                         ${answerBlockHTML}
