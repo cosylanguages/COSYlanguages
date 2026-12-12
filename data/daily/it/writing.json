@@ -9546,7 +9546,7 @@
   },
   {
     "id": "it:writing:c1e1",
-    "prompt": "Scrivi un saggio sulla vita professionale. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: il lavoro è ancora un luogo di identità o è diventato solo un contratto? Confronta le prospettive e prendi posizione.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9570,7 +9570,7 @@
   },
   {
     "id": "it:writing:c1e2",
-    "prompt": "Scrivi una lettera formale argomentata sugli studi universitari. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al rettore una lettera argomentata per riformare l'orientamento universitario. Anticipa l'obiezione dei costi e rispondi.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9594,7 +9594,7 @@
   },
   {
     "id": "it:writing:c1e3",
-    "prompt": "Scrivi un articolo di fondo sulla salute quotidiana. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sulla prevenzione sanitaria. Distingui i dati dalle opinioni e prendi posizione.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9618,7 +9618,7 @@
   },
   {
     "id": "it:writing:c1e4",
-    "prompt": "Scrivi una relazione analitica sull'alimentazione. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sull'educazione alimentare nelle scuole. Formula una diagnosi, due scenari e raccomandazioni ordinate per urgenza.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9642,7 +9642,7 @@
   },
   {
     "id": "it:writing:c1e5",
-    "prompt": "Scrivi un saggio sullo sport e la salute. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: lo sport è davvero un diritto per tutti? Confronta le prospettive e costruisci una problematica personale.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9666,7 +9666,7 @@
   },
   {
     "id": "it:writing:c1e6",
-    "prompt": "Scrivi una lettera formale argomentata sui viaggi. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al ministro dei trasporti una lettera argomentata per rendere i viaggi sostenibili. Rispondi all'obiezione dei costi.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9690,7 +9690,7 @@
   },
   {
     "id": "it:writing:c1e7",
-    "prompt": "Scrivi un articolo di fondo sul turismo. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sul turismo che trasforma i centri storici. Distingui fatti, interpretazioni e posizioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9714,7 +9714,7 @@
   },
   {
     "id": "it:writing:c1e8",
-    "prompt": "Scrivi una relazione analitica sull'ambiente. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sulla qualità dell'aria nelle città. Formula una diagnosi, due scenari e raccomandazioni gerarchizzate.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9762,7 +9762,7 @@
   },
   {
     "id": "it:writing:c1e10",
-    "prompt": "Scrivi una lettera formale argomentata sui trasporti. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al sindaco una lettera argomentata per una tariffa unica dei trasporti. Anticipa le critiche e rispondi.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9786,7 +9786,7 @@
   },
   {
     "id": "it:writing:c1e11",
-    "prompt": "Scrivi un articolo di fondo sulla tecnologia. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sull'automazione e il lavoro. Distingui i fatti dalle previsioni e prendi posizione.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9810,7 +9810,7 @@
   },
   {
     "id": "it:writing:c1e12",
-    "prompt": "Scrivi una relazione analitica sui social network. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sull'impatto dei social sulla salute mentale dei giovani. Diagnosi, scenari e raccomandazioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9834,7 +9834,7 @@
   },
   {
     "id": "it:writing:c1e13",
-    "prompt": "Scrivi un saggio sulla vita online. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: la vita online ha reso le relazioni più superficiali? Confronta più prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9858,7 +9858,7 @@
   },
   {
     "id": "it:writing:c1e14",
-    "prompt": "Scrivi una lettera formale argomentata sui media. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al garante dell'editoria una lettera argomentata per finanziare il giornalismo locale. Rispondi all'obiezione della libertà di mercato.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9882,7 +9882,7 @@
   },
   {
     "id": "it:writing:c1e15",
-    "prompt": "Scrivi un articolo di fondo sulla cultura. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sui musei gratuiti. Distingui i dati dagli argomenti e prendi posizione.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9906,7 +9906,7 @@
   },
   {
     "id": "it:writing:c1e16",
-    "prompt": "Scrivi una relazione analitica sulla musica. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sul sostegno pubblico alla musica dal vivo. Diagnosi, scenari e raccomandazioni ordinate.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9930,7 +9930,7 @@
   },
   {
     "id": "it:writing:c1e17",
-    "prompt": "Scrivi un saggio sul cinema. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: il cinema italiano deve scegliere tra pubblico e mercato? Confronta le prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -9954,7 +9954,7 @@
   },
   {
     "id": "it:writing:c1e18",
-    "prompt": "Scrivi una lettera formale argomentata sulla lettura. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al ministero della cultura una lettera argomentata per aprire le biblioteche la sera. Anticipa le obiezioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10002,7 +10002,7 @@
   },
   {
     "id": "it:writing:c1e20",
-    "prompt": "Scrivi una relazione analitica sul volontariato. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sul calo del volontariato giovanile. Diagnosi, scenari e raccomandazioni gerarchizzate.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10026,7 +10026,7 @@
   },
   {
     "id": "it:writing:c1e21",
-    "prompt": "Scrivi un saggio sulla vita associativa. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: i quartieri possono essere una scuola di democrazia? Confronta più prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10050,7 +10050,7 @@
   },
   {
     "id": "it:writing:c1e22",
-    "prompt": "Scrivi una lettera formale argomentata sulla famiglia. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al comune una lettera argomentata per più servizi all'infanzia. Rispondi all'obiezione della spesa pubblica.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10074,7 +10074,7 @@
   },
   {
     "id": "it:writing:c1e23",
-    "prompt": "Scrivi un articolo di fondo sugli amici. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sull'amicizia nell'era dei social. Distingui i luoghi comuni dai dati.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10098,7 +10098,7 @@
   },
   {
     "id": "it:writing:c1e24",
-    "prompt": "Scrivi una relazione analitica sulla casa. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sull'emergenza abitativa nelle città. Diagnosi, scenari e raccomandazioni ordinate.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10122,7 +10122,7 @@
   },
   {
     "id": "it:writing:c1e25",
-    "prompt": "Scrivi un saggio sulla città. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: la città deve crescere o rigenerarsi? Confronta le prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10146,7 +10146,7 @@
   },
   {
     "id": "it:writing:c1e26",
-    "prompt": "Scrivi una lettera formale argomentata sulla campagna. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al ministero dell'agricoltura una lettera argomentata per i servizi nelle aree interne. Anticipa le critiche.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10170,7 +10170,7 @@
   },
   {
     "id": "it:writing:c1e27",
-    "prompt": "Scrivi un articolo di fondo sui soldi. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sull'educazione finanziaria. Distingui i fatti dalle opinioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10194,7 +10194,7 @@
   },
   {
     "id": "it:writing:c1e28",
-    "prompt": "Scrivi una relazione analitica sul lavoro. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sullo stress da lavoro: quali cause sono individuali e quali organizzative? Raccomanda due interventi.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10218,7 +10218,7 @@
   },
   {
     "id": "it:writing:c1e29",
-    "prompt": "Scrivi un saggio sulla disoccupazione. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: la disoccupazione è un problema individuale o strutturale? Confronta le prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10242,7 +10242,7 @@
   },
   {
     "id": "it:writing:c1e30",
-    "prompt": "Scrivi una lettera formale argomentata sulla formazione. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al ministero dell'istruzione una lettera argomentata per i corsi serali. Rispondi all'obiezione dei costi.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10266,7 +10266,7 @@
   },
   {
     "id": "it:writing:c1e31",
-    "prompt": "Scrivi un articolo di fondo sulla scuola. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sulle classi troppo numerose. Distingui i dati dalle prese di posizione.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10290,7 +10290,7 @@
   },
   {
     "id": "it:writing:c1e32",
-    "prompt": "Scrivi una relazione analitica sulle lingue. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sull'insegnamento delle lingue: perché molti studenti non raggiungono un livello utile? Raccomanda due misure.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10314,7 +10314,7 @@
   },
   {
     "id": "it:writing:c1e33",
-    "prompt": "Scrivi un saggio sull'immigrazione. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: l'immigrazione è un'opportunità o una sfida per i quartieri? Confronta le prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10338,7 +10338,7 @@
   },
   {
     "id": "it:writing:c1e34",
-    "prompt": "Scrivi una lettera formale argomentata sulla diversità. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al comune una lettera argomentata per un servizio di mediazione culturale. Anticipa le obiezioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10362,7 +10362,7 @@
   },
   {
     "id": "it:writing:c1e35",
-    "prompt": "Scrivi un articolo di fondo sulle tradizioni. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sulle tradizioni che scompaiono. Distingui la nostalgia dai fatti.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10386,7 +10386,7 @@
   },
   {
     "id": "it:writing:c1e36",
-    "prompt": "Scrivi una relazione analitica sulle feste. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sulle feste locali e il loro impatto economico. Diagnosi, scenari e raccomandazioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10410,7 +10410,7 @@
   },
   {
     "id": "it:writing:c1e37",
-    "prompt": "Scrivi un saggio sulla gastronomia. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: la cucina tipica può sopravvivere alla globalizzazione? Confronta le prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10434,7 +10434,7 @@
   },
   {
     "id": "it:writing:c1e38",
-    "prompt": "Scrivi una lettera formale argomentata sul clima. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al ministero dell'ambiente una lettera argomentata per più alberi nelle città. Rispondi alle critiche.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10458,7 +10458,7 @@
   },
   {
     "id": "it:writing:c1e39",
-    "prompt": "Scrivi un articolo di fondo sull'energia. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sulle bollette energetiche. Distingui i dati dalle opinioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10482,7 +10482,7 @@
   },
   {
     "id": "it:writing:c1e40",
-    "prompt": "Scrivi una relazione analitica sull'inquinamento. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sull'inquinamento dei fiumi: chi sono i responsabili e quali controlli mancano?",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10506,7 +10506,7 @@
   },
   {
     "id": "it:writing:c1e41",
-    "prompt": "Scrivi un saggio sulla mobilità. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: le città devono rinunciare all'auto privata? Confronta le prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10530,7 +10530,7 @@
   },
   {
     "id": "it:writing:c1e42",
-    "prompt": "Scrivi una lettera formale argomentata sul digitale. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al garante della privacy una lettera argomentata per controllare le app. Anticipa le obiezioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10554,7 +10554,7 @@
   },
   {
     "id": "it:writing:c1e43",
-    "prompt": "Scrivi un articolo di fondo sulla pubblicità. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sulla pubblicità rivolta ai minori. Distingui i fatti dalle posizioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10578,7 +10578,7 @@
   },
   {
     "id": "it:writing:c1e44",
-    "prompt": "Scrivi una relazione analitica sul consumo. Formula una diagnosi, scenari e raccomandazioni gerarchizzate.",
+    "prompt": "Scrivi una relazione sullo spreco alimentare. Diagnosi, scenari e raccomandazioni ordinate.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10602,7 +10602,7 @@
   },
   {
     "id": "it:writing:c1e45",
-    "prompt": "Scrivi un saggio sul tempo libero. Confronta più prospettive e costruisci una problematica personale.",
+    "prompt": "Scrivi un saggio: il tempo libero è diventato un'altra forma di lavoro? Confronta le prospettive.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10626,7 +10626,7 @@
   },
   {
     "id": "it:writing:c1e46",
-    "prompt": "Scrivi una lettera formale argomentata sul sonno. Affronta un'obiezione prevedibile e rispondi.",
+    "prompt": "Scrivi al condominio una lettera argomentata per regole sul rumore notturno. Rispondi alle obiezioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10650,7 +10650,7 @@
   },
   {
     "id": "it:writing:c1e47",
-    "prompt": "Scrivi un articolo di fondo sullo stress. Distingui fatti, interpretazioni e prese di posizione.",
+    "prompt": "Scrivi un articolo di fondo sullo stress degli studenti. Distingui i dati dalle opinioni.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10674,7 +10674,7 @@
   },
   {
     "id": "it:writing:c1g1",
-    "prompt": "Descrivi l'evoluzione della vita professionale distinguendo le tendenze profonde dai fenomeni di superficie.",
+    "prompt": "Analizza l'evoluzione del lavoro nella tua regione: quali tendenze sono profonde e quali solo di superficie?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10697,7 +10697,7 @@
   },
   {
     "id": "it:writing:c1g2",
-    "prompt": "Racconta un episodio legato agli studi universitari che ha modificato le tue certezze. Quale sfumatura ne hai tratto?",
+    "prompt": "Racconta la lezione universitaria che ti ha fatto dubitare di una certezza. Cosa hai capito dopo?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10720,7 +10720,7 @@
   },
   {
     "id": "it:writing:c1g3",
-    "prompt": "Scrivi una nota di analisi sulla salute quotidiana. Presenta i problemi, le incertezze e i punti di disaccordo.",
+    "prompt": "Scrivi una nota di analisi sulla prevenzione sanitaria: problemi, incertezze e punti di disaccordo.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10743,7 +10743,7 @@
   },
   {
     "id": "it:writing:c1g4",
-    "prompt": "Scrivi un testo persuasivo equilibrato sull'alimentazione. Rafforza la tesi integrando la migliore obiezione.",
+    "prompt": "Scrivi un testo persuasivo equilibrato sul cibo locale. Integra la migliore obiezione alla tua tesi.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10766,7 +10766,7 @@
   },
   {
     "id": "it:writing:c1g5",
-    "prompt": "Spiega i meccanismi dello sport e la salute e i loro effetti sistemici. Mostra i limiti della spiegazione.",
+    "prompt": "Spiega come sport e salute si condizionano a vicenda. Mostra i limiti di una spiegazione lineare.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10789,7 +10789,7 @@
   },
   {
     "id": "it:writing:c1g6",
-    "prompt": "Scrivi un protocollo di valutazione per i viaggi. Definisci criteri, indicatori e rischi.",
+    "prompt": "Scrivi un protocollo per valutare un progetto di turismo sostenibile: criteri, indicatori e rischi.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10812,7 +10812,7 @@
   },
   {
     "id": "it:writing:c1g7",
-    "prompt": "Sintetizza un dibattito sul turismo restituendo i disaccordi senza caricaturizzarli.",
+    "prompt": "Sintetizza un dibattito sul turismo di massa senza caricaturizzare le posizioni.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10835,7 +10835,7 @@
   },
   {
     "id": "it:writing:c1g8",
-    "prompt": "Scrivi una recensione di fondo sull'ambiente. Colloca il tuo giudizio rispetto alle posizioni esistenti.",
+    "prompt": "Recensisci un progetto ambientale: quali risultati sono documentati e quali solo promessi?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10881,7 +10881,7 @@
   },
   {
     "id": "it:writing:c1g10",
-    "prompt": "Scrivi un messaggio formale sui trasporti. Giustifica una richiesta anticipando le riserve.",
+    "prompt": "Scrivi al comune per chiedere più corse serali. Giustifica la richiesta anticipando le riserve.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10904,7 +10904,7 @@
   },
   {
     "id": "it:writing:c1g11",
-    "prompt": "Scrivi una scena in cui due personaggi scoprono che il loro disaccordo sulla tecnologia nasce da un malinteso. Mostra lo spostamento.",
+    "prompt": "Scrivi una scena in cui due personaggi non riescono a capirsi sulla tecnologia. Non risolvere il conflitto.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10927,7 +10927,7 @@
   },
   {
     "id": "it:writing:c1g12",
-    "prompt": "Scrivi una pagina di diario sull'evoluzione del tuo pensiero sui social network. Quale idea hai abbandonato?",
+    "prompt": "Nel diario racconta il giorno in cui hai cambiato idea sui social. Cosa ti ha fatto riflettere?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10950,7 +10950,7 @@
   },
   {
     "id": "it:writing:c1g13",
-    "prompt": "Descrivi l'evoluzione della vita online distinguendo le tendenze profonde dai fenomeni di superficie.",
+    "prompt": "Quali cambiamenti della vita online sono strutturali e quali solo mode passeggere? Argomenta.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10973,7 +10973,7 @@
   },
   {
     "id": "it:writing:c1g14",
-    "prompt": "Racconta un episodio legato ai media che ha modificato le tue certezze. Quale sfumatura ne hai tratto?",
+    "prompt": "Racconta una notizia che ti ha fatto dubitare di un giornale. Quale dettaglio ti ha convinto?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10996,7 +10996,7 @@
   },
   {
     "id": "it:writing:c1g15",
-    "prompt": "Scrivi una nota di analisi sulla cultura. Presenta i problemi, le incertezze e i punti di disaccordo.",
+    "prompt": "Scrivi una nota di analisi sulla cultura locale: problemi, incertezze e punti di disaccordo.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11019,7 +11019,7 @@
   },
   {
     "id": "it:writing:c1g16",
-    "prompt": "Scrivi un testo persuasivo equilibrato sulla musica. Rafforza la tesi integrando la migliore obiezione.",
+    "prompt": "Scrivi un testo persuasivo equilibrato sul finanziamento della musica. Integra la migliore obiezione.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11042,7 +11042,7 @@
   },
   {
     "id": "it:writing:c1g17",
-    "prompt": "Spiega i meccanismi del cinema e i loro effetti sistemici. Mostra i limiti della spiegazione.",
+    "prompt": "Spiega come il cinema costruisce consenso e quali effetti produce nel tempo. Mostra i limiti.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11065,7 +11065,7 @@
   },
   {
     "id": "it:writing:c1g18",
-    "prompt": "Scrivi un protocollo di valutazione per la lettura. Definisci criteri, indicatori e rischi.",
+    "prompt": "Scrivi un protocollo per valutare un programma di lettura: criteri, indicatori e rischi.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11088,7 +11088,7 @@
   },
   {
     "id": "it:writing:c1g19",
-    "prompt": "Sintetizza un dibattito sulle attività del tempo libero restituendo i disaccordi senza caricaturizzarli.",
+    "prompt": "Sintetizza un dibattito sulle attività del tempo libero: quali disaccordi restano anche dopo i dati?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11111,7 +11111,7 @@
   },
   {
     "id": "it:writing:c1g20",
-    "prompt": "Scrivi una recensione di fondo sul volontariato. Colloca il tuo giudizio rispetto alle posizioni esistenti.",
+    "prompt": "Recensisci un progetto di volontariato: chi ne beneficia davvero e chi resta escluso?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11157,7 +11157,7 @@
   },
   {
     "id": "it:writing:c1g22",
-    "prompt": "Scrivi un messaggio formale sulla famiglia. Giustifica una richiesta anticipando le riserve.",
+    "prompt": "Scrivi al comune per chiedere più spazi per le famiglie. Giustifica la richiesta anticipando le riserve.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11180,7 +11180,7 @@
   },
   {
     "id": "it:writing:c1g23",
-    "prompt": "Scrivi una scena in cui due personaggi scoprono che il loro disaccordo sugli amici nasce da un malinteso. Mostra lo spostamento.",
+    "prompt": "Scrivi una scena in cui due amici scoprono che il loro disaccordo nasce da un malinteso.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11203,7 +11203,7 @@
   },
   {
     "id": "it:writing:c1g24",
-    "prompt": "Scrivi una pagina di diario sull'evoluzione del tuo pensiero sulla casa. Quale idea hai abbandonato?",
+    "prompt": "Nel diario racconta il trasloco che ti ha cambiato il modo di vedere la casa. Cosa hai provato?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11226,7 +11226,7 @@
   },
   {
     "id": "it:writing:c1g25",
-    "prompt": "Descrivi l'evoluzione della città distinguendo le tendenze profonde dai fenomeni di superficie.",
+    "prompt": "Quali trasformazioni della tua città sono irreversibili e quali potrebbero invertirsi? Spiega.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11249,7 +11249,7 @@
   },
   {
     "id": "it:writing:c1g26",
-    "prompt": "Racconta un episodio legato alla campagna che ha modificato le tue certezze. Quale sfumatura ne hai tratto?",
+    "prompt": "Perché in campagna il senso di comunità cambia? Parti da un episodio concreto.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11272,7 +11272,7 @@
   },
   {
     "id": "it:writing:c1g27",
-    "prompt": "Scrivi una nota di analisi sui soldi. Presenta i problemi, le incertezze e i punti di disaccordo.",
+    "prompt": "Scrivi una nota di analisi sul rapporto con i soldi: problemi, incertezze e punti di disaccordo.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11295,7 +11295,7 @@
   },
   {
     "id": "it:writing:c1g28",
-    "prompt": "Scrivi un testo persuasivo equilibrato sul lavoro. Rafforza la tesi integrando la migliore obiezione.",
+    "prompt": "Scrivi un testo persuasivo sulla settimana di quattro giorni. Integra l'obiezione più forte.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11318,7 +11318,7 @@
   },
   {
     "id": "it:writing:c1g29",
-    "prompt": "Spiega i meccanismi della disoccupazione e i loro effetti sistemici. Mostra i limiti della spiegazione.",
+    "prompt": "Spiega i meccanismi della disoccupazione giovanile e i loro effetti sistemici. Mostra i limiti.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11341,7 +11341,7 @@
   },
   {
     "id": "it:writing:c1g30",
-    "prompt": "Scrivi un protocollo di valutazione per la formazione. Definisci criteri, indicatori e rischi.",
+    "prompt": "Scrivi un protocollo per valutare un corso per adulti: criteri, indicatori e rischi.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11364,7 +11364,7 @@
   },
   {
     "id": "it:writing:c1g31",
-    "prompt": "Sintetizza un dibattito sulla scuola restituendo i disaccordi senza caricaturizzarli.",
+    "prompt": "Sintetizza un dibattito sulla scuola a tempo pieno senza caricaturizzare le posizioni.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11387,7 +11387,7 @@
   },
   {
     "id": "it:writing:c1g32",
-    "prompt": "Scrivi una recensione di fondo sulle lingue. Colloca il tuo giudizio rispetto alle posizioni esistenti.",
+    "prompt": "Scrivi una recensione di fondo su un metodo per imparare le lingue. Colloca il tuo giudizio.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11433,7 +11433,7 @@
   },
   {
     "id": "it:writing:c1g34",
-    "prompt": "Scrivi un messaggio formale sulla diversità. Giustifica una richiesta anticipando le riserve.",
+    "prompt": "Scrivi al comune per un festival delle culture: spiega chi coinvolge e come eviti una vetrina superficiale.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11456,7 +11456,7 @@
   },
   {
     "id": "it:writing:c1g35",
-    "prompt": "Scrivi una scena in cui due personaggi scoprono che il loro disaccordo sulle tradizioni nasce da un malinteso. Mostra lo spostamento.",
+    "prompt": "Scrivi una scena in cui due generazioni litigano su una tradizione. Mostra che il disaccordo non è solo un malinteso.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11479,7 +11479,7 @@
   },
   {
     "id": "it:writing:c1g36",
-    "prompt": "Scrivi una pagina di diario sull'evoluzione del tuo pensiero sulle feste. Quale idea hai abbandonato?",
+    "prompt": "Nel diario racconta una festa che non è andata come speravi. Cosa hai scoperto su di te?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11502,7 +11502,7 @@
   },
   {
     "id": "it:writing:c1g37",
-    "prompt": "Descrivi l'evoluzione della gastronomia distinguendo le tendenze profonde dai fenomeni di superficie.",
+    "prompt": "Quali cambiamenti della gastronomia sono profondi e quali solo commerciali? Argomenta.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11525,7 +11525,7 @@
   },
   {
     "id": "it:writing:c1g38",
-    "prompt": "Racconta un episodio legato al clima che ha modificato le tue certezze. Quale sfumatura ne hai tratto?",
+    "prompt": "Racconta un evento climatico che ti ha fatto dubitare di una convinzione. Cosa hai visto di diverso?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11548,7 +11548,7 @@
   },
   {
     "id": "it:writing:c1g39",
-    "prompt": "Scrivi una nota di analisi sull'energia. Presenta i problemi, le incertezze e i punti di disaccordo.",
+    "prompt": "Scrivi una nota di analisi sull'energia: problemi, incertezze e punti di disaccordo.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11571,7 +11571,7 @@
   },
   {
     "id": "it:writing:c1g40",
-    "prompt": "Scrivi un testo persuasivo equilibrato sull'inquinamento. Rafforza la tesi integrando la migliore obiezione.",
+    "prompt": "Scrivi un testo persuasivo sulla chiusura del centro alle auto. Integra l'obiezione più forte.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11594,7 +11594,7 @@
   },
   {
     "id": "it:writing:c1g41",
-    "prompt": "Spiega i meccanismi della mobilità e i loro effetti sistemici. Mostra i limiti della spiegazione.",
+    "prompt": "Spiega come la mobilità organizza le disuguaglianze urbane. Mostra i limiti della spiegazione.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11617,7 +11617,7 @@
   },
   {
     "id": "it:writing:c1g42",
-    "prompt": "Scrivi un protocollo di valutazione per il digitale. Definisci criteri, indicatori e rischi.",
+    "prompt": "Scrivi un protocollo per valutare un'app per la privacy: criteri, indicatori e rischi.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11640,7 +11640,7 @@
   },
   {
     "id": "it:writing:c1g43",
-    "prompt": "Sintetizza un dibattito sulla pubblicità restituendo i disaccordi senza caricaturizzarli.",
+    "prompt": "Sintetizza un dibattito sulla pubblicità senza caricaturizzare le posizioni.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11663,7 +11663,7 @@
   },
   {
     "id": "it:writing:c1g44",
-    "prompt": "Scrivi una recensione di fondo sul consumo. Colloca il tuo giudizio rispetto alle posizioni esistenti.",
+    "prompt": "Scrivi una recensione di fondo su un'iniziativa contro lo spreco. Colloca il tuo giudizio.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11709,7 +11709,7 @@
   },
   {
     "id": "it:writing:c1g46",
-    "prompt": "Scrivi un messaggio formale sul sonno. Giustifica una richiesta anticipando le riserve.",
+    "prompt": "Scrivi al condominio per chiedere più silenzio notturno. Giustifica la richiesta anticipando le riserve.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11732,7 +11732,7 @@
   },
   {
     "id": "it:writing:c1g47",
-    "prompt": "Scrivi una scena in cui due personaggi scoprono che il loro disaccordo sullo stress nasce da un malinteso. Mostra lo spostamento.",
+    "prompt": "Scrivi una scena in cui due colleghi litigano sullo stress. Mostra che il disaccordo non è solo un malinteso.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11755,7 +11755,7 @@
   },
   {
     "id": "it:writing:c1g48",
-    "prompt": "Scrivi una pagina di diario sull'evoluzione del tuo pensiero sulla solidarietà. Quale idea hai abbandonato?",
+    "prompt": "Nel diario racconta un aiuto ricevuto da uno sconosciuto. Cosa hai imparato?",
     "level": "C1",
     "curated": true,
     "track": "general",

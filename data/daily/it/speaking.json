@@ -7317,7 +7317,7 @@
   },
   {
     "id": "it:speaking:c1e1",
-    "prompt": "In che misura il tema della vita professionale rivela le tensioni della nostra società?",
+    "prompt": "In che modo il lavoro oggi riflette le disuguaglianze della società? Porta due esempi.",
     "topic": "la vita professionale",
     "level": "C1",
     "curated": true,
@@ -7371,7 +7371,7 @@
   },
   {
     "id": "it:speaking:c1e4",
-    "prompt": "Come articoleresti le dimensioni individuali e collettive dell'alimentazione?",
+    "prompt": "Come si intrecciano scelte individuali e responsabilità collettive nell'alimentazione? Spiega.",
     "topic": "l'alimentazione",
     "level": "C1",
     "curated": true,
@@ -7407,7 +7407,7 @@
   },
   {
     "id": "it:speaking:c1e6",
-    "prompt": "In che misura il tema dei viaggi rivela le tensioni della nostra società?",
+    "prompt": "Quali tensioni sociali emergono dal modo in cui viaggiamo? Fai un esempio.",
     "topic": "i viaggi",
     "level": "C1",
     "curated": true,
@@ -7425,7 +7425,7 @@
   },
   {
     "id": "it:speaking:c1e7",
-    "prompt": "Valuta gli argomenti a favore e contro il turismo, poi difendi una posizione personale.",
+    "prompt": "Valuta i pro e i contro del turismo di massa, poi difendi una posizione personale.",
     "topic": "il turismo",
     "level": "C1",
     "curated": true,
@@ -7443,7 +7443,7 @@
   },
   {
     "id": "it:speaking:c1e8",
-    "prompt": "Quali contraddizioni interne può rivelare il tema dell'ambiente?",
+    "prompt": "Quali contraddizioni nasconde la lotta per l'ambiente? Spiega con un esempio.",
     "topic": "l'ambiente",
     "level": "C1",
     "curated": true,
@@ -7479,7 +7479,7 @@
   },
   {
     "id": "it:speaking:c1e10",
-    "prompt": "Quali condizioni servirebbero perché il tema dei trasporti diventi un motore di cambiamento?",
+    "prompt": "Quale condizione politica farebbe decollare i trasporti pubblici? Spiega con un esempio.",
     "topic": "i trasporti",
     "level": "C1",
     "curated": true,
@@ -7497,7 +7497,7 @@
   },
   {
     "id": "it:speaking:c1e11",
-    "prompt": "In che misura il tema della tecnologia rivela le tensioni della nostra società?",
+    "prompt": "In che modo la tecnologia riflette i conflitti della società? Porta due esempi.",
     "topic": "la tecnologia",
     "level": "C1",
     "curated": true,
@@ -7515,7 +7515,7 @@
   },
   {
     "id": "it:speaking:c1e12",
-    "prompt": "Valuta gli argomenti a favore e contro i social network, poi difendi una posizione personale.",
+    "prompt": "I social network: più voce per tutti o più rumore? Valuta e prendi posizione.",
     "topic": "i social network",
     "level": "C1",
     "curated": true,
@@ -7551,7 +7551,7 @@
   },
   {
     "id": "it:speaking:c1e14",
-    "prompt": "Come articoleresti le dimensioni individuali e collettive dei media?",
+    "prompt": "Come si intrecciano libertà individuale e potere dei media? Spiega.",
     "topic": "i media",
     "level": "C1",
     "curated": true,
@@ -7569,7 +7569,7 @@
   },
   {
     "id": "it:speaking:c1e15",
-    "prompt": "Quali condizioni servirebbero perché il tema della cultura diventi un motore di cambiamento?",
+    "prompt": "Che cosa serve perché la cultura diventi un diritto e non un lusso? Spiega.",
     "topic": "la cultura",
     "level": "C1",
     "curated": true,
@@ -7587,7 +7587,7 @@
   },
   {
     "id": "it:speaking:c1e16",
-    "prompt": "In che misura il tema della musica rivela le tensioni della nostra società?",
+    "prompt": "La musica oggi unisce o divide? Analizza una tensione concreta.",
     "topic": "la musica",
     "level": "C1",
     "curated": true,
@@ -7605,7 +7605,7 @@
   },
   {
     "id": "it:speaking:c1e17",
-    "prompt": "Valuta gli argomenti a favore e contro il cinema, poi difendi una posizione personale.",
+    "prompt": "Il cinema vive una crisi creativa o solo distributiva? Argomenta.",
     "topic": "il cinema",
     "level": "C1",
     "curated": true,
@@ -7623,7 +7623,7 @@
   },
   {
     "id": "it:speaking:c1e18",
-    "prompt": "Quali contraddizioni interne può rivelare il tema della lettura?",
+    "prompt": "Quali contraddizioni nasconde la crisi della lettura? Spiega.",
     "topic": "la lettura",
     "level": "C1",
     "curated": true,
@@ -7659,7 +7659,7 @@
   },
   {
     "id": "it:speaking:c1e20",
-    "prompt": "Quali condizioni servirebbero perché il tema del volontariato diventi un motore di cambiamento?",
+    "prompt": "A quali condizioni il volontariato può diventare un motore di cambiamento? Spiega.",
     "topic": "il volontariato",
     "level": "C1",
     "curated": true,
@@ -7677,7 +7677,7 @@
   },
   {
     "id": "it:speaking:c1e21",
-    "prompt": "In che misura il tema della vita associativa rivela le tensioni della nostra società?",
+    "prompt": "In che modo la vita di quartiere riflette le tensioni della società? Porta due esempi.",
     "topic": "la vita associativa",
     "level": "C1",
     "curated": true,
@@ -7695,7 +7695,7 @@
   },
   {
     "id": "it:speaking:c1e22",
-    "prompt": "Valuta gli argomenti a favore e contro la famiglia, poi difendi una posizione personale.",
+    "prompt": "Valuta i pro e i contro dei modelli familiari di oggi, poi difendi una posizione personale.",
     "topic": "la famiglia",
     "level": "C1",
     "curated": true,
@@ -7713,7 +7713,7 @@
   },
   {
     "id": "it:speaking:c1e23",
-    "prompt": "Quali contraddizioni interne può rivelare il tema degli amici?",
+    "prompt": "Quali contraddizioni emergono dall'amicizia nell'era digitale? Spiega.",
     "topic": "gli amici",
     "level": "C1",
     "curated": true,
@@ -7731,7 +7731,7 @@
   },
   {
     "id": "it:speaking:c1e24",
-    "prompt": "Come articoleresti le dimensioni individuali e collettive della casa?",
+    "prompt": "Come si intrecciano bisogni individuali e scelte collettive nella casa? Spiega.",
     "topic": "la casa",
     "level": "C1",
     "curated": true,
@@ -7749,7 +7749,7 @@
   },
   {
     "id": "it:speaking:c1e25",
-    "prompt": "Quali condizioni servirebbero perché il tema della città diventi un motore di cambiamento?",
+    "prompt": "Quale riforma urbana avrebbe l'effetto più duraturo? Spiega.",
     "topic": "la città",
     "level": "C1",
     "curated": true,
@@ -7767,7 +7767,7 @@
   },
   {
     "id": "it:speaking:c1e26",
-    "prompt": "In che misura il tema della campagna rivela le tensioni della nostra società?",
+    "prompt": "La campagna è rifugio o abbandono? Analizza una tensione concreta.",
     "topic": "la campagna",
     "level": "C1",
     "curated": true,
@@ -7785,7 +7785,7 @@
   },
   {
     "id": "it:speaking:c1e27",
-    "prompt": "Valuta gli argomenti a favore e contro i soldi, poi difendi una posizione personale.",
+    "prompt": "Valuta i pro e i contro del denaro nella società, poi difendi una posizione personale.",
     "topic": "i soldi",
     "level": "C1",
     "curated": true,
@@ -7803,7 +7803,7 @@
   },
   {
     "id": "it:speaking:c1e28",
-    "prompt": "Quali contraddizioni interne può rivelare il tema del lavoro?",
+    "prompt": "Quali contraddizioni nasconde il lavoro moderno? Spiega.",
     "topic": "il lavoro",
     "level": "C1",
     "curated": true,
@@ -7821,7 +7821,7 @@
   },
   {
     "id": "it:speaking:c1e29",
-    "prompt": "Come articoleresti le dimensioni individuali e collettive della disoccupazione?",
+    "prompt": "Come si intrecciano responsabilità individuali e collettive nella disoccupazione? Spiega.",
     "topic": "la disoccupazione",
     "level": "C1",
     "curated": true,
@@ -7839,7 +7839,7 @@
   },
   {
     "id": "it:speaking:c1e30",
-    "prompt": "Quali condizioni servirebbero perché il tema della formazione diventi un motore di cambiamento?",
+    "prompt": "Che cosa rende la formazione davvero utile? Spiega con un esempio.",
     "topic": "la formazione",
     "level": "C1",
     "curated": true,
@@ -7857,7 +7857,7 @@
   },
   {
     "id": "it:speaking:c1e31",
-    "prompt": "In che misura il tema della scuola rivela le tensioni della nostra società?",
+    "prompt": "In che modo la scuola riflette le tensioni della società? Porta due esempi.",
     "topic": "la scuola",
     "level": "C1",
     "curated": true,
@@ -7875,7 +7875,7 @@
   },
   {
     "id": "it:speaking:c1e32",
-    "prompt": "Valuta gli argomenti a favore e contro le lingue, poi difendi una posizione personale.",
+    "prompt": "Il multilinguismo è una ricchezza o un costo? Argomenta.",
     "topic": "le lingue",
     "level": "C1",
     "curated": true,
@@ -7893,7 +7893,7 @@
   },
   {
     "id": "it:speaking:c1e33",
-    "prompt": "Quali contraddizioni interne può rivelare il tema dell'immigrazione?",
+    "prompt": "Quali contraddizioni emergono dall'immigrazione? Spiega.",
     "topic": "l'immigrazione",
     "level": "C1",
     "curated": true,
@@ -7911,7 +7911,7 @@
   },
   {
     "id": "it:speaking:c1e34",
-    "prompt": "Come articoleresti le dimensioni individuali e collettive della diversità?",
+    "prompt": "Come si intrecciano identità individuali e politiche della diversità? Spiega.",
     "topic": "la diversità",
     "level": "C1",
     "curated": true,
@@ -7929,7 +7929,7 @@
   },
   {
     "id": "it:speaking:c1e35",
-    "prompt": "Quali condizioni servirebbero perché il tema delle tradizioni diventi un motore di cambiamento?",
+    "prompt": "Quando una tradizione merita di essere difesa? Spiega.",
     "topic": "le tradizioni",
     "level": "C1",
     "curated": true,
@@ -7947,7 +7947,7 @@
   },
   {
     "id": "it:speaking:c1e36",
-    "prompt": "In che misura il tema delle feste rivela le tensioni della nostra società?",
+    "prompt": "Le feste locali uniscono o escludono? Analizza un caso.",
     "topic": "le feste",
     "level": "C1",
     "curated": true,
@@ -7965,7 +7965,7 @@
   },
   {
     "id": "it:speaking:c1e37",
-    "prompt": "Valuta gli argomenti a favore e contro la gastronomia, poi difendi una posizione personale.",
+    "prompt": "La globalizzazione del cibo ha migliorato o peggiorato la nostra dieta? Argomenta.",
     "topic": "la gastronomia",
     "level": "C1",
     "curated": true,
@@ -7983,7 +7983,7 @@
   },
   {
     "id": "it:speaking:c1e38",
-    "prompt": "Quali contraddizioni interne può rivelare il tema del clima?",
+    "prompt": "Quali contraddizioni nasconde la politica climatica? Spiega.",
     "topic": "il clima",
     "level": "C1",
     "curated": true,
@@ -8001,7 +8001,7 @@
   },
   {
     "id": "it:speaking:c1e39",
-    "prompt": "Come articoleresti le dimensioni individuali e collettive dell'energia?",
+    "prompt": "Come si intrecciano scelte individuali e interessi collettivi nell'energia? Spiega.",
     "topic": "l'energia",
     "level": "C1",
     "curated": true,
@@ -8019,7 +8019,7 @@
   },
   {
     "id": "it:speaking:c1e40",
-    "prompt": "Quali condizioni servirebbero perché il tema dell'inquinamento diventi un motore di cambiamento?",
+    "prompt": "A quali condizioni la lotta all'inquinamento può diventare un motore di cambiamento? Spiega.",
     "topic": "l'inquinamento",
     "level": "C1",
     "curated": true,
@@ -8037,7 +8037,7 @@
   },
   {
     "id": "it:speaking:c1e41",
-    "prompt": "In che misura il tema della mobilità rivela le tensioni della nostra società?",
+    "prompt": "In che modo la mobilità riflette le disuguaglianze della società? Porta due esempi.",
     "topic": "la mobilità",
     "level": "C1",
     "curated": true,
@@ -8055,7 +8055,7 @@
   },
   {
     "id": "it:speaking:c1e42",
-    "prompt": "Valuta gli argomenti a favore e contro il digitale, poi difendi una posizione personale.",
+    "prompt": "La digitalizzazione ha reso la società più efficiente o più fragile? Argomenta.",
     "topic": "il digitale",
     "level": "C1",
     "curated": true,
@@ -8073,7 +8073,7 @@
   },
   {
     "id": "it:speaking:c1g1",
-    "prompt": "Formula cinque ipotesi sul futuro della vita professionale. Quale è la più plausibile, e perché?",
+    "prompt": "Quali tre scenari plausibili vedi per il lavoro tra dieci anni? Scegli il più probabile.",
     "topic": "la vita professionale",
     "level": "C1",
     "curated": true,
@@ -8107,7 +8107,7 @@
   },
   {
     "id": "it:speaking:c1g3",
-    "prompt": "Descrivi continuità e rotture della salute quotidiana nel tuo paese. Cosa appartiene al discorso e cosa alla realtà?",
+    "prompt": "Che cosa è cambiato davvero nella salute quotidiana e cosa è solo pubblicità?",
     "topic": "la salute quotidiana",
     "level": "C1",
     "curated": true,
@@ -8124,7 +8124,7 @@
   },
   {
     "id": "it:speaking:c1g4",
-    "prompt": "Confronta due concezioni dell'alimentazione. Quali valori le oppongono?",
+    "prompt": "Cibo come piacere o come responsabilità? Confronta le due concezioni.",
     "topic": "l'alimentazione",
     "level": "C1",
     "curated": true,
@@ -8158,7 +8158,7 @@
   },
   {
     "id": "it:speaking:c1g6",
-    "prompt": "Racconta un episodio legato ai viaggi che ha trasformato la tua comprensione del problema. Quale distinzione hai scoperto?",
+    "prompt": "Quale viaggio ti ha fatto capire che il turismo non è neutro? Racconta.",
     "topic": "i viaggi",
     "level": "C1",
     "curated": true,
@@ -8175,7 +8175,7 @@
   },
   {
     "id": "it:speaking:c1g7",
-    "prompt": "Devi negoziare il turismo con parti dagli interessi opposti. Quale concessione sarebbe accettabile, e a quale prezzo?",
+    "prompt": "Negozia un limite al turismo con operatori e residenti. Quale limite è accettabile?",
     "topic": "il turismo",
     "level": "C1",
     "curated": true,
@@ -8192,7 +8192,7 @@
   },
   {
     "id": "it:speaking:c1g8",
-    "prompt": "Progetta una politica pubblica per l'ambiente. Quali effetti indesiderati vanno prevenuti?",
+    "prompt": "Progetta una politica ambientale. Quali effetti indesiderati devi prevenire?",
     "topic": "l'ambiente",
     "level": "C1",
     "curated": true,
@@ -8209,7 +8209,7 @@
   },
   {
     "id": "it:speaking:c1g9",
-    "prompt": "Formula tre domande di ricerca sulla raccolta differenziata. Quale metodo permetterebbe di rispondervi?",
+    "prompt": "Scegli un aspetto della raccolta differenziata che vorresti studiare. Quale metodo useresti e perché?",
     "topic": "la raccolta differenziata",
     "level": "C1",
     "curated": true,
@@ -8243,7 +8243,7 @@
   },
   {
     "id": "it:speaking:c1g11",
-    "prompt": "Presenta un'analisi critica di la tecnologia. Quali conclusioni sono solide e quali restano speculative?",
+    "prompt": "Quale promessa della tecnologia è stata mantenuta e quale tradita? Analizza.",
     "topic": "la tecnologia",
     "level": "C1",
     "curated": true,
@@ -8277,7 +8277,7 @@
   },
   {
     "id": "it:speaking:c1g13",
-    "prompt": "Formula cinque ipotesi sul futuro della vita online. Quale è la più plausibile, e perché?",
+    "prompt": "Come potrebbe cambiare la vita online se le piattaforme fossero pubbliche? Formula due scenari.",
     "topic": "la vita online",
     "level": "C1",
     "curated": true,
@@ -8294,7 +8294,7 @@
   },
   {
     "id": "it:speaking:c1g14",
-    "prompt": "Decostruisci i presupposti dei media. Quali resistono alla critica?",
+    "prompt": "Quale presupposto dei media ti sembra più fragile? Spiega.",
     "topic": "i media",
     "level": "C1",
     "curated": true,
@@ -8311,7 +8311,7 @@
   },
   {
     "id": "it:speaking:c1g15",
-    "prompt": "Descrivi continuità e rotture della cultura nel tuo paese. Cosa appartiene al discorso e cosa alla realtà?",
+    "prompt": "Che cosa è cambiato davvero nella cultura del tuo paese e cosa è solo raccontato così?",
     "topic": "la cultura",
     "level": "C1",
     "curated": true,
@@ -8328,7 +8328,7 @@
   },
   {
     "id": "it:speaking:c1g16",
-    "prompt": "Confronta due concezioni della musica. Quali valori le oppongono?",
+    "prompt": "Musica come arte o come prodotto? Confronta le due concezioni.",
     "topic": "la musica",
     "level": "C1",
     "curated": true,
@@ -8345,7 +8345,7 @@
   },
   {
     "id": "it:speaking:c1g17",
-    "prompt": "«Il cinema»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
+    "prompt": "Il cinema ha perso la sua funzione pubblica? Costruisci una risposta articolata.",
     "topic": "il cinema",
     "level": "C1",
     "curated": true,
@@ -8362,7 +8362,7 @@
   },
   {
     "id": "it:speaking:c1g18",
-    "prompt": "Racconta un episodio legato alla lettura che ha trasformato la tua comprensione del problema. Quale distinzione hai scoperto?",
+    "prompt": "Quale libro ti ha fatto cambiare idea su che cosa significa leggere? Racconta.",
     "topic": "la lettura",
     "level": "C1",
     "curated": true,
@@ -8396,7 +8396,7 @@
   },
   {
     "id": "it:speaking:c1g20",
-    "prompt": "Progetta una politica pubblica per il volontariato. Quali effetti indesiderati vanno prevenuti?",
+    "prompt": "Una politica per il volontariato rischia di trasformarlo in lavoro non pagato? Discuti.",
     "topic": "il volontariato",
     "level": "C1",
     "curated": true,
@@ -8413,7 +8413,7 @@
   },
   {
     "id": "it:speaking:c1g21",
-    "prompt": "Formula tre domande di ricerca sulla vita associativa. Quale metodo permetterebbe di rispondervi?",
+    "prompt": "Se dovessi indagare la vita associativa, da quale domanda partiresti? Spiega il metodo.",
     "topic": "la vita associativa",
     "level": "C1",
     "curated": true,
@@ -8430,7 +8430,7 @@
   },
   {
     "id": "it:speaking:c1g22",
-    "prompt": "Elabora una strategia per la famiglia. Quali compromessi sarebbero inevitabili?",
+    "prompt": "Elabora una strategia per le famiglie. Quali compromessi sono inevitabili?",
     "topic": "la famiglia",
     "level": "C1",
     "curated": true,
@@ -8447,7 +8447,7 @@
   },
   {
     "id": "it:speaking:c1g23",
-    "prompt": "Presenta un'analisi critica di gli amici. Quali conclusioni sono solide e quali restano speculative?",
+    "prompt": "L'amicizia può essere una forma di cura pubblica? Analizza con cautela.",
     "topic": "gli amici",
     "level": "C1",
     "curated": true,
@@ -8464,7 +8464,7 @@
   },
   {
     "id": "it:speaking:c1g24",
-    "prompt": "Individua tre paradossi della casa. Come spiegarli senza ridurli?",
+    "prompt": "Perché più case vuote convivono con più persone senza casa? Spiega il paradosso.",
     "topic": "la casa",
     "level": "C1",
     "curated": true,
@@ -8481,7 +8481,7 @@
   },
   {
     "id": "it:speaking:c1g25",
-    "prompt": "Formula cinque ipotesi sul futuro della città. Quale è la più plausibile, e perché?",
+    "prompt": "Come cambierebbe la città se il lavoro da remoto diventasse la norma? Formula due scenari.",
     "topic": "la città",
     "level": "C1",
     "curated": true,
@@ -8498,7 +8498,7 @@
   },
   {
     "id": "it:speaking:c1g26",
-    "prompt": "Decostruisci i presupposti della campagna. Quali resistono alla critica?",
+    "prompt": "Quale idea di campagna domina il discorso pubblico e quale la contraddice?",
     "topic": "la campagna",
     "level": "C1",
     "curated": true,
@@ -8515,7 +8515,7 @@
   },
   {
     "id": "it:speaking:c1g27",
-    "prompt": "Descrivi continuità e rotture dei soldi nel tuo paese. Cosa appartiene al discorso e cosa alla realtà?",
+    "prompt": "Che cosa è cambiato nel rapporto con i soldi e cosa resta uguale? Fai un esempio.",
     "topic": "i soldi",
     "level": "C1",
     "curated": true,
@@ -8532,7 +8532,7 @@
   },
   {
     "id": "it:speaking:c1g28",
-    "prompt": "Confronta due concezioni del lavoro. Quali valori le oppongono?",
+    "prompt": "Lavoro come identità o come contratto? Confronta le due concezioni.",
     "topic": "il lavoro",
     "level": "C1",
     "curated": true,
@@ -8549,7 +8549,7 @@
   },
   {
     "id": "it:speaking:c1g29",
-    "prompt": "«La disoccupazione»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
+    "prompt": "La disoccupazione tecnologica è un progresso o una regressione? Argomenta.",
     "topic": "la disoccupazione",
     "level": "C1",
     "curated": true,
@@ -8566,7 +8566,7 @@
   },
   {
     "id": "it:speaking:c1g30",
-    "prompt": "Racconta un episodio legato alla formazione che ha trasformato la tua comprensione del problema. Quale distinzione hai scoperto?",
+    "prompt": "Quale formazione ti ha cambiato il modo di lavorare? Racconta e distingui.",
     "topic": "la formazione",
     "level": "C1",
     "curated": true,
@@ -8583,7 +8583,7 @@
   },
   {
     "id": "it:speaking:c1g31",
-    "prompt": "Devi negoziare la scuola con parti dagli interessi opposti. Quale concessione sarebbe accettabile, e a quale prezzo?",
+    "prompt": "Negozia un patto tra scuola e famiglie. Quale concessione è giusta e quale no?",
     "topic": "la scuola",
     "level": "C1",
     "curated": true,
@@ -8600,7 +8600,7 @@
   },
   {
     "id": "it:speaking:c1g32",
-    "prompt": "Progetta una politica pubblica per le lingue. Quali effetti indesiderati vanno prevenuti?",
+    "prompt": "Progetta una politica linguistica. Quali effetti indesiderati devi prevenire?",
     "topic": "le lingue",
     "level": "C1",
     "curated": true,
@@ -8617,7 +8617,7 @@
   },
   {
     "id": "it:speaking:c1g33",
-    "prompt": "Formula tre domande di ricerca sull'immigrazione. Quale metodo permetterebbe di rispondervi?",
+    "prompt": "Quale domanda sull'immigrazione merita una ricerca? Spiega come la affronteresti.",
     "topic": "l'immigrazione",
     "level": "C1",
     "curated": true,
@@ -8634,7 +8634,7 @@
   },
   {
     "id": "it:speaking:c1g34",
-    "prompt": "Elabora una strategia per la diversità. Quali compromessi sarebbero inevitabili?",
+    "prompt": "Elabora una strategia per la diversità. Quali compromessi sono inevitabili?",
     "topic": "la diversità",
     "level": "C1",
     "curated": true,
@@ -8651,7 +8651,7 @@
   },
   {
     "id": "it:speaking:c1g35",
-    "prompt": "Presenta un'analisi critica di le tradizioni. Quali conclusioni sono solide e quali restano speculative?",
+    "prompt": "Quale tradizione difendi e quale vorresti superare? Argomenta.",
     "topic": "le tradizioni",
     "level": "C1",
     "curated": true,
@@ -8668,7 +8668,7 @@
   },
   {
     "id": "it:speaking:c1g36",
-    "prompt": "Individua tre paradossi delle feste. Come spiegarli senza ridurli?",
+    "prompt": "Perché le feste che dovrebbero unire spesso escludono? Spiega il paradosso.",
     "topic": "le feste",
     "level": "C1",
     "curated": true,
@@ -8685,7 +8685,7 @@
   },
   {
     "id": "it:speaking:c1g37",
-    "prompt": "Formula cinque ipotesi sul futuro della gastronomia. Quale è la più plausibile, e perché?",
+    "prompt": "Come mangeremo tra vent'anni? Formula due scenari e scegli il più credibile.",
     "topic": "la gastronomia",
     "level": "C1",
     "curated": true,
@@ -8702,7 +8702,7 @@
   },
   {
     "id": "it:speaking:c1g38",
-    "prompt": "Decostruisci i presupposti del clima. Quali resistono alla critica?",
+    "prompt": "Decostruisci i presupposti del dibattito climatico. Quali resistono alla critica?",
     "topic": "il clima",
     "level": "C1",
     "curated": true,
@@ -8719,7 +8719,7 @@
   },
   {
     "id": "it:speaking:c1g39",
-    "prompt": "Descrivi continuità e rotture dell'energia nel tuo paese. Cosa appartiene al discorso e cosa alla realtà?",
+    "prompt": "Che cosa è cambiato davvero nel modo in cui usiamo l'energia? Fai un esempio.",
     "topic": "l'energia",
     "level": "C1",
     "curated": true,
@@ -8736,7 +8736,7 @@
   },
   {
     "id": "it:speaking:c1g40",
-    "prompt": "Confronta due concezioni dell'inquinamento. Quali valori le oppongono?",
+    "prompt": "L'inquinamento è un problema tecnico o politico? Confronta le due letture.",
     "topic": "l'inquinamento",
     "level": "C1",
     "curated": true,
@@ -8753,7 +8753,7 @@
   },
   {
     "id": "it:speaking:c1g41",
-    "prompt": "«La mobilità»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
+    "prompt": "La mobilità illimitata è ancora un ideale? Costruisci una risposta articolata.",
     "topic": "la mobilità",
     "level": "C1",
     "curated": true,
@@ -8770,7 +8770,7 @@
   },
   {
     "id": "it:speaking:c1g42",
-    "prompt": "Racconta un episodio legato al digitale che ha trasformato la tua comprensione del problema. Quale distinzione hai scoperto?",
+    "prompt": "Quale esperienza digitale ti ha fatto cambiare idea sulla tecnologia? Racconta.",
     "topic": "il digitale",
     "level": "C1",
     "curated": true,
@@ -8787,7 +8787,7 @@
   },
   {
     "id": "it:speaking:c1g43",
-    "prompt": "Devi negoziare la pubblicità con parti dagli interessi opposti. Quale concessione sarebbe accettabile, e a quale prezzo?",
+    "prompt": "Negozia le regole della pubblicità con chi la produce e chi la subisce. Quale compromesso è giusto?",
     "topic": "la pubblicità",
     "level": "C1",
     "curated": true,
@@ -8804,7 +8804,7 @@
   },
   {
     "id": "it:speaking:c1g44",
-    "prompt": "Progetta una politica pubblica per il consumo. Quali effetti indesiderati vanno prevenuti?",
+    "prompt": "Una politica per il consumo deve limitare le scelte o cambiarle? Discuti.",
     "topic": "il consumo",
     "level": "C1",
     "curated": true,
@@ -8821,7 +8821,7 @@
   },
   {
     "id": "it:speaking:c1g45",
-    "prompt": "Formula tre domande di ricerca sul tempo libero. Quale metodo permetterebbe di rispondervi?",
+    "prompt": "Quale aspetto del tempo libero studieresti? Indica una domanda e un metodo.",
     "topic": "il tempo libero",
     "level": "C1",
     "curated": true,
