@@ -1201,7 +1201,7 @@
   },
   {
     "id": "fr:writing:jA201",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « le temps ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « le temps ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "fr:writing:jA202",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « un souvenir d'enfance ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « un souvenir d'enfance ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "fr:writing:jA203",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la nourriture de rue ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la nourriture de rue ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "fr:writing:jA221",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les courses ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les courses ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1705,7 +1705,7 @@
   },
   {
     "id": "fr:writing:jA222",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les voisins ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les voisins ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "fr:writing:jA223",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les voyages ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les voyages ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1945,7 +1945,7 @@
   },
   {
     "id": "fr:writing:jA232",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  tournez à gauche  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « tournez à gauche ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "fr:writing:jA233",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'argent de poche ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'argent de poche ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2161,7 +2161,7 @@
   },
   {
     "id": "fr:writing:jA241",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la lecture ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la lecture ». Voici ce que je ressens.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2401,7 +2401,7 @@
   },
   {
     "id": "fr:writing:jB101",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « mon rapport aux réseaux sociaux ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « mon rapport aux réseaux sociaux ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "fr:writing:jB102",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « mon rapport au logement ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « mon rapport au logement ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "fr:writing:jB103",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « mon rapport aux fêtes ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « mon rapport aux fêtes ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3217,7 +3217,7 @@
   },
   {
     "id": "fr:writing:jB135",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les transports ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les transports ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3289,7 +3289,7 @@
   },
   {
     "id": "fr:writing:jB138",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la culture pour les habitants de mon quartier ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la culture pour les habitants de mon quartier ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3313,7 +3313,7 @@
   },
   {
     "id": "fr:writing:jB139",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la famille ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la famille ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3337,7 +3337,7 @@
   },
   {
     "id": "fr:writing:jB140",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la diversité ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la diversité ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3361,7 +3361,7 @@
   },
   {
     "id": "fr:writing:jB141",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'argent pour les habitants de mon quartier ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'argent pour les habitants de mon quartier ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3385,7 +3385,7 @@
   },
   {
     "id": "fr:writing:jB142",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la santé au quotidien pour les habitants de mon quartier ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la santé au quotidien pour les habitants de mon quartier ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "fr:writing:jB143",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'énergie pour les habitants de mon quartier ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'énergie pour les habitants de mon quartier ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3481,7 +3481,7 @@
   },
   {
     "id": "fr:writing:jB146",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « un changement du jour de ramassage des poubelles ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « un changement du jour de ramassage des poubelles ». Voici ce que je ressens.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3601,7 +3601,7 @@
   },
   {
     "id": "fr:writing:jB201",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'évolution de mon regard sur les réseaux sociaux ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'évolution de mon regard sur les réseaux sociaux ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": "fr:writing:jB202",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'évolution de mon regard sur le logement ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'évolution de mon regard sur le logement ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3649,7 +3649,7 @@
   },
   {
     "id": "fr:writing:jB203",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'évolution de mon regard sur les fêtes ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'évolution de mon regard sur les fêtes ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3721,7 +3721,7 @@
   },
   {
     "id": "fr:writing:jB206",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'évolution de mon regard sur la solidarité ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'évolution de mon regard sur la solidarité ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4105,7 +4105,7 @@
   },
   {
     "id": "fr:writing:jB222",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la technologie ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la technologie ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4129,7 +4129,7 @@
   },
   {
     "id": "fr:writing:jB223",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les amis ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les amis ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4201,7 +4201,7 @@
   },
   {
     "id": "fr:writing:jB226",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les traditions ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les traditions ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4225,7 +4225,7 @@
   },
   {
     "id": "fr:writing:jB227",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « le stress ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « le stress ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4585,7 +4585,7 @@
   },
   {
     "id": "fr:writing:jB242",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la culture pour un public non spécialiste ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la culture pour un public non spécialiste ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4609,7 +4609,7 @@
   },
   {
     "id": "fr:writing:jB243",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'argent pour un public non spécialiste ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'argent pour un public non spécialiste ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4681,7 +4681,7 @@
   },
   {
     "id": "fr:writing:jB246",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la santé au quotidien pour un public non spécialiste ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la santé au quotidien pour un public non spécialiste ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4705,7 +4705,7 @@
   },
   {
     "id": "fr:writing:jB247",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'énergie pour un public non spécialiste ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'énergie pour un public non spécialiste ». Voici ce que je ressens.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "fr:writing:jC101",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'évolution de ma pensée au sujet des réseaux sociaux ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'évolution de ma pensée au sujet des réseaux sociaux ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "fr:writing:jC102",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'évolution de ma pensée au sujet du logement ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'évolution de ma pensée au sujet du logement ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4849,7 +4849,7 @@
   },
   {
     "id": "fr:writing:jC103",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'évolution de ma pensée au sujet des fêtes ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'évolution de ma pensée au sujet des fêtes ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4921,7 +4921,7 @@
   },
   {
     "id": "fr:writing:jC106",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'évolution de ma pensée au sujet de la solidarité ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'évolution de ma pensée au sujet de la solidarité ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5281,7 +5281,7 @@
   },
   {
     "id": "fr:writing:jC121",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la technologie repose sur un malentendu ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la technologie repose sur un malentendu ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5305,7 +5305,7 @@
   },
   {
     "id": "fr:writing:jC122",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les amis repose sur un malentendu ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les amis repose sur un malentendu ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5329,7 +5329,7 @@
   },
   {
     "id": "fr:writing:jC123",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les traditions repose sur un malentendu ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les traditions repose sur un malentendu ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5353,7 +5353,7 @@
   },
   {
     "id": "fr:writing:jC124",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'avenir de la vie professionnelle ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'avenir de la vie professionnelle ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5377,7 +5377,7 @@
   },
   {
     "id": "fr:writing:jC125",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'avenir de la vie en ligne ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'avenir de la vie en ligne ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5401,7 +5401,7 @@
   },
   {
     "id": "fr:writing:jC126",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « le stress repose sur un malentendu ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « le stress repose sur un malentendu ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5473,7 +5473,7 @@
   },
   {
     "id": "fr:writing:jC129",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'avenir de la ville ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'avenir de la ville ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5497,7 +5497,7 @@
   },
   {
     "id": "fr:writing:jC130",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'avenir de la gastronomie ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'avenir de la gastronomie ». Voici ce que je ressens.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -6481,7 +6481,7 @@
   },
   {
     "id": "fr:writing:jC221",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la technologie masque un conflit de valeurs irréconciliable ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la technologie masque un conflit de valeurs irréconciliable ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "fr:writing:jC222",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les amis masque un conflit de valeurs irréconciliable ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les amis masque un conflit de valeurs irréconciliable ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6529,7 +6529,7 @@
   },
   {
     "id": "fr:writing:jC223",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « les traditions masque un conflit de valeurs irréconciliable ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « les traditions masque un conflit de valeurs irréconciliable ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6553,7 +6553,7 @@
   },
   {
     "id": "fr:writing:jC224",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie professionnelle ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la vie professionnelle ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6577,7 +6577,7 @@
   },
   {
     "id": "fr:writing:jC225",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie en ligne ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la vie en ligne ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6601,7 +6601,7 @@
   },
   {
     "id": "fr:writing:jC226",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « le stress masque un conflit de valeurs irréconciliable ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « le stress masque un conflit de valeurs irréconciliable ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6673,7 +6673,7 @@
   },
   {
     "id": "fr:writing:jC229",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la ville ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la ville ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6697,7 +6697,7 @@
   },
   {
     "id": "fr:writing:jC230",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la gastronomie ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la gastronomie ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6769,7 +6769,7 @@
   },
   {
     "id": "fr:writing:jC233",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie associative ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la vie associative ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6841,7 +6841,7 @@
   },
   {
     "id": "fr:writing:jC236",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'immigration ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'immigration ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6937,7 +6937,7 @@
   },
   {
     "id": "fr:writing:jC240",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le cinéma  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « le cinéma ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6961,7 +6961,7 @@
   },
   {
     "id": "fr:writing:jC241",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la culture ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la culture ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6985,7 +6985,7 @@
   },
   {
     "id": "fr:writing:jC242",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'argent ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'argent ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7009,7 +7009,7 @@
   },
   {
     "id": "fr:writing:jC243",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la santé au quotidien ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la santé au quotidien ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7033,7 +7033,7 @@
   },
   {
     "id": "fr:writing:jC244",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le chômage  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « le chômage ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7057,7 +7057,7 @@
   },
   {
     "id": "fr:writing:jC245",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  la mobilité  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « la mobilité ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7081,7 +7081,7 @@
   },
   {
     "id": "fr:writing:jC246",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'énergie ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « l'énergie ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7153,7 +7153,7 @@
   },
   {
     "id": "fr:writing:jC249",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le sport et la santé  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Cher journal, aujourd\\'hui le sujet qui m\\'occupe est « le sport et la santé ». Voici ce que je ressens.",
     "level": "C2",
     "curated": true,
     "track": "journal",
