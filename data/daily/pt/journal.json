@@ -1201,7 +1201,7 @@
   },
   {
     "id": "pt:writing:jA201",
-    "prompt": "Querido diário, hoje quero escrever sobre «a cidade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve uma história curta sobre um dia em que tudo correu mal. Usa o pretérito perfeito e pelo menos três expressões de tempo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "pt:writing:jA202",
-    "prompt": "Querido diário, hoje quero escrever sobre «o telemóvel». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve um email a um hotel a pedir um quarto para duas noites. Pergunta pelo preço, pelo pequeno-almoço e pelo estacionamento.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "pt:writing:jA203",
-    "prompt": "Querido diário, hoje quero escrever sobre «o exercício». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve uma crítica curta a um café: o que pediste, como foi o serviço e se voltarias.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1273,7 +1273,7 @@
   },
   {
     "id": "pt:writing:jA204",
-    "prompt": "Querido diário, hoje quero escrever sobre «as férias». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Explica em cinco passos como chegar de tua casa à estação mais próxima. Usa expressões como «vira à esquerda», «segue em frente» e «ao lado de».",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "pt:writing:jA205",
-    "prompt": "Querido diário, hoje quero escrever sobre «as festas». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: três hábitos saudáveis.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "pt:writing:jA206",
-    "prompt": "Querido diário, hoje quero escrever sobre «o ambiente». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem breve: uma comida especial.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "pt:writing:jA207",
-    "prompt": "Querido diário, hoje quero escrever sobre «a alimentação». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota breve: desporto no seu bairro.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "pt:writing:jA208",
-    "prompt": "Querido diário, hoje quero escrever sobre «o cinema». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem breve: convide a fazer desporto.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "pt:writing:jA209",
-    "prompt": "Querido diário, hoje quero escrever sobre «a política». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: três coisas de um bom amigo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "pt:writing:jA210",
-    "prompt": "Querido diário, hoje quero escrever sobre «o trabalho». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: passos para procurar trabalho.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "pt:writing:jA211",
-    "prompt": "Querido diário, hoje quero escrever sobre «o stress». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota breve: um curso de formação.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "pt:writing:jA215",
-    "prompt": "Querido diário, hoje quero escrever sobre «o tempo». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem breve: o que quer estudar.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "pt:writing:jA219",
-    "prompt": "Querido diário, hoje quero escrever sobre «a televisão». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota breve ao banco: peça informação.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1657,7 +1657,7 @@
   },
   {
     "id": "pt:writing:jA220",
-    "prompt": "Querido diário, hoje quero escrever sobre «o desporto». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota breve: um problema da sua cidade.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "pt:writing:jA221",
-    "prompt": "Querido diário, hoje quero escrever sobre «a habitação». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: três lugares da sua aldeia.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1705,7 +1705,7 @@
   },
   {
     "id": "pt:writing:jA222",
-    "prompt": "Querido diário, hoje quero escrever sobre «as redes sociais». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: três coisas para reciclar.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "pt:writing:jA223",
-    "prompt": "Querido diário, hoje quero escrever sobre «o tempo livre». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota breve: o tempo na sua região.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "pt:writing:jA224",
-    "prompt": "Querido diário, hoje quero escrever sobre «a amizade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: três formas de poupar água.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1873,7 +1873,7 @@
   },
   {
     "id": "pt:writing:jA229",
-    "prompt": "Querido diário, hoje quero escrever sobre «a saúde». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem breve: porque gosta de viajar.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1897,7 +1897,7 @@
   },
   {
     "id": "pt:writing:jA230",
-    "prompt": "Querido diário, hoje quero escrever sobre «a aldeia». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: passos para um passeio.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "pt:writing:jA233",
-    "prompt": "Querido diário, hoje quero escrever sobre «a tecnologia». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem breve: a tecnologia.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1993,7 +1993,7 @@
   },
   {
     "id": "pt:writing:jA234",
-    "prompt": "Querido diário, hoje quero escrever sobre «a música». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota breve: peça ajuda com internet.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "pt:writing:jA235",
-    "prompt": "Querido diário, hoje quero escrever sobre «o sono». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota breve: um problema do telemóvel.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2041,7 +2041,7 @@
   },
   {
     "id": "pt:writing:jA236",
-    "prompt": "Querido diário, hoje quero escrever sobre «a roupa». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: três canções que gosta.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "pt:writing:jA237",
-    "prompt": "Querido diário, hoje quero escrever sobre «a migração». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem breve: um filme.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "pt:writing:jA238",
-    "prompt": "Querido diário, hoje quero escrever sobre «os estudos». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: três programas de televisão.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "pt:writing:jA239",
-    "prompt": "Querido diário, hoje quero escrever sobre «o dinheiro». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem breve: convide a ler.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "pt:writing:jA240",
-    "prompt": "Querido diário, hoje quero escrever sobre «a internet». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota breve: uma atividade cultural.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2233,7 +2233,7 @@
   },
   {
     "id": "pt:writing:jA244",
-    "prompt": "Querido diário, hoje quero escrever sobre «as compras». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Lista: passos para uma festa.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "pt:writing:jA247",
-    "prompt": "Querido diário, hoje quero escrever sobre «as férias». O que sinto a este respeito? O que diria a um amigo sobre isto?",
+    "prompt": "Entrada de diário: Nota breve: um restaurante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "pt:writing:jA248",
-    "prompt": "Querido diário, hoje quero escrever sobre «as festas». O que sinto a este respeito? O que mudou na forma como vejo isto?",
+    "prompt": "Entrada de diário: Mensagem breve: a roupa.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2401,7 +2401,7 @@
   },
   {
     "id": "pt:writing:jB101",
-    "prompt": "Querido diário, hoje quero escrever sobre «a cidade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve um texto para o site do teu bairro a convencer os moradores a juntarem-se a um clube. Dá três razões e responde a uma objeção.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "pt:writing:jB102",
-    "prompt": "Querido diário, hoje quero escrever sobre «o telemóvel». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve uma carta de reclamação a uma empresa por uma entrega atrasada. Descreve o problema, o transtorno e o resultado que esperas.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "pt:writing:jB103",
-    "prompt": "Querido diário, hoje quero escrever sobre «o exercício». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve um aviso para o placard do teu prédio sobre uma mudança no dia de recolha do lixo. Diz o que muda, quando começa e o que os moradores devem fazer.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2473,7 +2473,7 @@
   },
   {
     "id": "pt:writing:jB104",
-    "prompt": "Querido diário, hoje quero escrever sobre «as férias». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Descreva como mudou a sua saúde nos últimos anos.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "pt:writing:jB105",
-    "prompt": "Querido diário, hoje quero escrever sobre «as festas». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Conte uma história sobre uma comida que lhe ensinou algo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2737,7 +2737,7 @@
   },
   {
     "id": "pt:writing:jB115",
-    "prompt": "Querido diário, hoje quero escrever sobre «o tempo». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Texto informativo sobre desporto para uma revista local.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "pt:writing:jB119",
-    "prompt": "Querido diário, hoje quero escrever sobre «a televisão». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Convença os leitores a passar mais tempo com a família.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "pt:writing:jB120",
-    "prompt": "Querido diário, hoje quero escrever sobre «o desporto». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Explique porque os amigos são importantes.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2953,7 +2953,7 @@
   },
   {
     "id": "pt:writing:jB124",
-    "prompt": "Querido diário, hoje quero escrever sobre «a amizade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Guia para o primeiro dia de trabalho.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2977,7 +2977,7 @@
   },
   {
     "id": "pt:writing:jB125",
-    "prompt": "Querido diário, hoje quero escrever sobre «a saúde». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Resuma duas posições sobre a escola e a diferença principal.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3073,7 +3073,7 @@
   },
   {
     "id": "pt:writing:jB129",
-    "prompt": "Querido diário, hoje quero escrever sobre «a aldeia». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Avalie um curso de formação que conhece.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3097,7 +3097,7 @@
   },
   {
     "id": "pt:writing:jB130",
-    "prompt": "Querido diário, hoje quero escrever sobre «a música». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem a um amigo: a sua opinião sobre os estudos.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3145,7 +3145,7 @@
   },
   {
     "id": "pt:writing:jB132",
-    "prompt": "Querido diário, hoje quero escrever sobre «a tecnologia». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem formal: peça informação sobre uma bolsa.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3169,7 +3169,7 @@
   },
   {
     "id": "pt:writing:jB133",
-    "prompt": "Querido diário, hoje quero escrever sobre «a roupa». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Cena: dois vizinhos discutem uma obra no prédio.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3193,7 +3193,7 @@
   },
   {
     "id": "pt:writing:jB134",
-    "prompt": "Querido diário, hoje quero escrever sobre «o sono». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Diário: como mudou a sua opinião sobre a cidade.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "pt:writing:jB136",
-    "prompt": "Querido diário, hoje quero escrever sobre «a migração». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Descreva como mudou a sua aldeia em dez anos.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3265,7 +3265,7 @@
   },
   {
     "id": "pt:writing:jB137",
-    "prompt": "Querido diário, hoje quero escrever sobre «os estudos». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Conte uma história sobre um problema ambiental.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3313,7 +3313,7 @@
   },
   {
     "id": "pt:writing:jB139",
-    "prompt": "Querido diário, hoje quero escrever sobre «o dinheiro». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Texto informativo: como o tempo afeta a sua região.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3337,7 +3337,7 @@
   },
   {
     "id": "pt:writing:jB140",
-    "prompt": "Querido diário, hoje quero escrever sobre «a internet». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Convença os leitores a poupar água.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3433,7 +3433,7 @@
   },
   {
     "id": "pt:writing:jB144",
-    "prompt": "Querido diário, hoje quero escrever sobre «as compras». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Explique porque viajar muda as pessoas.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3601,7 +3601,7 @@
   },
   {
     "id": "pt:writing:jB201",
-    "prompt": "Querido diário, hoje quero escrever sobre «a cidade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve três ideias principais sobre o sono e explica porque é que cada uma importa, em cerca de cem palavras. Usa as tuas próprias palavras.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": "pt:writing:jB202",
-    "prompt": "Querido diário, hoje quero escrever sobre «o telemóvel». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Descreve um lugar importante para ti com detalhes sensoriais (visão, som, cheiro) e explica porque importa.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3649,7 +3649,7 @@
   },
   {
     "id": "pt:writing:jB203",
-    "prompt": "Querido diário, hoje quero escrever sobre «o exercício». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve uma crítica breve de um livro, filme ou jogo para uma revista local. Diz sobre o que é, a quem pode agradar e porquê.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4177,7 +4177,7 @@
   },
   {
     "id": "pt:writing:jB225",
-    "prompt": "Querido diário, hoje quero escrever sobre «a saúde». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Descreva como a saúde evoluiu na sua família e os fatores.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "pt:writing:jB229",
-    "prompt": "Querido diário, hoje quero escrever sobre «a aldeia». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Conte uma refeição que o fez mudar de hábitos.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": "pt:writing:jB230",
-    "prompt": "Querido diário, hoje quero escrever sobre «a música». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Texto analítico: que dados provam que o desporto escolar funciona?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4369,7 +4369,7 @@
   },
   {
     "id": "pt:writing:jB233",
-    "prompt": "Querido diário, hoje quero escrever sobre «a tecnologia». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Texto persuasivo: defenda licenças parentais iguais.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4393,7 +4393,7 @@
   },
   {
     "id": "pt:writing:jB234",
-    "prompt": "Querido diário, hoje quero escrever sobre «o sono». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Explique os mecanismos da amizade e os seus limites.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4417,7 +4417,7 @@
   },
   {
     "id": "pt:writing:jB235",
-    "prompt": "Querido diário, hoje quero escrever sobre «o dinheiro». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Guia para sobreviver ao primeiro mês num novo trabalho.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4441,7 +4441,7 @@
   },
   {
     "id": "pt:writing:jB236",
-    "prompt": "Querido diário, hoje quero escrever sobre «a roupa». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Resuma um debate sobre a escola e o núcleo do conflito.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4465,7 +4465,7 @@
   },
   {
     "id": "pt:writing:jB237",
-    "prompt": "Querido diário, hoje quero escrever sobre «a migração». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Avalie criticamente um curso de formação.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4489,7 +4489,7 @@
   },
   {
     "id": "pt:writing:jB238",
-    "prompt": "Querido diário, hoje quero escrever sobre «os estudos». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem a um amigo: o que o fez voltar a estudar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4513,7 +4513,7 @@
   },
   {
     "id": "pt:writing:jB239",
-    "prompt": "Querido diário, hoje quero escrever sobre «a internet». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem formal: proponha um orçamento participativo jovem.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "pt:writing:jB240",
-    "prompt": "Querido diário, hoje quero escrever sobre «as compras». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Cena: dois herdeiros descobrem um mal-entendido sobre a casa.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "pt:writing:jB241",
-    "prompt": "Querido diário, hoje quero escrever sobre «o tempo». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Diário: que convicção sobre a cidade abandonou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4585,7 +4585,7 @@
   },
   {
     "id": "pt:writing:jB242",
-    "prompt": "Querido diário, hoje quero escrever sobre «a televisão». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Descreva como a aldeia evoluiu e os fatores.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4609,7 +4609,7 @@
   },
   {
     "id": "pt:writing:jB243",
-    "prompt": "Querido diário, hoje quero escrever sobre «o desporto». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Conte um verão em que o calor mudou a sua rotina.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": "pt:writing:jB244",
-    "prompt": "Querido diário, hoje quero escrever sobre «a diversidade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Texto analítico: como medir o impacto do tempo na economia?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4681,7 +4681,7 @@
   },
   {
     "id": "pt:writing:jB246",
-    "prompt": "Querido diário, hoje quero escrever sobre «a amizade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Texto persuasivo: defenda um imposto sobre voos curtos.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4705,7 +4705,7 @@
   },
   {
     "id": "pt:writing:jB247",
-    "prompt": "Querido diário, hoje quero escrever sobre «as férias». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Explique porque o turismo cria empregos precários.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4729,7 +4729,7 @@
   },
   {
     "id": "pt:writing:jB248",
-    "prompt": "Querido diário, hoje quero escrever sobre «as festas». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Guia para umas férias sustentáveis.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "pt:writing:jC101",
-    "prompt": "Querido diário, hoje quero escrever sobre «a cidade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve uma crónica a defender a proibição de carros no centro da tua cidade. Responde ao argumento contrário mais forte.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "pt:writing:jC102",
-    "prompt": "Querido diário, hoje quero escrever sobre «o telemóvel». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Escreve uma cena curta em que duas pessoas discutem sem nunca nomear o motivo da discussão.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4849,7 +4849,7 @@
   },
   {
     "id": "pt:writing:jC103",
-    "prompt": "Querido diário, hoje quero escrever sobre «o exercício». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Descreva como a saúde se tornou um dever e o que isso exclui.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4921,7 +4921,7 @@
   },
   {
     "id": "pt:writing:jC106",
-    "prompt": "Querido diário, hoje quero escrever sobre «o equilíbrio trabalho-vida». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Conte uma refeição que revelou uma desigualdade que ignorava.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4945,7 +4945,7 @@
   },
   {
     "id": "pt:writing:jC107",
-    "prompt": "Querido diário, hoje quero escrever sobre «o ambiente em que o meu juízo dependia de um ponto cego». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota crítica: o que sabemos sobre lesões no desporto?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4969,7 +4969,7 @@
   },
   {
     "id": "pt:writing:jC108",
-    "prompt": "Querido diário, hoje quero escrever sobre «a alimentação em que o meu juízo dependia de um ponto cego». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Ensaio persuasivo: defenda horários flexíveis para pais e mães.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5041,7 +5041,7 @@
   },
   {
     "id": "pt:writing:jC111",
-    "prompt": "Querido diário, hoje quero escrever sobre «o cinema em que o meu juízo dependia de um ponto cego». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Explique a amizade e os seus efeitos de retroação.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5065,7 +5065,7 @@
   },
   {
     "id": "pt:writing:jC112",
-    "prompt": "Querido diário, hoje quero escrever sobre «o stress em que o meu juízo dependia de um ponto cego». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Quadro de avaliação para o trabalho e os seus limites.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5353,7 +5353,7 @@
   },
   {
     "id": "pt:writing:jC124",
-    "prompt": "Querido diário, hoje quero escrever sobre «a saúde». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Síntese do debate sobre deveres de casa.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5377,7 +5377,7 @@
   },
   {
     "id": "pt:writing:jC125",
-    "prompt": "Querido diário, hoje quero escrever sobre «a aldeia». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Crítica a um programa de formação profissional.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5473,7 +5473,7 @@
   },
   {
     "id": "pt:writing:jC129",
-    "prompt": "Querido diário, hoje quero escrever sobre «a música». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem a um amigo: porque aceitou um emprego fora da sua área.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5497,7 +5497,7 @@
   },
   {
     "id": "pt:writing:jC130",
-    "prompt": "Querido diário, hoje quero escrever sobre «o sono». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem formal: defenda um salário mínimo regional.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5593,7 +5593,7 @@
   },
   {
     "id": "pt:writing:jC134",
-    "prompt": "Querido diário, hoje quero escrever sobre «o dinheiro». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Cena: dois irmãos descobrem um conflito de valores sobre a herança.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5617,7 +5617,7 @@
   },
   {
     "id": "pt:writing:jC135",
-    "prompt": "Querido diário, hoje quero escrever sobre «a internet». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Diário: uma certeza abandonada sobre a cidade.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5641,7 +5641,7 @@
   },
   {
     "id": "pt:writing:jC136",
-    "prompt": "Querido diário, hoje quero escrever sobre «a tecnologia». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Descreva como a aldeia se tornou paisagem e o que fica invisível.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "pt:writing:jC137",
-    "prompt": "Querido diário, hoje quero escrever sobre «a roupa». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Conte uma caminhada que mudou a sua ideia de natureza.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5689,7 +5689,7 @@
   },
   {
     "id": "pt:writing:jC138",
-    "prompt": "Querido diário, hoje quero escrever sobre «a migração». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Nota crítica: o que sabemos sobre o tempo de trabalho?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5713,7 +5713,7 @@
   },
   {
     "id": "pt:writing:jC139",
-    "prompt": "Querido diário, hoje quero escrever sobre «as compras». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Ensaio persuasivo: defenda adaptação climática urgente.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5737,7 +5737,7 @@
   },
   {
     "id": "pt:writing:jC140",
-    "prompt": "Querido diário, hoje quero escrever sobre «a diversidade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Explique porque o turismo de massa se autorreforça.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5761,7 +5761,7 @@
   },
   {
     "id": "pt:writing:jC141",
-    "prompt": "Querido diário, hoje quero escrever sobre «os estudos». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Quadro de avaliação para um festival de música.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "pt:writing:jC142",
-    "prompt": "Querido diário, hoje quero escrever sobre «o tempo». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Síntese de um debate hoteleiro e o que separa as partes.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "pt:writing:jC143",
-    "prompt": "Querido diário, hoje quero escrever sobre «a televisão». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Crítica substantiva aos transportes da cidade.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5881,7 +5881,7 @@
   },
   {
     "id": "pt:writing:jC146",
-    "prompt": "Querido diário, hoje quero escrever sobre «o desporto». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem a um amigo: como a tecnologia mudou a sua atenção.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5905,7 +5905,7 @@
   },
   {
     "id": "pt:writing:jC147",
-    "prompt": "Querido diário, hoje quero escrever sobre «a amizade». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Mensagem formal: defenda software livre nas escolas.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5929,7 +5929,7 @@
   },
   {
     "id": "pt:writing:jC148",
-    "prompt": "Querido diário, hoje quero escrever sobre «as férias». O que sinto a este respeito?",
+    "prompt": "Entrada de diário: Cena: dois amigos descobrem um conflito de valores sobre privacidade.",
     "level": "C1",
     "curated": true,
     "track": "journal",

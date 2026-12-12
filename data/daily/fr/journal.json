@@ -2041,7 +2041,7 @@
   },
   {
     "id": "fr:writing:jA236",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la technologie ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Racontez une journée où tout a mal tourné. Utilisez le passé composé et au moins trois indicateurs de temps.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2209,7 +2209,7 @@
   },
   {
     "id": "fr:writing:jA243",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la ville ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Écrivez un courriel à un hôtel pour demander une chambre pour deux nuits. Posez des questions sur le prix, le petit-déjeuner et le parking.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -3145,7 +3145,7 @@
   },
   {
     "id": "fr:writing:jB132",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie associative ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Écrivez un texte pour le site de votre quartier afin de convaincre les habitants de rejoindre un club. Donnez trois raisons et répondez à une objection.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3169,7 +3169,7 @@
   },
   {
     "id": "fr:writing:jB133",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'immigration ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Écrivez une lettre de réclamation à une entreprise au sujet d'une livraison en retard. Décrivez le problème, la gêne causée et le dédommagement attendu.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -4441,7 +4441,7 @@
   },
   {
     "id": "fr:writing:jB236",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie associative ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Écrivez trois idées principales sur le sommeil et expliquez pourquoi chacune compte, en une centaine de mots. Utilisez vos propres mots.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4465,7 +4465,7 @@
   },
   {
     "id": "fr:writing:jB237",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'immigration ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Décrivez un lieu qui compte pour vous, avec des détails sensoriels (vue, sons, odeurs) et expliquez pourquoi il compte.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4489,7 +4489,7 @@
   },
   {
     "id": "fr:writing:jB238",
-    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Comment cela se relie-t-il à ma semaine ?",
+    "prompt": "Entrée de journal : Quels acteurs ont gagné et quels acteurs ont perdu avec les transformations de la vie professionnelle ? Analysez les tensions.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "fr:writing:jB240",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le cinéma  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Racontez le moment où votre jugement sur les études supérieures a changé. Quel argument ou quelle expérience a été décisif ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "fr:writing:jB241",
-    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du recyclage. À qui pourrais-je en parler ?",
+    "prompt": "Entrée de journal : Rédigez une note d'information sur les habitudes de santé. Séparez les faits établis, les incertitudes et les controverses.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": "fr:writing:jB244",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le chômage  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Rédigez un plaidoyer sur la lutte contre le gaspillage alimentaire qui intègre l'objection la plus forte à votre thèse, puis expliquez pourquoi elle ne l'annule pas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4657,7 +4657,7 @@
   },
   {
     "id": "fr:writing:jB245",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  la mobilité  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Pourquoi le sport produit-il des effets inattendus ? Analysez un mécanisme et montrez où l'explication courante se trompe.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4753,7 +4753,7 @@
   },
   {
     "id": "fr:writing:jB249",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le sport et la santé  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Concevez une méthode pour préparer un voyage responsable qui explicite les critères de décision et les cas où la méthode ne s'applique pas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -5641,7 +5641,7 @@
   },
   {
     "id": "fr:writing:jC136",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie associative ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Rédigez une tribune pour défendre l'interdiction des voitures dans le centre de votre ville. Répondez à l'argument contraire le plus fort.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "fr:writing:jC137",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'immigration ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Écrivez une scène de retrouvailles où deux personnages parlent de tout sauf de ce qui les sépare. Le lecteur doit deviner ce qui les sépare.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5737,7 +5737,7 @@
   },
   {
     "id": "fr:writing:jC140",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le cinéma  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Décrivez les transformations du rapport au travail en distinguant les tendances structurelles des effets de mode.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "fr:writing:jC142",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la culture ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Racontez un épisode qui a ébranlé votre conception du mérite scolaire. Quelle nuance en avez-vous tirée ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "fr:writing:jC143",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'argent ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Éclairez la décision publique sur les inégalités sociales de santé : présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5833,7 +5833,7 @@
   },
   {
     "id": "fr:writing:jC144",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le chômage  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Prenez la défense d'une politique alimentaire fondée sur la justice sociale, en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5857,7 +5857,7 @@
   },
   {
     "id": "fr:writing:jC145",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  la mobilité  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Expliquez la construction sociale de la performance sportive et ses effets systémiques. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5881,7 +5881,7 @@
   },
   {
     "id": "fr:writing:jC146",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la santé au quotidien ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Concevez un cadre d'évaluation de l'impact social d'un projet touristique. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5905,7 +5905,7 @@
   },
   {
     "id": "fr:writing:jC147",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'énergie ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Confrontez deux positions sur la patrimonialisation des centres historiques, sans caricaturer leurs désaccords.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5953,7 +5953,7 @@
   },
   {
     "id": "fr:writing:jC149",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le sport et la santé  ». Qu'est-ce que je ressens à ce sujet ?",
+    "prompt": "Entrée de journal : Évaluez la portée et les limites de la notion de croissance verte. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "journal",
