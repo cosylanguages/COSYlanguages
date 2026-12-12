@@ -5169,7 +5169,7 @@
   },
   {
     "id": "pt:writing:b1e1",
-    "prompt": "Escreva uma carta sobre a saúde. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta a uma amiga: conte como cuida da saúde e pergunte pela dela.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5193,7 +5193,7 @@
   },
   {
     "id": "pt:writing:b1e2",
-    "prompt": "Escreva um correio formal sobre a alimentação. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal à câmara: peça informação sobre um curso de alimentação.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5217,7 +5217,7 @@
   },
   {
     "id": "pt:writing:b1e3",
-    "prompt": "Escreva um artigo sobre o desporto. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo para uma revista local: opine sobre o desporto e responda a uma objeção.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5241,7 +5241,7 @@
   },
   {
     "id": "pt:writing:b1e4",
-    "prompt": "Escreva um relatório breve sobre a família. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório breve: porque as famílias passam menos tempo juntas e uma solução.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5265,7 +5265,7 @@
   },
   {
     "id": "pt:writing:b1e5",
-    "prompt": "Escreva uma carta sobre os amigos. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta a um amigo: conte como conheceu o seu melhor amigo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5289,7 +5289,7 @@
   },
   {
     "id": "pt:writing:b1e6",
-    "prompt": "Escreva um correio formal sobre o trabalho. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal a uma empresa: peça informação sobre teletrabalho.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5313,7 +5313,7 @@
   },
   {
     "id": "pt:writing:b1e7",
-    "prompt": "Escreva um artigo sobre a escola. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: o que deveria mudar na escola? Dê duas razões.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5337,7 +5337,7 @@
   },
   {
     "id": "pt:writing:b1e8",
-    "prompt": "Escreva um relatório breve sobre a formação. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: descreva um problema de formação no seu bairro e uma medida.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5361,7 +5361,7 @@
   },
   {
     "id": "pt:writing:b1e9",
-    "prompt": "Escreva uma carta sobre os estudos. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: conte a sua experiência nos estudos e peça conselho.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5385,7 +5385,7 @@
   },
   {
     "id": "pt:writing:b1e10",
-    "prompt": "Escreva um correio formal sobre o dinheiro. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal ao banco: explique o seu pedido de empréstimo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5409,7 +5409,7 @@
   },
   {
     "id": "pt:writing:b1e11",
-    "prompt": "Escreva um artigo sobre a habitação. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: vantagens e desvantagens de viver em casa arrendada.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5433,7 +5433,7 @@
   },
   {
     "id": "pt:writing:b1e12",
-    "prompt": "Escreva um relatório breve sobre a cidade. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: descreva o problema dos transportes na sua cidade e uma solução.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5457,7 +5457,7 @@
   },
   {
     "id": "pt:writing:b1e13",
-    "prompt": "Escreva uma carta sobre a aldeia. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: conte como é a vida na sua aldeia.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5481,7 +5481,7 @@
   },
   {
     "id": "pt:writing:b1e14",
-    "prompt": "Escreva um correio formal sobre o ambiente. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal: peça apoio para um projeto de reciclagem.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5505,7 +5505,7 @@
   },
   {
     "id": "pt:writing:b1e15",
-    "prompt": "Escreva um artigo sobre o tempo. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: como o tempo afeta o nosso humor?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5529,7 +5529,7 @@
   },
   {
     "id": "pt:writing:b1e16",
-    "prompt": "Escreva um relatório breve sobre o clima. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: explique dois efeitos do clima na sua região.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5553,7 +5553,7 @@
   },
   {
     "id": "pt:writing:b1e17",
-    "prompt": "Escreva uma carta sobre as viagens. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: recomende uma viagem a um amigo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5577,7 +5577,7 @@
   },
   {
     "id": "pt:writing:b1e18",
-    "prompt": "Escreva um correio formal sobre as férias. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal a um hotel: peça informação sobre uma reserva.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5601,7 +5601,7 @@
   },
   {
     "id": "pt:writing:b1e19",
-    "prompt": "Escreva um artigo sobre o hotel. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: o que faz um bom hotel?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5625,7 +5625,7 @@
   },
   {
     "id": "pt:writing:b1e20",
-    "prompt": "Escreva um relatório breve sobre os transportes. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: proponha melhorias para o transporte público.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5649,7 +5649,7 @@
   },
   {
     "id": "pt:writing:b1e21",
-    "prompt": "Escreva uma carta sobre a tecnologia. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: conte como usa a tecnologia no dia a dia.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5673,7 +5673,7 @@
   },
   {
     "id": "pt:writing:b1e22",
-    "prompt": "Escreva um correio formal sobre a internet. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal: peça ajuda para resolver um problema de internet.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5697,7 +5697,7 @@
   },
   {
     "id": "pt:writing:b1e23",
-    "prompt": "Escreva um artigo sobre as redes sociais. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: as redes sociais são boas para os jovens?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5721,7 +5721,7 @@
   },
   {
     "id": "pt:writing:b1e24",
-    "prompt": "Escreva um relatório breve sobre o telemóvel. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: vantagens e desvantagens do telemóvel na escola.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5745,7 +5745,7 @@
   },
   {
     "id": "pt:writing:b1e25",
-    "prompt": "Escreva uma carta sobre a música. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: fale da música que gosta e porquê.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5769,7 +5769,7 @@
   },
   {
     "id": "pt:writing:b1e26",
-    "prompt": "Escreva um correio formal sobre o cinema. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal a um cinema: pergunte por uma atividade escolar.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5793,7 +5793,7 @@
   },
   {
     "id": "pt:writing:b1e27",
-    "prompt": "Escreva um artigo sobre a televisão. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: a televisão informa ou entretém?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5817,7 +5817,7 @@
   },
   {
     "id": "pt:writing:b1e28",
-    "prompt": "Escreva um relatório breve sobre a leitura. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: proponha ideias para incentivar a leitura.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5841,7 +5841,7 @@
   },
   {
     "id": "pt:writing:b1e29",
-    "prompt": "Escreva uma carta sobre a cultura. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: recomende uma atividade cultural na sua cidade.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5865,7 +5865,7 @@
   },
   {
     "id": "pt:writing:b1e30",
-    "prompt": "Escreva um correio formal sobre as festas. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal: peça autorização para organizar uma festa.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5889,7 +5889,7 @@
   },
   {
     "id": "pt:writing:b1e31",
-    "prompt": "Escreva um artigo sobre a comida. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: que comida representa a sua cultura?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5913,7 +5913,7 @@
   },
   {
     "id": "pt:writing:b1e32",
-    "prompt": "Escreva um relatório breve sobre a cozinha. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: proponha uma oficina de cozinha para jovens.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5937,7 +5937,7 @@
   },
   {
     "id": "pt:writing:b1e33",
-    "prompt": "Escreva uma carta sobre a roupa. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: conte uma compra de roupa de que gostou.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5961,7 +5961,7 @@
   },
   {
     "id": "pt:writing:b1e34",
-    "prompt": "Escreva um correio formal sobre as compras. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal: reclame um produto com defeito.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5985,7 +5985,7 @@
   },
   {
     "id": "pt:writing:b1e35",
-    "prompt": "Escreva um artigo sobre o tempo livre. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: como mudou o tempo livre?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6009,7 +6009,7 @@
   },
   {
     "id": "pt:writing:b1e36",
-    "prompt": "Escreva um relatório breve sobre o exercício. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: proponha um plano de exercício para o escritório.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6033,7 +6033,7 @@
   },
   {
     "id": "pt:writing:b1e37",
-    "prompt": "Escreva uma carta sobre o sono. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: conte como dorme e o que o ajuda.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6057,7 +6057,7 @@
   },
   {
     "id": "pt:writing:b1e38",
-    "prompt": "Escreva um correio formal sobre o stress. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal: peça uma reunião sobre o stress no trabalho.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6081,7 +6081,7 @@
   },
   {
     "id": "pt:writing:b1e39",
-    "prompt": "Escreva um artigo sobre a amizade. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: o que faz uma amizade durar?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6105,7 +6105,7 @@
   },
   {
     "id": "pt:writing:b1e40",
-    "prompt": "Escreva um relatório breve sobre o bairro. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: descreva o seu bairro e proponha uma melhoria.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6129,7 +6129,7 @@
   },
   {
     "id": "pt:writing:b1e41",
-    "prompt": "Escreva uma carta sobre o voluntariado. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: conte a sua experiência como voluntário.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6153,7 +6153,7 @@
   },
   {
     "id": "pt:writing:b1e42",
-    "prompt": "Escreva um correio formal sobre a política. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal: peça informação sobre um debate político.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6177,7 +6177,7 @@
   },
   {
     "id": "pt:writing:b1e43",
-    "prompt": "Escreva um artigo sobre a educação. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: o que é uma boa educação?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6201,7 +6201,7 @@
   },
   {
     "id": "pt:writing:b1e44",
-    "prompt": "Escreva um relatório breve sobre a língua. Descreva a situação, as causas e uma possível solução.",
+    "prompt": "Relatório: proponha ideias para praticar línguas.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6225,7 +6225,7 @@
   },
   {
     "id": "pt:writing:b1e45",
-    "prompt": "Escreva uma carta sobre a migração. Conte a sua experiência e pergunte a opinião da outra pessoa.",
+    "prompt": "Carta: conte a experiência de um amigo migrante.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6249,7 +6249,7 @@
   },
   {
     "id": "pt:writing:b1e46",
-    "prompt": "Escreva um correio formal sobre a diversidade. Explique o seu pedido e peça uma resposta.",
+    "prompt": "Correio formal: peça apoio para um projeto de diversidade.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6273,7 +6273,7 @@
   },
   {
     "id": "pt:writing:b1e47",
-    "prompt": "Escreva um artigo sobre a tradição. Dê a sua opinião e responda a um possível argumento contrário.",
+    "prompt": "Artigo: que tradição gostaria de conservar?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6321,7 +6321,7 @@
   },
   {
     "id": "pt:writing:b1g1",
-    "prompt": "Descreva como a saúde evoluiu no seu meio. Dê um exemplo.",
+    "prompt": "Descreva como mudou a sua saúde nos últimos anos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6344,7 +6344,7 @@
   },
   {
     "id": "pt:writing:b1g2",
-    "prompt": "Conte uma história sobre a alimentação. Qual foi a decisão mais importante?",
+    "prompt": "Conte uma história sobre uma comida que lhe ensinou algo.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6367,7 +6367,7 @@
   },
   {
     "id": "pt:writing:b1g3",
-    "prompt": "Escreva um texto informativo sobre o desporto para uma revista local. Dê os dados principais.",
+    "prompt": "Texto informativo sobre desporto para uma revista local.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6390,7 +6390,7 @@
   },
   {
     "id": "pt:writing:b1g4",
-    "prompt": "Escreva um texto para convencer os leitores sobre a família. Dê dois argumentos e um exemplo.",
+    "prompt": "Convença os leitores a passar mais tempo com a família.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6413,7 +6413,7 @@
   },
   {
     "id": "pt:writing:b1g5",
-    "prompt": "Explique os amigos e as suas consequências. Porque é importante?",
+    "prompt": "Explique porque os amigos são importantes.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6436,7 +6436,7 @@
   },
   {
     "id": "pt:writing:b1g6",
-    "prompt": "Escreva um guia sobre o trabalho. Indique os passos principais e um conselho.",
+    "prompt": "Guia para o primeiro dia de trabalho.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6459,7 +6459,7 @@
   },
   {
     "id": "pt:writing:b1g7",
-    "prompt": "Resuma duas posições sobre a escola e indique a diferença principal.",
+    "prompt": "Resuma duas posições sobre a escola e a diferença principal.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6482,7 +6482,7 @@
   },
   {
     "id": "pt:writing:b1g8",
-    "prompt": "Escreva uma avaliação sobre a formação. O que funcionou e o que poderia melhorar?",
+    "prompt": "Avalie um curso de formação que conhece.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "pt:writing:b1g9",
-    "prompt": "Escreva uma mensagem a um amigo sobre os estudos. Conte a sua opinião e pergunte a dele.",
+    "prompt": "Mensagem a um amigo: a sua opinião sobre os estudos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6528,7 +6528,7 @@
   },
   {
     "id": "pt:writing:b1g10",
-    "prompt": "Escreva uma mensagem formal sobre o dinheiro. Peça informação e justifique o seu pedido.",
+    "prompt": "Mensagem formal: peça informação sobre uma bolsa.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6551,7 +6551,7 @@
   },
   {
     "id": "pt:writing:b1g11",
-    "prompt": "Escreva uma cena sobre a habitação. Duas pessoas discutem amigavelmente as suas opiniões.",
+    "prompt": "Cena: dois vizinhos discutem uma obra no prédio.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6574,7 +6574,7 @@
   },
   {
     "id": "pt:writing:b1g12",
-    "prompt": "Escreva uma entrada de diário sobre a cidade. O que mudou na sua forma de pensar?",
+    "prompt": "Diário: como mudou a sua opinião sobre a cidade.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6597,7 +6597,7 @@
   },
   {
     "id": "pt:writing:b1g13",
-    "prompt": "Descreva como a aldeia evoluiu no seu meio. Dê um exemplo.",
+    "prompt": "Descreva como mudou a sua aldeia em dez anos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6620,7 +6620,7 @@
   },
   {
     "id": "pt:writing:b1g14",
-    "prompt": "Conte uma história sobre o ambiente. Qual foi a decisão mais importante?",
+    "prompt": "Conte uma história sobre um problema ambiental.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6643,7 +6643,7 @@
   },
   {
     "id": "pt:writing:b1g15",
-    "prompt": "Escreva um texto informativo sobre o tempo para uma revista local. Dê os dados principais.",
+    "prompt": "Texto informativo: como o tempo afeta a sua região.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6666,7 +6666,7 @@
   },
   {
     "id": "pt:writing:b1g16",
-    "prompt": "Escreva um texto para convencer os leitores sobre o clima. Dê dois argumentos e um exemplo.",
+    "prompt": "Convença os leitores a poupar água.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6689,7 +6689,7 @@
   },
   {
     "id": "pt:writing:b1g17",
-    "prompt": "Explique as viagens e as suas consequências. Porque é importante?",
+    "prompt": "Explique porque viajar muda as pessoas.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6712,7 +6712,7 @@
   },
   {
     "id": "pt:writing:b1g18",
-    "prompt": "Escreva um guia sobre as férias. Indique os passos principais e um conselho.",
+    "prompt": "Guia para preparar férias económicas.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6735,7 +6735,7 @@
   },
   {
     "id": "pt:writing:b1g19",
-    "prompt": "Resuma duas posições sobre o hotel e indique a diferença principal.",
+    "prompt": "Resuma duas opiniões sobre o turismo.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6758,7 +6758,7 @@
   },
   {
     "id": "pt:writing:b1g20",
-    "prompt": "Escreva uma avaliação sobre os transportes. O que funcionou e o que poderia melhorar?",
+    "prompt": "Avalie o transporte público da sua cidade.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6781,7 +6781,7 @@
   },
   {
     "id": "pt:writing:b1g21",
-    "prompt": "Escreva uma mensagem a um amigo sobre a tecnologia. Conte a sua opinião e pergunte a dele.",
+    "prompt": "Mensagem a um amigo: como usa a tecnologia.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6804,7 +6804,7 @@
   },
   {
     "id": "pt:writing:b1g22",
-    "prompt": "Escreva uma mensagem formal sobre a internet. Peça informação e justifique o seu pedido.",
+    "prompt": "Mensagem formal: peça a reparação da ligação.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6827,7 +6827,7 @@
   },
   {
     "id": "pt:writing:b1g23",
-    "prompt": "Escreva uma cena sobre as redes sociais. Duas pessoas discutem amigavelmente as suas opiniões.",
+    "prompt": "Cena: dois amigos discutem o uso do telemóvel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6850,7 +6850,7 @@
   },
   {
     "id": "pt:writing:b1g24",
-    "prompt": "Escreva uma entrada de diário sobre o telemóvel. O que mudou na sua forma de pensar?",
+    "prompt": "Diário: o que mudou na sua relação com o telemóvel.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6873,7 +6873,7 @@
   },
   {
     "id": "pt:writing:b1g25",
-    "prompt": "Descreva como a música evoluiu no seu meio. Dê um exemplo.",
+    "prompt": "Descreva como mudou a música que ouve.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6896,7 +6896,7 @@
   },
   {
     "id": "pt:writing:b1g26",
-    "prompt": "Conte uma história sobre o cinema. Qual foi a decisão mais importante?",
+    "prompt": "Conte uma história sobre um filme que o surpreendeu.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6919,7 +6919,7 @@
   },
   {
     "id": "pt:writing:b1g27",
-    "prompt": "Escreva um texto informativo sobre a televisão para uma revista local. Dê os dados principais.",
+    "prompt": "Texto informativo: como mudou a televisão.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6942,7 +6942,7 @@
   },
   {
     "id": "pt:writing:b1g28",
-    "prompt": "Escreva um texto para convencer os leitores sobre a leitura. Dê dois argumentos e um exemplo.",
+    "prompt": "Convença os leitores a ler mais.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6965,7 +6965,7 @@
   },
   {
     "id": "pt:writing:b1g29",
-    "prompt": "Explique a cultura e as suas consequências. Porque é importante?",
+    "prompt": "Explique porque a cultura é importante.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6988,7 +6988,7 @@
   },
   {
     "id": "pt:writing:b1g30",
-    "prompt": "Escreva um guia sobre as festas. Indique os passos principais e um conselho.",
+    "prompt": "Guia para organizar uma festa.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7011,7 +7011,7 @@
   },
   {
     "id": "pt:writing:b1g31",
-    "prompt": "Resuma duas posições sobre a comida e indique a diferença principal.",
+    "prompt": "Resuma duas opiniões sobre comida rápida.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7034,7 +7034,7 @@
   },
   {
     "id": "pt:writing:b1g32",
-    "prompt": "Escreva uma avaliação sobre a cozinha. O que funcionou e o que poderia melhorar?",
+    "prompt": "Avalie um curso de cozinha.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7057,7 +7057,7 @@
   },
   {
     "id": "pt:writing:b1g33",
-    "prompt": "Escreva uma mensagem a um amigo sobre a roupa. Conte a sua opinião e pergunte a dele.",
+    "prompt": "Mensagem a um amigo: onde compra roupa.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7080,7 +7080,7 @@
   },
   {
     "id": "pt:writing:b1g34",
-    "prompt": "Escreva uma mensagem formal sobre as compras. Peça informação e justifique o seu pedido.",
+    "prompt": "Mensagem formal: reclame uma compra online.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7103,7 +7103,7 @@
   },
   {
     "id": "pt:writing:b1g35",
-    "prompt": "Escreva uma cena sobre o tempo livre. Duas pessoas discutem amigavelmente as suas opiniões.",
+    "prompt": "Cena: dois amigos discutem o tempo livre.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7126,7 +7126,7 @@
   },
   {
     "id": "pt:writing:b1g36",
-    "prompt": "Escreva uma entrada de diário sobre o exercício. O que mudou na sua forma de pensar?",
+    "prompt": "Diário: o que mudou na sua forma de fazer exercício.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7149,7 +7149,7 @@
   },
   {
     "id": "pt:writing:b1g37",
-    "prompt": "Descreva como o sono evoluiu no seu meio. Dê um exemplo.",
+    "prompt": "Descreva como mudou o seu sono.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7172,7 +7172,7 @@
   },
   {
     "id": "pt:writing:b1g38",
-    "prompt": "Conte uma história sobre o stress. Qual foi a decisão mais importante?",
+    "prompt": "Conte uma história sobre um momento de stress.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7195,7 +7195,7 @@
   },
   {
     "id": "pt:writing:b1g39",
-    "prompt": "Escreva um texto informativo sobre a amizade para uma revista local. Dê os dados principais.",
+    "prompt": "Texto informativo: como manter uma amizade.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7218,7 +7218,7 @@
   },
   {
     "id": "pt:writing:b1g40",
-    "prompt": "Escreva um texto para convencer os leitores sobre o bairro. Dê dois argumentos e um exemplo.",
+    "prompt": "Convença os leitores a conhecer os vizinhos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7241,7 +7241,7 @@
   },
   {
     "id": "pt:writing:b1g41",
-    "prompt": "Explique o voluntariado e as suas consequências. Porque é importante?",
+    "prompt": "Explique porque o voluntariado ajuda.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7264,7 +7264,7 @@
   },
   {
     "id": "pt:writing:b1g42",
-    "prompt": "Escreva um guia sobre a política. Indique os passos principais e um conselho.",
+    "prompt": "Guia para se informar sobre política.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7287,7 +7287,7 @@
   },
   {
     "id": "pt:writing:b1g43",
-    "prompt": "Resuma duas posições sobre a educação e indique a diferença principal.",
+    "prompt": "Resuma duas opiniões sobre a educação.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7310,7 +7310,7 @@
   },
   {
     "id": "pt:writing:b1g44",
-    "prompt": "Escreva uma avaliação sobre a língua. O que funcionou e o que poderia melhorar?",
+    "prompt": "Avalie um curso online de português.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7333,7 +7333,7 @@
   },
   {
     "id": "pt:writing:b1g45",
-    "prompt": "Escreva uma mensagem a um amigo sobre a migração. Conte a sua opinião e pergunte a dele.",
+    "prompt": "Mensagem a um amigo: uma experiência com migração.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7356,7 +7356,7 @@
   },
   {
     "id": "pt:writing:b1g46",
-    "prompt": "Escreva uma mensagem formal sobre a diversidade. Peça informação e justifique o seu pedido.",
+    "prompt": "Mensagem formal: proponha uma atividade de diversidade.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7379,7 +7379,7 @@
   },
   {
     "id": "pt:writing:b1g47",
-    "prompt": "Escreva uma cena sobre a tradição. Duas pessoas discutem amigavelmente as suas opiniões.",
+    "prompt": "Cena: duas pessoas discutem uma tradição.",
     "level": "B1",
     "curated": true,
     "track": "general",
