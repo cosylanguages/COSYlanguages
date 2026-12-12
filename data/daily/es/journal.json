@@ -1,7 +1,7 @@
 [
   {
     "id": "es:writing:jA101",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «la ciudad». ¿Cómo se siente?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre la ciudad. ¿Cómo se siente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -18,14 +18,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué hace sobre el tema «la ciudad»?",
-      "En tu diario: Sobre el tema «la ciudad»: ¿Cómo se siente?",
-      "En tu diario: Sobre el tema «la ciudad»: ¿Qué hace mañana?"
+      "En tu diario: ¿Qué hace sobre la ciudad?",
+      "En tu diario: ¿Cómo se siente?",
+      "En tu diario: ¿Qué hace mañana?"
     ]
   },
   {
     "id": "es:writing:jA102",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el móvil». ¿Cómo se siente?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el móvil. ¿Cómo se siente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -42,14 +42,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué hace sobre el tema «el móvil»?",
-      "En tu diario: Sobre el tema «el móvil»: ¿Cómo se siente?",
-      "En tu diario: Sobre el tema «el móvil»: ¿Qué hace mañana?"
+      "En tu diario: ¿Qué hace sobre el móvil?",
+      "En tu diario: ¿Cómo se siente?",
+      "En tu diario: ¿Qué hace mañana?"
     ]
   },
   {
     "id": "es:writing:jA103",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el ejercicio». ¿Cómo se siente?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el ejercicio. ¿Cómo se siente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -66,14 +66,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué hace sobre el tema «el ejercicio»?",
-      "En tu diario: Sobre el tema «el ejercicio»: ¿Cómo se siente?",
-      "En tu diario: Sobre el tema «el ejercicio»: ¿Qué hace mañana?"
+      "En tu diario: ¿Qué hace sobre el ejercicio?",
+      "En tu diario: ¿Cómo se siente?",
+      "En tu diario: ¿Qué hace mañana?"
     ]
   },
   {
     "id": "es:writing:jA104",
-    "prompt": "Entrada de diario: Cuente tres frases sobre el tema «las vacaciones». ¿Qué hace?",
+    "prompt": "Entrada de diario: Cuente tres frases sobre las vacaciones. ¿Qué hace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -90,14 +90,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «las vacaciones»?",
-      "En tu diario: Sobre el tema «las vacaciones»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «las vacaciones»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA105",
-    "prompt": "Entrada de diario: Cuente tres frases sobre el tema «las fiestas». ¿Qué hace?",
+    "prompt": "Entrada de diario: Cuente tres frases sobre las fiestas. ¿Qué hace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -114,14 +114,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «las fiestas»?",
-      "En tu diario: Sobre el tema «las fiestas»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «las fiestas»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA106",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el equilibrio vida-trabajo». ¿Cómo se siente?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el equilibrio vida-trabajo. ¿Cómo se siente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -138,14 +138,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué hace sobre el tema «el equilibrio vida-trabajo»?",
-      "En tu diario: Sobre el tema «el equilibrio vida-trabajo»: ¿Cómo se siente?",
-      "En tu diario: Sobre el tema «el equilibrio vida-trabajo»: ¿Qué hace mañana?"
+      "En tu diario: ¿Qué hace sobre el equilibrio vida-trabajo?",
+      "En tu diario: ¿Cómo se siente?",
+      "En tu diario: ¿Qué hace mañana?"
     ]
   },
   {
     "id": "es:writing:jA107",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el dinero». ¿Cómo se siente?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el dinero. ¿Cómo se siente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -162,14 +162,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué hace sobre el tema «el dinero»?",
-      "En tu diario: Sobre el tema «el dinero»: ¿Cómo se siente?",
-      "En tu diario: Sobre el tema «el dinero»: ¿Qué hace mañana?"
+      "En tu diario: ¿Qué hace sobre el dinero?",
+      "En tu diario: ¿Cómo se siente?",
+      "En tu diario: ¿Qué hace mañana?"
     ]
   },
   {
     "id": "es:writing:jA108",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «internet». ¿Cómo se siente?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre internet. ¿Cómo se siente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -186,14 +186,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué hace sobre el tema «internet»?",
-      "En tu diario: Sobre el tema «internet»: ¿Cómo se siente?",
-      "En tu diario: Sobre el tema «internet»: ¿Qué hace mañana?"
+      "En tu diario: ¿Qué hace sobre internet?",
+      "En tu diario: ¿Cómo se siente?",
+      "En tu diario: ¿Qué hace mañana?"
     ]
   },
   {
     "id": "es:writing:jA109",
-    "prompt": "Entrada de diario: Cuente tres frases sobre el tema «la política». ¿Qué hace?",
+    "prompt": "Entrada de diario: Cuente tres frases sobre la política. ¿Qué hace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -210,14 +210,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «la política»?",
-      "En tu diario: Sobre el tema «la política»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «la política»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA110",
-    "prompt": "Entrada de diario: Cuente tres frases sobre el tema «la familia». ¿Qué hace?",
+    "prompt": "Entrada de diario: Cuente tres frases sobre la familia. ¿Qué hace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -234,14 +234,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «la familia»?",
-      "En tu diario: Sobre el tema «la familia»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «la familia»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA111",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «las compras». ¿Cómo se siente?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre las compras. ¿Cómo se siente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -258,9 +258,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué hace sobre el tema «las compras»?",
-      "En tu diario: Sobre el tema «las compras»: ¿Cómo se siente?",
-      "En tu diario: Sobre el tema «las compras»: ¿Qué hace mañana?"
+      "En tu diario: ¿Qué hace sobre las compras?",
+      "En tu diario: ¿Cómo se siente?",
+      "En tu diario: ¿Qué hace mañana?"
     ]
   },
   {
@@ -289,7 +289,7 @@
   },
   {
     "id": "es:writing:jA113",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el medio ambiente». ¿Qué pasa?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el medio ambiente. ¿Qué pasa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -306,14 +306,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «el medio ambiente»?",
-      "En tu diario: Sobre el tema «el medio ambiente»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «el medio ambiente»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA114",
-    "prompt": "Entrada de diario: Cuente tres frases sobre el tema «el trabajo». ¿Qué hace?",
+    "prompt": "Entrada de diario: Cuente tres frases sobre el trabajo. ¿Qué hace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -330,14 +330,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «el trabajo»?",
-      "En tu diario: Sobre el tema «el trabajo»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «el trabajo»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA115",
-    "prompt": "Entrada de diario: Cuente tres frases sobre el tema «el clima». ¿Qué hace?",
+    "prompt": "Entrada de diario: Cuente tres frases sobre el clima. ¿Qué hace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -354,14 +354,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «el clima»?",
-      "En tu diario: Sobre el tema «el clima»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «el clima»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA116",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «la alimentación». ¿Qué pasa?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre la alimentación. ¿Qué pasa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -378,14 +378,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «la alimentación»?",
-      "En tu diario: Sobre el tema «la alimentación»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «la alimentación»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA117",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el cine». ¿Qué pasa?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el cine. ¿Qué pasa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -402,14 +402,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «el cine»?",
-      "En tu diario: Sobre el tema «el cine»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «el cine»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA118",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el estrés». ¿Qué pasa?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el estrés. ¿Qué pasa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -426,14 +426,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «el estrés»?",
-      "En tu diario: Sobre el tema «el estrés»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «el estrés»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA119",
-    "prompt": "Entrada de diario: Cuente tres frases sobre el tema «la lectura». ¿Qué hace?",
+    "prompt": "Entrada de diario: Cuente tres frases sobre la lectura. ¿Qué hace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -450,9 +450,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «la lectura»?",
-      "En tu diario: Sobre el tema «la lectura»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «la lectura»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
@@ -481,7 +481,7 @@
   },
   {
     "id": "es:writing:jA121",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «la felicidad». ¿Qué pasa?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre la felicidad. ¿Qué pasa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -498,14 +498,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «la felicidad»?",
-      "En tu diario: Sobre el tema «la felicidad»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «la felicidad»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA122",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «la ciudad». ¿Qué pasa?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre la ciudad. ¿Qué pasa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -522,14 +522,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «la ciudad»?",
-      "En tu diario: Sobre el tema «la ciudad»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «la ciudad»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA123",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el móvil». ¿Qué pasa?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el móvil. ¿Qué pasa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -546,9 +546,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «el móvil»?",
-      "En tu diario: Sobre el tema «el móvil»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «el móvil»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
@@ -577,7 +577,7 @@
   },
   {
     "id": "es:writing:jA125",
-    "prompt": "Entrada de diario: Hable sobre el tema «el tiempo». Diga tres frases. ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Hable sobre el tiempo. Diga tres frases. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -594,14 +594,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: También sobre «el tiempo»: ¿Qué es el tema «el tiempo»?",
-      "En tu diario: Sobre el tema «el tiempo»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «el tiempo»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece el tiempo?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA126",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el ejercicio». ¿Qué pasa?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el ejercicio. ¿Qué pasa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -618,14 +618,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en su historia sobre «el ejercicio»?",
-      "En tu diario: Sobre el tema «el ejercicio»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «el ejercicio»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en su historia?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA127",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «la salud». ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre la salud. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -642,14 +642,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué es el tema «la salud»?",
-      "En tu diario: Sobre el tema «la salud»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «la salud»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece la salud?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA128",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el pueblo». ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el pueblo. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -666,14 +666,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué es el tema «el pueblo»?",
-      "En tu diario: Sobre el tema «el pueblo»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «el pueblo»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece el pueblo?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA129",
-    "prompt": "Entrada de diario: Hable sobre el tema «la televisión». Diga tres frases. ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Hable sobre la televisión. Diga tres frases. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -690,14 +690,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: También sobre «la televisión»: ¿Qué es el tema «la televisión»?",
-      "En tu diario: Sobre el tema «la televisión»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «la televisión»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece la televisión?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA130",
-    "prompt": "Entrada de diario: Hable sobre el tema «el deporte». Diga tres frases. ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Hable sobre el deporte. Diga tres frases. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -714,14 +714,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: También sobre «el deporte»: ¿Qué es el tema «el deporte»?",
-      "En tu diario: Sobre el tema «el deporte»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «el deporte»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece el deporte?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA131",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «la música». ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre la música. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -738,14 +738,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué es el tema «la música»?",
-      "En tu diario: Sobre el tema «la música»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «la música»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece la música?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA132",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el sueño». ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el sueño. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -762,14 +762,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué es el tema «el sueño»?",
-      "En tu diario: Sobre el tema «el sueño»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «el sueño»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece el sueño?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA133",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el futuro». ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el futuro. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -786,14 +786,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué es el tema «el futuro»?",
-      "En tu diario: Sobre el tema «el futuro»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «el futuro»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece el futuro?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA134",
-    "prompt": "Entrada de diario: Hable sobre el tema «la amistad». Diga tres frases. ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Hable sobre la amistad. Diga tres frases. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -810,14 +810,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: También sobre «la amistad»: ¿Qué es el tema «la amistad»?",
-      "En tu diario: Sobre el tema «la amistad»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «la amistad»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece la amistad?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA135",
-    "prompt": "Entrada de diario: Hable sobre el tema «la salud». Diga tres frases. ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Hable sobre la salud. Diga tres frases. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -834,14 +834,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: También sobre «la salud»: ¿Qué es el tema «la salud»?",
-      "En tu diario: También sobre «la salud»: Sobre el tema «la salud»: ¿Qué es importante para usted?",
-      "En tu diario: También sobre «la salud»: Sobre el tema «la salud»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece la salud?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA136",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «la vivienda». ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre la vivienda. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -858,14 +858,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué es el tema «la vivienda»?",
-      "En tu diario: Sobre el tema «la vivienda»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «la vivienda»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece la vivienda?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA137",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «las redes sociales». ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre las redes sociales. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -882,14 +882,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué es el tema «las redes sociales»?",
-      "En tu diario: Sobre el tema «las redes sociales»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «las redes sociales»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece las redes sociales?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA138",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el tiempo libre». ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el tiempo libre. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -906,14 +906,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Qué es el tema «el tiempo libre»?",
-      "En tu diario: Sobre el tema «el tiempo libre»: ¿Qué es importante para usted?",
-      "En tu diario: Sobre el tema «el tiempo libre»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece el tiempo libre?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA139",
-    "prompt": "Entrada de diario: Hable sobre el tema «el pueblo». Diga tres frases. ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Hable sobre el pueblo. Diga tres frases. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -930,14 +930,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: También sobre «el pueblo»: ¿Qué es el tema «el pueblo»?",
-      "En tu diario: También sobre «el pueblo»: Sobre el tema «el pueblo»: ¿Qué es importante para usted?",
-      "En tu diario: También sobre «el pueblo»: Sobre el tema «el pueblo»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece el pueblo?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
     "id": "es:writing:jA140",
-    "prompt": "Entrada de diario: Hable sobre el tema «la música». Diga tres frases. ¿Qué es importante para usted?",
+    "prompt": "Entrada de diario: Hable sobre la música. Diga tres frases. ¿Qué es importante para usted?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -954,9 +954,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: También sobre «la música»: ¿Qué es el tema «la música»?",
-      "En tu diario: También sobre «la música»: Sobre el tema «la música»: ¿Qué es importante para usted?",
-      "En tu diario: También sobre «la música»: Sobre el tema «la música»: ¿Qué hace?"
+      "En tu diario: ¿Qué le parece la música?",
+      "En tu diario: ¿Qué es importante para usted?",
+      "En tu diario: ¿Qué hace?"
     ]
   },
   {
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "es:writing:jA144",
-    "prompt": "Entrada de diario: Nombra cinco objetos de tu salón y di de qué color son. ¿Puede contarme más?",
+    "prompt": "Entrada de diario: Nombra cinco objetos de tu salón y di de qué color son. ¿Puedes contarme más?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "es:writing:jA146",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «la vivienda». ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre la vivienda. ¿Quién está? ¿Qué hacen las personas?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1098,14 +1098,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en la escena sobre «la vivienda»?",
-      "En tu diario: Sobre el tema «la vivienda»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «la vivienda»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en la escena?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA147",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «las redes sociales». ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre las redes sociales. ¿Quién está? ¿Qué hacen las personas?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1122,14 +1122,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en la escena sobre «las redes sociales»?",
-      "En tu diario: Sobre el tema «las redes sociales»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «las redes sociales»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en la escena?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
     "id": "es:writing:jA148",
-    "prompt": "Entrada de diario: Escriba tres frases sobre el tema «el tiempo libre». ¿Quién está? ¿Qué hacen las personas?",
+    "prompt": "Entrada de diario: Escriba tres frases sobre el tiempo libre. ¿Quién está? ¿Qué hacen las personas?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1146,9 +1146,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: ¿Quién está en la escena sobre «el tiempo libre»?",
-      "En tu diario: Sobre el tema «el tiempo libre»: ¿Qué hacen las personas?",
-      "En tu diario: Sobre el tema «el tiempo libre»: ¿Cómo termina?"
+      "En tu diario: ¿Quién está en la escena?",
+      "En tu diario: ¿Qué hacen las personas?",
+      "En tu diario: ¿Cómo termina?"
     ]
   },
   {
@@ -1201,7 +1201,7 @@
   },
   {
     "id": "es:writing:jA201",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «la ciudad». ¿Qué le ha preocupado hoy?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre la ciudad. ¿Qué le ha preocupado hoy?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "es:writing:jA202",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «el móvil». ¿Qué le ha preocupado hoy?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el móvil. ¿Qué le ha preocupado hoy?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "es:writing:jA203",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «el ejercicio». ¿Qué le ha preocupado hoy?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el ejercicio. ¿Qué le ha preocupado hoy?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1273,7 +1273,7 @@
   },
   {
     "id": "es:writing:jA204",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «las vacaciones». ¿Qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una historia sobre las vacaciones. ¿Qué aprendió?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "es:writing:jA205",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «las fiestas». ¿Qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una historia sobre las fiestas. ¿Qué aprendió?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "es:writing:jA206",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «el medio ambiente». ¿Qué pasó y qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una historia sobre el medio ambiente. ¿Qué pasó y qué aprendió?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "es:writing:jA207",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «la alimentación». ¿Qué pasó y qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una historia sobre la alimentación. ¿Qué pasó y qué aprendió?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "es:writing:jA208",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «el cine». ¿Qué pasó y qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una historia sobre el cine. ¿Qué pasó y qué aprendió?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "es:writing:jA209",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «la política». ¿Qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una historia sobre la política. ¿Qué aprendió?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "es:writing:jA210",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «el trabajo». ¿Qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una historia sobre el trabajo. ¿Qué aprendió?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "es:writing:jA211",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «el estrés». ¿Qué pasó y qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una historia sobre el estrés. ¿Qué pasó y qué aprendió?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "es:writing:jA213",
-    "prompt": "Entrada de diario: Describa cómo ha cambiado el tema «la salud» en su vida. ¿Qué es diferente ahora?",
+    "prompt": "Entrada de diario: Describa cómo ha cambiado el tema de la salud en su vida. ¿Qué es diferente ahora?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "es:writing:jA215",
-    "prompt": "Entrada de diario: Describa su experiencia sobre el tema «el tiempo». ¿Qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa su experiencia sobre el tiempo. ¿Qué ha cambiado?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1561,7 +1561,7 @@
   },
   {
     "id": "es:writing:jA216",
-    "prompt": "Entrada de diario: Describa cómo ha cambiado el tema «el pueblo» en su vida. ¿Qué es diferente ahora?",
+    "prompt": "Entrada de diario: Describa cómo ha cambiado el tema del pueblo en su vida. ¿Qué es diferente ahora?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "es:writing:jA217",
-    "prompt": "Entrada de diario: Describa cómo ha cambiado el tema «la música» en su vida. ¿Qué es diferente ahora?",
+    "prompt": "Entrada de diario: Describa cómo ha cambiado el tema de la música en su vida. ¿Qué es diferente ahora?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1609,7 +1609,7 @@
   },
   {
     "id": "es:writing:jA218",
-    "prompt": "Entrada de diario: Describa cómo ha cambiado el tema «el sueño» en su vida. ¿Qué es diferente ahora?",
+    "prompt": "Entrada de diario: Describa cómo ha cambiado el tema del sueño en su vida. ¿Qué es diferente ahora?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "es:writing:jA219",
-    "prompt": "Entrada de diario: Describa su experiencia sobre el tema «la televisión». ¿Qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa su experiencia sobre la televisión. ¿Qué ha cambiado?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1657,7 +1657,7 @@
   },
   {
     "id": "es:writing:jA220",
-    "prompt": "Entrada de diario: Describa su experiencia sobre el tema «el deporte». ¿Qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa su experiencia sobre el deporte. ¿Qué ha cambiado?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "es:writing:jA221",
-    "prompt": "Entrada de diario: Escriba una escena corta sobre el tema «la vivienda». Dos personas no están de acuerdo.",
+    "prompt": "Entrada de diario: Escriba una escena corta sobre la vivienda. Dos personas no están de acuerdo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1705,7 +1705,7 @@
   },
   {
     "id": "es:writing:jA222",
-    "prompt": "Entrada de diario: Escriba una escena corta sobre el tema «las redes sociales». Dos personas no están de acuerdo.",
+    "prompt": "Entrada de diario: Escriba una escena corta sobre las redes sociales. Dos personas no están de acuerdo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "es:writing:jA223",
-    "prompt": "Entrada de diario: Escriba una escena corta sobre el tema «el tiempo libre». Dos personas no están de acuerdo.",
+    "prompt": "Entrada de diario: Escriba una escena corta sobre el tiempo libre. Dos personas no están de acuerdo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "es:writing:jA224",
-    "prompt": "Entrada de diario: Describa su experiencia sobre el tema «la amistad». ¿Qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa su experiencia sobre la amistad. ¿Qué ha cambiado?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1801,7 +1801,7 @@
   },
   {
     "id": "es:writing:jA226",
-    "prompt": "Entrada de diario: Explique el tema «los viajes» con un ejemplo. ¿Por qué es importante?",
+    "prompt": "Entrada de diario: Explique el tema de los viajes con un ejemplo. ¿Por qué es importante?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1825,7 +1825,7 @@
   },
   {
     "id": "es:writing:jA227",
-    "prompt": "Entrada de diario: Explique el tema «la cultura» con un ejemplo. ¿Por qué es importante?",
+    "prompt": "Entrada de diario: Explique el tema de la cultura con un ejemplo. ¿Por qué es importante?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "es:writing:jA228",
-    "prompt": "Entrada de diario: Explique el tema «el voluntariado» con un ejemplo. ¿Por qué es importante?",
+    "prompt": "Entrada de diario: Explique el tema del voluntariado con un ejemplo. ¿Por qué es importante?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1873,7 +1873,7 @@
   },
   {
     "id": "es:writing:jA229",
-    "prompt": "Entrada de diario: Dé cinco ideas sobre el tema «la salud». ¿Cuál quiere probar y por qué?",
+    "prompt": "Entrada de diario: Dé cinco ideas sobre la salud. ¿Cuál quiere probar y por qué?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1897,7 +1897,7 @@
   },
   {
     "id": "es:writing:jA230",
-    "prompt": "Entrada de diario: Dé cinco ideas sobre el tema «el pueblo». ¿Cuál quiere probar y por qué?",
+    "prompt": "Entrada de diario: Dé cinco ideas sobre el pueblo. ¿Cuál quiere probar y por qué?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1921,7 +1921,7 @@
   },
   {
     "id": "es:writing:jA231",
-    "prompt": "Entrada de diario: Explique el tema «los amigos» con un ejemplo. ¿Por qué es importante?",
+    "prompt": "Entrada de diario: Explique el tema de los amigos con un ejemplo. ¿Por qué es importante?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "es:writing:jA233",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la tecnología». Diga su opinión y pregunte la suya.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la tecnología. Diga su opinión y pregunte la suya.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1993,7 +1993,7 @@
   },
   {
     "id": "es:writing:jA234",
-    "prompt": "Entrada de diario: Dé cinco ideas sobre el tema «la música». ¿Cuál quiere probar y por qué?",
+    "prompt": "Entrada de diario: Dé cinco ideas sobre la música. ¿Cuál quiere probar y por qué?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "es:writing:jA235",
-    "prompt": "Entrada de diario: Dé cinco ideas sobre el tema «el sueño». ¿Cuál quiere probar y por qué?",
+    "prompt": "Entrada de diario: Dé cinco ideas sobre el sueño. ¿Cuál quiere probar y por qué?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2041,7 +2041,7 @@
   },
   {
     "id": "es:writing:jA236",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la ropa». Diga su opinión y pregunte la suya.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la ropa. Diga su opinión y pregunte la suya.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "es:writing:jA237",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la migración». Diga su opinión y pregunte la suya.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la migración. Diga su opinión y pregunte la suya.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "es:writing:jA238",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «los estudios». Diga su opinión y pregunte la suya.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre los estudios. Diga su opinión y pregunte la suya.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "es:writing:jA239",
-    "prompt": "Entrada de diario: Planee algo sobre el tema «el dinero». ¿Qué necesita y cuándo lo hace?",
+    "prompt": "Entrada de diario: Planee algo sobre el dinero. ¿Qué necesita y cuándo lo hace?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "es:writing:jA240",
-    "prompt": "Entrada de diario: Planee algo sobre el tema «internet». ¿Qué necesita y cuándo lo hace?",
+    "prompt": "Entrada de diario: Planee algo sobre internet. ¿Qué necesita y cuándo lo hace?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2161,7 +2161,7 @@
   },
   {
     "id": "es:writing:jA241",
-    "prompt": "Entrada de diario: Escriba un texto sobre el tema «el tiempo» para sus vecinos. Dé la información más importante.",
+    "prompt": "Entrada de diario: Escriba un texto sobre el tiempo para sus vecinos. Dé la información más importante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2185,7 +2185,7 @@
   },
   {
     "id": "es:writing:jA242",
-    "prompt": "Entrada de diario: Escriba un texto sobre el tema «la televisión» para sus vecinos. Dé la información más importante.",
+    "prompt": "Entrada de diario: Escriba un texto sobre la televisión para sus vecinos. Dé la información más importante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2209,7 +2209,7 @@
   },
   {
     "id": "es:writing:jA243",
-    "prompt": "Entrada de diario: Escriba un texto sobre el tema «el deporte» para sus vecinos. Dé la información más importante.",
+    "prompt": "Entrada de diario: Escriba un texto sobre el deporte para sus vecinos. Dé la información más importante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2233,7 +2233,7 @@
   },
   {
     "id": "es:writing:jA244",
-    "prompt": "Entrada de diario: Planee algo sobre el tema «las compras». ¿Qué necesita y cuándo lo hace?",
+    "prompt": "Entrada de diario: Planee algo sobre las compras. ¿Qué necesita y cuándo lo hace?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2281,7 +2281,7 @@
   },
   {
     "id": "es:writing:jA246",
-    "prompt": "Entrada de diario: Escriba un texto sobre el tema «la amistad» para sus vecinos. Dé la información más importante.",
+    "prompt": "Entrada de diario: Escriba un texto sobre la amistad para sus vecinos. Dé la información más importante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "es:writing:jA247",
-    "prompt": "Entrada de diario: Escriba una guía corta sobre el tema «las vacaciones». Indique los pasos principales.",
+    "prompt": "Entrada de diario: Escriba una guía corta sobre las vacaciones. Indique los pasos principales.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "es:writing:jA248",
-    "prompt": "Entrada de diario: Escriba una guía corta sobre el tema «las fiestas». Indique los pasos principales.",
+    "prompt": "Entrada de diario: Escriba una guía corta sobre las fiestas. Indique los pasos principales.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2377,7 +2377,7 @@
   },
   {
     "id": "es:writing:jA250",
-    "prompt": "Entrada de diario: Algunas personas dicen que el tema «los viajes» es muy importante. ¿Qué piensa usted?",
+    "prompt": "Entrada de diario: Algunas personas dicen que el tema de los viajes es muy importante. ¿Qué piensa usted?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2401,7 +2401,7 @@
   },
   {
     "id": "es:writing:jB101",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «la ciudad». ¿Qué ha cambiado en su forma de pensar?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre la ciudad. ¿Qué ha cambiado en su forma de pensar?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "es:writing:jB102",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «el móvil». ¿Qué ha cambiado en su forma de pensar?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el móvil. ¿Qué ha cambiado en su forma de pensar?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "es:writing:jB103",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «el ejercicio». ¿Qué ha cambiado en su forma de pensar?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el ejercicio. ¿Qué ha cambiado en su forma de pensar?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2473,7 +2473,7 @@
   },
   {
     "id": "es:writing:jB104",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «las vacaciones». ¿Cuál fue el punto de giro?",
+    "prompt": "Entrada de diario: Cuente una historia sobre las vacaciones. ¿Cuál fue el punto de giro?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "es:writing:jB105",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «las fiestas». ¿Cuál fue el punto de giro?",
+    "prompt": "Entrada de diario: Cuente una historia sobre las fiestas. ¿Cuál fue el punto de giro?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2521,7 +2521,7 @@
   },
   {
     "id": "es:writing:jB106",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «el medio ambiente». ¿Cuál fue la decisión más importante?",
+    "prompt": "Entrada de diario: Cuente una historia sobre el medio ambiente. ¿Cuál fue la decisión más importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2545,7 +2545,7 @@
   },
   {
     "id": "es:writing:jB107",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «la alimentación». ¿Cuál fue la decisión más importante?",
+    "prompt": "Entrada de diario: Cuente una historia sobre la alimentación. ¿Cuál fue la decisión más importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2569,7 +2569,7 @@
   },
   {
     "id": "es:writing:jB108",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «el cine». ¿Cuál fue la decisión más importante?",
+    "prompt": "Entrada de diario: Cuente una historia sobre el cine. ¿Cuál fue la decisión más importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2593,7 +2593,7 @@
   },
   {
     "id": "es:writing:jB109",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «la política». ¿Cuál fue el punto de giro?",
+    "prompt": "Entrada de diario: Cuente una historia sobre la política. ¿Cuál fue el punto de giro?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2617,7 +2617,7 @@
   },
   {
     "id": "es:writing:jB110",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «el trabajo». ¿Cuál fue el punto de giro?",
+    "prompt": "Entrada de diario: Cuente una historia sobre el trabajo. ¿Cuál fue el punto de giro?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2641,7 +2641,7 @@
   },
   {
     "id": "es:writing:jB111",
-    "prompt": "Entrada de diario: Cuente una historia sobre el tema «el estrés». ¿Cuál fue la decisión más importante?",
+    "prompt": "Entrada de diario: Cuente una historia sobre el estrés. ¿Cuál fue la decisión más importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2665,7 +2665,7 @@
   },
   {
     "id": "es:writing:jB112",
-    "prompt": "Entrada de diario: Describa cómo ha evolucionado el tema «la salud» en su entorno. Dé un ejemplo.",
+    "prompt": "Entrada de diario: Describa cómo ha evolucionado el tema de la salud en su entorno. Dé un ejemplo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2689,7 +2689,7 @@
   },
   {
     "id": "es:writing:jB113",
-    "prompt": "Entrada de diario: Describa cómo ha evolucionado el tema «el pueblo» en su entorno. Dé un ejemplo.",
+    "prompt": "Entrada de diario: Describa cómo ha evolucionado el tema del pueblo en su entorno. Dé un ejemplo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2737,7 +2737,7 @@
   },
   {
     "id": "es:writing:jB115",
-    "prompt": "Entrada de diario: Describa una experiencia sobre el tema «el tiempo». ¿Qué era diferente antes y qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa una experiencia sobre el tiempo. ¿Qué era diferente antes y qué ha cambiado?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2761,7 +2761,7 @@
   },
   {
     "id": "es:writing:jB116",
-    "prompt": "Entrada de diario: Describa cómo ha evolucionado el tema «la música» en su entorno. Dé un ejemplo.",
+    "prompt": "Entrada de diario: Describa cómo ha evolucionado el tema de la música en su entorno. Dé un ejemplo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "es:writing:jB117",
-    "prompt": "Entrada de diario: Describa cómo ha evolucionado el tema «el sueño» en su entorno. Dé un ejemplo.",
+    "prompt": "Entrada de diario: Describa cómo ha evolucionado el tema del sueño en su entorno. Dé un ejemplo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2809,7 +2809,7 @@
   },
   {
     "id": "es:writing:jB118",
-    "prompt": "Entrada de diario: Escriba una escena sobre el tema «la vivienda». Dos personas discuten amistosamente sus opiniones.",
+    "prompt": "Entrada de diario: Escriba una escena sobre la vivienda. Dos personas discuten amistosamente sus opiniones.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "es:writing:jB119",
-    "prompt": "Entrada de diario: Describa una experiencia sobre el tema «la televisión». ¿Qué era diferente antes y qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa una experiencia sobre la televisión. ¿Qué era diferente antes y qué ha cambiado?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "es:writing:jB120",
-    "prompt": "Entrada de diario: Describa una experiencia sobre el tema «el deporte». ¿Qué era diferente antes y qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa una experiencia sobre el deporte. ¿Qué era diferente antes y qué ha cambiado?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2881,7 +2881,7 @@
   },
   {
     "id": "es:writing:jB121",
-    "prompt": "Entrada de diario: Escriba una escena sobre el tema «las redes sociales». Dos personas discuten amistosamente sus opiniones.",
+    "prompt": "Entrada de diario: Escriba una escena sobre las redes sociales. Dos personas discuten amistosamente sus opiniones.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2905,7 +2905,7 @@
   },
   {
     "id": "es:writing:jB122",
-    "prompt": "Entrada de diario: Escriba una escena sobre el tema «el tiempo libre». Dos personas discuten amistosamente sus opiniones.",
+    "prompt": "Entrada de diario: Escriba una escena sobre el tiempo libre. Dos personas discuten amistosamente sus opiniones.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2929,7 +2929,7 @@
   },
   {
     "id": "es:writing:jB123",
-    "prompt": "Entrada de diario: Escriba una escena sobre el tema «la tradición». Dos personas discuten amistosamente sus opiniones.",
+    "prompt": "Entrada de diario: Escriba una escena sobre la tradición. Dos personas discuten amistosamente sus opiniones.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2953,7 +2953,7 @@
   },
   {
     "id": "es:writing:jB124",
-    "prompt": "Entrada de diario: Describa una experiencia sobre el tema «la amistad». ¿Qué era diferente antes y qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa una experiencia sobre la amistad. ¿Qué era diferente antes y qué ha cambiado?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2977,7 +2977,7 @@
   },
   {
     "id": "es:writing:jB125",
-    "prompt": "Entrada de diario: Reúna cinco ideas sobre el tema «la salud». ¿Cuál es la más importante para usted y por qué?",
+    "prompt": "Entrada de diario: Reúna cinco ideas sobre la salud. ¿Cuál es la más importante para usted y por qué?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3001,7 +3001,7 @@
   },
   {
     "id": "es:writing:jB126",
-    "prompt": "Entrada de diario: Explique el tema «los viajes» y sus consecuencias. ¿Por qué es importante?",
+    "prompt": "Entrada de diario: Explique el tema de los viajes y sus consecuencias. ¿Por qué es importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3025,7 +3025,7 @@
   },
   {
     "id": "es:writing:jB127",
-    "prompt": "Entrada de diario: Explique el tema «la cultura» y sus consecuencias. ¿Por qué es importante?",
+    "prompt": "Entrada de diario: Explique el tema de la cultura y sus consecuencias. ¿Por qué es importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3049,7 +3049,7 @@
   },
   {
     "id": "es:writing:jB128",
-    "prompt": "Entrada de diario: Explique el tema «el voluntariado» y sus consecuencias. ¿Por qué es importante?",
+    "prompt": "Entrada de diario: Explique el tema del voluntariado y sus consecuencias. ¿Por qué es importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3073,7 +3073,7 @@
   },
   {
     "id": "es:writing:jB129",
-    "prompt": "Entrada de diario: Reúna cinco ideas sobre el tema «el pueblo». ¿Cuál es la más importante para usted y por qué?",
+    "prompt": "Entrada de diario: Reúna cinco ideas sobre el pueblo. ¿Cuál es la más importante para usted y por qué?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3097,7 +3097,7 @@
   },
   {
     "id": "es:writing:jB130",
-    "prompt": "Entrada de diario: Reúna cinco ideas sobre el tema «la música». ¿Cuál es la más importante para usted y por qué?",
+    "prompt": "Entrada de diario: Reúna cinco ideas sobre la música. ¿Cuál es la más importante para usted y por qué?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3121,7 +3121,7 @@
   },
   {
     "id": "es:writing:jB131",
-    "prompt": "Entrada de diario: Explique el tema «los amigos» y sus consecuencias. ¿Por qué es importante?",
+    "prompt": "Entrada de diario: Explique el tema de los amigos y sus consecuencias. ¿Por qué es importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3145,7 +3145,7 @@
   },
   {
     "id": "es:writing:jB132",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la tecnología». Cuente su opinión y pregunte la suya.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la tecnología. Cuente su opinión y pregunte la suya.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3169,7 +3169,7 @@
   },
   {
     "id": "es:writing:jB133",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la ropa». Cuente su opinión y pregunte la suya.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la ropa. Cuente su opinión y pregunte la suya.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3193,7 +3193,7 @@
   },
   {
     "id": "es:writing:jB134",
-    "prompt": "Entrada de diario: Reúna cinco ideas sobre el tema «el sueño». ¿Cuál es la más importante para usted y por qué?",
+    "prompt": "Entrada de diario: Reúna cinco ideas sobre el sueño. ¿Cuál es la más importante para usted y por qué?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "es:writing:jB136",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la migración». Cuente su opinión y pregunte la suya.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la migración. Cuente su opinión y pregunte la suya.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3265,7 +3265,7 @@
   },
   {
     "id": "es:writing:jB137",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «los estudios». Cuente su opinión y pregunte la suya.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre los estudios. Cuente su opinión y pregunte la suya.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3289,7 +3289,7 @@
   },
   {
     "id": "es:writing:jB138",
-    "prompt": "Entrada de diario: Escriba un texto informativo sobre el tema «el tiempo» para una revista local. Dé los datos principales.",
+    "prompt": "Entrada de diario: Escriba un texto informativo sobre el tiempo para una revista local. Dé los datos principales.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3313,7 +3313,7 @@
   },
   {
     "id": "es:writing:jB139",
-    "prompt": "Entrada de diario: Planifique un proyecto sobre el tema «el dinero». ¿Qué pasos y recursos necesita?",
+    "prompt": "Entrada de diario: Planifique un proyecto sobre el dinero. ¿Qué pasos y recursos necesita?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3337,7 +3337,7 @@
   },
   {
     "id": "es:writing:jB140",
-    "prompt": "Entrada de diario: Planifique un proyecto sobre el tema «internet». ¿Qué pasos y recursos necesita?",
+    "prompt": "Entrada de diario: Planifique un proyecto sobre internet. ¿Qué pasos y recursos necesita?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3361,7 +3361,7 @@
   },
   {
     "id": "es:writing:jB141",
-    "prompt": "Entrada de diario: Escriba un texto informativo sobre el tema «la televisión» para una revista local. Dé los datos principales.",
+    "prompt": "Entrada de diario: Escriba un texto informativo sobre la televisión para una revista local. Dé los datos principales.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3385,7 +3385,7 @@
   },
   {
     "id": "es:writing:jB142",
-    "prompt": "Entrada de diario: Escriba un texto informativo sobre el tema «el deporte» para una revista local. Dé los datos principales.",
+    "prompt": "Entrada de diario: Escriba un texto informativo sobre el deporte para una revista local. Dé los datos principales.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "es:writing:jB143",
-    "prompt": "Entrada de diario: Escriba un texto informativo sobre el tema «la amistad» para una revista local. Dé los datos principales.",
+    "prompt": "Entrada de diario: Escriba un texto informativo sobre la amistad para una revista local. Dé los datos principales.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3433,7 +3433,7 @@
   },
   {
     "id": "es:writing:jB144",
-    "prompt": "Entrada de diario: Planifique un proyecto sobre el tema «las compras». ¿Qué pasos y recursos necesita?",
+    "prompt": "Entrada de diario: Planifique un proyecto sobre las compras. ¿Qué pasos y recursos necesita?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3457,7 +3457,7 @@
   },
   {
     "id": "es:writing:jB145",
-    "prompt": "Entrada de diario: Debata sobre el tema «los viajes». Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
+    "prompt": "Entrada de diario: Debata sobre los viajes. Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3505,7 +3505,7 @@
   },
   {
     "id": "es:writing:jB147",
-    "prompt": "Entrada de diario: Escriba una guía sobre el tema «las vacaciones». Indique los pasos principales y un consejo.",
+    "prompt": "Entrada de diario: Escriba una guía sobre las vacaciones. Indique los pasos principales y un consejo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "es:writing:jB148",
-    "prompt": "Entrada de diario: Escriba una guía sobre el tema «las fiestas». Indique los pasos principales y un consejo.",
+    "prompt": "Entrada de diario: Escriba una guía sobre las fiestas. Indique los pasos principales y un consejo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3553,7 +3553,7 @@
   },
   {
     "id": "es:writing:jB149",
-    "prompt": "Entrada de diario: Debata sobre el tema «la cultura». Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
+    "prompt": "Entrada de diario: Debata sobre la cultura. Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3577,7 +3577,7 @@
   },
   {
     "id": "es:writing:jB150",
-    "prompt": "Entrada de diario: Debata sobre el tema «el voluntariado». Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
+    "prompt": "Entrada de diario: Debata sobre el voluntariado. Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3601,7 +3601,7 @@
   },
   {
     "id": "es:writing:jB201",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «la ciudad». ¿Qué convicción ha abandonado y qué protegía?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre la ciudad. ¿Qué convicción ha abandonado y qué protegía?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": "es:writing:jB202",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «el móvil». ¿Qué convicción ha abandonado y qué protegía?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el móvil. ¿Qué convicción ha abandonado y qué protegía?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3649,7 +3649,7 @@
   },
   {
     "id": "es:writing:jB203",
-    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el tema «el ejercicio». ¿Qué convicción ha abandonado y qué protegía?",
+    "prompt": "Entrada de diario: Escriba una entrada de diario sobre el ejercicio. ¿Qué convicción ha abandonado y qué protegía?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3673,7 +3673,7 @@
   },
   {
     "id": "es:writing:jB204",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «las vacaciones» que cambió su visión. ¿Qué la provocó?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre las vacaciones que cambió su visión. ¿Qué la provocó?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3697,7 +3697,7 @@
   },
   {
     "id": "es:writing:jB205",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «las fiestas» que cambió su visión. ¿Qué la provocó?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre las fiestas que cambió su visión. ¿Qué la provocó?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3721,7 +3721,7 @@
   },
   {
     "id": "es:writing:jB206",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el medio ambiente» que cambió su actitud. ¿Qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el medio ambiente que cambió su actitud. ¿Qué aprendió?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3745,7 +3745,7 @@
   },
   {
     "id": "es:writing:jB207",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «la alimentación» que cambió su actitud. ¿Qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre la alimentación que cambió su actitud. ¿Qué aprendió?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3769,7 +3769,7 @@
   },
   {
     "id": "es:writing:jB208",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el cine» que cambió su actitud. ¿Qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el cine que cambió su actitud. ¿Qué aprendió?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3793,7 +3793,7 @@
   },
   {
     "id": "es:writing:jB209",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «la política» que cambió su visión. ¿Qué la provocó?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre la política que cambió su visión. ¿Qué la provocó?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3817,7 +3817,7 @@
   },
   {
     "id": "es:writing:jB210",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el trabajo» que cambió su visión. ¿Qué la provocó?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el trabajo que cambió su visión. ¿Qué la provocó?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3841,7 +3841,7 @@
   },
   {
     "id": "es:writing:jB211",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el estrés» que cambió su actitud. ¿Qué aprendió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el estrés que cambió su actitud. ¿Qué aprendió?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3865,7 +3865,7 @@
   },
   {
     "id": "es:writing:jB212",
-    "prompt": "Entrada de diario: Describa la evolución del tema «la salud» y explique qué factores la han influido.",
+    "prompt": "Entrada de diario: Describa la evolución de la salud y explique qué factores la han influido.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3889,7 +3889,7 @@
   },
   {
     "id": "es:writing:jB213",
-    "prompt": "Entrada de diario: Describa la evolución del tema «el pueblo» y explique qué factores la han influido.",
+    "prompt": "Entrada de diario: Describa la evolución del pueblo y explique qué factores la han influido.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3913,7 +3913,7 @@
   },
   {
     "id": "es:writing:jB214",
-    "prompt": "Entrada de diario: Describa el cambio del tema «el tiempo». ¿Qué ha permanecido y qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa el cambio del tiempo. ¿Qué ha permanecido y qué ha cambiado?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3937,7 +3937,7 @@
   },
   {
     "id": "es:writing:jB215",
-    "prompt": "Entrada de diario: Describa el cambio del tema «la televisión». ¿Qué ha permanecido y qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa el cambio de la televisión. ¿Qué ha permanecido y qué ha cambiado?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3961,7 +3961,7 @@
   },
   {
     "id": "es:writing:jB216",
-    "prompt": "Entrada de diario: Describa la evolución del tema «la música» y explique qué factores la han influido.",
+    "prompt": "Entrada de diario: Describa la evolución de la música y explique qué factores la han influido.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3985,7 +3985,7 @@
   },
   {
     "id": "es:writing:jB217",
-    "prompt": "Entrada de diario: Describa la evolución del tema «el sueño» y explique qué factores la han influido.",
+    "prompt": "Entrada de diario: Describa la evolución del sueño y explique qué factores la han influido.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4033,7 +4033,7 @@
   },
   {
     "id": "es:writing:jB219",
-    "prompt": "Entrada de diario: Describa el cambio del tema «el deporte». ¿Qué ha permanecido y qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa el cambio del deporte. ¿Qué ha permanecido y qué ha cambiado?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4057,7 +4057,7 @@
   },
   {
     "id": "es:writing:jB220",
-    "prompt": "Entrada de diario: Describa el cambio del tema «la amistad». ¿Qué ha permanecido y qué ha cambiado?",
+    "prompt": "Entrada de diario: Describa el cambio de la amistad. ¿Qué ha permanecido y qué ha cambiado?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "es:writing:jB221",
-    "prompt": "Entrada de diario: Escriba una escena sobre el tema «la vivienda» en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
+    "prompt": "Entrada de diario: Escriba una escena sobre la vivienda en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4105,7 +4105,7 @@
   },
   {
     "id": "es:writing:jB222",
-    "prompt": "Entrada de diario: Escriba una escena sobre el tema «las redes sociales» en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
+    "prompt": "Entrada de diario: Escriba una escena sobre las redes sociales en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4129,7 +4129,7 @@
   },
   {
     "id": "es:writing:jB223",
-    "prompt": "Entrada de diario: Escriba una escena sobre el tema «el tiempo libre» en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
+    "prompt": "Entrada de diario: Escriba una escena sobre el tiempo libre en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4177,7 +4177,7 @@
   },
   {
     "id": "es:writing:jB225",
-    "prompt": "Entrada de diario: Formule cinco hipótesis sobre el tema «la salud». ¿Cuál sería la más interesante de comprobar?",
+    "prompt": "Entrada de diario: Formule cinco hipótesis sobre la salud. ¿Cuál sería la más interesante de comprobar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4201,7 +4201,7 @@
   },
   {
     "id": "es:writing:jB226",
-    "prompt": "Entrada de diario: Escriba una escena sobre el tema «la tradición» en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
+    "prompt": "Entrada de diario: Escriba una escena sobre la tradición en la que dos personas descubren que su discusión se basa en un malentendido. No resuelva el conflicto del todo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4225,7 +4225,7 @@
   },
   {
     "id": "es:writing:jB227",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «los viajes» y sus consecuencias. ¿Dónde encuentra límites la explicación?",
+    "prompt": "Entrada de diario: Explique los mecanismos de los viajes y sus consecuencias. ¿Dónde encuentra límites la explicación?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4249,7 +4249,7 @@
   },
   {
     "id": "es:writing:jB228",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «la cultura» y sus consecuencias. ¿Dónde encuentra límites la explicación?",
+    "prompt": "Entrada de diario: Explique los mecanismos de la cultura y sus consecuencias. ¿Dónde encuentra límites la explicación?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "es:writing:jB229",
-    "prompt": "Entrada de diario: Formule cinco hipótesis sobre el tema «el pueblo». ¿Cuál sería la más interesante de comprobar?",
+    "prompt": "Entrada de diario: Formule cinco hipótesis sobre el pueblo. ¿Cuál sería la más interesante de comprobar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": "es:writing:jB230",
-    "prompt": "Entrada de diario: Formule cinco hipótesis sobre el tema «la música». ¿Cuál sería la más interesante de comprobar?",
+    "prompt": "Entrada de diario: Formule cinco hipótesis sobre la música. ¿Cuál sería la más interesante de comprobar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4321,7 +4321,7 @@
   },
   {
     "id": "es:writing:jB231",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «el voluntariado» y sus consecuencias. ¿Dónde encuentra límites la explicación?",
+    "prompt": "Entrada de diario: Explique los mecanismos del voluntariado y sus consecuencias. ¿Dónde encuentra límites la explicación?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4345,7 +4345,7 @@
   },
   {
     "id": "es:writing:jB232",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «los amigos» y sus consecuencias. ¿Dónde encuentra límites la explicación?",
+    "prompt": "Entrada de diario: Explique los mecanismos de los amigos y sus consecuencias. ¿Dónde encuentra límites la explicación?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4369,7 +4369,7 @@
   },
   {
     "id": "es:writing:jB233",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la tecnología». Haga comprensible cómo ha cambiado su opinión.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la tecnología. Haga comprensible cómo ha cambiado su opinión.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4393,7 +4393,7 @@
   },
   {
     "id": "es:writing:jB234",
-    "prompt": "Entrada de diario: Formule cinco hipótesis sobre el tema «el sueño». ¿Cuál sería la más interesante de comprobar?",
+    "prompt": "Entrada de diario: Formule cinco hipótesis sobre el sueño. ¿Cuál sería la más interesante de comprobar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4417,7 +4417,7 @@
   },
   {
     "id": "es:writing:jB235",
-    "prompt": "Entrada de diario: Diseñe una estrategia sobre el tema «el dinero». ¿Qué prioridades fija y por qué?",
+    "prompt": "Entrada de diario: Diseñe una estrategia sobre el dinero. ¿Qué prioridades fija y por qué?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4441,7 +4441,7 @@
   },
   {
     "id": "es:writing:jB236",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la ropa». Haga comprensible cómo ha cambiado su opinión.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la ropa. Haga comprensible cómo ha cambiado su opinión.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4465,7 +4465,7 @@
   },
   {
     "id": "es:writing:jB237",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la migración». Haga comprensible cómo ha cambiado su opinión.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la migración. Haga comprensible cómo ha cambiado su opinión.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4489,7 +4489,7 @@
   },
   {
     "id": "es:writing:jB238",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «los estudios». Haga comprensible cómo ha cambiado su opinión.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre los estudios. Haga comprensible cómo ha cambiado su opinión.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4513,7 +4513,7 @@
   },
   {
     "id": "es:writing:jB239",
-    "prompt": "Entrada de diario: Diseñe una estrategia sobre el tema «internet». ¿Qué prioridades fija y por qué?",
+    "prompt": "Entrada de diario: Diseñe una estrategia sobre internet. ¿Qué prioridades fija y por qué?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "es:writing:jB240",
-    "prompt": "Entrada de diario: Diseñe una estrategia sobre el tema «las compras». ¿Qué prioridades fija y por qué?",
+    "prompt": "Entrada de diario: Diseñe una estrategia sobre las compras. ¿Qué prioridades fija y por qué?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "es:writing:jB241",
-    "prompt": "Entrada de diario: Escriba un texto analítico sobre el tema «el tiempo». Separe hechos, interpretaciones y preguntas abiertas.",
+    "prompt": "Entrada de diario: Escriba un texto analítico sobre el tiempo. Separe hechos, interpretaciones y preguntas abiertas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4585,7 +4585,7 @@
   },
   {
     "id": "es:writing:jB242",
-    "prompt": "Entrada de diario: Escriba un texto analítico sobre el tema «la televisión». Separe hechos, interpretaciones y preguntas abiertas.",
+    "prompt": "Entrada de diario: Escriba un texto analítico sobre la televisión. Separe hechos, interpretaciones y preguntas abiertas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4609,7 +4609,7 @@
   },
   {
     "id": "es:writing:jB243",
-    "prompt": "Entrada de diario: Escriba un texto analítico sobre el tema «el deporte». Separe hechos, interpretaciones y preguntas abiertas.",
+    "prompt": "Entrada de diario: Escriba un texto analítico sobre el deporte. Separe hechos, interpretaciones y preguntas abiertas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": "es:writing:jB244",
-    "prompt": "Entrada de diario: Diseñe una estrategia sobre el tema «la diversidad». ¿Qué prioridades fija y por qué?",
+    "prompt": "Entrada de diario: Diseñe una estrategia sobre la diversidad. ¿Qué prioridades fija y por qué?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4657,7 +4657,7 @@
   },
   {
     "id": "es:writing:jB245",
-    "prompt": "Entrada de diario: Debata: ¿el tema «los viajes» es más una oportunidad o un riesgo? Justifíquelo con matices.",
+    "prompt": "Entrada de diario: Debata: ¿el tema de los viajes es más una oportunidad o un riesgo? Justifíquelo con matices.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4681,7 +4681,7 @@
   },
   {
     "id": "es:writing:jB246",
-    "prompt": "Entrada de diario: Escriba un texto analítico sobre el tema «la amistad». Separe hechos, interpretaciones y preguntas abiertas.",
+    "prompt": "Entrada de diario: Escriba un texto analítico sobre la amistad. Separe hechos, interpretaciones y preguntas abiertas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4705,7 +4705,7 @@
   },
   {
     "id": "es:writing:jB247",
-    "prompt": "Entrada de diario: Escriba una guía sobre el tema «las vacaciones». Defina criterios, pasos y riesgos.",
+    "prompt": "Entrada de diario: Escriba una guía sobre las vacaciones. Defina criterios, pasos y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4729,7 +4729,7 @@
   },
   {
     "id": "es:writing:jB248",
-    "prompt": "Entrada de diario: Escriba una guía sobre el tema «las fiestas». Defina criterios, pasos y riesgos.",
+    "prompt": "Entrada de diario: Escriba una guía sobre las fiestas. Defina criterios, pasos y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4753,7 +4753,7 @@
   },
   {
     "id": "es:writing:jB249",
-    "prompt": "Entrada de diario: Debata: ¿el tema «la cultura» es más una oportunidad o un riesgo? Justifíquelo con matices.",
+    "prompt": "Entrada de diario: Debata: ¿el tema de la cultura es más una oportunidad o un riesgo? Justifíquelo con matices.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4777,7 +4777,7 @@
   },
   {
     "id": "es:writing:jB250",
-    "prompt": "Entrada de diario: Debata: ¿el tema «el voluntariado» es más una oportunidad o un riesgo? Justifíquelo con matices.",
+    "prompt": "Entrada de diario: Debata: ¿el tema del voluntariado es más una oportunidad o un riesgo? Justifíquelo con matices.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "es:writing:jC101",
-    "prompt": "Entrada de diario: Escriba una página de diario sobre el tema «la ciudad». Vuelva a una certeza abandonada y a lo que protegía.",
+    "prompt": "Entrada de diario: Escriba una página de diario sobre la ciudad. Vuelva a una certeza abandonada y a lo que protegía.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "es:writing:jC102",
-    "prompt": "Entrada de diario: Escriba una página de diario sobre el tema «el móvil». Vuelva a una certeza abandonada y a lo que protegía.",
+    "prompt": "Entrada de diario: Escriba una página de diario sobre el móvil. Vuelva a una certeza abandonada y a lo que protegía.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4849,7 +4849,7 @@
   },
   {
     "id": "es:writing:jC103",
-    "prompt": "Entrada de diario: Escriba una página de diario sobre el tema «el ejercicio». Vuelva a una certeza abandonada y a lo que protegía.",
+    "prompt": "Entrada de diario: Escriba una página de diario sobre el ejercicio. Vuelva a una certeza abandonada y a lo que protegía.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4873,7 +4873,7 @@
   },
   {
     "id": "es:writing:jC104",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «las vacaciones» que sacudió su visión. ¿Qué distinción descubrió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre las vacaciones que sacudió su visión. ¿Qué distinción descubrió?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4897,7 +4897,7 @@
   },
   {
     "id": "es:writing:jC105",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «las fiestas» que sacudió su visión. ¿Qué distinción descubrió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre las fiestas que sacudió su visión. ¿Qué distinción descubrió?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4921,7 +4921,7 @@
   },
   {
     "id": "es:writing:jC106",
-    "prompt": "Entrada de diario: Escriba una página de diario sobre el tema «el equilibrio vida-trabajo». Vuelva a una certeza abandonada y a lo que protegía.",
+    "prompt": "Entrada de diario: Escriba una página de diario sobre el equilibrio vida-trabajo. Vuelva a una certeza abandonada y a lo que protegía.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4945,7 +4945,7 @@
   },
   {
     "id": "es:writing:jC107",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el medio ambiente» en la que su juicio dependía de un punto ciego. ¿Cómo lo descubrió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el medio ambiente en la que su juicio dependía de un punto ciego. ¿Cómo lo descubrió?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4969,7 +4969,7 @@
   },
   {
     "id": "es:writing:jC108",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «la alimentación» en la que su juicio dependía de un punto ciego. ¿Cómo lo descubrió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre la alimentación en la que su juicio dependía de un punto ciego. ¿Cómo lo descubrió?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4993,7 +4993,7 @@
   },
   {
     "id": "es:writing:jC109",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «la política» que sacudió su visión. ¿Qué distinción descubrió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre la política que sacudió su visión. ¿Qué distinción descubrió?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5017,7 +5017,7 @@
   },
   {
     "id": "es:writing:jC110",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el trabajo» que sacudió su visión. ¿Qué distinción descubrió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el trabajo que sacudió su visión. ¿Qué distinción descubrió?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5041,7 +5041,7 @@
   },
   {
     "id": "es:writing:jC111",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el cine» en la que su juicio dependía de un punto ciego. ¿Cómo lo descubrió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el cine en la que su juicio dependía de un punto ciego. ¿Cómo lo descubrió?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5065,7 +5065,7 @@
   },
   {
     "id": "es:writing:jC112",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el estrés» en la que su juicio dependía de un punto ciego. ¿Cómo lo descubrió?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el estrés en la que su juicio dependía de un punto ciego. ¿Cómo lo descubrió?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5089,7 +5089,7 @@
   },
   {
     "id": "es:writing:jC113",
-    "prompt": "Entrada de diario: Describa la transformación del tema «la salud» y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
+    "prompt": "Entrada de diario: Describa la transformación de la salud y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5113,7 +5113,7 @@
   },
   {
     "id": "es:writing:jC114",
-    "prompt": "Entrada de diario: Describa continuidades y rupturas en el tema «el tiempo». ¿Qué pertenece al discurso y qué a la realidad?",
+    "prompt": "Entrada de diario: Describa continuidades y rupturas en el tiempo. ¿Qué pertenece al discurso y qué a la realidad?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5137,7 +5137,7 @@
   },
   {
     "id": "es:writing:jC115",
-    "prompt": "Entrada de diario: Describa continuidades y rupturas en el tema «la televisión». ¿Qué pertenece al discurso y qué a la realidad?",
+    "prompt": "Entrada de diario: Describa continuidades y rupturas en la televisión. ¿Qué pertenece al discurso y qué a la realidad?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5161,7 +5161,7 @@
   },
   {
     "id": "es:writing:jC116",
-    "prompt": "Entrada de diario: Describa la transformación del tema «el pueblo» y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
+    "prompt": "Entrada de diario: Describa la transformación del pueblo y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5185,7 +5185,7 @@
   },
   {
     "id": "es:writing:jC117",
-    "prompt": "Entrada de diario: Describa la transformación del tema «la música» y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
+    "prompt": "Entrada de diario: Describa la transformación de la música y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5209,7 +5209,7 @@
   },
   {
     "id": "es:writing:jC118",
-    "prompt": "Entrada de diario: Describa la transformación del tema «el sueño» y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
+    "prompt": "Entrada de diario: Describa la transformación del sueño y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5233,7 +5233,7 @@
   },
   {
     "id": "es:writing:jC119",
-    "prompt": "Entrada de diario: Describa continuidades y rupturas en el tema «el deporte». ¿Qué pertenece al discurso y qué a la realidad?",
+    "prompt": "Entrada de diario: Describa continuidades y rupturas en el deporte. ¿Qué pertenece al discurso y qué a la realidad?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5257,7 +5257,7 @@
   },
   {
     "id": "es:writing:jC120",
-    "prompt": "Entrada de diario: Describa continuidades y rupturas en el tema «la amistad». ¿Qué pertenece al discurso y qué a la realidad?",
+    "prompt": "Entrada de diario: Describa continuidades y rupturas en la amistad. ¿Qué pertenece al discurso y qué a la realidad?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5281,7 +5281,7 @@
   },
   {
     "id": "es:writing:jC121",
-    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su desacuerdo sobre el tema «la vivienda» esconde un conflicto de valores irreconciliable. No lo resuelva.",
+    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su desacuerdo sobre la vivienda esconde un conflicto de valores irreconciliable. No lo resuelva.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5305,7 +5305,7 @@
   },
   {
     "id": "es:writing:jC122",
-    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su desacuerdo sobre el tema «las redes sociales» esconde un conflicto de valores irreconciliable. No lo resuelva.",
+    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su desacuerdo sobre las redes sociales esconde un conflicto de valores irreconciliable. No lo resuelva.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5329,7 +5329,7 @@
   },
   {
     "id": "es:writing:jC123",
-    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su desacuerdo sobre el tema «el tiempo libre» esconde un conflicto de valores irreconciliable. No lo resuelva.",
+    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su desacuerdo sobre el tiempo libre esconde un conflicto de valores irreconciliable. No lo resuelva.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5353,7 +5353,7 @@
   },
   {
     "id": "es:writing:jC124",
-    "prompt": "Entrada de diario: Formule cinco tesis sobre el tema «la salud». ¿Cuál sería más productivo comprobar y por qué?",
+    "prompt": "Entrada de diario: Formule cinco tesis sobre la salud. ¿Cuál sería más productivo comprobar y por qué?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5377,7 +5377,7 @@
   },
   {
     "id": "es:writing:jC125",
-    "prompt": "Entrada de diario: Formule cinco tesis sobre el tema «el pueblo». ¿Cuál sería más productivo comprobar y por qué?",
+    "prompt": "Entrada de diario: Formule cinco tesis sobre el pueblo. ¿Cuál sería más productivo comprobar y por qué?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5401,7 +5401,7 @@
   },
   {
     "id": "es:writing:jC126",
-    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su desacuerdo sobre el tema «la tradición» esconde un conflicto de valores irreconciliable. No lo resuelva.",
+    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su desacuerdo sobre la tradición esconde un conflicto de valores irreconciliable. No lo resuelva.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5449,7 +5449,7 @@
   },
   {
     "id": "es:writing:jC128",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «los viajes» y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?",
+    "prompt": "Entrada de diario: Explique los mecanismos de los viajes y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5473,7 +5473,7 @@
   },
   {
     "id": "es:writing:jC129",
-    "prompt": "Entrada de diario: Formule cinco tesis sobre el tema «la música». ¿Cuál sería más productivo comprobar y por qué?",
+    "prompt": "Entrada de diario: Formule cinco tesis sobre la música. ¿Cuál sería más productivo comprobar y por qué?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5497,7 +5497,7 @@
   },
   {
     "id": "es:writing:jC130",
-    "prompt": "Entrada de diario: Formule cinco tesis sobre el tema «el sueño». ¿Cuál sería más productivo comprobar y por qué?",
+    "prompt": "Entrada de diario: Formule cinco tesis sobre el sueño. ¿Cuál sería más productivo comprobar y por qué?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5521,7 +5521,7 @@
   },
   {
     "id": "es:writing:jC131",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «la cultura» y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?",
+    "prompt": "Entrada de diario: Explique los mecanismos de la cultura y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5545,7 +5545,7 @@
   },
   {
     "id": "es:writing:jC132",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «el voluntariado» y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?",
+    "prompt": "Entrada de diario: Explique los mecanismos del voluntariado y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5569,7 +5569,7 @@
   },
   {
     "id": "es:writing:jC133",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «los amigos» y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?",
+    "prompt": "Entrada de diario: Explique los mecanismos de los amigos y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación simple?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5593,7 +5593,7 @@
   },
   {
     "id": "es:writing:jC134",
-    "prompt": "Entrada de diario: Elabore una estrategia sobre el tema «el dinero». ¿Qué valores la guían y qué sacrificios exige?",
+    "prompt": "Entrada de diario: Elabore una estrategia sobre el dinero. ¿Qué valores la guían y qué sacrificios exige?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5617,7 +5617,7 @@
   },
   {
     "id": "es:writing:jC135",
-    "prompt": "Entrada de diario: Elabore una estrategia sobre el tema «internet». ¿Qué valores la guían y qué sacrificios exige?",
+    "prompt": "Entrada de diario: Elabore una estrategia sobre internet. ¿Qué valores la guían y qué sacrificios exige?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5641,7 +5641,7 @@
   },
   {
     "id": "es:writing:jC136",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la tecnología». Muestre cómo ha evolucionado una convicción y qué la debilitó.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la tecnología. Muestre cómo ha evolucionado una convicción y qué la debilitó.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "es:writing:jC137",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la ropa». Muestre cómo ha evolucionado una convicción y qué la debilitó.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la ropa. Muestre cómo ha evolucionado una convicción y qué la debilitó.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5689,7 +5689,7 @@
   },
   {
     "id": "es:writing:jC138",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «la migración». Muestre cómo ha evolucionado una convicción y qué la debilitó.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre la migración. Muestre cómo ha evolucionado una convicción y qué la debilitó.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5713,7 +5713,7 @@
   },
   {
     "id": "es:writing:jC139",
-    "prompt": "Entrada de diario: Elabore una estrategia sobre el tema «las compras». ¿Qué valores la guían y qué sacrificios exige?",
+    "prompt": "Entrada de diario: Elabore una estrategia sobre las compras. ¿Qué valores la guían y qué sacrificios exige?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5737,7 +5737,7 @@
   },
   {
     "id": "es:writing:jC140",
-    "prompt": "Entrada de diario: Elabore una estrategia sobre el tema «la diversidad». ¿Qué valores la guían y qué sacrificios exige?",
+    "prompt": "Entrada de diario: Elabore una estrategia sobre la diversidad. ¿Qué valores la guían y qué sacrificios exige?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5761,7 +5761,7 @@
   },
   {
     "id": "es:writing:jC141",
-    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre el tema «los estudios». Muestre cómo ha evolucionado una convicción y qué la debilitó.",
+    "prompt": "Entrada de diario: Escriba un mensaje a un amigo sobre los estudios. Muestre cómo ha evolucionado una convicción y qué la debilitó.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "es:writing:jC142",
-    "prompt": "Entrada de diario: Escriba una nota crítica sobre el tema «el tiempo». Distinga lo establecido, lo discutido y lo indecidible.",
+    "prompt": "Entrada de diario: Escriba una nota crítica sobre el tiempo. Distinga lo establecido, lo discutido y lo indecidible.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "es:writing:jC143",
-    "prompt": "Entrada de diario: Escriba una nota crítica sobre el tema «la televisión». Distinga lo establecido, lo discutido y lo indecidible.",
+    "prompt": "Entrada de diario: Escriba una nota crítica sobre la televisión. Distinga lo establecido, lo discutido y lo indecidible.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5833,7 +5833,7 @@
   },
   {
     "id": "es:writing:jC144",
-    "prompt": "Entrada de diario: Debata: ¿el tema «los viajes» es progreso o retroceso? Vaya más allá de la oposición.",
+    "prompt": "Entrada de diario: Debata: ¿el tema de los viajes es progreso o retroceso? Vaya más allá de la oposición.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5857,7 +5857,7 @@
   },
   {
     "id": "es:writing:jC145",
-    "prompt": "Entrada de diario: Debata: ¿el tema «la cultura» es progreso o retroceso? Vaya más allá de la oposición.",
+    "prompt": "Entrada de diario: Debata: ¿el tema de la cultura es progreso o retroceso? Vaya más allá de la oposición.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5881,7 +5881,7 @@
   },
   {
     "id": "es:writing:jC146",
-    "prompt": "Entrada de diario: Escriba una nota crítica sobre el tema «el deporte». Distinga lo establecido, lo discutido y lo indecidible.",
+    "prompt": "Entrada de diario: Escriba una nota crítica sobre el deporte. Distinga lo establecido, lo discutido y lo indecidible.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5905,7 +5905,7 @@
   },
   {
     "id": "es:writing:jC147",
-    "prompt": "Entrada de diario: Escriba una nota crítica sobre el tema «la amistad». Distinga lo establecido, lo discutido y lo indecidible.",
+    "prompt": "Entrada de diario: Escriba una nota crítica sobre la amistad. Distinga lo establecido, lo discutido y lo indecidible.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5929,7 +5929,7 @@
   },
   {
     "id": "es:writing:jC148",
-    "prompt": "Entrada de diario: Escriba un marco de evaluación sobre el tema «las vacaciones». Justifique los criterios y señale sus límites.",
+    "prompt": "Entrada de diario: Escriba un marco de evaluación sobre las vacaciones. Justifique los criterios y señale sus límites.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5953,7 +5953,7 @@
   },
   {
     "id": "es:writing:jC149",
-    "prompt": "Entrada de diario: Debata: ¿el tema «el voluntariado» es progreso o retroceso? Vaya más allá de la oposición.",
+    "prompt": "Entrada de diario: Debata: ¿el tema del voluntariado es progreso o retroceso? Vaya más allá de la oposición.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5977,7 +5977,7 @@
   },
   {
     "id": "es:writing:jC150",
-    "prompt": "Entrada de diario: Debata: ¿el tema «los amigos» es progreso o retroceso? Vaya más allá de la oposición.",
+    "prompt": "Entrada de diario: Debata: ¿el tema de los amigos es progreso o retroceso? Vaya más allá de la oposición.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -6001,7 +6001,7 @@
   },
   {
     "id": "es:writing:jC201",
-    "prompt": "Entrada de diario: Escriba una página de diario sobre el tema «la ciudad». Vuelva a una certeza abandonada y a lo que la protegía.",
+    "prompt": "Entrada de diario: Escriba una página de diario sobre la ciudad. Vuelva a una certeza abandonada y a lo que la protegía.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6025,7 +6025,7 @@
   },
   {
     "id": "es:writing:jC202",
-    "prompt": "Entrada de diario: Escriba una página de diario sobre el tema «el móvil». Vuelva a una certeza abandonada y a lo que la protegía.",
+    "prompt": "Entrada de diario: Escriba una página de diario sobre el móvil. Vuelva a una certeza abandonada y a lo que la protegía.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6049,7 +6049,7 @@
   },
   {
     "id": "es:writing:jC203",
-    "prompt": "Entrada de diario: Escriba una página de diario sobre el tema «el ejercicio». Vuelva a una certeza abandonada y a lo que la protegía.",
+    "prompt": "Entrada de diario: Escriba una página de diario sobre el ejercicio. Vuelva a una certeza abandonada y a lo que la protegía.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6073,7 +6073,7 @@
   },
   {
     "id": "es:writing:jC204",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «las vacaciones» que sacudió un marco que daba por evidente. ¿Qué reconstruyó después?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre las vacaciones que sacudió un marco que daba por evidente. ¿Qué reconstruyó después?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6097,7 +6097,7 @@
   },
   {
     "id": "es:writing:jC205",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «las fiestas» que sacudió un marco que daba por evidente. ¿Qué reconstruyó después?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre las fiestas que sacudió un marco que daba por evidente. ¿Qué reconstruyó después?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6121,7 +6121,7 @@
   },
   {
     "id": "es:writing:jC206",
-    "prompt": "Entrada de diario: Escriba una página de diario sobre el tema «el equilibrio vida-trabajo». Vuelva a una certeza abandonada y a lo que la protegía.",
+    "prompt": "Entrada de diario: Escriba una página de diario sobre el equilibrio vida-trabajo. Vuelva a una certeza abandonada y a lo que la protegía.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6145,7 +6145,7 @@
   },
   {
     "id": "es:writing:jC207",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el medio ambiente» en la que su juicio dependía de un punto ciego. ¿Cómo se dio cuenta?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el medio ambiente en la que su juicio dependía de un punto ciego. ¿Cómo se dio cuenta?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6169,7 +6169,7 @@
   },
   {
     "id": "es:writing:jC208",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «la alimentación» en la que su juicio dependía de un punto ciego. ¿Cómo se dio cuenta?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre la alimentación en la que su juicio dependía de un punto ciego. ¿Cómo se dio cuenta?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6193,7 +6193,7 @@
   },
   {
     "id": "es:writing:jC209",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «la política» que sacudió un marco que daba por evidente. ¿Qué reconstruyó después?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre la política que sacudió un marco que daba por evidente. ¿Qué reconstruyó después?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6217,7 +6217,7 @@
   },
   {
     "id": "es:writing:jC210",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el trabajo» que sacudió un marco que daba por evidente. ¿Qué reconstruyó después?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el trabajo que sacudió un marco que daba por evidente. ¿Qué reconstruyó después?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6241,7 +6241,7 @@
   },
   {
     "id": "es:writing:jC211",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el cine» en la que su juicio dependía de un punto ciego. ¿Cómo se dio cuenta?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el cine en la que su juicio dependía de un punto ciego. ¿Cómo se dio cuenta?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6265,7 +6265,7 @@
   },
   {
     "id": "es:writing:jC212",
-    "prompt": "Entrada de diario: Cuente una experiencia sobre el tema «el estrés» en la que su juicio dependía de un punto ciego. ¿Cómo se dio cuenta?",
+    "prompt": "Entrada de diario: Cuente una experiencia sobre el estrés en la que su juicio dependía de un punto ciego. ¿Cómo se dio cuenta?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6289,7 +6289,7 @@
   },
   {
     "id": "es:writing:jC213",
-    "prompt": "Entrada de diario: Analice la transformación del tema «la salud» y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
+    "prompt": "Entrada de diario: Analice la transformación de la salud y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6313,7 +6313,7 @@
   },
   {
     "id": "es:writing:jC214",
-    "prompt": "Entrada de diario: Describa las paradojas del tema «el tiempo» en su sociedad. ¿Cómo coexisten sin resolverse?",
+    "prompt": "Entrada de diario: Describa las paradojas del tiempo en su sociedad. ¿Cómo coexisten sin resolverse?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6337,7 +6337,7 @@
   },
   {
     "id": "es:writing:jC215",
-    "prompt": "Entrada de diario: Describa las paradojas del tema «la televisión» en su sociedad. ¿Cómo coexisten sin resolverse?",
+    "prompt": "Entrada de diario: Describa las paradojas de la televisión en su sociedad. ¿Cómo coexisten sin resolverse?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6361,7 +6361,7 @@
   },
   {
     "id": "es:writing:jC216",
-    "prompt": "Entrada de diario: Analice la transformación del tema «el pueblo» y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
+    "prompt": "Entrada de diario: Analice la transformación del pueblo y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6385,7 +6385,7 @@
   },
   {
     "id": "es:writing:jC217",
-    "prompt": "Entrada de diario: Analice la transformación del tema «la música» y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
+    "prompt": "Entrada de diario: Analice la transformación de la música y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6409,7 +6409,7 @@
   },
   {
     "id": "es:writing:jC218",
-    "prompt": "Entrada de diario: Analice la transformación del tema «el sueño» y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
+    "prompt": "Entrada de diario: Analice la transformación del sueño y muestre qué fenómenos quedan invisibles para las categorías disponibles.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6433,7 +6433,7 @@
   },
   {
     "id": "es:writing:jC219",
-    "prompt": "Entrada de diario: Describa las paradojas del tema «el deporte» en su sociedad. ¿Cómo coexisten sin resolverse?",
+    "prompt": "Entrada de diario: Describa las paradojas del deporte en su sociedad. ¿Cómo coexisten sin resolverse?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6457,7 +6457,7 @@
   },
   {
     "id": "es:writing:jC220",
-    "prompt": "Entrada de diario: Describa las paradojas del tema «la amistad» en su sociedad. ¿Cómo coexisten sin resolverse?",
+    "prompt": "Entrada de diario: Describa las paradojas de la amistad en su sociedad. ¿Cómo coexisten sin resolverse?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6481,7 +6481,7 @@
   },
   {
     "id": "es:writing:jC221",
-    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «la vivienda» oculta un conflicto de valores irreconciliable. No lo resuelva.",
+    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su disputa sobre la vivienda oculta un conflicto de valores irreconciliable. No lo resuelva.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "es:writing:jC222",
-    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «las redes sociales» oculta un conflicto de valores irreconciliable. No lo resuelva.",
+    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su disputa sobre las redes sociales oculta un conflicto de valores irreconciliable. No lo resuelva.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6529,7 +6529,7 @@
   },
   {
     "id": "es:writing:jC223",
-    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «el tiempo libre» oculta un conflicto de valores irreconciliable. No lo resuelva.",
+    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su disputa sobre el tiempo libre oculta un conflicto de valores irreconciliable. No lo resuelva.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6553,7 +6553,7 @@
   },
   {
     "id": "es:writing:jC224",
-    "prompt": "Entrada de diario: Formule cinco conjeturas sobre el tema «la salud». ¿Cuál sería más fecunda para la investigación y por qué?",
+    "prompt": "Entrada de diario: Formule cinco conjeturas sobre la salud. ¿Cuál sería más fecunda para la investigación y por qué?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6577,7 +6577,7 @@
   },
   {
     "id": "es:writing:jC225",
-    "prompt": "Entrada de diario: Formule cinco conjeturas sobre el tema «el pueblo». ¿Cuál sería más fecunda para la investigación y por qué?",
+    "prompt": "Entrada de diario: Formule cinco conjeturas sobre el pueblo. ¿Cuál sería más fecunda para la investigación y por qué?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6601,7 +6601,7 @@
   },
   {
     "id": "es:writing:jC226",
-    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su disputa sobre el tema «la tradición» oculta un conflicto de valores irreconciliable. No lo resuelva.",
+    "prompt": "Entrada de diario: Escriba una escena en la que dos personajes descubran que su disputa sobre la tradición oculta un conflicto de valores irreconciliable. No lo resuelva.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6625,7 +6625,7 @@
   },
   {
     "id": "es:writing:jC227",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «los viajes» y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?",
+    "prompt": "Entrada de diario: Explique los mecanismos de los viajes y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6649,7 +6649,7 @@
   },
   {
     "id": "es:writing:jC228",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «la cultura» y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?",
+    "prompt": "Entrada de diario: Explique los mecanismos de la cultura y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6673,7 +6673,7 @@
   },
   {
     "id": "es:writing:jC229",
-    "prompt": "Entrada de diario: Formule cinco conjeturas sobre el tema «la música». ¿Cuál sería más fecunda para la investigación y por qué?",
+    "prompt": "Entrada de diario: Formule cinco conjeturas sobre la música. ¿Cuál sería más fecunda para la investigación y por qué?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6697,7 +6697,7 @@
   },
   {
     "id": "es:writing:jC230",
-    "prompt": "Entrada de diario: Formule cinco conjeturas sobre el tema «el sueño». ¿Cuál sería más fecunda para la investigación y por qué?",
+    "prompt": "Entrada de diario: Formule cinco conjeturas sobre el sueño. ¿Cuál sería más fecunda para la investigación y por qué?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6721,7 +6721,7 @@
   },
   {
     "id": "es:writing:jC231",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «el voluntariado» y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?",
+    "prompt": "Entrada de diario: Explique los mecanismos del voluntariado y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6745,7 +6745,7 @@
   },
   {
     "id": "es:writing:jC232",
-    "prompt": "Entrada de diario: Explique los mecanismos del tema «los amigos» y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?",
+    "prompt": "Entrada de diario: Explique los mecanismos de los amigos y sus efectos de retroalimentación. ¿Por qué sería engañosa una explicación lineal?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6769,7 +6769,7 @@
   },
   {
     "id": "es:writing:jC233",
-    "prompt": "Entrada de diario: Escriba a un amigo sobre el tema «la tecnología». Haga comprensible cómo se ha desplazado una convicción.",
+    "prompt": "Entrada de diario: Escriba a un amigo sobre la tecnología. Haga comprensible cómo se ha desplazado una convicción.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6793,7 +6793,7 @@
   },
   {
     "id": "es:writing:jC234",
-    "prompt": "Entrada de diario: Elabore una estrategia sobre el tema «el dinero». ¿Qué sacrificios impone y cómo justificarlos?",
+    "prompt": "Entrada de diario: Elabore una estrategia sobre el dinero. ¿Qué sacrificios impone y cómo justificarlos?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6817,7 +6817,7 @@
   },
   {
     "id": "es:writing:jC235",
-    "prompt": "Entrada de diario: Elabore una estrategia sobre el tema «internet». ¿Qué sacrificios impone y cómo justificarlos?",
+    "prompt": "Entrada de diario: Elabore una estrategia sobre internet. ¿Qué sacrificios impone y cómo justificarlos?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6841,7 +6841,7 @@
   },
   {
     "id": "es:writing:jC236",
-    "prompt": "Entrada de diario: Escriba a un amigo sobre el tema «la ropa». Haga comprensible cómo se ha desplazado una convicción.",
+    "prompt": "Entrada de diario: Escriba a un amigo sobre la ropa. Haga comprensible cómo se ha desplazado una convicción.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6858,14 +6858,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "En tu diario: Al analizar «la ropa»: ¿Qué piensas sobre esto?",
-      "En tu diario: Al analizar «la ropa»: ¿Qué propondrás?",
-      "En tu diario: Al analizar «la ropa»: ¿Qué pregunta harás?"
+      "En tu diario: ¿Qué piensas sobre esto?",
+      "En tu diario: ¿Qué propondrás?",
+      "En tu diario: ¿Qué pregunta harás?"
     ]
   },
   {
     "id": "es:writing:jC237",
-    "prompt": "Entrada de diario: Escriba a un amigo sobre el tema «la migración». Haga comprensible cómo se ha desplazado una convicción.",
+    "prompt": "Entrada de diario: Escriba a un amigo sobre la migración. Haga comprensible cómo se ha desplazado una convicción.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6889,7 +6889,7 @@
   },
   {
     "id": "es:writing:jC238",
-    "prompt": "Entrada de diario: Escriba a un amigo sobre el tema «los estudios». Haga comprensible cómo se ha desplazado una convicción.",
+    "prompt": "Entrada de diario: Escriba a un amigo sobre los estudios. Haga comprensible cómo se ha desplazado una convicción.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6913,7 +6913,7 @@
   },
   {
     "id": "es:writing:jC239",
-    "prompt": "Entrada de diario: Elabore una estrategia sobre el tema «las compras». ¿Qué sacrificios impone y cómo justificarlos?",
+    "prompt": "Entrada de diario: Elabore una estrategia sobre las compras. ¿Qué sacrificios impone y cómo justificarlos?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6937,7 +6937,7 @@
   },
   {
     "id": "es:writing:jC240",
-    "prompt": "Entrada de diario: Elabore una estrategia sobre el tema «la diversidad». ¿Qué sacrificios impone y cómo justificarlos?",
+    "prompt": "Entrada de diario: Elabore una estrategia sobre la diversidad. ¿Qué sacrificios impone y cómo justificarlos?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6961,7 +6961,7 @@
   },
   {
     "id": "es:writing:jC241",
-    "prompt": "Entrada de diario: Redacte una nota crítica sobre el tema «el tiempo». Separe lo establecido, lo discutido y lo principalmente indecidible.",
+    "prompt": "Entrada de diario: Redacte una nota crítica sobre el tiempo. Separe lo establecido, lo discutido y lo principalmente indecidible.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6985,7 +6985,7 @@
   },
   {
     "id": "es:writing:jC242",
-    "prompt": "Entrada de diario: Redacte una nota crítica sobre el tema «la televisión». Separe lo establecido, lo discutido y lo principalmente indecidible.",
+    "prompt": "Entrada de diario: Redacte una nota crítica sobre la televisión. Separe lo establecido, lo discutido y lo principalmente indecidible.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7009,7 +7009,7 @@
   },
   {
     "id": "es:writing:jC243",
-    "prompt": "Entrada de diario: Redacte una nota crítica sobre el tema «el deporte». Separe lo establecido, lo discutido y lo principalmente indecidible.",
+    "prompt": "Entrada de diario: Redacte una nota crítica sobre el deporte. Separe lo establecido, lo discutido y lo principalmente indecidible.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7033,7 +7033,7 @@
   },
   {
     "id": "es:writing:jC244",
-    "prompt": "Entrada de diario: «los viajes»: ¿emancipación o nueva forma de control? Desplace los términos del debate.",
+    "prompt": "Entrada de diario: los viajes: ¿emancipación o nueva forma de control? Desplace los términos del debate.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7057,7 +7057,7 @@
   },
   {
     "id": "es:writing:jC245",
-    "prompt": "Entrada de diario: «la cultura»: ¿emancipación o nueva forma de control? Desplace los términos del debate.",
+    "prompt": "Entrada de diario: la cultura: ¿emancipación o nueva forma de control? Desplace los términos del debate.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7081,7 +7081,7 @@
   },
   {
     "id": "es:writing:jC246",
-    "prompt": "Entrada de diario: Redacte una nota crítica sobre el tema «la amistad». Separe lo establecido, lo discutido y lo principalmente indecidible.",
+    "prompt": "Entrada de diario: Redacte una nota crítica sobre la amistad. Separe lo establecido, lo discutido y lo principalmente indecidible.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7105,7 +7105,7 @@
   },
   {
     "id": "es:writing:jC247",
-    "prompt": "Entrada de diario: Diseñe un marco de evaluación sobre el tema «las vacaciones». Justifique los criterios y delimite su alcance.",
+    "prompt": "Entrada de diario: Diseñe un marco de evaluación sobre las vacaciones. Justifique los criterios y delimite su alcance.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7129,7 +7129,7 @@
   },
   {
     "id": "es:writing:jC248",
-    "prompt": "Entrada de diario: Diseñe un marco de evaluación sobre el tema «las fiestas». Justifique los criterios y delimite su alcance.",
+    "prompt": "Entrada de diario: Diseñe un marco de evaluación sobre las fiestas. Justifique los criterios y delimite su alcance.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7153,7 +7153,7 @@
   },
   {
     "id": "es:writing:jC249",
-    "prompt": "Entrada de diario: «el voluntariado»: ¿emancipación o nueva forma de control? Desplace los términos del debate.",
+    "prompt": "Entrada de diario: el voluntariado: ¿emancipación o nueva forma de control? Desplace los términos del debate.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7177,7 +7177,7 @@
   },
   {
     "id": "es:writing:jC250",
-    "prompt": "Entrada de diario: «los amigos»: ¿emancipación o nueva forma de control? Desplace los términos del debate.",
+    "prompt": "Entrada de diario: los amigos: ¿emancipación o nueva forma de control? Desplace los términos del debate.",
     "level": "C2",
     "curated": true,
     "track": "journal",

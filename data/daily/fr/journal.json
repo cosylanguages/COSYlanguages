@@ -97,7 +97,7 @@
   },
   {
     "id": "fr:writing:jA105",
-    "prompt": "Entrée de journal : Racontez votre soirée.  À quelle heure finissez-vous le travail ou les études ?",
+    "prompt": "Entrée de journal : Racontez votre soirée. À quelle heure finissez-vous le travail ou les études ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -193,7 +193,7 @@
   },
   {
     "id": "fr:writing:jA109",
-    "prompt": "Entrée de journal : Racontez votre trajet pour aller au travail ou aux études aujourd’hui.  Comment avez-vous voyagé ?",
+    "prompt": "Entrée de journal : Racontez votre trajet pour aller au travail ou aux études aujourd’hui. Comment avez-vous voyagé ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -265,7 +265,7 @@
   },
   {
     "id": "fr:writing:jA112",
-    "prompt": "Entrée de journal : Écrivez cinq phrases sur un petit problème que vous avez eu cette semaine.  Que s’est-il passé ?",
+    "prompt": "Entrée de journal : Écrivez cinq phrases sur un petit problème que vous avez eu cette semaine. Que s’est-il passé ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -337,7 +337,7 @@
   },
   {
     "id": "fr:writing:jA115",
-    "prompt": "Entrée de journal : Parlez de quelque chose que vous avez acheté récemment.  Qu’est-ce que vous avez acheté ?",
+    "prompt": "Entrée de journal : Parlez de quelque chose que vous avez acheté récemment. Qu’est-ce que vous avez acheté ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -505,7 +505,7 @@
   },
   {
     "id": "fr:writing:jA122",
-    "prompt": "Entrée de journal : Décrivez un endroit dans votre ville où vous vous sentez calme.  Où est-il ?",
+    "prompt": "Entrée de journal : Décrivez un endroit dans votre ville où vous vous sentez calme. Où est-il ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -3169,7 +3169,7 @@
   },
   {
     "id": "fr:writing:jB133",
-    "prompt": "Entrée de journal : Écrivez un message à un ami au sujet de de l'immigration. Expliquez votre opinion et invitez-le à répondre.",
+    "prompt": "Entrée de journal : Écrivez un message à un ami au sujet de l'immigration. Expliquez votre opinion et invitez-le à répondre.",
     "level": "B1",
     "curated": true,
     "track": "journal",

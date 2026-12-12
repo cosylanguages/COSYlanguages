@@ -217,7 +217,7 @@
   },
   {
     "id": "it:writing:jA110",
-    "prompt": "Voce di diario: Nomina cinque oggetti che hai in soggiorno e di' di che colore sono. Può dirmi di più?",
+    "prompt": "Voce di diario: Nomina cinque oggetti che hai in soggiorno e di' di che colore sono. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -457,7 +457,7 @@
   },
   {
     "id": "it:writing:jA120",
-    "prompt": "Voce di diario: Sei al bar. Ordina un caffè e un panino, poi chiedi quanto costano. Può dirmi di più?",
+    "prompt": "Voce di diario: Sei al bar. Ordina un caffè e un panino, poi chiedi quanto costano. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -577,7 +577,7 @@
   },
   {
     "id": "it:writing:jA125",
-    "prompt": "Voce di diario: Di' i numeri da 1 a 10, poi il prezzo di tre cose che hai comprato questa settimana. Può dirmi di più?",
+    "prompt": "Voce di diario: Di' i numeri da 1 a 10, poi il prezzo di tre cose che hai comprato questa settimana. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -673,7 +673,7 @@
   },
   {
     "id": "it:writing:jA129",
-    "prompt": "Voce di diario: Descrivi cosa vedi intorno a te in questo momento usando parole semplici. Può dirmi di più?",
+    "prompt": "Voce di diario: Descrivi cosa vedi intorno a te in questo momento usando parole semplici. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -793,7 +793,7 @@
   },
   {
     "id": "it:writing:jA134",
-    "prompt": "Voce di diario: Descrivi la tua camera: nomina cinque oggetti e di' dove sono. Può dirmi di più?",
+    "prompt": "Voce di diario: Descrivi la tua camera: nomina cinque oggetti e di' dove sono. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1218,8 +1218,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa pensi parlando del tempo?",
-      "Nel tuo diario: Come ti senti parlando del tempo?",
+      "Nel tuo diario: Che cosa pensi?",
+      "Nel tuo diario: Come ti senti?",
       "Nel tuo diario: Quale particolare del cielo annoti?"
     ]
   },
@@ -1242,8 +1242,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa pensi parlando di un ricordo d’infanzia?",
-      "Nel tuo diario: Come ti senti parlando di un ricordo d’infanzia?",
+      "Nel tuo diario: Che cosa pensi?",
+      "Nel tuo diario: Come ti senti?",
       "Nel tuo diario: Quale particolare del ricordo annoti?"
     ]
   },
@@ -1266,8 +1266,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa pensi parlando del cibo di strada?",
-      "Nel tuo diario: Come ti senti parlando del cibo di strada?",
+      "Nel tuo diario: Che cosa pensi?",
+      "Nel tuo diario: Come ti senti?",
       "Nel tuo diario: Quale sensazione ricordi di quel pasto?"
     ]
   },
@@ -1290,8 +1290,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è successo nella tua storia parlando delle abitudini sane?",
-      "Nel tuo diario: Come ti sei sentito durante questa storia parlando delle abitudini sane?",
+      "Nel tuo diario: Cosa è successo nella tua storia?",
+      "Nel tuo diario: Come ti sei sentito durante questa storia?",
       "Nel tuo diario: Cosa diresti a un amico di questa esperienza con le abitudini sane?"
     ]
   },
@@ -1314,8 +1314,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è successo nella tua storia parlando del passatempo?",
-      "Nel tuo diario: Come ti sei sentito durante questa storia parlando del passatempo?",
+      "Nel tuo diario: Cosa è successo nella tua storia?",
+      "Nel tuo diario: Come ti sei sentito durante questa storia?",
       "Nel tuo diario: Cosa diresti a un amico di questa esperienza con il passatempo?"
     ]
   },
@@ -1340,7 +1340,7 @@
     "follow_ups": [
       "Nel tuo diario: Cosa è successo durante la tua esperienza con la musica?",
       "Nel tuo diario: Come ti sei sentito in quella esperienza con la musica?",
-      "Nel tuo diario: Quale espressione di tempo usi parlando della musica?"
+      "Nel tuo diario: Quale espressione di tempo usi?"
     ]
   },
   {
@@ -1364,7 +1364,7 @@
     "follow_ups": [
       "Nel tuo diario: Cosa è successo durante la tua esperienza con le vacanze?",
       "Nel tuo diario: Come ti sei sentito in quella esperienza con le vacanze?",
-      "Nel tuo diario: Quale espressione di tempo usi parlando delle vacanze?"
+      "Nel tuo diario: Quale espressione di tempo usi?"
     ]
   },
   {
@@ -1388,7 +1388,7 @@
     "follow_ups": [
       "Nel tuo diario: Cosa è successo durante la tua esperienza con le regole al lavoro o in formazione?",
       "Nel tuo diario: Come ti sei sentito in quella esperienza con le regole al lavoro o in formazione?",
-      "Nel tuo diario: Quale espressione di tempo usi parlando delle regole al lavoro o in formazione?"
+      "Nel tuo diario: Quale espressione di tempo usi?"
     ]
   },
   {
@@ -1410,8 +1410,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è successo nella tua storia parlando di un posto da visitare?",
-      "Nel tuo diario: Come ti sei sentito durante questa storia parlando di un posto da visitare?",
+      "Nel tuo diario: Cosa è successo nella tua storia?",
+      "Nel tuo diario: Come ti sei sentito durante questa storia?",
       "Nel tuo diario: Cosa diresti a un amico di questa esperienza con un posto da visitare?"
     ]
   },
@@ -1460,7 +1460,7 @@
     "follow_ups": [
       "Nel tuo diario: Cosa è successo durante la tua esperienza con le stagioni?",
       "Nel tuo diario: Come ti sei sentito in quella esperienza con le stagioni?",
-      "Nel tuo diario: Quale espressione di tempo usi parlando delle stagioni?"
+      "Nel tuo diario: Quale espressione di tempo usi?"
     ]
   },
   {
@@ -1506,9 +1506,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale dettaglio descrivi per primo parlando della routine del mattino?",
+      "Nel tuo diario: Quale dettaglio descrivi per primo?",
       "Nel tuo diario: Perché è importante per te parlare della routine del mattino?",
-      "Nel tuo diario: Quale esempio aggiungi parlando della routine del mattino?"
+      "Nel tuo diario: Quale esempio aggiungi?"
     ]
   },
   {
@@ -1554,9 +1554,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa è importante per te parlando della lettura?",
-      "Nel tuo diario: Che cosa cambia di più parlando della lettura?",
-      "Nel tuo diario: Quale dettaglio vuoi raccontare parlando della lettura?"
+      "Nel tuo diario: Che cosa è importante per te?",
+      "Nel tuo diario: Che cosa cambia di più?",
+      "Nel tuo diario: Quale dettaglio vuoi raccontare?"
     ]
   },
   {
@@ -1578,9 +1578,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale dettaglio descrivi per primo parlando dello sport?",
+      "Nel tuo diario: Quale dettaglio descrivi per primo?",
       "Nel tuo diario: Perché è importante per te parlare dello sport?",
-      "Nel tuo diario: Quale esempio aggiungi parlando dello sport?"
+      "Nel tuo diario: Quale esempio aggiungi?"
     ]
   },
   {
@@ -1602,9 +1602,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale dettaglio descrivi per primo parlando dei progetti futuri?",
+      "Nel tuo diario: Quale dettaglio descrivi per primo?",
       "Nel tuo diario: Perché è importante per te parlare dei progetti futuri?",
-      "Nel tuo diario: Quale esempio aggiungi parlando dei progetti futuri?"
+      "Nel tuo diario: Quale esempio aggiungi?"
     ]
   },
   {
@@ -1626,9 +1626,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale dettaglio descrivi per primo parlando degli animali?",
+      "Nel tuo diario: Quale dettaglio descrivi per primo?",
       "Nel tuo diario: Perché è importante per te parlare degli animali?",
-      "Nel tuo diario: Quale esempio aggiungi parlando degli animali?"
+      "Nel tuo diario: Quale esempio aggiungi?"
     ]
   },
   {
@@ -1650,9 +1650,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa è importante per te parlando della celebrazione?",
-      "Nel tuo diario: Che cosa cambia di più parlando della celebrazione?",
-      "Nel tuo diario: Quale dettaglio vuoi raccontare parlando della celebrazione?"
+      "Nel tuo diario: Che cosa è importante per te?",
+      "Nel tuo diario: Che cosa cambia di più?",
+      "Nel tuo diario: Quale dettaglio vuoi raccontare?"
     ]
   },
   {
@@ -1674,9 +1674,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa è importante per te parlando della città?",
-      "Nel tuo diario: Che cosa cambia di più parlando della città?",
-      "Nel tuo diario: Quale dettaglio vuoi raccontare parlando della città?"
+      "Nel tuo diario: Che cosa è importante per te?",
+      "Nel tuo diario: Che cosa cambia di più?",
+      "Nel tuo diario: Quale dettaglio vuoi raccontare?"
     ]
   },
   {
@@ -1770,9 +1770,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa è importante per te parlando degli studi?",
-      "Nel tuo diario: Che cosa cambia di più parlando degli studi?",
-      "Nel tuo diario: Quale dettaglio vuoi raccontare parlando degli studi?"
+      "Nel tuo diario: Che cosa è importante per te?",
+      "Nel tuo diario: Che cosa cambia di più?",
+      "Nel tuo diario: Quale dettaglio vuoi raccontare?"
     ]
   },
   {
@@ -1819,7 +1819,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Che cosa significa i mezzi pubblici per te?",
-      "Nel tuo diario: Quale esempio fai parlando dei mezzi pubblici?",
+      "Nel tuo diario: Quale esempio fai?",
       "Nel tuo diario: Come spieghi i mezzi pubblici a un amico?"
     ]
   },
@@ -1843,7 +1843,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Che cosa significa l’esercizio fisico per te?",
-      "Nel tuo diario: Quale esempio fai parlando dell’esercizio fisico?",
+      "Nel tuo diario: Quale esempio fai?",
       "Nel tuo diario: Come spieghi l’esercizio fisico a un amico?"
     ]
   },
@@ -1867,7 +1867,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Che cosa significa il tempo libero per te?",
-      "Nel tuo diario: Quale esempio fai parlando del tempo libero?",
+      "Nel tuo diario: Quale esempio fai?",
       "Nel tuo diario: Come spieghi il tempo libero a un amico?"
     ]
   },
@@ -1914,9 +1914,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea sceglieresti per prima parlando della routine del mattino?",
-      "Nel tuo diario: Perché questa idea è la migliore parlando della routine del mattino?",
-      "Nel tuo diario: Quale idea è più difficile da realizzare parlando della routine del mattino?"
+      "Nel tuo diario: Quale idea sceglieresti per prima?",
+      "Nel tuo diario: Perché questa idea è la migliore?",
+      "Nel tuo diario: Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -1939,7 +1939,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Che cosa significa il film per te?",
-      "Nel tuo diario: Quale esempio fai parlando del film?",
+      "Nel tuo diario: Quale esempio fai?",
       "Nel tuo diario: Come spieghi il film a un amico?"
     ]
   },
@@ -1986,8 +1986,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale domanda fai all’amico parlando dei soldi per le piccole spese?",
-      "Nel tuo diario: Quale seconda domanda aggiungi parlando dei soldi per le piccole spese?",
+      "Nel tuo diario: Quale domanda fai all’amico?",
+      "Nel tuo diario: Quale seconda domanda aggiungi?",
       "Nel tuo diario: Cosa chiedi all’amico alla fine?"
     ]
   },
@@ -2010,9 +2010,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea sceglieresti per prima parlando dello sport?",
-      "Nel tuo diario: Perché questa idea è la migliore parlando dello sport?",
-      "Nel tuo diario: Quale idea è più difficile da realizzare parlando dello sport?"
+      "Nel tuo diario: Quale idea sceglieresti per prima?",
+      "Nel tuo diario: Perché questa idea è la migliore?",
+      "Nel tuo diario: Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -2034,9 +2034,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea sceglieresti per prima parlando dei progetti futuri?",
-      "Nel tuo diario: Perché questa idea è la migliore parlando dei progetti futuri?",
-      "Nel tuo diario: Quale idea è più difficile da realizzare parlando dei progetti futuri?"
+      "Nel tuo diario: Quale idea sceglieresti per prima?",
+      "Nel tuo diario: Perché questa idea è la migliore?",
+      "Nel tuo diario: Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -2058,8 +2058,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale domanda fai all’amico parlando della tecnologia?",
-      "Nel tuo diario: Quale seconda domanda aggiungi parlando della tecnologia?",
+      "Nel tuo diario: Quale domanda fai all’amico?",
+      "Nel tuo diario: Quale seconda domanda aggiungi?",
       "Nel tuo diario: Con quale domanda chiudi la conversazione?"
     ]
   },
@@ -2082,8 +2082,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale domanda fai all’amico parlando degli amici d’infanzia?",
-      "Nel tuo diario: Quale seconda domanda aggiungi parlando degli amici d’infanzia?",
+      "Nel tuo diario: Quale domanda fai all’amico?",
+      "Nel tuo diario: Quale seconda domanda aggiungi?",
       "Nel tuo diario: Quale episodio del passato racconti alla fine?"
     ]
   },
@@ -2106,8 +2106,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale domanda fai all’amico parlando degli amici?",
-      "Nel tuo diario: Quale seconda domanda aggiungi parlando degli amici?",
+      "Nel tuo diario: Quale domanda fai all’amico?",
+      "Nel tuo diario: Quale seconda domanda aggiungi?",
       "Nel tuo diario: Come saluti l’amico alla fine?"
     ]
   },
@@ -2130,9 +2130,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea sceglieresti per prima parlando degli animali?",
-      "Nel tuo diario: Perché questa idea è la migliore parlando degli animali?",
-      "Nel tuo diario: Quale idea è più difficile da realizzare parlando degli animali?"
+      "Nel tuo diario: Quale idea sceglieresti per prima?",
+      "Nel tuo diario: Perché questa idea è la migliore?",
+      "Nel tuo diario: Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -2178,9 +2178,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quali informazioni essenziali dai parlando della lettura?",
-      "Nel tuo diario: Chi deve leggere il testo parlando della lettura?",
-      "Nel tuo diario: Quale dettaglio aiuta i vicini parlando della lettura?"
+      "Nel tuo diario: Quali informazioni essenziali dai?",
+      "Nel tuo diario: Chi deve leggere il testo?",
+      "Nel tuo diario: Quale dettaglio aiuta i vicini?"
     ]
   },
   {
@@ -2202,9 +2202,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quali informazioni essenziali dai parlando della celebrazione?",
-      "Nel tuo diario: Chi deve leggere il testo parlando della celebrazione?",
-      "Nel tuo diario: Quale dettaglio aiuta i vicini parlando della celebrazione?"
+      "Nel tuo diario: Quali informazioni essenziali dai?",
+      "Nel tuo diario: Chi deve leggere il testo?",
+      "Nel tuo diario: Quale dettaglio aiuta i vicini?"
     ]
   },
   {
@@ -2226,9 +2226,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quali informazioni essenziali dai parlando della città?",
-      "Nel tuo diario: Chi deve leggere il testo parlando della città?",
-      "Nel tuo diario: Quale dettaglio aiuta i vicini parlando della città?"
+      "Nel tuo diario: Quali informazioni essenziali dai?",
+      "Nel tuo diario: Chi deve leggere il testo?",
+      "Nel tuo diario: Quale dettaglio aiuta i vicini?"
     ]
   },
   {
@@ -2298,9 +2298,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quali informazioni essenziali dai parlando degli studi?",
-      "Nel tuo diario: Chi deve leggere il testo parlando degli studi?",
-      "Nel tuo diario: Quale dettaglio aiuta i vicini parlando degli studi?"
+      "Nel tuo diario: Quali informazioni essenziali dai?",
+      "Nel tuo diario: Chi deve leggere il testo?",
+      "Nel tuo diario: Quale dettaglio aiuta i vicini?"
     ]
   },
   {
@@ -2418,9 +2418,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa hai capito di te parlando dei social network?",
+      "Nel tuo diario: Che cosa hai capito di te?",
       "Nel tuo diario: Quale momento ti ha fatto riflettere?",
-      "Nel tuo diario: Come ti senti adesso parlando dei social network?"
+      "Nel tuo diario: Come ti senti adesso?"
     ]
   },
   {
@@ -2442,9 +2442,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa hai capito di te parlando della casa?",
+      "Nel tuo diario: Che cosa hai capito di te?",
       "Nel tuo diario: Quale ricordo della casa racconti?",
-      "Nel tuo diario: Come ti senti adesso parlando della casa?"
+      "Nel tuo diario: Come ti senti adesso?"
     ]
   },
   {
@@ -2466,9 +2466,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa hai capito di te parlando delle feste?",
+      "Nel tuo diario: Che cosa hai capito di te?",
       "Nel tuo diario: Quale ricordo di una ricorrenza racconti?",
-      "Nel tuo diario: Come ti senti adesso parlando delle feste?"
+      "Nel tuo diario: Come ti senti adesso?"
     ]
   },
   {
@@ -2491,7 +2491,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Cosa è successo nella tua esperienza con la lettura?",
-      "Nel tuo diario: Che cosa hai imparato parlando della lettura?",
+      "Nel tuo diario: Che cosa hai imparato?",
       "Nel tuo diario: Cosa diresti a chi vive un’esperienza simile con la lettura?"
     ]
   },
@@ -2515,7 +2515,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Cosa è successo nella tua esperienza con la formazione?",
-      "Nel tuo diario: Che cosa hai imparato parlando della formazione?",
+      "Nel tuo diario: Che cosa hai imparato?",
       "Nel tuo diario: Cosa diresti a chi vive un’esperienza simile con la formazione?"
     ]
   },
@@ -2539,8 +2539,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Cosa è successo nella tua esperienza con i media?",
-      "Nel tuo diario: Che cosa hai imparato parlando dei media?",
-      "Nel tuo diario: Quale dettaglio racconti per primo parlando dei media?"
+      "Nel tuo diario: Che cosa hai imparato?",
+      "Nel tuo diario: Quale dettaglio racconti per primo?"
     ]
   },
   {
@@ -2563,8 +2563,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Cosa è successo nella tua esperienza con gli studi universitari?",
-      "Nel tuo diario: Che cosa hai imparato parlando degli studi universitari?",
-      "Nel tuo diario: Quale dettaglio racconti per primo parlando degli studi universitari?"
+      "Nel tuo diario: Che cosa hai imparato?",
+      "Nel tuo diario: Quale dettaglio racconti per primo?"
     ]
   },
   {
@@ -2587,8 +2587,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Cosa è successo nella tua esperienza con la campagna?",
-      "Nel tuo diario: Che cosa hai imparato parlando della campagna?",
-      "Nel tuo diario: Quale dettaglio racconti per primo parlando della campagna?"
+      "Nel tuo diario: Che cosa hai imparato?",
+      "Nel tuo diario: Quale dettaglio racconti per primo?"
     ]
   },
   {
@@ -2611,7 +2611,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Cosa è successo nella tua esperienza con il digitale?",
-      "Nel tuo diario: Che cosa hai imparato parlando del digitale?",
+      "Nel tuo diario: Che cosa hai imparato?",
       "Nel tuo diario: Cosa diresti a chi vive un’esperienza simile con il digitale?"
     ]
   },
@@ -2635,7 +2635,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Cosa è successo nella tua esperienza con i viaggi?",
-      "Nel tuo diario: Che cosa hai imparato parlando dei viaggi?",
+      "Nel tuo diario: Che cosa hai imparato?",
       "Nel tuo diario: Cosa diresti a chi vive un’esperienza simile con i viaggi?"
     ]
   },
@@ -2659,8 +2659,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Cosa è successo nella tua esperienza con il clima?",
-      "Nel tuo diario: Che cosa hai imparato parlando del clima?",
-      "Nel tuo diario: Quale dettaglio racconti per primo parlando del clima?"
+      "Nel tuo diario: Che cosa hai imparato?",
+      "Nel tuo diario: Quale dettaglio racconti per primo?"
     ]
   },
   {
@@ -2682,9 +2682,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa è cambiato nel tuo paese parlando della vita professionale?",
-      "Nel tuo diario: Quale cambiamento spieghi per primo parlando della vita professionale?",
-      "Nel tuo diario: Perché questo cambiamento è importante parlando della vita professionale?"
+      "Nel tuo diario: Che cosa è cambiato nel tuo paese?",
+      "Nel tuo diario: Quale cambiamento spieghi per primo?",
+      "Nel tuo diario: Perché questo cambiamento è importante?"
     ]
   },
   {
@@ -2706,9 +2706,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa è cambiato nel tuo paese parlando della vita online?",
-      "Nel tuo diario: Quale cambiamento spieghi per primo parlando della vita online?",
-      "Nel tuo diario: Perché questo cambiamento è importante parlando della vita online?"
+      "Nel tuo diario: Che cosa è cambiato nel tuo paese?",
+      "Nel tuo diario: Quale cambiamento spieghi per primo?",
+      "Nel tuo diario: Perché questo cambiamento è importante?"
     ]
   },
   {
@@ -2731,8 +2731,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Che cosa è cambiato nel tuo rapporto con la cultura?",
-      "Nel tuo diario: Quale aspetto conta di più per te parlando della cultura?",
-      "Nel tuo diario: Quale esempio personale aggiungi parlando della cultura?"
+      "Nel tuo diario: Quale aspetto conta di più per te?",
+      "Nel tuo diario: Quale esempio personale aggiungi?"
     ]
   },
   {
@@ -2755,8 +2755,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Che cosa è cambiato nel tuo rapporto con i soldi?",
-      "Nel tuo diario: Quale aspetto conta di più per te parlando dei soldi?",
-      "Nel tuo diario: Quale esempio personale aggiungi parlando dei soldi?"
+      "Nel tuo diario: Quale aspetto conta di più per te?",
+      "Nel tuo diario: Quale esempio personale aggiungi?"
     ]
   },
   {
@@ -2778,9 +2778,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa è cambiato nel tuo paese parlando della città?",
-      "Nel tuo diario: Quale cambiamento spieghi per primo parlando della città?",
-      "Nel tuo diario: Perché questo cambiamento è importante parlando della città?"
+      "Nel tuo diario: Che cosa è cambiato nel tuo paese?",
+      "Nel tuo diario: Quale cambiamento spieghi per primo?",
+      "Nel tuo diario: Perché questo cambiamento è importante?"
     ]
   },
   {
@@ -2802,9 +2802,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Che cosa è cambiato nel tuo paese parlando della gastronomia?",
-      "Nel tuo diario: Quale cambiamento spieghi per primo parlando della gastronomia?",
-      "Nel tuo diario: Perché questo cambiamento è importante parlando della gastronomia?"
+      "Nel tuo diario: Che cosa è cambiato nel tuo paese?",
+      "Nel tuo diario: Quale cambiamento spieghi per primo?",
+      "Nel tuo diario: Perché questo cambiamento è importante?"
     ]
   },
   {
@@ -2827,8 +2827,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Chi sono i due personaggi?",
-      "Nel tuo diario: Quale posizione difende la prima persona parlando della tecnologia?",
-      "Nel tuo diario: Come finisce la discussione parlando della tecnologia?"
+      "Nel tuo diario: Quale posizione difende la prima persona?",
+      "Nel tuo diario: Come finisce la discussione?"
     ]
   },
   {
@@ -2851,8 +2851,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Che cosa è cambiato nel tuo rapporto con la salute quotidiana?",
-      "Nel tuo diario: Quale aspetto conta di più per te parlando della salute quotidiana?",
-      "Nel tuo diario: Quale esempio personale aggiungi parlando della salute quotidiana?"
+      "Nel tuo diario: Quale aspetto conta di più per te?",
+      "Nel tuo diario: Quale esempio personale aggiungi?"
     ]
   },
   {
@@ -2875,8 +2875,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Che cosa è cambiato nel tuo rapporto con l’energia?",
-      "Nel tuo diario: Quale aspetto conta di più per te parlando dell’energia?",
-      "Nel tuo diario: Quale esempio personale aggiungi parlando dell’energia?"
+      "Nel tuo diario: Quale aspetto conta di più per te?",
+      "Nel tuo diario: Quale esempio personale aggiungi?"
     ]
   },
   {
@@ -2899,8 +2899,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Chi prende la parola per primo?",
-      "Nel tuo diario: Quale posizione difende la prima persona parlando degli amici?",
-      "Nel tuo diario: Come finisce la discussione parlando degli amici?"
+      "Nel tuo diario: Quale posizione difende la prima persona?",
+      "Nel tuo diario: Come finisce la discussione?"
     ]
   },
   {
@@ -2923,8 +2923,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quali due voci si confrontano?",
-      "Nel tuo diario: Quale posizione difende la prima persona parlando delle tradizioni?",
-      "Nel tuo diario: Come finisce la discussione parlando delle tradizioni?"
+      "Nel tuo diario: Quale posizione difende la prima persona?",
+      "Nel tuo diario: Come finisce la discussione?"
     ]
   },
   {
@@ -2947,8 +2947,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Chi sono le due persone?",
-      "Nel tuo diario: Quale posizione difende la prima persona parlando dello stress?",
-      "Nel tuo diario: Come finisce la discussione parlando dello stress?"
+      "Nel tuo diario: Quale posizione difende la prima persona?",
+      "Nel tuo diario: Come finisce la discussione?"
     ]
   },
   {
@@ -2970,9 +2970,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea su questo tema sceglieresti per prima: la vita professionale?",
-      "Nel tuo diario: Perché questa idea è la più forte parlando della vita professionale?",
-      "Nel tuo diario: Quale idea è più difficile da realizzare parlando della vita professionale?"
+      "Nel tuo diario: La vita professionale?",
+      "Nel tuo diario: Perché questa idea è la più forte?",
+      "Nel tuo diario: Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -2994,9 +2994,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea su questo tema sceglieresti per prima: la vita online?",
-      "Nel tuo diario: Perché questa idea è la più forte parlando della vita online?",
-      "Nel tuo diario: Quale idea è più difficile da realizzare parlando della vita online?"
+      "Nel tuo diario: La vita online?",
+      "Nel tuo diario: Perché questa idea è la più forte?",
+      "Nel tuo diario: Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -3018,9 +3018,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Qual è la causa principale parlando del cinema?",
-      "Nel tuo diario: Quale conseguenza spieghi parlando del cinema?",
-      "Nel tuo diario: Quale esempio fai parlando del cinema?"
+      "Nel tuo diario: Qual è la causa principale?",
+      "Nel tuo diario: Quale conseguenza spieghi?",
+      "Nel tuo diario: Quale esempio fai?"
     ]
   },
   {
@@ -3042,9 +3042,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Qual è la causa principale parlando della disoccupazione?",
-      "Nel tuo diario: Quale conseguenza spieghi parlando della disoccupazione?",
-      "Nel tuo diario: Quale esempio fai parlando della disoccupazione?"
+      "Nel tuo diario: Qual è la causa principale?",
+      "Nel tuo diario: Quale conseguenza spieghi?",
+      "Nel tuo diario: Quale esempio fai?"
     ]
   },
   {
@@ -3066,9 +3066,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Qual è la causa principale parlando della mobilità?",
-      "Nel tuo diario: Quale conseguenza spieghi parlando della mobilità?",
-      "Nel tuo diario: Quale esempio fai parlando della mobilità?"
+      "Nel tuo diario: Qual è la causa principale?",
+      "Nel tuo diario: Quale conseguenza spieghi?",
+      "Nel tuo diario: Quale esempio fai?"
     ]
   },
   {
@@ -3090,9 +3090,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea su questo tema sceglieresti per prima: la città?",
-      "Nel tuo diario: Perché questa idea è la più forte parlando della città?",
-      "Nel tuo diario: Quale idea è più difficile da realizzare parlando della città?"
+      "Nel tuo diario: La città?",
+      "Nel tuo diario: Perché questa idea è la più forte?",
+      "Nel tuo diario: Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -3114,9 +3114,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea su questo tema sceglieresti per prima: la gastronomia?",
-      "Nel tuo diario: Perché questa idea è la più forte parlando della gastronomia?",
-      "Nel tuo diario: Quale idea è più difficile da realizzare parlando della gastronomia?"
+      "Nel tuo diario: La gastronomia?",
+      "Nel tuo diario: Perché questa idea è la più forte?",
+      "Nel tuo diario: Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -3138,9 +3138,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Qual è la causa principale parlando dello sport e la salute?",
-      "Nel tuo diario: Quale conseguenza spieghi parlando dello sport e la salute?",
-      "Nel tuo diario: Quale esempio fai parlando dello sport e la salute?"
+      "Nel tuo diario: Qual è la causa principale?",
+      "Nel tuo diario: Quale conseguenza spieghi?",
+      "Nel tuo diario: Quale esempio fai?"
     ]
   },
   {
@@ -3162,8 +3162,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opinione spieghi all’amico parlando della vita associativa?",
-      "Nel tuo diario: Quale domanda gli fai parlando della vita associativa?",
+      "Nel tuo diario: Quale opinione spieghi all’amico?",
+      "Nel tuo diario: Quale domanda gli fai?",
       "Nel tuo diario: Cosa chiedi al destinatario alla fine?"
     ]
   },
@@ -3186,8 +3186,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opinione spieghi all’amico parlando dell’immigrazione?",
-      "Nel tuo diario: Quale domanda gli fai parlando dell’immigrazione?",
+      "Nel tuo diario: Quale opinione spieghi all’amico?",
+      "Nel tuo diario: Quale domanda gli fai?",
       "Nel tuo diario: Quale appello lanci in chiusura?"
     ]
   },
@@ -3236,7 +3236,7 @@
     "follow_ups": [
       "Nel tuo diario: Cosa farai per primo per i trasporti?",
       "Nel tuo diario: Di cosa avrai bisogno per i trasporti?",
-      "Nel tuo diario: Chi coinvolgerai parlando dei trasporti?"
+      "Nel tuo diario: Chi coinvolgerai?"
     ]
   },
   {
@@ -3258,8 +3258,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opinione spieghi all’amico parlando del tempo libero?",
-      "Nel tuo diario: Quale domanda gli fai parlando del tempo libero?",
+      "Nel tuo diario: Quale opinione spieghi all’amico?",
+      "Nel tuo diario: Quale domanda gli fai?",
       "Nel tuo diario: Quale proposta fai in chiusura?"
     ]
   },
@@ -3282,8 +3282,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opinione spieghi all’amico parlando della raccolta differenziata?",
-      "Nel tuo diario: Quale domanda gli fai parlando della raccolta differenziata?",
+      "Nel tuo diario: Quale opinione spieghi all’amico?",
+      "Nel tuo diario: Quale domanda gli fai?",
       "Nel tuo diario: Con quale curiosità chiudi lo scambio?"
     ]
   },
@@ -3306,9 +3306,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quali informazioni essenziali dai parlando della cultura?",
-      "Nel tuo diario: Chi deve leggere il testo parlando della cultura?",
-      "Nel tuo diario: Quale dato concreto aggiungi parlando della cultura?"
+      "Nel tuo diario: Quali informazioni essenziali dai?",
+      "Nel tuo diario: Chi deve leggere il testo?",
+      "Nel tuo diario: Quale dato concreto aggiungi?"
     ]
   },
   {
@@ -3332,7 +3332,7 @@
     "follow_ups": [
       "Nel tuo diario: Cosa farai per primo per la famiglia?",
       "Nel tuo diario: Di cosa avrai bisogno per la famiglia?",
-      "Nel tuo diario: Chi coinvolgerai parlando della famiglia?"
+      "Nel tuo diario: Chi coinvolgerai?"
     ]
   },
   {
@@ -3356,7 +3356,7 @@
     "follow_ups": [
       "Nel tuo diario: Cosa farai per primo per la diversità?",
       "Nel tuo diario: Di cosa avrai bisogno per la diversità?",
-      "Nel tuo diario: Chi coinvolgerai parlando della diversità?"
+      "Nel tuo diario: Chi coinvolgerai?"
     ]
   },
   {
@@ -3378,9 +3378,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quali informazioni essenziali dai parlando dei soldi?",
-      "Nel tuo diario: Chi deve leggere il testo parlando dei soldi?",
-      "Nel tuo diario: Quale dato concreto aggiungi parlando dei soldi?"
+      "Nel tuo diario: Quali informazioni essenziali dai?",
+      "Nel tuo diario: Chi deve leggere il testo?",
+      "Nel tuo diario: Quale dato concreto aggiungi?"
     ]
   },
   {
@@ -3402,9 +3402,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quali informazioni essenziali dai parlando della salute quotidiana?",
-      "Nel tuo diario: Chi deve leggere il testo parlando della salute quotidiana?",
-      "Nel tuo diario: Quale dato concreto aggiungi parlando della salute quotidiana?"
+      "Nel tuo diario: Quali informazioni essenziali dai?",
+      "Nel tuo diario: Chi deve leggere il testo?",
+      "Nel tuo diario: Quale dato concreto aggiungi?"
     ]
   },
   {
@@ -3426,9 +3426,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quali informazioni essenziali dai parlando dell’energia?",
-      "Nel tuo diario: Chi deve leggere il testo parlando dell’energia?",
-      "Nel tuo diario: Quale dato concreto aggiungi parlando dell’energia?"
+      "Nel tuo diario: Quali informazioni essenziali dai?",
+      "Nel tuo diario: Chi deve leggere il testo?",
+      "Nel tuo diario: Quale dato concreto aggiungi?"
     ]
   },
   {
@@ -3450,9 +3450,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa pensi parlando del cinema?",
-      "Nel tuo diario: Quale argomento sostiene la tua idea parlando del cinema?",
-      "Nel tuo diario: Quale obiezione è più forte parlando del cinema?"
+      "Nel tuo diario: Cosa pensi?",
+      "Nel tuo diario: Quale argomento sostiene la tua idea?",
+      "Nel tuo diario: Quale obiezione è più forte?"
     ]
   },
   {
@@ -3474,9 +3474,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa pensi parlando della disoccupazione?",
-      "Nel tuo diario: Quale argomento sostiene la tua idea parlando della disoccupazione?",
-      "Nel tuo diario: Quale obiezione è più forte parlando della disoccupazione?"
+      "Nel tuo diario: Cosa pensi?",
+      "Nel tuo diario: Quale argomento sostiene la tua idea?",
+      "Nel tuo diario: Quale obiezione è più forte?"
     ]
   },
   {
@@ -3523,7 +3523,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale primo passo rende la lettura più facile?",
-      "Nel tuo diario: Qual è il secondo passo parlando della lettura?",
+      "Nel tuo diario: Qual è il secondo passo?",
       "Nel tuo diario: Quale suggerimento finale aggiungi?"
     ]
   },
@@ -3547,7 +3547,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale primo passo rende la formazione più facile?",
-      "Nel tuo diario: Qual è il secondo passo parlando della formazione?",
+      "Nel tuo diario: Qual è il secondo passo?",
       "Nel tuo diario: Quale consiglio finale aggiungi?"
     ]
   },
@@ -3570,9 +3570,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa pensi parlando della mobilità?",
-      "Nel tuo diario: Quale argomento sostiene la tua idea parlando della mobilità?",
-      "Nel tuo diario: Quale obiezione è più forte parlando della mobilità?"
+      "Nel tuo diario: Cosa pensi?",
+      "Nel tuo diario: Quale argomento sostiene la tua idea?",
+      "Nel tuo diario: Quale obiezione è più forte?"
     ]
   },
   {
@@ -3594,9 +3594,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa pensi parlando dello sport e la salute?",
-      "Nel tuo diario: Quale argomento sostiene la tua idea parlando dello sport e la salute?",
-      "Nel tuo diario: Quale obiezione è più forte parlando dello sport e la salute?"
+      "Nel tuo diario: Cosa pensi?",
+      "Nel tuo diario: Quale argomento sostiene la tua idea?",
+      "Nel tuo diario: Quale obiezione è più forte?"
     ]
   },
   {
@@ -3618,9 +3618,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è cambiato nel tuo sguardo parlando dei social network?",
-      "Nel tuo diario: Perché è cambiato parlando dei social network?",
-      "Nel tuo diario: Quale esperienza ha cambiato lo sguardo parlando dei social network?"
+      "Nel tuo diario: Cosa è cambiato nel tuo sguardo?",
+      "Nel tuo diario: Perché è cambiato?",
+      "Nel tuo diario: Quale esperienza ha cambiato lo sguardo?"
     ]
   },
   {
@@ -3642,9 +3642,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è cambiato nel tuo sguardo parlando della casa?",
-      "Nel tuo diario: Perché è cambiato parlando della casa?",
-      "Nel tuo diario: Quale esperienza ha cambiato lo sguardo parlando della casa?"
+      "Nel tuo diario: Cosa è cambiato nel tuo sguardo?",
+      "Nel tuo diario: Perché è cambiato?",
+      "Nel tuo diario: Quale esperienza ha cambiato lo sguardo?"
     ]
   },
   {
@@ -3666,9 +3666,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è cambiato nel tuo sguardo parlando delle feste?",
-      "Nel tuo diario: Perché è cambiato parlando delle feste?",
-      "Nel tuo diario: Quale esperienza ha cambiato lo sguardo parlando delle feste?"
+      "Nel tuo diario: Cosa è cambiato nel tuo sguardo?",
+      "Nel tuo diario: Perché è cambiato?",
+      "Nel tuo diario: Quale esperienza ha cambiato lo sguardo?"
     ]
   },
   {
@@ -3690,9 +3690,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ha cambiato il tuo modo di vedere parlando della lettura?",
-      "Nel tuo diario: A quale conclusione sei arrivato parlando della lettura?",
-      "Nel tuo diario: Come racconteresti l’episodio a chi non c’era parlando della lettura?"
+      "Nel tuo diario: Quale episodio ha cambiato il tuo modo di vedere?",
+      "Nel tuo diario: A quale conclusione sei arrivato?",
+      "Nel tuo diario: Come racconteresti l’episodio a chi non c’era?"
     ]
   },
   {
@@ -3714,9 +3714,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ha cambiato il tuo modo di vedere parlando della formazione?",
-      "Nel tuo diario: A quale conclusione sei arrivato parlando della formazione?",
-      "Nel tuo diario: Come racconteresti l’episodio a chi non c’era parlando della formazione?"
+      "Nel tuo diario: Quale episodio ha cambiato il tuo modo di vedere?",
+      "Nel tuo diario: A quale conclusione sei arrivato?",
+      "Nel tuo diario: Come racconteresti l’episodio a chi non c’era?"
     ]
   },
   {
@@ -3738,9 +3738,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è cambiato nel tuo sguardo parlando della solidarietà?",
-      "Nel tuo diario: Perché è cambiato parlando della solidarietà?",
-      "Nel tuo diario: Quale esperienza ha cambiato lo sguardo parlando della solidarietà?"
+      "Nel tuo diario: Cosa è cambiato nel tuo sguardo?",
+      "Nel tuo diario: Perché è cambiato?",
+      "Nel tuo diario: Quale esperienza ha cambiato lo sguardo?"
     ]
   },
   {
@@ -3762,9 +3762,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ti ha fatto cambiare idea parlando dei media?",
-      "Nel tuo diario: Cosa ti ha convinto parlando dei media?",
-      "Nel tuo diario: Come racconteresti il cambiamento a un amico parlando dei media?"
+      "Nel tuo diario: Quale episodio ti ha fatto cambiare idea?",
+      "Nel tuo diario: Cosa ti ha convinto?",
+      "Nel tuo diario: Come racconteresti il cambiamento a un amico?"
     ]
   },
   {
@@ -3786,9 +3786,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ti ha fatto cambiare idea parlando degli studi universitari?",
-      "Nel tuo diario: Cosa ti ha convinto parlando degli studi universitari?",
-      "Nel tuo diario: Come racconteresti il cambiamento a un amico parlando degli studi universitari?"
+      "Nel tuo diario: Quale episodio ti ha fatto cambiare idea?",
+      "Nel tuo diario: Cosa ti ha convinto?",
+      "Nel tuo diario: Come racconteresti il cambiamento a un amico?"
     ]
   },
   {
@@ -3810,9 +3810,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ha cambiato il tuo modo di vedere parlando del digitale?",
-      "Nel tuo diario: A quale conclusione sei arrivato parlando del digitale?",
-      "Nel tuo diario: Come racconteresti l’episodio a chi non c’era parlando del digitale?"
+      "Nel tuo diario: Quale episodio ha cambiato il tuo modo di vedere?",
+      "Nel tuo diario: A quale conclusione sei arrivato?",
+      "Nel tuo diario: Come racconteresti l’episodio a chi non c’era?"
     ]
   },
   {
@@ -3834,9 +3834,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ha cambiato il tuo modo di vedere parlando dei viaggi?",
-      "Nel tuo diario: A quale conclusione sei arrivato parlando dei viaggi?",
-      "Nel tuo diario: Come racconteresti l’episodio a chi non c’era parlando dei viaggi?"
+      "Nel tuo diario: Quale episodio ha cambiato il tuo modo di vedere?",
+      "Nel tuo diario: A quale conclusione sei arrivato?",
+      "Nel tuo diario: Come racconteresti l’episodio a chi non c’era?"
     ]
   },
   {
@@ -3858,9 +3858,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ti ha fatto cambiare idea parlando della campagna?",
-      "Nel tuo diario: Cosa ti ha convinto parlando della campagna?",
-      "Nel tuo diario: Come racconteresti il cambiamento a un amico parlando della campagna?"
+      "Nel tuo diario: Quale episodio ti ha fatto cambiare idea?",
+      "Nel tuo diario: Cosa ti ha convinto?",
+      "Nel tuo diario: Come racconteresti il cambiamento a un amico?"
     ]
   },
   {
@@ -3882,9 +3882,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ti ha fatto cambiare idea parlando del clima?",
-      "Nel tuo diario: Cosa ti ha convinto parlando del clima?",
-      "Nel tuo diario: Come racconteresti il cambiamento a un amico parlando del clima?"
+      "Nel tuo diario: Quale episodio ti ha fatto cambiare idea?",
+      "Nel tuo diario: Cosa ti ha convinto?",
+      "Nel tuo diario: Come racconteresti il cambiamento a un amico?"
     ]
   },
   {
@@ -3906,9 +3906,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale cambiamento descrivi per primo parlando della vita professionale?",
-      "Nel tuo diario: Quale effetto merita attenzione parlando della vita professionale?",
-      "Nel tuo diario: Quale attore è più toccato dalla trasformazione parlando della vita professionale?"
+      "Nel tuo diario: Quale cambiamento descrivi per primo?",
+      "Nel tuo diario: Quale effetto merita attenzione?",
+      "Nel tuo diario: Quale attore è più toccato dalla trasformazione?"
     ]
   },
   {
@@ -3930,9 +3930,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale cambiamento ti sembra duraturo parlando della cultura?",
-      "Nel tuo diario: Quale cambiamento è solo di superficie parlando della cultura?",
-      "Nel tuo diario: Quale prova usi per distinguerli parlando della cultura?"
+      "Nel tuo diario: Quale cambiamento ti sembra duraturo?",
+      "Nel tuo diario: Quale cambiamento è solo di superficie?",
+      "Nel tuo diario: Quale prova usi per distinguerli?"
     ]
   },
   {
@@ -3954,9 +3954,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale cambiamento ti sembra duraturo parlando dei soldi?",
-      "Nel tuo diario: Quale cambiamento è solo di superficie parlando dei soldi?",
-      "Nel tuo diario: Quale prova usi per distinguerli parlando dei soldi?"
+      "Nel tuo diario: Quale cambiamento ti sembra duraturo?",
+      "Nel tuo diario: Quale cambiamento è solo di superficie?",
+      "Nel tuo diario: Quale prova usi per distinguerli?"
     ]
   },
   {
@@ -3978,9 +3978,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale cambiamento descrivi per primo parlando della vita online?",
-      "Nel tuo diario: Quale effetto merita attenzione parlando della vita online?",
-      "Nel tuo diario: Quale attore è più toccato dalla trasformazione parlando della vita online?"
+      "Nel tuo diario: Quale cambiamento descrivi per primo?",
+      "Nel tuo diario: Quale effetto merita attenzione?",
+      "Nel tuo diario: Quale attore è più toccato dalla trasformazione?"
     ]
   },
   {
@@ -4002,9 +4002,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale cambiamento descrivi per primo parlando della città?",
-      "Nel tuo diario: Quale effetto merita attenzione parlando della città?",
-      "Nel tuo diario: Quale attore è più toccato dalla trasformazione parlando della città?"
+      "Nel tuo diario: Quale cambiamento descrivi per primo?",
+      "Nel tuo diario: Quale effetto merita attenzione?",
+      "Nel tuo diario: Quale attore è più toccato dalla trasformazione?"
     ]
   },
   {
@@ -4026,9 +4026,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale cambiamento descrivi per primo parlando della gastronomia?",
-      "Nel tuo diario: Quale effetto merita attenzione parlando della gastronomia?",
-      "Nel tuo diario: Quale attore è più toccato dalla trasformazione parlando della gastronomia?"
+      "Nel tuo diario: Quale cambiamento descrivi per primo?",
+      "Nel tuo diario: Quale effetto merita attenzione?",
+      "Nel tuo diario: Quale attore è più toccato dalla trasformazione?"
     ]
   },
   {
@@ -4050,9 +4050,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale cambiamento ti sembra duraturo parlando della salute quotidiana?",
-      "Nel tuo diario: Quale cambiamento è solo di superficie parlando della salute quotidiana?",
-      "Nel tuo diario: Quale prova usi per distinguerli parlando della salute quotidiana?"
+      "Nel tuo diario: Quale cambiamento ti sembra duraturo?",
+      "Nel tuo diario: Quale cambiamento è solo di superficie?",
+      "Nel tuo diario: Quale prova usi per distinguerli?"
     ]
   },
   {
@@ -4074,9 +4074,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale cambiamento ti sembra duraturo parlando dell’energia?",
-      "Nel tuo diario: Quale cambiamento è solo di superficie parlando dell’energia?",
-      "Nel tuo diario: Quale prova usi per distinguerli parlando dell’energia?"
+      "Nel tuo diario: Quale cambiamento ti sembra duraturo?",
+      "Nel tuo diario: Quale cambiamento è solo di superficie?",
+      "Nel tuo diario: Quale prova usi per distinguerli?"
     ]
   },
   {
@@ -4122,9 +4122,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale logica difende il primo personaggio parlando della tecnologia?",
-      "Nel tuo diario: Quale logica difende il secondo parlando della tecnologia?",
-      "Nel tuo diario: Come fai sentire entrambe le logiche parlando della tecnologia?"
+      "Nel tuo diario: Quale logica difende il primo personaggio?",
+      "Nel tuo diario: Quale logica difende il secondo?",
+      "Nel tuo diario: Come fai sentire entrambe le logiche?"
     ]
   },
   {
@@ -4146,9 +4146,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale logica difende il primo personaggio parlando degli amici?",
-      "Nel tuo diario: Quale logica difende il secondo parlando degli amici?",
-      "Nel tuo diario: Come fai sentire entrambe le logiche parlando degli amici?"
+      "Nel tuo diario: Quale logica difende il primo personaggio?",
+      "Nel tuo diario: Quale logica difende il secondo?",
+      "Nel tuo diario: Come fai sentire entrambe le logiche?"
     ]
   },
   {
@@ -4170,9 +4170,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale misura è la più realistica parlando della vita professionale?",
-      "Nel tuo diario: Quale misura costa meno parlando della vita professionale?",
-      "Nel tuo diario: Quale misura richiede più tempo parlando della vita professionale?"
+      "Nel tuo diario: Quale misura è la più realistica?",
+      "Nel tuo diario: Quale misura costa meno?",
+      "Nel tuo diario: Quale misura richiede più tempo?"
     ]
   },
   {
@@ -4194,9 +4194,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale misura è la più realistica parlando della vita online?",
-      "Nel tuo diario: Quale misura costa meno parlando della vita online?",
-      "Nel tuo diario: Quale misura richiede più tempo parlando della vita online?"
+      "Nel tuo diario: Quale misura è la più realistica?",
+      "Nel tuo diario: Quale misura costa meno?",
+      "Nel tuo diario: Quale misura richiede più tempo?"
     ]
   },
   {
@@ -4218,9 +4218,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale logica difende il primo personaggio parlando delle tradizioni?",
-      "Nel tuo diario: Quale logica difende il secondo parlando delle tradizioni?",
-      "Nel tuo diario: Come fai sentire entrambe le logiche parlando delle tradizioni?"
+      "Nel tuo diario: Quale logica difende il primo personaggio?",
+      "Nel tuo diario: Quale logica difende il secondo?",
+      "Nel tuo diario: Come fai sentire entrambe le logiche?"
     ]
   },
   {
@@ -4242,9 +4242,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale logica difende il primo personaggio parlando dello stress?",
-      "Nel tuo diario: Quale logica difende il secondo parlando dello stress?",
-      "Nel tuo diario: Come fai sentire entrambe le logiche parlando dello stress?"
+      "Nel tuo diario: Quale logica difende il primo personaggio?",
+      "Nel tuo diario: Quale logica difende il secondo?",
+      "Nel tuo diario: Come fai sentire entrambe le logiche?"
     ]
   },
   {
@@ -4266,9 +4266,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale catena di effetti spieghi per prima parlando del cinema?",
-      "Nel tuo diario: Quale conseguenza a lungo termine colleghi parlando del cinema?",
-      "Nel tuo diario: Quale attore subisce la conseguenza parlando del cinema?"
+      "Nel tuo diario: Quale catena di effetti spieghi per prima?",
+      "Nel tuo diario: Quale conseguenza a lungo termine colleghi?",
+      "Nel tuo diario: Quale attore subisce la conseguenza?"
     ]
   },
   {
@@ -4290,9 +4290,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale misura è la più realistica parlando della città?",
-      "Nel tuo diario: Quale misura costa meno parlando della città?",
-      "Nel tuo diario: Quale misura richiede più tempo parlando della città?"
+      "Nel tuo diario: Quale misura è la più realistica?",
+      "Nel tuo diario: Quale misura costa meno?",
+      "Nel tuo diario: Quale misura richiede più tempo?"
     ]
   },
   {
@@ -4314,9 +4314,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale misura è la più realistica parlando della gastronomia?",
-      "Nel tuo diario: Quale misura costa meno parlando della gastronomia?",
-      "Nel tuo diario: Quale misura richiede più tempo parlando della gastronomia?"
+      "Nel tuo diario: Quale misura è la più realistica?",
+      "Nel tuo diario: Quale misura costa meno?",
+      "Nel tuo diario: Quale misura richiede più tempo?"
     ]
   },
   {
@@ -4338,9 +4338,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale catena di effetti spieghi per prima parlando della disoccupazione?",
-      "Nel tuo diario: Quale conseguenza a lungo termine colleghi parlando della disoccupazione?",
-      "Nel tuo diario: Quale attore subisce la conseguenza parlando della disoccupazione?"
+      "Nel tuo diario: Quale catena di effetti spieghi per prima?",
+      "Nel tuo diario: Quale conseguenza a lungo termine colleghi?",
+      "Nel tuo diario: Quale attore subisce la conseguenza?"
     ]
   },
   {
@@ -4362,9 +4362,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale catena di effetti spieghi per prima parlando della mobilità?",
-      "Nel tuo diario: Quale conseguenza a lungo termine colleghi parlando della mobilità?",
-      "Nel tuo diario: Quale attore subisce la conseguenza parlando della mobilità?"
+      "Nel tuo diario: Quale catena di effetti spieghi per prima?",
+      "Nel tuo diario: Quale conseguenza a lungo termine colleghi?",
+      "Nel tuo diario: Quale attore subisce la conseguenza?"
     ]
   },
   {
@@ -4386,9 +4386,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale catena di effetti spieghi per prima parlando dello sport e la salute?",
-      "Nel tuo diario: Quale conseguenza a lungo termine colleghi parlando dello sport e la salute?",
-      "Nel tuo diario: Quale attore subisce la conseguenza parlando dello sport e la salute?"
+      "Nel tuo diario: Quale catena di effetti spieghi per prima?",
+      "Nel tuo diario: Quale conseguenza a lungo termine colleghi?",
+      "Nel tuo diario: Quale attore subisce la conseguenza?"
     ]
   },
   {
@@ -4410,9 +4410,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale tappa è prioritaria parlando dei trasporti?",
-      "Nel tuo diario: Perché viene prima parlando dei trasporti?",
-      "Nel tuo diario: Quale rischio minaccia il piano parlando dei trasporti?"
+      "Nel tuo diario: Quale tappa è prioritaria?",
+      "Nel tuo diario: Perché viene prima?",
+      "Nel tuo diario: Quale rischio minaccia il piano?"
     ]
   },
   {
@@ -4434,9 +4434,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale tappa è prioritaria parlando della famiglia?",
-      "Nel tuo diario: Perché viene prima parlando della famiglia?",
-      "Nel tuo diario: Quale rischio minaccia il piano parlando della famiglia?"
+      "Nel tuo diario: Quale tappa è prioritaria?",
+      "Nel tuo diario: Perché viene prima?",
+      "Nel tuo diario: Quale rischio minaccia il piano?"
     ]
   },
   {
@@ -4458,9 +4458,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opinione confronti con l’amico parlando della vita associativa?",
-      "Nel tuo diario: Dove trovate un accordo parlando della vita associativa?",
-      "Nel tuo diario: Quale conclusione comune proponi parlando della vita associativa?"
+      "Nel tuo diario: Quale opinione confronti con l’amico?",
+      "Nel tuo diario: Dove trovate un accordo?",
+      "Nel tuo diario: Quale conclusione comune proponi?"
     ]
   },
   {
@@ -4482,9 +4482,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opinione confronti con l’amico parlando dell’immigrazione?",
-      "Nel tuo diario: Dove trovate un accordo parlando dell’immigrazione?",
-      "Nel tuo diario: Quale conclusione comune proponi parlando dell’immigrazione?"
+      "Nel tuo diario: Quale opinione confronti con l’amico?",
+      "Nel tuo diario: Dove trovate un accordo?",
+      "Nel tuo diario: Quale conclusione comune proponi?"
     ]
   },
   {
@@ -4506,9 +4506,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opinione confronti con l’amico parlando del tempo libero?",
-      "Nel tuo diario: Dove trovate un accordo parlando del tempo libero?",
-      "Nel tuo diario: Quale conclusione comune proponi parlando del tempo libero?"
+      "Nel tuo diario: Quale opinione confronti con l’amico?",
+      "Nel tuo diario: Dove trovate un accordo?",
+      "Nel tuo diario: Quale conclusione comune proponi?"
     ]
   },
   {
@@ -4530,9 +4530,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale tappa è prioritaria parlando della diversità?",
-      "Nel tuo diario: Perché viene prima parlando della diversità?",
-      "Nel tuo diario: Quale rischio minaccia il piano parlando della diversità?"
+      "Nel tuo diario: Quale tappa è prioritaria?",
+      "Nel tuo diario: Perché viene prima?",
+      "Nel tuo diario: Quale rischio minaccia il piano?"
     ]
   },
   {
@@ -4554,9 +4554,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opportunità vedi parlando del cinema?",
-      "Nel tuo diario: Quale minaccia vedi parlando del cinema?",
-      "Nel tuo diario: Come difendi una posizione equilibrata parlando del cinema?"
+      "Nel tuo diario: Quale opportunità vedi?",
+      "Nel tuo diario: Quale minaccia vedi?",
+      "Nel tuo diario: Come difendi una posizione equilibrata?"
     ]
   },
   {
@@ -4578,9 +4578,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opinione confronti con l’amico parlando della raccolta differenziata?",
-      "Nel tuo diario: Dove trovate un accordo parlando della raccolta differenziata?",
-      "Nel tuo diario: Quale conclusione comune proponi parlando della raccolta differenziata?"
+      "Nel tuo diario: Quale opinione confronti con l’amico?",
+      "Nel tuo diario: Dove trovate un accordo?",
+      "Nel tuo diario: Quale conclusione comune proponi?"
     ]
   },
   {
@@ -4602,9 +4602,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale problema spieghi per primo parlando della cultura?",
-      "Nel tuo diario: Come eviti di semplificare troppo parlando della cultura?",
-      "Nel tuo diario: Quale esempio aiuta il pubblico parlando della cultura?"
+      "Nel tuo diario: Quale problema spieghi per primo?",
+      "Nel tuo diario: Come eviti di semplificare troppo?",
+      "Nel tuo diario: Quale esempio aiuta il pubblico?"
     ]
   },
   {
@@ -4626,9 +4626,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale problema spieghi per primo parlando dei soldi?",
-      "Nel tuo diario: Come eviti di semplificare troppo parlando dei soldi?",
-      "Nel tuo diario: Quale esempio aiuta il pubblico parlando dei soldi?"
+      "Nel tuo diario: Quale problema spieghi per primo?",
+      "Nel tuo diario: Come eviti di semplificare troppo?",
+      "Nel tuo diario: Quale esempio aiuta il pubblico?"
     ]
   },
   {
@@ -4650,9 +4650,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opportunità vedi parlando della disoccupazione?",
-      "Nel tuo diario: Quale minaccia vedi parlando della disoccupazione?",
-      "Nel tuo diario: Come difendi una posizione equilibrata parlando della disoccupazione?"
+      "Nel tuo diario: Quale opportunità vedi?",
+      "Nel tuo diario: Quale minaccia vedi?",
+      "Nel tuo diario: Come difendi una posizione equilibrata?"
     ]
   },
   {
@@ -4674,9 +4674,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opportunità vedi parlando della mobilità?",
-      "Nel tuo diario: Quale minaccia vedi parlando della mobilità?",
-      "Nel tuo diario: Come difendi una posizione equilibrata parlando della mobilità?"
+      "Nel tuo diario: Quale opportunità vedi?",
+      "Nel tuo diario: Quale minaccia vedi?",
+      "Nel tuo diario: Come difendi una posizione equilibrata?"
     ]
   },
   {
@@ -4698,9 +4698,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale problema spieghi per primo parlando della salute quotidiana?",
-      "Nel tuo diario: Come eviti di semplificare troppo parlando della salute quotidiana?",
-      "Nel tuo diario: Quale esempio aiuta il pubblico parlando della salute quotidiana?"
+      "Nel tuo diario: Quale problema spieghi per primo?",
+      "Nel tuo diario: Come eviti di semplificare troppo?",
+      "Nel tuo diario: Quale esempio aiuta il pubblico?"
     ]
   },
   {
@@ -4722,9 +4722,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale problema spieghi per primo parlando dell’energia?",
-      "Nel tuo diario: Come eviti di semplificare troppo parlando dell’energia?",
-      "Nel tuo diario: Quale esempio aiuta il pubblico parlando dell’energia?"
+      "Nel tuo diario: Quale problema spieghi per primo?",
+      "Nel tuo diario: Come eviti di semplificare troppo?",
+      "Nel tuo diario: Quale esempio aiuta il pubblico?"
     ]
   },
   {
@@ -4746,9 +4746,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale passaggio è essenziale parlando della lettura?",
-      "Nel tuo diario: Quale passaggio è opzionale parlando della lettura?",
-      "Nel tuo diario: Quale errore eviti nella guida parlando della lettura?"
+      "Nel tuo diario: Quale passaggio è essenziale?",
+      "Nel tuo diario: Quale passaggio è opzionale?",
+      "Nel tuo diario: Quale errore eviti nella guida?"
     ]
   },
   {
@@ -4770,9 +4770,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale opportunità vedi parlando dello sport e la salute?",
-      "Nel tuo diario: Quale minaccia vedi parlando dello sport e la salute?",
-      "Nel tuo diario: Come difendi una posizione equilibrata parlando dello sport e la salute?"
+      "Nel tuo diario: Quale opportunità vedi?",
+      "Nel tuo diario: Quale minaccia vedi?",
+      "Nel tuo diario: Come difendi una posizione equilibrata?"
     ]
   },
   {
@@ -4818,9 +4818,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea hai abbandonato parlando dei social network?",
-      "Nel tuo diario: Quale esperienza ha cambiato il tuo pensiero parlando dei social network?",
-      "Nel tuo diario: Quale domanda resta aperta parlando dei social network?"
+      "Nel tuo diario: Quale idea hai abbandonato?",
+      "Nel tuo diario: Quale esperienza ha cambiato il tuo pensiero?",
+      "Nel tuo diario: Quale domanda resta aperta?"
     ]
   },
   {
@@ -4842,9 +4842,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea hai abbandonato parlando della casa?",
-      "Nel tuo diario: Quale esperienza ha cambiato il tuo pensiero parlando della casa?",
-      "Nel tuo diario: Quale domanda resta aperta parlando della casa?"
+      "Nel tuo diario: Quale idea hai abbandonato?",
+      "Nel tuo diario: Quale esperienza ha cambiato il tuo pensiero?",
+      "Nel tuo diario: Quale domanda resta aperta?"
     ]
   },
   {
@@ -4866,9 +4866,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea hai abbandonato parlando delle feste?",
-      "Nel tuo diario: Quale esperienza ha cambiato il tuo pensiero parlando delle feste?",
-      "Nel tuo diario: Quale domanda resta aperta parlando delle feste?"
+      "Nel tuo diario: Quale idea hai abbandonato?",
+      "Nel tuo diario: Quale esperienza ha cambiato il tuo pensiero?",
+      "Nel tuo diario: Quale domanda resta aperta?"
     ]
   },
   {
@@ -4890,9 +4890,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ha cambiato la tua comprensione parlando della lettura?",
-      "Nel tuo diario: Quale distinzione hai scoperto parlando della lettura?",
-      "Nel tuo diario: Come racconteresti questo episodio a chi non c’era parlando della lettura?"
+      "Nel tuo diario: Quale episodio ha cambiato la tua comprensione?",
+      "Nel tuo diario: Quale distinzione hai scoperto?",
+      "Nel tuo diario: Come racconteresti questo episodio a chi non c’era?"
     ]
   },
   {
@@ -4914,9 +4914,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ha cambiato la tua comprensione parlando della formazione?",
-      "Nel tuo diario: Quale distinzione hai scoperto parlando della formazione?",
-      "Nel tuo diario: Come racconteresti questo episodio a chi non c’era parlando della formazione?"
+      "Nel tuo diario: Quale episodio ha cambiato la tua comprensione?",
+      "Nel tuo diario: Quale distinzione hai scoperto?",
+      "Nel tuo diario: Come racconteresti questo episodio a chi non c’era?"
     ]
   },
   {
@@ -4938,9 +4938,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale idea hai abbandonato parlando della solidarietà?",
-      "Nel tuo diario: Quale esperienza ha cambiato il tuo pensiero parlando della solidarietà?",
-      "Nel tuo diario: Quale domanda resta aperta parlando della solidarietà?"
+      "Nel tuo diario: Quale idea hai abbandonato?",
+      "Nel tuo diario: Quale esperienza ha cambiato il tuo pensiero?",
+      "Nel tuo diario: Quale domanda resta aperta?"
     ]
   },
   {
@@ -4962,9 +4962,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale certezza ha modificato quell’episodio parlando dei media?",
-      "Nel tuo diario: Quale sfumatura hai tratto parlando dei media?",
-      "Nel tuo diario: Come racconteresti l’episodio senza banalizzarlo parlando dei media?"
+      "Nel tuo diario: Quale certezza ha modificato quell’episodio?",
+      "Nel tuo diario: Quale sfumatura hai tratto?",
+      "Nel tuo diario: Come racconteresti l’episodio senza banalizzarlo?"
     ]
   },
   {
@@ -4986,9 +4986,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale certezza ha modificato quell’episodio parlando degli studi universitari?",
-      "Nel tuo diario: Quale sfumatura hai tratto parlando degli studi universitari?",
-      "Nel tuo diario: Come racconteresti l’episodio senza banalizzarlo parlando degli studi universitari?"
+      "Nel tuo diario: Quale certezza ha modificato quell’episodio?",
+      "Nel tuo diario: Quale sfumatura hai tratto?",
+      "Nel tuo diario: Come racconteresti l’episodio senza banalizzarlo?"
     ]
   },
   {
@@ -5010,9 +5010,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ha cambiato la tua comprensione parlando del digitale?",
-      "Nel tuo diario: Quale distinzione hai scoperto parlando del digitale?",
-      "Nel tuo diario: Come racconteresti questo episodio a chi non c’era parlando del digitale?"
+      "Nel tuo diario: Quale episodio ha cambiato la tua comprensione?",
+      "Nel tuo diario: Quale distinzione hai scoperto?",
+      "Nel tuo diario: Come racconteresti questo episodio a chi non c’era?"
     ]
   },
   {
@@ -5034,9 +5034,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale episodio ha cambiato la tua comprensione parlando dei viaggi?",
-      "Nel tuo diario: Quale distinzione hai scoperto parlando dei viaggi?",
-      "Nel tuo diario: Come racconteresti questo episodio a chi non c’era parlando dei viaggi?"
+      "Nel tuo diario: Quale episodio ha cambiato la tua comprensione?",
+      "Nel tuo diario: Quale distinzione hai scoperto?",
+      "Nel tuo diario: Come racconteresti questo episodio a chi non c’era?"
     ]
   },
   {
@@ -5058,9 +5058,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale certezza ha modificato quell’episodio parlando della campagna?",
-      "Nel tuo diario: Quale sfumatura hai tratto parlando della campagna?",
-      "Nel tuo diario: Come racconteresti l’episodio senza banalizzarlo parlando della campagna?"
+      "Nel tuo diario: Quale certezza ha modificato quell’episodio?",
+      "Nel tuo diario: Quale sfumatura hai tratto?",
+      "Nel tuo diario: Come racconteresti l’episodio senza banalizzarlo?"
     ]
   },
   {
@@ -5082,9 +5082,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale certezza ha modificato quell’episodio parlando del clima?",
-      "Nel tuo diario: Quale sfumatura hai tratto parlando del clima?",
-      "Nel tuo diario: Come racconteresti l’episodio senza banalizzarlo parlando del clima?"
+      "Nel tuo diario: Quale certezza ha modificato quell’episodio?",
+      "Nel tuo diario: Quale sfumatura hai tratto?",
+      "Nel tuo diario: Come racconteresti l’episodio senza banalizzarlo?"
     ]
   },
   {
@@ -5106,9 +5106,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale tendenza profonda descrivi per prima parlando della vita professionale?",
-      "Nel tuo diario: Quale fenomeno di superficie distingui parlando della vita professionale?",
-      "Nel tuo diario: Quale prova sostiene la distinzione parlando della vita professionale?"
+      "Nel tuo diario: Quale tendenza profonda descrivi per prima?",
+      "Nel tuo diario: Quale fenomeno di superficie distingui?",
+      "Nel tuo diario: Quale prova sostiene la distinzione?"
     ]
   },
   {
@@ -5130,9 +5130,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale continuità descrivi per prima parlando della cultura?",
-      "Nel tuo diario: Quale rottura descrivi parlando della cultura?",
-      "Nel tuo diario: Cosa distingue il discorso dalla realtà parlando della cultura?"
+      "Nel tuo diario: Quale continuità descrivi per prima?",
+      "Nel tuo diario: Quale rottura descrivi?",
+      "Nel tuo diario: Cosa distingue il discorso dalla realtà?"
     ]
   },
   {
@@ -5154,9 +5154,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale continuità descrivi per prima parlando dei soldi?",
-      "Nel tuo diario: Quale rottura descrivi parlando dei soldi?",
-      "Nel tuo diario: Cosa distingue il discorso dalla realtà parlando dei soldi?"
+      "Nel tuo diario: Quale continuità descrivi per prima?",
+      "Nel tuo diario: Quale rottura descrivi?",
+      "Nel tuo diario: Cosa distingue il discorso dalla realtà?"
     ]
   },
   {
@@ -5178,9 +5178,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale tendenza profonda descrivi per prima parlando della vita online?",
-      "Nel tuo diario: Quale fenomeno di superficie distingui parlando della vita online?",
-      "Nel tuo diario: Quale prova sostiene la distinzione parlando della vita online?"
+      "Nel tuo diario: Quale tendenza profonda descrivi per prima?",
+      "Nel tuo diario: Quale fenomeno di superficie distingui?",
+      "Nel tuo diario: Quale prova sostiene la distinzione?"
     ]
   },
   {
@@ -5202,9 +5202,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale tendenza profonda descrivi per prima parlando della città?",
-      "Nel tuo diario: Quale fenomeno di superficie distingui parlando della città?",
-      "Nel tuo diario: Quale prova sostiene la distinzione parlando della città?"
+      "Nel tuo diario: Quale tendenza profonda descrivi per prima?",
+      "Nel tuo diario: Quale fenomeno di superficie distingui?",
+      "Nel tuo diario: Quale prova sostiene la distinzione?"
     ]
   },
   {
@@ -5226,9 +5226,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale tendenza profonda descrivi per prima parlando della gastronomia?",
-      "Nel tuo diario: Quale fenomeno di superficie distingui parlando della gastronomia?",
-      "Nel tuo diario: Quale prova sostiene la distinzione parlando della gastronomia?"
+      "Nel tuo diario: Quale tendenza profonda descrivi per prima?",
+      "Nel tuo diario: Quale fenomeno di superficie distingui?",
+      "Nel tuo diario: Quale prova sostiene la distinzione?"
     ]
   },
   {
@@ -5250,9 +5250,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale continuità descrivi per prima parlando della salute quotidiana?",
-      "Nel tuo diario: Quale rottura descrivi parlando della salute quotidiana?",
-      "Nel tuo diario: Cosa distingue il discorso dalla realtà parlando della salute quotidiana?"
+      "Nel tuo diario: Quale continuità descrivi per prima?",
+      "Nel tuo diario: Quale rottura descrivi?",
+      "Nel tuo diario: Cosa distingue il discorso dalla realtà?"
     ]
   },
   {
@@ -5274,9 +5274,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale continuità descrivi per prima parlando dell’energia?",
-      "Nel tuo diario: Quale rottura descrivi parlando dell’energia?",
-      "Nel tuo diario: Cosa distingue il discorso dalla realtà parlando dell’energia?"
+      "Nel tuo diario: Quale continuità descrivi per prima?",
+      "Nel tuo diario: Quale rottura descrivi?",
+      "Nel tuo diario: Cosa distingue il discorso dalla realtà?"
     ]
   },
   {
@@ -5299,8 +5299,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale fraintendimento emerge tra i due personaggi?",
-      "Nel tuo diario: Come mostri lo spostamento dei personaggi parlando della tecnologia?",
-      "Nel tuo diario: Cosa resta non detto alla fine parlando della tecnologia?"
+      "Nel tuo diario: Come mostri lo spostamento dei personaggi?",
+      "Nel tuo diario: Cosa resta non detto alla fine?"
     ]
   },
   {
@@ -5323,8 +5323,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale fraintendimento riguarda il valore dell’amicizia?",
-      "Nel tuo diario: Come mostri lo spostamento dei personaggi parlando degli amici?",
-      "Nel tuo diario: Cosa resta non detto alla fine parlando degli amici?"
+      "Nel tuo diario: Come mostri lo spostamento dei personaggi?",
+      "Nel tuo diario: Cosa resta non detto alla fine?"
     ]
   },
   {
@@ -5347,8 +5347,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale fraintendimento riguarda il senso delle tradizioni?",
-      "Nel tuo diario: Come mostri lo spostamento dei personaggi parlando delle tradizioni?",
-      "Nel tuo diario: Cosa resta non detto alla fine parlando delle tradizioni?"
+      "Nel tuo diario: Come mostri lo spostamento dei personaggi?",
+      "Nel tuo diario: Cosa resta non detto alla fine?"
     ]
   },
   {
@@ -5370,9 +5370,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale ipotesi sul futuro è la più plausibile parlando della vita professionale?",
-      "Nel tuo diario: Quale ipotesi è più difficile da verificare parlando della vita professionale?",
-      "Nel tuo diario: Quale prova cambierebbe la tua ipotesi parlando della vita professionale?"
+      "Nel tuo diario: Quale ipotesi sul futuro è la più plausibile?",
+      "Nel tuo diario: Quale ipotesi è più difficile da verificare?",
+      "Nel tuo diario: Quale prova cambierebbe la tua ipotesi?"
     ]
   },
   {
@@ -5394,9 +5394,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale ipotesi sul futuro è la più plausibile parlando della vita online?",
-      "Nel tuo diario: Quale ipotesi è più difficile da verificare parlando della vita online?",
-      "Nel tuo diario: Quale prova cambierebbe la tua ipotesi parlando della vita online?"
+      "Nel tuo diario: Quale ipotesi sul futuro è la più plausibile?",
+      "Nel tuo diario: Quale ipotesi è più difficile da verificare?",
+      "Nel tuo diario: Quale prova cambierebbe la tua ipotesi?"
     ]
   },
   {
@@ -5419,8 +5419,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale fraintendimento riguarda la causa dello stress?",
-      "Nel tuo diario: Come mostri lo spostamento dei personaggi parlando dello stress?",
-      "Nel tuo diario: Cosa resta non detto alla fine parlando dello stress?"
+      "Nel tuo diario: Come mostri lo spostamento dei personaggi?",
+      "Nel tuo diario: Cosa resta non detto alla fine?"
     ]
   },
   {
@@ -5466,9 +5466,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale meccanismo spieghi per primo parlando del cinema?",
-      "Nel tuo diario: Quale effetto sistemico colleghi parlando del cinema?",
-      "Nel tuo diario: Quale limite della spiegazione ammetti parlando del cinema?"
+      "Nel tuo diario: Quale meccanismo spieghi per primo?",
+      "Nel tuo diario: Quale effetto sistemico colleghi?",
+      "Nel tuo diario: Quale limite della spiegazione ammetti?"
     ]
   },
   {
@@ -5490,9 +5490,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale ipotesi sul futuro è la più plausibile parlando della città?",
-      "Nel tuo diario: Quale ipotesi è più difficile da verificare parlando della città?",
-      "Nel tuo diario: Quale prova cambierebbe la tua ipotesi parlando della città?"
+      "Nel tuo diario: Quale ipotesi sul futuro è la più plausibile?",
+      "Nel tuo diario: Quale ipotesi è più difficile da verificare?",
+      "Nel tuo diario: Quale prova cambierebbe la tua ipotesi?"
     ]
   },
   {
@@ -5514,9 +5514,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale ipotesi sul futuro è la più plausibile parlando della gastronomia?",
-      "Nel tuo diario: Quale ipotesi è più difficile da verificare parlando della gastronomia?",
-      "Nel tuo diario: Quale prova cambierebbe la tua ipotesi parlando della gastronomia?"
+      "Nel tuo diario: Quale ipotesi sul futuro è la più plausibile?",
+      "Nel tuo diario: Quale ipotesi è più difficile da verificare?",
+      "Nel tuo diario: Quale prova cambierebbe la tua ipotesi?"
     ]
   },
   {
@@ -5538,9 +5538,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale meccanismo spieghi per primo parlando della disoccupazione?",
-      "Nel tuo diario: Quale effetto sistemico colleghi parlando della disoccupazione?",
-      "Nel tuo diario: Quale limite della spiegazione ammetti parlando della disoccupazione?"
+      "Nel tuo diario: Quale meccanismo spieghi per primo?",
+      "Nel tuo diario: Quale effetto sistemico colleghi?",
+      "Nel tuo diario: Quale limite della spiegazione ammetti?"
     ]
   },
   {
@@ -5562,9 +5562,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale meccanismo spieghi per primo parlando della mobilità?",
-      "Nel tuo diario: Quale effetto sistemico colleghi parlando della mobilità?",
-      "Nel tuo diario: Quale limite della spiegazione ammetti parlando della mobilità?"
+      "Nel tuo diario: Quale meccanismo spieghi per primo?",
+      "Nel tuo diario: Quale effetto sistemico colleghi?",
+      "Nel tuo diario: Quale limite della spiegazione ammetti?"
     ]
   },
   {
@@ -5586,9 +5586,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale meccanismo spieghi per primo parlando dello sport e la salute?",
-      "Nel tuo diario: Quale effetto sistemico colleghi parlando dello sport e la salute?",
-      "Nel tuo diario: Quale limite della spiegazione ammetti parlando dello sport e la salute?"
+      "Nel tuo diario: Quale meccanismo spieghi per primo?",
+      "Nel tuo diario: Quale effetto sistemico colleghi?",
+      "Nel tuo diario: Quale limite della spiegazione ammetti?"
     ]
   },
   {
@@ -5610,9 +5610,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale compromesso è inevitabile parlando dei trasporti?",
-      "Nel tuo diario: Quale prima mossa faresti parlando dei trasporti?",
-      "Nel tuo diario: Quale attore va coinvolto per primo parlando dei trasporti?"
+      "Nel tuo diario: Quale compromesso è inevitabile?",
+      "Nel tuo diario: Quale prima mossa faresti?",
+      "Nel tuo diario: Quale attore va coinvolto per primo?"
     ]
   },
   {
@@ -5634,9 +5634,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale compromesso è inevitabile parlando della famiglia?",
-      "Nel tuo diario: Quale prima mossa faresti parlando della famiglia?",
-      "Nel tuo diario: Quale attore va coinvolto per primo parlando della famiglia?"
+      "Nel tuo diario: Quale compromesso è inevitabile?",
+      "Nel tuo diario: Quale prima mossa faresti?",
+      "Nel tuo diario: Quale attore va coinvolto per primo?"
     ]
   },
   {
@@ -5659,7 +5659,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale convinzione sulla vita di gruppo metti in dubbio?",
-      "Nel tuo diario: Quale esperienza la mette in dubbio parlando della vita associativa?",
+      "Nel tuo diario: Quale esperienza la mette in dubbio?",
       "Nel tuo diario: Come chiudi senza ridurre la complessità della vita associativa?"
     ]
   },
@@ -5683,7 +5683,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale convinzione sull’immigrazione metti in dubbio?",
-      "Nel tuo diario: Quale esperienza la mette in dubbio parlando dell’immigrazione?",
+      "Nel tuo diario: Quale esperienza la mette in dubbio?",
       "Nel tuo diario: Come chiudi senza ridurre la complessità dell’immigrazione?"
     ]
   },
@@ -5707,7 +5707,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale convinzione sul tempo libero metti in dubbio?",
-      "Nel tuo diario: Quale esperienza la mette in dubbio parlando del tempo libero?",
+      "Nel tuo diario: Quale esperienza la mette in dubbio?",
       "Nel tuo diario: Come chiudi senza ridurre la complessità del tempo libero?"
     ]
   },
@@ -5730,9 +5730,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale compromesso è inevitabile parlando della diversità?",
-      "Nel tuo diario: Quale prima mossa faresti parlando della diversità?",
-      "Nel tuo diario: Quale attore va coinvolto per primo parlando della diversità?"
+      "Nel tuo diario: Quale compromesso è inevitabile?",
+      "Nel tuo diario: Quale prima mossa faresti?",
+      "Nel tuo diario: Quale attore va coinvolto per primo?"
     ]
   },
   {
@@ -5754,9 +5754,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale argomento supera l’opposizione parlando del cinema?",
-      "Nel tuo diario: Quale rischio nasconde il progresso parlando del cinema?",
-      "Nel tuo diario: Quale costo del regresso va considerato parlando del cinema?"
+      "Nel tuo diario: Quale argomento supera l’opposizione?",
+      "Nel tuo diario: Quale rischio nasconde il progresso?",
+      "Nel tuo diario: Quale costo del regresso va considerato?"
     ]
   },
   {
@@ -5779,7 +5779,7 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale convinzione sulla raccolta dei rifiuti metti in dubbio?",
-      "Nel tuo diario: Quale esperienza la mette in dubbio parlando della raccolta differenziata?",
+      "Nel tuo diario: Quale esperienza la mette in dubbio?",
       "Nel tuo diario: Come chiudi senza ridurre la complessità dei rifiuti?"
     ]
   },
@@ -5802,9 +5802,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale problema presenti per primo parlando della cultura?",
-      "Nel tuo diario: Quale incertezza ammetti parlando della cultura?",
-      "Nel tuo diario: Quale punto di disaccordo segnali parlando della cultura?"
+      "Nel tuo diario: Quale problema presenti per primo?",
+      "Nel tuo diario: Quale incertezza ammetti?",
+      "Nel tuo diario: Quale punto di disaccordo segnali?"
     ]
   },
   {
@@ -5826,9 +5826,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale problema presenti per primo parlando dei soldi?",
-      "Nel tuo diario: Quale incertezza ammetti parlando dei soldi?",
-      "Nel tuo diario: Quale punto di disaccordo segnali parlando dei soldi?"
+      "Nel tuo diario: Quale problema presenti per primo?",
+      "Nel tuo diario: Quale incertezza ammetti?",
+      "Nel tuo diario: Quale punto di disaccordo segnali?"
     ]
   },
   {
@@ -5850,9 +5850,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale argomento supera l’opposizione parlando della disoccupazione?",
-      "Nel tuo diario: Quale rischio nasconde il progresso parlando della disoccupazione?",
-      "Nel tuo diario: Quale costo del regresso va considerato parlando della disoccupazione?"
+      "Nel tuo diario: Quale argomento supera l’opposizione?",
+      "Nel tuo diario: Quale rischio nasconde il progresso?",
+      "Nel tuo diario: Quale costo del regresso va considerato?"
     ]
   },
   {
@@ -5874,9 +5874,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale argomento supera l’opposizione parlando della mobilità?",
-      "Nel tuo diario: Quale rischio nasconde il progresso parlando della mobilità?",
-      "Nel tuo diario: Quale costo del regresso va considerato parlando della mobilità?"
+      "Nel tuo diario: Quale argomento supera l’opposizione?",
+      "Nel tuo diario: Quale rischio nasconde il progresso?",
+      "Nel tuo diario: Quale costo del regresso va considerato?"
     ]
   },
   {
@@ -5898,9 +5898,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale problema presenti per primo parlando della salute quotidiana?",
-      "Nel tuo diario: Quale incertezza ammetti parlando della salute quotidiana?",
-      "Nel tuo diario: Quale punto di disaccordo segnali parlando della salute quotidiana?"
+      "Nel tuo diario: Quale problema presenti per primo?",
+      "Nel tuo diario: Quale incertezza ammetti?",
+      "Nel tuo diario: Quale punto di disaccordo segnali?"
     ]
   },
   {
@@ -5922,9 +5922,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale problema presenti per primo parlando dell’energia?",
-      "Nel tuo diario: Quale incertezza ammetti parlando dell’energia?",
-      "Nel tuo diario: Quale punto di disaccordo segnali parlando dell’energia?"
+      "Nel tuo diario: Quale problema presenti per primo?",
+      "Nel tuo diario: Quale incertezza ammetti?",
+      "Nel tuo diario: Quale punto di disaccordo segnali?"
     ]
   },
   {
@@ -5946,9 +5946,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale criterio definisci per primo parlando della lettura?",
-      "Nel tuo diario: Quale indicatore usi parlando della lettura?",
-      "Nel tuo diario: Quale rischio prevedi nel protocollo parlando della lettura?"
+      "Nel tuo diario: Quale criterio definisci per primo?",
+      "Nel tuo diario: Quale indicatore usi?",
+      "Nel tuo diario: Quale rischio prevedi nel protocollo?"
     ]
   },
   {
@@ -5970,9 +5970,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale argomento supera l’opposizione parlando dello sport e la salute?",
-      "Nel tuo diario: Quale rischio nasconde il progresso parlando dello sport e la salute?",
-      "Nel tuo diario: Quale costo del regresso va considerato parlando dello sport e la salute?"
+      "Nel tuo diario: Quale argomento supera l’opposizione?",
+      "Nel tuo diario: Quale rischio nasconde il progresso?",
+      "Nel tuo diario: Quale costo del regresso va considerato?"
     ]
   },
   {
@@ -5994,9 +5994,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale presupposto resiste alla critica parlando dei media?",
-      "Nel tuo diario: Quale presupposto va messo in discussione parlando dei media?",
-      "Nel tuo diario: Quale esempio indebolisce l’analisi parlando dei media?"
+      "Nel tuo diario: Quale presupposto resiste alla critica?",
+      "Nel tuo diario: Quale presupposto va messo in discussione?",
+      "Nel tuo diario: Quale esempio indebolisce l’analisi?"
     ]
   },
   {
@@ -6018,9 +6018,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale certezza hai abbandonato parlando dei social network?",
-      "Nel tuo diario: Cosa proteggeva quella certezza parlando dei social network?",
-      "Nel tuo diario: Cosa hai guadagnato e perso parlando dei social network?"
+      "Nel tuo diario: Quale certezza hai abbandonato?",
+      "Nel tuo diario: Cosa proteggeva quella certezza?",
+      "Nel tuo diario: Cosa hai guadagnato e perso?"
     ]
   },
   {
@@ -6042,9 +6042,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale certezza hai abbandonato parlando della casa?",
-      "Nel tuo diario: Cosa proteggeva quella certezza parlando della casa?",
-      "Nel tuo diario: Cosa hai guadagnato e perso parlando della casa?"
+      "Nel tuo diario: Quale certezza hai abbandonato?",
+      "Nel tuo diario: Cosa proteggeva quella certezza?",
+      "Nel tuo diario: Cosa hai guadagnato e perso?"
     ]
   },
   {
@@ -6066,9 +6066,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale certezza hai abbandonato parlando delle feste?",
-      "Nel tuo diario: Cosa proteggeva quella certezza parlando delle feste?",
-      "Nel tuo diario: Cosa hai guadagnato e perso parlando delle feste?"
+      "Nel tuo diario: Quale certezza hai abbandonato?",
+      "Nel tuo diario: Cosa proteggeva quella certezza?",
+      "Nel tuo diario: Cosa hai guadagnato e perso?"
     ]
   },
   {
@@ -6091,8 +6091,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale cornice è crollata nella tua esperienza con la lettura?",
-      "Nel tuo diario: Che cosa hai ricostruito parlando della lettura?",
-      "Nel tuo diario: Come racconteresti questa trasformazione parlando della lettura?"
+      "Nel tuo diario: Che cosa hai ricostruito?",
+      "Nel tuo diario: Come racconteresti questa trasformazione?"
     ]
   },
   {
@@ -6115,8 +6115,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale cornice è crollata nella tua esperienza con la formazione?",
-      "Nel tuo diario: Che cosa hai ricostruito parlando della formazione?",
-      "Nel tuo diario: Come racconteresti questa trasformazione parlando della formazione?"
+      "Nel tuo diario: Che cosa hai ricostruito?",
+      "Nel tuo diario: Come racconteresti questa trasformazione?"
     ]
   },
   {
@@ -6138,9 +6138,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale certezza hai abbandonato parlando della solidarietà?",
-      "Nel tuo diario: Cosa proteggeva quella certezza parlando della solidarietà?",
-      "Nel tuo diario: Cosa hai guadagnato e perso parlando della solidarietà?"
+      "Nel tuo diario: Quale certezza hai abbandonato?",
+      "Nel tuo diario: Cosa proteggeva quella certezza?",
+      "Nel tuo diario: Cosa hai guadagnato e perso?"
     ]
   },
   {
@@ -6162,9 +6162,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale punto cieco aveva il tuo giudizio parlando dei media?",
-      "Nel tuo diario: Come lo hai scoperto parlando dei media?",
-      "Nel tuo diario: Come racconteresti l’episodio senza cancellare il punto cieco parlando dei media?"
+      "Nel tuo diario: Quale punto cieco aveva il tuo giudizio?",
+      "Nel tuo diario: Come lo hai scoperto?",
+      "Nel tuo diario: Come racconteresti l’episodio senza cancellare il punto cieco?"
     ]
   },
   {
@@ -6186,9 +6186,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale punto cieco aveva il tuo giudizio parlando degli studi universitari?",
-      "Nel tuo diario: Come lo hai scoperto parlando degli studi universitari?",
-      "Nel tuo diario: Come racconteresti l’episodio senza cancellare il punto cieco parlando degli studi universitari?"
+      "Nel tuo diario: Quale punto cieco aveva il tuo giudizio?",
+      "Nel tuo diario: Come lo hai scoperto?",
+      "Nel tuo diario: Come racconteresti l’episodio senza cancellare il punto cieco?"
     ]
   },
   {
@@ -6211,8 +6211,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale cornice è crollata nella tua esperienza con il digitale?",
-      "Nel tuo diario: Che cosa hai ricostruito parlando del digitale?",
-      "Nel tuo diario: Come racconteresti questa trasformazione parlando del digitale?"
+      "Nel tuo diario: Che cosa hai ricostruito?",
+      "Nel tuo diario: Come racconteresti questa trasformazione?"
     ]
   },
   {
@@ -6235,8 +6235,8 @@
     ],
     "follow_ups": [
       "Nel tuo diario: Quale cornice è crollata nella tua esperienza con i viaggi?",
-      "Nel tuo diario: Che cosa hai ricostruito parlando dei viaggi?",
-      "Nel tuo diario: Come racconteresti questa trasformazione parlando dei viaggi?"
+      "Nel tuo diario: Che cosa hai ricostruito?",
+      "Nel tuo diario: Come racconteresti questa trasformazione?"
     ]
   },
   {
@@ -6258,9 +6258,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale punto cieco aveva il tuo giudizio parlando della campagna?",
-      "Nel tuo diario: Come lo hai scoperto parlando della campagna?",
-      "Nel tuo diario: Come racconteresti l’episodio senza cancellare il punto cieco parlando della campagna?"
+      "Nel tuo diario: Quale punto cieco aveva il tuo giudizio?",
+      "Nel tuo diario: Come lo hai scoperto?",
+      "Nel tuo diario: Come racconteresti l’episodio senza cancellare il punto cieco?"
     ]
   },
   {
@@ -6282,9 +6282,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale punto cieco aveva il tuo giudizio parlando del clima?",
-      "Nel tuo diario: Come lo hai scoperto parlando del clima?",
-      "Nel tuo diario: Come racconteresti l’episodio senza cancellare il punto cieco parlando del clima?"
+      "Nel tuo diario: Quale punto cieco aveva il tuo giudizio?",
+      "Nel tuo diario: Come lo hai scoperto?",
+      "Nel tuo diario: Come racconteresti l’episodio senza cancellare il punto cieco?"
     ]
   },
   {
@@ -6306,9 +6306,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale fenomeno resta invisibile alle categorie disponibili parlando della vita professionale?",
-      "Nel tuo diario: Quale trasformazione descrivi per prima parlando della vita professionale?",
-      "Nel tuo diario: Quale categoria nuova proporresti parlando della vita professionale?"
+      "Nel tuo diario: Quale fenomeno resta invisibile alle categorie disponibili?",
+      "Nel tuo diario: Quale trasformazione descrivi per prima?",
+      "Nel tuo diario: Quale categoria nuova proporresti?"
     ]
   },
   {
@@ -6330,9 +6330,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale paradosso descrivi per primo parlando della cultura?",
-      "Nel tuo diario: Come coesistono questi paradossi parlando della cultura?",
-      "Nel tuo diario: Perché non si risolvono parlando della cultura?"
+      "Nel tuo diario: Quale paradosso descrivi per primo?",
+      "Nel tuo diario: Come coesistono questi paradossi?",
+      "Nel tuo diario: Perché non si risolvono?"
     ]
   },
   {
@@ -6354,9 +6354,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale paradosso descrivi per primo parlando dei soldi?",
-      "Nel tuo diario: Come coesistono questi paradossi parlando dei soldi?",
-      "Nel tuo diario: Perché non si risolvono parlando dei soldi?"
+      "Nel tuo diario: Quale paradosso descrivi per primo?",
+      "Nel tuo diario: Come coesistono questi paradossi?",
+      "Nel tuo diario: Perché non si risolvono?"
     ]
   },
   {
@@ -6378,9 +6378,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale fenomeno resta invisibile alle categorie disponibili parlando della vita online?",
-      "Nel tuo diario: Quale trasformazione descrivi per prima parlando della vita online?",
-      "Nel tuo diario: Quale categoria nuova proporresti parlando della vita online?"
+      "Nel tuo diario: Quale fenomeno resta invisibile alle categorie disponibili?",
+      "Nel tuo diario: Quale trasformazione descrivi per prima?",
+      "Nel tuo diario: Quale categoria nuova proporresti?"
     ]
   },
   {
@@ -6402,9 +6402,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale fenomeno resta invisibile alle categorie disponibili parlando della città?",
-      "Nel tuo diario: Quale trasformazione descrivi per prima parlando della città?",
-      "Nel tuo diario: Quale categoria nuova proporresti parlando della città?"
+      "Nel tuo diario: Quale fenomeno resta invisibile alle categorie disponibili?",
+      "Nel tuo diario: Quale trasformazione descrivi per prima?",
+      "Nel tuo diario: Quale categoria nuova proporresti?"
     ]
   },
   {
@@ -6426,9 +6426,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale fenomeno resta invisibile alle categorie disponibili parlando della gastronomia?",
-      "Nel tuo diario: Quale trasformazione descrivi per prima parlando della gastronomia?",
-      "Nel tuo diario: Quale categoria nuova proporresti parlando della gastronomia?"
+      "Nel tuo diario: Quale fenomeno resta invisibile alle categorie disponibili?",
+      "Nel tuo diario: Quale trasformazione descrivi per prima?",
+      "Nel tuo diario: Quale categoria nuova proporresti?"
     ]
   },
   {
@@ -6450,9 +6450,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale paradosso descrivi per primo parlando della salute quotidiana?",
-      "Nel tuo diario: Come coesistono questi paradossi parlando della salute quotidiana?",
-      "Nel tuo diario: Perché non si risolvono parlando della salute quotidiana?"
+      "Nel tuo diario: Quale paradosso descrivi per primo?",
+      "Nel tuo diario: Come coesistono questi paradossi?",
+      "Nel tuo diario: Perché non si risolvono?"
     ]
   },
   {
@@ -6474,9 +6474,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale paradosso descrivi per primo parlando dell’energia?",
-      "Nel tuo diario: Come coesistono questi paradossi parlando dell’energia?",
-      "Nel tuo diario: Perché non si risolvono parlando dell’energia?"
+      "Nel tuo diario: Quale paradosso descrivi per primo?",
+      "Nel tuo diario: Come coesistono questi paradossi?",
+      "Nel tuo diario: Perché non si risolvono?"
     ]
   },
   {
@@ -6498,8 +6498,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale conflitto di valori irriconciliabile riveli parlando della tecnologia?",
-      "Nel tuo diario: Come mostri che il disaccordo non si risolve parlando della tecnologia?",
+      "Nel tuo diario: Quale conflitto di valori irriconciliabile riveli?",
+      "Nel tuo diario: Come mostri che il disaccordo non si risolve?",
       "Nel tuo diario: Quale domanda resta aperta tra i due personaggi?"
     ]
   },
@@ -6522,8 +6522,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale conflitto di valori irriconciliabile riveli parlando degli amici?",
-      "Nel tuo diario: Come mostri che il disaccordo non si risolve parlando degli amici?",
+      "Nel tuo diario: Quale conflitto di valori irriconciliabile riveli?",
+      "Nel tuo diario: Come mostri che il disaccordo non si risolve?",
       "Nel tuo diario: Quale domanda sull’amicizia resta aperta?"
     ]
   },
@@ -6546,8 +6546,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale conflitto di valori irriconciliabile riveli parlando delle tradizioni?",
-      "Nel tuo diario: Come mostri che il disaccordo non si risolve parlando delle tradizioni?",
+      "Nel tuo diario: Quale conflitto di valori irriconciliabile riveli?",
+      "Nel tuo diario: Come mostri che il disaccordo non si risolve?",
       "Nel tuo diario: Quale domanda sulle tradizioni resta aperta?"
     ]
   },
@@ -6570,9 +6570,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale congettura è più feconda per la ricerca parlando della vita professionale?",
-      "Nel tuo diario: Quale congettura è più difficile da falsificare parlando della vita professionale?",
-      "Nel tuo diario: Quale osservazione potrebbe smentirla parlando della vita professionale?"
+      "Nel tuo diario: Quale congettura è più feconda per la ricerca?",
+      "Nel tuo diario: Quale congettura è più difficile da falsificare?",
+      "Nel tuo diario: Quale osservazione potrebbe smentirla?"
     ]
   },
   {
@@ -6594,9 +6594,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale congettura è più feconda per la ricerca parlando della vita online?",
-      "Nel tuo diario: Quale congettura è più difficile da falsificare parlando della vita online?",
-      "Nel tuo diario: Quale osservazione potrebbe smentirla parlando della vita online?"
+      "Nel tuo diario: Quale congettura è più feconda per la ricerca?",
+      "Nel tuo diario: Quale congettura è più difficile da falsificare?",
+      "Nel tuo diario: Quale osservazione potrebbe smentirla?"
     ]
   },
   {
@@ -6618,8 +6618,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale conflitto di valori irriconciliabile riveli parlando dello stress?",
-      "Nel tuo diario: Come mostri che il disaccordo non si risolve parlando dello stress?",
+      "Nel tuo diario: Quale conflitto di valori irriconciliabile riveli?",
+      "Nel tuo diario: Come mostri che il disaccordo non si risolve?",
       "Nel tuo diario: Quale domanda sullo stress resta aperta?"
     ]
   },
@@ -6642,9 +6642,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale meccanismo di retroazione descrivi parlando del cinema?",
-      "Nel tuo diario: Perché una spiegazione semplice sarebbe ingannevole parlando del cinema?",
-      "Nel tuo diario: Quale limite della spiegazione mostri parlando del cinema?"
+      "Nel tuo diario: Quale meccanismo di retroazione descrivi?",
+      "Nel tuo diario: Perché una spiegazione semplice sarebbe ingannevole?",
+      "Nel tuo diario: Quale limite della spiegazione mostri?"
     ]
   },
   {
@@ -6666,9 +6666,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale meccanismo di retroazione descrivi parlando della disoccupazione?",
-      "Nel tuo diario: Perché una spiegazione semplice sarebbe ingannevole parlando della disoccupazione?",
-      "Nel tuo diario: Quale limite della spiegazione mostri parlando della disoccupazione?"
+      "Nel tuo diario: Quale meccanismo di retroazione descrivi?",
+      "Nel tuo diario: Perché una spiegazione semplice sarebbe ingannevole?",
+      "Nel tuo diario: Quale limite della spiegazione mostri?"
     ]
   },
   {
@@ -6690,9 +6690,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale congettura è più feconda per la ricerca parlando della città?",
-      "Nel tuo diario: Quale congettura è più difficile da falsificare parlando della città?",
-      "Nel tuo diario: Quale osservazione potrebbe smentirla parlando della città?"
+      "Nel tuo diario: Quale congettura è più feconda per la ricerca?",
+      "Nel tuo diario: Quale congettura è più difficile da falsificare?",
+      "Nel tuo diario: Quale osservazione potrebbe smentirla?"
     ]
   },
   {
@@ -6714,9 +6714,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale congettura è più feconda per la ricerca parlando della gastronomia?",
-      "Nel tuo diario: Quale congettura è più difficile da falsificare parlando della gastronomia?",
-      "Nel tuo diario: Quale osservazione potrebbe smentirla parlando della gastronomia?"
+      "Nel tuo diario: Quale congettura è più feconda per la ricerca?",
+      "Nel tuo diario: Quale congettura è più difficile da falsificare?",
+      "Nel tuo diario: Quale osservazione potrebbe smentirla?"
     ]
   },
   {
@@ -6738,9 +6738,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale meccanismo di retroazione descrivi parlando della mobilità?",
-      "Nel tuo diario: Perché una spiegazione semplice sarebbe ingannevole parlando della mobilità?",
-      "Nel tuo diario: Quale limite della spiegazione mostri parlando della mobilità?"
+      "Nel tuo diario: Quale meccanismo di retroazione descrivi?",
+      "Nel tuo diario: Perché una spiegazione semplice sarebbe ingannevole?",
+      "Nel tuo diario: Quale limite della spiegazione mostri?"
     ]
   },
   {
@@ -6762,9 +6762,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale meccanismo di retroazione descrivi parlando dello sport e la salute?",
-      "Nel tuo diario: Perché una spiegazione semplice sarebbe ingannevole parlando dello sport e la salute?",
-      "Nel tuo diario: Quale limite della spiegazione mostri parlando dello sport e la salute?"
+      "Nel tuo diario: Quale meccanismo di retroazione descrivi?",
+      "Nel tuo diario: Perché una spiegazione semplice sarebbe ingannevole?",
+      "Nel tuo diario: Quale limite della spiegazione mostri?"
     ]
   },
   {
@@ -6786,9 +6786,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale convinzione si è incrinata parlando della vita associativa?",
-      "Nel tuo diario: Quale esperienza l’ha incrinata parlando della vita associativa?",
-      "Nel tuo diario: Cosa proteggere della convinzione di prima parlando della vita associativa?"
+      "Nel tuo diario: Quale convinzione si è incrinata?",
+      "Nel tuo diario: Quale esperienza l’ha incrinata?",
+      "Nel tuo diario: Cosa proteggere della convinzione di prima?"
     ]
   },
   {
@@ -6810,9 +6810,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale sacrificio impone la strategia parlando dei trasporti?",
-      "Nel tuo diario: Come giustifichi questo sacrificio parlando dei trasporti?",
-      "Nel tuo diario: Quale primo passo faresti parlando dei trasporti?"
+      "Nel tuo diario: Quale sacrificio impone la strategia?",
+      "Nel tuo diario: Come giustifichi questo sacrificio?",
+      "Nel tuo diario: Quale primo passo faresti?"
     ]
   },
   {
@@ -6834,9 +6834,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale sacrificio impone la strategia parlando della famiglia?",
-      "Nel tuo diario: Come giustifichi questo sacrificio parlando della famiglia?",
-      "Nel tuo diario: Quale primo passo faresti parlando della famiglia?"
+      "Nel tuo diario: Quale sacrificio impone la strategia?",
+      "Nel tuo diario: Come giustifichi questo sacrificio?",
+      "Nel tuo diario: Quale primo passo faresti?"
     ]
   },
   {
@@ -6858,9 +6858,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale convinzione si è incrinata parlando dell’immigrazione?",
-      "Nel tuo diario: Quale esperienza l’ha incrinata parlando dell’immigrazione?",
-      "Nel tuo diario: Cosa proteggere della convinzione di prima parlando dell’immigrazione?"
+      "Nel tuo diario: Quale convinzione si è incrinata?",
+      "Nel tuo diario: Quale esperienza l’ha incrinata?",
+      "Nel tuo diario: Cosa proteggere della convinzione di prima?"
     ]
   },
   {
@@ -6882,9 +6882,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale convinzione si è incrinata parlando del tempo libero?",
-      "Nel tuo diario: Quale esperienza l’ha incrinata parlando del tempo libero?",
-      "Nel tuo diario: Cosa proteggere della convinzione di prima parlando del tempo libero?"
+      "Nel tuo diario: Quale convinzione si è incrinata?",
+      "Nel tuo diario: Quale esperienza l’ha incrinata?",
+      "Nel tuo diario: Cosa proteggere della convinzione di prima?"
     ]
   },
   {
@@ -6906,9 +6906,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale convinzione si è incrinata parlando della raccolta differenziata?",
-      "Nel tuo diario: Quale esperienza l’ha incrinata parlando della raccolta differenziata?",
-      "Nel tuo diario: Cosa proteggere della convinzione di prima parlando della raccolta differenziata?"
+      "Nel tuo diario: Quale convinzione si è incrinata?",
+      "Nel tuo diario: Quale esperienza l’ha incrinata?",
+      "Nel tuo diario: Cosa proteggere della convinzione di prima?"
     ]
   },
   {
@@ -6930,9 +6930,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale sacrificio impone la strategia parlando della diversità?",
-      "Nel tuo diario: Come giustifichi questo sacrificio parlando della diversità?",
-      "Nel tuo diario: Quale primo passo faresti parlando della diversità?"
+      "Nel tuo diario: Quale sacrificio impone la strategia?",
+      "Nel tuo diario: Come giustifichi questo sacrificio?",
+      "Nel tuo diario: Quale primo passo faresti?"
     ]
   },
   {
@@ -6954,9 +6954,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Come sposti i termini del dibattito parlando del cinema?",
-      "Nel tuo diario: Quale forma di controllo nasconde l’emancipazione parlando del cinema?",
-      "Nel tuo diario: Quale principio difendi parlando del cinema?"
+      "Nel tuo diario: Come sposti i termini del dibattito?",
+      "Nel tuo diario: Quale forma di controllo nasconde l’emancipazione?",
+      "Nel tuo diario: Quale principio difendi?"
     ]
   },
   {
@@ -6978,9 +6978,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è stabilito parlando della cultura?",
-      "Nel tuo diario: Cosa è contestato parlando della cultura?",
-      "Nel tuo diario: Cosa resta inconoscibile parlando della cultura?"
+      "Nel tuo diario: Cosa è stabilito?",
+      "Nel tuo diario: Cosa è contestato?",
+      "Nel tuo diario: Cosa resta inconoscibile?"
     ]
   },
   {
@@ -7002,9 +7002,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è stabilito parlando dei soldi?",
-      "Nel tuo diario: Cosa è contestato parlando dei soldi?",
-      "Nel tuo diario: Cosa resta inconoscibile parlando dei soldi?"
+      "Nel tuo diario: Cosa è stabilito?",
+      "Nel tuo diario: Cosa è contestato?",
+      "Nel tuo diario: Cosa resta inconoscibile?"
     ]
   },
   {
@@ -7026,9 +7026,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è stabilito parlando della salute quotidiana?",
-      "Nel tuo diario: Cosa è contestato parlando della salute quotidiana?",
-      "Nel tuo diario: Cosa resta inconoscibile parlando della salute quotidiana?"
+      "Nel tuo diario: Cosa è stabilito?",
+      "Nel tuo diario: Cosa è contestato?",
+      "Nel tuo diario: Cosa resta inconoscibile?"
     ]
   },
   {
@@ -7050,9 +7050,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Come sposti i termini del dibattito parlando della disoccupazione?",
-      "Nel tuo diario: Quale forma di controllo nasconde l’emancipazione parlando della disoccupazione?",
-      "Nel tuo diario: Quale principio difendi parlando della disoccupazione?"
+      "Nel tuo diario: Come sposti i termini del dibattito?",
+      "Nel tuo diario: Quale forma di controllo nasconde l’emancipazione?",
+      "Nel tuo diario: Quale principio difendi?"
     ]
   },
   {
@@ -7074,9 +7074,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Come sposti i termini del dibattito parlando della mobilità?",
-      "Nel tuo diario: Quale forma di controllo nasconde l’emancipazione parlando della mobilità?",
-      "Nel tuo diario: Quale principio difendi parlando della mobilità?"
+      "Nel tuo diario: Come sposti i termini del dibattito?",
+      "Nel tuo diario: Quale forma di controllo nasconde l’emancipazione?",
+      "Nel tuo diario: Quale principio difendi?"
     ]
   },
   {
@@ -7098,9 +7098,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Cosa è stabilito parlando dell’energia?",
-      "Nel tuo diario: Cosa è contestato parlando dell’energia?",
-      "Nel tuo diario: Cosa resta inconoscibile parlando dell’energia?"
+      "Nel tuo diario: Cosa è stabilito?",
+      "Nel tuo diario: Cosa è contestato?",
+      "Nel tuo diario: Cosa resta inconoscibile?"
     ]
   },
   {
@@ -7122,8 +7122,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale criterio giustifichi per primo parlando della lettura?",
-      "Nel tuo diario: Quale limite del criterio esponi parlando della lettura?",
+      "Nel tuo diario: Quale criterio giustifichi per primo?",
+      "Nel tuo diario: Quale limite del criterio esponi?",
       "Nel tuo diario: Come testeresti la cornice su un testo reale?"
     ]
   },
@@ -7146,8 +7146,8 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Quale criterio giustifichi per primo parlando della formazione?",
-      "Nel tuo diario: Quale limite del criterio esponi parlando della formazione?",
+      "Nel tuo diario: Quale criterio giustifichi per primo?",
+      "Nel tuo diario: Quale limite del criterio esponi?",
       "Nel tuo diario: Come testeresti la cornice su un percorso reale?"
     ]
   },
@@ -7170,9 +7170,9 @@
       "Ho controllato i tempi passati e presenti."
     ],
     "follow_ups": [
-      "Nel tuo diario: Come sposti i termini del dibattito parlando dello sport e la salute?",
-      "Nel tuo diario: Quale forma di controllo nasconde l’emancipazione parlando dello sport e la salute?",
-      "Nel tuo diario: Quale principio difendi parlando dello sport e la salute?"
+      "Nel tuo diario: Come sposti i termini del dibattito?",
+      "Nel tuo diario: Quale forma di controllo nasconde l’emancipazione?",
+      "Nel tuo diario: Quale principio difendi?"
     ]
   },
   {

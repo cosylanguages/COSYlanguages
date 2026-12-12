@@ -423,8 +423,9 @@
         const cardId = item.raw && item.raw.id;
         const card = cardId ? `&card=${encodeURIComponent(cardId)}` : '';
         if (item.activity === 'role-play' && ['en', 'fr', 'it', 'ru', 'el'].includes(lang)) {
+            const examMode = item.track === 'exam' ? '&mode=exam' : '';
             return {
-                href: `${COSY_GAMES_BASE}roleplay/?level=${encodeURIComponent(level)}&lang=${encodeURIComponent(lang)}${card}`,
+                href: `${COSY_GAMES_BASE}roleplay/?level=${encodeURIComponent(level)}&lang=${encodeURIComponent(lang)}${card}${examMode}`,
                 labelKey: 'strip_game_role_play',
                 fallback: 'Practise the scene in Roleplay'
             };

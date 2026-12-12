@@ -97,7 +97,7 @@
   },
   {
     "id": "en:writing:jA105",
-    "prompt": "Journal entry: Write about music.  What music do you like?",
+    "prompt": "Journal entry: Write about music. What music do you like?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -169,7 +169,7 @@
   },
   {
     "id": "en:writing:jA108",
-    "prompt": "Journal entry: Write five sentences about a small problem.  What is the problem?",
+    "prompt": "Journal entry: Write five sentences about a small problem. What is the problem?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -193,7 +193,7 @@
   },
   {
     "id": "en:writing:jA109",
-    "prompt": "Journal entry: Write about a sport.  Do you play or watch it?",
+    "prompt": "Journal entry: Write about a sport. Do you play or watch it?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -217,7 +217,7 @@
   },
   {
     "id": "en:writing:jA110",
-    "prompt": "Journal entry: Write about a film or TV programme you like.  What is it?",
+    "prompt": "Journal entry: Write about a film or TV programme you like. What is it?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -337,7 +337,7 @@
   },
   {
     "id": "en:writing:jA115",
-    "prompt": "Journal entry: Write about your family.  Who are they and what do they do?",
+    "prompt": "Journal entry: Write about your family. Who are they and what do they do?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -505,7 +505,7 @@
   },
   {
     "id": "en:writing:jA122",
-    "prompt": "Journal entry: Describe your favourite object.  What is it?",
+    "prompt": "Journal entry: Describe your favourite object. What is it?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -601,7 +601,7 @@
   },
   {
     "id": "en:writing:jA126",
-    "prompt": "Journal entry: Describe a place in your town where you feel calm.  Where is it?",
+    "prompt": "Journal entry: Describe a place in your town where you feel calm. Where is it?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -625,7 +625,7 @@
   },
   {
     "id": "en:writing:jA127",
-    "prompt": "Journal entry: Write five sentences about your day.  What do you do?",
+    "prompt": "Journal entry: Write five sentences about your day. What do you do?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -721,7 +721,7 @@
   },
   {
     "id": "en:writing:jA131",
-    "prompt": "Journal entry: Write five sentences about a meal you like.  What do you eat?",
+    "prompt": "Journal entry: Write five sentences about a meal you like. What do you eat?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -745,7 +745,7 @@
   },
   {
     "id": "en:writing:jA132",
-    "prompt": "Journal entry: Write five sentences about a weekend you like.  Where do you go?",
+    "prompt": "Journal entry: Write five sentences about a weekend you like. Where do you go?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -817,7 +817,7 @@
   },
   {
     "id": "en:writing:jA135",
-    "prompt": "Journal entry: Imagine a table with a cup, a book and a bag.  What is on the table?",
+    "prompt": "Journal entry: Imagine a table with a cup, a book and a bag. What is on the table?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "en:writing:jA150",
-    "prompt": "Journal entry: Write about your morning.  What time do you get up?",
+    "prompt": "Journal entry: Write about your morning. What time do you get up?",
     "level": "A1",
     "curated": true,
     "track": "journal",

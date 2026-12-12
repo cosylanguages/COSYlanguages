@@ -96,12 +96,68 @@ for (const lang of LANGUAGES) {
 }
 
 const placeholders = /\bTODO\b|\bTBD\b|Lorem ipsum|\bplaceholder\b|sample prompt|test prompt/;
+
+// The generated bank used to wrap the topic or task in a fixed skeleton
+// ("For the task «…»: …", "Zum Thema „…“: …", "sobre el tema «…»"). These are
+// the markers that identify such a label, and the checks below fail if one
+// survives in a prompt or follow-up.
+const TEMPLATE_LABEL = /(exam|exame|examen|prüfung|esame|εξέταση|экзамен|imtihan|имтихан|გამოცდ|task|tarefa|tarea|aufgabe|compito|εργασία|задани|тапшыр|დავალ|tema|thema|theme|topic|sujet|sujed|θέμα|теме|тема|тем|թեմ|თემ|danvez|bezogen|diwar-benn|prueba|prova|redacción|redacção|texto|escrita|escrito|detalle|detalhe|profundidad|profundidade|mirada|olhar|analizar|analisar|sobre «|թեմայով|темасы|темаһы|темӑпа|schriftlichen|analyse)/i;
+
+function firstColonOutsideQuotes(text) {
+    const closes = { '«': '»', '„': '“', '“': '”', '"': '"' };
+    let depth = 0;
+    let opener = null;
+    for (let i = 0; i < text.length; i += 1) {
+        const ch = text[i];
+        if (depth === 0) {
+            if (closes[ch]) {
+                depth = 1;
+                opener = ch;
+                continue;
+            }
+            if (ch === ':' || ch === '：' || ch === '՝') return i;
+        } else if (ch === closes[opener]) {
+            depth = 0;
+            opener = null;
+        }
+    }
+    return -1;
+}
+
+function hasTemplateLabel(text) {
+    const colon = firstColonOutsideQuotes(text);
+    return colon >= 0 && TEMPLATE_LABEL.test(text.slice(0, colon));
+}
+
+const TEMPLATE_PROMPT = [
+    { langs: ['es'], pattern: /\b(?:sobre|del|en|para|con|al|el) tema «/i, label: 'Spanish "el tema «…»" wrapper' },
+    { langs: ['pt'], pattern: /\b(?:sobre|do|no|para|com|ao|o) tema «/i, label: 'Portuguese "o tema «…»" wrapper' },
+    { langs: ['de'], pattern: /Thema\s+[„“]/i, label: 'German "Thema „…“" wrapper' },
+    { langs: ['it'], pattern: /\bparlando\s+(?:di|del|dello|della|dei|degli|delle)/i, label: 'Italian "parlando di…" tail' },
+    { langs: ['tt', 'ba'], pattern: /(?:«[^»]+»\s*тема|тема[^\s«]*\s*«)/i, label: 'Turkic quoted topic' },
+    { langs: ['cv'], pattern: /(?:«[^»]+»\s*тем|тем[^\s«]*\s*«)/i, label: 'Chuvash quoted topic' },
+    { langs: ['ka'], pattern: /(?:თემაზე|თემა)\s+«/i, label: 'Georgian quoted topic' },
+    { langs: ['br'], pattern: /(?:sujed|diwar-benn|tema)\s+«/i, label: 'Breton quoted topic' }
+];
+
 for (const lang of LANGUAGES) {
     for (const slot of ['speaking', 'writing', 'journal', 'facts']) {
         const cards = read(lang, slot);
         for (const card of cards) {
             const text = Object.values(card).filter((value) => typeof value === 'string').join(' ');
             if (placeholders.test(text)) errors.push(`${lang}/${slot}: placeholder text (${card.id})`);
+            if (typeof card.prompt === 'string') {
+                for (const check of TEMPLATE_PROMPT) {
+                    if (check.langs.includes(lang) && check.pattern.test(card.prompt)) {
+                        errors.push(`${lang}/${slot}: ${check.label} in prompt (${card.id})`);
+                    }
+                }
+            }
+            for (const followUp of card.follow_ups || []) {
+                if (typeof followUp === 'string' && hasTemplateLabel(followUp)) {
+                    errors.push(`${lang}/${slot}: template label left in follow-up (${card.id}): ${followUp.slice(0, 60)}`);
+                }
+            }
         }
     }
 }

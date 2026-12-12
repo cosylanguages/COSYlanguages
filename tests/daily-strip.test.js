@@ -1912,6 +1912,8 @@ test('Daily Strip links role-play and interview cards to their COSYgames practic
         assert.equal(helpers.gamePracticeLink({ activity: 'interview', level: 'A2' }, 'it'), null, 'no English interview deck for Italian');
         const exact = helpers.gamePracticeLink({ activity: 'role-play', level: 'B1', raw: { id: 'en:speaking:gx3' } }, 'en');
         assert.ok(exact.href.includes('&card=en%3Aspeaking%3Agx3'), 'exact daily card id reaches Roleplay');
+        const exam = helpers.gamePracticeLink({ activity: 'role-play', level: 'B1', track: 'exam', raw: { id: 'el:speaking:c46' } }, 'el');
+        assert.ok(exam.href.includes('&mode=exam'), 'exam role-play opens the examiner and student cards');
     });
 
 
