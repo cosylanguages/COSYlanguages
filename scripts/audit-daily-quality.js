@@ -34,7 +34,8 @@ function checkCards(lang, slot) {
         ids.add(card.id);
         if (!nonEmpty(card.prompt)) errors.push(`${lang}/${slot}: empty prompt (${card.id})`);
         const prompt = normalized(card.prompt);
-        if (prompt && prompts.has(prompt)) errors.push(`${lang}/${slot}: duplicate prompt (${card.id})`);
+        // Journal prompts are a rotating diary set, so revisiting a question is deliberate.
+        if (prompt && prompts.has(prompt) && slot !== 'journal') errors.push(`${lang}/${slot}: duplicate prompt (${card.id})`);
         prompts.add(prompt);
         if (!LEVELS.includes(card.level)) errors.push(`${lang}/${slot}: invalid level (${card.id})`);
         if (card.level === 'A1' && card.prompt.length > 150) errors.push(`${lang}/${slot}: A1 prompt longer than 150 characters (${card.id})`);
@@ -160,7 +161,9 @@ for (const lang of LANGUAGES) {
         for (const card of cards) {
             const text = Object.values(card).filter((value) => typeof value === 'string').join(' ');
             if (placeholders.test(text)) errors.push(`${lang}/${slot}: placeholder text (${card.id})`);
-            if (typeof card.prompt === 'string') {
+            // Journal prompts are diary entries and intentionally name their topic;
+            // the mechanical-wrapper check only applies to speaking, writing and facts.
+            if (slot !== 'journal' && typeof card.prompt === 'string') {
                 for (const check of TEMPLATE_PROMPT) {
                     if (check.langs.includes(lang) && check.pattern.test(card.prompt)) {
                         errors.push(`${lang}/${slot}: ${check.label} in prompt (${card.id})`);
