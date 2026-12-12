@@ -1,7 +1,7 @@
 [
   {
     "id": "fr:speaking:c1",
-    "prompt": "Présentez-vous : donnez votre prénom, votre ville d'origine et vos passe-temps favoris.",
+    "prompt": "Vous rencontrez un nouveau groupe. Présentez-vous : donnez votre prénom, votre ville d'origine et vos passe-temps favoris.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -139,7 +139,7 @@
   },
   {
     "id": "fr:speaking:c9",
-    "prompt": "Présentez-vous : dites votre prénom, votre ville, votre métier ou vos études et un loisir que vous aimez.",
+    "prompt": "Vous commencez un nouveau travail ou cours. Présentez-vous : prénom, ville, métier ou études et un loisir.",
     "topic": "présentation",
     "level": "A1",
     "curated": true,
@@ -237,7 +237,7 @@
       "Que dites-vous si vous voulez de l'eau ?",
       "Comment demandez-vous l’addition ?"
     ],
-    "activity": "describe"
+    "activity": "role-play"
   },
   {
     "id": "fr:speaking:c15",
@@ -1206,7 +1206,7 @@
   },
   {
     "id": "fr:speaking:c42",
-    "prompt": "Parlez de votre journée. À quelle heure vous levez-vous ? Que faites-vous le matin ? Que faites-vous le soir ?",
+    "prompt": "Racontez une journée ordinaire. Que faites-vous le matin, l'après-midi et le soir ?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1218,7 +1218,7 @@
       "Que faites-vous après le dîner ?",
       "À quelle heure finissez-vous le travail ?"
     ],
-    "activity": "describe"
+    "activity": "narrate"
   },
   {
     "id": "fr:speaking:c43",
@@ -1549,7 +1549,7 @@
   },
   {
     "id": "fr:speaking:c54",
-    "prompt": "Parlez-moi de votre meilleur ami. Comment s'appelle-t-il, quel âge a-t-il et qu'est-ce que vous faites ensemble ?",
+    "prompt": "Parlez d'un ami que vous voyez souvent. Comment s'appelle-t-il, quel âge a-t-il et qu'est-ce que vous faites ensemble ?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2891,7 +2891,7 @@
   },
   {
     "id": "fr:speaking:c65",
-    "prompt": "Présentez-vous : votre prénom, votre âge, votre ville et votre profession ou vos études.",
+    "prompt": "Un nouveau voisin vous dit bonjour. Présentez-vous : votre prénom, votre âge, votre ville et votre profession ou vos études.",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -2908,7 +2908,7 @@
   },
   {
     "id": "fr:speaking:c66",
-    "prompt": "Parlez de votre famille. Combien de personnes y a-t-il ? Qui sont-elles ? Que font-elles ?",
+    "prompt": "Présentez une personne de votre famille. Comment s'appelle-t-elle, quel âge a-t-elle et que fait-elle ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -2925,7 +2925,7 @@
   },
   {
     "id": "fr:speaking:c67",
-    "prompt": "Décrivez votre logement. Combien de pièces y a-t-il ? Quelle est votre pièce préférée ? Pourquoi ?",
+    "prompt": "Décrivez le logement de vos rêves. Où est-il, combien de pièces a-t-il et qu'est-ce qu'il y a dedans ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -2938,11 +2938,11 @@
       "Qu’est-ce qu’on voit de votre fenêtre ?",
       "Quelle pièce est la plus calme ?"
     ],
-    "activity": "interview"
+    "activity": "describe"
   },
   {
     "id": "fr:speaking:c68",
-    "prompt": "Parlez de votre travail ou de vos études. Que faites-vous ? À quelle heure commencez-vous ? Qu’est-ce que vous aimez ?",
+    "prompt": "Décrivez une journée typique au travail ou aux études. Que faites-vous le matin et l'après-midi ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -2955,11 +2955,11 @@
       "Qu’est-ce qui est difficile ?",
       "Qu’est-ce que vous voulez faire plus tard ?"
     ],
-    "activity": "interview"
+    "activity": "describe"
   },
   {
     "id": "fr:speaking:c69",
-    "prompt": "Parlez de vos loisirs. Qu’est-ce que vous faites le week-end ? Avec qui ? Pourquoi aimez-vous cela ?",
+    "prompt": "Quel loisir aimez-vous faire après le travail ou les études ? Pourquoi ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -2993,7 +2993,7 @@
   },
   {
     "id": "fr:speaking:c71",
-    "prompt": "Parlez de votre routine. À quelle heure vous levez-vous ? Que faites-vous le matin ? Que faites-vous le soir ?",
+    "prompt": "Comparez votre routine en semaine et votre routine le week-end. Qu'est-ce qui est différent ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -3006,11 +3006,11 @@
       "Vous travaillez ou vous étudiez ?",
       "À quelle heure vous couchez-vous ?"
     ],
-    "activity": "interview"
+    "activity": "compare"
   },
   {
     "id": "fr:speaking:c72",
-    "prompt": "Parlez de la nourriture que vous aimez. Quel est votre plat préféré ? Quand le mangez-vous ? Qui le prépare ?",
+    "prompt": "Décrivez un repas que vous aimez. Qu'est-ce qu'il y a dans ce repas et qui le prépare ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -3023,11 +3023,11 @@
       "Qu’est-ce que vous n’aimez pas manger ?",
       "Quel restaurant préférez-vous ?"
     ],
-    "activity": "interview"
+    "activity": "describe"
   },
   {
     "id": "fr:speaking:c73",
-    "prompt": "Parlez de vos vêtements. Qu’est-ce que vous portez aujourd’hui ? Quelle est votre couleur préférée ? Qu’est-ce que vous portez en hiver ?",
+    "prompt": "Décrivez les vêtements que vous portez pour une occasion spéciale. Qu'est-ce que vous mettez et pourquoi ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -3040,11 +3040,11 @@
       "Vous aimez faire les magasins ?",
       "Quel vêtement portez-vous souvent ?"
     ],
-    "activity": "interview"
+    "activity": "describe"
   },
   {
     "id": "fr:speaking:c74",
-    "prompt": "Parlez du temps aujourd’hui. Quel temps fait-il ? Qu’est-ce que vous faites quand il fait beau ? Et quand il pleut ?",
+    "prompt": "Quel temps préférez-vous ? Que faites-vous quand il fait beau et quand il pleut ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -3061,7 +3061,7 @@
   },
   {
     "id": "fr:speaking:c75",
-    "prompt": "Parlez de vos amis. Qui est votre meilleur ami ou votre meilleure amie ? Comment est cette personne ? Qu’est-ce que vous faites ensemble ?",
+    "prompt": "Parlez de votre groupe d'amis. Qui sont-ils, que faites-vous ensemble et où allez-vous ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -3078,7 +3078,7 @@
   },
   {
     "id": "fr:speaking:c76",
-    "prompt": "Parlez de vos vacances. Où allez-vous ? Avec qui ? Qu’est-ce que vous aimez faire ?",
+    "prompt": "Racontez des vacances que vous avez aimées. Où êtes-vous allé, avec qui et qu'avez-vous fait ?",
     "topic": "Entretien dirigé",
     "level": "A1",
     "curated": true,
@@ -3091,7 +3091,7 @@
       "Quel pays voulez-vous visiter ?",
       "Qu’est-ce que vous emportez en vacances ?"
     ],
-    "activity": "interview"
+    "activity": "narrate"
   },
   {
     "id": "fr:speaking:c77",
@@ -3210,7 +3210,7 @@
       "Vous prenez le vêtement ?",
       "Demandez-vous un autre coloris ?"
     ],
-    "activity": "describe"
+    "activity": "role-play"
   },
   {
     "id": "fr:speaking:c84",
@@ -3227,7 +3227,7 @@
       "Vous avez de la fièvre ?",
       "Vous prenez ce médicament combien de fois par jour ?"
     ],
-    "activity": "describe"
+    "activity": "role-play"
   },
   {
     "id": "fr:speaking:c85",
@@ -3244,7 +3244,7 @@
       "À quelle heure est le petit-déjeuner ?",
       "Y a-t-il un ascenseur ?"
     ],
-    "activity": "describe"
+    "activity": "role-play"
   },
   {
     "id": "fr:speaking:c86",
@@ -3261,7 +3261,7 @@
       "Combien coûtent les tomates ?",
       "Demandez-vous un sac ?"
     ],
-    "activity": "describe"
+    "activity": "role-play"
   },
   {
     "id": "fr:speaking:c87",
@@ -3278,7 +3278,7 @@
       "Quels sont les horaires ?",
       "Y a-t-il des frais ?"
     ],
-    "activity": "describe"
+    "activity": "role-play"
   },
   {
     "id": "fr:speaking:c88",
@@ -3295,7 +3295,7 @@
       "Vous voulez l’envoyer en recommandé ?",
       "Où mettez-vous le timbre ?"
     ],
-    "activity": "describe"
+    "activity": "role-play"
   },
   {
     "id": "fr:speaking:c89",
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "fr:speaking:gx49",
-    "prompt": "Posez trois questions à une personne que vous connaissez sur son travail ou ses études : Donnez les informations principales.",
+    "prompt": "Posez trois questions à une personne que vous connaissez sur son travail ou ses études. Ensuite, répétez ce qu'elle vous a dit.",
     "topic": "Interviewer une personne",
     "level": "A1",
     "curated": true,
@@ -4132,7 +4132,7 @@
   },
   {
     "id": "fr:speaking:gx52",
-    "prompt": "Choisissez quelque chose que vous voulez apprendre. Pourquoi voulez-vous apprendre cela ?",
+    "prompt": "Choisissez quelque chose à apprendre. Dites pourquoi, comment et quand vous allez commencer.",
     "topic": "Planifier un apprentissage",
     "level": "A1",
     "curated": true,
