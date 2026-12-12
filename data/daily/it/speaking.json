@@ -1619,7 +1619,7 @@
   },
   {
     "id": "it:speaking:g21",
-    "prompt": "Descrivi il tuo negozio preferito. Cosa vende? Con chi ci vai? Perché ti piace?",
+    "prompt": "Racconta del negozio dove vai più spesso: cosa compri, con chi e perché ci torni.",
     "topic": "Descrivere un luogo",
     "level": "A2",
     "curated": true,
@@ -3072,7 +3072,7 @@
   },
   {
     "id": "it:speaking:a2e2",
-    "prompt": "Descrivi le vacanze. Che cosa ti piace, e che cosa cambieresti?",
+    "prompt": "Racconta le tue ultime vacanze: dove sei andato, con chi e cosa ti è piaciuto di più.",
     "topic": "le vacanze",
     "level": "A2",
     "curated": true,
@@ -3090,7 +3090,7 @@
   },
   {
     "id": "it:speaking:a2e3",
-    "prompt": "Che cosa pensi della città? Fai un esempio.",
+    "prompt": "Cosa pensi della tua città? Parlami di un posto che ti piace e di uno che cambieresti.",
     "topic": "la città",
     "level": "A2",
     "curated": true,
@@ -3126,7 +3126,7 @@
   },
   {
     "id": "it:speaking:a2e5",
-    "prompt": "Che consiglio daresti a una persona che scopre un film?",
+    "prompt": "Un amico non guarda mai film. Quale film gli consiglieresti e perché?",
     "topic": "un film",
     "level": "A2",
     "curated": true,
@@ -3162,7 +3162,7 @@
   },
   {
     "id": "it:speaking:a2e7",
-    "prompt": "Descrivi il quartiere. Che cosa ti piace, e che cosa cambieresti?",
+    "prompt": "Com'è il quartiere dove vivi? Cosa ti piace e cosa miglioreresti?",
     "topic": "il quartiere",
     "level": "A2",
     "curated": true,
@@ -3198,7 +3198,7 @@
   },
   {
     "id": "it:speaking:a2e9",
-    "prompt": "Racconta un'esperienza legata agli amici. Che cosa è successo, e come ti sei sentito?",
+    "prompt": "Racconta un momento passato con i tuoi amici. Cosa avete fatto e come ti sei sentito?",
     "topic": "gli amici",
     "level": "A2",
     "curated": true,
@@ -3216,7 +3216,7 @@
   },
   {
     "id": "it:speaking:a2e10",
-    "prompt": "Che consiglio daresti a una persona che scopre una festa di famiglia?",
+    "prompt": "Una famiglia non sa come organizzare una festa. Che consiglio daresti?",
     "topic": "una festa di famiglia",
     "level": "A2",
     "curated": true,
@@ -3252,7 +3252,7 @@
   },
   {
     "id": "it:speaking:a2e12",
-    "prompt": "Descrivi il tempo. Che cosa ti piace, e che cosa cambieresti?",
+    "prompt": "Che tempo fa oggi nella tua città? Cosa ti piace di questa stagione e cosa cambieresti?",
     "topic": "il tempo",
     "level": "A2",
     "curated": true,
@@ -3288,7 +3288,7 @@
   },
   {
     "id": "it:speaking:a2e14",
-    "prompt": "Racconta un'esperienza legata alla musica. Che cosa è successo, e come ti sei sentito?",
+    "prompt": "Racconta un concerto o una canzone che ti ha emozionato. Perché ti è rimasto in mente?",
     "topic": "la musica",
     "level": "A2",
     "curated": true,
@@ -3306,7 +3306,7 @@
   },
   {
     "id": "it:speaking:a2e15",
-    "prompt": "Che consiglio daresti a una persona che scopre la lettura?",
+    "prompt": "Una persona che non legge mai ti chiede da dove iniziare. Che libro le consiglieresti e perché?",
     "topic": "la lettura",
     "level": "A2",
     "curated": true,
@@ -3396,7 +3396,7 @@
   },
   {
     "id": "it:speaking:a2e20",
-    "prompt": "Che consiglio daresti a una persona che scopre internet?",
+    "prompt": "Un adulto che usa internet solo per le email vuole imparare qualcosa di nuovo. Cosa gli consiglieresti?",
     "topic": "internet",
     "level": "A2",
     "curated": true,
@@ -3432,7 +3432,7 @@
   },
   {
     "id": "it:speaking:a2e22",
-    "prompt": "Descrivi la casa. Che cosa ti piace, e che cosa cambieresti?",
+    "prompt": "Com'è la tua casa? Qual è la stanza che preferisci e perché?",
     "topic": "la casa",
     "level": "A2",
     "curated": true,
@@ -3486,7 +3486,7 @@
   },
   {
     "id": "it:speaking:a2e25",
-    "prompt": "Che consiglio daresti a una persona che scopre i progetti futuri?",
+    "prompt": "Un amico non sa cosa fare dopo la scuola. Che consiglio gli daresti?",
     "topic": "i progetti futuri",
     "level": "A2",
     "curated": true,
@@ -3540,7 +3540,7 @@
   },
   {
     "id": "it:speaking:a2e28",
-    "prompt": "Che cosa pensi della cucina? Fai un esempio.",
+    "prompt": "Che cosa pensi della cucina italiana? Parlami di un piatto che ami.",
     "topic": "la cucina",
     "level": "A2",
     "curated": true,
@@ -3558,7 +3558,7 @@
   },
   {
     "id": "it:speaking:a2e29",
-    "prompt": "Racconta un'esperienza legata all'esercizio fisico. Che cosa è successo, e come ti sei sentito?",
+    "prompt": "Racconta un'esperienza legata allo sport o all'esercizio fisico. Come ti sei sentito dopo?",
     "topic": "l'esercizio fisico",
     "level": "A2",
     "curated": true,
@@ -3576,7 +3576,7 @@
   },
   {
     "id": "it:speaking:a2e30",
-    "prompt": "Che consiglio daresti a una persona che scopre un passatempo?",
+    "prompt": "Una persona annoiata cerca un passatempo. Cosa le consiglieresti e perché?",
     "topic": "un passatempo",
     "level": "A2",
     "curated": true,
@@ -3665,7 +3665,7 @@
   },
   {
     "id": "it:speaking:a2g2",
-    "prompt": "Quali sono le ragioni delle vacanze? Quale è la più importante?",
+    "prompt": "Perché le persone fanno le vacanze? Qual è, secondo te, il motivo più importante?",
     "topic": "le vacanze",
     "level": "A2",
     "curated": true,
@@ -3682,7 +3682,7 @@
   },
   {
     "id": "it:speaking:a2g3",
-    "prompt": "Descrivi la città nella tua vita. Che cosa è importante per te?",
+    "prompt": "Descrivi il posto della tua città che conta di più per te. Perché è importante?",
     "topic": "la città",
     "level": "A2",
     "curated": true,
@@ -3716,7 +3716,7 @@
   },
   {
     "id": "it:speaking:a2g5",
-    "prompt": "Alcune persone pensano che un film sia troppo importante oggi. Cosa ne pensi?",
+    "prompt": "Perché secondo te molte persone parlano di film ogni giorno? Qual è il motivo più forte?",
     "topic": "un film",
     "level": "A2",
     "curated": true,
@@ -3750,7 +3750,7 @@
   },
   {
     "id": "it:speaking:a2g7",
-    "prompt": "Immagina di parlare del quartiere con un amico. Cosa diresti, e come risponderesti alle sue domande?",
+    "prompt": "Il tuo quartiere è il tema della conversazione con un amico. Racconta cosa ti piace e rispondi alle sue domande.",
     "topic": "il quartiere",
     "level": "A2",
     "curated": true,
@@ -3784,7 +3784,7 @@
   },
   {
     "id": "it:speaking:a2g9",
-    "prompt": "Fatti tre domande sugli amici. Quale risposta ti sorprende di più?",
+    "prompt": "Pensa a tre domande da fare a un amico per conoscerlo meglio. Quale risposta ti interessa di più?",
     "topic": "gli amici",
     "level": "A2",
     "curated": true,
@@ -3801,7 +3801,7 @@
   },
   {
     "id": "it:speaking:a2g10",
-    "prompt": "Organizza un'attività legata a una festa di famiglia. Cosa farai prima, e di cosa avrai bisogno?",
+    "prompt": "Devi organizzare una cena di famiglia. Racconta i primi passi e cosa ti serve.",
     "topic": "una festa di famiglia",
     "level": "A2",
     "curated": true,
@@ -3818,7 +3818,7 @@
   },
   {
     "id": "it:speaking:a2g11",
-    "prompt": "Presenta la spesa per un minuto. Quali sono i tuoi tre punti principali?",
+    "prompt": "Presenta la tua spesa settimanale in un minuto. Quali sono i tre punti più importanti?",
     "topic": "la spesa",
     "level": "A2",
     "curated": true,
@@ -3852,7 +3852,7 @@
   },
   {
     "id": "it:speaking:a2g13",
-    "prompt": "Trova cinque idee sullo sport. Quale sceglieresti per prima, e perché?",
+    "prompt": "Pensa a cinque sport che potresti provare. Quale sceglieresti e perché?",
     "topic": "lo sport",
     "level": "A2",
     "curated": true,
@@ -3869,7 +3869,7 @@
   },
   {
     "id": "it:speaking:a2g14",
-    "prompt": "Quali sono le ragioni della musica? Quale è la più importante?",
+    "prompt": "Perché la musica è importante per molte persone? Qual è la ragione più forte?",
     "topic": "la musica",
     "level": "A2",
     "curated": true,
@@ -3886,7 +3886,7 @@
   },
   {
     "id": "it:speaking:a2g15",
-    "prompt": "Descrivi la lettura nella tua vita. Che cosa è importante per te?",
+    "prompt": "Che posto ha la lettura nella tua vita? Racconta un libro che ti è piaciuto.",
     "topic": "la lettura",
     "level": "A2",
     "curated": true,
@@ -3920,7 +3920,7 @@
   },
   {
     "id": "it:speaking:a2g17",
-    "prompt": "Alcune persone pensano che i mezzi pubblici sia troppo importante oggi. Cosa ne pensi?",
+    "prompt": "Molte persone usano i mezzi pubblici ogni giorno. Qual è il vantaggio più importante?",
     "topic": "i mezzi pubblici",
     "level": "A2",
     "curated": true,
@@ -3954,7 +3954,7 @@
   },
   {
     "id": "it:speaking:a2g19",
-    "prompt": "Immagina di parlare della raccolta differenziata con un amico. Cosa diresti, e come risponderesti alle sue domande?",
+    "prompt": "Parli di raccolta differenziata con un amico. Spiega come la fai e rispondi alle sue domande.",
     "topic": "la raccolta differenziata",
     "level": "A2",
     "curated": true,
@@ -3988,7 +3988,7 @@
   },
   {
     "id": "it:speaking:a2g21",
-    "prompt": "Fatti tre domande sui soldi per le piccole spese. Quale risposta ti sorprende di più?",
+    "prompt": "Pensa a tre domande da fare a un amico sui soldi per le piccole spese. Cosa ti sorprende?",
     "topic": "i soldi per le piccole spese",
     "level": "A2",
     "curated": true,
@@ -4005,7 +4005,7 @@
   },
   {
     "id": "it:speaking:a2g22",
-    "prompt": "Organizza un'attività legata alla casa. Cosa farai prima, e di cosa avrai bisogno?",
+    "prompt": "Devi sistemare una stanza di casa. Racconta cosa fai prima e cosa ti serve.",
     "topic": "la casa",
     "level": "A2",
     "curated": true,
@@ -4022,7 +4022,7 @@
   },
   {
     "id": "it:speaking:a2g23",
-    "prompt": "Presenta i vicini per un minuto. Quali sono i tuoi tre punti principali?",
+    "prompt": "Presenta i tuoi vicini in un minuto. Quali sono le tre cose più importanti da dire?",
     "topic": "i vicini",
     "level": "A2",
     "curated": true,
@@ -4124,7 +4124,7 @@
   },
   {
     "id": "it:speaking:a2g29",
-    "prompt": "Alcune persone pensano che l'esercizio fisico sia troppo importante oggi. Cosa ne pensi?",
+    "prompt": "Perché alcune persone fanno esercizio ogni giorno e altre no? Cosa pensi?",
     "topic": "l'esercizio fisico",
     "level": "A2",
     "curated": true,
@@ -4158,7 +4158,7 @@
   },
   {
     "id": "it:speaking:a2g31",
-    "prompt": "Immagina di parlare di aiutare gli altri con un amico. Cosa diresti, e come risponderesti alle sue domande?",
+    "prompt": "Parli con un amico di come aiutare gli altri. Racconta cosa fai tu e rispondi alle sue domande.",
     "topic": "aiutare gli altri",
     "level": "A2",
     "curated": true,
@@ -4192,7 +4192,7 @@
   },
   {
     "id": "it:speaking:a2g33",
-    "prompt": "Fatti tre domande sulla tecnologia. Quale risposta ti sorprende di più?",
+    "prompt": "Pensa a tre domande da fare a un amico sull'uso della tecnologia. Quale risposta ti incuriosisce?",
     "topic": "la tecnologia",
     "level": "A2",
     "curated": true,
@@ -4209,7 +4209,7 @@
   },
   {
     "id": "it:speaking:a2g34",
-    "prompt": "Organizza un'attività legata a una festa locale. Cosa farai prima, e di cosa avrai bisogno?",
+    "prompt": "Devi organizzare una festa del quartiere. Dimmi i primi passi e cosa ti serve.",
     "topic": "una festa locale",
     "level": "A2",
     "curated": true,
@@ -4226,7 +4226,7 @@
   },
   {
     "id": "it:speaking:a2g35",
-    "prompt": "Presenta i viaggi per un minuto. Quali sono i tuoi tre punti principali?",
+    "prompt": "Racconta il viaggio che ti è piaciuto di più in un minuto. Quali sono i tre punti principali?",
     "topic": "i viaggi",
     "level": "A2",
     "curated": true,
@@ -4277,7 +4277,7 @@
   },
   {
     "id": "it:speaking:a2g38",
-    "prompt": "Quali sono le ragioni delle stagioni? Quale è la più importante?",
+    "prompt": "Perché le stagioni cambiano le nostre abitudini? Qual è l'effetto più importante?",
     "topic": "le stagioni",
     "level": "A2",
     "curated": true,
@@ -4294,7 +4294,7 @@
   },
   {
     "id": "it:speaking:a2g39",
-    "prompt": "Descrivi gli studi nella tua vita. Che cosa è importante per te?",
+    "prompt": "Che posto hanno gli studi nella tua vita? Racconta cosa studi o hai studiato.",
     "topic": "gli studi",
     "level": "A2",
     "curated": true,
