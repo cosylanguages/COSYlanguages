@@ -156,9 +156,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Was ist Ihre Meinung?",
+      "Was halten Sie davon?",
       "Was empfehlen Sie?",
-      "Welche Frage stellen Sie?"
+      "Welche Frage würden Sie stellen?"
     ]
   },
   {
@@ -204,7 +204,7 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Welche Änderung regen Sie an?",
       "Was möchten Sie genauer wissen?"
     ]
@@ -228,7 +228,7 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Was schlagen Sie vor?",
       "Welche Rückfrage haben Sie?"
     ]
@@ -252,7 +252,7 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Welche Lösung schlagen Sie vor?",
       "Was würden Sie nachfragen?"
     ]
@@ -276,9 +276,9 @@
       "Sie haben die Nachricht höflich begonnen und beendet."
     ],
     "follow_ups": [
-      "Was ist Ihre Meinung?",
+      "Wie ist Ihre Meinung dazu?",
       "Was empfehlen Sie?",
-      "Welche Frage stellen Sie?"
+      "Was möchten Sie fragen?"
     ]
   },
   {
@@ -300,7 +300,7 @@
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
     ],
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welche Änderung regen Sie an?",
       "Was möchten Sie genauer wissen?"
     ]
@@ -324,7 +324,7 @@
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welches Argument entwickeln Sie?",
       "Welchen Einwand beantworten Sie?"
     ]
@@ -372,7 +372,7 @@
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Was schlagen Sie vor?",
       "Welche Rückfrage haben Sie?"
     ]
@@ -420,7 +420,7 @@
       "Sie haben Konnektoren wie jedoch, deshalb und außerdem verwendet."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welches Argument entwickeln Sie?",
       "Welchen Einwand beantworten Sie?"
     ]
@@ -468,7 +468,7 @@
       "Register und Ton bleiben durchgehend konstant."
     ],
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welche Lösung schlagen Sie vor?",
       "Was würden Sie nachfragen?"
     ]
@@ -564,7 +564,7 @@
       "Register und Ton bleiben durchgehend konstant."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welches Argument entwickeln Sie?",
       "Welchen Einwand beantworten Sie?"
     ]
@@ -1025,7 +1025,7 @@
     ],
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Ernährung?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -1072,7 +1072,7 @@
     "follow_ups": [
       "Mögen Sie das Thema Familie?",
       "Warum?",
-      "Was mögen Sie nicht?"
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -1163,8 +1163,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Ausbildung?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Warum ist das so?",
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -1186,7 +1186,7 @@
     ],
     "follow_ups": [
       "Warum schreiben Sie zum Thema Studium?",
-      "Welche Frage stellen Sie?",
+      "Was möchten Sie fragen?",
       "Was erwarten Sie?"
     ]
   },
@@ -1232,7 +1232,7 @@
     ],
     "follow_ups": [
       "Wer ist in der Szene zum Thema Wohnung?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Szene?"
     ]
   },
@@ -1301,7 +1301,7 @@
     ],
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Umwelt?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -1347,8 +1347,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Klima?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Was macht das für Sie wichtig?",
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -1439,8 +1439,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Verkehr?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Warum ist das so?",
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -1462,7 +1462,7 @@
     ],
     "follow_ups": [
       "Warum schreiben Sie zum Thema Technik?",
-      "Welche Frage stellen Sie?",
+      "Welche Frage würden Sie stellen?",
       "Was erwarten Sie?"
     ]
   },
@@ -1508,7 +1508,7 @@
     ],
     "follow_ups": [
       "Wer ist in der Szene zum Thema sozialen Medien?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Szene?"
     ]
   },
@@ -1577,7 +1577,7 @@
     ],
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Kino?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -1623,8 +1623,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Lesen?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Warum ist das so?",
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -1715,8 +1715,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Kochen?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Was macht das für Sie wichtig?",
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -1738,7 +1738,7 @@
     ],
     "follow_ups": [
       "Warum schreiben Sie zum Thema Kleidung?",
-      "Welche Frage stellen Sie?",
+      "Was möchten Sie fragen?",
       "Was erwarten Sie?"
     ]
   },
@@ -1784,7 +1784,7 @@
     ],
     "follow_ups": [
       "Wer ist in der Szene zum Thema Freizeit?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Szene?"
     ]
   },
@@ -1853,7 +1853,7 @@
     ],
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Stress?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -1899,8 +1899,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Nachbarschaft?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Was macht das für Sie wichtig?",
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -1991,8 +1991,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Sprache?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Warum ist das so?",
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -2014,7 +2014,7 @@
     ],
     "follow_ups": [
       "Warum schreiben Sie zum Thema Migration?",
-      "Welche Frage stellen Sie?",
+      "Welche Frage würden Sie stellen?",
       "Was erwarten Sie?"
     ]
   },
@@ -2060,7 +2060,7 @@
     ],
     "follow_ups": [
       "Wer ist in der Szene zum Thema Tradition?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Szene?"
     ]
   },
@@ -2129,7 +2129,7 @@
     ],
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Glück?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -2175,8 +2175,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Ernährung?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Was macht das für Sie wichtig?",
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -2267,8 +2267,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Arbeit?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Warum ist das so?",
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -2290,7 +2290,7 @@
     ],
     "follow_ups": [
       "Warum schreiben Sie zum Thema Schule?",
-      "Welche Frage stellen Sie?",
+      "Welche Frage würden Sie stellen?",
       "Was erwarten Sie?"
     ]
   },
@@ -2336,7 +2336,7 @@
     ],
     "follow_ups": [
       "Wer ist in der Szene zum Thema Studium?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Szene?"
     ]
   },
@@ -2405,7 +2405,7 @@
     ],
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Stadt?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -2451,8 +2451,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Umwelt?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Warum ist das so?",
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -2543,8 +2543,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Urlaub?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Was macht das für Sie wichtig?",
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -2566,7 +2566,7 @@
     ],
     "follow_ups": [
       "Warum schreiben Sie zum Thema Hotel?",
-      "Welche Frage stellen Sie?",
+      "Was möchten Sie fragen?",
       "Was erwarten Sie?"
     ]
   },
@@ -2612,7 +2612,7 @@
     ],
     "follow_ups": [
       "Wer ist in der Szene zum Thema Technik?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Szene?"
     ]
   },
@@ -2681,7 +2681,7 @@
     ],
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Handy?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -2727,8 +2727,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Kino?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Warum ist das so?",
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -2819,8 +2819,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Feste?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Warum ist das so?",
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -2842,7 +2842,7 @@
     ],
     "follow_ups": [
       "Warum schreiben Sie zum Thema Essen?",
-      "Welche Frage stellen Sie?",
+      "Welche Frage würden Sie stellen?",
       "Was erwarten Sie?"
     ]
   },
@@ -2888,7 +2888,7 @@
     ],
     "follow_ups": [
       "Wer ist in der Szene zum Thema Kleidung?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Szene?"
     ]
   },
@@ -2957,7 +2957,7 @@
     ],
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Bewegung?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -3003,8 +3003,8 @@
     ],
     "follow_ups": [
       "Mögen Sie das Thema Stress?",
-      "Warum?",
-      "Was mögen Sie nicht?"
+      "Was macht das für Sie wichtig?",
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -4311,7 +4311,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Was ist Ihre Meinung?",
+      "Was halten Sie davon?",
       "Was denkt Ihr Freund?",
       "Wann sprechen Sie weiter?"
     ]
@@ -7419,7 +7419,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -7515,7 +7515,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -7611,7 +7611,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -7707,7 +7707,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -7803,7 +7803,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -7899,7 +7899,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -7995,7 +7995,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -8187,7 +8187,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -8283,7 +8283,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -8379,7 +8379,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -8475,7 +8475,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welchen Gegenbeitrag beantworten Sie?",
       "Welches Beispiel nennen Sie?"
     ]
@@ -8683,7 +8683,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welche Gegenposition gibt es?",
       "Wie begründen Sie Ihre?"
     ]
@@ -8708,7 +8708,7 @@
     "follow_ups": [
       "Welche Studiumserfahrung schildern Sie?",
       "Welche Entscheidung brauchen Sie?",
-      "Welche Frage stellen Sie?"
+      "Welche Frage würden Sie stellen?"
     ]
   },
   {
@@ -8729,7 +8729,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welches Argument stützt sie?",
       "Welche Antwort erwarten Sie?"
     ]
@@ -8959,7 +8959,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welche Position gibt es?",
       "Wie begründen Sie Ihre Verkehrsposition?"
     ]
@@ -8984,7 +8984,7 @@
     "follow_ups": [
       "Welche Technikerfahrung schildern Sie?",
       "Welche Technikentscheidung brauchen Sie?",
-      "Welche Frage stellen Sie?"
+      "Was möchten Sie fragen?"
     ]
   },
   {
@@ -9235,7 +9235,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welche Position gibt es?",
       "Wie begründen Sie Ihre Kochposition?"
     ]
@@ -9260,7 +9260,7 @@
     "follow_ups": [
       "Welche Kleidungserfahrung schildern Sie?",
       "Welche Kleidungsentscheidung brauchen Sie?",
-      "Welche Frage stellen Sie?"
+      "Was möchten Sie fragen?"
     ]
   },
   {
@@ -9511,7 +9511,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welche Position gibt es?",
       "Wie begründen Sie Ihre Sprachposition?"
     ]
@@ -9536,7 +9536,7 @@
     "follow_ups": [
       "Welche Migrationserfahrung schildern Sie?",
       "Welche Migrationsentscheidung brauchen Sie?",
-      "Welche Frage stellen Sie?"
+      "Welche Frage würden Sie stellen?"
     ]
   },
   {
@@ -10776,7 +10776,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welches Argument ist am stärksten?",
+      "Welches Argument hat das größte Gewicht?",
       "Welchen Familieneinwand nehmen Sie ernst?",
       "Wie entkräften Sie ihn?"
     ]
@@ -11052,7 +11052,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welches Argument ist am stärksten?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Welchen Klimaeinwand nehmen Sie ernst?",
       "Wie entkräften Sie den Klimaeinwand?"
     ]
@@ -11328,7 +11328,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welches Argument ist am stärksten?",
+      "Welches Argument hat das größte Gewicht?",
       "Welchen Lese-Einwand nehmen Sie ernst?",
       "Wie entkräften Sie den Lese-Einwand?"
     ]
@@ -11604,7 +11604,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welches Argument ist am stärksten?",
+      "Welches Argument hat das größte Gewicht?",
       "Welchen Nachbarschafts-Einwand nehmen Sie ernst?",
       "Wie entkräften Sie den Nachbarschafts-Einwand?"
     ]
@@ -11836,7 +11836,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Was empfehlen Sie?",
       "Was möchten Sie genauer wissen?"
     ]
@@ -11932,7 +11932,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welche Änderung regen Sie an?",
       "Welche Rückfrage haben Sie?"
     ]
@@ -12028,7 +12028,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Was schlagen Sie vor?",
       "Was würden Sie nachfragen?"
     ]
@@ -12124,9 +12124,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Was ist Ihre Meinung?",
+      "Was halten Sie davon?",
       "Welche Lösung schlagen Sie vor?",
-      "Welche Frage stellen Sie?"
+      "Was möchten Sie fragen?"
     ]
   },
   {
@@ -12220,7 +12220,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Was empfehlen Sie?",
       "Was möchten Sie genauer wissen?"
     ]
@@ -12316,7 +12316,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Welche Änderung regen Sie an?",
       "Welche Rückfrage haben Sie?"
     ]
@@ -12412,7 +12412,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Was schlagen Sie vor?",
       "Was würden Sie nachfragen?"
     ]
@@ -12508,9 +12508,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Was ist Ihre Meinung?",
+      "Wie ist Ihre Meinung dazu?",
       "Welche Lösung schlagen Sie vor?",
-      "Welche Frage stellen Sie?"
+      "Was möchten Sie fragen?"
     ]
   },
   {
@@ -12604,7 +12604,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Was empfehlen Sie?",
       "Was möchten Sie genauer wissen?"
     ]
@@ -12700,7 +12700,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Welche Änderung regen Sie an?",
       "Welche Rückfrage haben Sie?"
     ]
@@ -12796,7 +12796,7 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Was schlagen Sie vor?",
       "Was würden Sie nachfragen?"
     ]
@@ -12892,9 +12892,9 @@
       "Sie haben Verbindungswörter wie aber, deshalb und außerdem benutzt."
     ],
     "follow_ups": [
-      "Was ist Ihre Meinung?",
+      "Was halten Sie davon?",
       "Welche Lösung schlagen Sie vor?",
-      "Welche Frage stellen Sie?"
+      "Welche Frage würden Sie stellen?"
     ]
   },
   {

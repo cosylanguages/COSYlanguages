@@ -508,8 +508,8 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Wie ist Ihre Meinung dazu?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -526,7 +526,7 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -544,7 +544,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -562,7 +562,7 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -854,8 +854,8 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Was halten Sie davon?",
+      "Welches Argument hat das größte Gewicht?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -1006,7 +1006,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -1292,7 +1292,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -1429,7 +1429,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Gesundheit?",
       "Welche Idee mögen Sie?",
-      "Was mögen Sie nicht?"
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -1477,7 +1477,7 @@
     "follow_ups": [
       "Welche zwei Dinge zum Thema Familie vergleichen Sie?",
       "Welches mögen Sie?",
-      "Warum?"
+      "Warum ist das so?"
     ]
   },
   {
@@ -1492,7 +1492,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Freunde?",
-      "Warum?",
+      "Was macht das für Sie wichtig?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -1605,7 +1605,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Stadt?",
       "Welches ist Ihr Favorit?",
-      "Warum?"
+      "Warum ist das so?"
     ]
   },
   {
@@ -1621,7 +1621,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Dorf?",
       "Welche Idee mögen Sie?",
-      "Was mögen Sie nicht?"
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -1636,7 +1636,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Umwelt?",
-      "Warum?",
+      "Warum ist das so?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -1669,7 +1669,7 @@
     "follow_ups": [
       "Welche zwei Dinge zum Thema Klima vergleichen Sie?",
       "Welches mögen Sie?",
-      "Warum?"
+      "Was macht das für Sie wichtig?"
     ]
   },
   {
@@ -1684,7 +1684,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Reise?",
-      "Warum?",
+      "Was macht das für Sie wichtig?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -1700,7 +1700,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Urlaub?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -1797,7 +1797,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Handy?",
       "Welches ist Ihr Favorit?",
-      "Warum?"
+      "Warum ist das so?"
     ]
   },
   {
@@ -1813,7 +1813,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Musik?",
       "Welche Idee mögen Sie?",
-      "Was mögen Sie nicht?"
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -1828,7 +1828,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Kino?",
-      "Warum?",
+      "Was macht das für Sie wichtig?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -1861,7 +1861,7 @@
     "follow_ups": [
       "Welche zwei Dinge zum Thema Lesen vergleichen Sie?",
       "Welches mögen Sie?",
-      "Warum?"
+      "Warum ist das so?"
     ]
   },
   {
@@ -1876,7 +1876,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Kultur?",
-      "Warum?",
+      "Warum ist das so?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -1892,7 +1892,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Feste?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -1989,7 +1989,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Bewegung?",
       "Welches ist Ihr Favorit?",
-      "Warum?"
+      "Was macht das für Sie wichtig?"
     ]
   },
   {
@@ -2005,7 +2005,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Schlaf?",
       "Welche Idee mögen Sie?",
-      "Was mögen Sie nicht?"
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -2020,7 +2020,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Stress?",
-      "Warum?",
+      "Warum ist das so?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -2053,7 +2053,7 @@
     "follow_ups": [
       "Welche zwei Dinge zum Thema Nachbarschaft vergleichen Sie?",
       "Welches mögen Sie?",
-      "Warum?"
+      "Warum ist das so?"
     ]
   },
   {
@@ -2068,7 +2068,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Ehrenamt?",
-      "Warum?",
+      "Was macht das für Sie wichtig?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -2084,7 +2084,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Politik?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -2181,7 +2181,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Work-Life-Balance?",
       "Welches ist Ihr Favorit?",
-      "Warum?"
+      "Was macht das für Sie wichtig?"
     ]
   },
   {
@@ -2197,7 +2197,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Zukunft?",
       "Welche Idee mögen Sie?",
-      "Was mögen Sie nicht?"
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -2212,7 +2212,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Glück?",
-      "Warum?",
+      "Warum ist das so?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -2245,7 +2245,7 @@
     "follow_ups": [
       "Welche zwei Dinge zum Thema Ernährung vergleichen Sie?",
       "Welches mögen Sie?",
-      "Warum?"
+      "Was macht das für Sie wichtig?"
     ]
   },
   {
@@ -2260,7 +2260,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Sport?",
-      "Warum?",
+      "Was macht das für Sie wichtig?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -2276,7 +2276,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Familie?",
-      "Was machen die Personen?",
+      "Was tun die Personen gerade?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -2373,7 +2373,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Geld?",
       "Welches ist Ihr Favorit?",
-      "Warum?"
+      "Warum ist das so?"
     ]
   },
   {
@@ -2389,7 +2389,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Wohnung?",
       "Welche Idee mögen Sie?",
-      "Was mögen Sie nicht?"
+      "Was stört Sie daran?"
     ]
   },
   {
@@ -2404,7 +2404,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Stadt?",
-      "Warum?",
+      "Was macht das für Sie wichtig?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -2437,7 +2437,7 @@
     "follow_ups": [
       "Welche zwei Dinge zum Thema Umwelt vergleichen Sie?",
       "Welches mögen Sie?",
-      "Warum?"
+      "Warum ist das so?"
     ]
   },
   {
@@ -2452,7 +2452,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Wetter?",
-      "Warum?",
+      "Warum ist das so?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -2468,7 +2468,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Klima?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -2565,7 +2565,7 @@
     "follow_ups": [
       "Was gibt es zum Thema Internet?",
       "Welches ist Ihr Favorit?",
-      "Warum?"
+      "Was macht das für Sie wichtig?"
     ]
   },
   {
@@ -2581,7 +2581,7 @@
     "follow_ups": [
       "Was gibt es zum Thema sozialen Medien?",
       "Welche Idee mögen Sie?",
-      "Was mögen Sie nicht?"
+      "Was gefällt Ihnen daran nicht?"
     ]
   },
   {
@@ -2596,7 +2596,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Handy?",
-      "Warum?",
+      "Was macht das für Sie wichtig?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -2629,7 +2629,7 @@
     "follow_ups": [
       "Welche zwei Dinge zum Thema Kino vergleichen Sie?",
       "Welches mögen Sie?",
-      "Warum?"
+      "Warum ist das so?"
     ]
   },
   {
@@ -2644,7 +2644,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Mögen Sie das Thema Fernsehen?",
-      "Warum?",
+      "Was macht das für Sie wichtig?",
       "Wann ist es wichtig für Sie?"
     ]
   },
@@ -2660,7 +2660,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Wer ist in Ihrer Geschichte zum Thema Lesen?",
-      "Was machen die Personen?",
+      "Womit sind die Personen beschäftigt?",
       "Wie endet die Geschichte?"
     ]
   },
@@ -2758,7 +2758,7 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -2843,8 +2843,8 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Wie ist Ihre Meinung dazu?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -2928,7 +2928,7 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -3013,7 +3013,7 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -3098,7 +3098,7 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -3183,8 +3183,8 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Wie ist Ihre Meinung dazu?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -3268,7 +3268,7 @@
     "prep_seconds": 45,
     "speak_seconds": 90,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -5510,7 +5510,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -5561,7 +5561,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -5612,8 +5612,8 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Was halten Sie davon?",
+      "Welches Argument hat das größte Gewicht?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -5663,7 +5663,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -5714,7 +5714,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -5765,7 +5765,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -5816,8 +5816,8 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Was halten Sie davon?",
+      "Welches Argument hat das größte Gewicht?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -5867,7 +5867,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -5918,7 +5918,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -5969,7 +5969,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -6020,8 +6020,8 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Wie ist Ihre Meinung dazu?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -6071,7 +6071,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -6122,7 +6122,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -6173,7 +6173,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -6977,8 +6977,8 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Was halten Sie davon?",
+      "Welches Argument hat das größte Gewicht?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -6994,7 +6994,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -7028,7 +7028,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -7045,7 +7045,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -7079,8 +7079,8 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Wie ist Ihre Meinung dazu?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -7096,7 +7096,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -7130,7 +7130,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -7147,7 +7147,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -7181,8 +7181,8 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Wie ist Ihre Meinung dazu?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -7198,7 +7198,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -7232,7 +7232,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -7249,7 +7249,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -7283,8 +7283,8 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Was halten Sie davon?",
+      "Welches Argument hat das größte Gewicht?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -7300,7 +7300,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -7334,7 +7334,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -7351,7 +7351,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -7385,8 +7385,8 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Wie ist Ihre Meinung dazu?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -7402,7 +7402,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -7436,7 +7436,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -7453,7 +7453,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -7487,8 +7487,8 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Wie ist Ihre Meinung dazu?",
+      "Welches Argument überzeugt Sie am meisten?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -7504,7 +7504,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie betrachten Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -7538,7 +7538,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Welche Haltung nehmen Sie ein?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -7555,7 +7555,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Was halten Sie davon?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -7589,8 +7589,8 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was ist Ihre Meinung?",
-      "Welches Argument ist am stärksten?",
+      "Was halten Sie davon?",
+      "Welches Argument hat das größte Gewicht?",
       "Was würde der Gegner sagen?"
     ]
   },
@@ -7606,7 +7606,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Wie sehen Sie das?",
+      "Wie beurteilen Sie das?",
       "Welches Argument überzeugt am meisten?",
       "Wie würde die Gegenseite argumentieren?"
     ]
@@ -7640,7 +7640,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Welche Position vertreten Sie?",
+      "Auf welcher Seite stehen Sie?",
       "Worauf stützt sich Ihre Position?",
       "Welchen Einwand würden Sie hören?"
     ]
@@ -7657,7 +7657,7 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Was denken Sie darüber?",
+      "Wie denken Sie über dieses Thema?",
       "Welcher Punkt wiegt am schwersten?",
       "Was würde man dagegen vorbringen?"
     ]
@@ -8580,7 +8580,7 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Welche Frage stellen Sie?",
+      "Welche Frage würden Sie stellen?",
       "Was antworten Sie?",
       "Was hat Sie überrascht?"
     ]
@@ -8784,7 +8784,7 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Welche Frage stellen Sie?",
+      "Was möchten Sie fragen?",
       "Was antworten Sie?",
       "Was hat Sie überrascht?"
     ]
@@ -8988,7 +8988,7 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Welche Frage stellen Sie?",
+      "Welche Frage würden Sie stellen?",
       "Was antworten Sie?",
       "Was hat Sie überrascht?"
     ]

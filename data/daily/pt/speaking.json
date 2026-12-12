@@ -1477,7 +1477,7 @@
     "follow_ups": [
       "Que duas coisas da família compara?",
       "De qual gosta?",
-      "Porquê?"
+      "Porque é que diz isso?"
     ]
   },
   {
@@ -1492,7 +1492,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre os amigos?",
-      "Porquê?",
+      "Porque é importante para si?",
       "O que não gosta?"
     ]
   },
@@ -1587,7 +1587,7 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "O que é importante para si?",
+      "O que é mais importante para si?",
       "O que gosta?",
       "O que é difícil?"
     ]
@@ -1605,7 +1605,7 @@
     "follow_ups": [
       "Que coisas há sobre a cidade?",
       "Qual é a sua favorita?",
-      "Porquê?"
+      "O que o leva a pensar isso?"
     ]
   },
   {
@@ -1636,7 +1636,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Gosta do ambiente?",
-      "Porquê?",
+      "Porque é que diz isso?",
       "Quando é importante para si?"
     ]
   },
@@ -1652,8 +1652,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre o tempo?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que valoriza mais?",
+      "O que está a fazer?"
     ]
   },
   {
@@ -1669,7 +1669,7 @@
     "follow_ups": [
       "Que duas coisas do clima compara?",
       "De qual gosta?",
-      "Porquê?"
+      "Que importância tem para si?"
     ]
   },
   {
@@ -1684,8 +1684,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre as viagens?",
-      "Porquê?",
-      "O que não gosta?"
+      "O que o leva a pensar isso?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -1700,8 +1700,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -1717,7 +1717,7 @@
     "follow_ups": [
       "O que quer fazer sobre o hotel?",
       "Com quem fala?",
-      "O que precisa?"
+      "De que precisa?"
     ]
   },
   {
@@ -1748,7 +1748,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que pergunta faz primeiro?",
-      "Porque é importante?",
+      "Porque lhe importa?",
       "O que responde a outra pessoa?"
     ]
   },
@@ -1779,7 +1779,7 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "O que é importante para si?",
+      "O que é mais importante para si?",
       "O que gosta?",
       "O que é difícil?"
     ]
@@ -1797,7 +1797,7 @@
     "follow_ups": [
       "Que coisas há sobre o telemóvel?",
       "Qual é a sua favorita?",
-      "Porquê?"
+      "Porque é que diz isso?"
     ]
   },
   {
@@ -1828,7 +1828,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Gosta do cinema?",
-      "Porquê?",
+      "Que importância tem para si?",
       "Quando é importante para si?"
     ]
   },
@@ -1844,8 +1844,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre a televisão?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que é mais importante para si?",
+      "A que se dedica?"
     ]
   },
   {
@@ -1861,7 +1861,7 @@
     "follow_ups": [
       "Que duas coisas da leitura compara?",
       "De qual gosta?",
-      "Porquê?"
+      "O que o leva a pensar isso?"
     ]
   },
   {
@@ -1876,8 +1876,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre a cultura?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque é que diz isso?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -1892,8 +1892,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -1909,7 +1909,7 @@
     "follow_ups": [
       "O que quer fazer sobre a comida?",
       "Com quem fala?",
-      "O que precisa?"
+      "O que lhe faz falta?"
     ]
   },
   {
@@ -1940,7 +1940,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que pergunta faz primeiro?",
-      "Porque é importante?",
+      "O que a torna importante?",
       "O que responde a outra pessoa?"
     ]
   },
@@ -1971,7 +1971,7 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "O que é importante para si?",
+      "O que valoriza mais?",
       "O que gosta?",
       "O que é difícil?"
     ]
@@ -1989,7 +1989,7 @@
     "follow_ups": [
       "Que coisas há sobre o exercício?",
       "Qual é a sua favorita?",
-      "Porquê?"
+      "Que importância tem para si?"
     ]
   },
   {
@@ -2036,8 +2036,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre a amizade?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que valoriza mais?",
+      "O que está a fazer?"
     ]
   },
   {
@@ -2053,7 +2053,7 @@
     "follow_ups": [
       "Que duas coisas do bairro compara?",
       "De qual gosta?",
-      "Porquê?"
+      "Porque é que diz isso?"
     ]
   },
   {
@@ -2068,8 +2068,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre o voluntariado?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque lhe importa?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -2084,8 +2084,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -2101,7 +2101,7 @@
     "follow_ups": [
       "O que quer fazer sobre a educação?",
       "Com quem fala?",
-      "O que precisa?"
+      "De que precisa?"
     ]
   },
   {
@@ -2132,7 +2132,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que pergunta faz primeiro?",
-      "Porque é importante?",
+      "Porque lhe importa?",
       "O que responde a outra pessoa?"
     ]
   },
@@ -2163,7 +2163,7 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "O que é importante para si?",
+      "O que é mais importante para si?",
       "O que gosta?",
       "O que é difícil?"
     ]
@@ -2181,7 +2181,7 @@
     "follow_ups": [
       "Que coisas há sobre o equilíbrio trabalho-vida?",
       "Qual é a sua favorita?",
-      "Porquê?"
+      "O que o leva a pensar isso?"
     ]
   },
   {
@@ -2212,7 +2212,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Gosta da felicidade?",
-      "Porquê?",
+      "Porque é que diz isso?",
       "Quando é importante para si?"
     ]
   },
@@ -2228,8 +2228,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre a saúde?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que valoriza mais?",
+      "O que está a fazer?"
     ]
   },
   {
@@ -2245,7 +2245,7 @@
     "follow_ups": [
       "Que duas coisas da alimentação compara?",
       "De qual gosta?",
-      "Porquê?"
+      "Porque é importante para si?"
     ]
   },
   {
@@ -2260,8 +2260,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre o desporto?",
-      "Porquê?",
-      "O que não gosta?"
+      "O que o leva a pensar isso?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -2276,8 +2276,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -2293,7 +2293,7 @@
     "follow_ups": [
       "O que quer fazer sobre os amigos?",
       "Com quem fala?",
-      "O que precisa?"
+      "De que precisa?"
     ]
   },
   {
@@ -2324,7 +2324,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que pergunta faz primeiro?",
-      "Porque é importante?",
+      "Que importância tem para si?",
       "O que responde a outra pessoa?"
     ]
   },
@@ -2355,7 +2355,7 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "O que é importante para si?",
+      "O que é mais importante para si?",
       "O que gosta?",
       "O que é difícil?"
     ]
@@ -2373,7 +2373,7 @@
     "follow_ups": [
       "Que coisas há sobre o dinheiro?",
       "Qual é a sua favorita?",
-      "Porquê?"
+      "Porque é que diz isso?"
     ]
   },
   {
@@ -2404,7 +2404,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Gosta da cidade?",
-      "Porquê?",
+      "Porque lhe importa?",
       "Quando é importante para si?"
     ]
   },
@@ -2420,8 +2420,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre a aldeia?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que é mais importante para si?",
+      "A que se dedica?"
     ]
   },
   {
@@ -2437,7 +2437,7 @@
     "follow_ups": [
       "Que duas coisas do ambiente compara?",
       "De qual gosta?",
-      "Porquê?"
+      "O que o leva a pensar isso?"
     ]
   },
   {
@@ -2452,8 +2452,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre o tempo?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque é que diz isso?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -2468,8 +2468,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -2485,7 +2485,7 @@
     "follow_ups": [
       "O que quer fazer sobre as viagens?",
       "Com quem fala?",
-      "O que precisa?"
+      "O que lhe faz falta?"
     ]
   },
   {
@@ -2516,7 +2516,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que pergunta faz primeiro?",
-      "Porque é importante?",
+      "O que a torna importante?",
       "O que responde a outra pessoa?"
     ]
   },
@@ -2547,7 +2547,7 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "O que é importante para si?",
+      "O que valoriza mais?",
       "O que gosta?",
       "O que é difícil?"
     ]
@@ -2565,7 +2565,7 @@
     "follow_ups": [
       "Que coisas há sobre a internet?",
       "Qual é a sua favorita?",
-      "Porquê?"
+      "Que importância tem para si?"
     ]
   },
   {
@@ -2612,8 +2612,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre a música?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que é mais importante para si?",
+      "A que se dedica?"
     ]
   },
   {
@@ -2629,7 +2629,7 @@
     "follow_ups": [
       "Que duas coisas do cinema compara?",
       "De qual gosta?",
-      "Porquê?"
+      "Porque é que diz isso?"
     ]
   },
   {
@@ -2644,8 +2644,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "O que pensa sobre a televisão?",
-      "Porquê?",
-      "O que não gosta?"
+      "Que importância tem para si?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -2660,8 +2660,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -2677,7 +2677,7 @@
     "follow_ups": [
       "O que quer fazer sobre a cultura?",
       "Com quem fala?",
-      "O que precisa?"
+      "O que lhe faz falta?"
     ]
   },
   {
@@ -2708,7 +2708,7 @@
     "speak_seconds": 45,
     "follow_ups": [
       "Que pergunta faz primeiro?",
-      "Porque é importante?",
+      "O que a torna importante?",
       "O que responde a outra pessoa?"
     ]
   },
@@ -3302,7 +3302,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "O que faz?",
+      "O que está a fazer?",
       "Porque lhe faz bem?",
       "Com quem o passa?"
     ]
@@ -3546,7 +3546,7 @@
     "follow_ups": [
       "Que ideia quer experimentar?",
       "Quem se envolve?",
-      "O que precisa?"
+      "De que precisa?"
     ]
   },
   {
@@ -4043,7 +4043,7 @@
     "follow_ups": [
       "Qual é a mensagem principal?",
       "Que exemplo dará?",
-      "Porque é importante?"
+      "Porque lhe importa?"
     ]
   },
   {
@@ -4298,7 +4298,7 @@
     "follow_ups": [
       "Qual é a mensagem principal?",
       "Que exemplo dará?",
-      "Porque é importante?"
+      "O que a torna importante?"
     ]
   },
   {
@@ -4349,7 +4349,7 @@
     "follow_ups": [
       "Qual é a mensagem principal?",
       "Que exemplo dará?",
-      "Porque é importante?"
+      "Porque é importante para si?"
     ]
   },
   {
@@ -4655,7 +4655,7 @@
     "follow_ups": [
       "Qual é a mensagem principal?",
       "Que exemplo dará?",
-      "Porque é importante?"
+      "Porque lhe importa?"
     ]
   },
   {
@@ -4808,7 +4808,7 @@
     "follow_ups": [
       "Qual é a mensagem principal?",
       "Que exemplo dará?",
-      "Porque é importante?"
+      "O que a torna importante?"
     ]
   },
   {
