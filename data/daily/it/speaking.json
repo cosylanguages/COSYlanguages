@@ -5778,7 +5778,7 @@
   },
   {
     "id": "it:speaking:b2e1",
-    "prompt": "Analizza i problemi della vita professionale e spiega perché sono importanti oggi.",
+    "prompt": "Analizza due problemi del lavoro oggi, per esempio la precarietà e lo stress, e spiega quale pesa di più.",
     "topic": "la vita professionale",
     "level": "B2",
     "curated": true,
@@ -5796,7 +5796,7 @@
   },
   {
     "id": "it:speaking:b2e2",
-    "prompt": "Prendi posizione sugli studi universitari. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: l'università deve formare per il lavoro o per la vita? Rispondi a chi pensa il contrario.",
     "topic": "gli studi universitari",
     "level": "B2",
     "curated": true,
@@ -5814,7 +5814,7 @@
   },
   {
     "id": "it:speaking:b2e3",
-    "prompt": "Qual è l'impatto della salute quotidiana sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Quali conseguenze ha la salute quotidiana sulle famiglie? Quali sono più visibili?",
     "topic": "la salute quotidiana",
     "level": "B2",
     "curated": true,
@@ -5832,7 +5832,7 @@
   },
   {
     "id": "it:speaking:b2e4",
-    "prompt": "Confronta due approcci dell'alimentazione. Quale ti sembra più efficace, e perché?",
+    "prompt": "Confronta la dieta mediterranea e il cibo pronto. Quale risponde meglio alla vita di oggi?",
     "topic": "l'alimentazione",
     "level": "B2",
     "curated": true,
@@ -5868,7 +5868,7 @@
   },
   {
     "id": "it:speaking:b2e6",
-    "prompt": "Analizza i problemi dei viaggi e spiega perché sono importanti oggi.",
+    "prompt": "Analizza i problemi del turismo di massa per chi vive nei centri storici. Quale è il più urgente?",
     "topic": "i viaggi",
     "level": "B2",
     "curated": true,
@@ -5886,7 +5886,7 @@
   },
   {
     "id": "it:speaking:b2e7",
-    "prompt": "Prendi posizione sul turismo. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: il turismo può crescere senza rovinare i luoghi? Giustifica e rispondi a un'obiezione.",
     "topic": "il turismo",
     "level": "B2",
     "curated": true,
@@ -5904,7 +5904,7 @@
   },
   {
     "id": "it:speaking:b2e8",
-    "prompt": "Qual è l'impatto dell'ambiente sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Quali conseguenze ambientali sono più visibili nella tua zona? Spiega perché.",
     "topic": "l'ambiente",
     "level": "B2",
     "curated": true,
@@ -5958,7 +5958,7 @@
   },
   {
     "id": "it:speaking:b2e11",
-    "prompt": "Analizza i problemi della tecnologia e spiega perché sono importanti oggi.",
+    "prompt": "Analizza due problemi creati dalla tecnologia, per esempio la sorveglianza e la dipendenza. Quale è più grave?",
     "topic": "la tecnologia",
     "level": "B2",
     "curated": true,
@@ -5976,7 +5976,7 @@
   },
   {
     "id": "it:speaking:b2e12",
-    "prompt": "Prendi posizione sui social network. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: i social network dovrebbero essere regolati? Giustifica e rispondi a un'obiezione.",
     "topic": "i social network",
     "level": "B2",
     "curated": true,
@@ -5994,7 +5994,7 @@
   },
   {
     "id": "it:speaking:b2e13",
-    "prompt": "Qual è l'impatto della vita online sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Quali conseguenze ha la vita online sulle relazioni? Quali sono più visibili?",
     "topic": "la vita online",
     "level": "B2",
     "curated": true,
@@ -6012,7 +6012,7 @@
   },
   {
     "id": "it:speaking:b2e14",
-    "prompt": "Confronta due approcci dei media. Quale ti sembra più efficace, e perché?",
+    "prompt": "Confronta due modi di informarsi: giornali e social. Quale è più affidabile e perché?",
     "topic": "i media",
     "level": "B2",
     "curated": true,
@@ -6030,7 +6030,7 @@
   },
   {
     "id": "it:speaking:b2e15",
-    "prompt": "A quali condizioni si dovrebbe dare priorità alla cultura?",
+    "prompt": "A quali condizioni la cultura dovrebbe avere più fondi pubblici? Spiega.",
     "topic": "la cultura",
     "level": "B2",
     "curated": true,
@@ -6048,7 +6048,7 @@
   },
   {
     "id": "it:speaking:b2e16",
-    "prompt": "Analizza i problemi della musica e spiega perché sono importanti oggi.",
+    "prompt": "Analizza i problemi dell'industria musicale oggi. Quale è il più importante?",
     "topic": "la musica",
     "level": "B2",
     "curated": true,
@@ -6066,7 +6066,7 @@
   },
   {
     "id": "it:speaking:b2e17",
-    "prompt": "Prendi posizione sul cinema. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: il cinema italiano ha bisogno di più sostegno pubblico? Rispondi a un'obiezione.",
     "topic": "il cinema",
     "level": "B2",
     "curated": true,
@@ -6084,7 +6084,7 @@
   },
   {
     "id": "it:speaking:b2e18",
-    "prompt": "Qual è l'impatto della lettura sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Come cambia la lettura il modo di pensare dei giovani? Fai un esempio.",
     "topic": "la lettura",
     "level": "B2",
     "curated": true,
@@ -6138,7 +6138,7 @@
   },
   {
     "id": "it:speaking:b2e21",
-    "prompt": "Analizza i problemi della vita associativa e spiega perché sono importanti oggi.",
+    "prompt": "Analizza i problemi della vita di quartiere oggi. Quale è il più urgente?",
     "topic": "la vita associativa",
     "level": "B2",
     "curated": true,
@@ -6156,7 +6156,7 @@
   },
   {
     "id": "it:speaking:b2e22",
-    "prompt": "Prendi posizione sulla famiglia. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: le famiglie ricevono abbastanza aiuto? Giustifica e rispondi a un'obiezione.",
     "topic": "la famiglia",
     "level": "B2",
     "curated": true,
@@ -6174,7 +6174,7 @@
   },
   {
     "id": "it:speaking:b2e23",
-    "prompt": "Qual è l'impatto degli amici sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Qual è l'impatto dell'amicizia sulla salute mentale? Quali conseguenze sono più visibili?",
     "topic": "gli amici",
     "level": "B2",
     "curated": true,
@@ -6192,7 +6192,7 @@
   },
   {
     "id": "it:speaking:b2e24",
-    "prompt": "Confronta due approcci della casa. Quale ti sembra più efficace, e perché?",
+    "prompt": "Confronta due approcci alla casa: comprare e affittare. Quale è più adatto oggi?",
     "topic": "la casa",
     "level": "B2",
     "curated": true,
@@ -6210,7 +6210,7 @@
   },
   {
     "id": "it:speaking:b2e25",
-    "prompt": "A quali condizioni si dovrebbe dare priorità alla città?",
+    "prompt": "A quali condizioni si dovrebbe dare priorità ai quartieri periferici? Spiega.",
     "topic": "la città",
     "level": "B2",
     "curated": true,
@@ -6228,7 +6228,7 @@
   },
   {
     "id": "it:speaking:b2e26",
-    "prompt": "Analizza i problemi della campagna e spiega perché sono importanti oggi.",
+    "prompt": "Perché i giovani lasciano le campagne? Analizza due cause e indica la più forte.",
     "topic": "la campagna",
     "level": "B2",
     "curated": true,
@@ -6246,7 +6246,7 @@
   },
   {
     "id": "it:speaking:b2e27",
-    "prompt": "Prendi posizione sui soldi. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: l'educazione finanziaria dovrebbe essere obbligatoria a scuola? Rispondi a un'obiezione.",
     "topic": "i soldi",
     "level": "B2",
     "curated": true,
@@ -6264,7 +6264,7 @@
   },
   {
     "id": "it:speaking:b2e28",
-    "prompt": "Qual è l'impatto del lavoro sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Qual è l'impatto dello smart working sulla società? Quali conseguenze sono più visibili?",
     "topic": "il lavoro",
     "level": "B2",
     "curated": true,
@@ -6282,7 +6282,7 @@
   },
   {
     "id": "it:speaking:b2e29",
-    "prompt": "Confronta due approcci della disoccupazione. Quale ti sembra più efficace, e perché?",
+    "prompt": "Confronta due approcci alla disoccupazione giovanile. Quale è più efficace?",
     "topic": "la disoccupazione",
     "level": "B2",
     "curated": true,
@@ -6318,7 +6318,7 @@
   },
   {
     "id": "it:speaking:b2e31",
-    "prompt": "Analizza i problemi della scuola e spiega perché sono importanti oggi.",
+    "prompt": "Analizza i problemi della scuola superiore. Quale è il più urgente?",
     "topic": "la scuola",
     "level": "B2",
     "curated": true,
@@ -6336,7 +6336,7 @@
   },
   {
     "id": "it:speaking:b2e32",
-    "prompt": "Prendi posizione sulle lingue. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: una lingua straniera basta? Giustifica e rispondi a un'obiezione.",
     "topic": "le lingue",
     "level": "B2",
     "curated": true,
@@ -6354,7 +6354,7 @@
   },
   {
     "id": "it:speaking:b2e33",
-    "prompt": "Qual è l'impatto dell'immigrazione sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Qual è l'impatto dell'immigrazione sul mercato del lavoro? Quali conseguenze sono più visibili?",
     "topic": "l'immigrazione",
     "level": "B2",
     "curated": true,
@@ -6372,7 +6372,7 @@
   },
   {
     "id": "it:speaking:b2e34",
-    "prompt": "Confronta due approcci della diversità. Quale ti sembra più efficace, e perché?",
+    "prompt": "Confronta due approcci alla diversità: assimilazione e integrazione. Quale funziona meglio?",
     "topic": "la diversità",
     "level": "B2",
     "curated": true,
@@ -6408,7 +6408,7 @@
   },
   {
     "id": "it:speaking:b2e36",
-    "prompt": "Analizza i problemi delle feste e spiega perché sono importanti oggi.",
+    "prompt": "Come sono cambiate le feste locali negli ultimi anni? Fai un esempio e spiega l'effetto.",
     "topic": "le feste",
     "level": "B2",
     "curated": true,
@@ -6426,7 +6426,7 @@
   },
   {
     "id": "it:speaking:b2e37",
-    "prompt": "Prendi posizione sulla gastronomia. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: la cucina tipica va protetta o lasciata cambiare? Rispondi a un'obiezione.",
     "topic": "la gastronomia",
     "level": "B2",
     "curated": true,
@@ -6444,7 +6444,7 @@
   },
   {
     "id": "it:speaking:b2e38",
-    "prompt": "Qual è l'impatto del clima sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Qual è l'impatto del clima sull'agricoltura? Quali conseguenze sono più visibili?",
     "topic": "il clima",
     "level": "B2",
     "curated": true,
@@ -6462,7 +6462,7 @@
   },
   {
     "id": "it:speaking:b2e39",
-    "prompt": "Confronta due approcci dell'energia. Quale ti sembra più efficace, e perché?",
+    "prompt": "Confronta due approcci all'energia: nucleare e rinnovabile. Quale è più realistico?",
     "topic": "l'energia",
     "level": "B2",
     "curated": true,
@@ -6498,7 +6498,7 @@
   },
   {
     "id": "it:speaking:b2e41",
-    "prompt": "Analizza i problemi della mobilità e spiega perché sono importanti oggi.",
+    "prompt": "Quali problemi crea il traffico in città? Quale soluzione è più urgente?",
     "topic": "la mobilità",
     "level": "B2",
     "curated": true,
@@ -6516,7 +6516,7 @@
   },
   {
     "id": "it:speaking:b2e42",
-    "prompt": "Prendi posizione sul digitale. Giustifica la tua opinione e rispondi a un'obiezione.",
+    "prompt": "Prendi posizione: i dati personali sono davvero protetti? Giustifica e rispondi a un'obiezione.",
     "topic": "il digitale",
     "level": "B2",
     "curated": true,
@@ -6534,7 +6534,7 @@
   },
   {
     "id": "it:speaking:b2e43",
-    "prompt": "Qual è l'impatto della pubblicità sulla società? Quali conseguenze sono più visibili?",
+    "prompt": "Qual è l'impatto della pubblicità sui giovani? Quali conseguenze sono più visibili?",
     "topic": "la pubblicità",
     "level": "B2",
     "curated": true,
@@ -6552,7 +6552,7 @@
   },
   {
     "id": "it:speaking:b2g1",
-    "prompt": "Proponi cinque misure concrete sulla vita professionale. Quale sarebbe la più realistica, e perché?",
+    "prompt": "Proponi cinque misure per rendere il lavoro più sostenibile. Quale è la più realistica?",
     "topic": "la vita professionale",
     "level": "B2",
     "curated": true,
@@ -6586,7 +6586,7 @@
   },
   {
     "id": "it:speaking:b2g3",
-    "prompt": "Descrivi l'evoluzione della salute quotidiana nel tuo paese. Quali cambiamenti ti sembrano duraturi?",
+    "prompt": "Descrivi come è cambiata la salute quotidiana nel tuo paese. Quali cambiamenti sono duraturi?",
     "topic": "la salute quotidiana",
     "level": "B2",
     "curated": true,
@@ -6603,7 +6603,7 @@
   },
   {
     "id": "it:speaking:b2g4",
-    "prompt": "Confronta due modelli dell'alimentazione. Quale risponde meglio ai bisogni attuali, e perché?",
+    "prompt": "Confronta due modelli alimentari: locale e globale. Quale risponde meglio ai bisogni attuali?",
     "topic": "l'alimentazione",
     "level": "B2",
     "curated": true,
@@ -6637,7 +6637,7 @@
   },
   {
     "id": "it:speaking:b2g6",
-    "prompt": "Racconta un episodio legato ai viaggi che ha cambiato il tuo modo di vedere. A quale conclusione sei arrivato?",
+    "prompt": "Quale luogo ti ha sorpreso più del previsto? Racconta perché e cosa hai imparato.",
     "topic": "i viaggi",
     "level": "B2",
     "curated": true,
@@ -6654,7 +6654,7 @@
   },
   {
     "id": "it:speaking:b2g7",
-    "prompt": "Devi difendere il turismo davanti a decisori scettici. Quale argomento sviluppi per primo, e perché?",
+    "prompt": "Difendi il turismo davanti a decisori scettici. Quale argomento sviluppi per primo e perché?",
     "topic": "il turismo",
     "level": "B2",
     "curated": true,
@@ -6671,7 +6671,7 @@
   },
   {
     "id": "it:speaking:b2g8",
-    "prompt": "Progetta una soluzione realistica per l'ambiente. Quali difficoltà dovresti prevedere?",
+    "prompt": "Come ridurresti i rifiuti nel tuo quartiere? Descrivi due difficoltà e una soluzione.",
     "topic": "l'ambiente",
     "level": "B2",
     "curated": true,
@@ -6688,7 +6688,7 @@
   },
   {
     "id": "it:speaking:b2g9",
-    "prompt": "Formula tre domande critiche sulla raccolta differenziata. A quale è più difficile rispondere?",
+    "prompt": "Quali domande ti faresti sulla raccolta differenziata? Scegli quella più difficile e spiega perché.",
     "topic": "la raccolta differenziata",
     "level": "B2",
     "curated": true,
@@ -6722,7 +6722,7 @@
   },
   {
     "id": "it:speaking:b2g11",
-    "prompt": "Presenta una tesi sulla tecnologia, poi sfumala. Quali argomenti reggono meglio?",
+    "prompt": "Quale argomento sulla tecnologia ti convince di più? Spiega perché e riconosci un limite.",
     "topic": "la tecnologia",
     "level": "B2",
     "curated": true,
@@ -6756,7 +6756,7 @@
   },
   {
     "id": "it:speaking:b2g13",
-    "prompt": "Proponi cinque misure concrete sulla vita online. Quale sarebbe la più realistica, e perché?",
+    "prompt": "Proponi cinque misure per un uso più sano della vita online. Quale è la più realistica?",
     "topic": "la vita online",
     "level": "B2",
     "curated": true,
@@ -6773,7 +6773,7 @@
   },
   {
     "id": "it:speaking:b2g14",
-    "prompt": "Analizza le cause profonde dei media. Quali fattori si rafforzano a vicenda?",
+    "prompt": "Analizza le cause profonde della disinformazione. Quali fattori si rafforzano a vicenda?",
     "topic": "i media",
     "level": "B2",
     "curated": true,
@@ -6790,7 +6790,7 @@
   },
   {
     "id": "it:speaking:b2g15",
-    "prompt": "Descrivi l'evoluzione della cultura nel tuo paese. Quali cambiamenti ti sembrano duraturi?",
+    "prompt": "Descrivi come è cambiata la cultura nel tuo paese. Quali cambiamenti sono duraturi?",
     "topic": "la cultura",
     "level": "B2",
     "curated": true,
@@ -6807,7 +6807,7 @@
   },
   {
     "id": "it:speaking:b2g16",
-    "prompt": "Confronta due modelli della musica. Quale risponde meglio ai bisogni attuali, e perché?",
+    "prompt": "Confronta la musica dal vivo e quella in streaming. Quale risponde meglio ai bisogni attuali?",
     "topic": "la musica",
     "level": "B2",
     "curated": true,
@@ -6824,7 +6824,7 @@
   },
   {
     "id": "it:speaking:b2g17",
-    "prompt": "«Il cinema»: opportunità o minaccia? Difendi una posizione equilibrata.",
+    "prompt": "Il cinema è opportunità o minaccia per la cultura? Difendi una posizione equilibrata.",
     "topic": "il cinema",
     "level": "B2",
     "curated": true,
@@ -6841,7 +6841,7 @@
   },
   {
     "id": "it:speaking:b2g18",
-    "prompt": "Racconta un episodio legato alla lettura che ha cambiato il tuo modo di vedere. A quale conclusione sei arrivato?",
+    "prompt": "Racconta un libro che ha cambiato il tuo modo di vedere. A quale conclusione sei arrivato?",
     "topic": "la lettura",
     "level": "B2",
     "curated": true,
@@ -6875,7 +6875,7 @@
   },
   {
     "id": "it:speaking:b2g20",
-    "prompt": "Progetta una soluzione realistica per il volontariato. Quali difficoltà dovresti prevedere?",
+    "prompt": "Progetta una soluzione realistica per aumentare i volontari. Quali difficoltà prevedi?",
     "topic": "il volontariato",
     "level": "B2",
     "curated": true,
@@ -6892,7 +6892,7 @@
   },
   {
     "id": "it:speaking:b2g21",
-    "prompt": "Formula tre domande critiche sulla vita associativa. A quale è più difficile rispondere?",
+    "prompt": "Quali domande ti faresti sulla vita associativa? Scegli quella più difficile e spiega perché.",
     "topic": "la vita associativa",
     "level": "B2",
     "curated": true,
@@ -6909,7 +6909,7 @@
   },
   {
     "id": "it:speaking:b2g22",
-    "prompt": "Elabora un piano d'azione per la famiglia. Quali tappe sarebbero prioritarie, e perché?",
+    "prompt": "Elabora un piano per sostenere le famiglie del quartiere. Quali tappe sono prioritarie?",
     "topic": "la famiglia",
     "level": "B2",
     "curated": true,
@@ -6926,7 +6926,7 @@
   },
   {
     "id": "it:speaking:b2g23",
-    "prompt": "Presenta una tesi sugli amici, poi sfumala. Quali argomenti reggono meglio?",
+    "prompt": "Che cosa rende un'amicizia solida? Porta un esempio e riconosci un limite.",
     "topic": "gli amici",
     "level": "B2",
     "curated": true,
@@ -6943,7 +6943,7 @@
   },
   {
     "id": "it:speaking:b2g24",
-    "prompt": "Individua tre tensioni della casa. Come potrebbero essere conciliate?",
+    "prompt": "Individua tre tensioni della casa oggi. Come potrebbero essere conciliate?",
     "topic": "la casa",
     "level": "B2",
     "curated": true,
@@ -6960,7 +6960,7 @@
   },
   {
     "id": "it:speaking:b2g25",
-    "prompt": "Proponi cinque misure concrete sulla città. Quale sarebbe la più realistica, e perché?",
+    "prompt": "Come renderesti più vivibile il centro della città? Proponi due misure e scegli la più realistica.",
     "topic": "la città",
     "level": "B2",
     "curated": true,
@@ -6977,7 +6977,7 @@
   },
   {
     "id": "it:speaking:b2g26",
-    "prompt": "Analizza le cause profonde della campagna. Quali fattori si rafforzano a vicenda?",
+    "prompt": "Analizza le cause profonde dello spopolamento. Quali fattori si rafforzano a vicenda?",
     "topic": "la campagna",
     "level": "B2",
     "curated": true,
@@ -6994,7 +6994,7 @@
   },
   {
     "id": "it:speaking:b2g27",
-    "prompt": "Descrivi l'evoluzione dei soldi nel tuo paese. Quali cambiamenti ti sembrano duraturi?",
+    "prompt": "Come sono cambiate le abitudini di spesa nel tuo paese? Fai un esempio.",
     "topic": "i soldi",
     "level": "B2",
     "curated": true,
@@ -7011,7 +7011,7 @@
   },
   {
     "id": "it:speaking:b2g28",
-    "prompt": "Confronta due modelli del lavoro. Quale risponde meglio ai bisogni attuali, e perché?",
+    "prompt": "Confronta il lavoro in presenza e da remoto. Quale risponde meglio ai bisogni attuali?",
     "topic": "il lavoro",
     "level": "B2",
     "curated": true,
@@ -7045,7 +7045,7 @@
   },
   {
     "id": "it:speaking:b2g30",
-    "prompt": "Racconta un episodio legato alla formazione che ha cambiato il tuo modo di vedere. A quale conclusione sei arrivato?",
+    "prompt": "Quale formazione ti è servita davvero? Racconta un esempio e spiega perché.",
     "topic": "la formazione",
     "level": "B2",
     "curated": true,
@@ -7062,7 +7062,7 @@
   },
   {
     "id": "it:speaking:b2g31",
-    "prompt": "Devi difendere la scuola davanti a decisori scettici. Quale argomento sviluppi per primo, e perché?",
+    "prompt": "Perché la scuola pubblica merita più fondi? Porta due argomenti e riconosci un'obiezione.",
     "topic": "la scuola",
     "level": "B2",
     "curated": true,
@@ -7079,7 +7079,7 @@
   },
   {
     "id": "it:speaking:b2g32",
-    "prompt": "Progetta una soluzione realistica per le lingue. Quali difficoltà dovresti prevedere?",
+    "prompt": "Progetta una soluzione realistica per migliorare l'apprendimento delle lingue. Quali difficoltà prevedi?",
     "topic": "le lingue",
     "level": "B2",
     "curated": true,
@@ -7096,7 +7096,7 @@
   },
   {
     "id": "it:speaking:b2g33",
-    "prompt": "Formula tre domande critiche sull'immigrazione. A quale è più difficile rispondere?",
+    "prompt": "Quali domande ti faresti sull'immigrazione? Scegli quella più difficile e spiega perché.",
     "topic": "l'immigrazione",
     "level": "B2",
     "curated": true,
@@ -7113,7 +7113,7 @@
   },
   {
     "id": "it:speaking:b2g34",
-    "prompt": "Elabora un piano d'azione per la diversità. Quali tappe sarebbero prioritarie, e perché?",
+    "prompt": "Elabora un piano per un evento sulla diversità. Quali tappe sono prioritarie?",
     "topic": "la diversità",
     "level": "B2",
     "curated": true,
@@ -7147,7 +7147,7 @@
   },
   {
     "id": "it:speaking:b2g36",
-    "prompt": "Individua tre tensioni delle feste. Come potrebbero essere conciliate?",
+    "prompt": "Individua tre tensioni delle feste locali. Come potrebbero essere conciliate?",
     "topic": "le feste",
     "level": "B2",
     "curated": true,
@@ -7164,7 +7164,7 @@
   },
   {
     "id": "it:speaking:b2g37",
-    "prompt": "Proponi cinque misure concrete sulla gastronomia. Quale sarebbe la più realistica, e perché?",
+    "prompt": "Come valorizzeresti un piatto tipico della tua zona? Proponi due azioni e scegli la più realistica.",
     "topic": "la gastronomia",
     "level": "B2",
     "curated": true,
@@ -7181,7 +7181,7 @@
   },
   {
     "id": "it:speaking:b2g38",
-    "prompt": "Analizza le cause profonde del clima. Quali fattori si rafforzano a vicenda?",
+    "prompt": "Perché gli eventi climatici estremi sono più frequenti? Spiega due cause e la loro relazione.",
     "topic": "il clima",
     "level": "B2",
     "curated": true,
@@ -7198,7 +7198,7 @@
   },
   {
     "id": "it:speaking:b2g39",
-    "prompt": "Descrivi l'evoluzione dell'energia nel tuo paese. Quali cambiamenti ti sembrano duraturi?",
+    "prompt": "Descrivi come è cambiato il rapporto con l'energia nel tuo paese. Quali cambiamenti sono duraturi?",
     "topic": "l'energia",
     "level": "B2",
     "curated": true,
@@ -7215,7 +7215,7 @@
   },
   {
     "id": "it:speaking:b2g40",
-    "prompt": "Confronta due modelli dell'inquinamento. Quale risponde meglio ai bisogni attuali, e perché?",
+    "prompt": "Confronta due modelli di mobilità pulita. Quale risponde meglio ai bisogni attuali?",
     "topic": "l'inquinamento",
     "level": "B2",
     "curated": true,
@@ -7232,7 +7232,7 @@
   },
   {
     "id": "it:speaking:b2g41",
-    "prompt": "«La mobilità»: opportunità o minaccia? Difendi una posizione equilibrata.",
+    "prompt": "La mobilità è opportunità o minaccia? Difendi una posizione equilibrata.",
     "topic": "la mobilità",
     "level": "B2",
     "curated": true,
@@ -7249,7 +7249,7 @@
   },
   {
     "id": "it:speaking:b2g42",
-    "prompt": "Racconta un episodio legato al digitale che ha cambiato il tuo modo di vedere. A quale conclusione sei arrivato?",
+    "prompt": "Racconta un'esperienza digitale che ha cambiato il tuo modo di vedere. A quale conclusione sei arrivato?",
     "topic": "il digitale",
     "level": "B2",
     "curated": true,
@@ -7266,7 +7266,7 @@
   },
   {
     "id": "it:speaking:b2g43",
-    "prompt": "Devi difendere la pubblicità davanti a decisori scettici. Quale argomento sviluppi per primo, e perché?",
+    "prompt": "Difendi la pubblicità davanti a decisori scettici. Quale argomento sviluppi per primo?",
     "topic": "la pubblicità",
     "level": "B2",
     "curated": true,
@@ -7283,7 +7283,7 @@
   },
   {
     "id": "it:speaking:b2g44",
-    "prompt": "Progetta una soluzione realistica per il consumo. Quali difficoltà dovresti prevedere?",
+    "prompt": "Progetta una soluzione realistica per ridurre il consumo. Quali difficoltà prevedi?",
     "topic": "il consumo",
     "level": "B2",
     "curated": true,
@@ -7300,7 +7300,7 @@
   },
   {
     "id": "it:speaking:b2g45",
-    "prompt": "Formula tre domande critiche sul tempo libero. A quale è più difficile rispondere?",
+    "prompt": "Quali domande ti faresti sul tempo libero? Scegli quella più difficile e spiega perché.",
     "topic": "il tempo libero",
     "level": "B2",
     "curated": true,
