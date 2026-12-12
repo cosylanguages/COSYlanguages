@@ -1869,7 +1869,7 @@
   },
   {
     "id": "en:speaking:g20",
-    "prompt": "Talk about your last birthday. What did you do? Who was there? What did you eat?",
+    "prompt": "Talk about your last birthday. What did you do, who was there, and what would you do differently next time?",
     "topic": "Tell a story",
     "level": "A2",
     "curated": true,
@@ -1879,9 +1879,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Was it a happy day?",
-      "What present did you like best?",
-      "What will you do next year?"
+      "What did you do?",
+      "Who was there?",
+      "What would you do differently?"
     ]
   },
   {
@@ -1937,7 +1937,7 @@
   },
   {
     "id": "en:speaking:g21",
-    "prompt": "Describe your favourite shop. What does it sell? Who do you go there with? Why do you like it?",
+    "prompt": "Describe your favourite shop. What does it sell, who do you go there with, and what would you change about it?",
     "topic": "Describe a place",
     "level": "A2",
     "curated": true,
@@ -1947,9 +1947,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Is it expensive?",
-      "What did you buy there last time?",
-      "Would you work in a shop like that?"
+      "What does it sell?",
+      "Who do you go with?",
+      "What would you change?"
     ]
   },
   {
@@ -3433,7 +3433,7 @@
   },
   {
     "id": "en:speaking:x3",
-    "prompt": "Describe your favourite meal. What is in it?",
+    "prompt": "Describe a meal you would cook for a friend. What would you make, and why would it suit them?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3443,9 +3443,9 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which ingredient makes it special?",
-      "When do you eat it?",
-      "Would you make it for a friend?"
+      "What would you make?",
+      "Why would it suit your friend?",
+      "What would you serve with it?"
     ]
   },
   {
@@ -3586,7 +3586,7 @@
   },
   {
     "id": "en:speaking:x12",
-    "prompt": "Describe your phone. What do you use it for?",
+    "prompt": "Describe your phone. What do you use it for, and what would you do if you lost it for a day?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3596,9 +3596,9 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "How long have you had it?",
-      "What app do you use most?",
-      "What would you miss most if you changed phones?"
+      "What do you use it for?",
+      "What would you miss most?",
+      "What would you do without it?"
     ]
   },
   {
@@ -3892,7 +3892,7 @@
   },
   {
     "id": "en:speaking:x30",
-    "prompt": "Talk about a city you want to visit.",
+    "prompt": "Talk about a city you want to visit. What would you do there, and what might surprise you?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3902,8 +3902,8 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Why do you want to go?",
-      "What would you see?",
+      "What would you do there?",
+      "What might surprise you?",
       "Who would you go with?"
     ]
   },
@@ -4246,7 +4246,7 @@
   },
   {
     "id": "en:speaking:gx78",
-    "prompt": "Describe your street. What can you see and hear there?",
+    "prompt": "Describe your street. What can you see and hear there, and what would you change?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4255,9 +4255,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "What is your favourite building?",
-      "What changes at night?",
-      "Who lives nearby?"
+      "What can you see?",
+      "What can you hear?",
+      "What would you change?"
     ]
   },
   {
@@ -4278,7 +4278,7 @@
   },
   {
     "id": "en:speaking:gx80",
-    "prompt": "Describe a café you like. What does it look like and what do people do there?",
+    "prompt": "Describe a café you like. What makes it a good place to meet friends, and what would you change?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4287,9 +4287,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "What do you order?",
-      "When is it busy?",
-      "Why do you go there?"
+      "What makes it good for meeting friends?",
+      "What would you change?",
+      "Who would you take there?"
     ]
   },
   {
@@ -4486,7 +4486,7 @@
   },
   {
     "id": "en:speaking:gx93",
-    "prompt": "Name ten things you can find in a kitchen. Which do you use every day?",
+    "prompt": "Name ten things you can find in a kitchen. Which three would you miss most if you moved house, and why?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4495,9 +4495,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Which is the most useful?",
-      "Which is dangerous for children?",
-      "What is missing from your kitchen?"
+      "Which three would you miss most?",
+      "Why?",
+      "What would you take with you?"
     ]
   },
   {
@@ -4784,7 +4784,7 @@
   },
   {
     "id": "en:speaking:b2e4",
-    "prompt": "Compare living in a city centre with living in the countryside. Which suits you better?",
+    "prompt": "Some people thrive in city centres, others need the countryside. Which environment would you choose for the next ten years, and why?",
     "topic": "city and countryside living",
     "level": "B2",
     "curated": true,
@@ -4795,9 +4795,9 @@
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which daily routines would be easier in the city centre, and which would be easier in the countryside?",
-      "What would you miss most if you moved to the other place?",
-      "How might your choice change as you get older?"
+      "Which environment would you choose?",
+      "What would you miss about the other?",
+      "How might your choice change over time?"
     ]
   },
   {
@@ -4944,16 +4944,16 @@
   },
   {
     "id": "en:speaking:b1g3",
-    "prompt": "Tell the story of a time you tried a new food. What happened?",
+    "prompt": "Tell the story of a time you tried a new food. What surprised you, and would you eat it again?",
     "topic": "trying a new food",
     "level": "B1",
     "curated": true,
     "track": "general",
     "activity": "narrate",
     "follow_ups": [
-      "Which point about trying a new food should come first?",
-      "What example could you add about trying a new food?",
-      "What would a listener ask about trying a new food?"
+      "What did you try?",
+      "What surprised you?",
+      "Would you eat it again?"
     ],
     "task": "Tell a short personal story",
     "prep_seconds": 60,
@@ -5012,16 +5012,16 @@
   },
   {
     "id": "en:speaking:b1g7",
-    "prompt": "Compare two ways of travelling around your town. Which is better, and why?",
+    "prompt": "Compare two ways of travelling around your town. Which is better for the environment, and which is better for daily life?",
     "topic": "two ways of travelling around town",
     "level": "B1",
     "curated": true,
     "track": "general",
     "activity": "compare",
     "follow_ups": [
-      "Which point about two ways of travelling around town should come first?",
-      "What example could you add about two ways of travelling around town?",
-      "What would a listener ask about two ways of travelling around town?"
+      "Which is better for the environment?",
+      "Which is better for daily life?",
+      "Which do you choose?"
     ],
     "task": "Compare two choices",
     "prep_seconds": 60,
@@ -5063,16 +5063,16 @@
   },
   {
     "id": "en:speaking:b1g10",
-    "prompt": "Present a useful app or website to a group. What does it do, and who is it for?",
+    "prompt": "Present a useful app or website to a group. What problem does it solve, and who would benefit most?",
     "topic": "a useful app or website",
     "level": "B1",
     "curated": true,
     "track": "general",
     "activity": "present",
     "follow_ups": [
-      "Which point about a useful app or website should come first?",
-      "What example could you add about a useful app or website?",
-      "What would a listener ask about a useful app or website?"
+      "What problem does it solve?",
+      "Who would benefit most?",
+      "What is its main limitation?"
     ],
     "task": "Present an idea to a group",
     "prep_seconds": 60,
@@ -5318,7 +5318,7 @@
   },
   {
     "id": "en:speaking:b1e15",
-    "prompt": "Talk about a film you liked. What was it about, and why would you recommend it?",
+    "prompt": "Talk about a film you liked. What made it memorable, and what would you say to someone who disliked it?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5328,14 +5328,14 @@
     "prep_seconds": 30,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the film about?",
-      "Which part did you like best, and why?",
-      "Who would you recommend it to, and why?"
+      "What made it memorable?",
+      "Why might someone dislike it?",
+      "How would you answer them?"
     ]
   },
   {
     "id": "en:speaking:b1e16",
-    "prompt": "Describe a place you would like to visit. What would you do there?",
+    "prompt": "Describe a place you would like to visit. What attracts you, and what would you want to understand about it?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5345,9 +5345,9 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Where is the place, and why do you want to visit it?",
-      "What would you do first when you arrive?",
-      "Who would you take with you, and why?"
+      "What attracts you?",
+      "What would you want to understand?",
+      "What would you do there?"
     ]
   },
   {
@@ -5454,7 +5454,7 @@
   },
   {
     "id": "en:speaking:b1e23",
-    "prompt": "Talk about a sport you like. Do you play it or watch it? Why?",
+    "prompt": "Talk about a sport you like. How did you become interested in it, and what does it give you?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5464,9 +5464,9 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which sport do you like, and do you play or watch it?",
-      "How many times a week do you play or watch it?",
-      "Why would you recommend it to a friend?"
+      "How did you become interested?",
+      "What does it give you?",
+      "Would you recommend it?"
     ]
   },
   {
@@ -5488,7 +5488,7 @@
   },
   {
     "id": "en:speaking:b1e25",
-    "prompt": "Talk about a book you have read. What was it about, and what did you think of it?",
+    "prompt": "Talk about a book you have read. What idea stayed with you, and who would you recommend it to?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5498,9 +5498,9 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "What is the book about?",
-      "Which chapter or scene stayed with you, and why?",
-      "Would you recommend it, and to whom?"
+      "What idea stayed with you?",
+      "Who would you recommend it to?",
+      "Why?"
     ]
   },
   {
@@ -5590,7 +5590,7 @@
   },
   {
     "id": "en:speaking:b1e31",
-    "prompt": "Talk about saving money. What do you save for, and how do you do it?",
+    "prompt": "Talk about saving money. What are you saving for, and what sacrifice does it require?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5600,9 +5600,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What do you save money for?",
-      "How do you save it?",
-      "What advice would you give someone who finds saving difficult?"
+      "What are you saving for?",
+      "What sacrifice does it require?",
+      "Is it worth it?"
     ]
   },
   {
@@ -5658,7 +5658,7 @@
   },
   {
     "id": "en:speaking:b1e35",
-    "prompt": "Talk about your plans for next year. What do you hope to do?",
+    "prompt": "Talk about your plans for next year. What do you hope to achieve, and what could get in the way?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5668,9 +5668,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What do you hope to do next year?",
-      "What is the first step you need to take?",
-      "Who or what could help you?"
+      "What do you hope to achieve?",
+      "What could get in the way?",
+      "What is your first step?"
     ]
   },
   {
@@ -5860,7 +5860,7 @@
   },
   {
     "id": "en:speaking:b1g13",
-    "prompt": "Describe a shop or market you know well. What can you buy there, and why do you go?",
+    "prompt": "Describe a shop or market you know well. What makes it different from other places, and why do you keep going back?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5869,9 +5869,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "What can you buy there that is hard to find elsewhere?",
-      "How often do you go, and who do you go with?",
-      "What would make the shop or market better?"
+      "What makes it different?",
+      "Why do you go back?",
+      "What would you change?"
     ]
   },
   {
@@ -6244,7 +6244,7 @@
   },
   {
     "id": "en:speaking:b1g37",
-    "prompt": "Describe a meal you often make. What ingredients do you use, and why do you like it?",
+    "prompt": "Describe a meal you often make. Where did the recipe come from, and what do you change when you cook it?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6253,9 +6253,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "What ingredients do you always use?",
-      "How long does it take to make?",
-      "What would you change about the recipe?"
+      "Where did the recipe come from?",
+      "What do you change?",
+      "Who do you cook it for?"
     ]
   },
   {
@@ -6405,7 +6405,7 @@
   },
   {
     "id": "en:speaking:b2e12",
-    "prompt": "Some people believe university education should be free. What is your view?",
+    "prompt": "Some people believe university education should be free. What is your view, and who should pay for it?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6415,9 +6415,9 @@
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Who should pay for university if students do not, and why?",
-      "What would change if university were free for everyone?",
-      "Which courses should receive public money first?"
+      "What is your view?",
+      "Who should pay?",
+      "Why?"
     ]
   },
   {
@@ -6745,7 +6745,7 @@
   },
   {
     "id": "en:speaking:b2e32",
-    "prompt": "Some people say it is better to rent than buy a home. What is your opinion?",
+    "prompt": "Some people say it is better to rent than buy a home. What is your opinion, and what would change your mind?",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6755,9 +6755,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What are the main costs of renting that buyers do not have?",
-      "How does the choice depend on a person's age or job?",
-      "What advice would you give someone deciding for the first time?"
+      "What is your opinion?",
+      "What would change your mind?",
+      "Why?"
     ]
   },
   {
@@ -6812,7 +6812,7 @@
   },
   {
     "id": "en:speaking:b2g12",
-    "prompt": "What are the main reasons people change careers later in life? Which reason is most powerful?",
+    "prompt": "What are the main reasons people change careers later in life? Which reason is most powerful, and which is most often overlooked?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6821,9 +6821,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which reason for changing careers is most common, and why?",
-      "What makes a later career change harder?",
-      "How could employers support older career changers?"
+      "Which reason is most powerful?",
+      "Which is most overlooked?",
+      "Why?"
     ]
   },
   {
@@ -6860,7 +6860,7 @@
   },
   {
     "id": "en:speaking:b2g15",
-    "prompt": "Some people believe everyone should do unpaid work for their community. What is your view?",
+    "prompt": "Some people believe everyone should do unpaid work for their community. What is your view, and what obligation should be limited?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6869,14 +6869,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What would society gain from compulsory community work?",
-      "Why might it be unfair to some people?",
-      "What would you propose instead?"
+      "What is your view?",
+      "What obligation should be limited?",
+      "Why?"
     ]
   },
   {
     "id": "en:speaking:b2g16",
-    "prompt": "Tell the story of a time you had to defend a decision you made. What happened, and what did you learn?",
+    "prompt": "Tell the story of a time you had to defend a decision you made. What was the strongest criticism, and how did you answer it?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6885,8 +6885,8 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What decision did you have to defend?",
-      "What was the strongest criticism you faced?",
+      "What decision did you defend?",
+      "What was the strongest criticism?",
       "How did you answer it?"
     ]
   },
@@ -6972,7 +6972,7 @@
   },
   {
     "id": "en:speaking:b2g22",
-    "prompt": "Identify three assumptions people make about your generation. Which one is most misleading, and why?",
+    "prompt": "What does your generation take for granted that older generations question? Give three examples and explain which one matters most.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6981,14 +6981,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption about your generation is most common?",
-      "Why is it misleading?",
-      "What would change people's minds?"
+      "Which three things do you name?",
+      "Why does your generation take them for granted?",
+      "Which one matters most?"
     ]
   },
   {
     "id": "en:speaking:b2g23",
-    "prompt": "Brainstorm five ways to make public spaces safer at night. Which would you prioritise, and why?",
+    "prompt": "Brainstorm five ways to make public spaces safer at night. Which would you prioritise, and what could go wrong?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6997,9 +6997,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which of your ideas would make the biggest difference at night?",
-      "Which idea would be cheapest to introduce?",
-      "Who should be involved in deciding?"
+      "Which would you prioritise?",
+      "What could go wrong?",
+      "How would you measure success?"
     ]
   },
   {
@@ -7276,7 +7276,7 @@
   },
   {
     "id": "en:speaking:b2g41",
-    "prompt": "Imagine you are explaining a difficult decision to a group. What would you say, and how would you answer criticism?",
+    "prompt": "Imagine you are explaining a difficult decision to a group. What would you say, how would you answer criticism, and what would you concede?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -7285,9 +7285,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What decision did you have to explain?",
-      "How would you present the reasons?",
-      "Which criticism would you answer first?"
+      "What would you say?",
+      "How would you answer criticism?",
+      "What would you concede?"
     ]
   },
   {
@@ -7308,7 +7308,7 @@
   },
   {
     "id": "en:speaking:b2g43",
-    "prompt": "Talk about a skill you want to develop. Why do you want it, and what is your next step?",
+    "prompt": "Talk about a skill you want to develop. Why do you want it, what is your next step, and what might hold you back?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -7317,9 +7317,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What skill do you want to develop, and why?",
-      "What is the clearest next step?",
-      "What would help you keep practising?"
+      "Why do you want it?",
+      "What is your next step?",
+      "What might hold you back?"
     ]
   },
   {
@@ -7340,7 +7340,7 @@
   },
   {
     "id": "en:speaking:b2g45",
-    "prompt": "Present a solution to a problem in your town. What are the three main points you would make?",
+    "prompt": "Present a solution to a problem in your town. What are the three main points you would make, and what would you need to convince people?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -7349,9 +7349,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the problem, and who does it affect?",
-      "What is your solution, and what would it cost?",
-      "How would you persuade the town to try it?"
+      "What are your three points?",
+      "What would convince people?",
+      "What is the main obstacle?"
     ]
   },
   {
@@ -9351,7 +9351,7 @@
   },
   {
     "id": "en:speaking:c2g1",
-    "prompt": "What practical steps could make people more aware of the role of luck in success? Which step would you defend first, and why?",
+    "prompt": "Propose a reform that would make people more aware of the role of luck in success. Explain what it would change, what it would cost and who would resist it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9360,9 +9360,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which response to moral luck would you defend first, and why?",
-      "How should institutions respond to moral luck?",
-      "What would a critic who rejects moral luck say?"
+      "What would the reform change?",
+      "What would it cost?",
+      "Who would resist it?"
     ]
   },
   {
@@ -9463,7 +9463,7 @@
   },
   {
     "id": "en:speaking:c2g8",
-    "prompt": "You are advising a regulator on how to make the right to be forgotten workable. What would you do first, and how would you judge success?",
+    "prompt": "You are asked to redesign the institutional rules around the right to be forgotten. What would you change first, and what would you refuse to compromise on?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9472,14 +9472,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What harm from the right to be forgotten would you reduce first?",
-      "Which trade-off does your proposal involve?",
-      "How would you judge whether it succeeded?"
+      "What would you change first?",
+      "What would you refuse to compromise on?",
+      "Why?"
     ]
   },
   {
     "id": "en:speaking:c2g9",
-    "prompt": "What three questions would you ask a policy expert about universal basic services? Which answer would expose the biggest tension?",
+    "prompt": "Formulate three questions that would expose the assumptions behind universal basic services. Which question is the most destabilising?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9488,9 +9488,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which question about universal basic services exposes a tension in your view?",
-      "Who bears the cost of universal basic services, and who benefits?",
-      "How would you answer someone who says basic services cost too much?"
+      "What assumptions do your questions target?",
+      "Which question is most destabilising?",
+      "What answer would surprise you?"
     ]
   },
   {
@@ -9511,7 +9511,7 @@
   },
   {
     "id": "en:speaking:c2g11",
-    "prompt": "Present a reasoned case for or against stricter regulation of synthetic media. What are your three strongest points, and what remains uncertain?",
+    "prompt": "Make the strongest case for stricter regulation of synthetic media, then identify the point where your own argument becomes weakest.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9520,9 +9520,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your strongest point about synthetic media?",
-      "What remains uncertain about its effects?",
-      "What would a critic who fears synthetic media censorship say?"
+      "What is your strongest point?",
+      "Where does your argument become weakest?",
+      "How would you answer that weakness?"
     ]
   },
   {
@@ -9543,7 +9543,7 @@
   },
   {
     "id": "en:speaking:c2g13",
-    "prompt": "What practical remedies could reduce the power of platform monopolies? Which would you defend first, and why?",
+    "prompt": "Propose a reform that would reduce the power of platform monopolies. Explain what it would change, what it would cost and who would resist it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9552,9 +9552,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which remedy for platform monopolies would you defend first, and why?",
-      "Which remedy would platforms resist most?",
-      "How would you answer someone who says markets self-correct?"
+      "What would the reform change?",
+      "What would it cost?",
+      "Who would resist it?"
     ]
   },
   {
@@ -9655,7 +9655,7 @@
   },
   {
     "id": "en:speaking:c2g20",
-    "prompt": "You are advising a government on how to improve public reason in political debate. What would you do first, and how would you judge success?",
+    "prompt": "You are asked to redesign the institutional rules around public reason in political debate. What would you change first, and what would you refuse to compromise on?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9664,14 +9664,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What harm from public reason would you reduce first?",
-      "Which trade-off does your public reason proposal involve?",
-      "How would you judge whether public reason improved?"
+      "What would you change first?",
+      "What would you refuse to compromise on?",
+      "Why?"
     ]
   },
   {
     "id": "en:speaking:c2g21",
-    "prompt": "What three questions would you ask a historian about the politics of memory? Which answer would expose the biggest tension?",
+    "prompt": "Formulate three questions that would expose the assumptions behind the politics of memory. Which question is the most destabilising?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9680,9 +9680,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which question about historical memory exposes a tension in your view?",
-      "Who bears the cost of public memory, and who benefits?",
-      "What would a historian say about public memory policy?"
+      "What assumptions do your questions target?",
+      "Which question is most destabilising?",
+      "What answer would surprise you?"
     ]
   },
   {
@@ -9703,7 +9703,7 @@
   },
   {
     "id": "en:speaking:c2g23",
-    "prompt": "Present a reasoned case for the public funding of art. What are your three strongest points, and what remains uncertain?",
+    "prompt": "Make the strongest case for the public funding of art, then identify the point where your own argument becomes weakest.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9712,9 +9712,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your strongest point about aesthetic value?",
-      "What remains uncertain about public funding for art?",
-      "How would you answer someone who says beauty is subjective?"
+      "What is your strongest point?",
+      "Where does your argument become weakest?",
+      "How would you answer that weakness?"
     ]
   },
   {
@@ -9735,7 +9735,7 @@
   },
   {
     "id": "en:speaking:c2g25",
-    "prompt": "What practical steps could help experts communicate uncertainty better? Which would you defend first, and why?",
+    "prompt": "Propose a reform that would help experts communicate uncertainty better. Explain what it would change, what it would cost and who would resist it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9744,9 +9744,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which response to the limits of expertise would you defend first, and why?",
-      "Which response would experts resist most?",
-      "What would a critic who distrusts expertise say about limits?"
+      "What would the reform change?",
+      "What would it cost?",
+      "Who would resist it?"
     ]
   },
   {
@@ -9847,7 +9847,7 @@
   },
   {
     "id": "en:speaking:c2g32",
-    "prompt": "You are advising a publisher on how to handle ethical problems in storytelling. What would you do first, and how would you judge success?",
+    "prompt": "You are asked to redesign the institutional rules around ethical problems in storytelling. What would you change first, and what would you refuse to compromise on?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9856,14 +9856,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What harm from the ethics of storytelling would you reduce first?",
-      "Which trade-off does your storytelling proposal involve?",
-      "How would you judge whether storytelling ethics improved?"
+      "What would you change first?",
+      "What would you refuse to compromise on?",
+      "Why?"
     ]
   },
   {
     "id": "en:speaking:c2g33",
-    "prompt": "What three questions would you ask a technology lawyer about digital sovereignty? Which answer would expose the biggest tension?",
+    "prompt": "Formulate three questions that would expose the assumptions behind digital sovereignty. Which question is the most destabilising?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9872,9 +9872,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which question about digital sovereignty exposes a tension in your view?",
-      "Who bears the cost of digital sovereignty, and who benefits?",
-      "What would a critic who favours open data borders say?"
+      "What assumptions do your questions target?",
+      "Which question is most destabilising?",
+      "What answer would surprise you?"
     ]
   },
   {
@@ -9895,7 +9895,7 @@
   },
   {
     "id": "en:speaking:c2g35",
-    "prompt": "Present a reasoned case for or against giving animals stronger legal protection. What are your three strongest points, and what remains uncertain?",
+    "prompt": "Make the strongest case for giving animals stronger legal protection, then identify the point where your own argument becomes weakest.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9904,9 +9904,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your strongest point about the moral status of animals?",
-      "What remains uncertain about animal welfare policy?",
-      "What would a critic who prioritises human needs say?"
+      "What is your strongest point?",
+      "Where does your argument become weakest?",
+      "How would you answer that weakness?"
     ]
   },
   {
@@ -9927,7 +9927,7 @@
   },
   {
     "id": "en:speaking:c2g37",
-    "prompt": "What practical changes could help people build stronger friendships in a digital age? Which would you defend first, and why?",
+    "prompt": "Propose a reform that would help people build stronger friendships in a digital age. Explain what it would change, what it would cost and who would resist it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9936,9 +9936,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which response to the future of friendship would you defend first, and why?",
-      "Which response would be hardest to put into practice?",
-      "What would a critic who sees no crisis say?"
+      "What would the reform change?",
+      "What would it cost?",
+      "Who would resist it?"
     ]
   },
   {
@@ -10039,7 +10039,7 @@
   },
   {
     "id": "en:speaking:c2g44",
-    "prompt": "You are advising a museum on how to handle a contested memory. What would you do first, and how would you judge success?",
+    "prompt": "You are asked to redesign the institutional rules around a contested memory. What would you change first, and what would you refuse to compromise on?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10048,14 +10048,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What harm from the politics of memory would you reduce first?",
-      "Which trade-off does your memory proposal involve?",
-      "How would you judge whether memory politics improved?"
+      "What would you change first?",
+      "What would you refuse to compromise on?",
+      "Why?"
     ]
   },
   {
     "id": "en:speaking:c2g45",
-    "prompt": "What three questions would you ask a historian about the idea of progress? Which answer would expose the biggest tension?",
+    "prompt": "Formulate three questions that would expose the assumptions behind the idea of progress. Which question is the most destabilising?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10064,9 +10064,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which question about the idea of progress exposes a tension in your view?",
-      "Who bears the cost of progress, and who benefits?",
-      "What would a critic who rejects the idea of progress say?"
+      "What assumptions do your questions target?",
+      "Which question is most destabilising?",
+      "What answer would surprise you?"
     ]
   }
 ]

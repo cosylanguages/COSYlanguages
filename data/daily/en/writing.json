@@ -5722,7 +5722,7 @@
   },
   {
     "id": "en:writing:b2e3",
-    "prompt": "Write a review of a book or film for a magazine. Explain what it is about and who would enjoy it.",
+    "prompt": "Write a review of a book or film for a magazine. Explain what it is about, who would enjoy it and what it does not do well.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5739,9 +5739,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which scene or chapter would you describe to show what the book or film is really like?",
-      "Which reader would get the most from it, and which reader might struggle with it?",
-      "What would make your recommendation persuasive to someone who rarely reads or watches this kind of work?"
+      "What is it about?",
+      "Who would enjoy it?",
+      "What does it not do well?"
     ]
   },
   {
@@ -6213,7 +6213,7 @@
   },
   {
     "id": "en:writing:b2g4",
-    "prompt": "Describe a person who has influenced you. Use two or three examples of what they did and explain why they matter to you.",
+    "prompt": "Describe a person who has influenced you. Choose two moments that reveal different sides of them, and explain what you owe them.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -6229,9 +6229,9 @@
       "You checked grammar, spelling and punctuation."
     ],
     "follow_ups": [
-      "Which detail about a person who has influenced you would you check first?",
-      "What could you add about a person who has influenced you to make it clearer?",
-      "What would a reader ask about a person who has influenced you?"
+      "Which two moments do you choose?",
+      "What does each reveal?",
+      "What do you owe them?"
     ]
   },
   {
@@ -7629,7 +7629,7 @@
   },
   {
     "id": "en:writing:b1g28",
-    "prompt": "Write clear instructions for making a simple meal for someone who has never cooked it.",
+    "prompt": "Write clear instructions for making a simple meal for someone who has never cooked it. Include one warning about a common mistake.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7645,9 +7645,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What ingredients does the cook need?",
-      "What is the first step, and how long does it take?",
-      "How can the cook tell the meal is ready?"
+      "What are the main steps?",
+      "What common mistake do you warn about?",
+      "How do they know it is ready?"
     ]
   },
   {
@@ -7974,7 +7974,7 @@
   },
   {
     "id": "en:writing:b1g43",
-    "prompt": "Write a message to a friend recommending a film and explaining why they would like it.",
+    "prompt": "Write a message to a friend recommending a film. Describe one scene they would enjoy and explain why.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7990,9 +7990,9 @@
       "You used linking words to connect your ideas."
     ],
     "follow_ups": [
-      "What is the film's story?",
-      "Why would your friend like it?",
-      "What should your friend know before watching it?"
+      "Which film do you recommend?",
+      "Which scene would they enjoy?",
+      "Why?"
     ]
   },
   {
@@ -8113,7 +8113,7 @@
   },
   {
     "id": "en:writing:b2e12",
-    "prompt": "Write an article for a magazine about the benefits and risks of working remotely. Give examples and a conclusion.",
+    "prompt": "Write an article that asks whether remote work is a benefit or a trap. Use two examples and avoid a simple answer.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8130,9 +8130,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which benefit of remote work is best supported by an example?",
-      "Which risk affects new employees most, and why?",
-      "What recommendation would you give a company trying remote work for the first time?"
+      "What is the benefit?",
+      "What is the trap?",
+      "What is your qualified conclusion?"
     ]
   },
   {
@@ -8353,7 +8353,7 @@
   },
   {
     "id": "en:writing:b2e22",
-    "prompt": "Write an article about how technology is changing the way people learn. Consider both opportunities and risks.",
+    "prompt": "Write an article about how technology is changing the way people learn. Consider one opportunity and one risk, and explain which worries you more.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8370,9 +8370,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which opportunity of technology in learning is best supported by an example?",
-      "Which risk affects learners most, and why?",
-      "What recommendation would you give a teacher using technology for the first time?"
+      "What is the opportunity?",
+      "What is the risk?",
+      "Which worries you more?"
     ]
   },
   {
@@ -8473,7 +8473,7 @@
   },
   {
     "id": "en:writing:b2e27",
-    "prompt": "Write an article about the importance of green spaces in cities. Use examples and make recommendations.",
+    "prompt": "Write an article arguing that green spaces should be treated as essential infrastructure. Use examples and answer one objection.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8490,9 +8490,9 @@
       "You ended with a clear conclusion or recommendation."
     ],
     "follow_ups": [
-      "Which benefit of green spaces is best supported by an example?",
-      "Which group benefits most from a new green space, and why?",
-      "Which recommendation would a city find easiest to act on?"
+      "Why are green spaces essential?",
+      "Which example supports your case?",
+      "Which objection do you answer?"
     ]
   },
   {
@@ -9064,7 +9064,7 @@
   },
   {
     "id": "en:writing:b2g20",
-    "prompt": "Write a formal message to a supplier about a delayed order. State the problem, the impact and what you need.",
+    "prompt": "Write a formal message to a supplier about a delayed order. Explain the commercial consequence and set a clear deadline for a response.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9080,14 +9080,14 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What was ordered, and how late is it?",
-      "How has the delay affected your work?",
-      "What new delivery date do you need?"
+      "What is the consequence?",
+      "What deadline do you set?",
+      "What outcome do you want?"
     ]
   },
   {
     "id": "en:writing:b2g21",
-    "prompt": "Write a short story for a literary magazine about a character who receives unexpected news at work.",
+    "prompt": "Write a short story for a literary magazine about a character who receives unexpected news at work. Do not reveal the news directly.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9103,9 +9103,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What news does the character receive?",
-      "How does the character react at first?",
-      "What does the character decide to do?"
+      "What does the character notice first?",
+      "How do others react?",
+      "What remains unsaid?"
     ]
   },
   {
@@ -9363,7 +9363,7 @@
   },
   {
     "id": "en:writing:b2g33",
-    "prompt": "Write a short scene for a writing group set in a hospital waiting room. Show two people's different reactions.",
+    "prompt": "Write a short scene set in a hospital waiting room. Show two people's different reactions without explaining what they are waiting for.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9379,9 +9379,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "What does the first person notice in the waiting room?",
-      "How does the second person react differently?",
-      "What small detail shows their different feelings?"
+      "How does the first person react?",
+      "How does the second react?",
+      "What remains unexplained?"
     ]
   },
   {
@@ -9616,7 +9616,7 @@
   },
   {
     "id": "en:writing:b2g44",
-    "prompt": "Write a formal message to a conference organiser asking to change your presentation time.",
+    "prompt": "Write a formal message to a conference organiser explaining why you need to change your presentation time, and propose two alternatives.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9632,14 +9632,14 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Which presentation are you giving, and when is it now?",
-      "Why do you need a different time?",
-      "What alternative times could you offer?"
+      "Why do you need to change?",
+      "What two alternatives do you propose?",
+      "What response do you need?"
     ]
   },
   {
     "id": "en:writing:b2g45",
-    "prompt": "Write a short story for a competition about a character who has to give a speech they did not prepare.",
+    "prompt": "Write a short story for a competition about a character who has to give a speech they did not prepare. End with a detail that changes how we read the speech.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9655,9 +9655,9 @@
       "You used a range of vocabulary and linking words."
     ],
     "follow_ups": [
-      "Why is the character unprepared?",
-      "How does the character begin the speech?",
-      "How does the audience react?"
+      "What is the speech about?",
+      "How does the character cope?",
+      "Which final detail changes the reading?"
     ]
   },
   {
