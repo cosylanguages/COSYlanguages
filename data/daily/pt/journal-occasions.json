@@ -1,135 +1,10 @@
 [
   {
-    "id": "pt:journal:occasion:monday",
+    "id": "pt:journal:occasion:monday:1",
     "occasion": "monday",
     "occasionLabel": "segunda-feira",
     "level": "all",
     "prompt": "Querido diário, hoje é segunda-feira. O que quero desta semana?",
-    "follow_ups": [
-      "O que quero guardar disto?",
-      "Como me fez sentir?",
-      "O que diria a um amigo?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:friday",
-    "occasion": "friday",
-    "occasionLabel": "sexta-feira",
-    "level": "all",
-    "prompt": "Querido diário, hoje é sexta-feira. O que correu bem esta semana, e o que quero deixar para trás?",
-    "follow_ups": [
-      "O que mudou na forma como vejo isto?",
-      "O que me surpreendeu?",
-      "O que quero experimentar a seguir?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:saturday",
-    "occasion": "saturday",
-    "occasionLabel": "sábado",
-    "level": "all",
-    "prompt": "Querido diário, hoje é sábado. O que fiz hoje, e como me sinto?",
-    "follow_ups": [
-      "Qual é a parte mais importante para mim?",
-      "Pelo que estou grato hoje?",
-      "O que aprendi sobre mim?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:sunday",
-    "occasion": "sunday",
-    "occasionLabel": "domingo",
-    "level": "all",
-    "prompt": "Querido diário, hoje é domingo. O que espero com vontade na próxima semana?",
-    "follow_ups": [
-      "O que me fez sorrir?",
-      "O que diria a alguém que sente o mesmo?",
-      "Que pequeno detalhe não quero esquecer?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:month_start",
-    "occasion": "month_start",
-    "occasionLabel": "início do mês",
-    "level": "all",
-    "prompt": "Querido diário, começa um novo mês. O que quero fazer este mês?",
-    "follow_ups": [
-      "O que faria de forma diferente?",
-      "O que estou a aprender sobre mim?",
-      "O que quero deixar ir?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:month_end",
-    "occasion": "month_end",
-    "occasionLabel": "fim do mês",
-    "level": "all",
-    "prompt": "Querido diário, o mês está a terminar. O que aprendi, e o que quero terminar?",
     "follow_ups": [
       "O que diria a um amigo?",
       "O que quero levar comigo amanhã?",
@@ -150,111 +25,11 @@
     ]
   },
   {
-    "id": "pt:journal:occasion:year_start",
-    "occasion": "year_start",
-    "occasionLabel": "início do ano",
+    "id": "pt:journal:occasion:monday:2",
+    "occasion": "monday",
+    "occasionLabel": "segunda-feira",
     "level": "all",
-    "prompt": "Querido diário, começa um novo ano. O que espero para este ano?",
-    "follow_ups": [
-      "O que quero experimentar a seguir?",
-      "Com quem poderia falar sobre isto?",
-      "O que quero mudar da próxima vez?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:year_end",
-    "occasion": "year_end",
-    "occasionLabel": "fim do ano",
-    "level": "all",
-    "prompt": "Querido diário, o ano está a terminar. O que quero recordar, e o que quero deixar para trás?",
-    "follow_ups": [
-      "O que aprendi sobre mim?",
-      "Que detalhe quero recordar?",
-      "Como é que isto se liga à minha semana?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:spring_start",
-    "occasion": "spring_start",
-    "occasionLabel": "início da primavera",
-    "level": "all",
-    "prompt": "Querido diário, começa a primavera. O que parece novo na minha vida?",
-    "follow_ups": [
-      "Que pequeno detalhe não quero esquecer?",
-      "O que faria diferente da próxima vez?",
-      "O que quero compreender melhor?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:spring_end",
-    "occasion": "spring_end",
-    "occasionLabel": "fim da primavera",
-    "level": "all",
-    "prompt": "Querido diário, a primavera está a terminar. O que gostei, e o que quero levar para o verão?",
-    "follow_ups": [
-      "O que quero deixar ir?",
-      "O que quero guardar disto?",
-      "Como me fez sentir?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:summer_start",
-    "occasion": "summer_start",
-    "occasionLabel": "início do verão",
-    "level": "all",
-    "prompt": "Querido diário, começa o verão. O que quero fazer nos dias quentes?",
+    "prompt": "Querido diário, hoje é segunda-feira. O que quero desta semana? O que diria a um amigo?",
     "follow_ups": [
       "O que diria a um amigo sobre isto?",
       "O que mudou na forma como vejo isto?",
@@ -275,111 +50,11 @@
     ]
   },
   {
-    "id": "pt:journal:occasion:summer_end",
-    "occasion": "summer_end",
-    "occasionLabel": "fim do verão",
+    "id": "pt:journal:occasion:monday:3",
+    "occasion": "monday",
+    "occasionLabel": "segunda-feira",
     "level": "all",
-    "prompt": "Querido diário, o verão está a terminar. Qual foi a melhor parte, e o que quero guardar?",
-    "follow_ups": [
-      "O que quero mudar da próxima vez?",
-      "Qual é a parte mais importante para mim?",
-      "Pelo que estou grato hoje?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:autumn_start",
-    "occasion": "autumn_start",
-    "occasionLabel": "início do outono",
-    "level": "all",
-    "prompt": "Querido diário, começa o outono. O que está a mudar à minha volta?",
-    "follow_ups": [
-      "Como é que isto se liga à minha semana?",
-      "O que me fez sorrir?",
-      "O que diria a alguém que sente o mesmo?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:autumn_end",
-    "occasion": "autumn_end",
-    "occasionLabel": "fim do outono",
-    "level": "all",
-    "prompt": "Querido diário, o outono está a terminar. Por que estou grato antes do inverno?",
-    "follow_ups": [
-      "O que quero compreender melhor?",
-      "O que faria de forma diferente?",
-      "O que estou a aprender sobre mim?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:winter_start",
-    "occasion": "winter_start",
-    "occasionLabel": "início do inverno",
-    "level": "all",
-    "prompt": "Querido diário, começa o inverno. O que quero fazer nos meses calmos?",
-    "follow_ups": [
-      "Como me fez sentir?",
-      "O que diria a um amigo?",
-      "O que quero levar comigo amanhã?"
-    ],
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "track": "journal",
-    "activity": "journal",
-    "curated": true,
-    "task": "Entrada de diário",
-    "genre": "Diário",
-    "checklist": [
-      "Escrevi na primeira pessoa.",
-      "Incluí o que aconteceu e como me senti.",
-      "Revi os tempos passados e presentes."
-    ]
-  },
-  {
-    "id": "pt:journal:occasion:winter_end",
-    "occasion": "winter_end",
-    "occasionLabel": "fim do inverno",
-    "level": "all",
-    "prompt": "Querido diário, o inverno está a terminar. O que estou pronto para deixar para trás?",
+    "prompt": "Querido diário, hoje é segunda-feira. O que quero desta semana? O que quero levar comigo amanhã?",
     "follow_ups": [
       "O que me surpreendeu?",
       "O que quero experimentar a seguir?",
@@ -400,11 +75,61 @@
     ]
   },
   {
-    "id": "pt:journal:occasion:halloween",
-    "occasion": "halloween",
-    "occasionLabel": "Halloween",
+    "id": "pt:journal:occasion:friday:1",
+    "occasion": "friday",
+    "occasionLabel": "sexta-feira",
     "level": "all",
-    "prompt": "Querido diário, hoje é Halloween. Que medo quero enfrentar, ou que memória me faz sorrir?",
+    "prompt": "Querido diário, hoje é sexta-feira. O que correu bem esta semana, e o que quero deixar para trás?",
+    "follow_ups": [
+      "O que quero experimentar a seguir?",
+      "Com quem poderia falar sobre isto?",
+      "O que quero mudar da próxima vez?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:friday:2",
+    "occasion": "friday",
+    "occasionLabel": "sexta-feira",
+    "level": "all",
+    "prompt": "Querido diário, hoje é sexta-feira. O que correu bem esta semana, e o que quero deixar para trás? O que quero mudar da próxima vez?",
+    "follow_ups": [
+      "O que quero mudar da próxima vez?",
+      "Qual é a parte mais importante para mim?",
+      "Pelo que estou grato hoje?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:friday:3",
+    "occasion": "friday",
+    "occasionLabel": "sexta-feira",
+    "level": "all",
+    "prompt": "Querido diário, hoje é sexta-feira. O que correu bem esta semana, e o que quero deixar para trás? Qual é a parte mais importante para mim?",
     "follow_ups": [
       "Pelo que estou grato hoje?",
       "O que aprendi sobre mim?",
@@ -425,11 +150,61 @@
     ]
   },
   {
-    "id": "pt:journal:occasion:christmas",
-    "occasion": "christmas",
-    "occasionLabel": "Natal",
+    "id": "pt:journal:occasion:saturday:1",
+    "occasion": "saturday",
+    "occasionLabel": "sábado",
     "level": "all",
-    "prompt": "Querido diário, hoje é Natal. A quem quero agradecer, e o que torna este dia especial?",
+    "prompt": "Querido diário, hoje é sábado. O que fiz hoje, e como me sinto?",
+    "follow_ups": [
+      "O que aprendi sobre mim?",
+      "Que detalhe quero recordar?",
+      "Como é que isto se liga à minha semana?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:saturday:2",
+    "occasion": "saturday",
+    "occasionLabel": "sábado",
+    "level": "all",
+    "prompt": "Querido diário, hoje é sábado. O que fiz hoje, e como me sinto? O que diria a alguém que sente o mesmo?",
+    "follow_ups": [
+      "Como é que isto se liga à minha semana?",
+      "O que me fez sorrir?",
+      "O que diria a alguém que sente o mesmo?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:saturday:3",
+    "occasion": "saturday",
+    "occasionLabel": "sábado",
+    "level": "all",
+    "prompt": "Querido diário, hoje é sábado. O que fiz hoje, e como me sinto? Que pequeno detalhe não quero esquecer?",
     "follow_ups": [
       "O que diria a alguém que sente o mesmo?",
       "Que pequeno detalhe não quero esquecer?",
@@ -450,11 +225,61 @@
     ]
   },
   {
-    "id": "pt:journal:occasion:valentines",
-    "occasion": "valentines",
-    "occasionLabel": "Dia dos Namorados",
+    "id": "pt:journal:occasion:sunday:1",
+    "occasion": "sunday",
+    "occasionLabel": "domingo",
     "level": "all",
-    "prompt": "Querido diário, hoje é o Dia dos Namorados. Quem ou o que amo, e como o mostro?",
+    "prompt": "Querido diário, hoje é domingo. O que espero com vontade na próxima semana?",
+    "follow_ups": [
+      "Que pequeno detalhe não quero esquecer?",
+      "O que faria diferente da próxima vez?",
+      "O que quero compreender melhor?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:sunday:2",
+    "occasion": "sunday",
+    "occasionLabel": "domingo",
+    "level": "all",
+    "prompt": "Querido diário, hoje é domingo. O que espero com vontade na próxima semana? O que quero guardar disto?",
+    "follow_ups": [
+      "O que quero compreender melhor?",
+      "O que faria de forma diferente?",
+      "O que estou a aprender sobre mim?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:sunday:3",
+    "occasion": "sunday",
+    "occasionLabel": "domingo",
+    "level": "all",
+    "prompt": "Querido diário, hoje é domingo. O que espero com vontade na próxima semana? Como me fez sentir?",
     "follow_ups": [
       "O que estou a aprender sobre mim?",
       "O que quero deixar ir?",
@@ -475,15 +300,915 @@
     ]
   },
   {
-    "id": "pt:journal:occasion:new_years_eve",
+    "id": "pt:journal:occasion:month_start:1",
+    "occasion": "month_start",
+    "occasionLabel": "início do mês",
+    "level": "all",
+    "prompt": "Querido diário, começa um novo mês. O que quero fazer este mês?",
+    "follow_ups": [
+      "O que quero deixar ir?",
+      "O que quero guardar disto?",
+      "Como me fez sentir?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:month_end:1",
+    "occasion": "month_end",
+    "occasionLabel": "fim do mês",
+    "level": "all",
+    "prompt": "Querido diário, o mês está a terminar. O que aprendi, e o que quero terminar?",
+    "follow_ups": [
+      "O que diria a um amigo sobre isto?",
+      "O que mudou na forma como vejo isto?",
+      "O que me surpreendeu?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:year_start:1",
+    "occasion": "year_start",
+    "occasionLabel": "início do ano",
+    "level": "all",
+    "prompt": "Querido diário, começa um novo ano. O que espero para este ano?",
+    "follow_ups": [
+      "O que quero mudar da próxima vez?",
+      "Qual é a parte mais importante para mim?",
+      "Pelo que estou grato hoje?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:year_end:1",
+    "occasion": "year_end",
+    "occasionLabel": "fim do ano",
+    "level": "all",
+    "prompt": "Querido diário, o ano está a terminar. O que quero recordar, e o que quero deixar para trás?",
+    "follow_ups": [
+      "Como é que isto se liga à minha semana?",
+      "O que me fez sorrir?",
+      "O que diria a alguém que sente o mesmo?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:spring_start:1",
+    "occasion": "spring_start",
+    "occasionLabel": "início da primavera",
+    "level": "all",
+    "prompt": "Querido diário, começa a primavera. O que parece novo na minha vida?",
+    "follow_ups": [
+      "O que quero compreender melhor?",
+      "O que faria de forma diferente?",
+      "O que estou a aprender sobre mim?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:spring_start:2",
+    "occasion": "spring_start",
+    "occasionLabel": "início da primavera",
+    "level": "all",
+    "prompt": "Querido diário, começa a primavera. O que parece novo na minha vida? O que aprendi sobre mim?",
+    "follow_ups": [
+      "O que estou a aprender sobre mim?",
+      "O que quero deixar ir?",
+      "O que quero guardar disto?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:spring_start:3",
+    "occasion": "spring_start",
+    "occasionLabel": "início da primavera",
+    "level": "all",
+    "prompt": "Querido diário, começa a primavera. O que parece novo na minha vida? Que detalhe quero recordar?",
+    "follow_ups": [
+      "O que quero guardar disto?",
+      "Como me fez sentir?",
+      "O que diria a um amigo?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:spring_end:1",
+    "occasion": "spring_end",
+    "occasionLabel": "fim da primavera",
+    "level": "all",
+    "prompt": "Querido diário, a primavera está a terminar. O que gostei, e o que quero levar para o verão?",
+    "follow_ups": [
+      "Como me fez sentir?",
+      "O que diria a um amigo?",
+      "O que quero levar comigo amanhã?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:spring_end:2",
+    "occasion": "spring_end",
+    "occasionLabel": "fim da primavera",
+    "level": "all",
+    "prompt": "Querido diário, a primavera está a terminar. O que gostei, e o que quero levar para o verão? O que quero compreender melhor?",
+    "follow_ups": [
+      "O que quero levar comigo amanhã?",
+      "O que diria a um amigo sobre isto?",
+      "O que mudou na forma como vejo isto?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:spring_end:3",
+    "occasion": "spring_end",
+    "occasionLabel": "fim da primavera",
+    "level": "all",
+    "prompt": "Querido diário, a primavera está a terminar. O que gostei, e o que quero levar para o verão? O que faria de forma diferente?",
+    "follow_ups": [
+      "O que mudou na forma como vejo isto?",
+      "O que me surpreendeu?",
+      "O que quero experimentar a seguir?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:summer_start:1",
+    "occasion": "summer_start",
+    "occasionLabel": "início do verão",
+    "level": "all",
+    "prompt": "Querido diário, começa o verão. O que quero fazer nos dias quentes?",
+    "follow_ups": [
+      "O que me surpreendeu?",
+      "O que quero experimentar a seguir?",
+      "Com quem poderia falar sobre isto?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:summer_start:2",
+    "occasion": "summer_start",
+    "occasionLabel": "início do verão",
+    "level": "all",
+    "prompt": "Querido diário, começa o verão. O que quero fazer nos dias quentes? O que quero levar comigo amanhã?",
+    "follow_ups": [
+      "Com quem poderia falar sobre isto?",
+      "O que quero mudar da próxima vez?",
+      "Qual é a parte mais importante para mim?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:summer_start:3",
+    "occasion": "summer_start",
+    "occasionLabel": "início do verão",
+    "level": "all",
+    "prompt": "Querido diário, começa o verão. O que quero fazer nos dias quentes? O que diria a um amigo sobre isto?",
+    "follow_ups": [
+      "Qual é a parte mais importante para mim?",
+      "Pelo que estou grato hoje?",
+      "O que aprendi sobre mim?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:summer_end:1",
+    "occasion": "summer_end",
+    "occasionLabel": "fim do verão",
+    "level": "all",
+    "prompt": "Querido diário, o verão está a terminar. Qual foi a melhor parte, e o que quero guardar?",
+    "follow_ups": [
+      "Pelo que estou grato hoje?",
+      "O que aprendi sobre mim?",
+      "Que detalhe quero recordar?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:summer_end:2",
+    "occasion": "summer_end",
+    "occasionLabel": "fim do verão",
+    "level": "all",
+    "prompt": "Querido diário, o verão está a terminar. Qual foi a melhor parte, e o que quero guardar? Qual é a parte mais importante para mim?",
+    "follow_ups": [
+      "Que detalhe quero recordar?",
+      "Como é que isto se liga à minha semana?",
+      "O que me fez sorrir?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:summer_end:3",
+    "occasion": "summer_end",
+    "occasionLabel": "fim do verão",
+    "level": "all",
+    "prompt": "Querido diário, o verão está a terminar. Qual foi a melhor parte, e o que quero guardar? Pelo que estou grato hoje?",
+    "follow_ups": [
+      "O que me fez sorrir?",
+      "O que diria a alguém que sente o mesmo?",
+      "Que pequeno detalhe não quero esquecer?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:autumn_start:1",
+    "occasion": "autumn_start",
+    "occasionLabel": "início do outono",
+    "level": "all",
+    "prompt": "Querido diário, começa o outono. O que está a mudar à minha volta?",
+    "follow_ups": [
+      "O que diria a alguém que sente o mesmo?",
+      "Que pequeno detalhe não quero esquecer?",
+      "O que faria diferente da próxima vez?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:autumn_start:2",
+    "occasion": "autumn_start",
+    "occasionLabel": "início do outono",
+    "level": "all",
+    "prompt": "Querido diário, começa o outono. O que está a mudar à minha volta? Que pequeno detalhe não quero esquecer?",
+    "follow_ups": [
+      "O que faria diferente da próxima vez?",
+      "O que quero compreender melhor?",
+      "O que faria de forma diferente?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:autumn_start:3",
+    "occasion": "autumn_start",
+    "occasionLabel": "início do outono",
+    "level": "all",
+    "prompt": "Querido diário, começa o outono. O que está a mudar à minha volta? O que faria diferente da próxima vez?",
+    "follow_ups": [
+      "O que faria de forma diferente?",
+      "O que estou a aprender sobre mim?",
+      "O que quero deixar ir?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:autumn_end:1",
+    "occasion": "autumn_end",
+    "occasionLabel": "fim do outono",
+    "level": "all",
+    "prompt": "Querido diário, o outono está a terminar. Por que estou grato antes do inverno?",
+    "follow_ups": [
+      "O que estou a aprender sobre mim?",
+      "O que quero deixar ir?",
+      "O que quero guardar disto?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:autumn_end:2",
+    "occasion": "autumn_end",
+    "occasionLabel": "fim do outono",
+    "level": "all",
+    "prompt": "Querido diário, o outono está a terminar. Por que estou grato antes do inverno? Como me fez sentir?",
+    "follow_ups": [
+      "O que quero guardar disto?",
+      "Como me fez sentir?",
+      "O que diria a um amigo?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:autumn_end:3",
+    "occasion": "autumn_end",
+    "occasionLabel": "fim do outono",
+    "level": "all",
+    "prompt": "Querido diário, o outono está a terminar. Por que estou grato antes do inverno? O que diria a um amigo?",
+    "follow_ups": [
+      "O que diria a um amigo?",
+      "O que quero levar comigo amanhã?",
+      "O que diria a um amigo sobre isto?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:winter_start:1",
+    "occasion": "winter_start",
+    "occasionLabel": "início do inverno",
+    "level": "all",
+    "prompt": "Querido diário, começa o inverno. O que quero fazer nos meses calmos?",
+    "follow_ups": [
+      "O que quero levar comigo amanhã?",
+      "O que diria a um amigo sobre isto?",
+      "O que mudou na forma como vejo isto?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:winter_start:2",
+    "occasion": "winter_start",
+    "occasionLabel": "início do inverno",
+    "level": "all",
+    "prompt": "Querido diário, começa o inverno. O que quero fazer nos meses calmos? Com quem poderia falar sobre isto?",
+    "follow_ups": [
+      "O que mudou na forma como vejo isto?",
+      "O que me surpreendeu?",
+      "O que quero experimentar a seguir?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:winter_start:3",
+    "occasion": "winter_start",
+    "occasionLabel": "início do inverno",
+    "level": "all",
+    "prompt": "Querido diário, começa o inverno. O que quero fazer nos meses calmos? O que quero mudar da próxima vez?",
+    "follow_ups": [
+      "O que quero experimentar a seguir?",
+      "Com quem poderia falar sobre isto?",
+      "O que quero mudar da próxima vez?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:winter_end:1",
+    "occasion": "winter_end",
+    "occasionLabel": "fim do inverno",
+    "level": "all",
+    "prompt": "Querido diário, o inverno está a terminar. O que estou pronto para deixar para trás?",
+    "follow_ups": [
+      "Com quem poderia falar sobre isto?",
+      "O que quero mudar da próxima vez?",
+      "Qual é a parte mais importante para mim?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:winter_end:2",
+    "occasion": "winter_end",
+    "occasionLabel": "fim do inverno",
+    "level": "all",
+    "prompt": "Querido diário, o inverno está a terminar. O que estou pronto para deixar para trás? O que me fez sorrir?",
+    "follow_ups": [
+      "Qual é a parte mais importante para mim?",
+      "Pelo que estou grato hoje?",
+      "O que aprendi sobre mim?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:winter_end:3",
+    "occasion": "winter_end",
+    "occasionLabel": "fim do inverno",
+    "level": "all",
+    "prompt": "Querido diário, o inverno está a terminar. O que estou pronto para deixar para trás? O que diria a alguém que sente o mesmo?",
+    "follow_ups": [
+      "O que aprendi sobre mim?",
+      "Que detalhe quero recordar?",
+      "Como é que isto se liga à minha semana?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:halloween:1",
+    "occasion": "halloween",
+    "occasionLabel": "Halloween",
+    "level": "all",
+    "prompt": "Querido diário, hoje é Halloween. Que medo quero enfrentar, ou que memória me faz sorrir?",
+    "follow_ups": [
+      "Que detalhe quero recordar?",
+      "Como é que isto se liga à minha semana?",
+      "O que me fez sorrir?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:christmas:1",
+    "occasion": "christmas",
+    "occasionLabel": "Natal",
+    "level": "all",
+    "prompt": "Querido diário, hoje é Natal. A quem quero agradecer, e o que torna este dia especial?",
+    "follow_ups": [
+      "O que faria diferente da próxima vez?",
+      "O que quero compreender melhor?",
+      "O que faria de forma diferente?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:valentines:1",
+    "occasion": "valentines",
+    "occasionLabel": "Dia dos Namorados",
+    "level": "all",
+    "prompt": "Querido diário, hoje é o Dia dos Namorados. Quem ou o que amo, e como o mostro?",
+    "follow_ups": [
+      "O que quero guardar disto?",
+      "Como me fez sentir?",
+      "O que diria a um amigo?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:new_years_eve:1",
     "occasion": "new_years_eve",
     "occasionLabel": "Véspera de Ano Novo",
     "level": "all",
     "prompt": "Querido diário, hoje é a Véspera de Ano Novo. O que quero recordar deste ano, e o que espero para o próximo?",
     "follow_ups": [
+      "O que mudou na forma como vejo isto?",
+      "O que me surpreendeu?",
+      "O que quero experimentar a seguir?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:easter:1",
+    "occasion": "easter",
+    "occasionLabel": "Páscoa",
+    "level": "all",
+    "prompt": "Querido diário, hoje é Páscoa. O que este dia significa para mim, e o que quero celebrar?",
+    "follow_ups": [
+      "Qual é a parte mais importante para mim?",
+      "Pelo que estou grato hoje?",
+      "O que aprendi sobre mim?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:mothers_day:1",
+    "occasion": "mothers_day",
+    "occasionLabel": "Dia da Mãe",
+    "level": "all",
+    "prompt": "Querido diário, hoje é o Dia da Mãe. Por que quero agradecer à minha mãe, ou o que significa para mim a maternidade?",
+    "follow_ups": [
+      "O que me fez sorrir?",
+      "O que diria a alguém que sente o mesmo?",
+      "Que pequeno detalhe não quero esquecer?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:fathers_day:1",
+    "occasion": "fathers_day",
+    "occasionLabel": "Dia do Pai",
+    "level": "all",
+    "prompt": "Querido diário, hoje é o Dia do Pai. Por que quero agradecer ao meu pai, ou o que significa para mim a paternidade?",
+    "follow_ups": [
+      "O que faria de forma diferente?",
+      "O que estou a aprender sobre mim?",
+      "O que quero deixar ir?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:earth_day:1",
+    "occasion": "earth_day",
+    "occasionLabel": "Dia da Terra",
+    "level": "all",
+    "prompt": "Querido diário, hoje é o Dia da Terra. O que quero fazer pelo planeta, e o que aprecio na natureza?",
+    "follow_ups": [
+      "O que diria a um amigo?",
       "O que quero levar comigo amanhã?",
-      "O que diria a um amigo sobre isto?",
-      "O que mudou na forma como vejo isto?"
+      "O que diria a um amigo sobre isto?"
+    ],
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "track": "journal",
+    "activity": "journal",
+    "curated": true,
+    "task": "Entrada de diário",
+    "genre": "Diário",
+    "checklist": [
+      "Escrevi na primeira pessoa.",
+      "Incluí o que aconteceu e como me senti.",
+      "Revi os tempos passados e presentes."
+    ]
+  },
+  {
+    "id": "pt:journal:occasion:womens_day:1",
+    "occasion": "womens_day",
+    "occasionLabel": "Dia Internacional da Mulher",
+    "level": "all",
+    "prompt": "Querido diário, hoje é o Dia Internacional da Mulher. Que mulheres marcaram a minha vida, e o que quero celebrar?",
+    "follow_ups": [
+      "O que quero experimentar a seguir?",
+      "Com quem poderia falar sobre isto?",
+      "O que quero mudar da próxima vez?"
     ],
     "word_min": 40,
     "word_max": 70,
