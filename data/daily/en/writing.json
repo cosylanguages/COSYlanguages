@@ -260,7 +260,7 @@
   },
   {
     "id": "en:writing:wx4",
-    "prompt": "Write about a park you know.",
+    "prompt": "Write about a park you know. Where is it? What can you see? What do you do there?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -283,7 +283,7 @@
   },
   {
     "id": "en:writing:wx5",
-    "prompt": "Complete five sentences about rooms: I sleep in the ___, I cook in the ___, I wash in the ___.",
+    "prompt": "Complete five sentences about rooms: I sleep in the ___, I cook in the ___, I wash in the ___. Then write two more.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1809,7 +1809,7 @@
   },
   {
     "id": "en:writing:wx52",
-    "prompt": "Imagine a park on a sunny day.",
+    "prompt": "Imagine a park on a sunny day. Write five sentences: what you can see, who is there and what people are doing.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1924,7 +1924,7 @@
   },
   {
     "id": "en:writing:wx57",
-    "prompt": "Complete five sentences about your home: In my home there is ___. My favourite room is ___.",
+    "prompt": "Complete five sentences about your home: In my home there is ___. My favourite room is ___. Then write three more.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2154,7 +2154,7 @@
   },
   {
     "id": "en:writing:wx67",
-    "prompt": "Answer five questions about your home: where you live, how many rooms, your favourite room.",
+    "prompt": "Answer five questions about your home: where you live, how many rooms, your favourite room, who you live with and what you can see from your window.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2200,7 +2200,7 @@
   },
   {
     "id": "en:writing:wx69",
-    "prompt": "Complete five sentences about food: I like ___. I do not like ___.",
+    "prompt": "Complete five sentences about food: I like ___. I do not like ___. Then write three more.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2430,7 +2430,7 @@
   },
   {
     "id": "en:writing:wx79",
-    "prompt": "Answer five questions about your week: what you do on Monday, your favourite day, what you eat.",
+    "prompt": "Answer five questions about your week: what you do on Monday, your favourite day, what you eat, what you do at the weekend and how you feel this week.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3051,7 +3051,7 @@
   },
   {
     "id": "en:writing:gx27",
-    "prompt": "Summarise this message in two sentences: 'The train is late by 20 minutes. Please wait on platform 3.",
+    "prompt": "Summarise this message in two sentences: 'The train is late by 20 minutes. Please wait on platform 3.'",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3074,7 +3074,7 @@
   },
   {
     "id": "en:writing:gx28",
-    "prompt": "Summarise this notice in two sentences: 'The library is closed on Monday.",
+    "prompt": "Summarise this notice in two sentences: 'The library is closed on Monday. It will reopen on Tuesday.'",
     "level": "A1",
     "curated": true,
     "track": "general",
