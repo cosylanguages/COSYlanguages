@@ -218,7 +218,7 @@
   },
   {
     "id": "fr:writing:wx2",
-    "prompt": "Vous êtes en vacances. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes en vacances. Écrivez une carte postale : où vous êtes, avec qui, ce que vous faites et le temps qu'il fait.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -264,7 +264,7 @@
   },
   {
     "id": "fr:writing:wx4",
-    "prompt": "Écrivez un message à une personne que vous connaissez pour présenter votre famille. Donnez les informations principales.",
+    "prompt": "Présentez votre famille dans un message : combien de personnes, qui elles sont et ce qu'elles font.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -287,7 +287,7 @@
   },
   {
     "id": "fr:writing:wx5",
-    "prompt": "Écrivez un message à une personne que vous connaissez pour vous présenter. Donnez les informations principales.",
+    "prompt": "Écrivez un message à une personne que vous connaissez pour vous présenter. Dites votre prénom, votre âge, votre ville et ce que vous aimez faire.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2974,7 +2974,7 @@
   },
   {
     "id": "fr:writing:wx41",
-    "prompt": "Écrivez un message à une personne avec qui vous travaillez : Donnez les informations principales.",
+    "prompt": "Écrivez à un collègue : vous serez absent demain matin. Dites pourquoi, quand vous revenez et quoi faire pendant votre absence.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3112,7 +3112,7 @@
   },
   {
     "id": "fr:writing:wx47",
-    "prompt": "Écrivez un message à une personne qui habite à côté de chez vous : Donnez les informations principales.",
+    "prompt": "Écrivez un message à une personne qui habite à côté de chez vous : vous organisez un apéritif samedi. Dites l'heure, ce que vous servez et invitez-la.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3158,7 +3158,7 @@
   },
   {
     "id": "fr:writing:wx49",
-    "prompt": "Écrivez un message à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Écrivez à une personne que vous connaissez : vous déménagez samedi. Demandez son aide, dites l'heure et ce qu'il faut apporter.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3250,7 +3250,7 @@
   },
   {
     "id": "fr:writing:wx53",
-    "prompt": "Vous êtes en vacances à la mer. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes à la mer. Écrivez une carte postale : où vous êtes, ce que vous faites et le temps qu'il fait.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3273,7 +3273,7 @@
   },
   {
     "id": "fr:writing:wx54",
-    "prompt": "Vous êtes à la montagne. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes à la montagne. Écrivez une carte postale à une personne que vous connaissez : dites où vous êtes, ce que vous voyez et ce que vous faites.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3296,7 +3296,7 @@
   },
   {
     "id": "fr:writing:wx55",
-    "prompt": "Vous êtes à Paris pour quelques jours. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes à Paris. Écrivez une carte postale : ce que vous avez visité, ce que vous avez mangé et ce que vous avez aimé.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3319,7 +3319,7 @@
   },
   {
     "id": "fr:writing:wx56",
-    "prompt": "Vous êtes dans une ville étrangère. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes dans une ville étrangère. Écrivez une carte postale : où vous êtes, ce qui est différent et ce que vous faites.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3342,7 +3342,7 @@
   },
   {
     "id": "fr:writing:wx57",
-    "prompt": "Vous êtes à la campagne. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes à la campagne. Écrivez une carte postale à une personne que vous connaissez : dites où vous êtes, ce que vous voyez et ce que vous faites.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3411,7 +3411,7 @@
   },
   {
     "id": "fr:writing:wx60",
-    "prompt": "Vous voyagez en train. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous voyagez en train. Écrivez une carte postale : où vous allez, avec qui et ce que vous voyez par la fenêtre.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3434,7 +3434,7 @@
   },
   {
     "id": "fr:writing:wx61",
-    "prompt": "Vous êtes à un festival. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes à un festival. Écrivez une carte postale à une personne que vous connaissez : dites où vous êtes, ce que vous écoutez et ce que vous aimez.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3457,7 +3457,7 @@
   },
   {
     "id": "fr:writing:wx62",
-    "prompt": "Vous êtes chez des amis. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes chez des amis. Écrivez une carte postale : où vous êtes, ce que vous faites et ce que vous mangez.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3480,7 +3480,7 @@
   },
   {
     "id": "fr:writing:wx63",
-    "prompt": "Vous êtes en voyage pour le travail. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous voyagez pour le travail. Écrivez une carte postale : où vous êtes, pourquoi et ce que vous faites le soir.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3503,7 +3503,7 @@
   },
   {
     "id": "fr:writing:wx64",
-    "prompt": "Vous faites une randonnée. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous faites une randonnée. Écrivez une carte postale : où vous marchez, ce que vous voyez et comment vous vous sentez.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3526,7 +3526,7 @@
   },
   {
     "id": "fr:writing:wx65",
-    "prompt": "Vous passez un week-end dans une grande ville. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous passez un week-end en ville. Écrivez une carte postale : ce que vous avez visité, mangé et préféré.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3549,7 +3549,7 @@
   },
   {
     "id": "fr:writing:wx66",
-    "prompt": "Vous êtes en vacances chez votre famille. Écrivez une carte postale à une personne que vous connaissez : Donnez les informations principales.",
+    "prompt": "Vous êtes en vacances chez votre famille. Écrivez une carte postale : où vous êtes, qui vous voyez et ce que vous faites.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3825,7 +3825,7 @@
   },
   {
     "id": "fr:writing:wgx29",
-    "prompt": "Écrivez un message à une personne que vous connaissez avec les détails de votre nouvelle adresse : Donnez les informations principales.",
+    "prompt": "Écrivez un message avec votre nouvelle adresse : la rue, le numéro, l'étage et le code d'entrée.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3940,7 +3940,7 @@
   },
   {
     "id": "fr:writing:wgx34",
-    "prompt": "Écrivez un message à une personne que vous connaissez pour la convaincre de suivre un cours du soir avec vous. Donnez les informations principales.",
+    "prompt": "Écrivez un message pour convaincre une personne de suivre un cours du soir avec vous. Dites quel cours, quand et pourquoi.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -4170,7 +4170,7 @@
   },
   {
     "id": "fr:writing:wgx44",
-    "prompt": "Voici un court message : Donnez les informations principales.",
+    "prompt": "Résumez ce message en deux phrases : « Je ne peux pas venir demain, je vais chez le médecin. Je vous envoie mes notes. À jeudi. »",
     "level": "A1",
     "curated": true,
     "track": "general",
