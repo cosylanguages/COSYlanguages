@@ -1104,7 +1104,7 @@
   },
   {
     "id": "fr:writing:wgx15",
-    "prompt": "Écrivez une courte scène où deux personnes se disputent sans jamais nommer le sujet du désaccord.",
+    "prompt": "Écrivez une scène de retrouvailles où deux personnages parlent de tout sauf de ce qui les sépare. Le lecteur doit deviner ce qui les sépare.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -1120,9 +1120,9 @@
       "Le registre et le ton restent constants."
     ],
     "follow_ups": [
-      "De quoi parlent-ils vraiment ?",
-      "Comment la scène se termine-t-elle ?",
-      "Quelle phrase fait basculer la scène ?"
+      "Que disent les personnages ?",
+      "Qu'est-ce qui les sépare ?",
+      "Quel détail le révèle ?"
     ],
     "theme": "c1-loisirs-culture"
   },
@@ -2294,7 +2294,7 @@
   },
   {
     "id": "fr:writing:x44",
-    "prompt": "Rédigez un texte argumenté sur la place de l'animal dans la famille contemporaine, en confrontant plusieurs conceptions du bien-être animal.",
+    "prompt": "Rédigez un texte argumenté sur la place de l'animal dans la famille contemporaine. Confrontez deux conceptions du bien-être animal et montrez ce qui les rend incompatibles.",
     "topic": "La vie sociale et familiale",
     "level": "C2",
     "curated": true,
@@ -2313,9 +2313,9 @@
       "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
     ],
     "follow_ups": [
-      "Quelle objection à votre position sur l’animal est la plus forte ?",
-      "Quel critère permet de juger le bien-être animal ?",
-      "Quelle conséquence pour la famille faut-il nuancer ?"
+      "Quelles deux conceptions opposez-vous ?",
+      "Pourquoi sont-elles incompatibles ?",
+      "Quelle position défendez-vous ?"
     ]
   },
   {
@@ -13311,7 +13311,7 @@
   },
   {
     "id": "fr:writing:c2g11",
-    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur la technologie masque un conflit de valeurs irréconciliable. Ne tranchez pas.",
+    "prompt": "Écrivez une scène où deux personnages défendent la même valeur mais en tirent des conclusions opposées sur la technologie. Ne tranchez pas.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13327,9 +13327,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel conflit de valeurs irréconciliable oppose les personnages sur la technologie ?",
-      "Comment ce conflit sur la technologie se révèle-t-il dans le dialogue ?",
-      "Pourquoi ne tranchez-vous pas le désaccord sur la technologie ?"
+      "Quelle valeur partagent-ils ?",
+      "Quelles conclusions opposées en tirent-ils ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
@@ -13541,7 +13541,7 @@
   },
   {
     "id": "fr:writing:c2g21",
-    "prompt": "Écrivez un message à un ami au sujet de la vie associative. Faites évoluer une conviction en révélant ce qui l'a fragilisée.",
+    "prompt": "Écrivez un message à un ami au sujet de la vie associative. Racontez le moment où vous avez compris que votre engagement pouvait avoir un coût, sans conclure à sa place.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13557,9 +13557,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle conviction sur la vie associative s’est fragilisée ?",
-      "Qu’est-ce qui a fragilisé cette conviction sur la vie associative ?",
-      "Comment votre conviction sur la vie associative a-t-elle évolué ?"
+      "Quel moment racontez-vous ?",
+      "Quel coût avez-vous découvert ?",
+      "Quelle question laissez-vous ouverte ?"
     ]
   },
   {
@@ -13863,7 +13863,7 @@
   },
   {
     "id": "fr:writing:c2g35",
-    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur les traditions masque un conflit de valeurs irréconciliable. Ne tranchez pas.",
+    "prompt": "Écrivez une scène où deux personnages défendent la même valeur mais en tirent des conclusions opposées sur les traditions. Ne tranchez pas.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13879,9 +13879,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel conflit de valeurs irréconciliable oppose les personnages sur les traditions ?",
-      "Comment ce conflit sur les traditions se révèle-t-il dans le dialogue ?",
-      "Pourquoi ne tranchez-vous pas le désaccord sur les traditions ?"
+      "Quelle valeur partagent-ils ?",
+      "Quelles conclusions opposées en tirent-ils ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
@@ -14139,7 +14139,7 @@
   },
   {
     "id": "fr:writing:c2g47",
-    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur le stress masque un conflit de valeurs irréconciliable. Ne tranchez pas.",
+    "prompt": "Écrivez une scène où deux personnages défendent la même valeur mais en tirent des conclusions opposées sur le stress. Ne tranchez pas.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14155,9 +14155,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel conflit de valeurs irréconciliable oppose les personnages sur le stress ?",
-      "Comment ce conflit sur le stress se révèle-t-il dans le dialogue ?",
-      "Pourquoi ne tranchez-vous pas le désaccord sur le stress ?"
+      "Quelle valeur partagent-ils ?",
+      "Quelles conclusions opposées en tirent-ils ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {

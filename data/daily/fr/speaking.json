@@ -329,7 +329,7 @@
   },
   {
     "id": "fr:speaking:c20",
-    "prompt": "Vous voulez rendre une chemise trop petite. Expliquez le problème et demandez un remboursement.",
+    "prompt": "Vous voulez rendre une chemise trop petite. Expliquez le problème, demandez un remboursement et proposez une solution si le remboursement est refusé.",
     "topic": "retour au magasin",
     "level": "A2",
     "curated": true,
@@ -340,9 +340,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Le vendeur propose une taille plus grande. Que répondez-vous ?",
-      "Quel justificatif devez-vous montrer ?",
-      "Que ferez-vous si le remboursement est refusé ?"
+      "Quel est le problème ?",
+      "Que demandez-vous ?",
+      "Quelle solution proposez-vous ?"
     ]
   },
   {
@@ -1238,7 +1238,7 @@
   },
   {
     "id": "fr:speaking:c44",
-    "prompt": "Racontez vos dernières vacances. Où êtes-vous allé ? Avec qui ? Qu'avez-vous fait et qu'avez-vous aimé ?",
+    "prompt": "Racontez vos dernières vacances. Qu'avez-vous aimé, et qu'est-ce que vous feriez autrement ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -1248,9 +1248,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qu'est-ce que vous n'avez pas aimé ?",
-      "Où voulez-vous aller l'année prochaine ?",
-      "Quel souvenir gardez-vous de ces vacances ?"
+      "Où êtes-vous allé ?",
+      "Qu'avez-vous aimé ?",
+      "Qu'est-ce que vous feriez autrement ?"
     ]
   },
   {
@@ -1651,7 +1651,7 @@
   },
   {
     "id": "fr:speaking:g21",
-    "prompt": "Décrivez votre magasin préféré. Qu'est-ce qu'on y vend ? Avec qui y allez-vous ? Pourquoi l'aimez-vous ?",
+    "prompt": "Décrivez votre magasin préféré. Qu'est-ce qu'on y vend, avec qui y allez-vous, et qu'est-ce qui le rend différent ?",
     "topic": "Décrire un lieu",
     "level": "A2",
     "curated": true,
@@ -1661,9 +1661,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Est-ce que c'est cher ?",
-      "Qu'avez-vous acheté la dernière fois ?",
-      "Aimeriez-vous travailler dans ce magasin ?"
+      "Qu'est-ce qu'on y vend ?",
+      "Avec qui y allez-vous ?",
+      "Qu'est-ce qui le rend différent ?"
     ]
   },
   {
@@ -1960,7 +1960,7 @@
   },
   {
     "id": "fr:speaking:x7",
-    "prompt": "Vous avez acheté un vêtement en ligne et il ne correspond pas à la description. Expliquez le problème au vendeur et demandez une solution.",
+    "prompt": "Vous avez acheté un vêtement en ligne et il ne correspond pas à la description. Expliquez le problème au vendeur, demandez une solution et précisez ce que vous attendez.",
     "topic": "La consommation",
     "level": "B1",
     "curated": true,
@@ -1972,9 +1972,9 @@
     "prep_seconds": 600,
     "speak_seconds": 300,
     "follow_ups": [
-      "Le vendeur propose un échange. Acceptez-vous ?",
-      "Comment rester poli quand on n'est pas content ?",
-      "Quelle solution attendez-vous du vendeur ?"
+      "Quel est le problème ?",
+      "Quelle solution demandez-vous ?",
+      "Qu'attendez-vous précisément ?"
     ]
   },
   {
@@ -4235,7 +4235,7 @@
   },
   {
     "id": "fr:speaking:a2e2",
-    "prompt": "Décrivez vos vacances idéales. Où allez-vous, avec qui et qu'est-ce que vous aimez faire ?",
+    "prompt": "Décrivez vos vacances idéales. Où allez-vous, avec qui, et qu'est-ce que vous voulez absolument essayer ?",
     "topic": "les vacances",
     "level": "A2",
     "curated": true,
@@ -4246,9 +4246,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Où aimez-vous passer vos vacances ?",
-      "Qu’est-ce que vous y faites ?",
-      "Qu’est-ce que vous changeriez dans vos vacances ?"
+      "Où allez-vous ?",
+      "Avec qui ?",
+      "Qu'est-ce que vous voulez essayer ?"
     ]
   },
   {
@@ -5389,7 +5389,7 @@
   },
   {
     "id": "fr:speaking:a2g35",
-    "prompt": "Présentez un voyage que vous avez aimé. Où êtes-vous allé et qu'avez-vous fait ?",
+    "prompt": "Présentez un voyage que vous avez aimé. Qu'est-ce qui vous a le plus surpris, et pourquoi ?",
     "topic": "les voyages",
     "level": "A2",
     "curated": true,
@@ -5399,9 +5399,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quel voyage avez-vous aimé ?",
-      "Où aimeriez-vous aller ensuite ?",
-      "Qu’est-ce que vous emportez toujours en voyage ?"
+      "Où êtes-vous allé ?",
+      "Qu'est-ce qui vous a surpris ?",
+      "Pourquoi ?"
     ]
   },
   {
@@ -7265,7 +7265,7 @@
   },
   {
     "id": "fr:speaking:b2g1",
-    "prompt": "Proposez cinq mesures pour améliorer la vie au travail. Laquelle serait la plus réaliste, et pourquoi ?",
+    "prompt": "Proposez cinq mesures pour améliorer la vie au travail. Classez-les selon leur coût, puis défendez la plus réaliste.",
     "topic": "la vie professionnelle",
     "level": "B2",
     "curated": true,
@@ -7275,9 +7275,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelles cinq mesures proposez-vous ?",
-      "Laquelle serait la plus réaliste, et pourquoi ?",
-      "Quelle difficulté faudrait-il anticiper ?"
+      "Quelles mesures proposez-vous ?",
+      "Comment les classez-vous ?",
+      "Laquelle défendez-vous ?"
     ]
   },
   {
@@ -7350,7 +7350,7 @@
   },
   {
     "id": "fr:speaking:b2g6",
-    "prompt": "Racontez un voyage qui a changé votre regard sur une culture. Qu'en avez-vous conclu ?",
+    "prompt": "Racontez un voyage qui a changé votre regard sur une culture. Quelle idée de cette culture s'est révélée fausse ?",
     "topic": "les voyages",
     "level": "B2",
     "curated": true,
@@ -7360,9 +7360,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par les voyages ?",
-      "Comment concilier les intérêts des voyageurs et des habitants ?",
-      "Quel voyage contredit votre idée, et comment l’expliquez-vous ?"
+      "Quel voyage racontez-vous ?",
+      "Quelle idée s'est révélée fausse ?",
+      "Qu'est-ce qui l'a démentie ?"
     ]
   },
   {
@@ -7469,7 +7469,7 @@
   },
   {
     "id": "fr:speaking:b2g13",
-    "prompt": "Proposez cinq mesures pour une vie en ligne plus saine. Laquelle serait la plus réaliste, et pourquoi ?",
+    "prompt": "Proposez cinq mesures pour une vie en ligne plus saine. Classez-les selon leur difficulté, puis défendez la plus réaliste.",
     "topic": "la vie en ligne",
     "level": "B2",
     "curated": true,
@@ -7479,9 +7479,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par la vie en ligne ?",
-      "Quelle mesure pour la vie en ligne serait la plus rentable ?",
-      "Quel exemple contredit votre idée sur la vie en ligne ?"
+      "Quelles mesures proposez-vous ?",
+      "Comment les classez-vous ?",
+      "Laquelle défendez-vous ?"
     ]
   },
   {
@@ -7758,7 +7758,7 @@
   },
   {
     "id": "fr:speaking:b2g30",
-    "prompt": "Racontez une formation qui a changé votre façon de travailler. Qu'en avez-vous conclu ?",
+    "prompt": "Racontez une formation qui a remis en cause une méthode que vous utilisiez depuis longtemps. Qu'avez-vous adopté ensuite ?",
     "topic": "la formation",
     "level": "B2",
     "curated": true,
@@ -7768,9 +7768,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par la formation ?",
-      "Quelle nuance sur la formation faudrait-il ajouter ?",
-      "Quelle preuve rendrait votre argument sur la formation plus convaincant ?"
+      "Quelle méthode a été remise en cause ?",
+      "Qu'avez-vous adopté ensuite ?",
+      "Qu'est-ce qui a été difficile ?"
     ]
   },
   {
@@ -7928,7 +7928,7 @@
   },
   {
     "id": "fr:speaking:b2g40",
-    "prompt": "Comparez deux solutions contre la pollution : taxer ou interdire. Laquelle vous semble la plus efficace ?",
+    "prompt": "Comparez deux solutions contre la pollution : taxer ou interdire. Laquelle vous semble la plus efficace, et à quelles conditions ?",
     "topic": "la pollution",
     "level": "B2",
     "curated": true,
@@ -7938,9 +7938,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts de l’industrie et de la pollution ?",
-      "Quelle mesure anti-pollution aurait le meilleur rapport coût-efficacité ?",
-      "Comment répondriez-vous à une critique de la lutte contre la pollution ?"
+      "Laquelle est la plus efficace ?",
+      "À quelles conditions ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
@@ -9953,7 +9953,7 @@
   },
   {
     "id": "fr:speaking:c2g13",
-    "prompt": "Formulez cinq conjectures sur la vie en ligne. Laquelle serait la plus féconde pour la recherche, et pourquoi ?",
+    "prompt": "Formulez cinq conjectures sur la vie en ligne. Laquelle serait la plus féconde pour la recherche, et quel protocole permettrait de la tester ?",
     "topic": "la vie en ligne",
     "level": "C2",
     "curated": true,
@@ -9963,9 +9963,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle conjecture sur la vie en ligne vous semble la plus féconde ?",
-      "Quel concept clarifierait le débat sur la vie en ligne ?",
-      "Quel prix les autres paieraient-ils si votre priorité sur la vie en ligne l’emportait ?"
+      "Quelles conjectures formulez-vous ?",
+      "Laquelle est la plus féconde ?",
+      "Quel protocole la testerait ?"
     ]
   },
   {
