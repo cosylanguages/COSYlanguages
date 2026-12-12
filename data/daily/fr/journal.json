@@ -97,7 +97,7 @@
   },
   {
     "id": "fr:writing:jA105",
-    "prompt": "Cher journal, qu’est-ce que je veux faire demain ?",
+    "prompt": "Cher journal, qu'est-ce que je veux faire demain ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -193,7 +193,7 @@
   },
   {
     "id": "fr:writing:jA109",
-    "prompt": "Cher journal, qu'est-ce que j'ai fait aujourd'hui ? Qu'est-ce que j'ai mangé ? Comment je me sens ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai mangé au petit-déjeuner aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -217,7 +217,7 @@
   },
   {
     "id": "fr:writing:jA110",
-    "prompt": "Cher journal, quelle a été la première chose que j'ai faite ce matin ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai fait ce soir ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -241,7 +241,7 @@
   },
   {
     "id": "fr:writing:jA111",
-    "prompt": "Cher journal, avec qui ai-je passé du temps aujourd'hui ? Qu'est-ce qu'on a fait ?",
+    "prompt": "Cher journal, qui est mon meilleur ami ? Qu'est-ce qu'on fait ensemble ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -265,7 +265,7 @@
   },
   {
     "id": "fr:writing:jA112",
-    "prompt": "Cher journal, quel petit moment m'a fait sourire aujourd'hui ?",
+    "prompt": "Cher journal, quel est mon plat préféré ? Quand est-ce que je le mange ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -289,7 +289,7 @@
   },
   {
     "id": "fr:writing:jA113",
-    "prompt": "Cher journal, qu’est-ce que je veux faire demain ?",
+    "prompt": "Cher journal, quelle musique j'aime ? Quand est-ce que je l'écoute ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -313,7 +313,7 @@
   },
   {
     "id": "fr:writing:jA114",
-    "prompt": "Cher journal, quel est mon endroit préféré à la maison ? Pourquoi ?",
+    "prompt": "Cher journal, qu'est-ce que je fais sur mon téléphone chaque jour ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -337,7 +337,7 @@
   },
   {
     "id": "fr:writing:jA115",
-    "prompt": "Cher journal, qu'est-ce que j'ai vu sur le chemin aujourd'hui ?",
+    "prompt": "Cher journal, quelle est ma pièce préférée à la maison ? Qu'est-ce qu'il y a dedans ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -361,7 +361,7 @@
   },
   {
     "id": "fr:writing:jA116",
-    "prompt": "Cher journal, quelle est une chose que je veux changer dans ma routine ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai fait le week-end dernier ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -385,7 +385,7 @@
   },
   {
     "id": "fr:writing:jA117",
-    "prompt": "Cher journal, qu'est-ce que j'ai fait aujourd'hui ? Qu'est-ce que j'ai mangé ? Comment je me sens ?",
+    "prompt": "Cher journal, qu'est-ce que je veux acheter ensuite ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -409,7 +409,7 @@
   },
   {
     "id": "fr:writing:jA118",
-    "prompt": "Cher journal, quelle a été la première chose que j'ai faite ce matin ?",
+    "prompt": "Cher journal, quel temps fait-il aujourd'hui ? Comment je me sens ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -433,7 +433,7 @@
   },
   {
     "id": "fr:writing:jA119",
-    "prompt": "Cher journal, avec qui ai-je passé du temps aujourd'hui ? Qu'est-ce qu'on a fait ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai lu ou regardé aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -457,7 +457,7 @@
   },
   {
     "id": "fr:writing:jA120",
-    "prompt": "Cher journal, quel petit moment m'a fait sourire aujourd'hui ?",
+    "prompt": "Cher journal, quel sport ou quel exercice j'aime ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -481,7 +481,7 @@
   },
   {
     "id": "fr:writing:jA121",
-    "prompt": "Cher journal, qu’est-ce que je veux faire demain ?",
+    "prompt": "Cher journal, qui m'aide quand j'ai un problème ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -505,7 +505,7 @@
   },
   {
     "id": "fr:writing:jA122",
-    "prompt": "Cher journal, quel est mon endroit préféré à la maison ? Pourquoi ?",
+    "prompt": "Cher journal, quelle est une chose que je fais bien ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -529,7 +529,7 @@
   },
   {
     "id": "fr:writing:jA123",
-    "prompt": "Cher journal, qu'est-ce que j'ai vu sur le chemin aujourd'hui ?",
+    "prompt": "Cher journal, quelle est une chose que je veux apprendre ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -553,7 +553,7 @@
   },
   {
     "id": "fr:writing:jA124",
-    "prompt": "Cher journal, quelle est une chose que je veux changer dans ma routine ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai cuisiné ou mangé aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -577,7 +577,7 @@
   },
   {
     "id": "fr:writing:jA125",
-    "prompt": "Cher journal, qu'est-ce que j'ai fait aujourd'hui ? Qu'est-ce que j'ai mangé ? Comment je me sens ?",
+    "prompt": "Cher journal, quel est mon jour préféré de la semaine ? Pourquoi ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -601,7 +601,7 @@
   },
   {
     "id": "fr:writing:jA126",
-    "prompt": "Cher journal, quelle a été la première chose que j'ai faite ce matin ?",
+    "prompt": "Cher journal, qu'est-ce que je fais avant de dormir ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -625,7 +625,7 @@
   },
   {
     "id": "fr:writing:jA127",
-    "prompt": "Cher journal, avec qui ai-je passé du temps aujourd'hui ? Qu'est-ce qu'on a fait ?",
+    "prompt": "Cher journal, pour quelle chose suis-je reconnaissant aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -649,7 +649,7 @@
   },
   {
     "id": "fr:writing:jA128",
-    "prompt": "Cher journal, quel petit moment m'a fait sourire aujourd'hui ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai fait avec ma famille cette semaine ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -673,7 +673,7 @@
   },
   {
     "id": "fr:writing:jA129",
-    "prompt": "Cher journal, qu’est-ce que je veux faire demain ?",
+    "prompt": "Cher journal, quel petit problème j'ai eu aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -697,7 +697,7 @@
   },
   {
     "id": "fr:writing:jA130",
-    "prompt": "Cher journal, quel est mon endroit préféré à la maison ? Pourquoi ?",
+    "prompt": "Cher journal, qu'est-ce que je veux retenir de cette semaine ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -721,7 +721,7 @@
   },
   {
     "id": "fr:writing:jA131",
-    "prompt": "Cher journal, qu'est-ce que j'ai vu sur le chemin aujourd'hui ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai fait aujourd'hui ? Qu'est-ce que j'ai mangé ? Comment je me sens ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -745,7 +745,7 @@
   },
   {
     "id": "fr:writing:jA132",
-    "prompt": "Cher journal, quelle est une chose que je veux changer dans ma routine ?",
+    "prompt": "Cher journal, quelle a été la première chose que j'ai faite ce matin ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -769,7 +769,7 @@
   },
   {
     "id": "fr:writing:jA133",
-    "prompt": "Cher journal, qu'est-ce que j'ai fait aujourd'hui ? Qu'est-ce que j'ai mangé ? Comment je me sens ?",
+    "prompt": "Cher journal, avec qui ai-je passé du temps aujourd'hui ? Qu'est-ce qu'on a fait ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -793,7 +793,7 @@
   },
   {
     "id": "fr:writing:jA134",
-    "prompt": "Cher journal, quelle a été la première chose que j'ai faite ce matin ?",
+    "prompt": "Cher journal, quel petit moment m'a fait sourire aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -817,7 +817,7 @@
   },
   {
     "id": "fr:writing:jA135",
-    "prompt": "Cher journal, avec qui ai-je passé du temps aujourd'hui ? Qu'est-ce qu'on a fait ?",
+    "prompt": "Cher journal, qu'est-ce que je veux faire demain ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -841,7 +841,7 @@
   },
   {
     "id": "fr:writing:jA136",
-    "prompt": "Cher journal, quel petit moment m'a fait sourire aujourd'hui ?",
+    "prompt": "Cher journal, quel est mon endroit préféré à la maison ? Pourquoi ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -865,7 +865,7 @@
   },
   {
     "id": "fr:writing:jA137",
-    "prompt": "Cher journal, qu’est-ce que je veux faire demain ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai vu sur le chemin aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -889,7 +889,7 @@
   },
   {
     "id": "fr:writing:jA138",
-    "prompt": "Cher journal, quel est mon endroit préféré à la maison ? Pourquoi ?",
+    "prompt": "Cher journal, quelle est une chose que je veux changer dans ma routine ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -913,7 +913,7 @@
   },
   {
     "id": "fr:writing:jA139",
-    "prompt": "Cher journal, qu'est-ce que j'ai vu sur le chemin aujourd'hui ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai mangé au petit-déjeuner aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -937,7 +937,7 @@
   },
   {
     "id": "fr:writing:jA140",
-    "prompt": "Cher journal, quelle est une chose que je veux changer dans ma routine ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai fait ce soir ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -961,7 +961,7 @@
   },
   {
     "id": "fr:writing:jA141",
-    "prompt": "Cher journal, qu'est-ce que j'ai fait aujourd'hui ? Qu'est-ce que j'ai mangé ? Comment je me sens ?",
+    "prompt": "Cher journal, qui est mon meilleur ami ? Qu'est-ce qu'on fait ensemble ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -985,7 +985,7 @@
   },
   {
     "id": "fr:writing:jA142",
-    "prompt": "Cher journal, quelle a été la première chose que j'ai faite ce matin ?",
+    "prompt": "Cher journal, quel est mon plat préféré ? Quand est-ce que je le mange ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "fr:writing:jA143",
-    "prompt": "Cher journal, avec qui ai-je passé du temps aujourd'hui ? Qu'est-ce qu'on a fait ?",
+    "prompt": "Cher journal, quelle musique j'aime ? Quand est-ce que je l'écoute ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "fr:writing:jA144",
-    "prompt": "Cher journal, quel petit moment m'a fait sourire aujourd'hui ?",
+    "prompt": "Cher journal, qu'est-ce que je fais sur mon téléphone chaque jour ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "fr:writing:jA145",
-    "prompt": "Cher journal, qu’est-ce que je veux faire demain ?",
+    "prompt": "Cher journal, quelle est ma pièce préférée à la maison ? Qu'est-ce qu'il y a dedans ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "fr:writing:jA146",
-    "prompt": "Cher journal, quel est mon endroit préféré à la maison ? Pourquoi ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai fait le week-end dernier ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "fr:writing:jA147",
-    "prompt": "Cher journal, qu'est-ce que j'ai vu sur le chemin aujourd'hui ?",
+    "prompt": "Cher journal, qu'est-ce que je veux acheter ensuite ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "fr:writing:jA148",
-    "prompt": "Cher journal, quelle est une chose que je veux changer dans ma routine ?",
+    "prompt": "Cher journal, quel temps fait-il aujourd'hui ? Comment je me sens ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "fr:writing:jA149",
-    "prompt": "Cher journal, qu'est-ce que j'ai fait aujourd'hui ? Qu'est-ce que j'ai mangé ? Comment je me sens ?",
+    "prompt": "Cher journal, qu'est-ce que j'ai lu ou regardé aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "fr:writing:jA150",
-    "prompt": "Cher journal, quelle a été la première chose que j'ai faite ce matin ?",
+    "prompt": "Cher journal, quel sport ou quel exercice j'aime ?",
     "level": "A1",
     "curated": true,
     "track": "journal",

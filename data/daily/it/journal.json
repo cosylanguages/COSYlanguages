@@ -193,7 +193,7 @@
   },
   {
     "id": "it:writing:jA109",
-    "prompt": "Caro diario, cosa ho fatto oggi? Cosa ho mangiato? Come mi sento?",
+    "prompt": "Caro diario, cosa ho mangiato a colazione oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -217,7 +217,7 @@
   },
   {
     "id": "it:writing:jA110",
-    "prompt": "Caro diario, qual è stata la prima cosa che ho fatto stamattina?",
+    "prompt": "Caro diario, cosa ho fatto questa sera?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -241,7 +241,7 @@
   },
   {
     "id": "it:writing:jA111",
-    "prompt": "Caro diario, con chi ho passato del tempo oggi? Cosa abbiamo fatto?",
+    "prompt": "Caro diario, chi è il mio migliore amico? Cosa facciamo insieme?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -265,7 +265,7 @@
   },
   {
     "id": "it:writing:jA112",
-    "prompt": "Caro diario, quale piccolo momento mi ha reso felice oggi?",
+    "prompt": "Caro diario, qual è il mio piatto preferito? Quando lo mangio?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -289,7 +289,7 @@
   },
   {
     "id": "it:writing:jA113",
-    "prompt": "Caro diario, cosa voglio fare domani?",
+    "prompt": "Caro diario, che musica mi piace? Quando la ascolto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -313,7 +313,7 @@
   },
   {
     "id": "it:writing:jA114",
-    "prompt": "Caro diario, qual è il mio posto preferito a casa? Perché?",
+    "prompt": "Caro diario, cosa faccio sul telefono ogni giorno?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -337,7 +337,7 @@
   },
   {
     "id": "it:writing:jA115",
-    "prompt": "Caro diario, cosa ho visto per strada oggi?",
+    "prompt": "Caro diario, qual è la mia stanza preferita a casa? Cosa c'è dentro?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -361,7 +361,7 @@
   },
   {
     "id": "it:writing:jA116",
-    "prompt": "Caro diario, qual è una cosa che voglio cambiare nella mia routine?",
+    "prompt": "Caro diario, cosa ho fatto lo scorso fine settimana?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -385,7 +385,7 @@
   },
   {
     "id": "it:writing:jA117",
-    "prompt": "Caro diario, cosa ho fatto oggi? Cosa ho mangiato? Come mi sento?",
+    "prompt": "Caro diario, cosa voglio comprare la prossima volta?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -409,7 +409,7 @@
   },
   {
     "id": "it:writing:jA118",
-    "prompt": "Caro diario, qual è stata la prima cosa che ho fatto stamattina?",
+    "prompt": "Caro diario, che tempo fa oggi? Come mi sento?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -433,7 +433,7 @@
   },
   {
     "id": "it:writing:jA119",
-    "prompt": "Caro diario, con chi ho passato del tempo oggi? Cosa abbiamo fatto?",
+    "prompt": "Caro diario, cosa ho letto o guardato oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -457,7 +457,7 @@
   },
   {
     "id": "it:writing:jA120",
-    "prompt": "Caro diario, quale piccolo momento mi ha reso felice oggi?",
+    "prompt": "Caro diario, che sport o esercizio mi piace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -481,7 +481,7 @@
   },
   {
     "id": "it:writing:jA121",
-    "prompt": "Caro diario, cosa voglio fare domani?",
+    "prompt": "Caro diario, chi mi aiuta quando ho un problema?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -505,7 +505,7 @@
   },
   {
     "id": "it:writing:jA122",
-    "prompt": "Caro diario, qual è il mio posto preferito a casa? Perché?",
+    "prompt": "Caro diario, qual è una cosa che so fare bene?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -529,7 +529,7 @@
   },
   {
     "id": "it:writing:jA123",
-    "prompt": "Caro diario, cosa ho visto per strada oggi?",
+    "prompt": "Caro diario, qual è una cosa che voglio imparare?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -553,7 +553,7 @@
   },
   {
     "id": "it:writing:jA124",
-    "prompt": "Caro diario, qual è una cosa che voglio cambiare nella mia routine?",
+    "prompt": "Caro diario, cosa ho cucinato o mangiato oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -577,7 +577,7 @@
   },
   {
     "id": "it:writing:jA125",
-    "prompt": "Caro diario, cosa ho fatto oggi? Cosa ho mangiato? Come mi sento?",
+    "prompt": "Caro diario, qual è il mio giorno preferito della settimana? Perché?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -601,7 +601,7 @@
   },
   {
     "id": "it:writing:jA126",
-    "prompt": "Caro diario, qual è stata la prima cosa che ho fatto stamattina?",
+    "prompt": "Caro diario, cosa faccio prima di dormire?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -625,7 +625,7 @@
   },
   {
     "id": "it:writing:jA127",
-    "prompt": "Caro diario, con chi ho passato del tempo oggi? Cosa abbiamo fatto?",
+    "prompt": "Caro diario, per quale cosa sono grato oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -649,7 +649,7 @@
   },
   {
     "id": "it:writing:jA128",
-    "prompt": "Caro diario, quale piccolo momento mi ha reso felice oggi?",
+    "prompt": "Caro diario, cosa ho fatto con la mia famiglia questa settimana?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -673,7 +673,7 @@
   },
   {
     "id": "it:writing:jA129",
-    "prompt": "Caro diario, cosa voglio fare domani?",
+    "prompt": "Caro diario, quale piccolo problema ho avuto oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -697,7 +697,7 @@
   },
   {
     "id": "it:writing:jA130",
-    "prompt": "Caro diario, qual è il mio posto preferito a casa? Perché?",
+    "prompt": "Caro diario, cosa voglio ricordare di questa settimana?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -721,7 +721,7 @@
   },
   {
     "id": "it:writing:jA131",
-    "prompt": "Caro diario, cosa ho visto per strada oggi?",
+    "prompt": "Caro diario, cosa ho fatto oggi? Cosa ho mangiato? Come mi sento?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -745,7 +745,7 @@
   },
   {
     "id": "it:writing:jA132",
-    "prompt": "Caro diario, qual è una cosa che voglio cambiare nella mia routine?",
+    "prompt": "Caro diario, qual è stata la prima cosa che ho fatto stamattina?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -769,7 +769,7 @@
   },
   {
     "id": "it:writing:jA133",
-    "prompt": "Caro diario, cosa ho fatto oggi? Cosa ho mangiato? Come mi sento?",
+    "prompt": "Caro diario, con chi ho passato del tempo oggi? Cosa abbiamo fatto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -793,7 +793,7 @@
   },
   {
     "id": "it:writing:jA134",
-    "prompt": "Caro diario, qual è stata la prima cosa che ho fatto stamattina?",
+    "prompt": "Caro diario, quale piccolo momento mi ha reso felice oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -817,7 +817,7 @@
   },
   {
     "id": "it:writing:jA135",
-    "prompt": "Caro diario, con chi ho passato del tempo oggi? Cosa abbiamo fatto?",
+    "prompt": "Caro diario, cosa voglio fare domani?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -841,7 +841,7 @@
   },
   {
     "id": "it:writing:jA136",
-    "prompt": "Caro diario, quale piccolo momento mi ha reso felice oggi?",
+    "prompt": "Caro diario, qual è il mio posto preferito a casa? Perché?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -865,7 +865,7 @@
   },
   {
     "id": "it:writing:jA137",
-    "prompt": "Caro diario, cosa voglio fare domani?",
+    "prompt": "Caro diario, cosa ho visto per strada oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -889,7 +889,7 @@
   },
   {
     "id": "it:writing:jA138",
-    "prompt": "Caro diario, qual è il mio posto preferito a casa? Perché?",
+    "prompt": "Caro diario, qual è una cosa che voglio cambiare nella mia routine?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -913,7 +913,7 @@
   },
   {
     "id": "it:writing:jA139",
-    "prompt": "Caro diario, cosa ho visto per strada oggi?",
+    "prompt": "Caro diario, cosa ho mangiato a colazione oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -937,7 +937,7 @@
   },
   {
     "id": "it:writing:jA140",
-    "prompt": "Caro diario, qual è una cosa che voglio cambiare nella mia routine?",
+    "prompt": "Caro diario, cosa ho fatto questa sera?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -961,7 +961,7 @@
   },
   {
     "id": "it:writing:jA141",
-    "prompt": "Caro diario, cosa ho fatto oggi? Cosa ho mangiato? Come mi sento?",
+    "prompt": "Caro diario, chi è il mio migliore amico? Cosa facciamo insieme?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -985,7 +985,7 @@
   },
   {
     "id": "it:writing:jA142",
-    "prompt": "Caro diario, qual è stata la prima cosa che ho fatto stamattina?",
+    "prompt": "Caro diario, qual è il mio piatto preferito? Quando lo mangio?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "it:writing:jA143",
-    "prompt": "Caro diario, con chi ho passato del tempo oggi? Cosa abbiamo fatto?",
+    "prompt": "Caro diario, che musica mi piace? Quando la ascolto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "it:writing:jA144",
-    "prompt": "Caro diario, quale piccolo momento mi ha reso felice oggi?",
+    "prompt": "Caro diario, cosa faccio sul telefono ogni giorno?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "it:writing:jA145",
-    "prompt": "Caro diario, cosa voglio fare domani?",
+    "prompt": "Caro diario, qual è la mia stanza preferita a casa? Cosa c'è dentro?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "it:writing:jA146",
-    "prompt": "Caro diario, qual è il mio posto preferito a casa? Perché?",
+    "prompt": "Caro diario, cosa ho fatto lo scorso fine settimana?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "it:writing:jA147",
-    "prompt": "Caro diario, cosa ho visto per strada oggi?",
+    "prompt": "Caro diario, cosa voglio comprare la prossima volta?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "it:writing:jA148",
-    "prompt": "Caro diario, qual è una cosa che voglio cambiare nella mia routine?",
+    "prompt": "Caro diario, che tempo fa oggi? Come mi sento?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "it:writing:jA149",
-    "prompt": "Caro diario, cosa ho fatto oggi? Cosa ho mangiato? Come mi sento?",
+    "prompt": "Caro diario, cosa ho letto o guardato oggi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "it:writing:jA150",
-    "prompt": "Caro diario, qual è stata la prima cosa che ho fatto stamattina?",
+    "prompt": "Caro diario, che sport o esercizio mi piace?",
     "level": "A1",
     "curated": true,
     "track": "journal",
