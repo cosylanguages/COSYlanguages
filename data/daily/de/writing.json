@@ -3055,7 +3055,7 @@
   },
   {
     "id": "de:writing:a2e1",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Gesundheit. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie eine E-Mail an einen Freund: Sie waren krank und erzählen, was passiert ist. Stellen Sie zwei Fragen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3079,7 +3079,7 @@
   },
   {
     "id": "de:writing:a2e2",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Ernährung für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Schreiben Sie eine Mitteilung an Ihre Nachbarn über ein gemeinsames Frühstück. Geben Sie Ort, Zeit und was jeder mitbringt.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3103,7 +3103,7 @@
   },
   {
     "id": "de:writing:a2e3",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Sport für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen kurzen Beitrag für die Stadtteilzeitung über einen Sportkurs. Sagen Sie Ihre Meinung.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3127,7 +3127,7 @@
   },
   {
     "id": "de:writing:a2e4",
-    "prompt": "Beschreiben Sie zum Thema Familie eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation mit Ihrer Familie aus dem letzten Monat. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3151,7 +3151,7 @@
   },
   {
     "id": "de:writing:a2e5",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Freunde. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie eine E-Mail an einen Freund: Sie planen ein Treffen. Stellen Sie zwei Fragen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3175,7 +3175,7 @@
   },
   {
     "id": "de:writing:a2e6",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Arbeit für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Schreiben Sie eine Mitteilung an Ihre Kollegen: Sie kommen später und erklären, warum.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3199,7 +3199,7 @@
   },
   {
     "id": "de:writing:a2e7",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Schule für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen kurzen Beitrag über Ihre alte Schule. Was hat Ihnen gefallen?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3223,7 +3223,7 @@
   },
   {
     "id": "de:writing:a2e8",
-    "prompt": "Beschreiben Sie zum Thema Ausbildung eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation aus Ihrer Ausbildung. Was war schwierig?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3247,7 +3247,7 @@
   },
   {
     "id": "de:writing:a2e9",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Studium. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie an eine Freundin: Sie erzählen, dass Sie mit dem Studium zufrieden sind, und fragen, wie es ihr geht.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3271,7 +3271,7 @@
   },
   {
     "id": "de:writing:a2e10",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Geld für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Schreiben Sie eine Mitteilung an Ihre Nachbarn über eine Sammlung für ein Geschenk. Geben Sie die wichtigsten Informationen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3295,7 +3295,7 @@
   },
   {
     "id": "de:writing:a2e11",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Wohnung für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über Ihr Wohnviertel. Was gefällt Ihnen?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3319,7 +3319,7 @@
   },
   {
     "id": "de:writing:a2e12",
-    "prompt": "Beschreiben Sie zum Thema Stadt eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation in Ihrer Stadt, die Sie geärgert hat. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3343,7 +3343,7 @@
   },
   {
     "id": "de:writing:a2e13",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Dorf. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie eine E-Mail an einen Freund über einen Besuch auf dem Dorf. Stellen Sie zwei Fragen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3367,7 +3367,7 @@
   },
   {
     "id": "de:writing:a2e14",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Umwelt für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Am Samstag sammeln wir Müll im Hof. Bitte bringen Sie Handschuhe mit.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3391,7 +3391,7 @@
   },
   {
     "id": "de:writing:a2e15",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Wetter für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über das Wetter in Ihrer Region. Sagen Sie Ihre Meinung.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3415,7 +3415,7 @@
   },
   {
     "id": "de:writing:a2e16",
-    "prompt": "Beschreiben Sie zum Thema Klima eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation, in der Sie den Klimawandel gespürt haben. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3439,7 +3439,7 @@
   },
   {
     "id": "de:writing:a2e17",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Reise. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie an eine Freundin: Sie erzählen von einer Reise und fragen, ob sie mitkommen möchte.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3463,7 +3463,7 @@
   },
   {
     "id": "de:writing:a2e18",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Urlaub für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Schreiben Sie eine Mitteilung an Ihre Nachbarn: Sie sind im Urlaub und nennen eine Kontaktperson.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3487,7 +3487,7 @@
   },
   {
     "id": "de:writing:a2e19",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Hotel für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über ein Hotel. Was war gut und was nicht?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3511,7 +3511,7 @@
   },
   {
     "id": "de:writing:a2e20",
-    "prompt": "Beschreiben Sie zum Thema Verkehr eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation im Verkehr. Was ist passiert und was haben Sie gemacht?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3535,7 +3535,7 @@
   },
   {
     "id": "de:writing:a2e21",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Technik. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie an einen Freund: Sie berichten von einem neuen Gerät und fragen, ob er es auch kennt.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3559,7 +3559,7 @@
   },
   {
     "id": "de:writing:a2e22",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Internet für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Schreiben Sie eine Mitteilung an Ihre Nachbarn über einen Internetausfall. Geben Sie die wichtigsten Informationen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3583,7 +3583,7 @@
   },
   {
     "id": "de:writing:a2e23",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema sozialen Medien für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über soziale Medien. Sagen Sie Ihre Meinung mit einem Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3607,7 +3607,7 @@
   },
   {
     "id": "de:writing:a2e24",
-    "prompt": "Beschreiben Sie zum Thema Handy eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation, in der Ihr Handy kaputt war. Was haben Sie gemacht?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3631,7 +3631,7 @@
   },
   {
     "id": "de:writing:a2e25",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Musik. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie an einen Freund: Sie waren auf einem Konzert und fragen, welche Musik er mag.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3655,7 +3655,7 @@
   },
   {
     "id": "de:writing:a2e26",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Kino für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Am Freitag gibt es einen Filmabend im Gemeinschaftsraum. Beginn 19 Uhr.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3679,7 +3679,7 @@
   },
   {
     "id": "de:writing:a2e27",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Fernsehen für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über eine Sendung. Warum sehen Sie sie?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3703,7 +3703,7 @@
   },
   {
     "id": "de:writing:a2e28",
-    "prompt": "Beschreiben Sie zum Thema Lesen eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation mit einem Buch. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3727,7 +3727,7 @@
   },
   {
     "id": "de:writing:a2e29",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Kultur. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie an eine Freundin: Sie waren im Museum und fragen, ob sie mitkommen will.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3751,7 +3751,7 @@
   },
   {
     "id": "de:writing:a2e30",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Feste für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Am Sonntag feiern wir ein Straßenfest. Die Straße ist von 10 bis 18 Uhr gesperrt.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3775,7 +3775,7 @@
   },
   {
     "id": "de:writing:a2e31",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Essen für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über Ihr Lieblingsessen. Warum mögen Sie es?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3799,7 +3799,7 @@
   },
   {
     "id": "de:writing:a2e32",
-    "prompt": "Beschreiben Sie zum Thema Kochen eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation beim Kochen. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3823,7 +3823,7 @@
   },
   {
     "id": "de:writing:a2e33",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Kleidung. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie an eine Freundin: Sie haben etwas gekauft und fragen, ob es ihr gefällt.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3847,7 +3847,7 @@
   },
   {
     "id": "de:writing:a2e34",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Einkaufen für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Der Wochenmarkt zieht um. Ab Montag ist er am Bahnhof.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3871,7 +3871,7 @@
   },
   {
     "id": "de:writing:a2e35",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Freizeit für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über Ihre Freizeit. Was machen Sie gern?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3895,7 +3895,7 @@
   },
   {
     "id": "de:writing:a2e36",
-    "prompt": "Beschreiben Sie zum Thema Bewegung eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation, in der Sie sich mehr bewegt haben. Was hat sich verändert?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3919,7 +3919,7 @@
   },
   {
     "id": "de:writing:a2e37",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Schlaf. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie eine E-Mail an einen Freund über Schlafprobleme. Stellen Sie zwei Fragen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3943,7 +3943,7 @@
   },
   {
     "id": "de:writing:a2e38",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Stress für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Wegen Bauarbeiten ist es diese Woche laut. Bitte entschuldigen Sie die Störung.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3967,7 +3967,7 @@
   },
   {
     "id": "de:writing:a2e39",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Freundschaft für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über Freundschaft. Was ist Ihnen wichtig?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3991,7 +3991,7 @@
   },
   {
     "id": "de:writing:a2e40",
-    "prompt": "Beschreiben Sie zum Thema Nachbarschaft eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation mit Ihren Nachbarn. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4015,7 +4015,7 @@
   },
   {
     "id": "de:writing:a2e41",
-    "prompt": "Schreiben Sie eine E-Mail an einen Freund zum Thema Ehrenamt. Erzählen Sie von Ihrem Erlebnis und stellen Sie zwei Fragen.",
+    "prompt": "Schreiben Sie eine E-Mail an eine Organisation: Sie möchten helfen. Stellen Sie zwei Fragen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4039,7 +4039,7 @@
   },
   {
     "id": "de:writing:a2e42",
-    "prompt": "Schreiben Sie eine Mitteilung zum Thema Politik für Ihre Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Am Donnerstag kommt eine Politikerin in den Gemeindesaal. Alle sind eingeladen.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4063,7 +4063,7 @@
   },
   {
     "id": "de:writing:a2e43",
-    "prompt": "Schreiben Sie einen kurzen Beitrag zum Thema Bildung für die Stadtteilzeitung. Sagen Sie Ihre Meinung.",
+    "prompt": "Schreiben Sie einen Beitrag über einen Kurs, den Sie besucht haben. Was war gut?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4087,7 +4087,7 @@
   },
   {
     "id": "de:writing:a2e44",
-    "prompt": "Beschreiben Sie zum Thema Sprache eine Situation aus Ihrem Alltag. Was ist passiert?",
+    "prompt": "Beschreiben Sie eine Situation, in der Sie eine Sprache gebraucht haben. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4111,7 +4111,7 @@
   },
   {
     "id": "de:writing:a2g1",
-    "prompt": "Beschreiben Sie, wie sich das Thema Gesundheit in Ihrem Leben verändert hat. Was ist heute anders?",
+    "prompt": "Beschreiben Sie, wie sich Ihre Gesundheit in den letzten Jahren verändert hat. Was ist heute anders?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4134,7 +4134,7 @@
   },
   {
     "id": "de:writing:a2g2",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Ernährung. Was ist passiert und was haben Sie gelernt?",
+    "prompt": "Erzählen Sie von einem Essen, das Sie nie vergessen. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4157,7 +4157,7 @@
   },
   {
     "id": "de:writing:a2g3",
-    "prompt": "Schreiben Sie einen kurzen Text zum Thema Sport für die Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Schreiben Sie einen kurzen Text über Sport in Ihrer Nachbarschaft. Geben Sie die wichtigsten Informationen.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4180,7 +4180,7 @@
   },
   {
     "id": "de:writing:a2g4",
-    "prompt": "Schreiben Sie einen Text, um Freunde für das Thema Familie zu gewinnen. Nennen Sie zwei Gründe.",
+    "prompt": "Überzeugen Sie Freunde, mehr Zeit mit der Familie zu verbringen. Nennen Sie zwei Gründe.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4203,7 +4203,7 @@
   },
   {
     "id": "de:writing:a2g5",
-    "prompt": "Erklären Sie das Thema Freunde mit einem Beispiel. Warum ist es wichtig?",
+    "prompt": "Warum sind Freunde wichtig? Erzählen Sie von einer Situation, in der ein Freund Ihnen geholfen hat.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4226,7 +4226,7 @@
   },
   {
     "id": "de:writing:a2g6",
-    "prompt": "Schreiben Sie eine kurze Anleitung zum Thema Arbeit. Nennen Sie die wichtigsten Schritte.",
+    "prompt": "Beschreiben Sie Ihren ersten Arbeitstag in drei Schritten.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4249,7 +4249,7 @@
   },
   {
     "id": "de:writing:a2g7",
-    "prompt": "Fassen Sie zwei Meinungen zum Thema Schule zusammen.",
+    "prompt": "Zwei Freunde sprechen über Schule. Fassen Sie ihre Meinungen zusammen.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4272,7 +4272,7 @@
   },
   {
     "id": "de:writing:a2g8",
-    "prompt": "Schreiben Sie eine kurze Bewertung zum Thema Ausbildung. Was ist gut und was ist nicht gut?",
+    "prompt": "Was hat Ihnen in Ihrer Ausbildung am meisten gebracht? Nennen Sie ein Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4295,7 +4295,7 @@
   },
   {
     "id": "de:writing:a2g9",
-    "prompt": "Schreiben Sie eine Nachricht an einen Freund zum Thema Studium. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
+    "prompt": "Schreiben Sie an einen Freund: Was gefällt Ihnen am Studium? Was möchten Sie wissen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4318,7 +4318,7 @@
   },
   {
     "id": "de:writing:a2g10",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Geld. Bitten Sie um Informationen.",
+    "prompt": "Schreiben Sie an Ihre Bank: Sie möchten ein Konto eröffnen. Fragen Sie nach den Kosten.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4341,7 +4341,7 @@
   },
   {
     "id": "de:writing:a2g11",
-    "prompt": "Schreiben Sie eine kurze Szene zum Thema Wohnung. Zwei Personen sind verschiedener Meinung.",
+    "prompt": "Schreiben Sie eine Szene: Zwei Mitbewohner streiten über die Miete. Keiner gibt nach.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4364,7 +4364,7 @@
   },
   {
     "id": "de:writing:a2g12",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Stadt. Was hat Sie heute beschäftigt?",
+    "prompt": "Tagebuch: Was haben Sie heute in Ihrer Stadt erlebt? Was hat Sie gefreut oder geärgert?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4387,7 +4387,7 @@
   },
   {
     "id": "de:writing:a2g13",
-    "prompt": "Beschreiben Sie, wie sich das Thema Dorf in Ihrem Leben verändert hat. Was ist heute anders?",
+    "prompt": "Beschreiben Sie, wie sich das Leben auf dem Dorf verändert hat. Was ist heute anders?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4410,7 +4410,7 @@
   },
   {
     "id": "de:writing:a2g14",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Umwelt. Was ist passiert und was haben Sie gelernt?",
+    "prompt": "Erzählen Sie von einer Umweltaktion. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4433,7 +4433,7 @@
   },
   {
     "id": "de:writing:a2g15",
-    "prompt": "Schreiben Sie einen kurzen Text zum Thema Wetter für die Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Morgen kommt ein Sturm. Was sollen sie beachten?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4456,7 +4456,7 @@
   },
   {
     "id": "de:writing:a2g16",
-    "prompt": "Schreiben Sie einen Text, um Freunde für das Thema Klima zu gewinnen. Nennen Sie zwei Gründe.",
+    "prompt": "Überzeugen Sie Freunde, im Alltag Klima zu sparen. Nennen Sie zwei Gründe.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4479,7 +4479,7 @@
   },
   {
     "id": "de:writing:a2g17",
-    "prompt": "Erklären Sie das Thema Reise mit einem Beispiel. Warum ist es wichtig?",
+    "prompt": "Was lernt man auf Reisen? Erzählen Sie von einer Erfahrung.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4502,7 +4502,7 @@
   },
   {
     "id": "de:writing:a2g18",
-    "prompt": "Schreiben Sie eine kurze Anleitung zum Thema Urlaub. Nennen Sie die wichtigsten Schritte.",
+    "prompt": "Beschreiben Sie, wie Sie einen Urlaub planen: erst, dann, danach.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4525,7 +4525,7 @@
   },
   {
     "id": "de:writing:a2g19",
-    "prompt": "Fassen Sie zwei Meinungen zum Thema Hotel zusammen.",
+    "prompt": "Fassen Sie zwei Meinungen über ein Hotel zusammen.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4548,7 +4548,7 @@
   },
   {
     "id": "de:writing:a2g20",
-    "prompt": "Schreiben Sie eine kurze Bewertung zum Thema Verkehr. Was ist gut und was ist nicht gut?",
+    "prompt": "Was stört Sie am Verkehr in Ihrer Stadt am meisten? Sagen Sie ein Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4571,7 +4571,7 @@
   },
   {
     "id": "de:writing:a2g21",
-    "prompt": "Schreiben Sie eine Nachricht an einen Freund zum Thema Technik. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
+    "prompt": "Schreiben Sie an einen Freund: Welche Technik nutzen Sie? Was empfehlen Sie ihm?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4594,7 +4594,7 @@
   },
   {
     "id": "de:writing:a2g22",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Internet. Bitten Sie um Informationen.",
+    "prompt": "Schreiben Sie an Ihren Anbieter: Ihr Internet ist langsam. Bitten Sie um Hilfe.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4617,7 +4617,7 @@
   },
   {
     "id": "de:writing:a2g23",
-    "prompt": "Schreiben Sie eine kurze Szene zum Thema sozialen Medien. Zwei Personen sind verschiedener Meinung.",
+    "prompt": "Schreiben Sie eine Szene: Zwei Freunde streiten über ein Foto in sozialen Medien.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4640,7 +4640,7 @@
   },
   {
     "id": "de:writing:a2g24",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Handy. Was hat Sie heute beschäftigt?",
+    "prompt": "Tagebuch: Sie haben Ihr Handy zu Hause vergessen. Wie war der Tag?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4663,7 +4663,7 @@
   },
   {
     "id": "de:writing:a2g25",
-    "prompt": "Beschreiben Sie, wie sich das Thema Musik in Ihrem Leben verändert hat. Was ist heute anders?",
+    "prompt": "Wie hat sich Ihr Musikgeschmack verändert? Nennen Sie ein Lied von früher und eines von heute.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4686,7 +4686,7 @@
   },
   {
     "id": "de:writing:a2g26",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Kino. Was ist passiert und was haben Sie gelernt?",
+    "prompt": "Erzählen Sie von einem Kinobesuch. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4709,7 +4709,7 @@
   },
   {
     "id": "de:writing:a2g27",
-    "prompt": "Schreiben Sie einen kurzen Text zum Thema Fernsehen für die Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Die Sendung über unseren Stadtteil läuft heute Abend. Wann und wo?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4732,7 +4732,7 @@
   },
   {
     "id": "de:writing:a2g28",
-    "prompt": "Schreiben Sie einen Text, um Freunde für das Thema Lesen zu gewinnen. Nennen Sie zwei Gründe.",
+    "prompt": "Überzeugen Sie Freunde, mehr zu lesen. Nennen Sie zwei Gründe.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4755,7 +4755,7 @@
   },
   {
     "id": "de:writing:a2g29",
-    "prompt": "Erklären Sie das Thema Kultur mit einem Beispiel. Warum ist es wichtig?",
+    "prompt": "Warum lohnt sich ein Museumsbesuch? Beschreiben Sie ein Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4778,7 +4778,7 @@
   },
   {
     "id": "de:writing:a2g30",
-    "prompt": "Schreiben Sie eine kurze Anleitung zum Thema Feste. Nennen Sie die wichtigsten Schritte.",
+    "prompt": "Beschreiben Sie, wie Sie ein Fest vorbereiten: drei Schritte.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "de:writing:a2g31",
-    "prompt": "Fassen Sie zwei Meinungen zum Thema Essen zusammen.",
+    "prompt": "Zwei Kollegen sprechen über Essen. Fassen Sie ihre Meinungen zusammen.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4824,7 +4824,7 @@
   },
   {
     "id": "de:writing:a2g32",
-    "prompt": "Schreiben Sie eine kurze Bewertung zum Thema Kochen. Was ist gut und was ist nicht gut?",
+    "prompt": "Bewerten Sie einen Kochkurs: Was haben Sie gelernt, was war gut, was nicht?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4847,7 +4847,7 @@
   },
   {
     "id": "de:writing:a2g33",
-    "prompt": "Schreiben Sie eine Nachricht an einen Freund zum Thema Kleidung. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
+    "prompt": "Schreiben Sie an eine Freundin: Was tragen Sie gern? Was würden Sie ihr empfehlen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4870,7 +4870,7 @@
   },
   {
     "id": "de:writing:a2g34",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Einkaufen. Bitten Sie um Informationen.",
+    "prompt": "Schreiben Sie an ein Geschäft: Sie suchen ein Produkt. Fragen Sie nach Preis und Lieferung.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4893,7 +4893,7 @@
   },
   {
     "id": "de:writing:a2g35",
-    "prompt": "Schreiben Sie eine kurze Szene zum Thema Freizeit. Zwei Personen sind verschiedener Meinung.",
+    "prompt": "Schreiben Sie eine Szene: Zwei Freunde streiten über ihre Freizeit. Keiner gibt nach.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4916,7 +4916,7 @@
   },
   {
     "id": "de:writing:a2g36",
-    "prompt": "Schreiben Sie einen Tagebucheintrag zum Thema Bewegung. Was hat Sie heute beschäftigt?",
+    "prompt": "Tagebuch: Sie sind heute viel gelaufen. Wie fühlen Sie sich?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4939,7 +4939,7 @@
   },
   {
     "id": "de:writing:a2g37",
-    "prompt": "Beschreiben Sie, wie sich das Thema Schlaf in Ihrem Leben verändert hat. Was ist heute anders?",
+    "prompt": "Wie schlafen Sie heute im Vergleich zu früher? Was hat sich verändert?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4962,7 +4962,7 @@
   },
   {
     "id": "de:writing:a2g38",
-    "prompt": "Erzählen Sie eine Geschichte zum Thema Stress. Was ist passiert und was haben Sie gelernt?",
+    "prompt": "Erzählen Sie von einer stressigen Situation. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4985,7 +4985,7 @@
   },
   {
     "id": "de:writing:a2g39",
-    "prompt": "Schreiben Sie einen kurzen Text zum Thema Freundschaft für die Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Informieren Sie die Nachbarn: Am Samstag gibt es ein Nachbarschaftsfest. Bringen Sie Freunde mit.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5008,7 +5008,7 @@
   },
   {
     "id": "de:writing:a2g40",
-    "prompt": "Schreiben Sie einen Text, um Freunde für das Thema Nachbarschaft zu gewinnen. Nennen Sie zwei Gründe.",
+    "prompt": "Überzeugen Sie Freunde, gute Nachbarn zu sein. Nennen Sie zwei Gründe.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5031,7 +5031,7 @@
   },
   {
     "id": "de:writing:a2g41",
-    "prompt": "Erklären Sie das Thema Ehrenamt mit einem Beispiel. Warum ist es wichtig?",
+    "prompt": "Was bringt ein Ehrenamt? Erzählen Sie von jemandem, der eines macht.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5054,7 +5054,7 @@
   },
   {
     "id": "de:writing:a2g42",
-    "prompt": "Schreiben Sie eine kurze Anleitung zum Thema Politik. Nennen Sie die wichtigsten Schritte.",
+    "prompt": "Wie informieren Sie sich über Politik? Nennen Sie zwei Wege.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5077,7 +5077,7 @@
   },
   {
     "id": "de:writing:a2g43",
-    "prompt": "Fassen Sie zwei Meinungen zum Thema Bildung zusammen.",
+    "prompt": "Zwei Eltern sprechen über Bildung. Fassen Sie ihre Meinungen zusammen.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5100,7 +5100,7 @@
   },
   {
     "id": "de:writing:a2g44",
-    "prompt": "Schreiben Sie eine kurze Bewertung zum Thema Sprache. Was ist gut und was ist nicht gut?",
+    "prompt": "Bewerten Sie Ihren Sprachkurs: Was hilft Ihnen, was nicht?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5123,7 +5123,7 @@
   },
   {
     "id": "de:writing:a2g45",
-    "prompt": "Schreiben Sie eine Nachricht an einen Freund zum Thema Migration. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
+    "prompt": "Schreiben Sie an einen Freund: Was denken Sie über Migration? Was möchten Sie von ihm wissen?",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5146,7 +5146,7 @@
   },
   {
     "id": "de:writing:a2g46",
-    "prompt": "Schreiben Sie eine formelle E-Mail zum Thema Vielfalt. Bitten Sie um Informationen.",
+    "prompt": "Schreiben Sie an eine Organisation: Sie möchten bei einem Vielfaltsprojekt mitmachen. Fragen Sie nach Terminen.",
     "level": "A2",
     "curated": true,
     "track": "general",
