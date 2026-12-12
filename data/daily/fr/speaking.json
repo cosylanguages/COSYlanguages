@@ -3333,7 +3333,7 @@
   },
   {
     "id": "fr:speaking:c91",
-    "prompt": "Vous êtes à la gare. Achetez un billet pour Paris et demandez l’heure du départ.",
+    "prompt": "Vous êtes à la gare. Achetez un billet pour Paris et demandez le quai de départ.",
     "topic": "Dialogue simulé",
     "level": "A1",
     "curated": true,
@@ -5492,7 +5492,7 @@
   },
   {
     "id": "fr:speaking:b1e2",
-    "prompt": "Revenez sur une expérience des études supérieures qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
+    "prompt": "Qu'est-ce que vos études supérieures vous ont appris sur votre façon d'apprendre ? Donnez un exemple précis.",
     "topic": "les études supérieures",
     "level": "B1",
     "curated": true,
@@ -5503,9 +5503,9 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle expérience racontez-vous ?",
+      "Quel exemple donnez-vous ?",
       "Qu'est-ce qui a été décisif ?",
-      "Qu'est-ce que cela a changé ?"
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
@@ -5528,7 +5528,7 @@
   },
   {
     "id": "fr:speaking:b1e4",
-    "prompt": "On parle de plus en plus de l'alimentation. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
+    "prompt": "L'alimentation est-elle devenue un sujet de débat public ? Donnez votre avis et un exemple.",
     "topic": "l'alimentation",
     "level": "B1",
     "curated": true,
@@ -5539,14 +5539,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Est-ce un progrès du débat ?",
-      "Quelle mode cela peut-il masquer ?",
-      "Quel exemple l'illustre ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e5",
-    "prompt": "Que conseilleriez-vous à une personne qui hésite à commencer le sport ? Donnez deux conseils et expliquez lequel est le plus utile.",
+    "prompt": "Comment aider quelqu'un qui hésite à commencer le sport ? Proposez deux conseils concrets et expliquez lequel est le plus utile.",
     "topic": "le sport et la santé",
     "level": "B1",
     "curated": true,
@@ -5557,9 +5557,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels deux conseils donnez-vous ?",
-      "Lequel est le plus utile ?",
-      "Pourquoi ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
@@ -5582,7 +5582,7 @@
   },
   {
     "id": "fr:speaking:b1e7",
-    "prompt": "Revenez sur une expérience touristique qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
+    "prompt": "Quel séjour touristique a changé votre regard sur une région ? Racontez ce qui a été décisif.",
     "topic": "le tourisme",
     "level": "B1",
     "curated": true,
@@ -5593,9 +5593,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle expérience racontez-vous ?",
+      "Quel exemple donnez-vous ?",
       "Qu'est-ce qui a été décisif ?",
-      "Qu'est-ce que cela a changé ?"
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
@@ -5618,7 +5618,7 @@
   },
   {
     "id": "fr:speaking:b1e9",
-    "prompt": "On parle de plus en plus du recyclage. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
+    "prompt": "Le recyclage est-il une priorité ou une habitude parmi d'autres ? Argumentez avec un exemple.",
     "topic": "le recyclage",
     "level": "B1",
     "curated": true,
@@ -5629,9 +5629,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Est-ce un progrès du débat ?",
-      "Quelle mode cela peut-il masquer ?",
-      "Quel exemple l'illustre ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
@@ -5654,7 +5654,7 @@
   },
   {
     "id": "fr:speaking:b1e11",
-    "prompt": "Présentez deux évolutions marquantes de la technologie dans votre vie. Laquelle change le plus votre quotidien, et pourquoi ?",
+    "prompt": "Quelle technologie a le plus changé votre quotidien ces dernières années ? Expliquez pourquoi.",
     "topic": "la technologie",
     "level": "B1",
     "curated": true,
@@ -5665,14 +5665,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelles deux évolutions présentez-vous ?",
-      "Laquelle change le plus votre quotidien ?",
-      "Pourquoi ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e12",
-    "prompt": "Revenez sur une expérience des réseaux sociaux qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
+    "prompt": "Quelle expérience sur les réseaux sociaux vous a fait changer d'avis ? Qu'avez-vous compris ?",
     "topic": "les réseaux sociaux",
     "level": "B1",
     "curated": true,
@@ -5683,14 +5683,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle expérience racontez-vous ?",
+      "Quel exemple donnez-vous ?",
       "Qu'est-ce qui a été décisif ?",
-      "Qu'est-ce que cela a changé ?"
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e13",
-    "prompt": "Quelle idée reçue sur la vie en ligne faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
+    "prompt": "Quelle idée reçue sur la vie en ligne faut-il corriger ? Donnez un exemple.",
     "topic": "la vie en ligne",
     "level": "B1",
     "curated": true,
@@ -5701,14 +5701,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle idée reçue corrigez-vous ?",
-      "Quel exemple l'illustre ?",
-      "Quelle conséquence en tirez-vous ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e14",
-    "prompt": "On parle de plus en plus des médias. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
+    "prompt": "Les médias occupent-ils trop de place dans le débat public ? Donnez votre avis et un exemple.",
     "topic": "les médias",
     "level": "B1",
     "curated": true,
@@ -5719,9 +5719,9 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Est-ce un progrès du débat ?",
-      "Quelle mode cela peut-il masquer ?",
-      "Quel exemple l'illustre ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
@@ -5762,7 +5762,7 @@
   },
   {
     "id": "fr:speaking:b1e17",
-    "prompt": "Revenez sur une expérience du cinéma qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
+    "prompt": "Quel film vous a fait voir une question autrement ? Racontez ce qui a été décisif.",
     "topic": "le cinéma",
     "level": "B1",
     "curated": true,
@@ -5773,14 +5773,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle expérience racontez-vous ?",
+      "Quel exemple donnez-vous ?",
       "Qu'est-ce qui a été décisif ?",
-      "Qu'est-ce que cela a changé ?"
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e18",
-    "prompt": "Quelle idée reçue sur la lecture faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
+    "prompt": "Quelle idée reçue sur la lecture faut-il corriger ? Appuyez-vous sur un exemple.",
     "topic": "la lecture",
     "level": "B1",
     "curated": true,
@@ -5791,14 +5791,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle idée reçue corrigez-vous ?",
-      "Quel exemple l'illustre ?",
-      "Quelle conséquence en tirez-vous ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e19",
-    "prompt": "On parle de plus en plus des loisirs. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
+    "prompt": "Les loisirs sont-ils devenus une consommation comme une autre ? Argumentez.",
     "topic": "les loisirs",
     "level": "B1",
     "curated": true,
@@ -5809,14 +5809,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Est-ce un progrès du débat ?",
-      "Quelle mode cela peut-il masquer ?",
-      "Quel exemple l'illustre ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e20",
-    "prompt": "Que conseilleriez-vous à une personne qui hésite à faire du bénévolat ? Donnez deux conseils et expliquez lequel est le plus utile.",
+    "prompt": "Comment convaincre quelqu'un d'essayer le bénévolat ? Proposez deux arguments et répondez à une réticence.",
     "topic": "le bénévolat",
     "level": "B1",
     "curated": true,
@@ -5827,14 +5827,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quels deux conseils donnez-vous ?",
-      "Lequel est le plus utile ?",
-      "Pourquoi ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e21",
-    "prompt": "Présentez deux évolutions marquantes de la vie associative dans votre vie. Laquelle change le plus votre quotidien, et pourquoi ?",
+    "prompt": "Quelle évolution de la vie associative avez-vous observée ? Qu'est-ce qui a changé, et pourquoi ?",
     "topic": "la vie associative",
     "level": "B1",
     "curated": true,
@@ -5845,14 +5845,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelles deux évolutions présentez-vous ?",
-      "Laquelle change le plus votre quotidien ?",
-      "Pourquoi ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e22",
-    "prompt": "Revenez sur une expérience de la famille qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
+    "prompt": "Quelle expérience familiale a modifié votre point de vue ? Qu'est-ce qui a été décisif ?",
     "topic": "la famille",
     "level": "B1",
     "curated": true,
@@ -5863,14 +5863,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle expérience racontez-vous ?",
+      "Quel exemple donnez-vous ?",
       "Qu'est-ce qui a été décisif ?",
-      "Qu'est-ce que cela a changé ?"
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e23",
-    "prompt": "Quelle idée reçue sur l'amitié faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
+    "prompt": "Quelle idée reçue sur l'amitié faut-il corriger ? Donnez un exemple.",
     "topic": "les amis",
     "level": "B1",
     "curated": true,
@@ -5881,14 +5881,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle idée reçue corrigez-vous ?",
-      "Quel exemple l'illustre ?",
-      "Quelle conséquence en tirez-vous ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e24",
-    "prompt": "On parle de plus en plus du logement. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
+    "prompt": "Le logement est-il un sujet de débat public ou une affaire privée ? Argumentez.",
     "topic": "le logement",
     "level": "B1",
     "curated": true,
@@ -5899,9 +5899,9 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Est-ce un progrès du débat ?",
-      "Quelle mode cela peut-il masquer ?",
-      "Quel exemple l'illustre ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
@@ -5942,7 +5942,7 @@
   },
   {
     "id": "fr:speaking:b1e27",
-    "prompt": "Revenez sur une expérience de l'argent qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
+    "prompt": "Quelle expérience avec l'argent a changé votre façon de voir les priorités ? Racontez.",
     "topic": "l'argent",
     "level": "B1",
     "curated": true,
@@ -5953,14 +5953,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelle expérience racontez-vous ?",
+      "Quel exemple donnez-vous ?",
       "Qu'est-ce qui a été décisif ?",
-      "Qu'est-ce que cela a changé ?"
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e28",
-    "prompt": "Quelle idée reçue sur le travail faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
+    "prompt": "Quelle idée reçue sur le travail faut-il corriger ? Donnez un exemple précis et expliquez ce qu'il change.",
     "topic": "le travail",
     "level": "B1",
     "curated": true,
@@ -5971,14 +5971,14 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle idée reçue corrigez-vous ?",
-      "Quel exemple l'illustre ?",
-      "Quelle conséquence en tirez-vous ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e29",
-    "prompt": "On parle de plus en plus du chômage. Est-ce un progrès du débat public ou une mode qui masque d'autres problèmes ?",
+    "prompt": "Le chômage est-il une fatalité ou un problème politique ? Donnez votre avis et un exemple.",
     "topic": "le chômage",
     "level": "B1",
     "curated": true,
@@ -5989,9 +5989,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Est-ce un progrès du débat ?",
-      "Quelle mode cela peut-il masquer ?",
-      "Quel exemple l'illustre ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
@@ -6014,7 +6014,7 @@
   },
   {
     "id": "fr:speaking:b1e31",
-    "prompt": "Présentez deux évolutions marquantes de l'école dans votre vie. Laquelle change le plus votre quotidien, et pourquoi ?",
+    "prompt": "Quelle évolution de l'école avez-vous observée ? Qu'est-ce qui a changé, et pourquoi ?",
     "topic": "l'école",
     "level": "B1",
     "curated": true,
@@ -6025,14 +6025,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quelles deux évolutions présentez-vous ?",
-      "Laquelle change le plus votre quotidien ?",
-      "Pourquoi ?"
+      "Quel exemple donnez-vous ?",
+      "Qu'est-ce qui a été décisif ?",
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e32",
-    "prompt": "Revenez sur une expérience des langues qui a modifié votre point de vue. Qu'est-ce qui a été décisif ?",
+    "prompt": "Quelle expérience d'apprentissage des langues a changé votre méthode ? Qu'avez-vous compris ?",
     "topic": "les langues",
     "level": "B1",
     "curated": true,
@@ -6043,9 +6043,9 @@
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quelle expérience racontez-vous ?",
+      "Quel exemple donnez-vous ?",
       "Qu'est-ce qui a été décisif ?",
-      "Qu'est-ce que cela a changé ?"
+      "Quelle conclusion en tirez-vous ?"
     ]
   },
   {
@@ -7031,7 +7031,7 @@
   },
   {
     "id": "fr:speaking:b2e13",
-    "prompt": "Analysez l'impact de la vie en ligne sur la société. Quels effets sont les plus visibles ?",
+    "prompt": "Quels effets la vie en ligne produit-elle sur les relations sociales ? Distinguez les effets visibles des effets moins visibles.",
     "topic": "la vie en ligne",
     "level": "B2",
     "curated": true,
@@ -7121,7 +7121,7 @@
   },
   {
     "id": "fr:speaking:b2e18",
-    "prompt": "Analysez l'impact de la lecture sur la société. Quels effets sont les plus visibles ?",
+    "prompt": "La lecture joue-t-elle encore un rôle social ? Analysez deux effets concrets.",
     "topic": "la lecture",
     "level": "B2",
     "curated": true,
@@ -7211,7 +7211,7 @@
   },
   {
     "id": "fr:speaking:b2e23",
-    "prompt": "Analysez l'impact de l'amitié sur la société. Quels effets sont les plus visibles ?",
+    "prompt": "Quel rôle l'amitié joue-t-elle dans la vie sociale ? Donnez deux exemples concrets.",
     "topic": "les amis",
     "level": "B2",
     "curated": true,
@@ -7707,7 +7707,7 @@
   },
   {
     "id": "fr:speaking:b2g27",
-    "prompt": "Décrivez l'évolution des habitudes financières dans votre pays. Quels changements vous semblent durables ?",
+    "prompt": "Comment les habitudes financières ont-elles changé dans votre pays ? Quels changements vous semblent durables ?",
     "topic": "l'argent",
     "level": "B2",
     "curated": true,
@@ -7809,7 +7809,7 @@
   },
   {
     "id": "fr:speaking:b2g33",
-    "prompt": "Formulez trois questions critiques sur l'immigration. À laquelle est-il le plus difficile de répondre ?",
+    "prompt": "Formulez trois questions critiques sur l'immigration. Laquelle révèle le mieux les présupposés du débat ?",
     "topic": "l'immigration",
     "level": "B2",
     "curated": true,
@@ -8630,7 +8630,7 @@
   },
   {
     "id": "fr:speaking:c1g13",
-    "prompt": "Formulez cinq hypothèses sur l'avenir de la vie en ligne. Discutez leurs présupposés.",
+    "prompt": "Quelles hypothèses peut-on formuler sur l'avenir de la vie en ligne ? Discutez ce qu'elles supposent du comportement humain.",
     "topic": "la vie en ligne",
     "level": "C1",
     "curated": true,
@@ -8834,7 +8834,7 @@
   },
   {
     "id": "fr:speaking:c1g25",
-    "prompt": "Formulez cinq hypothèses sur l'avenir de la ville. Discutez leurs présupposés.",
+    "prompt": "Imaginez trois avenirs possibles de la ville. Quels présupposés politiques chacun révèle-t-il ?",
     "topic": "la ville",
     "level": "C1",
     "curated": true,
@@ -9038,7 +9038,7 @@
   },
   {
     "id": "fr:speaking:c1g37",
-    "prompt": "Formulez cinq hypothèses sur l'avenir de la gastronomie. Discutez leurs présupposés.",
+    "prompt": "La gastronomie de demain dépend de quelles hypothèses ? Formulez-en plusieurs et discutez leurs présupposés.",
     "topic": "la gastronomie",
     "level": "C1",
     "curated": true,
