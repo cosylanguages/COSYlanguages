@@ -193,7 +193,7 @@
   },
   {
     "id": "de:writing:jA109",
-    "prompt": "Liebes Tagebuch, was habe ich heute gemacht? Was habe ich gegessen? Wie fühle ich mich?",
+    "prompt": "Liebes Tagebuch, was habe ich heute zum Frühstück gegessen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -217,7 +217,7 @@
   },
   {
     "id": "de:writing:jA110",
-    "prompt": "Liebes Tagebuch, was war das erste, was ich heute Morgen gemacht habe?",
+    "prompt": "Liebes Tagebuch, was habe ich heute Abend gemacht?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -241,7 +241,7 @@
   },
   {
     "id": "de:writing:jA111",
-    "prompt": "Liebes Tagebuch, mit wem habe ich heute Zeit verbracht? Was haben wir gemacht?",
+    "prompt": "Liebes Tagebuch, wer ist mein bester Freund? Was machen wir zusammen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -265,7 +265,7 @@
   },
   {
     "id": "de:writing:jA112",
-    "prompt": "Liebes Tagebuch, welcher kleine Moment hat mich heute glücklich gemacht?",
+    "prompt": "Liebes Tagebuch, was ist mein Lieblingsessen? Wann esse ich es?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -289,7 +289,7 @@
   },
   {
     "id": "de:writing:jA113",
-    "prompt": "Liebes Tagebuch, was möchte ich morgen machen?",
+    "prompt": "Liebes Tagebuch, welche Musik mag ich? Wann höre ich sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -313,7 +313,7 @@
   },
   {
     "id": "de:writing:jA114",
-    "prompt": "Liebes Tagebuch, was ist mein Lieblingsort zu Hause? Warum?",
+    "prompt": "Liebes Tagebuch, was mache ich jeden Tag auf meinem Handy?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -337,7 +337,7 @@
   },
   {
     "id": "de:writing:jA115",
-    "prompt": "Liebes Tagebuch, was habe ich heute unterwegs gesehen?",
+    "prompt": "Liebes Tagebuch, was ist mein Lieblingszimmer zu Hause? Was ist darin?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -361,7 +361,7 @@
   },
   {
     "id": "de:writing:jA116",
-    "prompt": "Liebes Tagebuch, was möchte ich in meiner Routine ändern?",
+    "prompt": "Liebes Tagebuch, was habe ich letztes Wochenende gemacht?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -385,7 +385,7 @@
   },
   {
     "id": "de:writing:jA117",
-    "prompt": "Liebes Tagebuch, was habe ich heute gemacht? Was habe ich gegessen? Wie fühle ich mich?",
+    "prompt": "Liebes Tagebuch, was möchte ich als Nächstes kaufen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -409,7 +409,7 @@
   },
   {
     "id": "de:writing:jA118",
-    "prompt": "Liebes Tagebuch, was war das erste, was ich heute Morgen gemacht habe?",
+    "prompt": "Liebes Tagebuch, wie ist das Wetter heute? Wie fühle ich mich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -433,7 +433,7 @@
   },
   {
     "id": "de:writing:jA119",
-    "prompt": "Liebes Tagebuch, mit wem habe ich heute Zeit verbracht? Was haben wir gemacht?",
+    "prompt": "Liebes Tagebuch, was habe ich heute gelesen oder gesehen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -457,7 +457,7 @@
   },
   {
     "id": "de:writing:jA120",
-    "prompt": "Liebes Tagebuch, welcher kleine Moment hat mich heute glücklich gemacht?",
+    "prompt": "Liebes Tagebuch, welchen Sport oder welche Bewegung mag ich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -481,7 +481,7 @@
   },
   {
     "id": "de:writing:jA121",
-    "prompt": "Liebes Tagebuch, was möchte ich morgen machen?",
+    "prompt": "Liebes Tagebuch, wer hilft mir, wenn ich ein Problem habe?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -505,7 +505,7 @@
   },
   {
     "id": "de:writing:jA122",
-    "prompt": "Liebes Tagebuch, was ist mein Lieblingsort zu Hause? Warum?",
+    "prompt": "Liebes Tagebuch, was kann ich gut?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -529,7 +529,7 @@
   },
   {
     "id": "de:writing:jA123",
-    "prompt": "Liebes Tagebuch, was habe ich heute unterwegs gesehen?",
+    "prompt": "Liebes Tagebuch, was möchte ich lernen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -553,7 +553,7 @@
   },
   {
     "id": "de:writing:jA124",
-    "prompt": "Liebes Tagebuch, was möchte ich in meiner Routine ändern?",
+    "prompt": "Liebes Tagebuch, was habe ich heute gekocht oder gegessen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -577,7 +577,7 @@
   },
   {
     "id": "de:writing:jA125",
-    "prompt": "Liebes Tagebuch, was habe ich heute gemacht? Was habe ich gegessen? Wie fühle ich mich?",
+    "prompt": "Liebes Tagebuch, was ist mein Lieblingstag der Woche? Warum?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -601,7 +601,7 @@
   },
   {
     "id": "de:writing:jA126",
-    "prompt": "Liebes Tagebuch, was war das erste, was ich heute Morgen gemacht habe?",
+    "prompt": "Liebes Tagebuch, was mache ich, bevor ich schlafen gehe?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -625,7 +625,7 @@
   },
   {
     "id": "de:writing:jA127",
-    "prompt": "Liebes Tagebuch, mit wem habe ich heute Zeit verbracht? Was haben wir gemacht?",
+    "prompt": "Liebes Tagebuch, wofür bin ich heute dankbar?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -649,7 +649,7 @@
   },
   {
     "id": "de:writing:jA128",
-    "prompt": "Liebes Tagebuch, welcher kleine Moment hat mich heute glücklich gemacht?",
+    "prompt": "Liebes Tagebuch, was habe ich diese Woche mit meiner Familie gemacht?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -673,7 +673,7 @@
   },
   {
     "id": "de:writing:jA129",
-    "prompt": "Liebes Tagebuch, was möchte ich morgen machen?",
+    "prompt": "Liebes Tagebuch, welches kleine Problem hatte ich heute?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -697,7 +697,7 @@
   },
   {
     "id": "de:writing:jA130",
-    "prompt": "Liebes Tagebuch, was ist mein Lieblingsort zu Hause? Warum?",
+    "prompt": "Liebes Tagebuch, was möchte ich von dieser Woche behalten?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -721,7 +721,7 @@
   },
   {
     "id": "de:writing:jA131",
-    "prompt": "Liebes Tagebuch, was habe ich heute unterwegs gesehen?",
+    "prompt": "Liebes Tagebuch, was habe ich heute gemacht? Was habe ich gegessen? Wie fühle ich mich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -745,7 +745,7 @@
   },
   {
     "id": "de:writing:jA132",
-    "prompt": "Liebes Tagebuch, was möchte ich in meiner Routine ändern?",
+    "prompt": "Liebes Tagebuch, was war das erste, was ich heute Morgen gemacht habe?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -769,7 +769,7 @@
   },
   {
     "id": "de:writing:jA133",
-    "prompt": "Liebes Tagebuch, was habe ich heute gemacht? Was habe ich gegessen? Wie fühle ich mich?",
+    "prompt": "Liebes Tagebuch, mit wem habe ich heute Zeit verbracht? Was haben wir gemacht?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -793,7 +793,7 @@
   },
   {
     "id": "de:writing:jA134",
-    "prompt": "Liebes Tagebuch, was war das erste, was ich heute Morgen gemacht habe?",
+    "prompt": "Liebes Tagebuch, welcher kleine Moment hat mich heute glücklich gemacht?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -817,7 +817,7 @@
   },
   {
     "id": "de:writing:jA135",
-    "prompt": "Liebes Tagebuch, mit wem habe ich heute Zeit verbracht? Was haben wir gemacht?",
+    "prompt": "Liebes Tagebuch, was möchte ich morgen machen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -841,7 +841,7 @@
   },
   {
     "id": "de:writing:jA136",
-    "prompt": "Liebes Tagebuch, welcher kleine Moment hat mich heute glücklich gemacht?",
+    "prompt": "Liebes Tagebuch, was ist mein Lieblingsort zu Hause? Warum?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -865,7 +865,7 @@
   },
   {
     "id": "de:writing:jA137",
-    "prompt": "Liebes Tagebuch, was möchte ich morgen machen?",
+    "prompt": "Liebes Tagebuch, was habe ich heute unterwegs gesehen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -889,7 +889,7 @@
   },
   {
     "id": "de:writing:jA138",
-    "prompt": "Liebes Tagebuch, was ist mein Lieblingsort zu Hause? Warum?",
+    "prompt": "Liebes Tagebuch, was möchte ich in meiner Routine ändern?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -913,7 +913,7 @@
   },
   {
     "id": "de:writing:jA139",
-    "prompt": "Liebes Tagebuch, was habe ich heute unterwegs gesehen?",
+    "prompt": "Liebes Tagebuch, was habe ich heute zum Frühstück gegessen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -937,7 +937,7 @@
   },
   {
     "id": "de:writing:jA140",
-    "prompt": "Liebes Tagebuch, was möchte ich in meiner Routine ändern?",
+    "prompt": "Liebes Tagebuch, was habe ich heute Abend gemacht?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -961,7 +961,7 @@
   },
   {
     "id": "de:writing:jA141",
-    "prompt": "Liebes Tagebuch, was habe ich heute gemacht? Was habe ich gegessen? Wie fühle ich mich?",
+    "prompt": "Liebes Tagebuch, wer ist mein bester Freund? Was machen wir zusammen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -985,7 +985,7 @@
   },
   {
     "id": "de:writing:jA142",
-    "prompt": "Liebes Tagebuch, was war das erste, was ich heute Morgen gemacht habe?",
+    "prompt": "Liebes Tagebuch, was ist mein Lieblingsessen? Wann esse ich es?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "de:writing:jA143",
-    "prompt": "Liebes Tagebuch, mit wem habe ich heute Zeit verbracht? Was haben wir gemacht?",
+    "prompt": "Liebes Tagebuch, welche Musik mag ich? Wann höre ich sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "de:writing:jA144",
-    "prompt": "Liebes Tagebuch, welcher kleine Moment hat mich heute glücklich gemacht?",
+    "prompt": "Liebes Tagebuch, was mache ich jeden Tag auf meinem Handy?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "de:writing:jA145",
-    "prompt": "Liebes Tagebuch, was möchte ich morgen machen?",
+    "prompt": "Liebes Tagebuch, was ist mein Lieblingszimmer zu Hause? Was ist darin?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "de:writing:jA146",
-    "prompt": "Liebes Tagebuch, was ist mein Lieblingsort zu Hause? Warum?",
+    "prompt": "Liebes Tagebuch, was habe ich letztes Wochenende gemacht?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "de:writing:jA147",
-    "prompt": "Liebes Tagebuch, was habe ich heute unterwegs gesehen?",
+    "prompt": "Liebes Tagebuch, was möchte ich als Nächstes kaufen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "de:writing:jA148",
-    "prompt": "Liebes Tagebuch, was möchte ich in meiner Routine ändern?",
+    "prompt": "Liebes Tagebuch, wie ist das Wetter heute? Wie fühle ich mich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "de:writing:jA149",
-    "prompt": "Liebes Tagebuch, was habe ich heute gemacht? Was habe ich gegessen? Wie fühle ich mich?",
+    "prompt": "Liebes Tagebuch, was habe ich heute gelesen oder gesehen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "de:writing:jA150",
-    "prompt": "Liebes Tagebuch, was war das erste, was ich heute Morgen gemacht habe?",
+    "prompt": "Liebes Tagebuch, welchen Sport oder welche Bewegung mag ich?",
     "level": "A1",
     "curated": true,
     "track": "journal",

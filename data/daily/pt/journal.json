@@ -193,7 +193,7 @@
   },
   {
     "id": "pt:writing:jA109",
-    "prompt": "Querido diário, o que fiz hoje? O que comi? Como me sinto?",
+    "prompt": "Querido diário, o que comi ao pequeno-almoço hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -217,7 +217,7 @@
   },
   {
     "id": "pt:writing:jA110",
-    "prompt": "Querido diário, qual foi a primeira coisa que fiz esta manhã?",
+    "prompt": "Querido diário, o que fiz esta noite?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -241,7 +241,7 @@
   },
   {
     "id": "pt:writing:jA111",
-    "prompt": "Querido diário, com quem passei tempo hoje? O que fizemos?",
+    "prompt": "Querido diário, quem é o meu melhor amigo? O que fazemos juntos?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -265,7 +265,7 @@
   },
   {
     "id": "pt:writing:jA112",
-    "prompt": "Querido diário, que pequeno momento me fez feliz hoje?",
+    "prompt": "Querido diário, qual é a minha comida favorita? Quando a como?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -289,7 +289,7 @@
   },
   {
     "id": "pt:writing:jA113",
-    "prompt": "Querido diário, o que quero fazer amanhã?",
+    "prompt": "Querido diário, que música gosto? Quando a ouço?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -313,7 +313,7 @@
   },
   {
     "id": "pt:writing:jA114",
-    "prompt": "Querido diário, qual é o meu lugar favorito em casa? Porquê?",
+    "prompt": "Querido diário, o que faço no telemóvel todos os dias?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -337,7 +337,7 @@
   },
   {
     "id": "pt:writing:jA115",
-    "prompt": "Querido diário, o que vi pelo caminho hoje?",
+    "prompt": "Querido diário, qual é o meu quarto favorito em casa? O que há lá dentro?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -361,7 +361,7 @@
   },
   {
     "id": "pt:writing:jA116",
-    "prompt": "Querido diário, o que quero mudar na minha rotina?",
+    "prompt": "Querido diário, o que fiz no fim de semana passado?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -385,7 +385,7 @@
   },
   {
     "id": "pt:writing:jA117",
-    "prompt": "Querido diário, o que fiz hoje? O que comi? Como me sinto?",
+    "prompt": "Querido diário, o que quero comprar a seguir?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -409,7 +409,7 @@
   },
   {
     "id": "pt:writing:jA118",
-    "prompt": "Querido diário, qual foi a primeira coisa que fiz esta manhã?",
+    "prompt": "Querido diário, que tempo está hoje? Como me sinto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -433,7 +433,7 @@
   },
   {
     "id": "pt:writing:jA119",
-    "prompt": "Querido diário, com quem passei tempo hoje? O que fizemos?",
+    "prompt": "Querido diário, o que li ou vi hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -457,7 +457,7 @@
   },
   {
     "id": "pt:writing:jA120",
-    "prompt": "Querido diário, que pequeno momento me fez feliz hoje?",
+    "prompt": "Querido diário, que desporto ou exercício gosto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -481,7 +481,7 @@
   },
   {
     "id": "pt:writing:jA121",
-    "prompt": "Querido diário, o que quero fazer amanhã?",
+    "prompt": "Querido diário, quem me ajuda quando tenho um problema?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -505,7 +505,7 @@
   },
   {
     "id": "pt:writing:jA122",
-    "prompt": "Querido diário, qual é o meu lugar favorito em casa? Porquê?",
+    "prompt": "Querido diário, qual é uma coisa que faço bem?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -529,7 +529,7 @@
   },
   {
     "id": "pt:writing:jA123",
-    "prompt": "Querido diário, o que vi pelo caminho hoje?",
+    "prompt": "Querido diário, qual é uma coisa que quero aprender?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -553,7 +553,7 @@
   },
   {
     "id": "pt:writing:jA124",
-    "prompt": "Querido diário, o que quero mudar na minha rotina?",
+    "prompt": "Querido diário, o que cozinhei ou comi hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -577,7 +577,7 @@
   },
   {
     "id": "pt:writing:jA125",
-    "prompt": "Querido diário, o que fiz hoje? O que comi? Como me sinto?",
+    "prompt": "Querido diário, qual é o meu dia favorito da semana? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -601,7 +601,7 @@
   },
   {
     "id": "pt:writing:jA126",
-    "prompt": "Querido diário, qual foi a primeira coisa que fiz esta manhã?",
+    "prompt": "Querido diário, o que faço antes de dormir?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -625,7 +625,7 @@
   },
   {
     "id": "pt:writing:jA127",
-    "prompt": "Querido diário, com quem passei tempo hoje? O que fizemos?",
+    "prompt": "Querido diário, por que coisa estou grato hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -649,7 +649,7 @@
   },
   {
     "id": "pt:writing:jA128",
-    "prompt": "Querido diário, que pequeno momento me fez feliz hoje?",
+    "prompt": "Querido diário, o que fiz com a minha família esta semana?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -673,7 +673,7 @@
   },
   {
     "id": "pt:writing:jA129",
-    "prompt": "Querido diário, o que quero fazer amanhã?",
+    "prompt": "Querido diário, que pequeno problema tive hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -697,7 +697,7 @@
   },
   {
     "id": "pt:writing:jA130",
-    "prompt": "Querido diário, qual é o meu lugar favorito em casa? Porquê?",
+    "prompt": "Querido diário, o que quero guardar desta semana?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -721,7 +721,7 @@
   },
   {
     "id": "pt:writing:jA131",
-    "prompt": "Querido diário, o que vi pelo caminho hoje?",
+    "prompt": "Querido diário, o que fiz hoje? O que comi? Como me sinto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -745,7 +745,7 @@
   },
   {
     "id": "pt:writing:jA132",
-    "prompt": "Querido diário, o que quero mudar na minha rotina?",
+    "prompt": "Querido diário, qual foi a primeira coisa que fiz esta manhã?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -769,7 +769,7 @@
   },
   {
     "id": "pt:writing:jA133",
-    "prompt": "Querido diário, o que fiz hoje? O que comi? Como me sinto?",
+    "prompt": "Querido diário, com quem passei tempo hoje? O que fizemos?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -793,7 +793,7 @@
   },
   {
     "id": "pt:writing:jA134",
-    "prompt": "Querido diário, qual foi a primeira coisa que fiz esta manhã?",
+    "prompt": "Querido diário, que pequeno momento me fez feliz hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -817,7 +817,7 @@
   },
   {
     "id": "pt:writing:jA135",
-    "prompt": "Querido diário, com quem passei tempo hoje? O que fizemos?",
+    "prompt": "Querido diário, o que quero fazer amanhã?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -841,7 +841,7 @@
   },
   {
     "id": "pt:writing:jA136",
-    "prompt": "Querido diário, que pequeno momento me fez feliz hoje?",
+    "prompt": "Querido diário, qual é o meu lugar favorito em casa? Porquê?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -865,7 +865,7 @@
   },
   {
     "id": "pt:writing:jA137",
-    "prompt": "Querido diário, o que quero fazer amanhã?",
+    "prompt": "Querido diário, o que vi pelo caminho hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -889,7 +889,7 @@
   },
   {
     "id": "pt:writing:jA138",
-    "prompt": "Querido diário, qual é o meu lugar favorito em casa? Porquê?",
+    "prompt": "Querido diário, o que quero mudar na minha rotina?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -913,7 +913,7 @@
   },
   {
     "id": "pt:writing:jA139",
-    "prompt": "Querido diário, o que vi pelo caminho hoje?",
+    "prompt": "Querido diário, o que comi ao pequeno-almoço hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -937,7 +937,7 @@
   },
   {
     "id": "pt:writing:jA140",
-    "prompt": "Querido diário, o que quero mudar na minha rotina?",
+    "prompt": "Querido diário, o que fiz esta noite?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -961,7 +961,7 @@
   },
   {
     "id": "pt:writing:jA141",
-    "prompt": "Querido diário, o que fiz hoje? O que comi? Como me sinto?",
+    "prompt": "Querido diário, quem é o meu melhor amigo? O que fazemos juntos?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -985,7 +985,7 @@
   },
   {
     "id": "pt:writing:jA142",
-    "prompt": "Querido diário, qual foi a primeira coisa que fiz esta manhã?",
+    "prompt": "Querido diário, qual é a minha comida favorita? Quando a como?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "pt:writing:jA143",
-    "prompt": "Querido diário, com quem passei tempo hoje? O que fizemos?",
+    "prompt": "Querido diário, que música gosto? Quando a ouço?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "pt:writing:jA144",
-    "prompt": "Querido diário, que pequeno momento me fez feliz hoje?",
+    "prompt": "Querido diário, o que faço no telemóvel todos os dias?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "pt:writing:jA145",
-    "prompt": "Querido diário, o que quero fazer amanhã?",
+    "prompt": "Querido diário, qual é o meu quarto favorito em casa? O que há lá dentro?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "pt:writing:jA146",
-    "prompt": "Querido diário, qual é o meu lugar favorito em casa? Porquê?",
+    "prompt": "Querido diário, o que fiz no fim de semana passado?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "pt:writing:jA147",
-    "prompt": "Querido diário, o que vi pelo caminho hoje?",
+    "prompt": "Querido diário, o que quero comprar a seguir?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "pt:writing:jA148",
-    "prompt": "Querido diário, o que quero mudar na minha rotina?",
+    "prompt": "Querido diário, que tempo está hoje? Como me sinto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "pt:writing:jA149",
-    "prompt": "Querido diário, o que fiz hoje? O que comi? Como me sinto?",
+    "prompt": "Querido diário, o que li ou vi hoje?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "pt:writing:jA150",
-    "prompt": "Querido diário, qual foi a primeira coisa que fiz esta manhã?",
+    "prompt": "Querido diário, que desporto ou exercício gosto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
