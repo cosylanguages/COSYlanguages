@@ -42,9 +42,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -66,9 +66,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -90,9 +90,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -138,9 +138,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -162,9 +162,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -186,9 +186,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -210,9 +210,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -234,9 +234,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -258,9 +258,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -282,9 +282,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -306,9 +306,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -330,110 +330,14 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
     "id": "fr:writing:jA115",
     "prompt": "Cher journal, quelle est ma pièce préférée à la maison ? Qu'est-ce qu'il y a dedans ?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA116",
-    "prompt": "Cher journal, qu'est-ce que j'ai fait le week-end dernier ?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA117",
-    "prompt": "Cher journal, qu'est-ce que je veux acheter ensuite ?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA118",
-    "prompt": "Cher journal, quel temps fait-il aujourd'hui ? Comment je me sens ?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA119",
-    "prompt": "Cher journal, qu'est-ce que j'ai lu ou regardé aujourd'hui ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -456,6 +360,102 @@
     ]
   },
   {
+    "id": "fr:writing:jA116",
+    "prompt": "Cher journal, qu'est-ce que j'ai fait le week-end dernier ?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA117",
+    "prompt": "Cher journal, qu'est-ce que je veux acheter ensuite ?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA118",
+    "prompt": "Cher journal, quel temps fait-il aujourd'hui ? Comment je me sens ?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA119",
+    "prompt": "Cher journal, qu'est-ce que j'ai lu ou regardé aujourd'hui ?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+    ]
+  },
+  {
     "id": "fr:writing:jA120",
     "prompt": "Cher journal, quel sport ou quel exercice j'aime ?",
     "level": "A1",
@@ -474,9 +474,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -498,9 +498,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -522,9 +522,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -546,9 +546,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -570,9 +570,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -618,9 +618,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -642,9 +642,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -666,9 +666,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -714,9 +714,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -738,9 +738,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -762,9 +762,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -786,9 +786,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -810,9 +810,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -834,9 +834,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -858,9 +858,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -882,9 +882,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -906,9 +906,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
@@ -930,9 +930,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?"
     ]
   },
   {
@@ -954,9 +954,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
     ]
   },
   {
@@ -978,9 +978,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
     ]
   },
   {
@@ -1002,9 +1002,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
     ]
   },
   {
@@ -1026,9 +1026,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
     ]
   },
   {
@@ -1050,9 +1050,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -1074,9 +1074,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -1098,9 +1098,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -1122,9 +1122,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -1146,9 +1146,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -1194,9 +1194,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -1218,9 +1218,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -1242,9 +1242,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -1290,9 +1290,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -1314,9 +1314,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -1338,9 +1338,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -1362,9 +1362,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -1386,9 +1386,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -1410,9 +1410,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -1434,9 +1434,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -1458,9 +1458,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -1482,110 +1482,14 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
     "id": "fr:writing:jA213",
     "prompt": "Cher journal, je veux décrire la routine du matin dans ma vie. Que dirais-je à quelqu'un qui ressent la même chose ?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA214",
-    "prompt": "Cher journal, je veux décrire la lecture dans ma vie. Qu'est-ce que je veux changer la prochaine fois ?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA215",
-    "prompt": "Cher journal, je veux décrire une célébration dans ma vie. Quelle est la partie la plus importante pour moi ?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA216",
-    "prompt": "Cher journal, je veux décrire le sport dans ma vie. Qu'est-ce que je veux garder de tout cela ?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA217",
-    "prompt": "Cher journal, je veux décrire les projets d'avenir dans ma vie. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1608,6 +1512,102 @@
     ]
   },
   {
+    "id": "fr:writing:jA214",
+    "prompt": "Cher journal, je veux décrire la lecture dans ma vie. Qu'est-ce que je veux changer la prochaine fois ?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA215",
+    "prompt": "Cher journal, je veux décrire une célébration dans ma vie. Quelle est la partie la plus importante pour moi ?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA216",
+    "prompt": "Cher journal, je veux décrire le sport dans ma vie. Qu'est-ce que je veux garder de tout cela ?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA217",
+    "prompt": "Cher journal, je veux décrire les projets d'avenir dans ma vie. Qu'est-ce que je dirais à un ami à ce sujet ?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+    ]
+  },
+  {
     "id": "fr:writing:jA218",
     "prompt": "Cher journal, je veux décrire les animaux dans ma vie. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "A2",
@@ -1626,9 +1626,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -1650,9 +1650,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -1674,9 +1674,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -1698,9 +1698,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -1722,9 +1722,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -1770,9 +1770,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -1794,9 +1794,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -1818,9 +1818,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -1866,9 +1866,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -1890,9 +1890,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -1914,9 +1914,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -1938,9 +1938,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -1962,9 +1962,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -1986,9 +1986,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -2010,9 +2010,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -2034,9 +2034,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -2058,110 +2058,14 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
     "id": "fr:writing:jA237",
     "prompt": "Cher journal, je veux écrire un message à un ami au sujet des amis d'enfance. Quel détail je veux retenir ?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA238",
-    "prompt": "Cher journal, je veux écrire un message à un ami au sujet des amis. Comment cela se relie-t-il à ma semaine ?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA239",
-    "prompt": "Cher journal, Planifiez une activité liée à une fête de famille. Qu'est-ce qui m'a surpris ?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA240",
-    "prompt": "Cher journal, Planifiez une activité liée au logement. Qu'est-ce que je veux essayer ensuite ?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jA241",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la lecture ». Qu'est-ce que je ressens à ce sujet ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2184,6 +2088,102 @@
     ]
   },
   {
+    "id": "fr:writing:jA238",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet des amis. Comment cela se relie-t-il à ma semaine ?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA239",
+    "prompt": "Cher journal, Planifiez une activité liée à une fête de famille. Qu'est-ce qui m'a surpris ?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA240",
+    "prompt": "Cher journal, Planifiez une activité liée au logement. Qu'est-ce que je veux essayer ensuite ?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jA241",
+    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la lecture ». Qu'est-ce que je ressens à ce sujet ?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+    ]
+  },
+  {
     "id": "fr:writing:jA242",
     "prompt": "Cher journal, je veux écrire un petit texte pour informer mes voisins au sujet d'une célébration. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "A2",
@@ -2202,9 +2202,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -2226,9 +2226,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -2250,9 +2250,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -2274,9 +2274,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -2298,9 +2298,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -2346,9 +2346,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -2370,9 +2370,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -2394,9 +2394,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -2442,9 +2442,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -2466,9 +2466,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -2490,9 +2490,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -2514,9 +2514,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -2538,9 +2538,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -2562,9 +2562,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -2586,9 +2586,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -2610,9 +2610,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -2634,9 +2634,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
@@ -2658,9 +2658,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?"
     ]
   },
   {
@@ -2682,9 +2682,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
     ]
   },
   {
@@ -2706,9 +2706,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
     ]
   },
   {
@@ -2730,9 +2730,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
     ]
   },
   {
@@ -2754,14 +2754,62 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
     ]
   },
   {
     "id": "fr:writing:jB116",
     "prompt": "Cher journal, je veux décrire l'évolution de la ville dans mon pays. Qu'est-ce que je veux garder de tout cela ?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jB117",
+    "prompt": "Cher journal, je veux décrire l'évolution de la gastronomie dans mon pays. Qu'est-ce que je dirais à un ami à ce sujet ?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jB118",
+    "prompt": "Cher journal, je veux écrire une courte scène où deux personnes discutent de la technologie sans se mettre d'accord. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2784,54 +2832,6 @@
     ]
   },
   {
-    "id": "fr:writing:jB117",
-    "prompt": "Cher journal, je veux décrire l'évolution de la gastronomie dans mon pays. Qu'est-ce que je dirais à un ami à ce sujet ?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB118",
-    "prompt": "Cher journal, je veux écrire une courte scène où deux personnes discutent de la technologie sans se mettre d'accord. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
-    ]
-  },
-  {
     "id": "fr:writing:jB119",
     "prompt": "Cher journal, je veux décrire mon expérience de la santé au quotidien. Qu'est-ce que je veux mieux comprendre ?",
     "level": "B1",
@@ -2850,9 +2850,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -2874,9 +2874,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -2922,9 +2922,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -2946,9 +2946,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -2970,9 +2970,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -3018,9 +3018,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -3042,9 +3042,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -3066,9 +3066,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -3090,9 +3090,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -3114,9 +3114,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -3138,9 +3138,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -3162,9 +3162,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -3186,9 +3186,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -3210,110 +3210,14 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
     "id": "fr:writing:jB135",
     "prompt": "Cher journal, aujourd'hui je veux écrire sur « les transports ». Qu'est-ce que je ressens à ce sujet ?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB136",
-    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Qu'est-ce que je ferais autrement ?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB137",
-    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du recyclage. Quel détail je veux retenir ?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB138",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la culture pour les habitants de mon quartier ». Qu'est-ce que je ressens à ce sujet ?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB139",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la famille ». Qu'est-ce que je ressens à ce sujet ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3336,6 +3240,102 @@
     ]
   },
   {
+    "id": "fr:writing:jB136",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Qu'est-ce que je ferais autrement ?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jB137",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du recyclage. Quel détail je veux retenir ?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jB138",
+    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la culture pour les habitants de mon quartier ». Qu'est-ce que je ressens à ce sujet ?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jB139",
+    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la famille ». Qu'est-ce que je ressens à ce sujet ?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+    ]
+  },
+  {
     "id": "fr:writing:jB140",
     "prompt": "Cher journal, aujourd'hui je veux écrire sur « la diversité ». Qu'est-ce que je ressens à ce sujet ?",
     "level": "B1",
@@ -3354,9 +3354,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -3378,9 +3378,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -3402,9 +3402,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -3426,9 +3426,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -3450,9 +3450,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -3498,9 +3498,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -3522,9 +3522,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -3546,9 +3546,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -3594,9 +3594,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -3618,9 +3618,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -3642,9 +3642,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -3666,9 +3666,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -3690,9 +3690,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -3714,9 +3714,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -3738,9 +3738,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -3762,9 +3762,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -3786,9 +3786,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
@@ -3810,9 +3810,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?"
     ]
   },
   {
@@ -3834,9 +3834,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
     ]
   },
   {
@@ -3858,9 +3858,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
     ]
   },
   {
@@ -3882,9 +3882,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
     ]
   },
   {
@@ -3906,9 +3906,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
     ]
   },
   {
@@ -3930,9 +3930,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -3954,9 +3954,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -3978,9 +3978,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -4002,9 +4002,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -4026,9 +4026,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -4074,9 +4074,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -4098,9 +4098,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -4122,9 +4122,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -4170,9 +4170,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -4194,9 +4194,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -4218,9 +4218,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -4242,9 +4242,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -4266,9 +4266,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -4290,9 +4290,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -4314,9 +4314,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -4338,9 +4338,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -4362,110 +4362,14 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
     "id": "fr:writing:jB233",
     "prompt": "Cher journal, je veux expliquer les mécanismes du sport et la santé et leurs conséquences à long terme. Qu'est-ce que je dirais à un ami à ce sujet ?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB234",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Élaborez un plan d'action pour les transports. Quelles étapes seraient prioritaires, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB235",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Élaborez un plan d'action pour la famille. Quelles étapes seraient prioritaires, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB236",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie associative ». Qu'est-ce que je ressens à ce sujet ?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jB237",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'immigration ». Qu'est-ce que je ressens à ce sujet ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4488,6 +4392,102 @@
     ]
   },
   {
+    "id": "fr:writing:jB234",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Élaborez un plan d'action pour les transports. Quelles étapes seraient prioritaires, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jB235",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Élaborez un plan d'action pour la famille. Quelles étapes seraient prioritaires, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jB236",
+    "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie associative ». Qu'est-ce que je ressens à ce sujet ?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jB237",
+    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'immigration ». Qu'est-ce que je ressens à ce sujet ?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+    ]
+  },
+  {
     "id": "fr:writing:jB238",
     "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Comment cela se relie-t-il à ma semaine ?",
     "level": "B2",
@@ -4506,9 +4506,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -4530,9 +4530,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -4554,9 +4554,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -4578,9 +4578,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -4602,9 +4602,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -4650,9 +4650,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -4674,9 +4674,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -4698,9 +4698,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -4746,9 +4746,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -4770,9 +4770,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -4794,9 +4794,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -4818,9 +4818,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -4842,9 +4842,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -4866,9 +4866,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -4890,9 +4890,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -4914,9 +4914,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -4938,110 +4938,14 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
     "id": "fr:writing:jC107",
     "prompt": "Cher journal, je veux raconter un épisode lié aux médias qui a modifié mes certitudes. Qu'est-ce qui m'a surpris ?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC108",
-    "prompt": "Cher journal, je veux raconter un épisode lié aux études supérieures qui a modifié mes certitudes. Qu'est-ce que je veux essayer ensuite ?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC109",
-    "prompt": "Cher journal, je veux raconter un épisode lié au numérique qui a transformé mon compréhension du problème. À qui pourrais-je en parler ?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC110",
-    "prompt": "Cher journal, je veux raconter un épisode lié aux voyages qui a transformé mon compréhension du problème. Qu'est-ce que j'apprends sur moi-même ?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC111",
-    "prompt": "Cher journal, je veux raconter un épisode lié à la campagne qui a modifié mes certitudes. Qu'est-ce que je veux lâcher ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5064,6 +4968,102 @@
     ]
   },
   {
+    "id": "fr:writing:jC108",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux études supérieures qui a modifié mes certitudes. Qu'est-ce que je veux essayer ensuite ?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC109",
+    "prompt": "Cher journal, je veux raconter un épisode lié au numérique qui a transformé mon compréhension du problème. À qui pourrais-je en parler ?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC110",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux voyages qui a transformé mon compréhension du problème. Qu'est-ce que j'apprends sur moi-même ?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC111",
+    "prompt": "Cher journal, je veux raconter un épisode lié à la campagne qui a modifié mes certitudes. Qu'est-ce que je veux lâcher ?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+    ]
+  },
+  {
     "id": "fr:writing:jC112",
     "prompt": "Cher journal, je veux raconter un épisode lié au climat qui a modifié mes certitudes. Qu'est-ce qui m'a fait sourire ?",
     "level": "C1",
@@ -5082,9 +5082,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -5106,9 +5106,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -5130,9 +5130,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -5154,9 +5154,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -5178,9 +5178,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -5226,9 +5226,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -5250,9 +5250,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -5274,9 +5274,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -5322,9 +5322,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -5346,9 +5346,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -5370,9 +5370,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -5394,9 +5394,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -5418,9 +5418,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -5442,9 +5442,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -5466,9 +5466,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -5490,9 +5490,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -5514,9 +5514,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
@@ -5538,9 +5538,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?"
     ]
   },
   {
@@ -5562,9 +5562,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
     ]
   },
   {
@@ -5586,9 +5586,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
     ]
   },
   {
@@ -5610,9 +5610,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
     ]
   },
   {
@@ -5634,14 +5634,62 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
     ]
   },
   {
     "id": "fr:writing:jC136",
     "prompt": "Cher journal, aujourd'hui je veux écrire sur « la vie associative ». Qu'est-ce que je ressens à ce sujet ?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC137",
+    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'immigration ». Qu'est-ce que je ressens à ce sujet ?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC138",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Comment cela se relie-t-il à ma semaine ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5664,54 +5712,6 @@
     ]
   },
   {
-    "id": "fr:writing:jC137",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'immigration ». Qu'est-ce que je ressens à ce sujet ?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC138",
-    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Comment cela se relie-t-il à ma semaine ?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
-    ]
-  },
-  {
     "id": "fr:writing:jC139",
     "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Élaborez une stratégie pour la diversité. Quels compromis seraient inévitables ? » Qu'est-ce qui me vient à l'esprit ?",
     "level": "C1",
@@ -5730,9 +5730,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -5754,9 +5754,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -5802,9 +5802,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -5826,9 +5826,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -5850,9 +5850,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -5898,9 +5898,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -5922,9 +5922,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -5946,9 +5946,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -5970,9 +5970,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -5994,9 +5994,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -6018,9 +6018,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -6042,9 +6042,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -6066,9 +6066,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -6090,110 +6090,14 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
     "id": "fr:writing:jC205",
     "prompt": "Cher journal, je veux raconter une expérience liée à la formation qui a ébranlé un cadre que je teniez pour évident. Quel détail je veux retenir ?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC206",
-    "prompt": "Cher journal, aujourd'hui je veux écrire sur le prix d'une certitude abandonnée. Qu'est-ce qu'elle protégeait en moi ?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC207",
-    "prompt": "Cher journal, je veux raconter un épisode lié aux médias où mon jugement s'est révélé tributaire d'un angle mort. Qu'est-ce qui m'a surpris ?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC208",
-    "prompt": "Cher journal, je veux raconter un épisode lié aux études supérieures où mon jugement s'est révélé tributaire d'un angle mort. Qu'est-ce que je veux essayer ensuite ?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC209",
-    "prompt": "Cher journal, je veux raconter une expérience liée au numérique qui a ébranlé un cadre que je teniez pour évident. À qui pourrais-je en parler ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6216,6 +6120,102 @@
     ]
   },
   {
+    "id": "fr:writing:jC206",
+    "prompt": "Cher journal, aujourd'hui je veux écrire sur le prix d'une certitude abandonnée. Qu'est-ce qu'elle protégeait en moi ?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC207",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux médias où mon jugement s'est révélé tributaire d'un angle mort. Qu'est-ce qui m'a surpris ?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC208",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux études supérieures où mon jugement s'est révélé tributaire d'un angle mort. Qu'est-ce que je veux essayer ensuite ?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC209",
+    "prompt": "Cher journal, je veux raconter une expérience liée au numérique qui a ébranlé un cadre que je teniez pour évident. À qui pourrais-je en parler ?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+    ]
+  },
+  {
     "id": "fr:writing:jC210",
     "prompt": "Cher journal, je veux raconter une expérience liée aux voyages qui a ébranlé un cadre que je teniez pour évident. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "C2",
@@ -6234,9 +6234,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -6258,9 +6258,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -6282,9 +6282,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -6306,9 +6306,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -6330,9 +6330,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -6378,9 +6378,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -6402,9 +6402,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -6426,9 +6426,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -6474,9 +6474,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -6498,9 +6498,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
@@ -6522,9 +6522,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu’est-ce que cela m’a fait ressentir ?",
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?"
     ]
   },
   {
@@ -6546,9 +6546,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
     ]
   },
   {
@@ -6570,9 +6570,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
     ]
   },
   {
@@ -6594,9 +6594,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -6618,9 +6618,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   },
   {
@@ -6642,9 +6642,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?"
     ]
   },
   {
@@ -6666,9 +6666,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?"
     ]
   },
   {
@@ -6690,9 +6690,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu’est-ce que je dirais à un ami ?",
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?"
     ]
   },
   {
@@ -6714,9 +6714,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?"
     ]
   },
   {
@@ -6738,9 +6738,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?"
     ]
   },
   {
@@ -6762,9 +6762,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?",
+      "Qu’est-ce que cela m’a fait ressentir ?"
     ]
   },
   {
@@ -6786,9 +6786,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?"
     ]
   },
   {
@@ -6810,9 +6810,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Comment cela se relie-t-il à ma semaine ?",
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?"
     ]
   },
   {
@@ -6834,9 +6834,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Que dirais-je à quelqu'un qui ressent la même chose ?",
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?"
     ]
   },
   {
@@ -6858,9 +6858,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Quel petit détail je ne veux pas oublier ?",
+      "Que ferais-je autrement la prochaine fois ?",
+      "Pour quoi suis-je reconnaissant aujourd’hui ?"
     ]
   },
   {
@@ -6882,9 +6882,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux mieux comprendre ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?"
     ]
   },
   {
@@ -6906,9 +6906,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce que j'apprends sur moi-même ?",
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?"
     ]
   },
   {
@@ -6954,9 +6954,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu’est-ce que je veux emporter avec moi demain ?",
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
     ]
   },
   {
@@ -6978,9 +6978,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Qu'est-ce qui m'a surpris ?",
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?"
     ]
   },
   {
@@ -7002,9 +7002,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je veux changer la prochaine fois ?",
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?"
     ]
   },
   {
@@ -7050,9 +7050,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Qu'est-ce que je ferais autrement ?",
+      "Quel détail je veux retenir ?",
+      "Comment cela se relie-t-il à ma semaine ?"
     ]
   },
   {
@@ -7074,62 +7074,14 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce que je veux lâcher ?",
+      "Qu'est-ce qui m'a fait sourire ?",
+      "Que dirais-je à quelqu'un qui ressent la même chose ?"
     ]
   },
   {
     "id": "fr:writing:jC246",
     "prompt": "Cher journal, aujourd'hui je veux écrire sur « l'énergie ». Qu'est-ce que je ressens à ce sujet ?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC247",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Rédigez un cadre d'évaluation pour la lecture. Justifiez les critères et exposez leurs limites. » Qu'est-ce qui me vient à l'esprit ?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrée de journal",
-    "activity": "journal",
-    "genre": "Journal",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
-    ],
-    "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
-    ]
-  },
-  {
-    "id": "fr:writing:jC248",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Rédigez un cadre d'évaluation pour la formation. Justifiez les critères et exposez leurs limites. » Qu'est-ce qui me vient à l'esprit ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7152,6 +7104,54 @@
     ]
   },
   {
+    "id": "fr:writing:jC247",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Rédigez un cadre d'évaluation pour la lecture. Justifiez les critères et exposez leurs limites. » Qu'est-ce qui me vient à l'esprit ?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je dirais à un ami à ce sujet ?",
+      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+      "Qu'est-ce que je veux mieux comprendre ?"
+    ]
+  },
+  {
+    "id": "fr:writing:jC248",
+    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Rédigez un cadre d'évaluation pour la formation. Justifiez les critères et exposez leurs limites. » Qu'est-ce qui me vient à l'esprit ?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrée de journal",
+    "activity": "journal",
+    "genre": "Journal",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "J’ai écrit à la première personne.",
+      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
+      "J’ai vérifié les temps du passé et du présent."
+    ],
+    "follow_ups": [
+      "Qu'est-ce que je veux essayer ensuite ?",
+      "À qui pourrais-je en parler ?",
+      "Qu'est-ce que j'apprends sur moi-même ?"
+    ]
+  },
+  {
     "id": "fr:writing:jC249",
     "prompt": "Cher journal, aujourd'hui je veux écrire sur «  le sport et la santé  ». Qu'est-ce que je ressens à ce sujet ?",
     "level": "C2",
@@ -7170,9 +7170,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Quelle est la partie la plus importante pour moi ?",
+      "Qu'est-ce que je veux garder de tout cela ?",
+      "Qu’est-ce que je veux retenir de cela ?"
     ]
   },
   {
@@ -7194,9 +7194,9 @@
       "J’ai vérifié les temps du passé et du présent."
     ],
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Pour quoi suis-je reconnaissant aujourd’hui ?",
+      "Qu’est-ce que j’ai appris sur moi-même ?",
+      "Qu’est-ce que je veux emporter avec moi demain ?"
     ]
   }
 ]
