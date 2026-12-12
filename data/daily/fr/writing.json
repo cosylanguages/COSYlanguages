@@ -10489,7 +10489,7 @@
   },
   {
     "id": "fr:writing:c1e1",
-    "prompt": "Rédigez un essai sur la vie professionnelle. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur l'équilibre entre vie professionnelle et vie personnelle. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10513,7 +10513,7 @@
   },
   {
     "id": "fr:writing:c1e2",
-    "prompt": "Rédigez une lettre formelle argumentée au sujet des études supérieures. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un ministère au sujet de l'accès aux études supérieures. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10537,7 +10537,7 @@
   },
   {
     "id": "fr:writing:c1e3",
-    "prompt": "Rédigez un article de fond sur la santé au quotidien. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur les inégalités de santé au quotidien. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10561,7 +10561,7 @@
   },
   {
     "id": "fr:writing:c1e4",
-    "prompt": "Rédigez un rapport analytique sur l'alimentation. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la précarité alimentaire dans votre région. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10585,7 +10585,7 @@
   },
   {
     "id": "fr:writing:c1e5",
-    "prompt": "Rédigez un essai sur le sport et la santé. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur la place du sport dans les politiques de santé publique. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10609,7 +10609,7 @@
   },
   {
     "id": "fr:writing:c1e6",
-    "prompt": "Rédigez une lettre formelle argumentée au sujet des voyages. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un office de tourisme au sujet des voyages responsables. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10633,7 +10633,7 @@
   },
   {
     "id": "fr:writing:c1e7",
-    "prompt": "Rédigez un article de fond sur le tourisme. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur les effets du tourisme de masse sur les centres historiques. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10657,7 +10657,7 @@
   },
   {
     "id": "fr:writing:c1e8",
-    "prompt": "Rédigez un rapport analytique sur l'environnement. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la politique environnementale de votre ville. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10681,7 +10681,7 @@
   },
   {
     "id": "fr:writing:c1e9",
-    "prompt": "Rédigez un essai sur le recyclage. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur les limites du recyclage comme réponse à la crise des déchets. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10705,7 +10705,7 @@
   },
   {
     "id": "fr:writing:c1e10",
-    "prompt": "Rédigez une lettre formelle argumentée au sujet des transports. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un élu au sujet de la gratuité des transports en commun. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10729,7 +10729,7 @@
   },
   {
     "id": "fr:writing:c1e11",
-    "prompt": "Rédigez un article de fond sur la technologie. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur les effets de l'intelligence artificielle sur le travail. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10753,7 +10753,7 @@
   },
   {
     "id": "fr:writing:c1e12",
-    "prompt": "Rédigez un rapport analytique sur les réseaux sociaux. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur l'impact des réseaux sociaux sur la vie démocratique. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10777,7 +10777,7 @@
   },
   {
     "id": "fr:writing:c1e13",
-    "prompt": "Rédigez un essai sur la vie en ligne. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur la frontière entre vie privée et vie publique à l'ère numérique. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10801,7 +10801,7 @@
   },
   {
     "id": "fr:writing:c1e14",
-    "prompt": "Rédigez une lettre formelle argumentée au sujet des médias. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à une rédaction au sujet de la confiance dans la presse. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10825,7 +10825,7 @@
   },
   {
     "id": "fr:writing:c1e15",
-    "prompt": "Rédigez un article de fond sur la culture. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur l'accès à la culture dans les territoires ruraux. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10849,7 +10849,7 @@
   },
   {
     "id": "fr:writing:c1e16",
-    "prompt": "Rédigez un rapport analytique sur la musique. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la place de la musique dans l'éducation. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10873,7 +10873,7 @@
   },
   {
     "id": "fr:writing:c1e17",
-    "prompt": "Rédigez un essai sur le cinéma. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur l'avenir du cinéma indépendant face aux plateformes. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10897,7 +10897,7 @@
   },
   {
     "id": "fr:writing:c1e18",
-    "prompt": "Rédigez une lettre formelle argumentée au sujet de la lecture. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à une bibliothèque au sujet de l'accès à la lecture. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10921,7 +10921,7 @@
   },
   {
     "id": "fr:writing:c1e19",
-    "prompt": "Rédigez un article de fond sur les loisirs. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur les inégalités d'accès aux loisirs. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10945,7 +10945,7 @@
   },
   {
     "id": "fr:writing:c1e20",
-    "prompt": "Rédigez un rapport analytique sur le bénévolat. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur l'évolution du bénévolat dans votre région. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10969,7 +10969,7 @@
   },
   {
     "id": "fr:writing:c1e21",
-    "prompt": "Rédigez un essai sur la vie associative. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur le rôle des associations dans la cohésion sociale. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10993,7 +10993,7 @@
   },
   {
     "id": "fr:writing:c1e22",
-    "prompt": "Rédigez une lettre formelle argumentée au sujet de la famille. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un conseil départemental au sujet du soutien aux familles. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11017,7 +11017,7 @@
   },
   {
     "id": "fr:writing:c1e23",
-    "prompt": "Rédigez un article de fond sur les amis. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la place de l'amitié à l'âge adulte. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11041,7 +11041,7 @@
   },
   {
     "id": "fr:writing:c1e24",
-    "prompt": "Rédigez un rapport analytique sur le logement. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la crise du logement dans votre ville. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11065,7 +11065,7 @@
   },
   {
     "id": "fr:writing:c1e25",
-    "prompt": "Rédigez un essai sur la ville. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur l'avenir des centres-villes. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11089,7 +11089,7 @@
   },
   {
     "id": "fr:writing:c1e26",
-    "prompt": "Rédigez une lettre formelle argumentée au sujet de la campagne. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un élu au sujet des services publics en milieu rural. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11113,7 +11113,7 @@
   },
   {
     "id": "fr:writing:c1e27",
-    "prompt": "Rédigez un article de fond sur l'argent. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur l'éducation financière des jeunes. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11137,7 +11137,7 @@
   },
   {
     "id": "fr:writing:c1e28",
-    "prompt": "Rédigez un rapport analytique sur le travail. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la qualité de vie au travail dans votre entreprise. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11161,7 +11161,7 @@
   },
   {
     "id": "fr:writing:c1e29",
-    "prompt": "Rédigez un essai sur le chômage. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur les causes structurelles du chômage des jeunes. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11185,7 +11185,7 @@
   },
   {
     "id": "fr:writing:c1g1",
-    "prompt": "Décrivez l'évolution de la vie professionnelle en distinguant les tendances profondes des phénomènes de surface.",
+    "prompt": "Décrivez l'évolution de la vie professionnelle dans votre région en distinguant les tendances profondes des phénomènes de surface.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11231,7 +11231,7 @@
   },
   {
     "id": "fr:writing:c1g3",
-    "prompt": "Rédigez une note d'analyse sur la santé au quotidien. Présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Rédigez une note d'analyse sur les inégalités de santé au quotidien. Présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11254,7 +11254,7 @@
   },
   {
     "id": "fr:writing:c1g4",
-    "prompt": "Rédigez un plaidoyer nuancé sur l'alimentation. Renforcez votre thèse en intégrant la meilleure objection.",
+    "prompt": "Rédigez un plaidoyer nuancé pour une alimentation plus durable. Renforcez votre thèse en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11277,7 +11277,7 @@
   },
   {
     "id": "fr:writing:c1g5",
-    "prompt": "Expliquez les mécanismes du sport et la santé et leurs effets systémiques. Montrez les limites de l'explication.",
+    "prompt": "Expliquez les effets du sport sur la santé publique et leurs limites. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11293,14 +11293,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme du sport et la santé expliquez-vous d’abord ?",
-      "Quel effet systémique du sport et la santé montrez-vous ?",
-      "Quelle limite de votre explication du sport et la santé reconnaissez-vous ?"
+      "Quel mécanisme expliquez-vous d'abord ?",
+      "Quel effet systémique montrez-vous ?",
+      "Quelle limite de votre explication reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g6",
-    "prompt": "Rédigez un protocole d'évaluation pour les voyages. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Rédigez un protocole d'évaluation pour un projet de voyage responsable. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11323,7 +11323,7 @@
   },
   {
     "id": "fr:writing:c1g7",
-    "prompt": "Synthétisez un débat sur le tourisme en restituant les désaccords sans les caricaturer.",
+    "prompt": "Synthétisez un débat sur le tourisme de masse en restituant les désaccords sans les caricaturer.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11346,7 +11346,7 @@
   },
   {
     "id": "fr:writing:c1g8",
-    "prompt": "Rédigez une critique de fond sur l'environnement. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Rédigez une critique de fond d'une politique environnementale. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11392,7 +11392,7 @@
   },
   {
     "id": "fr:writing:c1g10",
-    "prompt": "Rédigez un message formel au sujet des transports. Justifiez une demande en anticipant les réserves.",
+    "prompt": "Rédigez un message formel à la mairie au sujet des transports. Justifiez une demande en anticipant les réserves.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11507,7 +11507,7 @@
   },
   {
     "id": "fr:writing:c1g15",
-    "prompt": "Rédigez une note d'analyse sur la culture. Présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Rédigez une note d'analyse sur l'accès à la culture dans votre région. Présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11530,7 +11530,7 @@
   },
   {
     "id": "fr:writing:c1g16",
-    "prompt": "Rédigez un plaidoyer nuancé sur la musique. Renforcez votre thèse en intégrant la meilleure objection.",
+    "prompt": "Rédigez un plaidoyer nuancé pour la place de la musique à l'école. Renforcez votre thèse en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11553,7 +11553,7 @@
   },
   {
     "id": "fr:writing:c1g17",
-    "prompt": "Expliquez les mécanismes du cinéma et leurs effets systémiques. Montrez les limites de l'explication.",
+    "prompt": "Expliquez les mécanismes du succès du cinéma en salle et leurs limites. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11576,7 +11576,7 @@
   },
   {
     "id": "fr:writing:c1g18",
-    "prompt": "Rédigez un protocole d'évaluation pour la lecture. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Rédigez un protocole d'évaluation pour un programme de lecture. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11599,7 +11599,7 @@
   },
   {
     "id": "fr:writing:c1g19",
-    "prompt": "Synthétisez un débat sur les loisirs en restituant les désaccords sans les caricaturer.",
+    "prompt": "Synthétisez un débat sur l'accès aux loisirs en restituant les désaccords sans les caricaturer.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11622,7 +11622,7 @@
   },
   {
     "id": "fr:writing:c1g20",
-    "prompt": "Rédigez une critique de fond sur le bénévolat. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Rédigez une critique de fond d'un projet bénévole. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11668,7 +11668,7 @@
   },
   {
     "id": "fr:writing:c1g22",
-    "prompt": "Rédigez un message formel au sujet de la famille. Justifiez une demande en anticipant les réserves.",
+    "prompt": "Rédigez un message formel à un centre social au sujet du soutien aux familles. Justifiez une demande en anticipant les réserves.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11691,7 +11691,7 @@
   },
   {
     "id": "fr:writing:c1g23",
-    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur les amis repose sur un malentendu. Montrez le déplacement.",
+    "prompt": "Écrivez une scène où deux amis découvrent que leur désaccord sur l'amitié repose sur un malentendu. Montrez le déplacement.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11737,7 +11737,7 @@
   },
   {
     "id": "fr:writing:c1g25",
-    "prompt": "Décrivez l'évolution de la ville en distinguant les tendances profondes des phénomènes de surface.",
+    "prompt": "Décrivez l'évolution de votre ville en distinguant les tendances profondes des phénomènes de surface.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11783,7 +11783,7 @@
   },
   {
     "id": "fr:writing:c1g27",
-    "prompt": "Rédigez une note d'analyse sur l'argent. Présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Rédigez une note d'analyse sur l'éducation financière des jeunes. Présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11806,7 +11806,7 @@
   },
   {
     "id": "fr:writing:c1g28",
-    "prompt": "Rédigez un plaidoyer nuancé sur le travail. Renforcez votre thèse en intégrant la meilleure objection.",
+    "prompt": "Rédigez un plaidoyer nuancé pour la qualité de vie au travail. Renforcez votre thèse en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11829,7 +11829,7 @@
   },
   {
     "id": "fr:writing:c1g29",
-    "prompt": "Expliquez les mécanismes du chômage et leurs effets systémiques. Montrez les limites de l'explication.",
+    "prompt": "Expliquez les mécanismes du chômage des jeunes et leurs effets systémiques. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11852,7 +11852,7 @@
   },
   {
     "id": "fr:writing:c1g30",
-    "prompt": "Rédigez un protocole d'évaluation pour la formation. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Rédigez un protocole d'évaluation pour un programme de formation. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11875,7 +11875,7 @@
   },
   {
     "id": "fr:writing:c1g31",
-    "prompt": "Synthétisez un débat sur l'école en restituant les désaccords sans les caricaturer.",
+    "prompt": "Synthétisez un débat sur les devoirs à la maison en restituant les désaccords sans les caricaturer.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11891,14 +11891,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel désaccord sur l’école restituez-vous ?",
-      "Quelle position sur l’école risquez-vous de caricaturer ?",
-      "Quel équilibre proposez-vous pour l’école ?"
+      "Quel désaccord sur les devoirs restituez-vous ?",
+      "Quelle position sur les devoirs risquez-vous de caricaturer ?",
+      "Quel équilibre proposez-vous pour les devoirs ?"
     ]
   },
   {
     "id": "fr:writing:c1g32",
-    "prompt": "Rédigez une critique de fond sur les langues. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Rédigez une critique de fond d'une méthode d'apprentissage des langues. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11944,7 +11944,7 @@
   },
   {
     "id": "fr:writing:c1g34",
-    "prompt": "Rédigez un message formel au sujet de la diversité. Justifiez une demande en anticipant les réserves.",
+    "prompt": "Rédigez un message formel à une entreprise au sujet de la diversité. Justifiez une demande en anticipant les réserves.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12013,7 +12013,7 @@
   },
   {
     "id": "fr:writing:c1g37",
-    "prompt": "Décrivez l'évolution de la gastronomie en distinguant les tendances profondes des phénomènes de surface.",
+    "prompt": "Décrivez l'évolution de la gastronomie dans votre région en distinguant les tendances profondes des phénomènes de surface.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12059,7 +12059,7 @@
   },
   {
     "id": "fr:writing:c1g39",
-    "prompt": "Rédigez une note d'analyse sur l'énergie. Présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Rédigez une note d'analyse sur les économies d'énergie. Présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12082,7 +12082,7 @@
   },
   {
     "id": "fr:writing:c1g40",
-    "prompt": "Rédigez un plaidoyer nuancé sur la pollution. Renforcez votre thèse en intégrant la meilleure objection.",
+    "prompt": "Rédigez un plaidoyer nuancé pour réduire la pollution. Renforcez votre thèse en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12105,7 +12105,7 @@
   },
   {
     "id": "fr:writing:c1g41",
-    "prompt": "Expliquez les mécanismes de la mobilité et leurs effets systémiques. Montrez les limites de l'explication.",
+    "prompt": "Expliquez les mécanismes de la mobilité en ville et leurs effets systémiques. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12128,7 +12128,7 @@
   },
   {
     "id": "fr:writing:c1g42",
-    "prompt": "Rédigez un protocole d'évaluation pour le numérique. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Rédigez un protocole d'évaluation pour un usage raisonné du numérique. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12174,7 +12174,7 @@
   },
   {
     "id": "fr:writing:c1g44",
-    "prompt": "Rédigez une critique de fond sur la consommation. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Rédigez une critique de fond sur la consommation responsable. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12220,7 +12220,7 @@
   },
   {
     "id": "fr:writing:c1g46",
-    "prompt": "Rédigez un message formel au sujet du sommeil. Justifiez une demande en anticipant les réserves.",
+    "prompt": "Rédigez un message formel à un centre de santé au sujet du sommeil. Justifiez une demande en anticipant les réserves.",
     "level": "C1",
     "curated": true,
     "track": "general",
