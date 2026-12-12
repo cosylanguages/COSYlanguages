@@ -1201,7 +1201,7 @@
   },
   {
     "id": "es:writing:jA201",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ciudad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe una historia corta sobre un día en que todo salió mal. Usa el pretérito indefinido y al menos tres expresiones de tiempo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "es:writing:jA202",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el móvil». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe un correo a un hotel pidiendo una habitación para dos noches. Pregunta por el precio, el desayuno y el aparcamiento.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "es:writing:jA203",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el ejercicio». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe una reseña breve de una cafetería: qué pediste, cómo fue el servicio y si volverías.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1273,7 +1273,7 @@
   },
   {
     "id": "es:writing:jA204",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explica en cinco pasos cómo llegar de tu casa a la estación más cercana. Usa expresiones como «gira a la izquierda», «sigue recto» y «al lado de».",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "es:writing:jA205",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una lista: tres hábitos sanos.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "es:writing:jA206",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el medio ambiente». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba un mensaje breve: una comida especial.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "es:writing:jA207",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una nota breve: un partido en el barrio.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "es:writing:jA208",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el cine». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba un mensaje breve: invite a hacer deporte.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "es:writing:jA209",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la política». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una lista: tres cosas de un buen amigo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "es:writing:jA210",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el trabajo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una lista: pasos para buscar trabajo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "es:writing:jA211",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el estrés». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Resuma dos opiniones sobre la escuela.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "es:writing:jA215",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una nota breve: un curso de formación.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "es:writing:jA219",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la televisión». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba un mensaje breve: qué quiere estudiar.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1657,7 +1657,7 @@
   },
   {
     "id": "es:writing:jA220",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el deporte». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una nota breve a su banco: pida información.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "es:writing:jA221",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la vivienda». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una escena corta sobre la vivienda. Dos personas no están de acuerdo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1705,7 +1705,7 @@
   },
   {
     "id": "es:writing:jA222",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las redes sociales». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una nota breve: un problema de su ciudad.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "es:writing:jA223",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo libre». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una lista: tres tiendas de su pueblo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "es:writing:jA224",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la amistad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una lista: tres cosas para reciclar.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1873,7 +1873,7 @@
   },
   {
     "id": "es:writing:jA229",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la salud». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una nota breve: el tiempo en su región.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1897,7 +1897,7 @@
   },
   {
     "id": "es:writing:jA230",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el pueblo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una lista: tres formas de ahorrar agua.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "es:writing:jA233",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tecnología». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba un mensaje breve: por qué le gusta viajar.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1993,7 +1993,7 @@
   },
   {
     "id": "es:writing:jA234",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la música». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una lista: pasos para una excursión.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "es:writing:jA235",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el sueño». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Resuma dos opiniones sobre el hotel.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2041,7 +2041,7 @@
   },
   {
     "id": "es:writing:jA236",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una valoración corta sobre el transporte. ¿Qué está bien y qué no?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "es:writing:jA237",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba un mensaje breve: un aparato nuevo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "es:writing:jA238",
-    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una nota breve: pida ayuda con internet.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "es:writing:jA239",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una escena corta sobre las redes sociales. Dos personas no están de acuerdo.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "es:writing:jA240",
-    "prompt": "Querido diario, hoy quiero escribir sobre «internet». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una nota breve: un problema del móvil.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2233,7 +2233,7 @@
   },
   {
     "id": "es:writing:jA244",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las compras». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una lista: tres canciones que le gustan.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "es:writing:jA247",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto? ¿Qué le diría a un amigo sobre esto?",
+    "prompt": "Entrada de diario: Escriba un mensaje breve: una película.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "es:writing:jA248",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto? ¿Qué ha cambiado en cómo lo veo?",
+    "prompt": "Entrada de diario: Escriba una lista: tres programas de televisión.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2401,7 +2401,7 @@
   },
   {
     "id": "es:writing:jB101",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ciudad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe un texto para la web de tu barrio convenciendo a los vecinos de unirse a un club. Da tres razones y responde a una objeción.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "es:writing:jB102",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el móvil». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe una carta de reclamación a una empresa por una entrega tardía. Describe el problema, las molestias y el resultado que esperas.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "es:writing:jB103",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el ejercicio». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe un aviso para el tablón de tu edificio sobre un cambio en el día de recogida de basura. Di qué cambia, cuándo empieza y qué deben hacer los vecinos.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2473,7 +2473,7 @@
   },
   {
     "id": "es:writing:jB104",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Describa cómo ha cambiado su salud en los últimos años.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "es:writing:jB105",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Cuente una historia sobre una comida que le enseñó algo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2737,7 +2737,7 @@
   },
   {
     "id": "es:writing:jB115",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba un texto informativo sobre deporte para una revista local.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "es:writing:jB119",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la televisión». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Convenza a los lectores de pasar más tiempo con la familia.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "es:writing:jB120",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el deporte». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explique por qué los amigos son importantes.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2953,7 +2953,7 @@
   },
   {
     "id": "es:writing:jB124",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la amistad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba una guía para el primer día de trabajo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2977,7 +2977,7 @@
   },
   {
     "id": "es:writing:jB125",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la salud». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explique dos diferencias entre la escuela de antes y la de ahora.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3073,7 +3073,7 @@
   },
   {
     "id": "es:writing:jB129",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el pueblo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Valore un curso de formación que conoce.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3097,7 +3097,7 @@
   },
   {
     "id": "es:writing:jB130",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la música». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Mensaje a un amigo: cuente su opinión sobre los estudios.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3145,7 +3145,7 @@
   },
   {
     "id": "es:writing:jB132",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tecnología». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Mensaje formal: pida información sobre una beca.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3169,7 +3169,7 @@
   },
   {
     "id": "es:writing:jB133",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escena: dos vecinos discuten sobre una reforma en el edificio.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3193,7 +3193,7 @@
   },
   {
     "id": "es:writing:jB134",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el sueño». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Diario: cómo ha cambiado su opinión sobre la ciudad.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "es:writing:jB136",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Describa cómo ha cambiado su pueblo en diez años.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3265,7 +3265,7 @@
   },
   {
     "id": "es:writing:jB137",
-    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Cuente una historia sobre un problema ambiental.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3313,7 +3313,7 @@
   },
   {
     "id": "es:writing:jB139",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Texto informativo: cómo afecta el tiempo a su región.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3337,7 +3337,7 @@
   },
   {
     "id": "es:writing:jB140",
-    "prompt": "Querido diario, hoy quiero escribir sobre «internet». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Convenza a los lectores de ahorrar agua.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3433,7 +3433,7 @@
   },
   {
     "id": "es:writing:jB144",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las compras». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explique por qué viajar cambia a las personas.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3601,7 +3601,7 @@
   },
   {
     "id": "es:writing:jB201",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ciudad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe tres ideas principales sobre el sueño y explica por qué importa cada una, en unas cien palabras. Usa tus propias palabras.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": "es:writing:jB202",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el móvil». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Describe un lugar importante para ti con detalles sensoriales (vista, sonido, olor) y explica por qué importa.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3649,7 +3649,7 @@
   },
   {
     "id": "es:writing:jB203",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el ejercicio». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe una reseña breve de un libro, una película o un juego para una revista local. Di de qué trata, a quién le gustaría y por qué.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4177,7 +4177,7 @@
   },
   {
     "id": "es:writing:jB225",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la salud». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Describa la evolución de la salud en su región y dos factores.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "es:writing:jB229",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el pueblo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Cuente qué comía de niño y cómo cambió su dieta.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": "es:writing:jB230",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la música». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Analice por qué el deporte profesional mueve tanto dinero.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4369,7 +4369,7 @@
   },
   {
     "id": "es:writing:jB233",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tecnología». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: ¿Qué modelo de familia le parece más justo? Explique dos razones.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4393,7 +4393,7 @@
   },
   {
     "id": "es:writing:jB234",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el sueño». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explique cómo funcionan las amistades y dónde falla la explicación.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4417,7 +4417,7 @@
   },
   {
     "id": "es:writing:jB235",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Guía para el primer día de trabajo: criterios, pasos y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4441,7 +4441,7 @@
   },
   {
     "id": "es:writing:jB236",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explique el conflicto entre deberes y libertad en la escuela.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4465,7 +4465,7 @@
   },
   {
     "id": "es:writing:jB237",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Valoración crítica de la formación: sitúe su posición.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4489,7 +4489,7 @@
   },
   {
     "id": "es:writing:jB238",
-    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escriba a un amigo qué le hizo cambiar de carrera.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4513,7 +4513,7 @@
   },
   {
     "id": "es:writing:jB239",
-    "prompt": "Querido diario, hoy quiero escribir sobre «internet». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Defienda que el dinero debería enseñarse en la escuela.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "es:writing:jB240",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las compras». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escena: dos vecinos descubren que su discusión sobre la vivienda es un malentendido.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "es:writing:jB241",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Diario: qué convicción sobre la ciudad ha abandonado.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4585,7 +4585,7 @@
   },
   {
     "id": "es:writing:jB242",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la televisión». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Cuente qué ha ganado y qué ha perdido su pueblo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4609,7 +4609,7 @@
   },
   {
     "id": "es:writing:jB243",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el deporte». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Describa un problema ambiental de su zona y su causa.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": "es:writing:jB244",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la diversidad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explique por qué el tiempo cambia el ánimo de la gente.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4681,7 +4681,7 @@
   },
   {
     "id": "es:writing:jB246",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la amistad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Defienda una medida climática impopular en su ciudad.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4705,7 +4705,7 @@
   },
   {
     "id": "es:writing:jB247",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Analice por qué el turismo crece aunque no siempre beneficie.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4729,7 +4729,7 @@
   },
   {
     "id": "es:writing:jB248",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Guía para unas vacaciones: criterios, pasos y riesgos.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "es:writing:jC101",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ciudad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe una columna defendiendo prohibir los coches en el centro de tu ciudad. Responde al argumento contrario más fuerte.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "es:writing:jC102",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el móvil». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escribe una escena breve en la que dos personas discuten sin nombrar nunca el tema de la discusión.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4849,7 +4849,7 @@
   },
   {
     "id": "es:writing:jC103",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el ejercicio». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Analice cómo se mide la salud y qué queda fuera de los indicadores.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4921,7 +4921,7 @@
   },
   {
     "id": "es:writing:jC106",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el equilibrio vida-trabajo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Cuente una comida que le hizo ver un prejuicio propio.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4945,7 +4945,7 @@
   },
   {
     "id": "es:writing:jC107",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el medio ambiente en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Discuta qué hay de mito y de realidad en el deporte como escuela de valores.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4969,7 +4969,7 @@
   },
   {
     "id": "es:writing:jC108",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Defienda un modelo de familia y responda al mejor argumento contrario.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5041,7 +5041,7 @@
   },
   {
     "id": "es:writing:jC111",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el cine en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explique por qué una amistad puede fortalecerse tras un conflicto.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5065,7 +5065,7 @@
   },
   {
     "id": "es:writing:jC112",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el estrés en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Proponga tres criterios para evaluar un empleo y explique sus límites.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5353,7 +5353,7 @@
   },
   {
     "id": "es:writing:jC124",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la salud». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Analice qué valores chocan en el debate sobre deberes escolares.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5377,7 +5377,7 @@
   },
   {
     "id": "es:writing:jC125",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el pueblo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Critique la idea de que la formación profesional es un camino menor.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5473,7 +5473,7 @@
   },
   {
     "id": "es:writing:jC129",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la música». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Carta a un amigo: por qué dejó una carrera que parecía segura.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5497,7 +5497,7 @@
   },
   {
     "id": "es:writing:jC130",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el sueño». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Defienda una política fiscal impopular y anticipe dos objeciones.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5593,7 +5593,7 @@
   },
   {
     "id": "es:writing:jC134",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escena: dos hermanos discuten por heredar la casa familiar; ninguno cede.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5617,7 +5617,7 @@
   },
   {
     "id": "es:writing:jC135",
-    "prompt": "Querido diario, hoy quiero escribir sobre «internet». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Diario: qué ha aprendido al vivir en un barrio nuevo.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5641,7 +5641,7 @@
   },
   {
     "id": "es:writing:jC136",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tecnología». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Analice qué se gana y qué se pierde cuando un pueblo se turistiza.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "es:writing:jC137",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Cuente un episodio ambiental que le hizo revisar una creencia.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5689,7 +5689,7 @@
   },
   {
     "id": "es:writing:jC138",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Discuta qué hay de mito y de realidad en la idea de que el tiempo cambia el carácter.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5713,7 +5713,7 @@
   },
   {
     "id": "es:writing:jC139",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las compras». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Defienda una medida climática y responda al mejor argumento contrario.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5737,7 +5737,7 @@
   },
   {
     "id": "es:writing:jC140",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la diversidad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Explique por qué viajar no siempre educa.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5761,7 +5761,7 @@
   },
   {
     "id": "es:writing:jC141",
-    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Tres criterios para elegir destino de vacaciones y sus límites.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "es:writing:jC142",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Analice qué valores chocan en el debate sobre hoteles y turismo.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "es:writing:jC143",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la televisión». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Critique la idea de que más transporte siempre es mejor.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5881,7 +5881,7 @@
   },
   {
     "id": "es:writing:jC146",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el deporte». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Carta a un amigo: cómo cambió su relación con las pantallas.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5905,7 +5905,7 @@
   },
   {
     "id": "es:writing:jC147",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la amistad». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Defienda una regulación de internet y anticipe dos objeciones.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5929,7 +5929,7 @@
   },
   {
     "id": "es:writing:jC148",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
+    "prompt": "Entrada de diario: Escena: dos colegas discuten por un comentario en una red social.",
     "level": "C1",
     "curated": true,
     "track": "journal",

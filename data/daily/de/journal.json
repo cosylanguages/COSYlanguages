@@ -1201,7 +1201,7 @@
   },
   {
     "id": "de:writing:jA201",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Stadt“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Geschichte über einen Tag, an dem alles schiefging. Verwenden Sie das Perfekt und mindestens drei Zeitangaben.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "de:writing:jA202",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Handy“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine E-Mail an ein Hotel und fragen Sie nach einem Zimmer für zwei Nächte. Fragen Sie nach Preis, Frühstück und Parkplatz.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "de:writing:jA203",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Bewegung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Rezension über ein Café: was Sie bestellt haben, wie der Service war und ob Sie wiederkommen würden.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1273,7 +1273,7 @@
   },
   {
     "id": "de:writing:jA204",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Erklären Sie in fünf Schritten den Weg von Ihrem Zuhause zum nächsten Bahnhof. Verwenden Sie Wendungen wie „links abbiegen“, „geradeaus“ und „neben“.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "de:writing:jA205",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich Ihre Gesundheit in den letzten Jahren verändert hat. Was ist heute anders?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "de:writing:jA206",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Umwelt“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Erzählen Sie von einem Essen, das Sie nie vergessen. Was ist passiert?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "de:writing:jA207",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Ernährung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text über Sport in Ihrer Nachbarschaft. Geben Sie die wichtigsten Informationen.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "de:writing:jA208",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Kino“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Überzeugen Sie Freunde, mehr Zeit mit der Familie zu verbringen. Nennen Sie zwei Gründe.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "de:writing:jA209",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Politik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Warum sind Freunde wichtig? Erzählen Sie von einer Situation, in der ein Freund Ihnen geholfen hat.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "de:writing:jA210",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Arbeit“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Ihren ersten Arbeitstag in drei Schritten.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "de:writing:jA211",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Stress“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Zwei Freunde sprechen über Schule. Fassen Sie ihre Meinungen zusammen.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "de:writing:jA219",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Was hat Ihnen in Ihrer Ausbildung am meisten gebracht? Nennen Sie ein Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1657,7 +1657,7 @@
   },
   {
     "id": "de:writing:jA220",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie an einen Freund: Was gefällt Ihnen am Studium? Was möchten Sie wissen?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "de:writing:jA221",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wohnung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie an Ihre Bank: Sie möchten ein Konto eröffnen. Fragen Sie nach den Kosten.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1705,7 +1705,7 @@
   },
   {
     "id": "de:writing:jA222",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „sozialen Medien“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene: Zwei Mitbewohner streiten über die Miete. Keiner gibt nach.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "de:writing:jA223",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freizeit“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Tagebuch: Was haben Sie heute in Ihrer Stadt erlebt? Was hat Sie gefreut oder geärgert?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "de:writing:jA224",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Leben auf dem Dorf verändert hat. Was ist heute anders?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1777,7 +1777,7 @@
   },
   {
     "id": "de:writing:jA225",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Erzählen Sie von einer Umweltaktion. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1897,7 +1897,7 @@
   },
   {
     "id": "de:writing:jA230",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Informieren Sie die Nachbarn: Morgen kommt ein Sturm. Was sollen sie beachten?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "de:writing:jA233",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Technik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Überzeugen Sie Freunde, im Alltag Klima zu sparen. Nennen Sie zwei Gründe.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1993,7 +1993,7 @@
   },
   {
     "id": "de:writing:jA234",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Was lernt man auf Reisen? Erzählen Sie von einer Erfahrung.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "de:writing:jA235",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Musik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie Sie einen Urlaub planen: erst, dann, danach.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2041,7 +2041,7 @@
   },
   {
     "id": "de:writing:jA236",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Kleidung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Fassen Sie zwei Meinungen über ein Hotel zusammen.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "de:writing:jA237",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Migration“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Was stört Sie am Verkehr in Ihrer Stadt am meisten? Sagen Sie ein Beispiel.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "de:writing:jA238",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Studium“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie an einen Freund: Welche Technik nutzen Sie? Was empfehlen Sie ihm?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "de:writing:jA239",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie an Ihren Anbieter: Ihr Internet ist langsam. Bitten Sie um Hilfe.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "de:writing:jA240",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Geld“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene: Zwei Freunde streiten über ein Foto in sozialen Medien.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2233,7 +2233,7 @@
   },
   {
     "id": "de:writing:jA244",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Tagebuch: Sie haben Ihr Handy zu Hause vergessen. Wie war der Tag?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2257,7 +2257,7 @@
   },
   {
     "id": "de:writing:jA245",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wie hat sich Ihr Musikgeschmack verändert? Nennen Sie ein Lied von früher und eines von heute.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "de:writing:jA247",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
+    "prompt": "Tagebucheintrag: Erzählen Sie von einem Kinobesuch. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "de:writing:jA248",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
+    "prompt": "Tagebucheintrag: Informieren Sie die Nachbarn: Die Sendung über unseren Stadtteil läuft heute Abend. Wann und wo?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2401,7 +2401,7 @@
   },
   {
     "id": "de:writing:jB101",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Stadt“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Text für die Website Ihres Viertels, der die Bewohner überzeugt, einem Club beizutreten. Nennen Sie drei Gründe und entkräften Sie einen Einwand.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "de:writing:jB102",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Handy“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Beschwerde an eine Firma: Die Lieferung kam zu spät und ein Teil fehlt. Nennen Sie zwei Forderungen.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "de:writing:jB103",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Bewegung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Aushang für das Brett in Ihrem Haus über eine Änderung des Tages der Müllabfuhr. Sagen Sie, was sich ändert, wann es beginnt und was die Bewohner tun müssen.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2473,7 +2473,7 @@
   },
   {
     "id": "de:writing:jB104",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wie hat sich die Gesundheit in Ihrer Umgebung verändert? Beschreiben Sie zwei Veränderungen.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "de:writing:jB105",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Welche Entscheidung zum Thema Ernährung bereuen Sie? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2737,7 +2737,7 @@
   },
   {
     "id": "de:writing:jB115",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Informationstext über Sport in Ihrer Stadt: Nennen Sie drei Angebote und ein Problem.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "de:writing:jB119",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Warum lohnt sich Zeit mit der Familie? Erzählen Sie von einem gemeinsamen Erlebnis.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "de:writing:jB120",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Warum sind Freunde wichtig? Erklären Sie mit einer persönlichen Erfahrung.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2953,7 +2953,7 @@
   },
   {
     "id": "de:writing:jB124",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Anleitung für den ersten Arbeitstag: Nennen Sie drei Schritte und einen Tipp.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2977,7 +2977,7 @@
   },
   {
     "id": "de:writing:jB125",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Fassen Sie zwei Standpunkte zur Schule zusammen. Welcher überzeugt Sie mehr?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3073,7 +3073,7 @@
   },
   {
     "id": "de:writing:jB129",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Bewerten Sie Ihre Ausbildung: Nennen Sie zwei Stärken und eine Schwäche.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3097,7 +3097,7 @@
   },
   {
     "id": "de:writing:jB130",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Musik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: E-Mail an einen Freund über Ihr Studium: Erzählen Sie von einem Kurs und fragen Sie nach seinem.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3145,7 +3145,7 @@
   },
   {
     "id": "de:writing:jB132",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Technik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie an Ihre Bank: Sie möchten zwei Gebühren erklärt bekommen. Begründen Sie die Anfrage.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3169,7 +3169,7 @@
   },
   {
     "id": "de:writing:jB133",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Kleidung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Szene: Zwei Mitbewohner streiten über die Nebenkosten. Beschreiben Sie den Streit, ohne ihn zu lösen.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3193,7 +3193,7 @@
   },
   {
     "id": "de:writing:jB134",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Tagebucheintrag: Ein Tag in der Stadt hat Ihre Meinung verändert. Was ist passiert?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "de:writing:jB136",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Migration“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wie hat sich das Dorf verändert? Nennen Sie zwei Beispiele.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3265,7 +3265,7 @@
   },
   {
     "id": "de:writing:jB137",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Studium“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Welche Entscheidung zum Thema Umwelt war für Sie wichtig? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3313,7 +3313,7 @@
   },
   {
     "id": "de:writing:jB139",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Geld“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Informationstext über das Wetter: Nennen Sie drei Fakten und eine Folge für den Alltag.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3337,7 +3337,7 @@
   },
   {
     "id": "de:writing:jB140",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wie können Familien im Alltag Energie sparen? Nennen Sie zwei Maßnahmen und ihre Wirkung.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3433,7 +3433,7 @@
   },
   {
     "id": "de:writing:jB144",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Welche Begegnung auf einer Reise hat Sie geprägt? Erzählen Sie.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3601,7 +3601,7 @@
   },
   {
     "id": "de:writing:jB201",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Stadt“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Hauptpunkte über Schlaf und erklären Sie, warum jeder wichtig ist, in etwa hundert Wörtern. Verwenden Sie eigene Worte.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": "de:writing:jB202",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Handy“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie einen Ort, der Ihnen wichtig ist, mit Sinneseindrücken (Bild, Klang, Geruch) und erklären Sie, warum er zählt.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3649,7 +3649,7 @@
   },
   {
     "id": "de:writing:jB203",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Bewegung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreib eine kurze Rezension eines Buchs, Films oder Spiels für eine lokale Zeitschrift. Sag, worum es geht, wem es gefallen könnte und warum.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3913,7 +3913,7 @@
   },
   {
     "id": "de:writing:jB214",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wie hat sich die Gesundheit in Ihrer Region entwickelt? Nennen Sie zwei Ursachen und eine Folge.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3937,7 +3937,7 @@
   },
   {
     "id": "de:writing:jB215",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Welches Essenserlebnis hat Ihre Haltung verändert? Beschreiben Sie den Moment.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4033,7 +4033,7 @@
   },
   {
     "id": "de:writing:jB219",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Was hat den Sport in den letzten Jahren verändert? Nennen Sie zwei Entwicklungen und eine offene Frage.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4057,7 +4057,7 @@
   },
   {
     "id": "de:writing:jB220",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Welches Familienmodell überzeugt Sie? Nennen Sie zwei Gründe und ein Gegenargument.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4177,7 +4177,7 @@
   },
   {
     "id": "de:writing:jB225",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Was hält eine Freundschaft über Jahre zusammen? Nennen Sie zwei Bedingungen.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "de:writing:jB229",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie ein neuer Kollege den ersten Arbeitstag erlebt. Nennen Sie zwei Stolpersteine.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": "de:writing:jB230",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Musik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schule: Welche zwei Erwartungen prallen aufeinander? Benennen Sie den Konflikt.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4369,7 +4369,7 @@
   },
   {
     "id": "de:writing:jB233",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Technik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Ausbildung: Was müsste sich ändern, damit mehr Jugendliche einen Abschluss schaffen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4393,7 +4393,7 @@
   },
   {
     "id": "de:writing:jB234",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Brief an einen Freund: Warum haben Sie sich für oder gegen ein Studium entschieden?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4417,7 +4417,7 @@
   },
   {
     "id": "de:writing:jB235",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Geld“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Geld: Welche Regel würden Sie einführen, auch wenn sie unpopulär ist? Begründen Sie.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4441,7 +4441,7 @@
   },
   {
     "id": "de:writing:jB236",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Kleidung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Szene: Zwei Mitbewohner streiten über die Miete. Ein Dritter bemerkt den Denkfehler, sagt aber nichts.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4465,7 +4465,7 @@
   },
   {
     "id": "de:writing:jB237",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Migration“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Tagebuch: Ein Umzug innerhalb der Stadt hat Ihre Sicht auf das Wohnen verändert.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4489,7 +4489,7 @@
   },
   {
     "id": "de:writing:jB238",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Studium“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Dorfleben: Was ist in den letzten Jahren verschwunden, was neu entstanden?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4513,7 +4513,7 @@
   },
   {
     "id": "de:writing:jB239",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie einen Moment, in dem Ihnen ein Umweltproblem plötzlich klar wurde.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "de:writing:jB240",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wetter: Welche zwei Veränderungen beobachten Sie, und was bleibt unklar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "de:writing:jB241",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
+    "prompt": "Tagebucheintrag: Welche Klimapolitik überzeugt Sie? Nennen Sie zwei Gründe und ein Gegenargument.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4585,7 +4585,7 @@
   },
   {
     "id": "de:writing:jB242",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
+    "prompt": "Tagebucheintrag: Reisen: Was treibt Menschen fort, und wo stößt die Erklärung an Grenzen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4609,7 +4609,7 @@
   },
   {
     "id": "de:writing:jB243",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei? Was möchte ich besser verstehen?",
+    "prompt": "Tagebucheintrag: Was macht einen guten Urlaub aus? Nennen Sie drei Kriterien und ein Risiko.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": "de:writing:jB244",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Vielfalt“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Hoteldebatte: Zwei Erwartungen stehen gegeneinander. Benennen Sie den Kern.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4681,7 +4681,7 @@
   },
   {
     "id": "de:writing:jB246",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei? Was würde ich anders machen?",
+    "prompt": "Tagebucheintrag: Verkehr: Welche zwei Maßnahmen würden Sie sofort umsetzen, welche aufschieben?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4705,7 +4705,7 @@
   },
   {
     "id": "de:writing:jB247",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Brief an einen Freund: Welche Technik hat Ihren Alltag verbessert, welche belastet ihn?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4729,7 +4729,7 @@
   },
   {
     "id": "de:writing:jB248",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Internet: Welche Regulierung halten Sie für nötig, auch wenn sie Freiheit kostet?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "de:writing:jC101",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Stadt“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Kommentar, der dafür argumentiert, Autos aus der Innenstadt zu verbannen. Gehen Sie auf den stärksten Einwand ein.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "de:writing:jC102",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Handy“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Szene, in der zwei Menschen streiten, ohne das Thema des Streits je zu nennen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4849,7 +4849,7 @@
   },
   {
     "id": "de:writing:jC103",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Bewegung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wie hat sich Gesundheit in Ihrem Umfeld verändert? Nennen Sie zwei blinde Flecken der Statistik.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4921,7 +4921,7 @@
   },
   {
     "id": "de:writing:jC106",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Work-Life-Balance“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Welches Ernährungserlebnis hat Ihr Urteil verändert, und welchen blinden Fleck haben Sie entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5113,7 +5113,7 @@
   },
   {
     "id": "de:writing:jC114",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Sport: Nennen Sie zwei gesicherte Befunde und zwei umstrittene Behauptungen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5137,7 +5137,7 @@
   },
   {
     "id": "de:writing:jC115",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Familie: Welcher Einwand gegen Ihr Ideal ist am stärksten, und warum?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5233,7 +5233,7 @@
   },
   {
     "id": "de:writing:jC119",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Freundschaft: Nennen Sie zwei Mechanismen und eine unerwartete Rückwirkung.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5257,7 +5257,7 @@
   },
   {
     "id": "de:writing:jC120",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Arbeit: Nennen Sie zwei Bewertungskriterien und je eine Grenze.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5353,7 +5353,7 @@
   },
   {
     "id": "de:writing:jC124",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Schule: Was trennt die Lager jenseits der Fakten? Nennen Sie zwei Werte.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5377,7 +5377,7 @@
   },
   {
     "id": "de:writing:jC125",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Ausbildung: Ordnen Sie Ihre Kritik in zwei konkurrierende Deutungen ein.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5473,7 +5473,7 @@
   },
   {
     "id": "de:writing:jC129",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Musik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Studium: Welche Überzeugung haben Sie aufgegeben, und was hat sie ersetzt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5497,7 +5497,7 @@
   },
   {
     "id": "de:writing:jC130",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Geld: Welche Minderheitenposition vertreten Sie, und welchen Einwand erwarten Sie?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5593,7 +5593,7 @@
   },
   {
     "id": "de:writing:jC134",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Geld“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wohnung: Zeigen Sie den Wertekonflikt hinter einem Mietstreit, ohne ihn zu lösen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5617,7 +5617,7 @@
   },
   {
     "id": "de:writing:jC135",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Stadt: Welche Gewissheit über das Stadtleben haben Sie verloren?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5641,7 +5641,7 @@
   },
   {
     "id": "de:writing:jC136",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Technik“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Dorf: Nennen Sie zwei Veränderungen, die in keiner Statistik auftauchen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "de:writing:jC137",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Kleidung“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Umwelt: Welcher blinde Fleck hat Ihr Urteil über ein Umweltprojekt geprägt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5689,7 +5689,7 @@
   },
   {
     "id": "de:writing:jC138",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Migration“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Wetter: Nennen Sie zwei gesicherte Beobachtungen und eine unbeantwortete Frage.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5713,7 +5713,7 @@
   },
   {
     "id": "de:writing:jC139",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Klima: Welcher Einwand gegen Ihre Position ist am stärksten?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5737,7 +5737,7 @@
   },
   {
     "id": "de:writing:jC140",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Vielfalt“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Reisen: Nennen Sie zwei Mechanismen und eine unbeabsichtigte Folge.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5761,7 +5761,7 @@
   },
   {
     "id": "de:writing:jC141",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Studium“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Urlaub: Nennen Sie zwei Kriterien für einen guten Urlaub und ihre Grenzen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5929,7 +5929,7 @@
   },
   {
     "id": "de:writing:jC148",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Tagebucheintrag: Hotel: Welche zwei Werte stehen im Streit um Hotelpreise gegeneinander?",
     "level": "C1",
     "curated": true,
     "track": "journal",
