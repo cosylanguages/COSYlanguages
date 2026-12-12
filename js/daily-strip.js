@@ -218,7 +218,7 @@
 
     // Journaling belongs to this gateway, not to the exam/general writing bank.
     async function fetchJournalData(lang) {
-        const cacheKey = `cosy_journal_v11_${lang}`;
+        const cacheKey = `cosy_journal_v12_${lang}`;
         try {
             const cached = sessionStorage.getItem(cacheKey);
             if (cached) {
@@ -244,6 +244,68 @@
             // The note above the card explains the fallback when this file is unavailable
         }
         return null;
+    }
+
+    // Occasion cards are a separate, small bank: one entry per date-specific
+    // moment (weekday, month or season boundary, holiday). They are shown only
+    // on the matching day, in place of the normal journal rotation.
+    async function fetchJournalOccasions(lang) {
+        const cacheKey = `cosy_journal_occasions_v1_${lang}`;
+        try {
+            const cached = sessionStorage.getItem(cacheKey);
+            if (cached) {
+                return JSON.parse(cached);
+            }
+        } catch (e) {
+            // Ignore sessionStorage access errors
+        }
+
+        try {
+            const res = await fetch(`${COSY_HUB_DATA_BASE}${lang}/journal-occasions.json`);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const data = await res.json();
+            if (Array.isArray(data) && data.length > 0) {
+                try {
+                    sessionStorage.setItem(cacheKey, JSON.stringify(data));
+                } catch (e) {
+                    // Ignore storage quota errors
+                }
+                return data;
+            }
+        } catch (err) {
+            // A missing occasion bank simply leaves the normal rotation in place
+        }
+        return null;
+    }
+
+    // Specific holidays win over season and month boundaries, which in turn win
+    // over the regular weekday prompts. A date can match several rules.
+    const OCCASION_RULES = [
+        { id: 'christmas', test: (d) => d.getMonth() === 11 && d.getDate() === 25 },
+        { id: 'halloween', test: (d) => d.getMonth() === 9 && d.getDate() === 31 },
+        { id: 'valentines', test: (d) => d.getMonth() === 1 && d.getDate() === 14 },
+        { id: 'new_years_eve', test: (d) => d.getMonth() === 11 && d.getDate() === 31 },
+        { id: 'year_start', test: (d) => d.getMonth() === 0 && d.getDate() <= 3 },
+        { id: 'year_end', test: (d) => d.getMonth() === 11 && d.getDate() >= 29 },
+        { id: 'spring_start', test: (d) => d.getMonth() === 2 && d.getDate() <= 7 },
+        { id: 'spring_end', test: (d) => d.getMonth() === 4 && d.getDate() >= 25 },
+        { id: 'summer_start', test: (d) => d.getMonth() === 5 && d.getDate() <= 7 },
+        { id: 'summer_end', test: (d) => d.getMonth() === 7 && d.getDate() >= 25 },
+        { id: 'autumn_start', test: (d) => d.getMonth() === 8 && d.getDate() <= 7 },
+        { id: 'autumn_end', test: (d) => d.getMonth() === 10 && d.getDate() >= 24 },
+        { id: 'winter_start', test: (d) => d.getMonth() === 11 && d.getDate() <= 7 },
+        { id: 'winter_end', test: (d) => d.getMonth() === 1 && d.getDate() >= 22 },
+        { id: 'month_start', test: (d) => d.getDate() <= 3 },
+        { id: 'month_end', test: (d) => d.getDate() >= new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - 2 },
+        { id: 'monday', test: (d) => d.getDay() === 1 },
+        { id: 'friday', test: (d) => d.getDay() === 5 },
+        { id: 'saturday', test: (d) => d.getDay() === 6 },
+        { id: 'sunday', test: (d) => d.getDay() === 0 }
+    ];
+
+    function occasionForDate(date = new Date()) {
+        const rule = OCCASION_RULES.find(({ test }) => test(date));
+        return rule ? rule.id : '';
     }
 
     // The band guides ship in English inside this file; data/daily/<lang>/band-guide.json carries the same
@@ -620,7 +682,7 @@
         const others = distances.filter((i) => i !== start);
 
         const poolAt = (i) => {
-            const matching = items.filter((it) => levelInBand(it && it.level, BAND_ORDER[i]));
+            const matching = items.filter((it) => it && (it.level === 'all' || levelInBand(it.level, BAND_ORDER[i])));
             if (matching.length === 0) return null;
             // hand-curated prompts written for one band win over loosely tagged ones
             const curated = matching.filter((it) => it.curated);
@@ -754,6 +816,8 @@
             part: item.part || '',
             task: item.task || '',
             activity: item.activity || '',
+            occasion: item.occasion || '',
+            occasionLabel: item.occasionLabel || '',
             followUps: Array.isArray(item.follow_ups) ? item.follow_ups.filter(q => typeof q === 'string' && q.trim()) : [],
             prepSeconds: Number.isFinite(Number(item.prep_seconds)) && Number(item.prep_seconds) > 0 ? Number(item.prep_seconds) : 0,
             speakSeconds: Number.isFinite(Number(item.speak_seconds)) && Number(item.speak_seconds) > 0 ? Number(item.speak_seconds) : 0,
@@ -1119,7 +1183,13 @@
                 let remoteList = await fetchCategoryData(this.lang, config.id);
                 if (config.id === 'writing' && this.writingTrackForLevel() === 'journal') {
                     const journalList = await fetchJournalData(this.lang);
-                    if (journalList && journalList.length > 0) {
+                    const occasionList = await fetchJournalOccasions(this.lang);
+                    const occasionId = occasionForDate();
+                    const occasionCard = occasionList && occasionList.find((card) => card && card.occasion === occasionId && card.track === 'journal');
+                    if (occasionCard) {
+                        // A date-specific entry replaces the normal rotation for the day.
+                        remoteList = [occasionCard];
+                    } else if (journalList && journalList.length > 0) {
                         // Local journaling cards take precedence over any remote copy.
                         remoteList = [...journalList, ...(remoteList || []).filter((item) => item.track !== 'journal')];
                     }
@@ -1272,6 +1342,7 @@
                     ${chipsHTML}
                     <div class="daily-strip-content-main" lang="${this.lang}">
                         ${isJournal ? `<p class="daily-strip-journal-date">${this.escapeHTML(this.journalDate())}</p>` : ''}
+                        ${isJournal && item.occasionLabel ? `<p class="daily-strip-journal-occasion">${this.escapeHTML(item.occasionLabel)}</p>` : ''}
                         <p class="daily-strip-prompt">${this.escapeHTML(item.text)}</p>
                         ${revealHTML}
                         ${answerBlockHTML}
