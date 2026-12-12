@@ -721,7 +721,7 @@
   },
   {
     "id": "br:writing:jA131",
-    "prompt": "Deizlevr, petra am eus graet hiziv? Petra am eus debret? Penaos en em santan?",
+    "prompt": "Deizlevr, petra a ran bep beure?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -745,7 +745,7 @@
   },
   {
     "id": "br:writing:jA132",
-    "prompt": "Deizlevr, petra eo ar pezh am eus graet da gentañ en ur beure?",
+    "prompt": "Deizlevr, petra am eus debret da lein hiziv?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -769,7 +769,7 @@
   },
   {
     "id": "br:writing:jA133",
-    "prompt": "Deizlevr, gant piv am eus tremenet amzer hiziv? Petra hon eus graet?",
+    "prompt": "Deizlevr, petra am eus debret da goan hiziv?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -793,7 +793,7 @@
   },
   {
     "id": "br:writing:jA134",
-    "prompt": "Deizlevr, peseurt munud bihan en deus laouenaet ac'hanon hiziv?",
+    "prompt": "Deizlevr, petra eo ma died muiañ-karet?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -817,7 +817,7 @@
   },
   {
     "id": "br:writing:jA135",
-    "prompt": "Deizlevr, petra a fell din ober warc'hoazh?",
+    "prompt": "Deizlevr, peseurt liv a blij din ar muiañ? Perak?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -841,7 +841,7 @@
   },
   {
     "id": "br:writing:jA136",
-    "prompt": "Deizlevr, pelec'h eo ma lec'h muiañ-karet er gêr? Perak?",
+    "prompt": "Deizlevr, petra a zougan hiziv?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -865,7 +865,7 @@
   },
   {
     "id": "br:writing:jA137",
-    "prompt": "Deizlevr, petra am eus gwelet war an hent hiziv?",
+    "prompt": "Deizlevr, penaos eo ma c'harter?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -889,7 +889,7 @@
   },
   {
     "id": "br:writing:jA138",
-    "prompt": "Deizlevr, petra a fell din cheñch em boazh pemdeziek?",
+    "prompt": "Deizlevr, peseurt stal zo e-kichen ma zi?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -913,7 +913,7 @@
   },
   {
     "id": "br:writing:jA139",
-    "prompt": "Deizlevr, petra am eus debret d'an dijuniñ hiziv?",
+    "prompt": "Deizlevr, peseurt kafe pe preti a blij din?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -937,7 +937,7 @@
   },
   {
     "id": "br:writing:jA140",
-    "prompt": "Deizlevr, petra am eus graet fenoz?",
+    "prompt": "Deizlevr, piv eo ma amezeien?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -961,7 +961,7 @@
   },
   {
     "id": "br:writing:jA141",
-    "prompt": "Deizlevr, piv eo ma gwellañ mignon? Petra a reomp asambles?",
+    "prompt": "Deizlevr, bezañ am eus ul loen-ti? Penaos eo?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -985,7 +985,7 @@
   },
   {
     "id": "br:writing:jA142",
-    "prompt": "Deizlevr, petra eo ma boued muiañ-karet? Pegoulz e tebran anezhañ?",
+    "prompt": "Deizlevr, peseurt film pe heuliad a blij din?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "br:writing:jA143",
-    "prompt": "Deizlevr, peseurt sonerezh a blij din? Pegoulz e selaouan anezhañ?",
+    "prompt": "Deizlevr, peseurt levr pe istor a blij din?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "br:writing:jA144",
-    "prompt": "Deizlevr, petra a ran war ma pellgomz bemdez?",
+    "prompt": "Deizlevr, peseurt c'hoari a blij din c'hoari?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "br:writing:jA145",
-    "prompt": "Deizlevr, pelec'h eo ma c'hambr muiañ-karet er gêr? Petra zo enni?",
+    "prompt": "Deizlevr, petra eo ma steuñv evit ar sizhun?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "br:writing:jA146",
-    "prompt": "Deizlevr, petra am eus graet ar sizhun diaraok?",
+    "prompt": "Deizlevr, pelec'h e fell din mont da weladenniñ?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "br:writing:jA147",
-    "prompt": "Deizlevr, petra a fell din prenañ da c'houde?",
+    "prompt": "Deizlevr, piv a fell din gwelet dizale?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "br:writing:jA148",
-    "prompt": "Deizlevr, penaos eo an amzer hiziv? Penaos en em santan?",
+    "prompt": "Deizlevr, petra nevez am eus amprouet?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "br:writing:jA149",
-    "prompt": "Deizlevr, petra am eus lennet pe gwelet hiziv?",
+    "prompt": "Deizlevr, petra a oa diaes hiziv?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "br:writing:jA150",
-    "prompt": "Deizlevr, peseurt sport pe enklask a blij din?",
+    "prompt": "Deizlevr, petra eo an dra-se a fell din ober evidon?",
     "level": "A1",
     "curated": true,
     "track": "journal",

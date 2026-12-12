@@ -721,7 +721,7 @@
   },
   {
     "id": "en:writing:jA131",
-    "prompt": "Dear diary, what did I do today? What did I eat? How do I feel?",
+    "prompt": "Dear diary, what do I do every morning?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -745,7 +745,7 @@
   },
   {
     "id": "en:writing:jA132",
-    "prompt": "Dear diary, what was the first thing I did this morning?",
+    "prompt": "Dear diary, what did I eat for lunch today?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -769,7 +769,7 @@
   },
   {
     "id": "en:writing:jA133",
-    "prompt": "Dear diary, who did I spend time with today? What did we do?",
+    "prompt": "Dear diary, what did I eat for dinner today?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -793,7 +793,7 @@
   },
   {
     "id": "en:writing:jA134",
-    "prompt": "Dear diary, what is one small thing that made me happy today?",
+    "prompt": "Dear diary, what is my favourite drink?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -817,7 +817,7 @@
   },
   {
     "id": "en:writing:jA135",
-    "prompt": "Dear diary, what do I want to do tomorrow?",
+    "prompt": "Dear diary, what is my favourite colour? Why?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -841,7 +841,7 @@
   },
   {
     "id": "en:writing:jA136",
-    "prompt": "Dear diary, what is my favourite place at home? Why?",
+    "prompt": "Dear diary, what am I wearing today?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -865,7 +865,7 @@
   },
   {
     "id": "en:writing:jA137",
-    "prompt": "Dear diary, what did I see on my way today?",
+    "prompt": "Dear diary, what is my neighbourhood like?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -889,7 +889,7 @@
   },
   {
     "id": "en:writing:jA138",
-    "prompt": "Dear diary, what is one thing I want to change in my routine?",
+    "prompt": "Dear diary, what shop is near my home?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -913,7 +913,7 @@
   },
   {
     "id": "en:writing:jA139",
-    "prompt": "Dear diary, what did I eat for breakfast today?",
+    "prompt": "Dear diary, what café or restaurant do I like?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -937,7 +937,7 @@
   },
   {
     "id": "en:writing:jA140",
-    "prompt": "Dear diary, what did I do this evening?",
+    "prompt": "Dear diary, who are my neighbours?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -961,7 +961,7 @@
   },
   {
     "id": "en:writing:jA141",
-    "prompt": "Dear diary, who is my best friend? What do we do together?",
+    "prompt": "Dear diary, do I have a pet? What is it like?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -985,7 +985,7 @@
   },
   {
     "id": "en:writing:jA142",
-    "prompt": "Dear diary, what is my favourite food? When do I eat it?",
+    "prompt": "Dear diary, what film or TV show do I like?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "en:writing:jA143",
-    "prompt": "Dear diary, what music do I like? When do I listen to it?",
+    "prompt": "Dear diary, what book or story do I like?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "en:writing:jA144",
-    "prompt": "Dear diary, what do I do on my phone every day?",
+    "prompt": "Dear diary, what game do I like?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "en:writing:jA145",
-    "prompt": "Dear diary, what is my favourite room in my home? What is in it?",
+    "prompt": "Dear diary, what is my plan for the weekend?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "en:writing:jA146",
-    "prompt": "Dear diary, what did I do last weekend?",
+    "prompt": "Dear diary, what place do I want to visit?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "en:writing:jA147",
-    "prompt": "Dear diary, what do I want to buy next?",
+    "prompt": "Dear diary, who do I want to see soon?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "en:writing:jA148",
-    "prompt": "Dear diary, what is the weather like today? How do I feel about it?",
+    "prompt": "Dear diary, what new thing did I try?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "en:writing:jA149",
-    "prompt": "Dear diary, what did I read or watch today?",
+    "prompt": "Dear diary, what was difficult today?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "en:writing:jA150",
-    "prompt": "Dear diary, what sport or exercise do I like?",
+    "prompt": "Dear diary, what is one thing I want to do for myself?",
     "level": "A1",
     "curated": true,
     "track": "journal",
