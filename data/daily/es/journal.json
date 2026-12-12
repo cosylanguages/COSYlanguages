@@ -1465,7 +1465,7 @@
   },
   {
     "id": "es:writing:jA212",
-    "prompt": "Querido diario, hoy quiero escribir sobre «un día en que todo salió mal». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «un día en que todo salió mal». Esto es lo que siento.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1945,7 +1945,7 @@
   },
   {
     "id": "es:writing:jA232",
-    "prompt": "Querido diario, hoy quiero escribir sobre «gira a la izquierda». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «gira a la izquierda». Esto es lo que siento.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2161,7 +2161,7 @@
   },
   {
     "id": "es:writing:jA241",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo para mis vecinos». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el tiempo para mis vecinos». Esto es lo que siento.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2185,7 +2185,7 @@
   },
   {
     "id": "es:writing:jA242",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la televisión para mis vecinos». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la televisión para mis vecinos». Esto es lo que siento.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2209,7 +2209,7 @@
   },
   {
     "id": "es:writing:jA243",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el deporte para mis vecinos». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el deporte para mis vecinos». Esto es lo que siento.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2281,7 +2281,7 @@
   },
   {
     "id": "es:writing:jA246",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la amistad para mis vecinos». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la amistad para mis vecinos». Esto es lo que siento.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2521,7 +2521,7 @@
   },
   {
     "id": "es:writing:jB106",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el medio ambiente». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el medio ambiente». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2545,7 +2545,7 @@
   },
   {
     "id": "es:writing:jB107",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la alimentación». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2569,7 +2569,7 @@
   },
   {
     "id": "es:writing:jB108",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el cine». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el cine». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2593,7 +2593,7 @@
   },
   {
     "id": "es:writing:jB109",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la política». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la política». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2617,7 +2617,7 @@
   },
   {
     "id": "es:writing:jB110",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el trabajo». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el trabajo». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2641,7 +2641,7 @@
   },
   {
     "id": "es:writing:jB111",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el estrés». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el estrés». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2809,7 +2809,7 @@
   },
   {
     "id": "es:writing:jB118",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la vivienda». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la vivienda». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2881,7 +2881,7 @@
   },
   {
     "id": "es:writing:jB121",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las redes sociales». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las redes sociales». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2905,7 +2905,7 @@
   },
   {
     "id": "es:writing:jB122",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo libre». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el tiempo libre». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2929,7 +2929,7 @@
   },
   {
     "id": "es:writing:jB123",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tradición». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la tradición». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3289,7 +3289,7 @@
   },
   {
     "id": "es:writing:jB138",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo para una revista local». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el tiempo para una revista local». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3361,7 +3361,7 @@
   },
   {
     "id": "es:writing:jB141",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la televisión para una revista local». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la televisión para una revista local». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3385,7 +3385,7 @@
   },
   {
     "id": "es:writing:jB142",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el deporte para una revista local». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el deporte para una revista local». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "es:writing:jB143",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la amistad para una revista local». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la amistad para una revista local». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3457,7 +3457,7 @@
   },
   {
     "id": "es:writing:jB145",
-    "prompt": "Querido diario, hoy quiero escribir sobre «los viajes». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «los viajes». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3481,7 +3481,7 @@
   },
   {
     "id": "es:writing:jB146",
-    "prompt": "Querido diario, hoy quiero escribir sobre «un cambio en el día de recogida de basura». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «un cambio en el día de recogida de basura». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3505,7 +3505,7 @@
   },
   {
     "id": "es:writing:jB147",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto? ¿Qué le diría a un amigo sobre esto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las vacaciones». Esto es lo que siento. ¿Qué le diría a un amigo sobre esto?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "es:writing:jB148",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto? ¿Qué ha cambiado en cómo lo veo?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las fiestas». Esto es lo que siento. ¿Qué ha cambiado en cómo lo veo?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3553,7 +3553,7 @@
   },
   {
     "id": "es:writing:jB149",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la cultura». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la cultura». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3577,7 +3577,7 @@
   },
   {
     "id": "es:writing:jB150",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el voluntariado». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el voluntariado». Esto es lo que siento.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3673,7 +3673,7 @@
   },
   {
     "id": "es:writing:jB204",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones que cambió mi visión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las vacaciones que cambió mi visión». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3697,7 +3697,7 @@
   },
   {
     "id": "es:writing:jB205",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas que cambió mi visión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las fiestas que cambió mi visión». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3721,7 +3721,7 @@
   },
   {
     "id": "es:writing:jB206",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el medio ambiente que cambió mi actitud». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el medio ambiente que cambió mi actitud». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3745,7 +3745,7 @@
   },
   {
     "id": "es:writing:jB207",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación que cambió mi actitud». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la alimentación que cambió mi actitud». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3769,7 +3769,7 @@
   },
   {
     "id": "es:writing:jB208",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el cine que cambió mi actitud». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el cine que cambió mi actitud». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3793,7 +3793,7 @@
   },
   {
     "id": "es:writing:jB209",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la política que cambió mi visión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la política que cambió mi visión». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3817,7 +3817,7 @@
   },
   {
     "id": "es:writing:jB210",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el trabajo que cambió mi visión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el trabajo que cambió mi visión». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3841,7 +3841,7 @@
   },
   {
     "id": "es:writing:jB211",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el estrés que cambió mi actitud». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el estrés que cambió mi actitud». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "es:writing:jB221",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la vivienda en la que dos personas descubren que mi discusión se basa en un malentendido». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la vivienda en la que dos personas descubren que mi discusión se basa en un malentendido». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4105,7 +4105,7 @@
   },
   {
     "id": "es:writing:jB222",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las redes sociales en la que dos personas descubren que mi discusión se basa en un malentendido». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las redes sociales en la que dos personas descubren que mi discusión se basa en un malentendido». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4129,7 +4129,7 @@
   },
   {
     "id": "es:writing:jB223",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo libre en la que dos personas descubren que mi discusión se basa en un malentendido». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el tiempo libre en la que dos personas descubren que mi discusión se basa en un malentendido». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4201,7 +4201,7 @@
   },
   {
     "id": "es:writing:jB226",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tradición en la que dos personas descubren que mi discusión se basa en un malentendido». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la tradición en la que dos personas descubren que mi discusión se basa en un malentendido». Esto es lo que siento.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4873,7 +4873,7 @@
   },
   {
     "id": "es:writing:jC104",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones que sacudió mi visión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las vacaciones que sacudió mi visión». Esto es lo que siento.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4897,7 +4897,7 @@
   },
   {
     "id": "es:writing:jC105",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas que sacudió mi visión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las fiestas que sacudió mi visión». Esto es lo que siento.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4993,7 +4993,7 @@
   },
   {
     "id": "es:writing:jC109",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la política que sacudió mi visión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la política que sacudió mi visión». Esto es lo que siento.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5017,7 +5017,7 @@
   },
   {
     "id": "es:writing:jC110",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el trabajo que sacudió mi visión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el trabajo que sacudió mi visión». Esto es lo que siento.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5281,7 +5281,7 @@
   },
   {
     "id": "es:writing:jC121",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la vivienda esconde un conflicto de valores irreconciliable». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la vivienda esconde un conflicto de valores irreconciliable». Esto es lo que siento.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5305,7 +5305,7 @@
   },
   {
     "id": "es:writing:jC122",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las redes sociales esconde un conflicto de valores irreconciliable». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las redes sociales esconde un conflicto de valores irreconciliable». Esto es lo que siento.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5329,7 +5329,7 @@
   },
   {
     "id": "es:writing:jC123",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo libre esconde un conflicto de valores irreconciliable». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el tiempo libre esconde un conflicto de valores irreconciliable». Esto es lo que siento.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5401,7 +5401,7 @@
   },
   {
     "id": "es:writing:jC126",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tradición esconde un conflicto de valores irreconciliable». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la tradición esconde un conflicto de valores irreconciliable». Esto es lo que siento.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -6001,7 +6001,7 @@
   },
   {
     "id": "es:writing:jC201",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ciudad». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la ciudad». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6025,7 +6025,7 @@
   },
   {
     "id": "es:writing:jC202",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el móvil». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el móvil». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6049,7 +6049,7 @@
   },
   {
     "id": "es:writing:jC203",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el ejercicio». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el ejercicio». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6073,7 +6073,7 @@
   },
   {
     "id": "es:writing:jC204",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones que sacudió un marco que daba por evidente». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las vacaciones que sacudió un marco que daba por evidente». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6097,7 +6097,7 @@
   },
   {
     "id": "es:writing:jC205",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas que sacudió un marco que daba por evidente». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las fiestas que sacudió un marco que daba por evidente». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6121,7 +6121,7 @@
   },
   {
     "id": "es:writing:jC206",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el equilibrio vida-trabajo». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el equilibrio vida-trabajo». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6145,7 +6145,7 @@
   },
   {
     "id": "es:writing:jC207",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el medio ambiente en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el medio ambiente en la que mi juicio dependía de un punto ciego». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6169,7 +6169,7 @@
   },
   {
     "id": "es:writing:jC208",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la alimentación en la que mi juicio dependía de un punto ciego». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6193,7 +6193,7 @@
   },
   {
     "id": "es:writing:jC209",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la política que sacudió un marco que daba por evidente». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la política que sacudió un marco que daba por evidente». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6217,7 +6217,7 @@
   },
   {
     "id": "es:writing:jC210",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el trabajo que sacudió un marco que daba por evidente». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el trabajo que sacudió un marco que daba por evidente». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6241,7 +6241,7 @@
   },
   {
     "id": "es:writing:jC211",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el cine en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el cine en la que mi juicio dependía de un punto ciego». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6265,7 +6265,7 @@
   },
   {
     "id": "es:writing:jC212",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el estrés en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el estrés en la que mi juicio dependía de un punto ciego». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6481,7 +6481,7 @@
   },
   {
     "id": "es:writing:jC221",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la vivienda oculta un conflicto de valores irreconciliable». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la vivienda oculta un conflicto de valores irreconciliable». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "es:writing:jC222",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las redes sociales oculta un conflicto de valores irreconciliable». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las redes sociales oculta un conflicto de valores irreconciliable». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6529,7 +6529,7 @@
   },
   {
     "id": "es:writing:jC223",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo libre oculta un conflicto de valores irreconciliable». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el tiempo libre oculta un conflicto de valores irreconciliable». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6553,7 +6553,7 @@
   },
   {
     "id": "es:writing:jC224",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la salud». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la salud». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6577,7 +6577,7 @@
   },
   {
     "id": "es:writing:jC225",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el pueblo». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el pueblo». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6601,7 +6601,7 @@
   },
   {
     "id": "es:writing:jC226",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tradición oculta un conflicto de valores irreconciliable». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la tradición oculta un conflicto de valores irreconciliable». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6673,7 +6673,7 @@
   },
   {
     "id": "es:writing:jC229",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la música». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la música». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6697,7 +6697,7 @@
   },
   {
     "id": "es:writing:jC230",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el sueño». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el sueño». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6769,7 +6769,7 @@
   },
   {
     "id": "es:writing:jC233",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la tecnología». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la tecnología». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6793,7 +6793,7 @@
   },
   {
     "id": "es:writing:jC234",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el dinero». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6817,7 +6817,7 @@
   },
   {
     "id": "es:writing:jC235",
-    "prompt": "Querido diario, hoy quiero escribir sobre «internet». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «internet». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6841,7 +6841,7 @@
   },
   {
     "id": "es:writing:jC236",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la ropa». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6865,7 +6865,7 @@
   },
   {
     "id": "es:writing:jC237",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la migración». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6889,7 +6889,7 @@
   },
   {
     "id": "es:writing:jC238",
-    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «los estudios». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6913,7 +6913,7 @@
   },
   {
     "id": "es:writing:jC239",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las compras». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las compras». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6937,7 +6937,7 @@
   },
   {
     "id": "es:writing:jC240",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la diversidad». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la diversidad». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6961,7 +6961,7 @@
   },
   {
     "id": "es:writing:jC241",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el tiempo». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6985,7 +6985,7 @@
   },
   {
     "id": "es:writing:jC242",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la televisión». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la televisión». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7009,7 +7009,7 @@
   },
   {
     "id": "es:writing:jC243",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el deporte». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «el deporte». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7081,7 +7081,7 @@
   },
   {
     "id": "es:writing:jC246",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la amistad». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «la amistad». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7105,7 +7105,7 @@
   },
   {
     "id": "es:writing:jC247",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las vacaciones». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7129,7 +7129,7 @@
   },
   {
     "id": "es:writing:jC248",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto?",
+    "prompt": "Querido diario, hoy me ocupa el tema «las fiestas». Esto es lo que siento.",
     "level": "C2",
     "curated": true,
     "track": "journal",
