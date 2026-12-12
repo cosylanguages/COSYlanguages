@@ -1,7 +1,7 @@
 [
   {
     "id": "de:writing:jA101",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Stadt“. Wie fühlen Sie sich?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Stadt. Wie fühlen Sie sich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -18,14 +18,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was machen Sie zum Thema „die Stadt“?",
-      "In deinem Tagebuch: Zum Thema „die Stadt“: Wie fühlen Sie sich?",
-      "In deinem Tagebuch: Zum Thema „die Stadt“: Was machen Sie morgen?"
+      "In deinem Tagebuch: Was machen Sie zum Thema Stadt?",
+      "In deinem Tagebuch: Wie fühlen Sie sich?",
+      "In deinem Tagebuch: Was machen Sie morgen?"
     ]
   },
   {
     "id": "de:writing:jA102",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „das Handy“. Wie fühlen Sie sich?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Handy. Wie fühlen Sie sich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -42,14 +42,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was machen Sie zum Thema „das Handy“?",
-      "In deinem Tagebuch: Zum Thema „das Handy“: Wie fühlen Sie sich?",
-      "In deinem Tagebuch: Zum Thema „das Handy“: Was machen Sie morgen?"
+      "In deinem Tagebuch: Was machen Sie zum Thema Handy?",
+      "In deinem Tagebuch: Wie fühlen Sie sich?",
+      "In deinem Tagebuch: Was machen Sie morgen?"
     ]
   },
   {
     "id": "de:writing:jA103",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Bewegung“. Wie fühlen Sie sich?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Bewegung. Wie fühlen Sie sich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -66,14 +66,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was machen Sie zum Thema „die Bewegung“?",
-      "In deinem Tagebuch: Zum Thema „die Bewegung“: Wie fühlen Sie sich?",
-      "In deinem Tagebuch: Zum Thema „die Bewegung“: Was machen Sie morgen?"
+      "In deinem Tagebuch: Was machen Sie zum Thema Bewegung?",
+      "In deinem Tagebuch: Wie fühlen Sie sich?",
+      "In deinem Tagebuch: Was machen Sie morgen?"
     ]
   },
   {
     "id": "de:writing:jA104",
-    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema „der Urlaub“. Was machen Sie?",
+    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema Urlaub. Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -90,14 +90,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „der Urlaub“?",
-      "In deinem Tagebuch: Zum Thema „der Urlaub“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „der Urlaub“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Urlaub?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA105",
-    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema „die Feste“. Was machen Sie?",
+    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema Feste. Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -114,14 +114,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „die Feste“?",
-      "In deinem Tagebuch: Zum Thema „die Feste“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Feste“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Feste?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA106",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Work-Life-Balance“. Wie fühlen Sie sich?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Work-Life-Balance. Wie fühlen Sie sich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -138,14 +138,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was machen Sie zum Thema „die Work-Life-Balance“?",
-      "In deinem Tagebuch: Zum Thema „die Work-Life-Balance“: Wie fühlen Sie sich?",
-      "In deinem Tagebuch: Zum Thema „die Work-Life-Balance“: Was machen Sie morgen?"
+      "In deinem Tagebuch: Was machen Sie zum Thema Work-Life-Balance?",
+      "In deinem Tagebuch: Wie fühlen Sie sich?",
+      "In deinem Tagebuch: Was machen Sie morgen?"
     ]
   },
   {
     "id": "de:writing:jA107",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „das Geld“. Wie fühlen Sie sich?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Geld. Wie fühlen Sie sich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -162,14 +162,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was machen Sie zum Thema „das Geld“?",
-      "In deinem Tagebuch: Zum Thema „das Geld“: Wie fühlen Sie sich?",
-      "In deinem Tagebuch: Zum Thema „das Geld“: Was machen Sie morgen?"
+      "In deinem Tagebuch: Was machen Sie zum Thema Geld?",
+      "In deinem Tagebuch: Wie fühlen Sie sich?",
+      "In deinem Tagebuch: Was machen Sie morgen?"
     ]
   },
   {
     "id": "de:writing:jA108",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „das Internet“. Wie fühlen Sie sich?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Internet. Wie fühlen Sie sich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -186,14 +186,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was machen Sie zum Thema „das Internet“?",
-      "In deinem Tagebuch: Zum Thema „das Internet“: Wie fühlen Sie sich?",
-      "In deinem Tagebuch: Zum Thema „das Internet“: Was machen Sie morgen?"
+      "In deinem Tagebuch: Was machen Sie zum Thema Internet?",
+      "In deinem Tagebuch: Wie fühlen Sie sich?",
+      "In deinem Tagebuch: Was machen Sie morgen?"
     ]
   },
   {
     "id": "de:writing:jA109",
-    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema „die Politik“. Was machen Sie?",
+    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema Politik. Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -210,14 +210,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „die Politik“?",
-      "In deinem Tagebuch: Zum Thema „die Politik“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Politik“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Politik?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA110",
-    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema „die Familie“. Was machen Sie?",
+    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema Familie. Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -234,14 +234,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „die Familie“?",
-      "In deinem Tagebuch: Zum Thema „die Familie“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Familie“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Familie?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA111",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „das Einkaufen“. Wie fühlen Sie sich?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Einkaufen. Wie fühlen Sie sich?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -258,9 +258,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was machen Sie zum Thema „das Einkaufen“?",
-      "In deinem Tagebuch: Zum Thema „das Einkaufen“: Wie fühlen Sie sich?",
-      "In deinem Tagebuch: Zum Thema „das Einkaufen“: Was machen Sie morgen?"
+      "In deinem Tagebuch: Was machen Sie zum Thema Einkaufen?",
+      "In deinem Tagebuch: Wie fühlen Sie sich?",
+      "In deinem Tagebuch: Was machen Sie morgen?"
     ]
   },
   {
@@ -289,7 +289,7 @@
   },
   {
     "id": "de:writing:jA113",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Umwelt“. Was passiert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Umwelt. Was passiert?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -306,14 +306,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „die Umwelt“?",
-      "In deinem Tagebuch: Zum Thema „die Umwelt“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Umwelt“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Umwelt?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA114",
-    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema „die Arbeit“. Was machen Sie?",
+    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema Arbeit. Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -330,14 +330,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „die Arbeit“?",
-      "In deinem Tagebuch: Zum Thema „die Arbeit“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Arbeit“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Arbeit?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA115",
-    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema „das Klima“. Was machen Sie?",
+    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema Klima. Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -354,14 +354,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „das Klima“?",
-      "In deinem Tagebuch: Zum Thema „das Klima“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „das Klima“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Klima?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA116",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Ernährung“. Was passiert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Ernährung. Was passiert?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -378,14 +378,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „die Ernährung“?",
-      "In deinem Tagebuch: Zum Thema „die Ernährung“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Ernährung“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Ernährung?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA117",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „das Kino“. Was passiert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Kino. Was passiert?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -402,14 +402,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „das Kino“?",
-      "In deinem Tagebuch: Zum Thema „das Kino“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „das Kino“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Kino?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA118",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „der Stress“. Was passiert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Stress. Was passiert?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -426,14 +426,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „der Stress“?",
-      "In deinem Tagebuch: Zum Thema „der Stress“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „der Stress“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Stress?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA119",
-    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema „das Lesen“. Was machen Sie?",
+    "prompt": "Tagebucheintrag: Erzählen Sie drei Sätze zum Thema Lesen. Was machen Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -450,9 +450,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „das Lesen“?",
-      "In deinem Tagebuch: Zum Thema „das Lesen“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „das Lesen“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Lesen?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
@@ -481,7 +481,7 @@
   },
   {
     "id": "de:writing:jA121",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „das Glück“. Was passiert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Glück. Was passiert?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -498,14 +498,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „das Glück“?",
-      "In deinem Tagebuch: Zum Thema „das Glück“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „das Glück“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Glück?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA122",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Stadt“. Was passiert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Stadt. Was passiert?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -522,14 +522,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „die Stadt“?",
-      "In deinem Tagebuch: Zum Thema „die Stadt“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Stadt“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Stadt?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA123",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „das Handy“. Was passiert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Handy. Was passiert?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -546,14 +546,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „das Handy“?",
-      "In deinem Tagebuch: Zum Thema „das Handy“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „das Handy“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Handy?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA124",
-    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema „das Wetter“. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema Wetter. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -570,14 +570,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Noch zum Thema „das Wetter“: Was ist das Thema „das Wetter“?",
-      "In deinem Tagebuch: Zum Thema „das Wetter“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „das Wetter“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Wetter?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA125",
-    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema „das Fernsehen“. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema Fernsehen. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -594,14 +594,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Noch zum Thema „das Fernsehen“: Was ist das Thema „das Fernsehen“?",
-      "In deinem Tagebuch: Zum Thema „das Fernsehen“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „das Fernsehen“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Fernsehen?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA126",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Bewegung“. Was passiert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Bewegung. Was passiert?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -618,14 +618,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema „die Bewegung“?",
-      "In deinem Tagebuch: Zum Thema „die Bewegung“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Bewegung“: Wie endet die Geschichte?"
+      "In deinem Tagebuch: Wer ist in Ihrer Geschichte zum Thema Bewegung?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Geschichte?"
     ]
   },
   {
     "id": "de:writing:jA127",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Gesundheit“. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Gesundheit. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -642,14 +642,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was ist das Thema „die Gesundheit“?",
-      "In deinem Tagebuch: Zum Thema „die Gesundheit“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „die Gesundheit“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Gesundheit?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA128",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „das Dorf“. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Dorf. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -666,14 +666,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was ist das Thema „das Dorf“?",
-      "In deinem Tagebuch: Zum Thema „das Dorf“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „das Dorf“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Dorf?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA129",
-    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema „der Sport“. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema Sport. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -690,14 +690,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Noch zum Thema „der Sport“: Was ist das Thema „der Sport“?",
-      "In deinem Tagebuch: Zum Thema „der Sport“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „der Sport“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Sport?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA130",
-    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema „die Freundschaft“. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema Freundschaft. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -714,14 +714,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Noch zum Thema „die Freundschaft“: Was ist das Thema „die Freundschaft“?",
-      "In deinem Tagebuch: Zum Thema „die Freundschaft“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „die Freundschaft“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Freundschaft?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA131",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Musik“. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Musik. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -738,14 +738,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was ist das Thema „die Musik“?",
-      "In deinem Tagebuch: Zum Thema „die Musik“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „die Musik“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Musik?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA132",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „der Schlaf“. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Schlaf. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -762,14 +762,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was ist das Thema „der Schlaf“?",
-      "In deinem Tagebuch: Zum Thema „der Schlaf“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „der Schlaf“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Schlaf?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA133",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Zukunft“. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Zukunft. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -786,14 +786,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was ist das Thema „die Zukunft“?",
-      "In deinem Tagebuch: Zum Thema „die Zukunft“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „die Zukunft“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Zukunft?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA134",
-    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema „die Gesundheit“. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema Gesundheit. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -810,14 +810,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Noch zum Thema „die Gesundheit“: Was ist das Thema „die Gesundheit“?",
-      "In deinem Tagebuch: Noch zum Thema „die Gesundheit“: Zum Thema „die Gesundheit“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Noch zum Thema „die Gesundheit“: Zum Thema „die Gesundheit“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Gesundheit?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA135",
-    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema „das Dorf“. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema Dorf. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -834,14 +834,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Noch zum Thema „das Dorf“: Was ist das Thema „das Dorf“?",
-      "In deinem Tagebuch: Noch zum Thema „das Dorf“: Zum Thema „das Dorf“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Noch zum Thema „das Dorf“: Zum Thema „das Dorf“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Dorf?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA136",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Wohnung“. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Wohnung. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -858,14 +858,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was ist das Thema „die Wohnung“?",
-      "In deinem Tagebuch: Zum Thema „die Wohnung“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „die Wohnung“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Wohnung?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA137",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die sozialen Medien“. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema sozialen Medien. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -882,14 +882,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was ist das Thema „die sozialen Medien“?",
-      "In deinem Tagebuch: Zum Thema „die sozialen Medien“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „die sozialen Medien“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema sozialen Medien?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA138",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Freizeit“. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Freizeit. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -906,14 +906,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Was ist das Thema „die Freizeit“?",
-      "In deinem Tagebuch: Zum Thema „die Freizeit“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Zum Thema „die Freizeit“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Freizeit?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
     "id": "de:writing:jA139",
-    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema „die Musik“. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
+    "prompt": "Tagebucheintrag: Sprechen Sie über das Thema Musik. Sagen Sie drei Sätze. Was ist wichtig für Sie?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -930,9 +930,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Noch zum Thema „die Musik“: Was ist das Thema „die Musik“?",
-      "In deinem Tagebuch: Noch zum Thema „die Musik“: Zum Thema „die Musik“: Was ist wichtig für Sie?",
-      "In deinem Tagebuch: Noch zum Thema „die Musik“: Zum Thema „die Musik“: Was machen Sie?"
+      "In deinem Tagebuch: Was ist das Thema Musik?",
+      "In deinem Tagebuch: Was ist wichtig für Sie?",
+      "In deinem Tagebuch: Was machen Sie?"
     ]
   },
   {
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "de:writing:jA143",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Wohnung“. Wer ist da? Was machen die Personen?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Wohnung. Wer ist da? Was machen die Personen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1026,9 +1026,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in der Szene zum Thema „die Wohnung“?",
-      "In deinem Tagebuch: Zum Thema „die Wohnung“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Wohnung“: Wie endet die Szene?"
+      "In deinem Tagebuch: Wer ist in der Szene zum Thema Wohnung?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Szene?"
     ]
   },
   {
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "de:writing:jA146",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die sozialen Medien“. Wer ist da? Was machen die Personen?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema sozialen Medien. Wer ist da? Was machen die Personen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1098,14 +1098,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in der Szene zum Thema „die sozialen Medien“?",
-      "In deinem Tagebuch: Zum Thema „die sozialen Medien“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die sozialen Medien“: Wie endet die Szene?"
+      "In deinem Tagebuch: Wer ist in der Szene zum Thema sozialen Medien?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Szene?"
     ]
   },
   {
     "id": "de:writing:jA147",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Freizeit“. Wer ist da? Was machen die Personen?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Freizeit. Wer ist da? Was machen die Personen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1122,14 +1122,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in der Szene zum Thema „die Freizeit“?",
-      "In deinem Tagebuch: Zum Thema „die Freizeit“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Freizeit“: Wie endet die Szene?"
+      "In deinem Tagebuch: Wer ist in der Szene zum Thema Freizeit?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Szene?"
     ]
   },
   {
     "id": "de:writing:jA148",
-    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema „die Tradition“. Wer ist da? Was machen die Personen?",
+    "prompt": "Tagebucheintrag: Schreiben Sie drei Sätze über das Thema Tradition. Wer ist da? Was machen die Personen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1146,9 +1146,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Wer ist in der Szene zum Thema „die Tradition“?",
-      "In deinem Tagebuch: Zum Thema „die Tradition“: Was machen die Personen?",
-      "In deinem Tagebuch: Zum Thema „die Tradition“: Wie endet die Szene?"
+      "In deinem Tagebuch: Wer ist in der Szene zum Thema Tradition?",
+      "In deinem Tagebuch: Was machen die Personen?",
+      "In deinem Tagebuch: Wie endet die Szene?"
     ]
   },
   {
@@ -1201,7 +1201,7 @@
   },
   {
     "id": "de:writing:jA201",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Stadt“. Was hat Sie heute beschäftigt?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Stadt. Was hat Sie heute beschäftigt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "de:writing:jA202",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „das Handy“. Was hat Sie heute beschäftigt?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Handy. Was hat Sie heute beschäftigt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "de:writing:jA203",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Bewegung“. Was hat Sie heute beschäftigt?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Bewegung. Was hat Sie heute beschäftigt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1273,7 +1273,7 @@
   },
   {
     "id": "de:writing:jA204",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „der Urlaub“. Was haben Sie daraus gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Urlaub. Was haben Sie daraus gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "de:writing:jA205",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Feste“. Was haben Sie daraus gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Feste. Was haben Sie daraus gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "de:writing:jA206",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Umwelt“. Was ist passiert und was haben Sie gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Umwelt. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "de:writing:jA207",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Ernährung“. Was ist passiert und was haben Sie gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Ernährung. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "de:writing:jA208",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „das Kino“. Was ist passiert und was haben Sie gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Kino. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "de:writing:jA209",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Politik“. Was haben Sie daraus gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Politik. Was haben Sie daraus gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "de:writing:jA210",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Arbeit“. Was haben Sie daraus gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Arbeit. Was haben Sie daraus gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "de:writing:jA211",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „der Stress“. Was ist passiert und was haben Sie gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Stress. Was ist passiert und was haben Sie gelernt?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "de:writing:jA213",
-    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema „die Gesundheit“ in Ihrem Leben verändert hat. Was ist heute anders?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema Gesundheit in Ihrem Leben verändert hat. Was ist heute anders?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1561,7 +1561,7 @@
   },
   {
     "id": "de:writing:jA216",
-    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema „das Dorf“ in Ihrem Leben verändert hat. Was ist heute anders?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema Dorf in Ihrem Leben verändert hat. Was ist heute anders?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "de:writing:jA217",
-    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema „die Musik“ in Ihrem Leben verändert hat. Was ist heute anders?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema Musik in Ihrem Leben verändert hat. Was ist heute anders?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1609,7 +1609,7 @@
   },
   {
     "id": "de:writing:jA218",
-    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema „der Schlaf“ in Ihrem Leben verändert hat. Was ist heute anders?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema Schlaf in Ihrem Leben verändert hat. Was ist heute anders?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "de:writing:jA219",
-    "prompt": "Tagebucheintrag: Beschreiben Sie Ihre Erfahrung zum Thema „das Wetter“. Was hat sich verändert?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Ihre Erfahrung zum Thema Wetter. Was hat sich verändert?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1657,7 +1657,7 @@
   },
   {
     "id": "de:writing:jA220",
-    "prompt": "Tagebucheintrag: Beschreiben Sie Ihre Erfahrung zum Thema „das Fernsehen“. Was hat sich verändert?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Ihre Erfahrung zum Thema Fernsehen. Was hat sich verändert?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "de:writing:jA221",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Szene zum Thema „die Wohnung“. Zwei Personen sind verschiedener Meinung.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Szene zum Thema Wohnung. Zwei Personen sind verschiedener Meinung.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1705,7 +1705,7 @@
   },
   {
     "id": "de:writing:jA222",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Szene zum Thema „die sozialen Medien“. Zwei Personen sind verschiedener Meinung.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Szene zum Thema sozialen Medien. Zwei Personen sind verschiedener Meinung.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "de:writing:jA223",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Szene zum Thema „die Freizeit“. Zwei Personen sind verschiedener Meinung.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Szene zum Thema Freizeit. Zwei Personen sind verschiedener Meinung.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "de:writing:jA224",
-    "prompt": "Tagebucheintrag: Beschreiben Sie Ihre Erfahrung zum Thema „der Sport“. Was hat sich verändert?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Ihre Erfahrung zum Thema Sport. Was hat sich verändert?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1777,7 +1777,7 @@
   },
   {
     "id": "de:writing:jA225",
-    "prompt": "Tagebucheintrag: Beschreiben Sie Ihre Erfahrung zum Thema „die Freundschaft“. Was hat sich verändert?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Ihre Erfahrung zum Thema Freundschaft. Was hat sich verändert?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1801,7 +1801,7 @@
   },
   {
     "id": "de:writing:jA226",
-    "prompt": "Tagebucheintrag: Erklären Sie das Thema „die Reise“ mit einem Beispiel. Warum ist es wichtig?",
+    "prompt": "Tagebucheintrag: Erklären Sie das Thema Reise mit einem Beispiel. Warum ist es wichtig?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1825,7 +1825,7 @@
   },
   {
     "id": "de:writing:jA227",
-    "prompt": "Tagebucheintrag: Erklären Sie das Thema „die Kultur“ mit einem Beispiel. Warum ist es wichtig?",
+    "prompt": "Tagebucheintrag: Erklären Sie das Thema Kultur mit einem Beispiel. Warum ist es wichtig?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "de:writing:jA228",
-    "prompt": "Tagebucheintrag: Erklären Sie das Thema „das Ehrenamt“ mit einem Beispiel. Warum ist es wichtig?",
+    "prompt": "Tagebucheintrag: Erklären Sie das Thema Ehrenamt mit einem Beispiel. Warum ist es wichtig?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1897,7 +1897,7 @@
   },
   {
     "id": "de:writing:jA230",
-    "prompt": "Tagebucheintrag: Nennen Sie fünf Ideen zum Thema „die Gesundheit“. Welche möchten Sie ausprobieren und warum?",
+    "prompt": "Tagebucheintrag: Nennen Sie fünf Ideen zum Thema Gesundheit. Welche möchten Sie ausprobieren und warum?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1921,7 +1921,7 @@
   },
   {
     "id": "de:writing:jA231",
-    "prompt": "Tagebucheintrag: Erklären Sie das Thema „die Freunde“ mit einem Beispiel. Warum ist es wichtig?",
+    "prompt": "Tagebucheintrag: Erklären Sie das Thema Freunde mit einem Beispiel. Warum ist es wichtig?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "de:writing:jA233",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an einen Freund zum Thema „die Technik“. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an einen Freund zum Thema Technik. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1993,7 +1993,7 @@
   },
   {
     "id": "de:writing:jA234",
-    "prompt": "Tagebucheintrag: Nennen Sie fünf Ideen zum Thema „das Dorf“. Welche möchten Sie ausprobieren und warum?",
+    "prompt": "Tagebucheintrag: Nennen Sie fünf Ideen zum Thema Dorf. Welche möchten Sie ausprobieren und warum?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "de:writing:jA235",
-    "prompt": "Tagebucheintrag: Nennen Sie fünf Ideen zum Thema „die Musik“. Welche möchten Sie ausprobieren und warum?",
+    "prompt": "Tagebucheintrag: Nennen Sie fünf Ideen zum Thema Musik. Welche möchten Sie ausprobieren und warum?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2041,7 +2041,7 @@
   },
   {
     "id": "de:writing:jA236",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an einen Freund zum Thema „die Kleidung“. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an einen Freund zum Thema Kleidung. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "de:writing:jA237",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an einen Freund zum Thema „die Migration“. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an einen Freund zum Thema Migration. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "de:writing:jA238",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an einen Freund zum Thema „das Studium“. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an einen Freund zum Thema Studium. Erzählen Sie Ihre Meinung und fragen Sie nach seiner.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "de:writing:jA239",
-    "prompt": "Tagebucheintrag: Nennen Sie fünf Ideen zum Thema „der Schlaf“. Welche möchten Sie ausprobieren und warum?",
+    "prompt": "Tagebucheintrag: Nennen Sie fünf Ideen zum Thema Schlaf. Welche möchten Sie ausprobieren und warum?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "de:writing:jA240",
-    "prompt": "Tagebucheintrag: Planen Sie etwas zum Thema „das Geld“. Was brauchen Sie und wann machen Sie es?",
+    "prompt": "Tagebucheintrag: Planen Sie etwas zum Thema Geld. Was brauchen Sie und wann machen Sie es?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2161,7 +2161,7 @@
   },
   {
     "id": "de:writing:jA241",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text zum Thema „das Wetter“ für die Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text zum Thema Wetter für die Nachbarn. Geben Sie die wichtigsten Informationen.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2185,7 +2185,7 @@
   },
   {
     "id": "de:writing:jA242",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text zum Thema „das Fernsehen“ für die Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text zum Thema Fernsehen für die Nachbarn. Geben Sie die wichtigsten Informationen.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2209,7 +2209,7 @@
   },
   {
     "id": "de:writing:jA243",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text zum Thema „der Sport“ für die Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text zum Thema Sport für die Nachbarn. Geben Sie die wichtigsten Informationen.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2233,7 +2233,7 @@
   },
   {
     "id": "de:writing:jA244",
-    "prompt": "Tagebucheintrag: Planen Sie etwas zum Thema „das Internet“. Was brauchen Sie und wann machen Sie es?",
+    "prompt": "Tagebucheintrag: Planen Sie etwas zum Thema Internet. Was brauchen Sie und wann machen Sie es?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2257,7 +2257,7 @@
   },
   {
     "id": "de:writing:jA245",
-    "prompt": "Tagebucheintrag: Planen Sie etwas zum Thema „das Einkaufen“. Was brauchen Sie und wann machen Sie es?",
+    "prompt": "Tagebucheintrag: Planen Sie etwas zum Thema Einkaufen. Was brauchen Sie und wann machen Sie es?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2281,7 +2281,7 @@
   },
   {
     "id": "de:writing:jA246",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text zum Thema „die Freundschaft“ für die Nachbarn. Geben Sie die wichtigsten Informationen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen kurzen Text zum Thema Freundschaft für die Nachbarn. Geben Sie die wichtigsten Informationen.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "de:writing:jA247",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Anleitung zum Thema „der Urlaub“. Nennen Sie die wichtigsten Schritte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Anleitung zum Thema Urlaub. Nennen Sie die wichtigsten Schritte.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "de:writing:jA248",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Anleitung zum Thema „die Feste“. Nennen Sie die wichtigsten Schritte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kurze Anleitung zum Thema Feste. Nennen Sie die wichtigsten Schritte.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2401,7 +2401,7 @@
   },
   {
     "id": "de:writing:jB101",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Stadt“. Was hat sich in Ihrem Denken verändert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Stadt. Was hat sich in Ihrem Denken verändert?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "de:writing:jB102",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „das Handy“. Was hat sich in Ihrem Denken verändert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Handy. Was hat sich in Ihrem Denken verändert?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "de:writing:jB103",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Bewegung“. Was hat sich in Ihrem Denken verändert?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Bewegung. Was hat sich in Ihrem Denken verändert?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2473,7 +2473,7 @@
   },
   {
     "id": "de:writing:jB104",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „der Urlaub“. Was war der Wendepunkt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Urlaub. Was war der Wendepunkt?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "de:writing:jB105",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Feste“. Was war der Wendepunkt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Feste. Was war der Wendepunkt?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2521,7 +2521,7 @@
   },
   {
     "id": "de:writing:jB106",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Umwelt“. Was war die wichtigste Entscheidung?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Umwelt. Was war die wichtigste Entscheidung?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2545,7 +2545,7 @@
   },
   {
     "id": "de:writing:jB107",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Ernährung“. Was war die wichtigste Entscheidung?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Ernährung. Was war die wichtigste Entscheidung?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2569,7 +2569,7 @@
   },
   {
     "id": "de:writing:jB108",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „das Kino“. Was war die wichtigste Entscheidung?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Kino. Was war die wichtigste Entscheidung?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2593,7 +2593,7 @@
   },
   {
     "id": "de:writing:jB109",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Politik“. Was war der Wendepunkt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Politik. Was war der Wendepunkt?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2617,7 +2617,7 @@
   },
   {
     "id": "de:writing:jB110",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „die Arbeit“. Was war der Wendepunkt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Arbeit. Was war der Wendepunkt?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2641,7 +2641,7 @@
   },
   {
     "id": "de:writing:jB111",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema „der Stress“. Was war die wichtigste Entscheidung?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Geschichte zum Thema Stress. Was war die wichtigste Entscheidung?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2665,7 +2665,7 @@
   },
   {
     "id": "de:writing:jB112",
-    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema „die Gesundheit“ in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema Gesundheit in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2689,7 +2689,7 @@
   },
   {
     "id": "de:writing:jB113",
-    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema „das Dorf“ in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema Dorf in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2708,7 +2708,7 @@
     "follow_ups": [
       "In deinem Tagebuch: Was ist im Dorf neu?",
       "In deinem Tagebuch: Was fehlt im Dorf heute?",
-      "In deinem Tagebuch: Welches Dorfbeispiel kennst du?"
+      "In deinem Tagebuch: Welches Beispiel kennst du?"
     ]
   },
   {
@@ -2737,7 +2737,7 @@
   },
   {
     "id": "de:writing:jB115",
-    "prompt": "Tagebucheintrag: Beschreiben Sie eine Erfahrung zum Thema „das Wetter“. Was war damals anders als heute?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie eine Erfahrung zum Thema Wetter. Was war damals anders als heute?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2761,7 +2761,7 @@
   },
   {
     "id": "de:writing:jB116",
-    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema „die Musik“ in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema Musik in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "de:writing:jB117",
-    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema „der Schlaf“ in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie, wie sich das Thema Schlaf in Ihrer Umgebung entwickelt hat. Nennen Sie ein Beispiel.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2804,12 +2804,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Was ist beim Schlaf neu?",
       "In deinem Tagebuch: Was fehlt beim Schlaf?",
-      "In deinem Tagebuch: Welches Schlafbeispiel kennst du?"
+      "In deinem Tagebuch: Welches Beispiel kennst du?"
     ]
   },
   {
     "id": "de:writing:jB118",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema „die Wohnung“. Zwei Personen streiten freundlich über ihre Meinung.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema Wohnung. Zwei Personen streiten freundlich über ihre Meinung.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "de:writing:jB119",
-    "prompt": "Tagebucheintrag: Beschreiben Sie eine Erfahrung zum Thema „das Fernsehen“. Was war damals anders als heute?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie eine Erfahrung zum Thema Fernsehen. Was war damals anders als heute?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "de:writing:jB120",
-    "prompt": "Tagebucheintrag: Beschreiben Sie eine Erfahrung zum Thema „der Sport“. Was war damals anders als heute?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie eine Erfahrung zum Thema Sport. Was war damals anders als heute?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2881,7 +2881,7 @@
   },
   {
     "id": "de:writing:jB121",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema „die sozialen Medien“. Zwei Personen streiten freundlich über ihre Meinung.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema sozialen Medien. Zwei Personen streiten freundlich über ihre Meinung.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2905,7 +2905,7 @@
   },
   {
     "id": "de:writing:jB122",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema „die Freizeit“. Zwei Personen streiten freundlich über ihre Meinung.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema Freizeit. Zwei Personen streiten freundlich über ihre Meinung.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2929,7 +2929,7 @@
   },
   {
     "id": "de:writing:jB123",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema „die Tradition“. Zwei Personen streiten freundlich über ihre Meinung.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema Tradition. Zwei Personen streiten freundlich über ihre Meinung.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2953,7 +2953,7 @@
   },
   {
     "id": "de:writing:jB124",
-    "prompt": "Tagebucheintrag: Beschreiben Sie eine Erfahrung zum Thema „die Freundschaft“. Was war damals anders als heute?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie eine Erfahrung zum Thema Freundschaft. Was war damals anders als heute?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2977,7 +2977,7 @@
   },
   {
     "id": "de:writing:jB125",
-    "prompt": "Tagebucheintrag: Sammeln Sie fünf Ideen zum Thema „die Gesundheit“. Welche ist für Sie am wichtigsten und warum?",
+    "prompt": "Tagebucheintrag: Sammeln Sie fünf Ideen zum Thema Gesundheit. Welche ist für Sie am wichtigsten und warum?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3001,7 +3001,7 @@
   },
   {
     "id": "de:writing:jB126",
-    "prompt": "Tagebucheintrag: Erklären Sie das Thema „die Reise“ und seine Folgen. Warum ist es wichtig?",
+    "prompt": "Tagebucheintrag: Erklären Sie das Thema Reise und seine Folgen. Warum ist es wichtig?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3020,12 +3020,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Welche Folge hat Reisen?",
       "In deinem Tagebuch: Warum ist Reisen für dich wichtig?",
-      "In deinem Tagebuch: Welches Reisebeispiel zeigt es?"
+      "In deinem Tagebuch: Welches Beispiel zeigt es?"
     ]
   },
   {
     "id": "de:writing:jB127",
-    "prompt": "Tagebucheintrag: Erklären Sie das Thema „die Kultur“ und seine Folgen. Warum ist es wichtig?",
+    "prompt": "Tagebucheintrag: Erklären Sie das Thema Kultur und seine Folgen. Warum ist es wichtig?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3049,7 +3049,7 @@
   },
   {
     "id": "de:writing:jB128",
-    "prompt": "Tagebucheintrag: Erklären Sie das Thema „das Ehrenamt“ und seine Folgen. Warum ist es wichtig?",
+    "prompt": "Tagebucheintrag: Erklären Sie das Thema Ehrenamt und seine Folgen. Warum ist es wichtig?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3068,12 +3068,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Welche Folge hat das Ehrenamt?",
       "In deinem Tagebuch: Warum ist das Ehrenamt wichtig?",
-      "In deinem Tagebuch: Welches Ehrenamtsbeispiel zeigt es?"
+      "In deinem Tagebuch: Welches Beispiel zeigt es?"
     ]
   },
   {
     "id": "de:writing:jB129",
-    "prompt": "Tagebucheintrag: Sammeln Sie fünf Ideen zum Thema „das Dorf“. Welche ist für Sie am wichtigsten und warum?",
+    "prompt": "Tagebucheintrag: Sammeln Sie fünf Ideen zum Thema Dorf. Welche ist für Sie am wichtigsten und warum?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3097,7 +3097,7 @@
   },
   {
     "id": "de:writing:jB130",
-    "prompt": "Tagebucheintrag: Sammeln Sie fünf Ideen zum Thema „die Musik“. Welche ist für Sie am wichtigsten und warum?",
+    "prompt": "Tagebucheintrag: Sammeln Sie fünf Ideen zum Thema Musik. Welche ist für Sie am wichtigsten und warum?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3121,7 +3121,7 @@
   },
   {
     "id": "de:writing:jB131",
-    "prompt": "Tagebucheintrag: Erklären Sie das Thema „die Freunde“ und seine Folgen. Warum ist es wichtig?",
+    "prompt": "Tagebucheintrag: Erklären Sie das Thema Freunde und seine Folgen. Warum ist es wichtig?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3145,7 +3145,7 @@
   },
   {
     "id": "de:writing:jB132",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Technik“. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Technik. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3162,14 +3162,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Welche Technikmeinung hast du?",
+      "In deinem Tagebuch: Welche Meinung hast du?",
       "In deinem Tagebuch: Was hat deine Technikmeinung geprägt?",
       "In deinem Tagebuch: Was rätst du beim Technikkauf?"
     ]
   },
   {
     "id": "de:writing:jB133",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Kleidung“. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Kleidung. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3186,14 +3186,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Welche Kleidermeinung hast du?",
+      "In deinem Tagebuch: Welche Meinung hast du?",
       "In deinem Tagebuch: Was hat deine Kleidermeinung geprägt?",
       "In deinem Tagebuch: Was rätst du beim Kauf?"
     ]
   },
   {
     "id": "de:writing:jB134",
-    "prompt": "Tagebucheintrag: Sammeln Sie fünf Ideen zum Thema „der Schlaf“. Welche ist für Sie am wichtigsten und warum?",
+    "prompt": "Tagebucheintrag: Sammeln Sie fünf Ideen zum Thema Schlaf. Welche ist für Sie am wichtigsten und warum?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "de:writing:jB136",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Migration“. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Migration. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3258,14 +3258,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Welche Migrationsmeinung hast du?",
+      "In deinem Tagebuch: Welche Meinung hast du?",
       "In deinem Tagebuch: Was hat deine Migrationsmeinung geprägt?",
       "In deinem Tagebuch: Was rätst du Neuzugezogenen?"
     ]
   },
   {
     "id": "de:writing:jB137",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „das Studium“. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Studium. Erzählen Sie Ihre Meinung und fragen Sie nach der anderen.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3289,7 +3289,7 @@
   },
   {
     "id": "de:writing:jB138",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Informationstext zum Thema „das Wetter“ für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Informationstext zum Thema Wetter für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3313,7 +3313,7 @@
   },
   {
     "id": "de:writing:jB139",
-    "prompt": "Tagebucheintrag: Planen Sie ein Projekt zum Thema „das Geld“. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
+    "prompt": "Tagebucheintrag: Planen Sie ein Projekt zum Thema Geld. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3337,7 +3337,7 @@
   },
   {
     "id": "de:writing:jB140",
-    "prompt": "Tagebucheintrag: Planen Sie ein Projekt zum Thema „das Internet“. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
+    "prompt": "Tagebucheintrag: Planen Sie ein Projekt zum Thema Internet. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3361,7 +3361,7 @@
   },
   {
     "id": "de:writing:jB141",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Informationstext zum Thema „das Fernsehen“ für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Informationstext zum Thema Fernsehen für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3385,7 +3385,7 @@
   },
   {
     "id": "de:writing:jB142",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Informationstext zum Thema „der Sport“ für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Informationstext zum Thema Sport für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "de:writing:jB143",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Informationstext zum Thema „die Freundschaft“ für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Informationstext zum Thema Freundschaft für ein lokales Magazin. Nennen Sie die wichtigsten Fakten.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3433,7 +3433,7 @@
   },
   {
     "id": "de:writing:jB144",
-    "prompt": "Tagebucheintrag: Planen Sie ein Projekt zum Thema „das Einkaufen“. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
+    "prompt": "Tagebucheintrag: Planen Sie ein Projekt zum Thema Einkaufen. Welche Schritte sind nötig und welche Ressourcen brauchen Sie?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3457,7 +3457,7 @@
   },
   {
     "id": "de:writing:jB145",
-    "prompt": "Tagebucheintrag: Diskutieren Sie das Thema „die Reise“. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
+    "prompt": "Tagebucheintrag: Diskutieren Sie das Thema Reise. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3505,7 +3505,7 @@
   },
   {
     "id": "de:writing:jB147",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Anleitung zum Thema „der Urlaub“. Nennen Sie die wichtigsten Schritte und einen Hinweis.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Anleitung zum Thema Urlaub. Nennen Sie die wichtigsten Schritte und einen Hinweis.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "de:writing:jB148",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Anleitung zum Thema „die Feste“. Nennen Sie die wichtigsten Schritte und einen Hinweis.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Anleitung zum Thema Feste. Nennen Sie die wichtigsten Schritte und einen Hinweis.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3553,7 +3553,7 @@
   },
   {
     "id": "de:writing:jB149",
-    "prompt": "Tagebucheintrag: Diskutieren Sie das Thema „die Kultur“. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
+    "prompt": "Tagebucheintrag: Diskutieren Sie das Thema Kultur. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3571,13 +3571,13 @@
     ],
     "follow_ups": [
       "In deinem Tagebuch: Welches Argument für Kultur?",
-      "In deinem Tagebuch: Welches Kulturargument dagegen?",
+      "In deinem Tagebuch: Welches Argument dagegen?",
       "In deinem Tagebuch: Was spricht dich an Kultur an?"
     ]
   },
   {
     "id": "de:writing:jB150",
-    "prompt": "Tagebucheintrag: Diskutieren Sie das Thema „das Ehrenamt“. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
+    "prompt": "Tagebucheintrag: Diskutieren Sie das Thema Ehrenamt. Nennen Sie ein Argument dafür und eines dagegen. Welches überzeugt Sie mehr?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3601,7 +3601,7 @@
   },
   {
     "id": "de:writing:jB201",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Stadt“. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Stadt. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": "de:writing:jB202",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „das Handy“. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Handy. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3649,7 +3649,7 @@
   },
   {
     "id": "de:writing:jB203",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Bewegung“. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Bewegung. Welche Überzeugung haben Sie aufgegeben, und was hat sie geschützt?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3673,7 +3673,7 @@
   },
   {
     "id": "de:writing:jB204",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „der Urlaub“, das Ihre Sicht verändert hat. Was war der Auslöser?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Urlaub, das Ihre Sicht verändert hat. Was war der Auslöser?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3697,7 +3697,7 @@
   },
   {
     "id": "de:writing:jB205",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Feste“, das Ihre Sicht verändert hat. Was war der Auslöser?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Feste, das Ihre Sicht verändert hat. Was war der Auslöser?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3721,7 +3721,7 @@
   },
   {
     "id": "de:writing:jB206",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Umwelt“, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Umwelt, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3745,7 +3745,7 @@
   },
   {
     "id": "de:writing:jB207",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Ernährung“, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Ernährung, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3769,7 +3769,7 @@
   },
   {
     "id": "de:writing:jB208",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „das Kino“, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Kino, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3793,7 +3793,7 @@
   },
   {
     "id": "de:writing:jB209",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Politik“, das Ihre Sicht verändert hat. Was war der Auslöser?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Politik, das Ihre Sicht verändert hat. Was war der Auslöser?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3817,7 +3817,7 @@
   },
   {
     "id": "de:writing:jB210",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Arbeit“, das Ihre Sicht verändert hat. Was war der Auslöser?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Arbeit, das Ihre Sicht verändert hat. Was war der Auslöser?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3841,7 +3841,7 @@
   },
   {
     "id": "de:writing:jB211",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „der Stress“, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Stress, das Ihre Haltung verändert hat. Was haben Sie daraus gelernt?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3865,7 +3865,7 @@
   },
   {
     "id": "de:writing:jB212",
-    "prompt": "Tagebucheintrag: Beschreiben Sie die Entwicklung zum Thema „die Gesundheit“ und erklären Sie, welche Faktoren sie beeinflusst haben.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie die Entwicklung zum Thema Gesundheit und erklären Sie, welche Faktoren sie beeinflusst haben.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3889,7 +3889,7 @@
   },
   {
     "id": "de:writing:jB213",
-    "prompt": "Tagebucheintrag: Beschreiben Sie die Entwicklung zum Thema „das Dorf“ und erklären Sie, welche Faktoren sie beeinflusst haben.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie die Entwicklung zum Thema Dorf und erklären Sie, welche Faktoren sie beeinflusst haben.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3913,7 +3913,7 @@
   },
   {
     "id": "de:writing:jB214",
-    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema „das Wetter“. Was ist geblieben und was hat sich verändert?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema Wetter. Was ist geblieben und was hat sich verändert?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3937,7 +3937,7 @@
   },
   {
     "id": "de:writing:jB215",
-    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema „das Fernsehen“. Was ist geblieben und was hat sich verändert?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema Fernsehen. Was ist geblieben und was hat sich verändert?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3961,7 +3961,7 @@
   },
   {
     "id": "de:writing:jB216",
-    "prompt": "Tagebucheintrag: Beschreiben Sie die Entwicklung zum Thema „die Musik“ und erklären Sie, welche Faktoren sie beeinflusst haben.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie die Entwicklung zum Thema Musik und erklären Sie, welche Faktoren sie beeinflusst haben.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3985,7 +3985,7 @@
   },
   {
     "id": "de:writing:jB217",
-    "prompt": "Tagebucheintrag: Beschreiben Sie die Entwicklung zum Thema „der Schlaf“ und erklären Sie, welche Faktoren sie beeinflusst haben.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie die Entwicklung zum Thema Schlaf und erklären Sie, welche Faktoren sie beeinflusst haben.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4033,7 +4033,7 @@
   },
   {
     "id": "de:writing:jB219",
-    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema „der Sport“. Was ist geblieben und was hat sich verändert?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema Sport. Was ist geblieben und was hat sich verändert?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4057,7 +4057,7 @@
   },
   {
     "id": "de:writing:jB220",
-    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema „die Freundschaft“. Was ist geblieben und was hat sich verändert?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema Freundschaft. Was ist geblieben und was hat sich verändert?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "de:writing:jB221",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema „die Wohnung“, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema Wohnung, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4105,7 +4105,7 @@
   },
   {
     "id": "de:writing:jB222",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema „die sozialen Medien“, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema sozialen Medien, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4129,7 +4129,7 @@
   },
   {
     "id": "de:writing:jB223",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema „die Freizeit“, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema Freizeit, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4177,7 +4177,7 @@
   },
   {
     "id": "de:writing:jB225",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Hypothesen zum Thema „die Gesundheit“. Welche wäre am interessantesten zu prüfen?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Hypothesen zum Thema Gesundheit. Welche wäre am interessantesten zu prüfen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4201,7 +4201,7 @@
   },
   {
     "id": "de:writing:jB226",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema „die Tradition“, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene zum Thema Tradition, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht. Lösen Sie den Konflikt nicht vollständig.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4225,7 +4225,7 @@
   },
   {
     "id": "de:writing:jB227",
-    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema „die Reise“ und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
+    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema Reise und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4249,7 +4249,7 @@
   },
   {
     "id": "de:writing:jB228",
-    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema „die Kultur“ und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
+    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema Kultur und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "de:writing:jB229",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Hypothesen zum Thema „das Dorf“. Welche wäre am interessantesten zu prüfen?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Hypothesen zum Thema Dorf. Welche wäre am interessantesten zu prüfen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": "de:writing:jB230",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Hypothesen zum Thema „die Musik“. Welche wäre am interessantesten zu prüfen?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Hypothesen zum Thema Musik. Welche wäre am interessantesten zu prüfen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4321,7 +4321,7 @@
   },
   {
     "id": "de:writing:jB231",
-    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema „das Ehrenamt“ und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
+    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema Ehrenamt und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4345,7 +4345,7 @@
   },
   {
     "id": "de:writing:jB232",
-    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema „die Freunde“ und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
+    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema Freunde und ihre Folgen. Wo stößt die Erklärung an Grenzen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4369,7 +4369,7 @@
   },
   {
     "id": "de:writing:jB233",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Technik“. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Technik. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4388,12 +4388,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Welche Technikerfahrung schildern Sie?",
       "In deinem Tagebuch: Welche Technikentscheidung brauchen Sie?",
-      "In deinem Tagebuch: Welche Technikfrage stellen Sie?"
+      "In deinem Tagebuch: Welche Frage stellen Sie?"
     ]
   },
   {
     "id": "de:writing:jB234",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Hypothesen zum Thema „der Schlaf“. Welche wäre am interessantesten zu prüfen?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Hypothesen zum Thema Schlaf. Welche wäre am interessantesten zu prüfen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4417,7 +4417,7 @@
   },
   {
     "id": "de:writing:jB235",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Geld“. Welche Prioritäten setzen Sie und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Geld. Welche Prioritäten setzen Sie und warum?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4441,7 +4441,7 @@
   },
   {
     "id": "de:writing:jB236",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Kleidung“. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Kleidung. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4460,12 +4460,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Welche Kleidungserfahrung schildern Sie?",
       "In deinem Tagebuch: Welche Kleidungsentscheidung brauchen Sie?",
-      "In deinem Tagebuch: Welche Kleidungsfrage stellen Sie?"
+      "In deinem Tagebuch: Welche Frage stellen Sie?"
     ]
   },
   {
     "id": "de:writing:jB237",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Migration“. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Migration. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4484,12 +4484,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Welche Migrationserfahrung schildern Sie?",
       "In deinem Tagebuch: Welche Migrationsentscheidung brauchen Sie?",
-      "In deinem Tagebuch: Welche Migrationsfrage stellen Sie?"
+      "In deinem Tagebuch: Welche Frage stellen Sie?"
     ]
   },
   {
     "id": "de:writing:jB238",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „das Studium“. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Studium. Machen Sie Ihre eigene Meinungsänderung nachvollziehbar.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4513,7 +4513,7 @@
   },
   {
     "id": "de:writing:jB239",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Internet“. Welche Prioritäten setzen Sie und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Internet. Welche Prioritäten setzen Sie und warum?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "de:writing:jB240",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Einkaufen“. Welche Prioritäten setzen Sie und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Einkaufen. Welche Prioritäten setzen Sie und warum?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "de:writing:jB241",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen analytischen Text zum Thema „das Wetter“. Trennen Sie Fakten, Interpretationen und offene Fragen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen analytischen Text zum Thema Wetter. Trennen Sie Fakten, Interpretationen und offene Fragen.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4580,12 +4580,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Welche Wettertatsache ist belegt?",
       "In deinem Tagebuch: Welche Wetterdeutung ist offen?",
-      "In deinem Tagebuch: Welche Wetterfrage bleibt?"
+      "In deinem Tagebuch: Welche Frage bleibt?"
     ]
   },
   {
     "id": "de:writing:jB242",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen analytischen Text zum Thema „das Fernsehen“. Trennen Sie Fakten, Interpretationen und offene Fragen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen analytischen Text zum Thema Fernsehen. Trennen Sie Fakten, Interpretationen und offene Fragen.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4604,12 +4604,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Welche Fernsehtatsache ist belegt?",
       "In deinem Tagebuch: Welche Fernsehdeutung ist offen?",
-      "In deinem Tagebuch: Welche Fernsehfrage bleibt?"
+      "In deinem Tagebuch: Welche Frage bleibt?"
     ]
   },
   {
     "id": "de:writing:jB243",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen analytischen Text zum Thema „der Sport“. Trennen Sie Fakten, Interpretationen und offene Fragen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen analytischen Text zum Thema Sport. Trennen Sie Fakten, Interpretationen und offene Fragen.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": "de:writing:jB244",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „die Vielfalt“. Welche Prioritäten setzen Sie und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Vielfalt. Welche Prioritäten setzen Sie und warum?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4657,7 +4657,7 @@
   },
   {
     "id": "de:writing:jB245",
-    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema „die Reise“ eher Chance oder Risiko? Begründen Sie differenziert.",
+    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema Reise eher Chance oder Risiko? Begründen Sie differenziert.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4681,7 +4681,7 @@
   },
   {
     "id": "de:writing:jB246",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen analytischen Text zum Thema „die Freundschaft“. Trennen Sie Fakten, Interpretationen und offene Fragen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen analytischen Text zum Thema Freundschaft. Trennen Sie Fakten, Interpretationen und offene Fragen.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4700,12 +4700,12 @@
     "follow_ups": [
       "In deinem Tagebuch: Welche Freundschaftstatsache ist belegt?",
       "In deinem Tagebuch: Welche Freundschaftsdeutung ist offen?",
-      "In deinem Tagebuch: Welche Freundschaftsfrage bleibt?"
+      "In deinem Tagebuch: Welche Frage bleibt?"
     ]
   },
   {
     "id": "de:writing:jB247",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Leitfaden zum Thema „der Urlaub“. Definieren Sie Kriterien, Schritte und Risiken.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Leitfaden zum Thema Urlaub. Definieren Sie Kriterien, Schritte und Risiken.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4729,7 +4729,7 @@
   },
   {
     "id": "de:writing:jB248",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Leitfaden zum Thema „die Feste“. Definieren Sie Kriterien, Schritte und Risiken.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Leitfaden zum Thema Feste. Definieren Sie Kriterien, Schritte und Risiken.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4753,7 +4753,7 @@
   },
   {
     "id": "de:writing:jB249",
-    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema „die Kultur“ eher Chance oder Risiko? Begründen Sie differenziert.",
+    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema Kultur eher Chance oder Risiko? Begründen Sie differenziert.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4777,7 +4777,7 @@
   },
   {
     "id": "de:writing:jB250",
-    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema „das Ehrenamt“ eher Chance oder Risiko? Begründen Sie differenziert.",
+    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema Ehrenamt eher Chance oder Risiko? Begründen Sie differenziert.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "de:writing:jC101",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Stadt“. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Stadt. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "de:writing:jC102",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „das Handy“. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Handy. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4849,7 +4849,7 @@
   },
   {
     "id": "de:writing:jC103",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Bewegung“. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Bewegung. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4873,7 +4873,7 @@
   },
   {
     "id": "de:writing:jC104",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „der Urlaub“, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Urlaub, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4897,7 +4897,7 @@
   },
   {
     "id": "de:writing:jC105",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Feste“, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Feste, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4921,7 +4921,7 @@
   },
   {
     "id": "de:writing:jC106",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema „die Work-Life-Balance“. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Tagebucheintrag zum Thema Work-Life-Balance. Kehren Sie zu einer aufgegebenen Gewissheit zurück und dazu, was sie schützte.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4945,7 +4945,7 @@
   },
   {
     "id": "de:writing:jC107",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Umwelt“, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Umwelt, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4969,7 +4969,7 @@
   },
   {
     "id": "de:writing:jC108",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Ernährung“, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Ernährung, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4993,7 +4993,7 @@
   },
   {
     "id": "de:writing:jC109",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Politik“, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Politik, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5017,7 +5017,7 @@
   },
   {
     "id": "de:writing:jC110",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „die Arbeit“, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Arbeit, das Ihre Sicht erschüttert hat. Welche Unterscheidung haben Sie entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5041,7 +5041,7 @@
   },
   {
     "id": "de:writing:jC111",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „das Kino“, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Kino, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5065,7 +5065,7 @@
   },
   {
     "id": "de:writing:jC112",
-    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema „der Stress“, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
+    "prompt": "Tagebucheintrag: Erzählen Sie ein Erlebnis zum Thema Stress, in dem Ihr Urteil von einem blinden Fleck abhing. Wie haben Sie ihn entdeckt?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5089,7 +5089,7 @@
   },
   {
     "id": "de:writing:jC113",
-    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema „die Gesundheit“ und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema Gesundheit und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5113,7 +5113,7 @@
   },
   {
     "id": "de:writing:jC114",
-    "prompt": "Tagebucheintrag: Beschreiben Sie Kontinuität und Bruch zum Thema „das Wetter“. Was gehört zum Diskurs und was zur Wirklichkeit?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Kontinuität und Bruch zum Thema Wetter. Was gehört zum Diskurs und was zur Wirklichkeit?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5137,7 +5137,7 @@
   },
   {
     "id": "de:writing:jC115",
-    "prompt": "Tagebucheintrag: Beschreiben Sie Kontinuität und Bruch zum Thema „das Fernsehen“. Was gehört zum Diskurs und was zur Wirklichkeit?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Kontinuität und Bruch zum Thema Fernsehen. Was gehört zum Diskurs und was zur Wirklichkeit?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5161,7 +5161,7 @@
   },
   {
     "id": "de:writing:jC116",
-    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema „das Dorf“ und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema Dorf und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5185,7 +5185,7 @@
   },
   {
     "id": "de:writing:jC117",
-    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema „die Musik“ und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema Musik und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5209,7 +5209,7 @@
   },
   {
     "id": "de:writing:jC118",
-    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema „der Schlaf“ und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
+    "prompt": "Tagebucheintrag: Beschreiben Sie den Wandel zum Thema Schlaf und zeigen Sie, welche Phänomene die verfügbaren Kategorien unsichtbar machen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5233,7 +5233,7 @@
   },
   {
     "id": "de:writing:jC119",
-    "prompt": "Tagebucheintrag: Beschreiben Sie Kontinuität und Bruch zum Thema „der Sport“. Was gehört zum Diskurs und was zur Wirklichkeit?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Kontinuität und Bruch zum Thema Sport. Was gehört zum Diskurs und was zur Wirklichkeit?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5257,7 +5257,7 @@
   },
   {
     "id": "de:writing:jC120",
-    "prompt": "Tagebucheintrag: Beschreiben Sie Kontinuität und Bruch zum Thema „die Freundschaft“. Was gehört zum Diskurs und was zur Wirklichkeit?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie Kontinuität und Bruch zum Thema Freundschaft. Was gehört zum Diskurs und was zur Wirklichkeit?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5281,7 +5281,7 @@
   },
   {
     "id": "de:writing:jC121",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema „die Wohnung“ einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema Wohnung einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5305,7 +5305,7 @@
   },
   {
     "id": "de:writing:jC122",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema „die sozialen Medien“ einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema sozialen Medien einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5329,7 +5329,7 @@
   },
   {
     "id": "de:writing:jC123",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema „die Freizeit“ einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema Freizeit einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5347,13 +5347,13 @@
     ],
     "follow_ups": [
       "In deinem Tagebuch: Woran zeigt sich der Freizeitdissens?",
-      "In deinem Tagebuch: Welchen Freizeitwert verteidigt jede Seite?",
+      "In deinem Tagebuch: Welchen Wert verteidigt jede Seite?",
       "In deinem Tagebuch: Warum bleibt die Freizeitfrage offen?"
     ]
   },
   {
     "id": "de:writing:jC124",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Thesen zum Thema „die Gesundheit“. Welche wäre am produktivsten zu prüfen, und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Thesen zum Thema Gesundheit. Welche wäre am produktivsten zu prüfen, und warum?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5377,7 +5377,7 @@
   },
   {
     "id": "de:writing:jC125",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Thesen zum Thema „das Dorf“. Welche wäre am produktivsten zu prüfen, und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Thesen zum Thema Dorf. Welche wäre am produktivsten zu prüfen, und warum?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5401,7 +5401,7 @@
   },
   {
     "id": "de:writing:jC126",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema „die Tradition“ einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Personen merken, dass ihr Streit zum Thema Tradition einen unversöhnlichen Wertekonflikt verbirgt. Lösen Sie ihn nicht.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5419,7 +5419,7 @@
     ],
     "follow_ups": [
       "In deinem Tagebuch: Woran zeigt sich der Traditionsdissens?",
-      "In deinem Tagebuch: Welchen Traditionswert verteidigt jede Seite?",
+      "In deinem Tagebuch: Welchen Wert verteidigt jede Seite?",
       "In deinem Tagebuch: Warum bleibt die Traditionsfrage offen?"
     ]
   },
@@ -5449,7 +5449,7 @@
   },
   {
     "id": "de:writing:jC128",
-    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema „die Reise“ und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
+    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema Reise und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5473,7 +5473,7 @@
   },
   {
     "id": "de:writing:jC129",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Thesen zum Thema „die Musik“. Welche wäre am produktivsten zu prüfen, und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Thesen zum Thema Musik. Welche wäre am produktivsten zu prüfen, und warum?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5497,7 +5497,7 @@
   },
   {
     "id": "de:writing:jC130",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Thesen zum Thema „der Schlaf“. Welche wäre am produktivsten zu prüfen, und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Thesen zum Thema Schlaf. Welche wäre am produktivsten zu prüfen, und warum?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5521,7 +5521,7 @@
   },
   {
     "id": "de:writing:jC131",
-    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema „die Kultur“ und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
+    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema Kultur und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5545,7 +5545,7 @@
   },
   {
     "id": "de:writing:jC132",
-    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema „das Ehrenamt“ und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
+    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema Ehrenamt und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5569,7 +5569,7 @@
   },
   {
     "id": "de:writing:jC133",
-    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema „die Freunde“ und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
+    "prompt": "Tagebucheintrag: Erklären Sie die Mechanismen zum Thema Freunde und ihre Rückwirkungen. Warum wäre eine einfache Erklärung irreführend?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5593,7 +5593,7 @@
   },
   {
     "id": "de:writing:jC134",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Geld“. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Geld. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5610,14 +5610,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Welcher Geldwert leitet Sie?",
-      "In deinem Tagebuch: Welches Geldopfer verlangt die Strategie?",
+      "In deinem Tagebuch: Welcher Wert leitet Sie?",
+      "In deinem Tagebuch: Welches Opfer verlangt die Strategie?",
       "In deinem Tagebuch: Wer zahlt es?"
     ]
   },
   {
     "id": "de:writing:jC135",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Internet“. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Internet. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5634,14 +5634,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Welcher Internetwert leitet Sie?",
-      "In deinem Tagebuch: Welches Internetopfer verlangt die Strategie?",
+      "In deinem Tagebuch: Welcher Wert leitet Sie?",
+      "In deinem Tagebuch: Welches Opfer verlangt die Strategie?",
       "In deinem Tagebuch: Wer trägt die Internetkosten?"
     ]
   },
   {
     "id": "de:writing:jC136",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Technik“. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Technik. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "de:writing:jC137",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Kleidung“. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Kleidung. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5689,7 +5689,7 @@
   },
   {
     "id": "de:writing:jC138",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „die Migration“. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Migration. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5713,7 +5713,7 @@
   },
   {
     "id": "de:writing:jC139",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Einkaufen“. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Einkaufen. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5730,14 +5730,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Welcher Einkaufswert leitet Sie?",
-      "In deinem Tagebuch: Welches Einkaufsopfer verlangt die Strategie?",
+      "In deinem Tagebuch: Welcher Wert leitet Sie?",
+      "In deinem Tagebuch: Welches Opfer verlangt die Strategie?",
       "In deinem Tagebuch: Wer trägt die Einkaufskosten?"
     ]
   },
   {
     "id": "de:writing:jC140",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „die Vielfalt“. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Vielfalt. Welche Werte leiten Sie, und welche Opfer verlangt sie?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5754,14 +5754,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "In deinem Tagebuch: Welcher Vielfaltswert leitet Sie?",
-      "In deinem Tagebuch: Welches Vielfaltsopfer verlangt die Strategie?",
+      "In deinem Tagebuch: Welcher Wert leitet Sie?",
+      "In deinem Tagebuch: Welches Opfer verlangt die Strategie?",
       "In deinem Tagebuch: Wer trägt die Vielfaltskosten?"
     ]
   },
   {
     "id": "de:writing:jC141",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema „das Studium“. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Nachricht an eine Freundin oder einen Freund zum Thema Studium. Zeigen Sie, wie sich eine Überzeugung verändert hat.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "de:writing:jC142",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kritische Notiz zum Thema „das Wetter“. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kritische Notiz zum Thema Wetter. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "de:writing:jC143",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kritische Notiz zum Thema „das Fernsehen“. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kritische Notiz zum Thema Fernsehen. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5833,7 +5833,7 @@
   },
   {
     "id": "de:writing:jC144",
-    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema „die Reise“ Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
+    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema Reise Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5857,7 +5857,7 @@
   },
   {
     "id": "de:writing:jC145",
-    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema „die Kultur“ Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
+    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema Kultur Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5881,7 +5881,7 @@
   },
   {
     "id": "de:writing:jC146",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kritische Notiz zum Thema „der Sport“. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kritische Notiz zum Thema Sport. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5905,7 +5905,7 @@
   },
   {
     "id": "de:writing:jC147",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine kritische Notiz zum Thema „die Freundschaft“. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine kritische Notiz zum Thema Freundschaft. Unterscheiden Sie Gesichertes, Umstrittenes und Unableitbares.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5929,7 +5929,7 @@
   },
   {
     "id": "de:writing:jC148",
-    "prompt": "Tagebucheintrag: Schreiben Sie einen Bewertungsrahmen zum Thema „der Urlaub“. Begründen Sie die Kriterien und ihre Grenzen.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einen Bewertungsrahmen zum Thema Urlaub. Begründen Sie die Kriterien und ihre Grenzen.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5953,7 +5953,7 @@
   },
   {
     "id": "de:writing:jC149",
-    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema „das Ehrenamt“ Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
+    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema Ehrenamt Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5977,7 +5977,7 @@
   },
   {
     "id": "de:writing:jC150",
-    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema „die Freunde“ Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
+    "prompt": "Tagebucheintrag: Diskutieren Sie: Ist das Thema Freunde Fortschritt oder Rückschritt? Gehen Sie über den Gegensatz hinaus.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -6001,7 +6001,7 @@
   },
   {
     "id": "de:writing:jC201",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Tagebuchseite zum Thema „die Stadt“. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Tagebuchseite zum Thema Stadt. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6025,7 +6025,7 @@
   },
   {
     "id": "de:writing:jC202",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Tagebuchseite zum Thema „das Handy“. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Tagebuchseite zum Thema Handy. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6049,7 +6049,7 @@
   },
   {
     "id": "de:writing:jC203",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Tagebuchseite zum Thema „die Bewegung“. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Tagebuchseite zum Thema Bewegung. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6073,7 +6073,7 @@
   },
   {
     "id": "de:writing:jC204",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Erfahrung zum Thema „der Urlaub“, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Erfahrung zum Thema Urlaub, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6097,7 +6097,7 @@
   },
   {
     "id": "de:writing:jC205",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Erfahrung zum Thema „die Feste“, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Erfahrung zum Thema Feste, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6121,7 +6121,7 @@
   },
   {
     "id": "de:writing:jC206",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Tagebuchseite zum Thema „die Work-Life-Balance“. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Tagebuchseite zum Thema Work-Life-Balance. Kehren Sie zu einer preisgegebenen Gewissheit zurück und zu dem, was sie abschirmte.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6145,7 +6145,7 @@
   },
   {
     "id": "de:writing:jC207",
-    "prompt": "Tagebucheintrag: Erzählen Sie von einer Erfahrung zum Thema „die Umwelt“, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
+    "prompt": "Tagebucheintrag: Erzählen Sie von einer Erfahrung zum Thema Umwelt, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6169,7 +6169,7 @@
   },
   {
     "id": "de:writing:jC208",
-    "prompt": "Tagebucheintrag: Erzählen Sie von einer Erfahrung zum Thema „die Ernährung“, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
+    "prompt": "Tagebucheintrag: Erzählen Sie von einer Erfahrung zum Thema Ernährung, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6193,7 +6193,7 @@
   },
   {
     "id": "de:writing:jC209",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Erfahrung zum Thema „die Politik“, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Erfahrung zum Thema Politik, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6217,7 +6217,7 @@
   },
   {
     "id": "de:writing:jC210",
-    "prompt": "Tagebucheintrag: Erzählen Sie eine Erfahrung zum Thema „die Arbeit“, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
+    "prompt": "Tagebucheintrag: Erzählen Sie eine Erfahrung zum Thema Arbeit, die ein Selbstverständliches erschüttert hat. Was haben Sie danach neu aufgebaut?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6241,7 +6241,7 @@
   },
   {
     "id": "de:writing:jC211",
-    "prompt": "Tagebucheintrag: Erzählen Sie von einer Erfahrung zum Thema „das Kino“, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
+    "prompt": "Tagebucheintrag: Erzählen Sie von einer Erfahrung zum Thema Kino, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6265,7 +6265,7 @@
   },
   {
     "id": "de:writing:jC212",
-    "prompt": "Tagebucheintrag: Erzählen Sie von einer Erfahrung zum Thema „der Stress“, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
+    "prompt": "Tagebucheintrag: Erzählen Sie von einer Erfahrung zum Thema Stress, in der Ihr Urteil von einem blinden Fleck abhing. Wie sind Sie dahintergekommen?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6289,7 +6289,7 @@
   },
   {
     "id": "de:writing:jC213",
-    "prompt": "Tagebucheintrag: Analysieren Sie die Transformation zum Thema „die Gesundheit“ und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
+    "prompt": "Tagebucheintrag: Analysieren Sie die Transformation zum Thema Gesundheit und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6313,7 +6313,7 @@
   },
   {
     "id": "de:writing:jC214",
-    "prompt": "Tagebucheintrag: Beschreiben Sie die Paradoxien zum Thema „das Wetter“ in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie die Paradoxien zum Thema Wetter in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6337,7 +6337,7 @@
   },
   {
     "id": "de:writing:jC215",
-    "prompt": "Tagebucheintrag: Beschreiben Sie die Paradoxien zum Thema „das Fernsehen“ in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie die Paradoxien zum Thema Fernsehen in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6361,7 +6361,7 @@
   },
   {
     "id": "de:writing:jC216",
-    "prompt": "Tagebucheintrag: Analysieren Sie die Transformation zum Thema „das Dorf“ und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
+    "prompt": "Tagebucheintrag: Analysieren Sie die Transformation zum Thema Dorf und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6385,7 +6385,7 @@
   },
   {
     "id": "de:writing:jC217",
-    "prompt": "Tagebucheintrag: Analysieren Sie die Transformation zum Thema „die Musik“ und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
+    "prompt": "Tagebucheintrag: Analysieren Sie die Transformation zum Thema Musik und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6409,7 +6409,7 @@
   },
   {
     "id": "de:writing:jC218",
-    "prompt": "Tagebucheintrag: Analysieren Sie die Transformation zum Thema „der Schlaf“ und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
+    "prompt": "Tagebucheintrag: Analysieren Sie die Transformation zum Thema Schlaf und zeigen Sie, welche Phänomene durch die verfügbaren Kategorien unsichtbar bleiben.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6433,7 +6433,7 @@
   },
   {
     "id": "de:writing:jC219",
-    "prompt": "Tagebucheintrag: Beschreiben Sie die Paradoxien zum Thema „der Sport“ in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie die Paradoxien zum Thema Sport in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6457,7 +6457,7 @@
   },
   {
     "id": "de:writing:jC220",
-    "prompt": "Tagebucheintrag: Beschreiben Sie die Paradoxien zum Thema „die Freundschaft“ in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
+    "prompt": "Tagebucheintrag: Beschreiben Sie die Paradoxien zum Thema Freundschaft in Ihrer Gesellschaft. Wie bestehen sie nebeneinander, ohne gelöst zu werden?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6481,7 +6481,7 @@
   },
   {
     "id": "de:writing:jC221",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema „die Wohnung“ einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema Wohnung einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "de:writing:jC222",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema „die sozialen Medien“ einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema sozialen Medien einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6529,7 +6529,7 @@
   },
   {
     "id": "de:writing:jC223",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema „die Freizeit“ einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema Freizeit einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6553,7 +6553,7 @@
   },
   {
     "id": "de:writing:jC224",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Vermutungen zum Thema „die Gesundheit“. Welche wäre für die Forschung am fruchtbarsten, und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Vermutungen zum Thema Gesundheit. Welche wäre für die Forschung am fruchtbarsten, und warum?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6577,7 +6577,7 @@
   },
   {
     "id": "de:writing:jC225",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Vermutungen zum Thema „das Dorf“. Welche wäre für die Forschung am fruchtbarsten, und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Vermutungen zum Thema Dorf. Welche wäre für die Forschung am fruchtbarsten, und warum?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6601,7 +6601,7 @@
   },
   {
     "id": "de:writing:jC226",
-    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema „die Tradition“ einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
+    "prompt": "Tagebucheintrag: Schreiben Sie eine Szene, in der zwei Figuren erkennen, dass ihr Streit zum Thema Tradition einen unversöhnlichen Wertekonflikt verdeckt. Lösen Sie ihn nicht auf.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6625,7 +6625,7 @@
   },
   {
     "id": "de:writing:jC227",
-    "prompt": "Tagebucheintrag: Erläutern Sie die Mechanismen zum Thema „die Reise“ und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
+    "prompt": "Tagebucheintrag: Erläutern Sie die Mechanismen zum Thema Reise und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6649,7 +6649,7 @@
   },
   {
     "id": "de:writing:jC228",
-    "prompt": "Tagebucheintrag: Erläutern Sie die Mechanismen zum Thema „die Kultur“ und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
+    "prompt": "Tagebucheintrag: Erläutern Sie die Mechanismen zum Thema Kultur und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6673,7 +6673,7 @@
   },
   {
     "id": "de:writing:jC229",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Vermutungen zum Thema „die Musik“. Welche wäre für die Forschung am fruchtbarsten, und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Vermutungen zum Thema Musik. Welche wäre für die Forschung am fruchtbarsten, und warum?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6697,7 +6697,7 @@
   },
   {
     "id": "de:writing:jC230",
-    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Vermutungen zum Thema „der Schlaf“. Welche wäre für die Forschung am fruchtbarsten, und warum?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie fünf Vermutungen zum Thema Schlaf. Welche wäre für die Forschung am fruchtbarsten, und warum?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6721,7 +6721,7 @@
   },
   {
     "id": "de:writing:jC231",
-    "prompt": "Tagebucheintrag: Erläutern Sie die Mechanismen zum Thema „das Ehrenamt“ und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
+    "prompt": "Tagebucheintrag: Erläutern Sie die Mechanismen zum Thema Ehrenamt und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6745,7 +6745,7 @@
   },
   {
     "id": "de:writing:jC232",
-    "prompt": "Tagebucheintrag: Erläutern Sie die Mechanismen zum Thema „die Freunde“ und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
+    "prompt": "Tagebucheintrag: Erläutern Sie die Mechanismen zum Thema Freunde und ihre Rückkopplungseffekte. Warum wäre eine lineare Erklärung irreführend?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6769,7 +6769,7 @@
   },
   {
     "id": "de:writing:jC233",
-    "prompt": "Tagebucheintrag: Schreiben Sie einer Freundin oder einem Freund zum Thema „die Technik“. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einer Freundin oder einem Freund zum Thema Technik. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6793,7 +6793,7 @@
   },
   {
     "id": "de:writing:jC234",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Geld“. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Geld. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6817,7 +6817,7 @@
   },
   {
     "id": "de:writing:jC235",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Internet“. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Internet. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6841,7 +6841,7 @@
   },
   {
     "id": "de:writing:jC236",
-    "prompt": "Tagebucheintrag: Schreiben Sie einer Freundin oder einem Freund zum Thema „die Kleidung“. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einer Freundin oder einem Freund zum Thema Kleidung. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6865,7 +6865,7 @@
   },
   {
     "id": "de:writing:jC237",
-    "prompt": "Tagebucheintrag: Schreiben Sie einer Freundin oder einem Freund zum Thema „die Migration“. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einer Freundin oder einem Freund zum Thema Migration. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6889,7 +6889,7 @@
   },
   {
     "id": "de:writing:jC238",
-    "prompt": "Tagebucheintrag: Schreiben Sie einer Freundin oder einem Freund zum Thema „das Studium“. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
+    "prompt": "Tagebucheintrag: Schreiben Sie einer Freundin oder einem Freund zum Thema Studium. Machen Sie nachvollziehbar, wie sich eine Überzeugung verschoben hat.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6913,7 +6913,7 @@
   },
   {
     "id": "de:writing:jC239",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „das Einkaufen“. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Einkaufen. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6937,7 +6937,7 @@
   },
   {
     "id": "de:writing:jC240",
-    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema „die Vielfalt“. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
+    "prompt": "Tagebucheintrag: Entwickeln Sie eine Strategie zum Thema Vielfalt. Welche Opfer verlangt sie, und wie lassen sie sich rechtfertigen?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6961,7 +6961,7 @@
   },
   {
     "id": "de:writing:jC241",
-    "prompt": "Tagebucheintrag: Verfassen Sie eine kritische Denkschrift zum Thema „das Wetter“. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
+    "prompt": "Tagebucheintrag: Verfassen Sie eine kritische Denkschrift zum Thema Wetter. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6985,7 +6985,7 @@
   },
   {
     "id": "de:writing:jC242",
-    "prompt": "Tagebucheintrag: Verfassen Sie eine kritische Denkschrift zum Thema „das Fernsehen“. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
+    "prompt": "Tagebucheintrag: Verfassen Sie eine kritische Denkschrift zum Thema Fernsehen. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7009,7 +7009,7 @@
   },
   {
     "id": "de:writing:jC243",
-    "prompt": "Tagebucheintrag: Verfassen Sie eine kritische Denkschrift zum Thema „der Sport“. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
+    "prompt": "Tagebucheintrag: Verfassen Sie eine kritische Denkschrift zum Thema Sport. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7033,7 +7033,7 @@
   },
   {
     "id": "de:writing:jC244",
-    "prompt": "Tagebucheintrag: „die Reise“: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
+    "prompt": "Tagebucheintrag: die Reise: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7057,7 +7057,7 @@
   },
   {
     "id": "de:writing:jC245",
-    "prompt": "Tagebucheintrag: „die Kultur“: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
+    "prompt": "Tagebucheintrag: die Kultur: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7081,7 +7081,7 @@
   },
   {
     "id": "de:writing:jC246",
-    "prompt": "Tagebucheintrag: Verfassen Sie eine kritische Denkschrift zum Thema „die Freundschaft“. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
+    "prompt": "Tagebucheintrag: Verfassen Sie eine kritische Denkschrift zum Thema Freundschaft. Trennen Sie Gesichertes, Umstrittenes und prinzipiell Unentscheidbares.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7105,7 +7105,7 @@
   },
   {
     "id": "de:writing:jC247",
-    "prompt": "Tagebucheintrag: Entwerfen Sie einen Evaluationsrahmen zum Thema „der Urlaub“. Rechtfertigen Sie die Kriterien und benennen Sie ihre Reichweite.",
+    "prompt": "Tagebucheintrag: Entwerfen Sie einen Evaluationsrahmen zum Thema Urlaub. Rechtfertigen Sie die Kriterien und benennen Sie ihre Reichweite.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7129,7 +7129,7 @@
   },
   {
     "id": "de:writing:jC248",
-    "prompt": "Tagebucheintrag: Entwerfen Sie einen Evaluationsrahmen zum Thema „die Feste“. Rechtfertigen Sie die Kriterien und benennen Sie ihre Reichweite.",
+    "prompt": "Tagebucheintrag: Entwerfen Sie einen Evaluationsrahmen zum Thema Feste. Rechtfertigen Sie die Kriterien und benennen Sie ihre Reichweite.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7153,7 +7153,7 @@
   },
   {
     "id": "de:writing:jC249",
-    "prompt": "Tagebucheintrag: „das Ehrenamt“: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
+    "prompt": "Tagebucheintrag: das Ehrenamt: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7177,7 +7177,7 @@
   },
   {
     "id": "de:writing:jC250",
-    "prompt": "Tagebucheintrag: „die Freunde“: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
+    "prompt": "Tagebucheintrag: die Freunde: Emanzipation oder neue Form der Kontrolle? Verschieben Sie die Begriffe der Debatte.",
     "level": "C2",
     "curated": true,
     "track": "journal",

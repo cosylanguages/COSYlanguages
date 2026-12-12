@@ -445,7 +445,9 @@ const BANNED = [
 test('public copy does not use mastery or level-brand language', () => {
     const hits = [];
     for (const file of COPY_FILES) {
-        const source = read(file);
+        // Link targets are not prose: the COSYgames roleplay path would
+        // otherwise trip the "roleplay" spelling rule.
+        const source = read(file).replace(/\b(?:href|src)="[^"]*"/gi, '');
         for (const pattern of BANNED) {
             if (pattern.test(source)) hits.push(`${file}: ${pattern}`);
         }

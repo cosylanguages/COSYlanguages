@@ -1,7 +1,7 @@
 [
   {
     "id": "pt:writing:jA101",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a cidade». Como se sente?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a cidade. Como se sente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -18,14 +18,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que faz sobre o tema «a cidade»?",
-      "No seu diário: Sobre o tema «a cidade»: Como se sente?",
-      "No seu diário: Sobre o tema «a cidade»: O que faz amanhã?"
+      "No seu diário: O que faz sobre a cidade?",
+      "No seu diário: Como se sente?",
+      "No seu diário: O que faz amanhã?"
     ]
   },
   {
     "id": "pt:writing:jA102",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o telemóvel». Como se sente?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o telemóvel. Como se sente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -42,14 +42,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que faz sobre o tema «o telemóvel»?",
-      "No seu diário: Sobre o tema «o telemóvel»: Como se sente?",
-      "No seu diário: Sobre o tema «o telemóvel»: O que faz amanhã?"
+      "No seu diário: O que faz sobre o telemóvel?",
+      "No seu diário: Como se sente?",
+      "No seu diário: O que faz amanhã?"
     ]
   },
   {
     "id": "pt:writing:jA103",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o exercício». Como se sente?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o exercício. Como se sente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -66,14 +66,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que faz sobre o tema «o exercício»?",
-      "No seu diário: Sobre o tema «o exercício»: Como se sente?",
-      "No seu diário: Sobre o tema «o exercício»: O que faz amanhã?"
+      "No seu diário: O que faz sobre o exercício?",
+      "No seu diário: Como se sente?",
+      "No seu diário: O que faz amanhã?"
     ]
   },
   {
     "id": "pt:writing:jA104",
-    "prompt": "Entrada de diário: Conte três frases sobre o tema «as férias». O que faz?",
+    "prompt": "Entrada de diário: Conte três frases sobre as férias. O que faz?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -90,14 +90,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «as férias»?",
-      "No seu diário: Sobre o tema «as férias»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «as férias»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA105",
-    "prompt": "Entrada de diário: Conte três frases sobre o tema «as festas». O que faz?",
+    "prompt": "Entrada de diário: Conte três frases sobre as festas. O que faz?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -114,14 +114,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «as festas»?",
-      "No seu diário: Sobre o tema «as festas»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «as festas»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA106",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o equilíbrio trabalho-vida». Como se sente?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o equilíbrio trabalho-vida. Como se sente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -138,14 +138,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que faz sobre o tema «o equilíbrio trabalho-vida»?",
-      "No seu diário: Sobre o tema «o equilíbrio trabalho-vida»: Como se sente?",
-      "No seu diário: Sobre o tema «o equilíbrio trabalho-vida»: O que faz amanhã?"
+      "No seu diário: O que faz sobre o equilíbrio trabalho-vida?",
+      "No seu diário: Como se sente?",
+      "No seu diário: O que faz amanhã?"
     ]
   },
   {
     "id": "pt:writing:jA107",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o dinheiro». Como se sente?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o dinheiro. Como se sente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -162,14 +162,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que faz sobre o tema «o dinheiro»?",
-      "No seu diário: Sobre o tema «o dinheiro»: Como se sente?",
-      "No seu diário: Sobre o tema «o dinheiro»: O que faz amanhã?"
+      "No seu diário: O que faz sobre o dinheiro?",
+      "No seu diário: Como se sente?",
+      "No seu diário: O que faz amanhã?"
     ]
   },
   {
     "id": "pt:writing:jA108",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a internet». Como se sente?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a internet. Como se sente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -186,14 +186,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que faz sobre o tema «a internet»?",
-      "No seu diário: Sobre o tema «a internet»: Como se sente?",
-      "No seu diário: Sobre o tema «a internet»: O que faz amanhã?"
+      "No seu diário: O que faz sobre a internet?",
+      "No seu diário: Como se sente?",
+      "No seu diário: O que faz amanhã?"
     ]
   },
   {
     "id": "pt:writing:jA109",
-    "prompt": "Entrada de diário: Conte três frases sobre o tema «a política». O que faz?",
+    "prompt": "Entrada de diário: Conte três frases sobre a política. O que faz?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -210,14 +210,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «a política»?",
-      "No seu diário: Sobre o tema «a política»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «a política»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA110",
-    "prompt": "Entrada de diário: Conte três frases sobre o tema «a família». O que faz?",
+    "prompt": "Entrada de diário: Conte três frases sobre a família. O que faz?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -234,14 +234,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «a família»?",
-      "No seu diário: Sobre o tema «a família»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «a família»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA111",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «as compras». Como se sente?",
+    "prompt": "Entrada de diário: Escreva três frases sobre as compras. Como se sente?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -258,9 +258,9 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que faz sobre o tema «as compras»?",
-      "No seu diário: Sobre o tema «as compras»: Como se sente?",
-      "No seu diário: Sobre o tema «as compras»: O que faz amanhã?"
+      "No seu diário: O que faz sobre as compras?",
+      "No seu diário: Como se sente?",
+      "No seu diário: O que faz amanhã?"
     ]
   },
   {
@@ -289,7 +289,7 @@
   },
   {
     "id": "pt:writing:jA113",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o ambiente». O que acontece?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o ambiente. O que acontece?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -306,14 +306,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «o ambiente»?",
-      "No seu diário: Sobre o tema «o ambiente»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «o ambiente»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA114",
-    "prompt": "Entrada de diário: Conte três frases sobre o tema «o trabalho». O que faz?",
+    "prompt": "Entrada de diário: Conte três frases sobre o trabalho. O que faz?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -330,14 +330,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «o trabalho»?",
-      "No seu diário: Sobre o tema «o trabalho»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «o trabalho»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA115",
-    "prompt": "Entrada de diário: Conte três frases sobre o tema «o clima». O que faz?",
+    "prompt": "Entrada de diário: Conte três frases sobre o clima. O que faz?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -354,14 +354,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «o clima»?",
-      "No seu diário: Sobre o tema «o clima»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «o clima»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA116",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a alimentação». O que acontece?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a alimentação. O que acontece?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -378,14 +378,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «a alimentação»?",
-      "No seu diário: Sobre o tema «a alimentação»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «a alimentação»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA117",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o cinema». O que acontece?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o cinema. O que acontece?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -402,14 +402,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «o cinema»?",
-      "No seu diário: Sobre o tema «o cinema»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «o cinema»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA118",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o stress». O que acontece?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o stress. O que acontece?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -426,14 +426,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «o stress»?",
-      "No seu diário: Sobre o tema «o stress»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «o stress»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA119",
-    "prompt": "Entrada de diário: Conte três frases sobre o tema «a leitura». O que faz?",
+    "prompt": "Entrada de diário: Conte três frases sobre a leitura. O que faz?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -450,9 +450,9 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «a leitura»?",
-      "No seu diário: Sobre o tema «a leitura»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «a leitura»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
@@ -481,7 +481,7 @@
   },
   {
     "id": "pt:writing:jA121",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a felicidade». O que acontece?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a felicidade. O que acontece?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -498,14 +498,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «a felicidade»?",
-      "No seu diário: Sobre o tema «a felicidade»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «a felicidade»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA122",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a cidade». O que acontece?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a cidade. O que acontece?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -522,14 +522,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «a cidade»?",
-      "No seu diário: Sobre o tema «a cidade»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «a cidade»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA123",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o telemóvel». O que acontece?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o telemóvel. O que acontece?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -546,9 +546,9 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «o telemóvel»?",
-      "No seu diário: Sobre o tema «o telemóvel»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «o telemóvel»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
@@ -577,7 +577,7 @@
   },
   {
     "id": "pt:writing:jA125",
-    "prompt": "Entrada de diário: Fale sobre o tema «o tempo». Diga três frases. O que é importante para si?",
+    "prompt": "Entrada de diário: Fale sobre o tempo. Diga três frases. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -594,14 +594,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Também sobre «o tempo»: O que é o tema «o tempo»?",
-      "No seu diário: Sobre o tema «o tempo»: O que é importante para si?",
-      "No seu diário: Sobre o tema «o tempo»: O que faz?"
+      "No seu diário: O que pensa sobre o tempo?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA126",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o exercício». O que acontece?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o exercício. O que acontece?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -618,14 +618,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na sua história sobre «o exercício»?",
-      "No seu diário: Sobre o tema «o exercício»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «o exercício»: Como termina?"
+      "No seu diário: Quem está na sua história?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA127",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a saúde». O que é importante para si?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a saúde. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -642,14 +642,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que é o tema «a saúde»?",
-      "No seu diário: Sobre o tema «a saúde»: O que é importante para si?",
-      "No seu diário: Sobre o tema «a saúde»: O que faz?"
+      "No seu diário: O que pensa sobre a saúde?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA128",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a aldeia». O que é importante para si?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a aldeia. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -666,14 +666,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que é o tema «a aldeia»?",
-      "No seu diário: Sobre o tema «a aldeia»: O que é importante para si?",
-      "No seu diário: Sobre o tema «a aldeia»: O que faz?"
+      "No seu diário: O que pensa sobre a aldeia?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA129",
-    "prompt": "Entrada de diário: Fale sobre o tema «a televisão». Diga três frases. O que é importante para si?",
+    "prompt": "Entrada de diário: Fale sobre a televisão. Diga três frases. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -690,14 +690,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Também sobre «a televisão»: O que é o tema «a televisão»?",
-      "No seu diário: Sobre o tema «a televisão»: O que é importante para si?",
-      "No seu diário: Sobre o tema «a televisão»: O que faz?"
+      "No seu diário: O que pensa sobre a televisão?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA130",
-    "prompt": "Entrada de diário: Fale sobre o tema «o desporto». Diga três frases. O que é importante para si?",
+    "prompt": "Entrada de diário: Fale sobre o desporto. Diga três frases. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -714,14 +714,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Também sobre «o desporto»: O que é o tema «o desporto»?",
-      "No seu diário: Sobre o tema «o desporto»: O que é importante para si?",
-      "No seu diário: Sobre o tema «o desporto»: O que faz?"
+      "No seu diário: O que pensa sobre o desporto?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA131",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a música». O que é importante para si?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a música. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -738,14 +738,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que é o tema «a música»?",
-      "No seu diário: Sobre o tema «a música»: O que é importante para si?",
-      "No seu diário: Sobre o tema «a música»: O que faz?"
+      "No seu diário: O que pensa sobre a música?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA132",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o sono». O que é importante para si?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o sono. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -762,14 +762,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que é o tema «o sono»?",
-      "No seu diário: Sobre o tema «o sono»: O que é importante para si?",
-      "No seu diário: Sobre o tema «o sono»: O que faz?"
+      "No seu diário: O que pensa sobre o sono?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA133",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o futuro». O que é importante para si?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o futuro. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -786,14 +786,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que é o tema «o futuro»?",
-      "No seu diário: Sobre o tema «o futuro»: O que é importante para si?",
-      "No seu diário: Sobre o tema «o futuro»: O que faz?"
+      "No seu diário: O que pensa sobre o futuro?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA134",
-    "prompt": "Entrada de diário: Fale sobre o tema «a amizade». Diga três frases. O que é importante para si?",
+    "prompt": "Entrada de diário: Fale sobre a amizade. Diga três frases. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -810,14 +810,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Também sobre «a amizade»: O que é o tema «a amizade»?",
-      "No seu diário: Sobre o tema «a amizade»: O que é importante para si?",
-      "No seu diário: Sobre o tema «a amizade»: O que faz?"
+      "No seu diário: O que pensa sobre a amizade?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA135",
-    "prompt": "Entrada de diário: Fale sobre o tema «a saúde». Diga três frases. O que é importante para si?",
+    "prompt": "Entrada de diário: Fale sobre a saúde. Diga três frases. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -834,14 +834,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Também sobre «a saúde»: O que é o tema «a saúde»?",
-      "No seu diário: Também sobre «a saúde»: Sobre o tema «a saúde»: O que é importante para si?",
-      "No seu diário: Também sobre «a saúde»: Sobre o tema «a saúde»: O que faz?"
+      "No seu diário: O que pensa sobre a saúde?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA136",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a habitação». O que é importante para si?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a habitação. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -858,14 +858,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que é o tema «a habitação»?",
-      "No seu diário: Sobre o tema «a habitação»: O que é importante para si?",
-      "No seu diário: Sobre o tema «a habitação»: O que faz?"
+      "No seu diário: O que pensa sobre a habitação?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA137",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «as redes sociais». O que é importante para si?",
+    "prompt": "Entrada de diário: Escreva três frases sobre as redes sociais. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -882,14 +882,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que é o tema «as redes sociais»?",
-      "No seu diário: Sobre o tema «as redes sociais»: O que é importante para si?",
-      "No seu diário: Sobre o tema «as redes sociais»: O que faz?"
+      "No seu diário: O que pensa sobre as redes sociais?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA138",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o tempo livre». O que é importante para si?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o tempo livre. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -906,14 +906,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: O que é o tema «o tempo livre»?",
-      "No seu diário: Sobre o tema «o tempo livre»: O que é importante para si?",
-      "No seu diário: Sobre o tema «o tempo livre»: O que faz?"
+      "No seu diário: O que pensa sobre o tempo livre?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA139",
-    "prompt": "Entrada de diário: Fale sobre o tema «a aldeia». Diga três frases. O que é importante para si?",
+    "prompt": "Entrada de diário: Fale sobre a aldeia. Diga três frases. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -930,14 +930,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Também sobre «a aldeia»: O que é o tema «a aldeia»?",
-      "No seu diário: Também sobre «a aldeia»: Sobre o tema «a aldeia»: O que é importante para si?",
-      "No seu diário: Também sobre «a aldeia»: Sobre o tema «a aldeia»: O que faz?"
+      "No seu diário: O que pensa sobre a aldeia?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
     "id": "pt:writing:jA140",
-    "prompt": "Entrada de diário: Fale sobre o tema «a música». Diga três frases. O que é importante para si?",
+    "prompt": "Entrada de diário: Fale sobre a música. Diga três frases. O que é importante para si?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -954,9 +954,9 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Também sobre «a música»: O que é o tema «a música»?",
-      "No seu diário: Também sobre «a música»: Sobre o tema «a música»: O que é importante para si?",
-      "No seu diário: Também sobre «a música»: Sobre o tema «a música»: O que faz?"
+      "No seu diário: O que pensa sobre a música?",
+      "No seu diário: O que é importante para si?",
+      "No seu diário: O que faz?"
     ]
   },
   {
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "pt:writing:jA146",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «a habitação». Quem está? O que fazem as pessoas?",
+    "prompt": "Entrada de diário: Escreva três frases sobre a habitação. Quem está? O que fazem as pessoas?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1098,14 +1098,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na cena sobre «a habitação»?",
-      "No seu diário: Sobre o tema «a habitação»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «a habitação»: Como termina?"
+      "No seu diário: Quem está na cena?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA147",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «as redes sociais». Quem está? O que fazem as pessoas?",
+    "prompt": "Entrada de diário: Escreva três frases sobre as redes sociais. Quem está? O que fazem as pessoas?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1122,14 +1122,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na cena sobre «as redes sociais»?",
-      "No seu diário: Sobre o tema «as redes sociais»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «as redes sociais»: Como termina?"
+      "No seu diário: Quem está na cena?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
     "id": "pt:writing:jA148",
-    "prompt": "Entrada de diário: Escreva três frases sobre o tema «o tempo livre». Quem está? O que fazem as pessoas?",
+    "prompt": "Entrada de diário: Escreva três frases sobre o tempo livre. Quem está? O que fazem as pessoas?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1146,9 +1146,9 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Quem está na cena sobre «o tempo livre»?",
-      "No seu diário: Sobre o tema «o tempo livre»: O que fazem as pessoas?",
-      "No seu diário: Sobre o tema «o tempo livre»: Como termina?"
+      "No seu diário: Quem está na cena?",
+      "No seu diário: O que fazem as pessoas?",
+      "No seu diário: Como termina?"
     ]
   },
   {
@@ -1201,7 +1201,7 @@
   },
   {
     "id": "pt:writing:jA201",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «a cidade». O que o preocupou hoje?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre a cidade. O que o preocupou hoje?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1225,7 +1225,7 @@
   },
   {
     "id": "pt:writing:jA202",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «o telemóvel». O que o preocupou hoje?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o telemóvel. O que o preocupou hoje?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1249,7 +1249,7 @@
   },
   {
     "id": "pt:writing:jA203",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «o exercício». O que o preocupou hoje?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o exercício. O que o preocupou hoje?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1273,7 +1273,7 @@
   },
   {
     "id": "pt:writing:jA204",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «as férias». O que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma história sobre as férias. O que aprendeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "pt:writing:jA205",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «as festas». O que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma história sobre as festas. O que aprendeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "pt:writing:jA206",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «o ambiente». O que aconteceu e o que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma história sobre o ambiente. O que aconteceu e o que aprendeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "pt:writing:jA207",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «a alimentação». O que aconteceu e o que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma história sobre a alimentação. O que aconteceu e o que aprendeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "pt:writing:jA208",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «o cinema». O que aconteceu e o que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma história sobre o cinema. O que aconteceu e o que aprendeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "pt:writing:jA209",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «a política». O que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma história sobre a política. O que aprendeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "pt:writing:jA210",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «o trabalho». O que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma história sobre o trabalho. O que aprendeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "pt:writing:jA211",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «o stress». O que aconteceu e o que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma história sobre o stress. O que aconteceu e o que aprendeu?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "pt:writing:jA213",
-    "prompt": "Entrada de diário: Descreva como o tema «a saúde» mudou na sua vida. O que é diferente agora?",
+    "prompt": "Entrada de diário: Descreva como a saúde mudou na sua vida. O que é diferente agora?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "pt:writing:jA215",
-    "prompt": "Entrada de diário: Descreva a sua experiência sobre o tema «o tempo». O que mudou?",
+    "prompt": "Entrada de diário: Descreva a sua experiência sobre o tempo. O que mudou?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1561,7 +1561,7 @@
   },
   {
     "id": "pt:writing:jA216",
-    "prompt": "Entrada de diário: Descreva como o tema «a aldeia» mudou na sua vida. O que é diferente agora?",
+    "prompt": "Entrada de diário: Descreva como a aldeia mudou na sua vida. O que é diferente agora?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "pt:writing:jA217",
-    "prompt": "Entrada de diário: Descreva como o tema «a música» mudou na sua vida. O que é diferente agora?",
+    "prompt": "Entrada de diário: Descreva como a música mudou na sua vida. O que é diferente agora?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1609,7 +1609,7 @@
   },
   {
     "id": "pt:writing:jA218",
-    "prompt": "Entrada de diário: Descreva como o tema «o sono» mudou na sua vida. O que é diferente agora?",
+    "prompt": "Entrada de diário: Descreva como o sono mudou na sua vida. O que é diferente agora?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "pt:writing:jA219",
-    "prompt": "Entrada de diário: Descreva a sua experiência sobre o tema «a televisão». O que mudou?",
+    "prompt": "Entrada de diário: Descreva a sua experiência sobre a televisão. O que mudou?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1657,7 +1657,7 @@
   },
   {
     "id": "pt:writing:jA220",
-    "prompt": "Entrada de diário: Descreva a sua experiência sobre o tema «o desporto». O que mudou?",
+    "prompt": "Entrada de diário: Descreva a sua experiência sobre o desporto. O que mudou?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "pt:writing:jA221",
-    "prompt": "Entrada de diário: Escreva uma cena curta sobre o tema «a habitação». Duas pessoas não concordam.",
+    "prompt": "Entrada de diário: Escreva uma cena curta sobre a habitação. Duas pessoas não concordam.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1705,7 +1705,7 @@
   },
   {
     "id": "pt:writing:jA222",
-    "prompt": "Entrada de diário: Escreva uma cena curta sobre o tema «as redes sociais». Duas pessoas não concordam.",
+    "prompt": "Entrada de diário: Escreva uma cena curta sobre as redes sociais. Duas pessoas não concordam.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1729,7 +1729,7 @@
   },
   {
     "id": "pt:writing:jA223",
-    "prompt": "Entrada de diário: Escreva uma cena curta sobre o tema «o tempo livre». Duas pessoas não concordam.",
+    "prompt": "Entrada de diário: Escreva uma cena curta sobre o tempo livre. Duas pessoas não concordam.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "pt:writing:jA224",
-    "prompt": "Entrada de diário: Descreva a sua experiência sobre o tema «a amizade». O que mudou?",
+    "prompt": "Entrada de diário: Descreva a sua experiência sobre a amizade. O que mudou?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1801,7 +1801,7 @@
   },
   {
     "id": "pt:writing:jA226",
-    "prompt": "Entrada de diário: Explique o tema «as viagens» com um exemplo. Porque é importante?",
+    "prompt": "Entrada de diário: Explique as viagens com um exemplo. Porque é importante?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1825,7 +1825,7 @@
   },
   {
     "id": "pt:writing:jA227",
-    "prompt": "Entrada de diário: Explique o tema «a cultura» com um exemplo. Porque é importante?",
+    "prompt": "Entrada de diário: Explique a cultura com um exemplo. Porque é importante?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "pt:writing:jA228",
-    "prompt": "Entrada de diário: Explique o tema «o voluntariado» com um exemplo. Porque é importante?",
+    "prompt": "Entrada de diário: Explique o voluntariado com um exemplo. Porque é importante?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1873,7 +1873,7 @@
   },
   {
     "id": "pt:writing:jA229",
-    "prompt": "Entrada de diário: Dê cinco ideias sobre o tema «a saúde». Qual quer experimentar e porquê?",
+    "prompt": "Entrada de diário: Dê cinco ideias sobre a saúde. Qual quer experimentar e porquê?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1890,14 +1890,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Em poucas palavras, sobre «a saúde»: Que ideias tem?",
-      "No seu diário: Em poucas palavras, sobre «a saúde»: Que ideia é mais prática?",
-      "No seu diário: Em poucas palavras, sobre «a saúde»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jA230",
-    "prompt": "Entrada de diário: Dê cinco ideias sobre o tema «a aldeia». Qual quer experimentar e porquê?",
+    "prompt": "Entrada de diário: Dê cinco ideias sobre a aldeia. Qual quer experimentar e porquê?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1921,7 +1921,7 @@
   },
   {
     "id": "pt:writing:jA231",
-    "prompt": "Entrada de diário: Explique o tema «os amigos» com um exemplo. Porque é importante?",
+    "prompt": "Entrada de diário: Explique os amigos com um exemplo. Porque é importante?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1969,7 +1969,7 @@
   },
   {
     "id": "pt:writing:jA233",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a tecnologia». Diga a sua opinião e pergunte a dele.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a tecnologia. Diga a sua opinião e pergunte a dele.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1993,7 +1993,7 @@
   },
   {
     "id": "pt:writing:jA234",
-    "prompt": "Entrada de diário: Dê cinco ideias sobre o tema «a música». Qual quer experimentar e porquê?",
+    "prompt": "Entrada de diário: Dê cinco ideias sobre a música. Qual quer experimentar e porquê?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "pt:writing:jA235",
-    "prompt": "Entrada de diário: Dê cinco ideias sobre o tema «o sono». Qual quer experimentar e porquê?",
+    "prompt": "Entrada de diário: Dê cinco ideias sobre o sono. Qual quer experimentar e porquê?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2034,14 +2034,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Em poucas palavras, sobre «o sono»: Que ideias tem?",
-      "No seu diário: Em poucas palavras, sobre «o sono»: Que ideia é mais prática?",
-      "No seu diário: Em poucas palavras, sobre «o sono»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jA236",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a roupa». Diga a sua opinião e pergunte a dele.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a roupa. Diga a sua opinião e pergunte a dele.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "pt:writing:jA237",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a migração». Diga a sua opinião e pergunte a dele.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a migração. Diga a sua opinião e pergunte a dele.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "pt:writing:jA238",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «os estudos». Diga a sua opinião e pergunte a dele.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre os estudos. Diga a sua opinião e pergunte a dele.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "pt:writing:jA239",
-    "prompt": "Entrada de diário: Planeie algo sobre o tema «o dinheiro». Do que precisa e quando o faz?",
+    "prompt": "Entrada de diário: Planeie algo sobre o dinheiro. Do que precisa e quando o faz?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "pt:writing:jA240",
-    "prompt": "Entrada de diário: Planeie algo sobre o tema «a internet». Do que precisa e quando o faz?",
+    "prompt": "Entrada de diário: Planeie algo sobre a internet. Do que precisa e quando o faz?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2161,7 +2161,7 @@
   },
   {
     "id": "pt:writing:jA241",
-    "prompt": "Entrada de diário: Escreva um texto sobre o tema «o tempo» para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Entrada de diário: Escreva um texto sobre o tempo para os seus vizinhos. Dê a informação mais importante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2185,7 +2185,7 @@
   },
   {
     "id": "pt:writing:jA242",
-    "prompt": "Entrada de diário: Escreva um texto sobre o tema «a televisão» para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Entrada de diário: Escreva um texto sobre a televisão para os seus vizinhos. Dê a informação mais importante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2209,7 +2209,7 @@
   },
   {
     "id": "pt:writing:jA243",
-    "prompt": "Entrada de diário: Escreva um texto sobre o tema «o desporto» para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Entrada de diário: Escreva um texto sobre o desporto para os seus vizinhos. Dê a informação mais importante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2233,7 +2233,7 @@
   },
   {
     "id": "pt:writing:jA244",
-    "prompt": "Entrada de diário: Planeie algo sobre o tema «as compras». Do que precisa e quando o faz?",
+    "prompt": "Entrada de diário: Planeie algo sobre as compras. Do que precisa e quando o faz?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2281,7 +2281,7 @@
   },
   {
     "id": "pt:writing:jA246",
-    "prompt": "Entrada de diário: Escreva um texto sobre o tema «a amizade» para os seus vizinhos. Dê a informação mais importante.",
+    "prompt": "Entrada de diário: Escreva um texto sobre a amizade para os seus vizinhos. Dê a informação mais importante.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "pt:writing:jA247",
-    "prompt": "Entrada de diário: Escreva um guia curto sobre o tema «as férias». Indique os passos principais.",
+    "prompt": "Entrada de diário: Escreva um guia curto sobre as férias. Indique os passos principais.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "pt:writing:jA248",
-    "prompt": "Entrada de diário: Escreva um guia curto sobre o tema «as festas». Indique os passos principais.",
+    "prompt": "Entrada de diário: Escreva um guia curto sobre as festas. Indique os passos principais.",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2377,7 +2377,7 @@
   },
   {
     "id": "pt:writing:jA250",
-    "prompt": "Entrada de diário: Algumas pessoas dizem que o tema «as viagens» é muito importante. O que pensa?",
+    "prompt": "Entrada de diário: Algumas pessoas dizem que as viagens é muito importante. O que pensa?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2401,7 +2401,7 @@
   },
   {
     "id": "pt:writing:jB101",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «a cidade». O que mudou na sua forma de pensar?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre a cidade. O que mudou na sua forma de pensar?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2425,7 +2425,7 @@
   },
   {
     "id": "pt:writing:jB102",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «o telemóvel». O que mudou na sua forma de pensar?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o telemóvel. O que mudou na sua forma de pensar?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2449,7 +2449,7 @@
   },
   {
     "id": "pt:writing:jB103",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «o exercício». O que mudou na sua forma de pensar?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o exercício. O que mudou na sua forma de pensar?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2473,7 +2473,7 @@
   },
   {
     "id": "pt:writing:jB104",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «as férias». Qual foi o ponto de viragem?",
+    "prompt": "Entrada de diário: Conte uma história sobre as férias. Qual foi o ponto de viragem?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "pt:writing:jB105",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «as festas». Qual foi o ponto de viragem?",
+    "prompt": "Entrada de diário: Conte uma história sobre as festas. Qual foi o ponto de viragem?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2521,7 +2521,7 @@
   },
   {
     "id": "pt:writing:jB106",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «o ambiente». Qual foi a decisão mais importante?",
+    "prompt": "Entrada de diário: Conte uma história sobre o ambiente. Qual foi a decisão mais importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2545,7 +2545,7 @@
   },
   {
     "id": "pt:writing:jB107",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «a alimentação». Qual foi a decisão mais importante?",
+    "prompt": "Entrada de diário: Conte uma história sobre a alimentação. Qual foi a decisão mais importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2569,7 +2569,7 @@
   },
   {
     "id": "pt:writing:jB108",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «o cinema». Qual foi a decisão mais importante?",
+    "prompt": "Entrada de diário: Conte uma história sobre o cinema. Qual foi a decisão mais importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2593,7 +2593,7 @@
   },
   {
     "id": "pt:writing:jB109",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «a política». Qual foi o ponto de viragem?",
+    "prompt": "Entrada de diário: Conte uma história sobre a política. Qual foi o ponto de viragem?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2617,7 +2617,7 @@
   },
   {
     "id": "pt:writing:jB110",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «o trabalho». Qual foi o ponto de viragem?",
+    "prompt": "Entrada de diário: Conte uma história sobre o trabalho. Qual foi o ponto de viragem?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2641,7 +2641,7 @@
   },
   {
     "id": "pt:writing:jB111",
-    "prompt": "Entrada de diário: Conte uma história sobre o tema «o stress». Qual foi a decisão mais importante?",
+    "prompt": "Entrada de diário: Conte uma história sobre o stress. Qual foi a decisão mais importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2665,7 +2665,7 @@
   },
   {
     "id": "pt:writing:jB112",
-    "prompt": "Entrada de diário: Descreva como o tema «a saúde» evoluiu no seu meio. Dê um exemplo.",
+    "prompt": "Entrada de diário: Descreva como a saúde evoluiu no seu meio. Dê um exemplo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2689,7 +2689,7 @@
   },
   {
     "id": "pt:writing:jB113",
-    "prompt": "Entrada de diário: Descreva como o tema «a aldeia» evoluiu no seu meio. Dê um exemplo.",
+    "prompt": "Entrada de diário: Descreva como a aldeia evoluiu no seu meio. Dê um exemplo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2737,7 +2737,7 @@
   },
   {
     "id": "pt:writing:jB115",
-    "prompt": "Entrada de diário: Descreva uma experiência sobre o tema «o tempo». O que era diferente antes e o que mudou?",
+    "prompt": "Entrada de diário: Descreva uma experiência sobre o tempo. O que era diferente antes e o que mudou?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2761,7 +2761,7 @@
   },
   {
     "id": "pt:writing:jB116",
-    "prompt": "Entrada de diário: Descreva como o tema «a música» evoluiu no seu meio. Dê um exemplo.",
+    "prompt": "Entrada de diário: Descreva como a música evoluiu no seu meio. Dê um exemplo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "pt:writing:jB117",
-    "prompt": "Entrada de diário: Descreva como o tema «o sono» evoluiu no seu meio. Dê um exemplo.",
+    "prompt": "Entrada de diário: Descreva como o sono evoluiu no seu meio. Dê um exemplo.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2809,7 +2809,7 @@
   },
   {
     "id": "pt:writing:jB118",
-    "prompt": "Entrada de diário: Escreva uma cena sobre o tema «a habitação». Duas pessoas discutem amigavelmente as suas opiniões.",
+    "prompt": "Entrada de diário: Escreva uma cena sobre a habitação. Duas pessoas discutem amigavelmente as suas opiniões.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "pt:writing:jB119",
-    "prompt": "Entrada de diário: Descreva uma experiência sobre o tema «a televisão». O que era diferente antes e o que mudou?",
+    "prompt": "Entrada de diário: Descreva uma experiência sobre a televisão. O que era diferente antes e o que mudou?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "pt:writing:jB120",
-    "prompt": "Entrada de diário: Descreva uma experiência sobre o tema «o desporto». O que era diferente antes e o que mudou?",
+    "prompt": "Entrada de diário: Descreva uma experiência sobre o desporto. O que era diferente antes e o que mudou?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2881,7 +2881,7 @@
   },
   {
     "id": "pt:writing:jB121",
-    "prompt": "Entrada de diário: Escreva uma cena sobre o tema «as redes sociais». Duas pessoas discutem amigavelmente as suas opiniões.",
+    "prompt": "Entrada de diário: Escreva uma cena sobre as redes sociais. Duas pessoas discutem amigavelmente as suas opiniões.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2905,7 +2905,7 @@
   },
   {
     "id": "pt:writing:jB122",
-    "prompt": "Entrada de diário: Escreva uma cena sobre o tema «o tempo livre». Duas pessoas discutem amigavelmente as suas opiniões.",
+    "prompt": "Entrada de diário: Escreva uma cena sobre o tempo livre. Duas pessoas discutem amigavelmente as suas opiniões.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2929,7 +2929,7 @@
   },
   {
     "id": "pt:writing:jB123",
-    "prompt": "Entrada de diário: Escreva uma cena sobre o tema «a tradição». Duas pessoas discutem amigavelmente as suas opiniões.",
+    "prompt": "Entrada de diário: Escreva uma cena sobre a tradição. Duas pessoas discutem amigavelmente as suas opiniões.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2953,7 +2953,7 @@
   },
   {
     "id": "pt:writing:jB124",
-    "prompt": "Entrada de diário: Descreva uma experiência sobre o tema «a amizade». O que era diferente antes e o que mudou?",
+    "prompt": "Entrada de diário: Descreva uma experiência sobre a amizade. O que era diferente antes e o que mudou?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2977,7 +2977,7 @@
   },
   {
     "id": "pt:writing:jB125",
-    "prompt": "Entrada de diário: Reúna cinco ideias sobre o tema «a saúde». Qual é a mais importante para si e porquê?",
+    "prompt": "Entrada de diário: Reúna cinco ideias sobre a saúde. Qual é a mais importante para si e porquê?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2994,14 +2994,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Relativamente ao tema «a saúde»: Que ideias tem?",
-      "No seu diário: Relativamente ao tema «a saúde»: Que ideia é mais prática?",
-      "No seu diário: Relativamente ao tema «a saúde»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jB126",
-    "prompt": "Entrada de diário: Explique o tema «as viagens» e as suas consequências. Porque é importante?",
+    "prompt": "Entrada de diário: Explique as viagens e as suas consequências. Porque é importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3025,7 +3025,7 @@
   },
   {
     "id": "pt:writing:jB127",
-    "prompt": "Entrada de diário: Explique o tema «a cultura» e as suas consequências. Porque é importante?",
+    "prompt": "Entrada de diário: Explique a cultura e as suas consequências. Porque é importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3049,7 +3049,7 @@
   },
   {
     "id": "pt:writing:jB128",
-    "prompt": "Entrada de diário: Explique o tema «o voluntariado» e as suas consequências. Porque é importante?",
+    "prompt": "Entrada de diário: Explique o voluntariado e as suas consequências. Porque é importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3073,7 +3073,7 @@
   },
   {
     "id": "pt:writing:jB129",
-    "prompt": "Entrada de diário: Reúna cinco ideias sobre o tema «a aldeia». Qual é a mais importante para si e porquê?",
+    "prompt": "Entrada de diário: Reúna cinco ideias sobre a aldeia. Qual é a mais importante para si e porquê?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3097,7 +3097,7 @@
   },
   {
     "id": "pt:writing:jB130",
-    "prompt": "Entrada de diário: Reúna cinco ideias sobre o tema «a música». Qual é a mais importante para si e porquê?",
+    "prompt": "Entrada de diário: Reúna cinco ideias sobre a música. Qual é a mais importante para si e porquê?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3121,7 +3121,7 @@
   },
   {
     "id": "pt:writing:jB131",
-    "prompt": "Entrada de diário: Explique o tema «os amigos» e as suas consequências. Porque é importante?",
+    "prompt": "Entrada de diário: Explique os amigos e as suas consequências. Porque é importante?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3145,7 +3145,7 @@
   },
   {
     "id": "pt:writing:jB132",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a tecnologia». Conte a sua opinião e pergunte a dele.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a tecnologia. Conte a sua opinião e pergunte a dele.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3169,7 +3169,7 @@
   },
   {
     "id": "pt:writing:jB133",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a roupa». Conte a sua opinião e pergunte a dele.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a roupa. Conte a sua opinião e pergunte a dele.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3193,7 +3193,7 @@
   },
   {
     "id": "pt:writing:jB134",
-    "prompt": "Entrada de diário: Reúna cinco ideias sobre o tema «o sono». Qual é a mais importante para si e porquê?",
+    "prompt": "Entrada de diário: Reúna cinco ideias sobre o sono. Qual é a mais importante para si e porquê?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3210,9 +3210,9 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Relativamente ao tema «o sono»: Que ideias tem?",
-      "No seu diário: Relativamente ao tema «o sono»: Que ideia é mais prática?",
-      "No seu diário: Relativamente ao tema «o sono»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "pt:writing:jB136",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a migração». Conte a sua opinião e pergunte a dele.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a migração. Conte a sua opinião e pergunte a dele.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3265,7 +3265,7 @@
   },
   {
     "id": "pt:writing:jB137",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «os estudos». Conte a sua opinião e pergunte a dele.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre os estudos. Conte a sua opinião e pergunte a dele.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3289,7 +3289,7 @@
   },
   {
     "id": "pt:writing:jB138",
-    "prompt": "Entrada de diário: Escreva um texto informativo sobre o tema «o tempo» para uma revista local. Dê os dados principais.",
+    "prompt": "Entrada de diário: Escreva um texto informativo sobre o tempo para uma revista local. Dê os dados principais.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3313,7 +3313,7 @@
   },
   {
     "id": "pt:writing:jB139",
-    "prompt": "Entrada de diário: Planeie um projeto sobre o tema «o dinheiro». Que passos e recursos precisa?",
+    "prompt": "Entrada de diário: Planeie um projeto sobre o dinheiro. Que passos e recursos precisa?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3337,7 +3337,7 @@
   },
   {
     "id": "pt:writing:jB140",
-    "prompt": "Entrada de diário: Planeie um projeto sobre o tema «a internet». Que passos e recursos precisa?",
+    "prompt": "Entrada de diário: Planeie um projeto sobre a internet. Que passos e recursos precisa?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3361,7 +3361,7 @@
   },
   {
     "id": "pt:writing:jB141",
-    "prompt": "Entrada de diário: Escreva um texto informativo sobre o tema «a televisão» para uma revista local. Dê os dados principais.",
+    "prompt": "Entrada de diário: Escreva um texto informativo sobre a televisão para uma revista local. Dê os dados principais.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3385,7 +3385,7 @@
   },
   {
     "id": "pt:writing:jB142",
-    "prompt": "Entrada de diário: Escreva um texto informativo sobre o tema «o desporto» para uma revista local. Dê os dados principais.",
+    "prompt": "Entrada de diário: Escreva um texto informativo sobre o desporto para uma revista local. Dê os dados principais.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "pt:writing:jB143",
-    "prompt": "Entrada de diário: Escreva um texto informativo sobre o tema «a amizade» para uma revista local. Dê os dados principais.",
+    "prompt": "Entrada de diário: Escreva um texto informativo sobre a amizade para uma revista local. Dê os dados principais.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3433,7 +3433,7 @@
   },
   {
     "id": "pt:writing:jB144",
-    "prompt": "Entrada de diário: Planeie um projeto sobre o tema «as compras». Que passos e recursos precisa?",
+    "prompt": "Entrada de diário: Planeie um projeto sobre as compras. Que passos e recursos precisa?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3457,7 +3457,7 @@
   },
   {
     "id": "pt:writing:jB145",
-    "prompt": "Entrada de diário: Debata o tema «as viagens». Dê um argumento a favor e outro contra. Qual o convence mais?",
+    "prompt": "Entrada de diário: Debata as viagens. Dê um argumento a favor e outro contra. Qual o convence mais?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3505,7 +3505,7 @@
   },
   {
     "id": "pt:writing:jB147",
-    "prompt": "Entrada de diário: Escreva um guia sobre o tema «as férias». Indique os passos principais e um conselho.",
+    "prompt": "Entrada de diário: Escreva um guia sobre as férias. Indique os passos principais e um conselho.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "pt:writing:jB148",
-    "prompt": "Entrada de diário: Escreva um guia sobre o tema «as festas». Indique os passos principais e um conselho.",
+    "prompt": "Entrada de diário: Escreva um guia sobre as festas. Indique os passos principais e um conselho.",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3553,7 +3553,7 @@
   },
   {
     "id": "pt:writing:jB149",
-    "prompt": "Entrada de diário: Debata o tema «a cultura». Dê um argumento a favor e outro contra. Qual o convence mais?",
+    "prompt": "Entrada de diário: Debata a cultura. Dê um argumento a favor e outro contra. Qual o convence mais?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3577,7 +3577,7 @@
   },
   {
     "id": "pt:writing:jB150",
-    "prompt": "Entrada de diário: Debata o tema «o voluntariado». Dê um argumento a favor e outro contra. Qual o convence mais?",
+    "prompt": "Entrada de diário: Debata o voluntariado. Dê um argumento a favor e outro contra. Qual o convence mais?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3601,7 +3601,7 @@
   },
   {
     "id": "pt:writing:jB201",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «a cidade». Que convicção abandonou e o que ela protegia?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre a cidade. Que convicção abandonou e o que ela protegia?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3625,7 +3625,7 @@
   },
   {
     "id": "pt:writing:jB202",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «o telemóvel». Que convicção abandonou e o que ela protegia?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o telemóvel. Que convicção abandonou e o que ela protegia?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3649,7 +3649,7 @@
   },
   {
     "id": "pt:writing:jB203",
-    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o tema «o exercício». Que convicção abandonou e o que ela protegia?",
+    "prompt": "Entrada de diário: Escreva uma entrada de diário sobre o exercício. Que convicção abandonou e o que ela protegia?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3673,7 +3673,7 @@
   },
   {
     "id": "pt:writing:jB204",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «as férias» que mudou a sua visão. O que a provocou?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre as férias que mudou a sua visão. O que a provocou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3697,7 +3697,7 @@
   },
   {
     "id": "pt:writing:jB205",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «as festas» que mudou a sua visão. O que a provocou?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre as festas que mudou a sua visão. O que a provocou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3721,7 +3721,7 @@
   },
   {
     "id": "pt:writing:jB206",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o ambiente» que mudou a sua atitude. O que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o ambiente que mudou a sua atitude. O que aprendeu?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3745,7 +3745,7 @@
   },
   {
     "id": "pt:writing:jB207",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «a alimentação» que mudou a sua atitude. O que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre a alimentação que mudou a sua atitude. O que aprendeu?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3769,7 +3769,7 @@
   },
   {
     "id": "pt:writing:jB208",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o cinema» que mudou a sua atitude. O que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o cinema que mudou a sua atitude. O que aprendeu?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3793,7 +3793,7 @@
   },
   {
     "id": "pt:writing:jB209",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «a política» que mudou a sua visão. O que a provocou?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre a política que mudou a sua visão. O que a provocou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3817,7 +3817,7 @@
   },
   {
     "id": "pt:writing:jB210",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o trabalho» que mudou a sua visão. O que a provocou?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o trabalho que mudou a sua visão. O que a provocou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3841,7 +3841,7 @@
   },
   {
     "id": "pt:writing:jB211",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o stress» que mudou a sua atitude. O que aprendeu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o stress que mudou a sua atitude. O que aprendeu?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3865,7 +3865,7 @@
   },
   {
     "id": "pt:writing:jB212",
-    "prompt": "Entrada de diário: Descreva a evolução do tema «a saúde» e explique que fatores a influenciaram.",
+    "prompt": "Entrada de diário: Descreva a evolução da saúde e explique que fatores a influenciaram.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3889,7 +3889,7 @@
   },
   {
     "id": "pt:writing:jB213",
-    "prompt": "Entrada de diário: Descreva a evolução do tema «a aldeia» e explique que fatores a influenciaram.",
+    "prompt": "Entrada de diário: Descreva a evolução da aldeia e explique que fatores a influenciaram.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3913,7 +3913,7 @@
   },
   {
     "id": "pt:writing:jB214",
-    "prompt": "Entrada de diário: Descreva a mudança do tema «o tempo». O que permaneceu e o que mudou?",
+    "prompt": "Entrada de diário: Descreva a mudança do tempo. O que permaneceu e o que mudou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3930,14 +3930,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Com mais detalhe, sobre «o tempo»: O que vai descrever?",
-      "No seu diário: Com mais detalhe, sobre «o tempo»: Que detalhe se destaca?",
-      "No seu diário: Com mais detalhe, sobre «o tempo»: Porque esse detalhe importa?"
+      "No seu diário: O que vai descrever?",
+      "No seu diário: Que detalhe se destaca?",
+      "No seu diário: Porque esse detalhe importa?"
     ]
   },
   {
     "id": "pt:writing:jB215",
-    "prompt": "Entrada de diário: Descreva a mudança do tema «a televisão». O que permaneceu e o que mudou?",
+    "prompt": "Entrada de diário: Descreva a mudança da televisão. O que permaneceu e o que mudou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3961,7 +3961,7 @@
   },
   {
     "id": "pt:writing:jB216",
-    "prompt": "Entrada de diário: Descreva a evolução do tema «a música» e explique que fatores a influenciaram.",
+    "prompt": "Entrada de diário: Descreva a evolução da música e explique que fatores a influenciaram.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3985,7 +3985,7 @@
   },
   {
     "id": "pt:writing:jB217",
-    "prompt": "Entrada de diário: Descreva a evolução do tema «o sono» e explique que fatores a influenciaram.",
+    "prompt": "Entrada de diário: Descreva a evolução do sono e explique que fatores a influenciaram.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4033,7 +4033,7 @@
   },
   {
     "id": "pt:writing:jB219",
-    "prompt": "Entrada de diário: Descreva a mudança do tema «o desporto». O que permaneceu e o que mudou?",
+    "prompt": "Entrada de diário: Descreva a mudança do desporto. O que permaneceu e o que mudou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4057,7 +4057,7 @@
   },
   {
     "id": "pt:writing:jB220",
-    "prompt": "Entrada de diário: Descreva a mudança do tema «a amizade». O que permaneceu e o que mudou?",
+    "prompt": "Entrada de diário: Descreva a mudança da amizade. O que permaneceu e o que mudou?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "pt:writing:jB221",
-    "prompt": "Entrada de diário: Escreva uma cena sobre o tema «a habitação» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido. Não resolva o conflito por completo.",
+    "prompt": "Entrada de diário: Escreva uma cena sobre a habitação em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido. Não resolva o conflito por completo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4105,7 +4105,7 @@
   },
   {
     "id": "pt:writing:jB222",
-    "prompt": "Entrada de diário: Escreva uma cena sobre o tema «as redes sociais» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido. Não resolva o conflito por completo.",
+    "prompt": "Entrada de diário: Escreva uma cena sobre as redes sociais em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido. Não resolva o conflito por completo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4129,7 +4129,7 @@
   },
   {
     "id": "pt:writing:jB223",
-    "prompt": "Entrada de diário: Escreva uma cena sobre o tema «o tempo livre» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido. Não resolva o conflito por completo.",
+    "prompt": "Entrada de diário: Escreva uma cena sobre o tempo livre em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido. Não resolva o conflito por completo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4177,7 +4177,7 @@
   },
   {
     "id": "pt:writing:jB225",
-    "prompt": "Entrada de diário: Formule cinco hipóteses sobre o tema «a saúde». Qual seria a mais interessante de testar?",
+    "prompt": "Entrada de diário: Formule cinco hipóteses sobre a saúde. Qual seria a mais interessante de testar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4194,14 +4194,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Com mais detalhe, sobre «a saúde»: Que ideias tem?",
-      "No seu diário: Com mais detalhe, sobre «a saúde»: Que ideia é mais prática?",
-      "No seu diário: Com mais detalhe, sobre «a saúde»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jB226",
-    "prompt": "Entrada de diário: Escreva uma cena sobre o tema «a tradição» em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido. Não resolva o conflito por completo.",
+    "prompt": "Entrada de diário: Escreva uma cena sobre a tradição em que duas pessoas descobrem que a sua discussão se baseia num mal-entendido. Não resolva o conflito por completo.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4225,7 +4225,7 @@
   },
   {
     "id": "pt:writing:jB227",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «as viagens» e as suas consequências. Onde encontra limites a explicação?",
+    "prompt": "Entrada de diário: Explique os mecanismos das viagens e as suas consequências. Onde encontra limites a explicação?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4249,7 +4249,7 @@
   },
   {
     "id": "pt:writing:jB228",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «a cultura» e as suas consequências. Onde encontra limites a explicação?",
+    "prompt": "Entrada de diário: Explique os mecanismos da cultura e as suas consequências. Onde encontra limites a explicação?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4273,7 +4273,7 @@
   },
   {
     "id": "pt:writing:jB229",
-    "prompt": "Entrada de diário: Formule cinco hipóteses sobre o tema «a aldeia». Qual seria a mais interessante de testar?",
+    "prompt": "Entrada de diário: Formule cinco hipóteses sobre a aldeia. Qual seria a mais interessante de testar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4297,7 +4297,7 @@
   },
   {
     "id": "pt:writing:jB230",
-    "prompt": "Entrada de diário: Formule cinco hipóteses sobre o tema «a música». Qual seria a mais interessante de testar?",
+    "prompt": "Entrada de diário: Formule cinco hipóteses sobre a música. Qual seria a mais interessante de testar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4321,7 +4321,7 @@
   },
   {
     "id": "pt:writing:jB231",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «o voluntariado» e as suas consequências. Onde encontra limites a explicação?",
+    "prompt": "Entrada de diário: Explique os mecanismos do voluntariado e as suas consequências. Onde encontra limites a explicação?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4345,7 +4345,7 @@
   },
   {
     "id": "pt:writing:jB232",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «os amigos» e as suas consequências. Onde encontra limites a explicação?",
+    "prompt": "Entrada de diário: Explique os mecanismos dos amigos e as suas consequências. Onde encontra limites a explicação?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4369,7 +4369,7 @@
   },
   {
     "id": "pt:writing:jB233",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a tecnologia». Torne compreensível como mudou a sua opinião.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a tecnologia. Torne compreensível como mudou a sua opinião.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4393,7 +4393,7 @@
   },
   {
     "id": "pt:writing:jB234",
-    "prompt": "Entrada de diário: Formule cinco hipóteses sobre o tema «o sono». Qual seria a mais interessante de testar?",
+    "prompt": "Entrada de diário: Formule cinco hipóteses sobre o sono. Qual seria a mais interessante de testar?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4410,14 +4410,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Com mais detalhe, sobre «o sono»: Que ideias tem?",
-      "No seu diário: Com mais detalhe, sobre «o sono»: Que ideia é mais prática?",
-      "No seu diário: Com mais detalhe, sobre «o sono»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jB235",
-    "prompt": "Entrada de diário: Desenhe uma estratégia sobre o tema «o dinheiro». Que prioridades define e porquê?",
+    "prompt": "Entrada de diário: Desenhe uma estratégia sobre o dinheiro. Que prioridades define e porquê?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4441,7 +4441,7 @@
   },
   {
     "id": "pt:writing:jB236",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a roupa». Torne compreensível como mudou a sua opinião.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a roupa. Torne compreensível como mudou a sua opinião.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4465,7 +4465,7 @@
   },
   {
     "id": "pt:writing:jB237",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a migração». Torne compreensível como mudou a sua opinião.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a migração. Torne compreensível como mudou a sua opinião.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4489,7 +4489,7 @@
   },
   {
     "id": "pt:writing:jB238",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «os estudos». Torne compreensível como mudou a sua opinião.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre os estudos. Torne compreensível como mudou a sua opinião.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4513,7 +4513,7 @@
   },
   {
     "id": "pt:writing:jB239",
-    "prompt": "Entrada de diário: Desenhe uma estratégia sobre o tema «a internet». Que prioridades define e porquê?",
+    "prompt": "Entrada de diário: Desenhe uma estratégia sobre a internet. Que prioridades define e porquê?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4537,7 +4537,7 @@
   },
   {
     "id": "pt:writing:jB240",
-    "prompt": "Entrada de diário: Desenhe uma estratégia sobre o tema «as compras». Que prioridades define e porquê?",
+    "prompt": "Entrada de diário: Desenhe uma estratégia sobre as compras. Que prioridades define e porquê?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "pt:writing:jB241",
-    "prompt": "Entrada de diário: Escreva um texto analítico sobre o tema «o tempo». Separe factos, interpretações e questões abertas.",
+    "prompt": "Entrada de diário: Escreva um texto analítico sobre o tempo. Separe factos, interpretações e questões abertas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4585,7 +4585,7 @@
   },
   {
     "id": "pt:writing:jB242",
-    "prompt": "Entrada de diário: Escreva um texto analítico sobre o tema «a televisão». Separe factos, interpretações e questões abertas.",
+    "prompt": "Entrada de diário: Escreva um texto analítico sobre a televisão. Separe factos, interpretações e questões abertas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4609,7 +4609,7 @@
   },
   {
     "id": "pt:writing:jB243",
-    "prompt": "Entrada de diário: Escreva um texto analítico sobre o tema «o desporto». Separe factos, interpretações e questões abertas.",
+    "prompt": "Entrada de diário: Escreva um texto analítico sobre o desporto. Separe factos, interpretações e questões abertas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4633,7 +4633,7 @@
   },
   {
     "id": "pt:writing:jB244",
-    "prompt": "Entrada de diário: Desenhe uma estratégia sobre o tema «a diversidade». Que prioridades define e porquê?",
+    "prompt": "Entrada de diário: Desenhe uma estratégia sobre a diversidade. Que prioridades define e porquê?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4657,7 +4657,7 @@
   },
   {
     "id": "pt:writing:jB245",
-    "prompt": "Entrada de diário: Debata: o tema «as viagens» é mais uma oportunidade ou um risco? Justifique com matizes.",
+    "prompt": "Entrada de diário: Debata: as viagens é mais uma oportunidade ou um risco? Justifique com matizes.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4681,7 +4681,7 @@
   },
   {
     "id": "pt:writing:jB246",
-    "prompt": "Entrada de diário: Escreva um texto analítico sobre o tema «a amizade». Separe factos, interpretações e questões abertas.",
+    "prompt": "Entrada de diário: Escreva um texto analítico sobre a amizade. Separe factos, interpretações e questões abertas.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4705,7 +4705,7 @@
   },
   {
     "id": "pt:writing:jB247",
-    "prompt": "Entrada de diário: Escreva um guia sobre o tema «as férias». Defina critérios, passos e riscos.",
+    "prompt": "Entrada de diário: Escreva um guia sobre as férias. Defina critérios, passos e riscos.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4729,7 +4729,7 @@
   },
   {
     "id": "pt:writing:jB248",
-    "prompt": "Entrada de diário: Escreva um guia sobre o tema «as festas». Defina critérios, passos e riscos.",
+    "prompt": "Entrada de diário: Escreva um guia sobre as festas. Defina critérios, passos e riscos.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4753,7 +4753,7 @@
   },
   {
     "id": "pt:writing:jB249",
-    "prompt": "Entrada de diário: Debata: o tema «a cultura» é mais uma oportunidade ou um risco? Justifique com matizes.",
+    "prompt": "Entrada de diário: Debata: a cultura é mais uma oportunidade ou um risco? Justifique com matizes.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4777,7 +4777,7 @@
   },
   {
     "id": "pt:writing:jB250",
-    "prompt": "Entrada de diário: Debata: o tema «o voluntariado» é mais uma oportunidade ou um risco? Justifique com matizes.",
+    "prompt": "Entrada de diário: Debata: o voluntariado é mais uma oportunidade ou um risco? Justifique com matizes.",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4801,7 +4801,7 @@
   },
   {
     "id": "pt:writing:jC101",
-    "prompt": "Entrada de diário: Escreva uma página de diário sobre o tema «a cidade». Volte a uma certeza abandonada e ao que ela protegia.",
+    "prompt": "Entrada de diário: Escreva uma página de diário sobre a cidade. Volte a uma certeza abandonada e ao que ela protegia.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": "pt:writing:jC102",
-    "prompt": "Entrada de diário: Escreva uma página de diário sobre o tema «o telemóvel». Volte a uma certeza abandonada e ao que ela protegia.",
+    "prompt": "Entrada de diário: Escreva uma página de diário sobre o telemóvel. Volte a uma certeza abandonada e ao que ela protegia.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4849,7 +4849,7 @@
   },
   {
     "id": "pt:writing:jC103",
-    "prompt": "Entrada de diário: Escreva uma página de diário sobre o tema «o exercício». Volte a uma certeza abandonada e ao que ela protegia.",
+    "prompt": "Entrada de diário: Escreva uma página de diário sobre o exercício. Volte a uma certeza abandonada e ao que ela protegia.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4873,7 +4873,7 @@
   },
   {
     "id": "pt:writing:jC104",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «as férias» que abalou a sua visão. Que distinção descobriu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre as férias que abalou a sua visão. Que distinção descobriu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4897,7 +4897,7 @@
   },
   {
     "id": "pt:writing:jC105",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «as festas» que abalou a sua visão. Que distinção descobriu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre as festas que abalou a sua visão. Que distinção descobriu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4921,7 +4921,7 @@
   },
   {
     "id": "pt:writing:jC106",
-    "prompt": "Entrada de diário: Escreva uma página de diário sobre o tema «o equilíbrio trabalho-vida». Volte a uma certeza abandonada e ao que ela protegia.",
+    "prompt": "Entrada de diário: Escreva uma página de diário sobre o equilíbrio trabalho-vida. Volte a uma certeza abandonada e ao que ela protegia.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4945,7 +4945,7 @@
   },
   {
     "id": "pt:writing:jC107",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o ambiente» em que o seu juízo dependia de um ponto cego. Como o descobriu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o ambiente em que o seu juízo dependia de um ponto cego. Como o descobriu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4969,7 +4969,7 @@
   },
   {
     "id": "pt:writing:jC108",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «a alimentação» em que o seu juízo dependia de um ponto cego. Como o descobriu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre a alimentação em que o seu juízo dependia de um ponto cego. Como o descobriu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4993,7 +4993,7 @@
   },
   {
     "id": "pt:writing:jC109",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «a política» que abalou a sua visão. Que distinção descobriu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre a política que abalou a sua visão. Que distinção descobriu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5017,7 +5017,7 @@
   },
   {
     "id": "pt:writing:jC110",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o trabalho» que abalou a sua visão. Que distinção descobriu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o trabalho que abalou a sua visão. Que distinção descobriu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5041,7 +5041,7 @@
   },
   {
     "id": "pt:writing:jC111",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o cinema» em que o seu juízo dependia de um ponto cego. Como o descobriu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o cinema em que o seu juízo dependia de um ponto cego. Como o descobriu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5065,7 +5065,7 @@
   },
   {
     "id": "pt:writing:jC112",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o stress» em que o seu juízo dependia de um ponto cego. Como o descobriu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o stress em que o seu juízo dependia de um ponto cego. Como o descobriu?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5089,7 +5089,7 @@
   },
   {
     "id": "pt:writing:jC113",
-    "prompt": "Entrada de diário: Descreva a transformação do tema «a saúde» e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Entrada de diário: Descreva a transformação da saúde e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5113,7 +5113,7 @@
   },
   {
     "id": "pt:writing:jC114",
-    "prompt": "Entrada de diário: Descreva continuidades e ruturas no tema «o tempo». O que pertence ao discurso e o que pertence à realidade?",
+    "prompt": "Entrada de diário: Descreva continuidades e ruturas no tempo. O que pertence ao discurso e o que pertence à realidade?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5130,14 +5130,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Com olhar crítico, sobre «o tempo»: Por onde vai começar a descrição?",
-      "No seu diário: Com olhar crítico, sobre «o tempo»: Que pormenor fica na memória?",
-      "No seu diário: Com olhar crítico, sobre «o tempo»: Que significado tem esse detalhe?"
+      "No seu diário: Por onde vai começar a descrição?",
+      "No seu diário: Que pormenor fica na memória?",
+      "No seu diário: Que significado tem esse detalhe?"
     ]
   },
   {
     "id": "pt:writing:jC115",
-    "prompt": "Entrada de diário: Descreva continuidades e ruturas no tema «a televisão». O que pertence ao discurso e o que pertence à realidade?",
+    "prompt": "Entrada de diário: Descreva continuidades e ruturas na televisão. O que pertence ao discurso e o que pertence à realidade?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5161,7 +5161,7 @@
   },
   {
     "id": "pt:writing:jC116",
-    "prompt": "Entrada de diário: Descreva a transformação do tema «a aldeia» e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Entrada de diário: Descreva a transformação da aldeia e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5185,7 +5185,7 @@
   },
   {
     "id": "pt:writing:jC117",
-    "prompt": "Entrada de diário: Descreva a transformação do tema «a música» e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Entrada de diário: Descreva a transformação da música e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5209,7 +5209,7 @@
   },
   {
     "id": "pt:writing:jC118",
-    "prompt": "Entrada de diário: Descreva a transformação do tema «o sono» e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Entrada de diário: Descreva a transformação do sono e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5233,7 +5233,7 @@
   },
   {
     "id": "pt:writing:jC119",
-    "prompt": "Entrada de diário: Descreva continuidades e ruturas no tema «o desporto». O que pertence ao discurso e o que pertence à realidade?",
+    "prompt": "Entrada de diário: Descreva continuidades e ruturas no desporto. O que pertence ao discurso e o que pertence à realidade?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5257,7 +5257,7 @@
   },
   {
     "id": "pt:writing:jC120",
-    "prompt": "Entrada de diário: Descreva continuidades e ruturas no tema «a amizade». O que pertence ao discurso e o que pertence à realidade?",
+    "prompt": "Entrada de diário: Descreva continuidades e ruturas na amizade. O que pertence ao discurso e o que pertence à realidade?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5281,7 +5281,7 @@
   },
   {
     "id": "pt:writing:jC121",
-    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que o seu desacordo sobre o tema «a habitação» esconde um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que o seu desacordo sobre a habitação esconde um conflito de valores irreconciliável. Não o resolva.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5305,7 +5305,7 @@
   },
   {
     "id": "pt:writing:jC122",
-    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que o seu desacordo sobre o tema «as redes sociais» esconde um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que o seu desacordo sobre as redes sociais esconde um conflito de valores irreconciliável. Não o resolva.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5329,7 +5329,7 @@
   },
   {
     "id": "pt:writing:jC123",
-    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que o seu desacordo sobre o tema «o tempo livre» esconde um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que o seu desacordo sobre o tempo livre esconde um conflito de valores irreconciliável. Não o resolva.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5353,7 +5353,7 @@
   },
   {
     "id": "pt:writing:jC124",
-    "prompt": "Entrada de diário: Formule cinco teses sobre o tema «a saúde». Qual seria mais produtivo testar e porquê?",
+    "prompt": "Entrada de diário: Formule cinco teses sobre a saúde. Qual seria mais produtivo testar e porquê?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5370,14 +5370,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Com olhar crítico, sobre «a saúde»: Que ideias tem?",
-      "No seu diário: Com olhar crítico, sobre «a saúde»: Que ideia é mais prática?",
-      "No seu diário: Com olhar crítico, sobre «a saúde»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jC125",
-    "prompt": "Entrada de diário: Formule cinco teses sobre o tema «a aldeia». Qual seria mais produtivo testar e porquê?",
+    "prompt": "Entrada de diário: Formule cinco teses sobre a aldeia. Qual seria mais produtivo testar e porquê?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5401,7 +5401,7 @@
   },
   {
     "id": "pt:writing:jC126",
-    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que o seu desacordo sobre o tema «a tradição» esconde um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que o seu desacordo sobre a tradição esconde um conflito de valores irreconciliável. Não o resolva.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5449,7 +5449,7 @@
   },
   {
     "id": "pt:writing:jC128",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «as viagens» e os seus efeitos de retroação. Porque seria enganadora uma explicação simples?",
+    "prompt": "Entrada de diário: Explique os mecanismos das viagens e os seus efeitos de retroação. Porque seria enganadora uma explicação simples?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5473,7 +5473,7 @@
   },
   {
     "id": "pt:writing:jC129",
-    "prompt": "Entrada de diário: Formule cinco teses sobre o tema «a música». Qual seria mais produtivo testar e porquê?",
+    "prompt": "Entrada de diário: Formule cinco teses sobre a música. Qual seria mais produtivo testar e porquê?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5497,7 +5497,7 @@
   },
   {
     "id": "pt:writing:jC130",
-    "prompt": "Entrada de diário: Formule cinco teses sobre o tema «o sono». Qual seria mais produtivo testar e porquê?",
+    "prompt": "Entrada de diário: Formule cinco teses sobre o sono. Qual seria mais produtivo testar e porquê?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5514,14 +5514,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Com olhar crítico, sobre «o sono»: Que ideias tem?",
-      "No seu diário: Com olhar crítico, sobre «o sono»: Que ideia é mais prática?",
-      "No seu diário: Com olhar crítico, sobre «o sono»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jC131",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «a cultura» e os seus efeitos de retroação. Porque seria enganadora uma explicação simples?",
+    "prompt": "Entrada de diário: Explique os mecanismos da cultura e os seus efeitos de retroação. Porque seria enganadora uma explicação simples?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5545,7 +5545,7 @@
   },
   {
     "id": "pt:writing:jC132",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «o voluntariado» e os seus efeitos de retroação. Porque seria enganadora uma explicação simples?",
+    "prompt": "Entrada de diário: Explique os mecanismos do voluntariado e os seus efeitos de retroação. Porque seria enganadora uma explicação simples?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5569,7 +5569,7 @@
   },
   {
     "id": "pt:writing:jC133",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «os amigos» e os seus efeitos de retroação. Porque seria enganadora uma explicação simples?",
+    "prompt": "Entrada de diário: Explique os mecanismos dos amigos e os seus efeitos de retroação. Porque seria enganadora uma explicação simples?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5593,7 +5593,7 @@
   },
   {
     "id": "pt:writing:jC134",
-    "prompt": "Entrada de diário: Elabore uma estratégia sobre o tema «o dinheiro». Que valores a guiam e que sacrifícios exige?",
+    "prompt": "Entrada de diário: Elabore uma estratégia sobre o dinheiro. Que valores a guiam e que sacrifícios exige?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5617,7 +5617,7 @@
   },
   {
     "id": "pt:writing:jC135",
-    "prompt": "Entrada de diário: Elabore uma estratégia sobre o tema «a internet». Que valores a guiam e que sacrifícios exige?",
+    "prompt": "Entrada de diário: Elabore uma estratégia sobre a internet. Que valores a guiam e que sacrifícios exige?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5641,7 +5641,7 @@
   },
   {
     "id": "pt:writing:jC136",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a tecnologia». Mostre como evoluiu uma convicção e o que a enfraqueceu.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a tecnologia. Mostre como evoluiu uma convicção e o que a enfraqueceu.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5665,7 +5665,7 @@
   },
   {
     "id": "pt:writing:jC137",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a roupa». Mostre como evoluiu uma convicção e o que a enfraqueceu.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a roupa. Mostre como evoluiu uma convicção e o que a enfraqueceu.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5689,7 +5689,7 @@
   },
   {
     "id": "pt:writing:jC138",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «a migração». Mostre como evoluiu uma convicção e o que a enfraqueceu.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre a migração. Mostre como evoluiu uma convicção e o que a enfraqueceu.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5713,7 +5713,7 @@
   },
   {
     "id": "pt:writing:jC139",
-    "prompt": "Entrada de diário: Elabore uma estratégia sobre o tema «as compras». Que valores a guiam e que sacrifícios exige?",
+    "prompt": "Entrada de diário: Elabore uma estratégia sobre as compras. Que valores a guiam e que sacrifícios exige?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5737,7 +5737,7 @@
   },
   {
     "id": "pt:writing:jC140",
-    "prompt": "Entrada de diário: Elabore uma estratégia sobre o tema «a diversidade». Que valores a guiam e que sacrifícios exige?",
+    "prompt": "Entrada de diário: Elabore uma estratégia sobre a diversidade. Que valores a guiam e que sacrifícios exige?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5761,7 +5761,7 @@
   },
   {
     "id": "pt:writing:jC141",
-    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre o tema «os estudos». Mostre como evoluiu uma convicção e o que a enfraqueceu.",
+    "prompt": "Entrada de diário: Escreva uma mensagem a um amigo sobre os estudos. Mostre como evoluiu uma convicção e o que a enfraqueceu.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "pt:writing:jC142",
-    "prompt": "Entrada de diário: Escreva uma nota crítica sobre o tema «o tempo». Distinga o estabelecido, o discutido e o indecidível.",
+    "prompt": "Entrada de diário: Escreva uma nota crítica sobre o tempo. Distinga o estabelecido, o discutido e o indecidível.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "pt:writing:jC143",
-    "prompt": "Entrada de diário: Escreva uma nota crítica sobre o tema «a televisão». Distinga o estabelecido, o discutido e o indecidível.",
+    "prompt": "Entrada de diário: Escreva uma nota crítica sobre a televisão. Distinga o estabelecido, o discutido e o indecidível.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5833,7 +5833,7 @@
   },
   {
     "id": "pt:writing:jC144",
-    "prompt": "Entrada de diário: Debata: o tema «as viagens» é progresso ou retrocesso? Vá além da oposição.",
+    "prompt": "Entrada de diário: Debata: as viagens é progresso ou retrocesso? Vá além da oposição.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5857,7 +5857,7 @@
   },
   {
     "id": "pt:writing:jC145",
-    "prompt": "Entrada de diário: Debata: o tema «a cultura» é progresso ou retrocesso? Vá além da oposição.",
+    "prompt": "Entrada de diário: Debata: a cultura é progresso ou retrocesso? Vá além da oposição.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5881,7 +5881,7 @@
   },
   {
     "id": "pt:writing:jC146",
-    "prompt": "Entrada de diário: Escreva uma nota crítica sobre o tema «o desporto». Distinga o estabelecido, o discutido e o indecidível.",
+    "prompt": "Entrada de diário: Escreva uma nota crítica sobre o desporto. Distinga o estabelecido, o discutido e o indecidível.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5905,7 +5905,7 @@
   },
   {
     "id": "pt:writing:jC147",
-    "prompt": "Entrada de diário: Escreva uma nota crítica sobre o tema «a amizade». Distinga o estabelecido, o discutido e o indecidível.",
+    "prompt": "Entrada de diário: Escreva uma nota crítica sobre a amizade. Distinga o estabelecido, o discutido e o indecidível.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5929,7 +5929,7 @@
   },
   {
     "id": "pt:writing:jC148",
-    "prompt": "Entrada de diário: Escreva um quadro de avaliação sobre o tema «as férias». Justifique os critérios e assinale os seus limites.",
+    "prompt": "Entrada de diário: Escreva um quadro de avaliação sobre as férias. Justifique os critérios e assinale os seus limites.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5953,7 +5953,7 @@
   },
   {
     "id": "pt:writing:jC149",
-    "prompt": "Entrada de diário: Debata: o tema «o voluntariado» é progresso ou retrocesso? Vá além da oposição.",
+    "prompt": "Entrada de diário: Debata: o voluntariado é progresso ou retrocesso? Vá além da oposição.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5977,7 +5977,7 @@
   },
   {
     "id": "pt:writing:jC150",
-    "prompt": "Entrada de diário: Debata: o tema «os amigos» é progresso ou retrocesso? Vá além da oposição.",
+    "prompt": "Entrada de diário: Debata: os amigos é progresso ou retrocesso? Vá além da oposição.",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -6001,7 +6001,7 @@
   },
   {
     "id": "pt:writing:jC201",
-    "prompt": "Entrada de diário: Escreva uma página de diário sobre o tema «a cidade». Volte a uma certeza abandonada e ao que a protegia.",
+    "prompt": "Entrada de diário: Escreva uma página de diário sobre a cidade. Volte a uma certeza abandonada e ao que a protegia.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6025,7 +6025,7 @@
   },
   {
     "id": "pt:writing:jC202",
-    "prompt": "Entrada de diário: Escreva uma página de diário sobre o tema «o telemóvel». Volte a uma certeza abandonada e ao que a protegia.",
+    "prompt": "Entrada de diário: Escreva uma página de diário sobre o telemóvel. Volte a uma certeza abandonada e ao que a protegia.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6049,7 +6049,7 @@
   },
   {
     "id": "pt:writing:jC203",
-    "prompt": "Entrada de diário: Escreva uma página de diário sobre o tema «o exercício». Volte a uma certeza abandonada e ao que a protegia.",
+    "prompt": "Entrada de diário: Escreva uma página de diário sobre o exercício. Volte a uma certeza abandonada e ao que a protegia.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6073,7 +6073,7 @@
   },
   {
     "id": "pt:writing:jC204",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «as férias» que abalou um quadro que considerava evidente. O que reconstruiu depois?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre as férias que abalou um quadro que considerava evidente. O que reconstruiu depois?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6097,7 +6097,7 @@
   },
   {
     "id": "pt:writing:jC205",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «as festas» que abalou um quadro que considerava evidente. O que reconstruiu depois?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre as festas que abalou um quadro que considerava evidente. O que reconstruiu depois?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6121,7 +6121,7 @@
   },
   {
     "id": "pt:writing:jC206",
-    "prompt": "Entrada de diário: Escreva uma página de diário sobre o tema «o equilíbrio trabalho-vida». Volte a uma certeza abandonada e ao que a protegia.",
+    "prompt": "Entrada de diário: Escreva uma página de diário sobre o equilíbrio trabalho-vida. Volte a uma certeza abandonada e ao que a protegia.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6145,7 +6145,7 @@
   },
   {
     "id": "pt:writing:jC207",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o ambiente» em que o seu juízo dependia de um ponto cego. Como percebeu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o ambiente em que o seu juízo dependia de um ponto cego. Como percebeu?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6169,7 +6169,7 @@
   },
   {
     "id": "pt:writing:jC208",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «a alimentação» em que o seu juízo dependia de um ponto cego. Como percebeu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre a alimentação em que o seu juízo dependia de um ponto cego. Como percebeu?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6193,7 +6193,7 @@
   },
   {
     "id": "pt:writing:jC209",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «a política» que abalou um quadro que considerava evidente. O que reconstruiu depois?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre a política que abalou um quadro que considerava evidente. O que reconstruiu depois?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6217,7 +6217,7 @@
   },
   {
     "id": "pt:writing:jC210",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o trabalho» que abalou um quadro que considerava evidente. O que reconstruiu depois?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o trabalho que abalou um quadro que considerava evidente. O que reconstruiu depois?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6241,7 +6241,7 @@
   },
   {
     "id": "pt:writing:jC211",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o cinema» em que o seu juízo dependia de um ponto cego. Como percebeu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o cinema em que o seu juízo dependia de um ponto cego. Como percebeu?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6265,7 +6265,7 @@
   },
   {
     "id": "pt:writing:jC212",
-    "prompt": "Entrada de diário: Conte uma experiência sobre o tema «o stress» em que o seu juízo dependia de um ponto cego. Como percebeu?",
+    "prompt": "Entrada de diário: Conte uma experiência sobre o stress em que o seu juízo dependia de um ponto cego. Como percebeu?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6289,7 +6289,7 @@
   },
   {
     "id": "pt:writing:jC213",
-    "prompt": "Entrada de diário: Analise a transformação do tema «a saúde» e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Entrada de diário: Analise a transformação da saúde e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6313,7 +6313,7 @@
   },
   {
     "id": "pt:writing:jC214",
-    "prompt": "Entrada de diário: Descreva os paradoxos do tema «o tempo» na sua sociedade. Como coexistem sem se resolverem?",
+    "prompt": "Entrada de diário: Descreva os paradoxos do tempo na sua sociedade. Como coexistem sem se resolverem?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6337,7 +6337,7 @@
   },
   {
     "id": "pt:writing:jC215",
-    "prompt": "Entrada de diário: Descreva os paradoxos do tema «a televisão» na sua sociedade. Como coexistem sem se resolverem?",
+    "prompt": "Entrada de diário: Descreva os paradoxos da televisão na sua sociedade. Como coexistem sem se resolverem?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6361,7 +6361,7 @@
   },
   {
     "id": "pt:writing:jC216",
-    "prompt": "Entrada de diário: Analise a transformação do tema «a aldeia» e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Entrada de diário: Analise a transformação da aldeia e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6385,7 +6385,7 @@
   },
   {
     "id": "pt:writing:jC217",
-    "prompt": "Entrada de diário: Analise a transformação do tema «a música» e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Entrada de diário: Analise a transformação da música e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6409,7 +6409,7 @@
   },
   {
     "id": "pt:writing:jC218",
-    "prompt": "Entrada de diário: Analise a transformação do tema «o sono» e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
+    "prompt": "Entrada de diário: Analise a transformação do sono e mostre que fenómenos ficam invisíveis para as categorias disponíveis.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6433,7 +6433,7 @@
   },
   {
     "id": "pt:writing:jC219",
-    "prompt": "Entrada de diário: Descreva os paradoxos do tema «o desporto» na sua sociedade. Como coexistem sem se resolverem?",
+    "prompt": "Entrada de diário: Descreva os paradoxos do desporto na sua sociedade. Como coexistem sem se resolverem?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6457,7 +6457,7 @@
   },
   {
     "id": "pt:writing:jC220",
-    "prompt": "Entrada de diário: Descreva os paradoxos do tema «a amizade» na sua sociedade. Como coexistem sem se resolverem?",
+    "prompt": "Entrada de diário: Descreva os paradoxos da amizade na sua sociedade. Como coexistem sem se resolverem?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6481,7 +6481,7 @@
   },
   {
     "id": "pt:writing:jC221",
-    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «a habitação» oculta um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que a sua disputa sobre a habitação oculta um conflito de valores irreconciliável. Não o resolva.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "pt:writing:jC222",
-    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «as redes sociais» oculta um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que a sua disputa sobre as redes sociais oculta um conflito de valores irreconciliável. Não o resolva.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6529,7 +6529,7 @@
   },
   {
     "id": "pt:writing:jC223",
-    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «o tempo livre» oculta um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tempo livre oculta um conflito de valores irreconciliável. Não o resolva.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6553,7 +6553,7 @@
   },
   {
     "id": "pt:writing:jC224",
-    "prompt": "Entrada de diário: Formule cinco conjeturas sobre o tema «a saúde». Qual seria mais fecunda para a investigação e porquê?",
+    "prompt": "Entrada de diário: Formule cinco conjeturas sobre a saúde. Qual seria mais fecunda para a investigação e porquê?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6570,14 +6570,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Em profundidade, sobre «a saúde»: Que ideias tem?",
-      "No seu diário: Em profundidade, sobre «a saúde»: Que ideia é mais prática?",
-      "No seu diário: Em profundidade, sobre «a saúde»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jC225",
-    "prompt": "Entrada de diário: Formule cinco conjeturas sobre o tema «a aldeia». Qual seria mais fecunda para a investigação e porquê?",
+    "prompt": "Entrada de diário: Formule cinco conjeturas sobre a aldeia. Qual seria mais fecunda para a investigação e porquê?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6601,7 +6601,7 @@
   },
   {
     "id": "pt:writing:jC226",
-    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que a sua disputa sobre o tema «a tradição» oculta um conflito de valores irreconciliável. Não o resolva.",
+    "prompt": "Entrada de diário: Escreva uma cena em que duas personagens descobrem que a sua disputa sobre a tradição oculta um conflito de valores irreconciliável. Não o resolva.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6625,7 +6625,7 @@
   },
   {
     "id": "pt:writing:jC227",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «as viagens» e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
+    "prompt": "Entrada de diário: Explique os mecanismos das viagens e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6649,7 +6649,7 @@
   },
   {
     "id": "pt:writing:jC228",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «a cultura» e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
+    "prompt": "Entrada de diário: Explique os mecanismos da cultura e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6673,7 +6673,7 @@
   },
   {
     "id": "pt:writing:jC229",
-    "prompt": "Entrada de diário: Formule cinco conjeturas sobre o tema «a música». Qual seria mais fecunda para a investigação e porquê?",
+    "prompt": "Entrada de diário: Formule cinco conjeturas sobre a música. Qual seria mais fecunda para a investigação e porquê?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6697,7 +6697,7 @@
   },
   {
     "id": "pt:writing:jC230",
-    "prompt": "Entrada de diário: Formule cinco conjeturas sobre o tema «o sono». Qual seria mais fecunda para a investigação e porquê?",
+    "prompt": "Entrada de diário: Formule cinco conjeturas sobre o sono. Qual seria mais fecunda para a investigação e porquê?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6714,14 +6714,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Em profundidade, sobre «o sono»: Que ideias tem?",
-      "No seu diário: Em profundidade, sobre «o sono»: Que ideia é mais prática?",
-      "No seu diário: Em profundidade, sobre «o sono»: Quem beneficia?"
+      "No seu diário: Que ideias tem?",
+      "No seu diário: Que ideia é mais prática?",
+      "No seu diário: Quem beneficia?"
     ]
   },
   {
     "id": "pt:writing:jC231",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «o voluntariado» e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
+    "prompt": "Entrada de diário: Explique os mecanismos do voluntariado e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6745,7 +6745,7 @@
   },
   {
     "id": "pt:writing:jC232",
-    "prompt": "Entrada de diário: Explique os mecanismos do tema «os amigos» e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
+    "prompt": "Entrada de diário: Explique os mecanismos dos amigos e os seus efeitos de retroação. Porque seria enganadora uma explicação linear?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6769,7 +6769,7 @@
   },
   {
     "id": "pt:writing:jC233",
-    "prompt": "Entrada de diário: Escreva a um amigo sobre o tema «a tecnologia». Torne compreensível como se deslocou uma convicção.",
+    "prompt": "Entrada de diário: Escreva a um amigo sobre a tecnologia. Torne compreensível como se deslocou uma convicção.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6793,7 +6793,7 @@
   },
   {
     "id": "pt:writing:jC234",
-    "prompt": "Entrada de diário: Elabore uma estratégia sobre o tema «o dinheiro». Que sacrifícios impõe e como justificá-los?",
+    "prompt": "Entrada de diário: Elabore uma estratégia sobre o dinheiro. Que sacrifícios impõe e como justificá-los?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6817,7 +6817,7 @@
   },
   {
     "id": "pt:writing:jC235",
-    "prompt": "Entrada de diário: Elabore uma estratégia sobre o tema «a internet». Que sacrifícios impõe e como justificá-los?",
+    "prompt": "Entrada de diário: Elabore uma estratégia sobre a internet. Que sacrifícios impõe e como justificá-los?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6841,7 +6841,7 @@
   },
   {
     "id": "pt:writing:jC236",
-    "prompt": "Entrada de diário: Escreva a um amigo sobre o tema «a roupa». Torne compreensível como se deslocou uma convicção.",
+    "prompt": "Entrada de diário: Escreva a um amigo sobre a roupa. Torne compreensível como se deslocou uma convicção.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6858,14 +6858,14 @@
       "Revi os tempos passados e presentes."
     ],
     "follow_ups": [
-      "No seu diário: Ao analisar «a roupa»: O que pensa sobre isto?",
-      "No seu diário: Ao analisar «a roupa»: O que vai propor?",
-      "No seu diário: Ao analisar «a roupa»: Que pergunta vai fazer?"
+      "No seu diário: O que pensa sobre isto?",
+      "No seu diário: O que vai propor?",
+      "No seu diário: Que pergunta vai fazer?"
     ]
   },
   {
     "id": "pt:writing:jC237",
-    "prompt": "Entrada de diário: Escreva a um amigo sobre o tema «a migração». Torne compreensível como se deslocou uma convicção.",
+    "prompt": "Entrada de diário: Escreva a um amigo sobre a migração. Torne compreensível como se deslocou uma convicção.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6889,7 +6889,7 @@
   },
   {
     "id": "pt:writing:jC238",
-    "prompt": "Entrada de diário: Escreva a um amigo sobre o tema «os estudos». Torne compreensível como se deslocou uma convicção.",
+    "prompt": "Entrada de diário: Escreva a um amigo sobre os estudos. Torne compreensível como se deslocou uma convicção.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6913,7 +6913,7 @@
   },
   {
     "id": "pt:writing:jC239",
-    "prompt": "Entrada de diário: Elabore uma estratégia sobre o tema «as compras». Que sacrifícios impõe e como justificá-los?",
+    "prompt": "Entrada de diário: Elabore uma estratégia sobre as compras. Que sacrifícios impõe e como justificá-los?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6937,7 +6937,7 @@
   },
   {
     "id": "pt:writing:jC240",
-    "prompt": "Entrada de diário: Elabore uma estratégia sobre o tema «a diversidade». Que sacrifícios impõe e como justificá-los?",
+    "prompt": "Entrada de diário: Elabore uma estratégia sobre a diversidade. Que sacrifícios impõe e como justificá-los?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6961,7 +6961,7 @@
   },
   {
     "id": "pt:writing:jC241",
-    "prompt": "Entrada de diário: Redija uma nota crítica sobre o tema «o tempo». Separe o estabelecido, o discutido e o principal indecidível.",
+    "prompt": "Entrada de diário: Redija uma nota crítica sobre o tempo. Separe o estabelecido, o discutido e o principal indecidível.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6985,7 +6985,7 @@
   },
   {
     "id": "pt:writing:jC242",
-    "prompt": "Entrada de diário: Redija uma nota crítica sobre o tema «a televisão». Separe o estabelecido, o discutido e o principal indecidível.",
+    "prompt": "Entrada de diário: Redija uma nota crítica sobre a televisão. Separe o estabelecido, o discutido e o principal indecidível.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7009,7 +7009,7 @@
   },
   {
     "id": "pt:writing:jC243",
-    "prompt": "Entrada de diário: Redija uma nota crítica sobre o tema «o desporto». Separe o estabelecido, o discutido e o principal indecidível.",
+    "prompt": "Entrada de diário: Redija uma nota crítica sobre o desporto. Separe o estabelecido, o discutido e o principal indecidível.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7033,7 +7033,7 @@
   },
   {
     "id": "pt:writing:jC244",
-    "prompt": "Entrada de diário: «as viagens»: emancipação ou nova forma de controlo? Desloque os termos do debate.",
+    "prompt": "Entrada de diário: as viagens: emancipação ou nova forma de controlo? Desloque os termos do debate.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7057,7 +7057,7 @@
   },
   {
     "id": "pt:writing:jC245",
-    "prompt": "Entrada de diário: «a cultura»: emancipação ou nova forma de controlo? Desloque os termos do debate.",
+    "prompt": "Entrada de diário: a cultura: emancipação ou nova forma de controlo? Desloque os termos do debate.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7081,7 +7081,7 @@
   },
   {
     "id": "pt:writing:jC246",
-    "prompt": "Entrada de diário: Redija uma nota crítica sobre o tema «a amizade». Separe o estabelecido, o discutido e o principal indecidível.",
+    "prompt": "Entrada de diário: Redija uma nota crítica sobre a amizade. Separe o estabelecido, o discutido e o principal indecidível.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7105,7 +7105,7 @@
   },
   {
     "id": "pt:writing:jC247",
-    "prompt": "Entrada de diário: Desenhe um quadro de avaliação sobre o tema «as férias». Justifique os critérios e delimite o seu alcance.",
+    "prompt": "Entrada de diário: Desenhe um quadro de avaliação sobre as férias. Justifique os critérios e delimite o seu alcance.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7129,7 +7129,7 @@
   },
   {
     "id": "pt:writing:jC248",
-    "prompt": "Entrada de diário: Desenhe um quadro de avaliação sobre o tema «as festas». Justifique os critérios e delimite o seu alcance.",
+    "prompt": "Entrada de diário: Desenhe um quadro de avaliação sobre as festas. Justifique os critérios e delimite o seu alcance.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7153,7 +7153,7 @@
   },
   {
     "id": "pt:writing:jC249",
-    "prompt": "Entrada de diário: «o voluntariado»: emancipação ou nova forma de controlo? Desloque os termos do debate.",
+    "prompt": "Entrada de diário: o voluntariado: emancipação ou nova forma de controlo? Desloque os termos do debate.",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7177,7 +7177,7 @@
   },
   {
     "id": "pt:writing:jC250",
-    "prompt": "Entrada de diário: «os amigos»: emancipação ou nova forma de controlo? Desloque os termos do debate.",
+    "prompt": "Entrada de diário: os amigos: emancipação ou nova forma de controlo? Desloque os termos do debate.",
     "level": "C2",
     "curated": true,
     "track": "journal",

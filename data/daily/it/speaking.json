@@ -1,7 +1,7 @@
 [
   {
     "id": "it:speaking:c1",
-    "prompt": "Presentati: di' il tuo nome, da dove vieni e cosa ti piace fare nel tempo libero. Può dirmi di più?",
+    "prompt": "Presentati: di' il tuo nome, da dove vieni e cosa ti piace fare nel tempo libero. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -17,7 +17,7 @@
   },
   {
     "id": "it:speaking:c2",
-    "prompt": "Descrivi cosa vedi intorno a te in questo momento usando parole semplici. Può dirmi di più?",
+    "prompt": "Descrivi cosa vedi intorno a te in questo momento usando parole semplici. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -135,7 +135,7 @@
   },
   {
     "id": "it:speaking:c9",
-    "prompt": "Presentati: di' il tuo nome, la città dove vivi, cosa fai e un'attività che ti piace. Può dirmi di più?",
+    "prompt": "Presentati: di' il tuo nome, la città dove vivi, cosa fai e un'attività che ti piace. Puoi dirmi di più?",
     "topic": "presentazioni",
     "level": "A1",
     "curated": true,
@@ -152,7 +152,7 @@
   },
   {
     "id": "it:speaking:c10",
-    "prompt": "Nomina cinque oggetti che hai in soggiorno e di' di che colore sono. Può dirmi di più?",
+    "prompt": "Nomina cinque oggetti che hai in soggiorno e di' di che colore sono. Puoi dirmi di più?",
     "topic": "casa",
     "level": "A1",
     "curated": true,
@@ -220,7 +220,7 @@
   },
   {
     "id": "it:speaking:c14",
-    "prompt": "Sei al bar. Ordina un caffè e un panino, poi chiedi quanto costano. Può dirmi di più?",
+    "prompt": "Sei al bar. Ordina un caffè e un panino, poi chiedi quanto costano. Puoi dirmi di più?",
     "topic": "al bar",
     "level": "A1",
     "curated": true,
@@ -254,7 +254,7 @@
   },
   {
     "id": "it:speaking:c16",
-    "prompt": "Di' i numeri da 1 a 10, poi il prezzo di tre cose che hai comprato questa settimana. Può dirmi di più?",
+    "prompt": "Di' i numeri da 1 a 10, poi il prezzo di tre cose che hai comprato questa settimana. Puoi dirmi di più?",
     "topic": "i numeri",
     "level": "A1",
     "curated": true,
@@ -1166,7 +1166,7 @@
   },
   {
     "id": "it:speaking:c41",
-    "prompt": "Sei in un negozio. Vuoi comprare un regalo per un amico. Saluta il commerciante, di' cosa cerchi e chiedi il prezzo. Può dirmi di più?",
+    "prompt": "Sei in un negozio. Vuoi comprare un regalo per un amico. Saluta il commerciante, di' cosa cerchi e chiedi il prezzo. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1503,7 +1503,7 @@
   },
   {
     "id": "it:speaking:c53",
-    "prompt": "Descrivi la tua camera: nomina cinque oggetti e di' dove sono. Può dirmi di più?",
+    "prompt": "Descrivi la tua camera: nomina cinque oggetti e di' dove sono. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1535,7 +1535,7 @@
   },
   {
     "id": "it:speaking:c55",
-    "prompt": "Sei in farmacia. Chiedi qualcosa per il mal di testa e quanto costa. Può dirmi di più?",
+    "prompt": "Sei in farmacia. Chiedi qualcosa per il mal di testa e quanto costa. Puoi dirmi di più?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3066,8 +3066,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa fai per primo con la routine del mattino?",
-      "Perché è importante per te parlare di questo tema: la routine del mattino?",
-      "Che cosa cambieresti parlando della routine del mattino?"
+      "La routine del mattino?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3084,7 +3084,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi alle vacanze?",
-      "Che cosa cambieresti parlando delle vacanze?",
+      "Che cosa cambieresti?",
       "Quale ricordo hai legato alle vacanze?"
     ]
   },
@@ -3101,9 +3101,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa pensi parlando della città?",
-      "Quale esempio fai parlando della città?",
-      "Che cosa cambieresti parlando della città?"
+      "Che cosa pensi?",
+      "Quale esempio fai?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3121,7 +3121,7 @@
     "follow_ups": [
       "Cosa è successo con il piatto preferito?",
       "Come ti sei sentito con il piatto preferito?",
-      "Perché è importante per te parlare di questo tema: il piatto preferito?"
+      "Il piatto preferito?"
     ]
   },
   {
@@ -3137,9 +3137,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale consiglio daresti parlando del film?",
+      "Quale consiglio daresti?",
       "Perché questo consiglio è utile quando parli del film?",
-      "Quale esempio consiglieresti parlando del film?"
+      "Quale esempio consiglieresti?"
     ]
   },
   {
@@ -3156,8 +3156,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa fai per primo con un posto da visitare?",
-      "Perché è importante per te parlare di questo tema: un posto da visitare?",
-      "Che cosa cambieresti parlando di un posto da visitare?"
+      "Un posto da visitare?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3174,7 +3174,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi al quartiere?",
-      "Che cosa cambieresti parlando del quartiere?",
+      "Che cosa cambieresti?",
       "Quale ricordo hai legato al quartiere?"
     ]
   },
@@ -3191,9 +3191,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa pensi parlando della giornata tipica?",
-      "Quale esempio fai parlando della giornata tipica?",
-      "Che cosa cambieresti parlando della giornata tipica?"
+      "Che cosa pensi?",
+      "Quale esempio fai?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3211,7 +3211,7 @@
     "follow_ups": [
       "Cosa è successo con gli amici?",
       "Come ti sei sentito con gli amici?",
-      "Perché è importante per te parlare di questo tema: gli amici?"
+      "Gli amici?"
     ]
   },
   {
@@ -3227,9 +3227,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale consiglio daresti parlando della festa di famiglia?",
+      "Quale consiglio daresti?",
       "Perché questo consiglio è utile quando parli della festa di famiglia?",
-      "Quale esempio consiglieresti parlando della festa di famiglia?"
+      "Quale esempio consiglieresti?"
     ]
   },
   {
@@ -3246,8 +3246,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa fai per primo con la spesa?",
-      "Perché è importante per te parlare di questo tema: la spesa?",
-      "Che cosa cambieresti parlando della spesa?"
+      "La spesa?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3264,7 +3264,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi al tempo?",
-      "Che cosa cambieresti parlando del tempo?",
+      "Che cosa cambieresti?",
       "Quale ricordo hai legato al tempo?"
     ]
   },
@@ -3281,9 +3281,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa pensi parlando dello sport?",
-      "Quale esempio fai parlando dello sport?",
-      "Che cosa cambieresti parlando dello sport?"
+      "Che cosa pensi?",
+      "Quale esempio fai?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3301,7 +3301,7 @@
     "follow_ups": [
       "Cosa è successo con la musica?",
       "Come ti sei sentito con la musica?",
-      "Perché è importante per te parlare di questo tema: la musica?"
+      "La musica?"
     ]
   },
   {
@@ -3317,9 +3317,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale consiglio daresti parlando della lettura?",
+      "Quale consiglio daresti?",
       "Perché questo consiglio è utile quando parli della lettura?",
-      "Quale esempio consiglieresti parlando della lettura?"
+      "Quale esempio consiglieresti?"
     ]
   },
   {
@@ -3336,8 +3336,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa fai per primo con il volontariato?",
-      "Perché è importante per te parlare di questo tema: il volontariato?",
-      "Che cosa cambieresti parlando del volontariato?"
+      "Il volontariato?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3354,7 +3354,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi ai mezzi pubblici?",
-      "Che cosa cambieresti parlando dei mezzi pubblici?",
+      "Che cosa cambieresti?",
       "Quale ricordo hai legato ai mezzi pubblici?"
     ]
   },
@@ -3371,9 +3371,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa pensi parlando delle abitudini sane?",
-      "Quale esempio fai parlando delle abitudini sane?",
-      "Che cosa cambieresti parlando delle abitudini sane?"
+      "Che cosa pensi?",
+      "Quale esempio fai?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3391,7 +3391,7 @@
     "follow_ups": [
       "Cosa è successo con la raccolta differenziata?",
       "Come ti sei sentito con la raccolta differenziata?",
-      "Perché è importante per te parlare di questo tema: la raccolta differenziata?"
+      "La raccolta differenziata?"
     ]
   },
   {
@@ -3407,9 +3407,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale consiglio daresti parlando di internet?",
+      "Quale consiglio daresti?",
       "Perché questo consiglio è utile quando parli di internet?",
-      "Quale esempio consiglieresti parlando di internet?"
+      "Quale esempio consiglieresti?"
     ]
   },
   {
@@ -3426,8 +3426,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa fai per primo con i soldi per le piccole spese?",
-      "Perché è importante per te parlare di questo tema: i soldi per le piccole spese?",
-      "Che cosa cambieresti parlando dei soldi per le piccole spese?"
+      "I soldi per le piccole spese?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3444,7 +3444,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi alla casa?",
-      "Che cosa cambieresti parlando della casa?",
+      "Che cosa cambieresti?",
       "Quale ricordo hai legato alla casa?"
     ]
   },
@@ -3461,9 +3461,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa pensi parlando dei vicini?",
-      "Quale esempio fai parlando dei vicini?",
-      "Che cosa cambieresti parlando dei vicini?"
+      "Che cosa pensi?",
+      "Quale esempio fai?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3481,7 +3481,7 @@
     "follow_ups": [
       "Cosa è successo con un ricordo d’infanzia?",
       "Come ti sei sentito con un ricordo d’infanzia?",
-      "Perché è importante per te parlare di questo tema: un ricordo d’infanzia?"
+      "Un ricordo d’infanzia?"
     ]
   },
   {
@@ -3497,9 +3497,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale consiglio daresti parlando dei progetti futuri?",
+      "Quale consiglio daresti?",
       "Perché questo consiglio è utile quando parli dei progetti futuri?",
-      "Quale esempio consiglieresti parlando dei progetti futuri?"
+      "Quale esempio consiglieresti?"
     ]
   },
   {
@@ -3516,8 +3516,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa fai per primo con le regole al lavoro o in formazione?",
-      "Perché è importante per te parlare di questo tema: le regole al lavoro o in formazione?",
-      "Che cosa cambieresti parlando delle regole al lavoro o in formazione?"
+      "Le regole al lavoro o in formazione?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3534,7 +3534,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi alla celebrazione?",
-      "Che cosa cambieresti parlando della celebrazione?",
+      "Che cosa cambieresti?",
       "Quale ricordo hai legato alla celebrazione?"
     ]
   },
@@ -3551,9 +3551,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa pensi parlando della cucina?",
-      "Quale esempio fai parlando della cucina?",
-      "Che cosa cambieresti parlando della cucina?"
+      "Che cosa pensi?",
+      "Quale esempio fai?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3571,7 +3571,7 @@
     "follow_ups": [
       "Cosa è successo con l’esercizio fisico?",
       "Come ti sei sentito con l’esercizio fisico?",
-      "Perché è importante per te parlare di questo tema: l’esercizio fisico?"
+      "L’esercizio fisico?"
     ]
   },
   {
@@ -3587,9 +3587,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale consiglio daresti parlando del passatempo?",
+      "Quale consiglio daresti?",
       "Perché questo consiglio è utile quando parli del passatempo?",
-      "Quale esempio consiglieresti parlando del passatempo?"
+      "Quale esempio consiglieresti?"
     ]
   },
   {
@@ -3606,8 +3606,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa fai per primo con aiutare gli altri?",
-      "Perché è importante per te parlare di questo tema: aiutare gli altri?",
-      "Che cosa cambieresti parlando di aiutare gli altri?"
+      "Aiutare gli altri?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3624,7 +3624,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi alla scelta difficile?",
-      "Che cosa cambieresti parlando della scelta difficile?",
+      "Che cosa cambieresti?",
       "Quale ricordo hai legato alla scelta difficile?"
     ]
   },
@@ -3641,9 +3641,9 @@
     "prep_seconds": 20,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa pensi parlando della tecnologia?",
-      "Quale esempio fai parlando della tecnologia?",
-      "Che cosa cambieresti parlando della tecnologia?"
+      "Che cosa pensi?",
+      "Quale esempio fai?",
+      "Che cosa cambieresti?"
     ]
   },
   {
@@ -3658,9 +3658,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale idea sceglieresti per prima parlando della routine del mattino?",
-      "Perché questa idea è la migliore parlando della routine del mattino?",
-      "Quale idea è più difficile da realizzare parlando della routine del mattino?"
+      "Quale idea sceglieresti per prima?",
+      "Perché questa idea è la migliore?",
+      "Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -3675,9 +3675,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qual è la ragione più importante parlando delle vacanze?",
-      "Quale altra ragione conta parlando delle vacanze?",
-      "Quale ragione è più debole parlando delle vacanze?"
+      "Qual è la ragione più importante?",
+      "Quale altra ragione conta?",
+      "Quale ragione è più debole?"
     ]
   },
   {
@@ -3692,9 +3692,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa è importante per te parlando della città?",
-      "Che cosa cambia di più parlando della città?",
-      "Quale dettaglio vuoi raccontare parlando della città?"
+      "Che cosa è importante per te?",
+      "Che cosa cambia di più?",
+      "Quale dettaglio vuoi raccontare?"
     ]
   },
   {
@@ -3726,9 +3726,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa pensi parlando del film?",
-      "Quale argomento sostiene la tua idea parlando del film?",
-      "Quale argomento contrario è più forte parlando del film?"
+      "Cosa pensi?",
+      "Quale argomento sostiene la tua idea?",
+      "Quale argomento contrario è più forte?"
     ]
   },
   {
@@ -3743,8 +3743,8 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa è successo nella tua storia parlando di un posto da visitare?",
-      "Come ti sei sentito durante questa storia parlando di un posto da visitare?",
+      "Cosa è successo nella tua storia?",
+      "Come ti sei sentito durante questa storia?",
       "Cosa diresti a un amico di questa esperienza con un posto da visitare?"
     ]
   },
@@ -3760,9 +3760,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa diresti per primo parlando del quartiere?",
-      "Come risponderesti a una domanda parlando del quartiere?",
-      "Quale domanda faresti tu parlando del quartiere?"
+      "Cosa diresti per primo?",
+      "Come risponderesti a una domanda?",
+      "Quale domanda faresti tu?"
     ]
   },
   {
@@ -3779,7 +3779,7 @@
     "follow_ups": [
       "Cosa faresti per primo con la giornata tipica?",
       "Perché questa soluzione per la giornata tipica funzionerebbe?",
-      "Quale difficoltà resta parlando della giornata tipica?"
+      "Quale difficoltà resta?"
     ]
   },
   {
@@ -3794,9 +3794,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale domanda faresti parlando degli amici?",
-      "Quale risposta ti sorprende parlando degli amici?",
-      "Quale altra domanda è importante parlando degli amici?"
+      "Quale domanda faresti?",
+      "Quale risposta ti sorprende?",
+      "Quale altra domanda è importante?"
     ]
   },
   {
@@ -3828,9 +3828,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qual è il primo punto della tua presentazione parlando della spesa?",
-      "Qual è il secondo punto parlando della spesa?",
-      "Qual è il terzo punto parlando della spesa?"
+      "Qual è il primo punto della tua presentazione?",
+      "Qual è il secondo punto?",
+      "Qual è il terzo punto?"
     ]
   },
   {
@@ -3845,9 +3845,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale cosa importante scegli parlando del tempo?",
-      "Perché questa cosa conta di più parlando del tempo?",
-      "Quale altra cosa è importante parlando del tempo?"
+      "Quale cosa importante scegli?",
+      "Perché questa cosa conta di più?",
+      "Quale altra cosa è importante?"
     ]
   },
   {
@@ -3862,9 +3862,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale idea sceglieresti per prima parlando dello sport?",
-      "Perché questa idea è la migliore parlando dello sport?",
-      "Quale idea è più difficile da realizzare parlando dello sport?"
+      "Quale idea sceglieresti per prima?",
+      "Perché questa idea è la migliore?",
+      "Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -3879,9 +3879,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qual è la ragione più importante parlando della musica?",
-      "Quale altra ragione conta parlando della musica?",
-      "Quale ragione è più debole parlando della musica?"
+      "Qual è la ragione più importante?",
+      "Quale altra ragione conta?",
+      "Quale ragione è più debole?"
     ]
   },
   {
@@ -3896,9 +3896,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa è importante per te parlando della lettura?",
-      "Che cosa cambia di più parlando della lettura?",
-      "Quale dettaglio vuoi raccontare parlando della lettura?"
+      "Che cosa è importante per te?",
+      "Che cosa cambia di più?",
+      "Quale dettaglio vuoi raccontare?"
     ]
   },
   {
@@ -3930,9 +3930,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa pensi parlando dei mezzi pubblici?",
-      "Quale argomento sostiene la tua idea parlando dei mezzi pubblici?",
-      "Quale argomento contrario è più forte parlando dei mezzi pubblici?"
+      "Cosa pensi?",
+      "Quale argomento sostiene la tua idea?",
+      "Quale argomento contrario è più forte?"
     ]
   },
   {
@@ -3947,8 +3947,8 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa è successo nella tua storia parlando delle abitudini sane?",
-      "Come ti sei sentito durante questa storia parlando delle abitudini sane?",
+      "Cosa è successo nella tua storia?",
+      "Come ti sei sentito durante questa storia?",
       "Cosa diresti a un amico di questa esperienza con le abitudini sane?"
     ]
   },
@@ -3964,9 +3964,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa diresti per primo parlando della raccolta differenziata?",
-      "Come risponderesti a una domanda parlando della raccolta differenziata?",
-      "Quale domanda faresti tu parlando della raccolta differenziata?"
+      "Cosa diresti per primo?",
+      "Come risponderesti a una domanda?",
+      "Quale domanda faresti tu?"
     ]
   },
   {
@@ -3983,7 +3983,7 @@
     "follow_ups": [
       "Cosa faresti per primo con internet?",
       "Perché questa soluzione per internet funzionerebbe?",
-      "Quale difficoltà resta parlando di internet?"
+      "Quale difficoltà resta?"
     ]
   },
   {
@@ -3998,9 +3998,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale domanda faresti parlando dei soldi per le piccole spese?",
-      "Quale risposta ti sorprende parlando dei soldi per le piccole spese?",
-      "Quale altra domanda è importante parlando dei soldi per le piccole spese?"
+      "Quale domanda faresti?",
+      "Quale risposta ti sorprende?",
+      "Quale altra domanda è importante?"
     ]
   },
   {
@@ -4032,9 +4032,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qual è il primo punto della tua presentazione parlando dei vicini?",
-      "Qual è il secondo punto parlando dei vicini?",
-      "Qual è il terzo punto parlando dei vicini?"
+      "Qual è il primo punto della tua presentazione?",
+      "Qual è il secondo punto?",
+      "Qual è il terzo punto?"
     ]
   },
   {
@@ -4049,9 +4049,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale cosa importante scegli parlando di un ricordo d’infanzia?",
-      "Perché questa cosa conta di più parlando di un ricordo d’infanzia?",
-      "Quale altra cosa è importante parlando di un ricordo d’infanzia?"
+      "Quale cosa importante scegli?",
+      "Perché questa cosa conta di più?",
+      "Quale altra cosa è importante?"
     ]
   },
   {
@@ -4066,9 +4066,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale idea sceglieresti per prima parlando dei progetti futuri?",
-      "Perché questa idea è la migliore parlando dei progetti futuri?",
-      "Quale idea è più difficile da realizzare parlando dei progetti futuri?"
+      "Quale idea sceglieresti per prima?",
+      "Perché questa idea è la migliore?",
+      "Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -4083,9 +4083,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qual è la ragione più importante parlando delle regole al lavoro o in formazione?",
-      "Quale altra ragione conta parlando delle regole al lavoro o in formazione?",
-      "Quale ragione è più debole parlando delle regole al lavoro o in formazione?"
+      "Qual è la ragione più importante?",
+      "Quale altra ragione conta?",
+      "Quale ragione è più debole?"
     ]
   },
   {
@@ -4100,9 +4100,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa è importante per te parlando della celebrazione?",
-      "Che cosa cambia di più parlando della celebrazione?",
-      "Quale dettaglio vuoi raccontare parlando della celebrazione?"
+      "Che cosa è importante per te?",
+      "Che cosa cambia di più?",
+      "Quale dettaglio vuoi raccontare?"
     ]
   },
   {
@@ -4134,9 +4134,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa pensi parlando dell’esercizio fisico?",
-      "Quale argomento sostiene la tua idea parlando dell’esercizio fisico?",
-      "Quale argomento contrario è più forte parlando dell’esercizio fisico?"
+      "Cosa pensi?",
+      "Quale argomento sostiene la tua idea?",
+      "Quale argomento contrario è più forte?"
     ]
   },
   {
@@ -4151,8 +4151,8 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa è successo nella tua storia parlando del passatempo?",
-      "Come ti sei sentito durante questa storia parlando del passatempo?",
+      "Cosa è successo nella tua storia?",
+      "Come ti sei sentito durante questa storia?",
       "Cosa diresti a un amico di questa esperienza con il passatempo?"
     ]
   },
@@ -4168,9 +4168,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Cosa diresti per primo parlando di aiutare gli altri?",
-      "Come risponderesti a una domanda parlando di aiutare gli altri?",
-      "Quale domanda faresti tu parlando di aiutare gli altri?"
+      "Cosa diresti per primo?",
+      "Come risponderesti a una domanda?",
+      "Quale domanda faresti tu?"
     ]
   },
   {
@@ -4187,7 +4187,7 @@
     "follow_ups": [
       "Cosa faresti per primo con la scelta difficile?",
       "Perché questa soluzione per la scelta difficile funzionerebbe?",
-      "Quale difficoltà resta parlando della scelta difficile?"
+      "Quale difficoltà resta?"
     ]
   },
   {
@@ -4202,9 +4202,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale domanda faresti parlando della tecnologia?",
-      "Quale risposta ti sorprende parlando della tecnologia?",
-      "Quale altra domanda è importante parlando della tecnologia?"
+      "Quale domanda faresti?",
+      "Quale risposta ti sorprende?",
+      "Quale altra domanda è importante?"
     ]
   },
   {
@@ -4236,9 +4236,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qual è il primo punto della tua presentazione parlando dei viaggi?",
-      "Qual è il secondo punto parlando dei viaggi?",
-      "Qual è il terzo punto parlando dei viaggi?"
+      "Qual è il primo punto della tua presentazione?",
+      "Qual è il secondo punto?",
+      "Qual è il terzo punto?"
     ]
   },
   {
@@ -4253,9 +4253,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale cosa importante scegli parlando del cibo di strada?",
-      "Perché questa cosa conta di più parlando del cibo di strada?",
-      "Quale altra cosa è importante parlando del cibo di strada?"
+      "Quale cosa importante scegli?",
+      "Perché questa cosa conta di più?",
+      "Quale altra cosa è importante?"
     ]
   },
   {
@@ -4270,9 +4270,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Quale idea sceglieresti per prima parlando degli animali?",
-      "Perché questa idea è la migliore parlando degli animali?",
-      "Quale idea è più difficile da realizzare parlando degli animali?"
+      "Quale idea sceglieresti per prima?",
+      "Perché questa idea è la migliore?",
+      "Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -4287,9 +4287,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Qual è la ragione più importante parlando delle stagioni?",
-      "Quale altra ragione conta parlando delle stagioni?",
-      "Quale ragione è più debole parlando delle stagioni?"
+      "Qual è la ragione più importante?",
+      "Quale altra ragione conta?",
+      "Quale ragione è più debole?"
     ]
   },
   {
@@ -4304,9 +4304,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Che cosa è importante per te parlando degli studi?",
-      "Che cosa cambia di più parlando degli studi?",
-      "Quale dettaglio vuoi raccontare parlando degli studi?"
+      "Che cosa è importante per te?",
+      "Che cosa cambia di più?",
+      "Quale dettaglio vuoi raccontare?"
     ]
   },
   {
@@ -4323,7 +4323,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Che ruolo ha nella tua vita parlare della vita professionale?",
-      "Perché è importante per te parlando della vita professionale?",
+      "Perché è importante per te?",
       "Come è cambiato il tuo rapporto con la vita professionale?"
     ]
   },
@@ -4341,8 +4341,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Cosa hai imparato dalla tua esperienza con gli studi universitari?",
-      "Quale episodio ricordi meglio parlando degli studi universitari?",
-      "Come useresti questa esperienza parlando degli studi universitari?"
+      "Quale episodio ricordi meglio?",
+      "Come useresti questa esperienza?"
     ]
   },
   {
@@ -4358,9 +4358,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai parlando della salute quotidiana?",
-      "Perché questo esempio sostiene la tua opinione parlando della salute quotidiana?",
-      "Quale obiezione consideri parlando della salute quotidiana?"
+      "Quale esempio fai?",
+      "Perché questo esempio sostiene la tua opinione?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -4376,9 +4376,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Perché se ne parla più di prima parlando dell’alimentazione?",
-      "Quale effetto positivo vedi parlando dell’alimentazione?",
-      "Quale rischio vedi parlando dell’alimentazione?"
+      "Perché se ne parla più di prima?",
+      "Quale effetto positivo vedi?",
+      "Quale rischio vedi?"
     ]
   },
   {
@@ -4394,9 +4394,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale primo consiglio daresti parlando dello sport e la salute?",
-      "Quale errore evitare parlando dello sport e la salute?",
-      "Come capiresti che il consiglio funziona parlando dello sport e la salute?"
+      "Quale primo consiglio daresti?",
+      "Quale errore evitare?",
+      "Come capiresti che il consiglio funziona?"
     ]
   },
   {
@@ -4413,7 +4413,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Che ruolo ha nella tua vita parlare dei viaggi?",
-      "Perché è importante per te parlando dei viaggi?",
+      "Perché è importante per te?",
       "Come è cambiato il tuo rapporto con i viaggi?"
     ]
   },
@@ -4431,8 +4431,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Cosa hai imparato dalla tua esperienza con il turismo?",
-      "Quale episodio ricordi meglio parlando del turismo?",
-      "Come useresti questa esperienza parlando del turismo?"
+      "Quale episodio ricordi meglio?",
+      "Come useresti questa esperienza?"
     ]
   },
   {
@@ -4448,9 +4448,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai parlando dell’ambiente?",
-      "Perché questo esempio sostiene la tua opinione parlando dell’ambiente?",
-      "Quale obiezione consideri parlando dell’ambiente?"
+      "Quale esempio fai?",
+      "Perché questo esempio sostiene la tua opinione?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -4466,9 +4466,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Perché se ne parla più di prima parlando della raccolta differenziata?",
-      "Quale effetto positivo vedi parlando della raccolta differenziata?",
-      "Quale rischio vedi parlando della raccolta differenziata?"
+      "Perché se ne parla più di prima?",
+      "Quale effetto positivo vedi?",
+      "Quale rischio vedi?"
     ]
   },
   {
@@ -4484,9 +4484,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale primo consiglio daresti parlando dei trasporti?",
-      "Quale errore evitare parlando dei trasporti?",
-      "Come capiresti che il consiglio funziona parlando dei trasporti?"
+      "Quale primo consiglio daresti?",
+      "Quale errore evitare?",
+      "Come capiresti che il consiglio funziona?"
     ]
   },
   {
@@ -4503,7 +4503,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Che ruolo ha nella tua vita parlare della tecnologia?",
-      "Perché è importante per te parlando della tecnologia?",
+      "Perché è importante per te?",
       "Come è cambiato il tuo rapporto con la tecnologia?"
     ]
   },
@@ -4521,8 +4521,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Cosa hai imparato dalla tua esperienza con i social network?",
-      "Quale episodio ricordi meglio parlando dei social network?",
-      "Come useresti questa esperienza parlando dei social network?"
+      "Quale episodio ricordi meglio?",
+      "Come useresti questa esperienza?"
     ]
   },
   {
@@ -4538,9 +4538,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai parlando della vita online?",
-      "Perché questo esempio sostiene la tua opinione parlando della vita online?",
-      "Quale obiezione consideri parlando della vita online?"
+      "Quale esempio fai?",
+      "Perché questo esempio sostiene la tua opinione?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -4556,9 +4556,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Perché se ne parla più di prima parlando dei media?",
-      "Quale effetto positivo vedi parlando dei media?",
-      "Quale rischio vedi parlando dei media?"
+      "Perché se ne parla più di prima?",
+      "Quale effetto positivo vedi?",
+      "Quale rischio vedi?"
     ]
   },
   {
@@ -4574,9 +4574,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale primo consiglio daresti parlando della cultura?",
-      "Quale errore evitare parlando della cultura?",
-      "Come capiresti che il consiglio funziona parlando della cultura?"
+      "Quale primo consiglio daresti?",
+      "Quale errore evitare?",
+      "Come capiresti che il consiglio funziona?"
     ]
   },
   {
@@ -4593,7 +4593,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Che ruolo ha nella tua vita parlare della musica?",
-      "Perché è importante per te parlando della musica?",
+      "Perché è importante per te?",
       "Come è cambiato il tuo rapporto con la musica?"
     ]
   },
@@ -4611,8 +4611,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Cosa hai imparato dalla tua esperienza con il cinema?",
-      "Quale episodio ricordi meglio parlando del cinema?",
-      "Come useresti questa esperienza parlando del cinema?"
+      "Quale episodio ricordi meglio?",
+      "Come useresti questa esperienza?"
     ]
   },
   {
@@ -4628,9 +4628,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai parlando della lettura?",
-      "Perché questo esempio sostiene la tua opinione parlando della lettura?",
-      "Quale obiezione consideri parlando della lettura?"
+      "Quale esempio fai?",
+      "Perché questo esempio sostiene la tua opinione?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -4646,9 +4646,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Perché se ne parla più di prima parlando delle attività del tempo libero?",
-      "Quale effetto positivo vedi parlando delle attività del tempo libero?",
-      "Quale rischio vedi parlando delle attività del tempo libero?"
+      "Perché se ne parla più di prima?",
+      "Quale effetto positivo vedi?",
+      "Quale rischio vedi?"
     ]
   },
   {
@@ -4664,9 +4664,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale primo consiglio daresti parlando del volontariato?",
-      "Quale errore evitare parlando del volontariato?",
-      "Come capiresti che il consiglio funziona parlando del volontariato?"
+      "Quale primo consiglio daresti?",
+      "Quale errore evitare?",
+      "Come capiresti che il consiglio funziona?"
     ]
   },
   {
@@ -4683,7 +4683,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Che ruolo ha nella tua vita parlare della vita associativa?",
-      "Perché è importante per te parlando della vita associativa?",
+      "Perché è importante per te?",
       "Come è cambiato il tuo rapporto con la vita associativa?"
     ]
   },
@@ -4701,8 +4701,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Cosa hai imparato dalla tua esperienza con la famiglia?",
-      "Quale episodio ricordi meglio parlando della famiglia?",
-      "Come useresti questa esperienza parlando della famiglia?"
+      "Quale episodio ricordi meglio?",
+      "Come useresti questa esperienza?"
     ]
   },
   {
@@ -4718,9 +4718,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai parlando degli amici?",
-      "Perché questo esempio sostiene la tua opinione parlando degli amici?",
-      "Quale obiezione consideri parlando degli amici?"
+      "Quale esempio fai?",
+      "Perché questo esempio sostiene la tua opinione?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -4736,9 +4736,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Perché se ne parla più di prima parlando della casa?",
-      "Quale effetto positivo vedi parlando della casa?",
-      "Quale rischio vedi parlando della casa?"
+      "Perché se ne parla più di prima?",
+      "Quale effetto positivo vedi?",
+      "Quale rischio vedi?"
     ]
   },
   {
@@ -4754,9 +4754,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale primo consiglio daresti parlando della città?",
-      "Quale errore evitare parlando della città?",
-      "Come capiresti che il consiglio funziona parlando della città?"
+      "Quale primo consiglio daresti?",
+      "Quale errore evitare?",
+      "Come capiresti che il consiglio funziona?"
     ]
   },
   {
@@ -4773,7 +4773,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Che ruolo ha nella tua vita parlare della campagna?",
-      "Perché è importante per te parlando della campagna?",
+      "Perché è importante per te?",
       "Come è cambiato il tuo rapporto con la campagna?"
     ]
   },
@@ -4791,8 +4791,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Cosa hai imparato dalla tua esperienza con i soldi?",
-      "Quale episodio ricordi meglio parlando dei soldi?",
-      "Come useresti questa esperienza parlando dei soldi?"
+      "Quale episodio ricordi meglio?",
+      "Come useresti questa esperienza?"
     ]
   },
   {
@@ -4808,9 +4808,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai parlando del lavoro?",
-      "Perché questo esempio sostiene la tua opinione parlando del lavoro?",
-      "Quale obiezione consideri parlando del lavoro?"
+      "Quale esempio fai?",
+      "Perché questo esempio sostiene la tua opinione?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -4826,9 +4826,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Perché se ne parla più di prima parlando della disoccupazione?",
-      "Quale effetto positivo vedi parlando della disoccupazione?",
-      "Quale rischio vedi parlando della disoccupazione?"
+      "Perché se ne parla più di prima?",
+      "Quale effetto positivo vedi?",
+      "Quale rischio vedi?"
     ]
   },
   {
@@ -4844,9 +4844,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale primo consiglio daresti parlando della formazione?",
-      "Quale errore evitare parlando della formazione?",
-      "Come capiresti che il consiglio funziona parlando della formazione?"
+      "Quale primo consiglio daresti?",
+      "Quale errore evitare?",
+      "Come capiresti che il consiglio funziona?"
     ]
   },
   {
@@ -4863,7 +4863,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Che ruolo ha nella tua vita parlare della scuola?",
-      "Perché è importante per te parlando della scuola?",
+      "Perché è importante per te?",
       "Come è cambiato il tuo rapporto con la scuola?"
     ]
   },
@@ -4881,8 +4881,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Cosa hai imparato dalla tua esperienza con le lingue?",
-      "Quale episodio ricordi meglio parlando delle lingue?",
-      "Come useresti questa esperienza parlando delle lingue?"
+      "Quale episodio ricordi meglio?",
+      "Come useresti questa esperienza?"
     ]
   },
   {
@@ -4898,9 +4898,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai parlando dell’immigrazione?",
-      "Perché questo esempio sostiene la tua opinione parlando dell’immigrazione?",
-      "Quale obiezione consideri parlando dell’immigrazione?"
+      "Quale esempio fai?",
+      "Perché questo esempio sostiene la tua opinione?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -4916,9 +4916,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Perché se ne parla più di prima parlando della diversità?",
-      "Quale effetto positivo vedi parlando della diversità?",
-      "Quale rischio vedi parlando della diversità?"
+      "Perché se ne parla più di prima?",
+      "Quale effetto positivo vedi?",
+      "Quale rischio vedi?"
     ]
   },
   {
@@ -4934,9 +4934,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale primo consiglio daresti parlando delle tradizioni?",
-      "Quale errore evitare parlando delle tradizioni?",
-      "Come capiresti che il consiglio funziona parlando delle tradizioni?"
+      "Quale primo consiglio daresti?",
+      "Quale errore evitare?",
+      "Come capiresti che il consiglio funziona?"
     ]
   },
   {
@@ -4953,7 +4953,7 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Che ruolo ha nella tua vita parlare delle feste?",
-      "Perché è importante per te parlando delle feste?",
+      "Perché è importante per te?",
       "Come è cambiato il tuo rapporto con le feste?"
     ]
   },
@@ -4971,8 +4971,8 @@
     "speak_seconds": 120,
     "follow_ups": [
       "Cosa hai imparato dalla tua esperienza con la gastronomia?",
-      "Quale episodio ricordi meglio parlando della gastronomia?",
-      "Come useresti questa esperienza parlando della gastronomia?"
+      "Quale episodio ricordi meglio?",
+      "Come useresti questa esperienza?"
     ]
   },
   {
@@ -4988,9 +4988,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai parlando del clima?",
-      "Perché questo esempio sostiene la tua opinione parlando del clima?",
-      "Quale obiezione consideri parlando del clima?"
+      "Quale esempio fai?",
+      "Perché questo esempio sostiene la tua opinione?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -5006,9 +5006,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Perché se ne parla più di prima parlando dell’energia?",
-      "Quale effetto positivo vedi parlando dell’energia?",
-      "Quale rischio vedi parlando dell’energia?"
+      "Perché se ne parla più di prima?",
+      "Quale effetto positivo vedi?",
+      "Quale rischio vedi?"
     ]
   },
   {
@@ -5023,9 +5023,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale idea su questo tema sceglieresti per prima: la vita professionale?",
-      "Perché questa idea è la più forte parlando della vita professionale?",
-      "Quale idea è più difficile da realizzare parlando della vita professionale?"
+      "La vita professionale?",
+      "Perché questa idea è la più forte?",
+      "Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -5040,9 +5040,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qual è la causa più importante parlando degli studi universitari?",
-      "Quale altra causa conta parlando degli studi universitari?",
-      "Quale causa è più debole parlando degli studi universitari?"
+      "Qual è la causa più importante?",
+      "Quale altra causa conta?",
+      "Quale causa è più debole?"
     ]
   },
   {
@@ -5058,8 +5058,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Che cosa è cambiato nel tuo rapporto con la salute quotidiana?",
-      "Quale aspetto conta di più per te parlando della salute quotidiana?",
-      "Quale esempio personale aggiungi parlando della salute quotidiana?"
+      "Quale aspetto conta di più per te?",
+      "Quale esempio personale aggiungi?"
     ]
   },
   {
@@ -5074,9 +5074,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale punto di vista preferisci parlando dell’alimentazione?",
-      "Perché ti convince di più parlando dell’alimentazione?",
-      "Qual è il limite dell’altro punto di vista parlando dell’alimentazione?"
+      "Quale punto di vista preferisci?",
+      "Perché ti convince di più?",
+      "Qual è il limite dell’altro punto di vista?"
     ]
   },
   {
@@ -5091,9 +5091,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Cosa pensi parlando dello sport e la salute?",
-      "Quale argomento sostiene la tua idea parlando dello sport e la salute?",
-      "Quale obiezione è più forte parlando dello sport e la salute?"
+      "Cosa pensi?",
+      "Quale argomento sostiene la tua idea?",
+      "Quale obiezione è più forte?"
     ]
   },
   {
@@ -5109,7 +5109,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa è successo nella tua esperienza con i viaggi?",
-      "Che cosa hai imparato parlando dei viaggi?",
+      "Che cosa hai imparato?",
       "Cosa diresti a chi vive un’esperienza simile con i viaggi?"
     ]
   },
@@ -5125,9 +5125,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Cosa diresti per primo parlando del turismo?",
-      "Come risponderesti a un’obiezione parlando del turismo?",
-      "Quale esempio useresti parlando del turismo?"
+      "Cosa diresti per primo?",
+      "Come risponderesti a un’obiezione?",
+      "Quale esempio useresti?"
     ]
   },
   {
@@ -5143,8 +5143,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa faresti per primo per migliorare l’ambiente?",
-      "Come misureresti il risultato parlando dell’ambiente?",
-      "Quale ostacolo prevedi parlando dell’ambiente?"
+      "Come misureresti il risultato?",
+      "Quale ostacolo prevedi?"
     ]
   },
   {
@@ -5159,9 +5159,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale domanda faresti parlando della raccolta differenziata?",
-      "Quale risposta ti sorprende parlando della raccolta differenziata?",
-      "Quale altra domanda è importante parlando della raccolta differenziata?"
+      "Quale domanda faresti?",
+      "Quale risposta ti sorprende?",
+      "Quale altra domanda è importante?"
     ]
   },
   {
@@ -5178,7 +5178,7 @@
     "follow_ups": [
       "Cosa farai per primo per i trasporti?",
       "Di cosa avrai bisogno per i trasporti?",
-      "Chi coinvolgerai parlando dei trasporti?"
+      "Chi coinvolgerai?"
     ]
   },
   {
@@ -5193,9 +5193,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qual è il tuo primo argomento parlando della tecnologia?",
-      "Qual è il secondo argomento parlando della tecnologia?",
-      "Qual è il terzo argomento parlando della tecnologia?"
+      "Qual è il tuo primo argomento?",
+      "Qual è il secondo argomento?",
+      "Qual è il terzo argomento?"
     ]
   },
   {
@@ -5210,9 +5210,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale problema scegli per primo parlando dei social network?",
-      "Perché è il più importante parlando dei social network?",
-      "Quale soluzione proponi parlando dei social network?"
+      "Quale problema scegli per primo?",
+      "Perché è il più importante?",
+      "Quale soluzione proponi?"
     ]
   },
   {
@@ -5227,9 +5227,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale idea su questo tema sceglieresti per prima: la vita online?",
-      "Perché questa idea è la più forte parlando della vita online?",
-      "Quale idea è più difficile da realizzare parlando della vita online?"
+      "La vita online?",
+      "Perché questa idea è la più forte?",
+      "Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -5244,9 +5244,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qual è la causa più importante parlando dei media?",
-      "Quale altra causa conta parlando dei media?",
-      "Quale causa è più debole parlando dei media?"
+      "Qual è la causa più importante?",
+      "Quale altra causa conta?",
+      "Quale causa è più debole?"
     ]
   },
   {
@@ -5262,8 +5262,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Che cosa è cambiato nel tuo rapporto con la cultura?",
-      "Quale aspetto conta di più per te parlando della cultura?",
-      "Quale esempio personale aggiungi parlando della cultura?"
+      "Quale aspetto conta di più per te?",
+      "Quale esempio personale aggiungi?"
     ]
   },
   {
@@ -5278,9 +5278,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale punto di vista preferisci parlando della musica?",
-      "Perché ti convince di più parlando della musica?",
-      "Qual è il limite dell’altro punto di vista parlando della musica?"
+      "Quale punto di vista preferisci?",
+      "Perché ti convince di più?",
+      "Qual è il limite dell’altro punto di vista?"
     ]
   },
   {
@@ -5295,9 +5295,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Cosa pensi parlando del cinema?",
-      "Quale argomento sostiene la tua idea parlando del cinema?",
-      "Quale obiezione è più forte parlando del cinema?"
+      "Cosa pensi?",
+      "Quale argomento sostiene la tua idea?",
+      "Quale obiezione è più forte?"
     ]
   },
   {
@@ -5313,7 +5313,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa è successo nella tua esperienza con la lettura?",
-      "Che cosa hai imparato parlando della lettura?",
+      "Che cosa hai imparato?",
       "Cosa diresti a chi vive un’esperienza simile con la lettura?"
     ]
   },
@@ -5329,9 +5329,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Cosa diresti per primo parlando delle attività del tempo libero?",
-      "Come risponderesti a un’obiezione parlando delle attività del tempo libero?",
-      "Quale esempio useresti parlando delle attività del tempo libero?"
+      "Cosa diresti per primo?",
+      "Come risponderesti a un’obiezione?",
+      "Quale esempio useresti?"
     ]
   },
   {
@@ -5347,8 +5347,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa faresti per primo per migliorare il volontariato?",
-      "Come misureresti il risultato parlando del volontariato?",
-      "Quale ostacolo prevedi parlando del volontariato?"
+      "Come misureresti il risultato?",
+      "Quale ostacolo prevedi?"
     ]
   },
   {
@@ -5363,9 +5363,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale domanda faresti parlando della vita associativa?",
-      "Quale risposta ti sorprende parlando della vita associativa?",
-      "Quale altra domanda è importante parlando della vita associativa?"
+      "Quale domanda faresti?",
+      "Quale risposta ti sorprende?",
+      "Quale altra domanda è importante?"
     ]
   },
   {
@@ -5382,7 +5382,7 @@
     "follow_ups": [
       "Cosa farai per primo per la famiglia?",
       "Di cosa avrai bisogno per la famiglia?",
-      "Chi coinvolgerai parlando della famiglia?"
+      "Chi coinvolgerai?"
     ]
   },
   {
@@ -5397,9 +5397,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qual è il tuo primo argomento parlando degli amici?",
-      "Qual è il secondo argomento parlando degli amici?",
-      "Qual è il terzo argomento parlando degli amici?"
+      "Qual è il tuo primo argomento?",
+      "Qual è il secondo argomento?",
+      "Qual è il terzo argomento?"
     ]
   },
   {
@@ -5414,9 +5414,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale problema scegli per primo parlando della casa?",
-      "Perché è il più importante parlando della casa?",
-      "Quale soluzione proponi parlando della casa?"
+      "Quale problema scegli per primo?",
+      "Perché è il più importante?",
+      "Quale soluzione proponi?"
     ]
   },
   {
@@ -5431,9 +5431,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale idea su questo tema sceglieresti per prima: la città?",
-      "Perché questa idea è la più forte parlando della città?",
-      "Quale idea è più difficile da realizzare parlando della città?"
+      "La città?",
+      "Perché questa idea è la più forte?",
+      "Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -5448,9 +5448,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qual è la causa più importante parlando della campagna?",
-      "Quale altra causa conta parlando della campagna?",
-      "Quale causa è più debole parlando della campagna?"
+      "Qual è la causa più importante?",
+      "Quale altra causa conta?",
+      "Quale causa è più debole?"
     ]
   },
   {
@@ -5466,8 +5466,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Che cosa è cambiato nel tuo rapporto con i soldi?",
-      "Quale aspetto conta di più per te parlando dei soldi?",
-      "Quale esempio personale aggiungi parlando dei soldi?"
+      "Quale aspetto conta di più per te?",
+      "Quale esempio personale aggiungi?"
     ]
   },
   {
@@ -5482,9 +5482,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale punto di vista preferisci parlando del lavoro?",
-      "Perché ti convince di più parlando del lavoro?",
-      "Qual è il limite dell’altro punto di vista parlando del lavoro?"
+      "Quale punto di vista preferisci?",
+      "Perché ti convince di più?",
+      "Qual è il limite dell’altro punto di vista?"
     ]
   },
   {
@@ -5499,9 +5499,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Cosa pensi parlando della disoccupazione?",
-      "Quale argomento sostiene la tua idea parlando della disoccupazione?",
-      "Quale obiezione è più forte parlando della disoccupazione?"
+      "Cosa pensi?",
+      "Quale argomento sostiene la tua idea?",
+      "Quale obiezione è più forte?"
     ]
   },
   {
@@ -5517,7 +5517,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa è successo nella tua esperienza con la formazione?",
-      "Che cosa hai imparato parlando della formazione?",
+      "Che cosa hai imparato?",
       "Cosa diresti a chi vive un’esperienza simile con la formazione?"
     ]
   },
@@ -5533,9 +5533,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Cosa diresti per primo parlando della scuola?",
-      "Come risponderesti a un’obiezione parlando della scuola?",
-      "Quale esempio useresti parlando della scuola?"
+      "Cosa diresti per primo?",
+      "Come risponderesti a un’obiezione?",
+      "Quale esempio useresti?"
     ]
   },
   {
@@ -5551,8 +5551,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa faresti per primo per migliorare le lingue?",
-      "Come misureresti il risultato parlando delle lingue?",
-      "Quale ostacolo prevedi parlando delle lingue?"
+      "Come misureresti il risultato?",
+      "Quale ostacolo prevedi?"
     ]
   },
   {
@@ -5567,9 +5567,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale domanda faresti parlando dell’immigrazione?",
-      "Quale risposta ti sorprende parlando dell’immigrazione?",
-      "Quale altra domanda è importante parlando dell’immigrazione?"
+      "Quale domanda faresti?",
+      "Quale risposta ti sorprende?",
+      "Quale altra domanda è importante?"
     ]
   },
   {
@@ -5586,7 +5586,7 @@
     "follow_ups": [
       "Cosa farai per primo per la diversità?",
       "Di cosa avrai bisogno per la diversità?",
-      "Chi coinvolgerai parlando della diversità?"
+      "Chi coinvolgerai?"
     ]
   },
   {
@@ -5601,9 +5601,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qual è il tuo primo argomento parlando delle tradizioni?",
-      "Qual è il secondo argomento parlando delle tradizioni?",
-      "Qual è il terzo argomento parlando delle tradizioni?"
+      "Qual è il tuo primo argomento?",
+      "Qual è il secondo argomento?",
+      "Qual è il terzo argomento?"
     ]
   },
   {
@@ -5618,9 +5618,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale problema scegli per primo parlando delle feste?",
-      "Perché è il più importante parlando delle feste?",
-      "Quale soluzione proponi parlando delle feste?"
+      "Quale problema scegli per primo?",
+      "Perché è il più importante?",
+      "Quale soluzione proponi?"
     ]
   },
   {
@@ -5635,9 +5635,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale idea su questo tema sceglieresti per prima: la gastronomia?",
-      "Perché questa idea è la più forte parlando della gastronomia?",
-      "Quale idea è più difficile da realizzare parlando della gastronomia?"
+      "La gastronomia?",
+      "Perché questa idea è la più forte?",
+      "Quale idea è più difficile da realizzare?"
     ]
   },
   {
@@ -5652,9 +5652,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Qual è la causa più importante parlando del clima?",
-      "Quale altra causa conta parlando del clima?",
-      "Quale causa è più debole parlando del clima?"
+      "Qual è la causa più importante?",
+      "Quale altra causa conta?",
+      "Quale causa è più debole?"
     ]
   },
   {
@@ -5670,8 +5670,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Che cosa è cambiato nel tuo rapporto con l’energia?",
-      "Quale aspetto conta di più per te parlando dell’energia?",
-      "Quale esempio personale aggiungi parlando dell’energia?"
+      "Quale aspetto conta di più per te?",
+      "Quale esempio personale aggiungi?"
     ]
   },
   {
@@ -5686,9 +5686,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale punto di vista preferisci parlando dell’inquinamento?",
-      "Perché ti convince di più parlando dell’inquinamento?",
-      "Qual è il limite dell’altro punto di vista parlando dell’inquinamento?"
+      "Quale punto di vista preferisci?",
+      "Perché ti convince di più?",
+      "Qual è il limite dell’altro punto di vista?"
     ]
   },
   {
@@ -5703,9 +5703,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Cosa pensi parlando della mobilità?",
-      "Quale argomento sostiene la tua idea parlando della mobilità?",
-      "Quale obiezione è più forte parlando della mobilità?"
+      "Cosa pensi?",
+      "Quale argomento sostiene la tua idea?",
+      "Quale obiezione è più forte?"
     ]
   },
   {
@@ -5721,7 +5721,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa è successo nella tua esperienza con il digitale?",
-      "Che cosa hai imparato parlando del digitale?",
+      "Che cosa hai imparato?",
       "Cosa diresti a chi vive un’esperienza simile con il digitale?"
     ]
   },
@@ -5737,9 +5737,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Cosa diresti per primo parlando della pubblicità?",
-      "Come risponderesti a un’obiezione parlando della pubblicità?",
-      "Quale esempio useresti parlando della pubblicità?"
+      "Cosa diresti per primo?",
+      "Come risponderesti a un’obiezione?",
+      "Quale esempio useresti?"
     ]
   },
   {
@@ -5755,8 +5755,8 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa faresti per primo per migliorare il consumo?",
-      "Come misureresti il risultato parlando del consumo?",
-      "Quale ostacolo prevedi parlando del consumo?"
+      "Come misureresti il risultato?",
+      "Quale ostacolo prevedi?"
     ]
   },
   {
@@ -5771,9 +5771,9 @@
     "prep_seconds": 60,
     "speak_seconds": 90,
     "follow_ups": [
-      "Quale domanda faresti parlando del tempo libero?",
-      "Quale risposta ti sorprende parlando del tempo libero?",
-      "Quale altra domanda è importante parlando del tempo libero?"
+      "Quale domanda faresti?",
+      "Quale risposta ti sorprende?",
+      "Quale altra domanda è importante?"
     ]
   },
   {
@@ -5789,9 +5789,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando della vita professionale?",
-      "Perché è importante oggi parlando della vita professionale?",
-      "Chi ne soffre di più parlando della vita professionale?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -5807,9 +5807,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando degli studi universitari?",
-      "Come la giustifichi parlando degli studi universitari?",
-      "Quale obiezione consideri parlando degli studi universitari?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -5825,9 +5825,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando della salute quotidiana?",
-      "Quale conseguenza è meno visibile parlando della salute quotidiana?",
-      "Chi paga il costo maggiore parlando della salute quotidiana?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -5843,9 +5843,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale approccio è più efficace parlando dell’alimentazione?",
-      "Quale approccio costa meno parlando dell’alimentazione?",
-      "Quale limite vedi nell’approccio scelto parlando dell’alimentazione?"
+      "Quale approccio è più efficace?",
+      "Quale approccio costa meno?",
+      "Quale limite vedi nell’approccio scelto?"
     ]
   },
   {
@@ -5861,9 +5861,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "A quali condizioni dare priorità parlando dello sport e la salute?",
-      "Chi dovrebbe decidere parlando dello sport e la salute?",
-      "Quale rischio accetti parlando dello sport e la salute?"
+      "A quali condizioni dare priorità?",
+      "Chi dovrebbe decidere?",
+      "Quale rischio accetti?"
     ]
   },
   {
@@ -5879,9 +5879,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando dei viaggi?",
-      "Perché è importante oggi parlando dei viaggi?",
-      "Chi ne soffre di più parlando dei viaggi?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -5897,9 +5897,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando del turismo?",
-      "Come la giustifichi parlando del turismo?",
-      "Quale obiezione consideri parlando del turismo?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -5915,9 +5915,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando dell’ambiente?",
-      "Quale conseguenza è meno visibile parlando dell’ambiente?",
-      "Chi paga il costo maggiore parlando dell’ambiente?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -5933,9 +5933,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale approccio è più efficace parlando della raccolta differenziata?",
-      "Quale approccio costa meno parlando della raccolta differenziata?",
-      "Quale limite vedi nell’approccio scelto parlando della raccolta differenziata?"
+      "Quale approccio è più efficace?",
+      "Quale approccio costa meno?",
+      "Quale limite vedi nell’approccio scelto?"
     ]
   },
   {
@@ -5951,9 +5951,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "A quali condizioni dare priorità parlando dei trasporti?",
-      "Chi dovrebbe decidere parlando dei trasporti?",
-      "Quale rischio accetti parlando dei trasporti?"
+      "A quali condizioni dare priorità?",
+      "Chi dovrebbe decidere?",
+      "Quale rischio accetti?"
     ]
   },
   {
@@ -5969,9 +5969,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando della tecnologia?",
-      "Perché è importante oggi parlando della tecnologia?",
-      "Chi ne soffre di più parlando della tecnologia?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -5987,9 +5987,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando dei social network?",
-      "Come la giustifichi parlando dei social network?",
-      "Quale obiezione consideri parlando dei social network?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -6005,9 +6005,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando della vita online?",
-      "Quale conseguenza è meno visibile parlando della vita online?",
-      "Chi paga il costo maggiore parlando della vita online?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -6023,9 +6023,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale approccio è più efficace parlando dei media?",
-      "Quale approccio costa meno parlando dei media?",
-      "Quale limite vedi nell’approccio scelto parlando dei media?"
+      "Quale approccio è più efficace?",
+      "Quale approccio costa meno?",
+      "Quale limite vedi nell’approccio scelto?"
     ]
   },
   {
@@ -6041,9 +6041,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "A quali condizioni dare priorità parlando della cultura?",
-      "Chi dovrebbe decidere parlando della cultura?",
-      "Quale rischio accetti parlando della cultura?"
+      "A quali condizioni dare priorità?",
+      "Chi dovrebbe decidere?",
+      "Quale rischio accetti?"
     ]
   },
   {
@@ -6059,9 +6059,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando della musica?",
-      "Perché è importante oggi parlando della musica?",
-      "Chi ne soffre di più parlando della musica?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -6077,9 +6077,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando del cinema?",
-      "Come la giustifichi parlando del cinema?",
-      "Quale obiezione consideri parlando del cinema?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -6095,9 +6095,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando della lettura?",
-      "Quale conseguenza è meno visibile parlando della lettura?",
-      "Chi paga il costo maggiore parlando della lettura?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -6113,9 +6113,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale approccio è più efficace parlando delle attività del tempo libero?",
-      "Quale approccio costa meno parlando delle attività del tempo libero?",
-      "Quale limite vedi nell’approccio scelto parlando delle attività del tempo libero?"
+      "Quale approccio è più efficace?",
+      "Quale approccio costa meno?",
+      "Quale limite vedi nell’approccio scelto?"
     ]
   },
   {
@@ -6131,9 +6131,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "A quali condizioni dare priorità parlando del volontariato?",
-      "Chi dovrebbe decidere parlando del volontariato?",
-      "Quale rischio accetti parlando del volontariato?"
+      "A quali condizioni dare priorità?",
+      "Chi dovrebbe decidere?",
+      "Quale rischio accetti?"
     ]
   },
   {
@@ -6149,9 +6149,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando della vita associativa?",
-      "Perché è importante oggi parlando della vita associativa?",
-      "Chi ne soffre di più parlando della vita associativa?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -6167,9 +6167,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando della famiglia?",
-      "Come la giustifichi parlando della famiglia?",
-      "Quale obiezione consideri parlando della famiglia?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -6185,9 +6185,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando degli amici?",
-      "Quale conseguenza è meno visibile parlando degli amici?",
-      "Chi paga il costo maggiore parlando degli amici?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -6203,9 +6203,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale approccio è più efficace parlando della casa?",
-      "Quale approccio costa meno parlando della casa?",
-      "Quale limite vedi nell’approccio scelto parlando della casa?"
+      "Quale approccio è più efficace?",
+      "Quale approccio costa meno?",
+      "Quale limite vedi nell’approccio scelto?"
     ]
   },
   {
@@ -6221,9 +6221,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "A quali condizioni dare priorità parlando della città?",
-      "Chi dovrebbe decidere parlando della città?",
-      "Quale rischio accetti parlando della città?"
+      "A quali condizioni dare priorità?",
+      "Chi dovrebbe decidere?",
+      "Quale rischio accetti?"
     ]
   },
   {
@@ -6239,9 +6239,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando della campagna?",
-      "Perché è importante oggi parlando della campagna?",
-      "Chi ne soffre di più parlando della campagna?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -6257,9 +6257,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando dei soldi?",
-      "Come la giustifichi parlando dei soldi?",
-      "Quale obiezione consideri parlando dei soldi?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -6275,9 +6275,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando del lavoro?",
-      "Quale conseguenza è meno visibile parlando del lavoro?",
-      "Chi paga il costo maggiore parlando del lavoro?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -6293,9 +6293,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale approccio è più efficace parlando della disoccupazione?",
-      "Quale approccio costa meno parlando della disoccupazione?",
-      "Quale limite vedi nell’approccio scelto parlando della disoccupazione?"
+      "Quale approccio è più efficace?",
+      "Quale approccio costa meno?",
+      "Quale limite vedi nell’approccio scelto?"
     ]
   },
   {
@@ -6311,9 +6311,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "A quali condizioni dare priorità parlando della formazione?",
-      "Chi dovrebbe decidere parlando della formazione?",
-      "Quale rischio accetti parlando della formazione?"
+      "A quali condizioni dare priorità?",
+      "Chi dovrebbe decidere?",
+      "Quale rischio accetti?"
     ]
   },
   {
@@ -6329,9 +6329,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando della scuola?",
-      "Perché è importante oggi parlando della scuola?",
-      "Chi ne soffre di più parlando della scuola?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -6347,9 +6347,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando delle lingue?",
-      "Come la giustifichi parlando delle lingue?",
-      "Quale obiezione consideri parlando delle lingue?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -6365,9 +6365,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando dell’immigrazione?",
-      "Quale conseguenza è meno visibile parlando dell’immigrazione?",
-      "Chi paga il costo maggiore parlando dell’immigrazione?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -6383,9 +6383,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale approccio è più efficace parlando della diversità?",
-      "Quale approccio costa meno parlando della diversità?",
-      "Quale limite vedi nell’approccio scelto parlando della diversità?"
+      "Quale approccio è più efficace?",
+      "Quale approccio costa meno?",
+      "Quale limite vedi nell’approccio scelto?"
     ]
   },
   {
@@ -6401,9 +6401,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "A quali condizioni dare priorità parlando delle tradizioni?",
-      "Chi dovrebbe decidere parlando delle tradizioni?",
-      "Quale rischio accetti parlando delle tradizioni?"
+      "A quali condizioni dare priorità?",
+      "Chi dovrebbe decidere?",
+      "Quale rischio accetti?"
     ]
   },
   {
@@ -6419,9 +6419,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando delle feste?",
-      "Perché è importante oggi parlando delle feste?",
-      "Chi ne soffre di più parlando delle feste?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -6437,9 +6437,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando della gastronomia?",
-      "Come la giustifichi parlando della gastronomia?",
-      "Quale obiezione consideri parlando della gastronomia?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -6455,9 +6455,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando del clima?",
-      "Quale conseguenza è meno visibile parlando del clima?",
-      "Chi paga il costo maggiore parlando del clima?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -6473,9 +6473,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale approccio è più efficace parlando dell’energia?",
-      "Quale approccio costa meno parlando dell’energia?",
-      "Quale limite vedi nell’approccio scelto parlando dell’energia?"
+      "Quale approccio è più efficace?",
+      "Quale approccio costa meno?",
+      "Quale limite vedi nell’approccio scelto?"
     ]
   },
   {
@@ -6491,9 +6491,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "A quali condizioni dare priorità parlando dell’inquinamento?",
-      "Chi dovrebbe decidere parlando dell’inquinamento?",
-      "Quale rischio accetti parlando dell’inquinamento?"
+      "A quali condizioni dare priorità?",
+      "Chi dovrebbe decidere?",
+      "Quale rischio accetti?"
     ]
   },
   {
@@ -6509,9 +6509,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale problema è più urgente parlando della mobilità?",
-      "Perché è importante oggi parlando della mobilità?",
-      "Chi ne soffre di più parlando della mobilità?"
+      "Quale problema è più urgente?",
+      "Perché è importante oggi?",
+      "Chi ne soffre di più?"
     ]
   },
   {
@@ -6527,9 +6527,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale posizione prendi parlando del digitale?",
-      "Come la giustifichi parlando del digitale?",
-      "Quale obiezione consideri parlando del digitale?"
+      "Quale posizione prendi?",
+      "Come la giustifichi?",
+      "Quale obiezione consideri?"
     ]
   },
   {
@@ -6545,9 +6545,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale impatto è più visibile parlando della pubblicità?",
-      "Quale conseguenza è meno visibile parlando della pubblicità?",
-      "Chi paga il costo maggiore parlando della pubblicità?"
+      "Quale impatto è più visibile?",
+      "Quale conseguenza è meno visibile?",
+      "Chi paga il costo maggiore?"
     ]
   },
   {
@@ -6562,9 +6562,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale misura è la più realistica parlando della vita professionale?",
-      "Quale misura costa meno parlando della vita professionale?",
-      "Quale misura richiede più tempo parlando della vita professionale?"
+      "Quale misura è la più realistica?",
+      "Quale misura costa meno?",
+      "Quale misura richiede più tempo?"
     ]
   },
   {
@@ -6579,9 +6579,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale causa profonda pesa di più parlando degli studi universitari?",
-      "Quali fattori si rafforzano a vicenda parlando degli studi universitari?",
-      "Quale causa è spesso trascurata parlando degli studi universitari?"
+      "Quale causa profonda pesa di più?",
+      "Quali fattori si rafforzano a vicenda?",
+      "Quale causa è spesso trascurata?"
     ]
   },
   {
@@ -6596,9 +6596,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale cambiamento ti sembra duraturo parlando della salute quotidiana?",
-      "Quale cambiamento è solo di superficie parlando della salute quotidiana?",
-      "Quale prova usi per distinguerli parlando della salute quotidiana?"
+      "Quale cambiamento ti sembra duraturo?",
+      "Quale cambiamento è solo di superficie?",
+      "Quale prova usi per distinguerli?"
     ]
   },
   {
@@ -6613,14 +6613,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale modello risponde meglio ai bisogni attuali parlando dell’alimentazione?",
-      "Quale modello ha più limiti parlando dell’alimentazione?",
-      "Quale elemento prenderesti da ciascun modello parlando dell’alimentazione?"
+      "Quale modello risponde meglio ai bisogni attuali?",
+      "Quale modello ha più limiti?",
+      "Quale elemento prenderesti da ciascun modello?"
     ]
   },
   {
     "id": "it:speaking:b2g5",
-    "prompt": "«lo sport e la salute»: opportunità o minaccia? Difendi una posizione equilibrata.",
+    "prompt": "«Lo sport e la salute»: opportunità o minaccia? Difendi una posizione equilibrata.",
     "topic": "lo sport e la salute",
     "level": "B2",
     "curated": true,
@@ -6630,9 +6630,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale opportunità vedi parlando dello sport e la salute?",
-      "Quale minaccia vedi parlando dello sport e la salute?",
-      "Come difendi una posizione equilibrata parlando dello sport e la salute?"
+      "Quale opportunità vedi?",
+      "Quale minaccia vedi?",
+      "Come difendi una posizione equilibrata?"
     ]
   },
   {
@@ -6647,9 +6647,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale episodio ha cambiato il tuo modo di vedere parlando dei viaggi?",
-      "A quale conclusione sei arrivato parlando dei viaggi?",
-      "Come racconteresti l’episodio a chi non c’era parlando dei viaggi?"
+      "Quale episodio ha cambiato il tuo modo di vedere?",
+      "A quale conclusione sei arrivato?",
+      "Come racconteresti l’episodio a chi non c’era?"
     ]
   },
   {
@@ -6664,9 +6664,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale argomento sviluppi per primo parlando del turismo?",
-      "Come rispondi a un decisore scettico parlando del turismo?",
-      "Quale dato concreto usi parlando del turismo?"
+      "Quale argomento sviluppi per primo?",
+      "Come rispondi a un decisore scettico?",
+      "Quale dato concreto usi?"
     ]
   },
   {
@@ -6681,9 +6681,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale difficoltà prevedi parlando dell’ambiente?",
-      "Come la eviteresti parlando dell’ambiente?",
-      "Quale primo passo proponi parlando dell’ambiente?"
+      "Quale difficoltà prevedi?",
+      "Come la eviteresti?",
+      "Quale primo passo proponi?"
     ]
   },
   {
@@ -6698,9 +6698,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale domanda critica è più difficile parlando della raccolta differenziata?",
-      "Perché è difficile rispondere parlando della raccolta differenziata?",
-      "Quale prova servirebbe per rispondere parlando della raccolta differenziata?"
+      "Quale domanda critica è più difficile?",
+      "Perché è difficile rispondere?",
+      "Quale prova servirebbe per rispondere?"
     ]
   },
   {
@@ -6715,9 +6715,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tappa è prioritaria parlando dei trasporti?",
-      "Perché viene prima parlando dei trasporti?",
-      "Quale rischio minaccia il piano parlando dei trasporti?"
+      "Quale tappa è prioritaria?",
+      "Perché viene prima?",
+      "Quale rischio minaccia il piano?"
     ]
   },
   {
@@ -6732,9 +6732,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tesi presenti parlando della tecnologia?",
-      "Come la sfumi parlando della tecnologia?",
-      "Quale argomento regge meglio parlando della tecnologia?"
+      "Quale tesi presenti?",
+      "Come la sfumi?",
+      "Quale argomento regge meglio?"
     ]
   },
   {
@@ -6749,9 +6749,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tensione individui per prima parlando dei social network?",
-      "Come potresti conciliarla parlando dei social network?",
-      "Quale caso concreto illustra la tensione parlando dei social network?"
+      "Quale tensione individui per prima?",
+      "Come potresti conciliarla?",
+      "Quale caso concreto illustra la tensione?"
     ]
   },
   {
@@ -6766,9 +6766,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale misura è la più realistica parlando della vita online?",
-      "Quale misura costa meno parlando della vita online?",
-      "Quale misura richiede più tempo parlando della vita online?"
+      "Quale misura è la più realistica?",
+      "Quale misura costa meno?",
+      "Quale misura richiede più tempo?"
     ]
   },
   {
@@ -6783,9 +6783,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale causa profonda pesa di più parlando dei media?",
-      "Quali fattori si rafforzano a vicenda parlando dei media?",
-      "Quale causa è spesso trascurata parlando dei media?"
+      "Quale causa profonda pesa di più?",
+      "Quali fattori si rafforzano a vicenda?",
+      "Quale causa è spesso trascurata?"
     ]
   },
   {
@@ -6800,9 +6800,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale cambiamento ti sembra duraturo parlando della cultura?",
-      "Quale cambiamento è solo di superficie parlando della cultura?",
-      "Quale prova usi per distinguerli parlando della cultura?"
+      "Quale cambiamento ti sembra duraturo?",
+      "Quale cambiamento è solo di superficie?",
+      "Quale prova usi per distinguerli?"
     ]
   },
   {
@@ -6817,14 +6817,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale modello risponde meglio ai bisogni attuali parlando della musica?",
-      "Quale modello ha più limiti parlando della musica?",
-      "Quale elemento prenderesti da ciascun modello parlando della musica?"
+      "Quale modello risponde meglio ai bisogni attuali?",
+      "Quale modello ha più limiti?",
+      "Quale elemento prenderesti da ciascun modello?"
     ]
   },
   {
     "id": "it:speaking:b2g17",
-    "prompt": "«il cinema»: opportunità o minaccia? Difendi una posizione equilibrata.",
+    "prompt": "«Il cinema»: opportunità o minaccia? Difendi una posizione equilibrata.",
     "topic": "il cinema",
     "level": "B2",
     "curated": true,
@@ -6834,9 +6834,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale opportunità vedi parlando del cinema?",
-      "Quale minaccia vedi parlando del cinema?",
-      "Come difendi una posizione equilibrata parlando del cinema?"
+      "Quale opportunità vedi?",
+      "Quale minaccia vedi?",
+      "Come difendi una posizione equilibrata?"
     ]
   },
   {
@@ -6851,9 +6851,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale episodio ha cambiato il tuo modo di vedere parlando della lettura?",
-      "A quale conclusione sei arrivato parlando della lettura?",
-      "Come racconteresti l’episodio a chi non c’era parlando della lettura?"
+      "Quale episodio ha cambiato il tuo modo di vedere?",
+      "A quale conclusione sei arrivato?",
+      "Come racconteresti l’episodio a chi non c’era?"
     ]
   },
   {
@@ -6868,9 +6868,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale argomento sviluppi per primo parlando delle attività del tempo libero?",
-      "Come rispondi a un decisore scettico parlando delle attività del tempo libero?",
-      "Quale dato concreto usi parlando delle attività del tempo libero?"
+      "Quale argomento sviluppi per primo?",
+      "Come rispondi a un decisore scettico?",
+      "Quale dato concreto usi?"
     ]
   },
   {
@@ -6885,9 +6885,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale difficoltà prevedi parlando del volontariato?",
-      "Come la eviteresti parlando del volontariato?",
-      "Quale primo passo proponi parlando del volontariato?"
+      "Quale difficoltà prevedi?",
+      "Come la eviteresti?",
+      "Quale primo passo proponi?"
     ]
   },
   {
@@ -6902,9 +6902,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale domanda critica è più difficile parlando della vita associativa?",
-      "Perché è difficile rispondere parlando della vita associativa?",
-      "Quale prova servirebbe per rispondere parlando della vita associativa?"
+      "Quale domanda critica è più difficile?",
+      "Perché è difficile rispondere?",
+      "Quale prova servirebbe per rispondere?"
     ]
   },
   {
@@ -6919,9 +6919,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tappa è prioritaria parlando della famiglia?",
-      "Perché viene prima parlando della famiglia?",
-      "Quale rischio minaccia il piano parlando della famiglia?"
+      "Quale tappa è prioritaria?",
+      "Perché viene prima?",
+      "Quale rischio minaccia il piano?"
     ]
   },
   {
@@ -6936,9 +6936,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tesi presenti parlando degli amici?",
-      "Come la sfumi parlando degli amici?",
-      "Quale argomento regge meglio parlando degli amici?"
+      "Quale tesi presenti?",
+      "Come la sfumi?",
+      "Quale argomento regge meglio?"
     ]
   },
   {
@@ -6953,9 +6953,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tensione individui per prima parlando della casa?",
-      "Come potresti conciliarla parlando della casa?",
-      "Quale caso concreto illustra la tensione parlando della casa?"
+      "Quale tensione individui per prima?",
+      "Come potresti conciliarla?",
+      "Quale caso concreto illustra la tensione?"
     ]
   },
   {
@@ -6970,9 +6970,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale misura è la più realistica parlando della città?",
-      "Quale misura costa meno parlando della città?",
-      "Quale misura richiede più tempo parlando della città?"
+      "Quale misura è la più realistica?",
+      "Quale misura costa meno?",
+      "Quale misura richiede più tempo?"
     ]
   },
   {
@@ -6987,9 +6987,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale causa profonda pesa di più parlando della campagna?",
-      "Quali fattori si rafforzano a vicenda parlando della campagna?",
-      "Quale causa è spesso trascurata parlando della campagna?"
+      "Quale causa profonda pesa di più?",
+      "Quali fattori si rafforzano a vicenda?",
+      "Quale causa è spesso trascurata?"
     ]
   },
   {
@@ -7004,9 +7004,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale cambiamento ti sembra duraturo parlando dei soldi?",
-      "Quale cambiamento è solo di superficie parlando dei soldi?",
-      "Quale prova usi per distinguerli parlando dei soldi?"
+      "Quale cambiamento ti sembra duraturo?",
+      "Quale cambiamento è solo di superficie?",
+      "Quale prova usi per distinguerli?"
     ]
   },
   {
@@ -7021,14 +7021,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale modello risponde meglio ai bisogni attuali parlando del lavoro?",
-      "Quale modello ha più limiti parlando del lavoro?",
-      "Quale elemento prenderesti da ciascun modello parlando del lavoro?"
+      "Quale modello risponde meglio ai bisogni attuali?",
+      "Quale modello ha più limiti?",
+      "Quale elemento prenderesti da ciascun modello?"
     ]
   },
   {
     "id": "it:speaking:b2g29",
-    "prompt": "«la disoccupazione»: opportunità o minaccia? Difendi una posizione equilibrata.",
+    "prompt": "«La disoccupazione»: opportunità o minaccia? Difendi una posizione equilibrata.",
     "topic": "la disoccupazione",
     "level": "B2",
     "curated": true,
@@ -7038,9 +7038,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale opportunità vedi parlando della disoccupazione?",
-      "Quale minaccia vedi parlando della disoccupazione?",
-      "Come difendi una posizione equilibrata parlando della disoccupazione?"
+      "Quale opportunità vedi?",
+      "Quale minaccia vedi?",
+      "Come difendi una posizione equilibrata?"
     ]
   },
   {
@@ -7055,9 +7055,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale episodio ha cambiato il tuo modo di vedere parlando della formazione?",
-      "A quale conclusione sei arrivato parlando della formazione?",
-      "Come racconteresti l’episodio a chi non c’era parlando della formazione?"
+      "Quale episodio ha cambiato il tuo modo di vedere?",
+      "A quale conclusione sei arrivato?",
+      "Come racconteresti l’episodio a chi non c’era?"
     ]
   },
   {
@@ -7072,9 +7072,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale argomento sviluppi per primo parlando della scuola?",
-      "Come rispondi a un decisore scettico parlando della scuola?",
-      "Quale dato concreto usi parlando della scuola?"
+      "Quale argomento sviluppi per primo?",
+      "Come rispondi a un decisore scettico?",
+      "Quale dato concreto usi?"
     ]
   },
   {
@@ -7089,9 +7089,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale difficoltà prevedi parlando delle lingue?",
-      "Come la eviteresti parlando delle lingue?",
-      "Quale primo passo proponi parlando delle lingue?"
+      "Quale difficoltà prevedi?",
+      "Come la eviteresti?",
+      "Quale primo passo proponi?"
     ]
   },
   {
@@ -7106,9 +7106,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale domanda critica è più difficile parlando dell’immigrazione?",
-      "Perché è difficile rispondere parlando dell’immigrazione?",
-      "Quale prova servirebbe per rispondere parlando dell’immigrazione?"
+      "Quale domanda critica è più difficile?",
+      "Perché è difficile rispondere?",
+      "Quale prova servirebbe per rispondere?"
     ]
   },
   {
@@ -7123,9 +7123,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tappa è prioritaria parlando della diversità?",
-      "Perché viene prima parlando della diversità?",
-      "Quale rischio minaccia il piano parlando della diversità?"
+      "Quale tappa è prioritaria?",
+      "Perché viene prima?",
+      "Quale rischio minaccia il piano?"
     ]
   },
   {
@@ -7140,9 +7140,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tesi presenti parlando delle tradizioni?",
-      "Come la sfumi parlando delle tradizioni?",
-      "Quale argomento regge meglio parlando delle tradizioni?"
+      "Quale tesi presenti?",
+      "Come la sfumi?",
+      "Quale argomento regge meglio?"
     ]
   },
   {
@@ -7157,9 +7157,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tensione individui per prima parlando delle feste?",
-      "Come potresti conciliarla parlando delle feste?",
-      "Quale caso concreto illustra la tensione parlando delle feste?"
+      "Quale tensione individui per prima?",
+      "Come potresti conciliarla?",
+      "Quale caso concreto illustra la tensione?"
     ]
   },
   {
@@ -7174,9 +7174,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale misura è la più realistica parlando della gastronomia?",
-      "Quale misura costa meno parlando della gastronomia?",
-      "Quale misura richiede più tempo parlando della gastronomia?"
+      "Quale misura è la più realistica?",
+      "Quale misura costa meno?",
+      "Quale misura richiede più tempo?"
     ]
   },
   {
@@ -7191,9 +7191,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale causa profonda pesa di più parlando del clima?",
-      "Quali fattori si rafforzano a vicenda parlando del clima?",
-      "Quale causa è spesso trascurata parlando del clima?"
+      "Quale causa profonda pesa di più?",
+      "Quali fattori si rafforzano a vicenda?",
+      "Quale causa è spesso trascurata?"
     ]
   },
   {
@@ -7208,9 +7208,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale cambiamento ti sembra duraturo parlando dell’energia?",
-      "Quale cambiamento è solo di superficie parlando dell’energia?",
-      "Quale prova usi per distinguerli parlando dell’energia?"
+      "Quale cambiamento ti sembra duraturo?",
+      "Quale cambiamento è solo di superficie?",
+      "Quale prova usi per distinguerli?"
     ]
   },
   {
@@ -7225,14 +7225,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale modello risponde meglio ai bisogni attuali parlando dell’inquinamento?",
-      "Quale modello ha più limiti parlando dell’inquinamento?",
-      "Quale elemento prenderesti da ciascun modello parlando dell’inquinamento?"
+      "Quale modello risponde meglio ai bisogni attuali?",
+      "Quale modello ha più limiti?",
+      "Quale elemento prenderesti da ciascun modello?"
     ]
   },
   {
     "id": "it:speaking:b2g41",
-    "prompt": "«la mobilità»: opportunità o minaccia? Difendi una posizione equilibrata.",
+    "prompt": "«La mobilità»: opportunità o minaccia? Difendi una posizione equilibrata.",
     "topic": "la mobilità",
     "level": "B2",
     "curated": true,
@@ -7242,9 +7242,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale opportunità vedi parlando della mobilità?",
-      "Quale minaccia vedi parlando della mobilità?",
-      "Come difendi una posizione equilibrata parlando della mobilità?"
+      "Quale opportunità vedi?",
+      "Quale minaccia vedi?",
+      "Come difendi una posizione equilibrata?"
     ]
   },
   {
@@ -7259,9 +7259,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale episodio ha cambiato il tuo modo di vedere parlando del digitale?",
-      "A quale conclusione sei arrivato parlando del digitale?",
-      "Come racconteresti l’episodio a chi non c’era parlando del digitale?"
+      "Quale episodio ha cambiato il tuo modo di vedere?",
+      "A quale conclusione sei arrivato?",
+      "Come racconteresti l’episodio a chi non c’era?"
     ]
   },
   {
@@ -7276,9 +7276,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale argomento sviluppi per primo parlando della pubblicità?",
-      "Come rispondi a un decisore scettico parlando della pubblicità?",
-      "Quale dato concreto usi parlando della pubblicità?"
+      "Quale argomento sviluppi per primo?",
+      "Come rispondi a un decisore scettico?",
+      "Quale dato concreto usi?"
     ]
   },
   {
@@ -7293,9 +7293,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale difficoltà prevedi parlando del consumo?",
-      "Come la eviteresti parlando del consumo?",
-      "Quale primo passo proponi parlando del consumo?"
+      "Quale difficoltà prevedi?",
+      "Come la eviteresti?",
+      "Quale primo passo proponi?"
     ]
   },
   {
@@ -7310,9 +7310,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale domanda critica è più difficile parlando del tempo libero?",
-      "Perché è difficile rispondere parlando del tempo libero?",
-      "Quale prova servirebbe per rispondere parlando del tempo libero?"
+      "Quale domanda critica è più difficile?",
+      "Perché è difficile rispondere?",
+      "Quale prova servirebbe per rispondere?"
     ]
   },
   {
@@ -7328,9 +7328,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando della vita professionale?",
-      "Quale gruppo ne è più toccato parlando della vita professionale?",
-      "Quale esempio concreto mostra questa tensione parlando della vita professionale?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -7346,9 +7346,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando degli studi universitari?",
-      "Quale argomento contro riconosci parlando degli studi universitari?",
-      "Quale posizione personale scegli alla fine parlando degli studi universitari?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -7364,9 +7364,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale contraddizione interna riveli parlando della salute quotidiana?",
-      "Come spieghi questa contraddizione senza semplificarla parlando della salute quotidiana?",
-      "Quale esempio la rende visibile parlando della salute quotidiana?"
+      "Quale contraddizione interna riveli?",
+      "Come spieghi questa contraddizione senza semplificarla?",
+      "Quale esempio la rende visibile?"
     ]
   },
   {
@@ -7382,9 +7382,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale dimensione individuale descrivi parlando dell’alimentazione?",
-      "Quale dimensione collettiva colleghi parlando dell’alimentazione?",
-      "Come tieni insieme le due dimensioni parlando dell’alimentazione?"
+      "Quale dimensione individuale descrivi?",
+      "Quale dimensione collettiva colleghi?",
+      "Come tieni insieme le due dimensioni?"
     ]
   },
   {
@@ -7400,9 +7400,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale condizione servirebbe per il cambiamento parlando dello sport e la salute?",
-      "Chi dovrebbe agire per primo parlando dello sport e la salute?",
-      "Quale ostacolo va rimosso parlando dello sport e la salute?"
+      "Quale condizione servirebbe per il cambiamento?",
+      "Chi dovrebbe agire per primo?",
+      "Quale ostacolo va rimosso?"
     ]
   },
   {
@@ -7418,9 +7418,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando dei viaggi?",
-      "Quale gruppo ne è più toccato parlando dei viaggi?",
-      "Quale esempio concreto mostra questa tensione parlando dei viaggi?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -7436,9 +7436,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando del turismo?",
-      "Quale argomento contro riconosci parlando del turismo?",
-      "Quale posizione personale scegli alla fine parlando del turismo?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -7454,9 +7454,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale contraddizione interna riveli parlando dell’ambiente?",
-      "Come spieghi questa contraddizione senza semplificarla parlando dell’ambiente?",
-      "Quale esempio la rende visibile parlando dell’ambiente?"
+      "Quale contraddizione interna riveli?",
+      "Come spieghi questa contraddizione senza semplificarla?",
+      "Quale esempio la rende visibile?"
     ]
   },
   {
@@ -7472,9 +7472,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale dimensione individuale descrivi parlando della raccolta differenziata?",
-      "Quale dimensione collettiva colleghi parlando della raccolta differenziata?",
-      "Come tieni insieme le due dimensioni parlando della raccolta differenziata?"
+      "Quale dimensione individuale descrivi?",
+      "Quale dimensione collettiva colleghi?",
+      "Come tieni insieme le due dimensioni?"
     ]
   },
   {
@@ -7490,9 +7490,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale condizione servirebbe per il cambiamento parlando dei trasporti?",
-      "Chi dovrebbe agire per primo parlando dei trasporti?",
-      "Quale ostacolo va rimosso parlando dei trasporti?"
+      "Quale condizione servirebbe per il cambiamento?",
+      "Chi dovrebbe agire per primo?",
+      "Quale ostacolo va rimosso?"
     ]
   },
   {
@@ -7508,9 +7508,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando della tecnologia?",
-      "Quale gruppo ne è più toccato parlando della tecnologia?",
-      "Quale esempio concreto mostra questa tensione parlando della tecnologia?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -7526,9 +7526,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando dei social network?",
-      "Quale argomento contro riconosci parlando dei social network?",
-      "Quale posizione personale scegli alla fine parlando dei social network?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -7544,9 +7544,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale contraddizione interna riveli parlando della vita online?",
-      "Come spieghi questa contraddizione senza semplificarla parlando della vita online?",
-      "Quale esempio la rende visibile parlando della vita online?"
+      "Quale contraddizione interna riveli?",
+      "Come spieghi questa contraddizione senza semplificarla?",
+      "Quale esempio la rende visibile?"
     ]
   },
   {
@@ -7562,9 +7562,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale dimensione individuale descrivi parlando dei media?",
-      "Quale dimensione collettiva colleghi parlando dei media?",
-      "Come tieni insieme le due dimensioni parlando dei media?"
+      "Quale dimensione individuale descrivi?",
+      "Quale dimensione collettiva colleghi?",
+      "Come tieni insieme le due dimensioni?"
     ]
   },
   {
@@ -7580,9 +7580,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale condizione servirebbe per il cambiamento parlando della cultura?",
-      "Chi dovrebbe agire per primo parlando della cultura?",
-      "Quale ostacolo va rimosso parlando della cultura?"
+      "Quale condizione servirebbe per il cambiamento?",
+      "Chi dovrebbe agire per primo?",
+      "Quale ostacolo va rimosso?"
     ]
   },
   {
@@ -7598,9 +7598,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando della musica?",
-      "Quale gruppo ne è più toccato parlando della musica?",
-      "Quale esempio concreto mostra questa tensione parlando della musica?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -7616,9 +7616,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando del cinema?",
-      "Quale argomento contro riconosci parlando del cinema?",
-      "Quale posizione personale scegli alla fine parlando del cinema?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -7634,9 +7634,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale contraddizione interna riveli parlando della lettura?",
-      "Come spieghi questa contraddizione senza semplificarla parlando della lettura?",
-      "Quale esempio la rende visibile parlando della lettura?"
+      "Quale contraddizione interna riveli?",
+      "Come spieghi questa contraddizione senza semplificarla?",
+      "Quale esempio la rende visibile?"
     ]
   },
   {
@@ -7652,9 +7652,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale dimensione individuale descrivi parlando delle attività del tempo libero?",
-      "Quale dimensione collettiva colleghi parlando delle attività del tempo libero?",
-      "Come tieni insieme le due dimensioni parlando delle attività del tempo libero?"
+      "Quale dimensione individuale descrivi?",
+      "Quale dimensione collettiva colleghi?",
+      "Come tieni insieme le due dimensioni?"
     ]
   },
   {
@@ -7670,9 +7670,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale condizione servirebbe per il cambiamento parlando del volontariato?",
-      "Chi dovrebbe agire per primo parlando del volontariato?",
-      "Quale ostacolo va rimosso parlando del volontariato?"
+      "Quale condizione servirebbe per il cambiamento?",
+      "Chi dovrebbe agire per primo?",
+      "Quale ostacolo va rimosso?"
     ]
   },
   {
@@ -7688,9 +7688,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando della vita associativa?",
-      "Quale gruppo ne è più toccato parlando della vita associativa?",
-      "Quale esempio concreto mostra questa tensione parlando della vita associativa?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -7706,9 +7706,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando della famiglia?",
-      "Quale argomento contro riconosci parlando della famiglia?",
-      "Quale posizione personale scegli alla fine parlando della famiglia?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -7724,9 +7724,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale contraddizione interna riveli parlando degli amici?",
-      "Come spieghi questa contraddizione senza semplificarla parlando degli amici?",
-      "Quale esempio la rende visibile parlando degli amici?"
+      "Quale contraddizione interna riveli?",
+      "Come spieghi questa contraddizione senza semplificarla?",
+      "Quale esempio la rende visibile?"
     ]
   },
   {
@@ -7742,9 +7742,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale dimensione individuale descrivi parlando della casa?",
-      "Quale dimensione collettiva colleghi parlando della casa?",
-      "Come tieni insieme le due dimensioni parlando della casa?"
+      "Quale dimensione individuale descrivi?",
+      "Quale dimensione collettiva colleghi?",
+      "Come tieni insieme le due dimensioni?"
     ]
   },
   {
@@ -7760,9 +7760,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale condizione servirebbe per il cambiamento parlando della città?",
-      "Chi dovrebbe agire per primo parlando della città?",
-      "Quale ostacolo va rimosso parlando della città?"
+      "Quale condizione servirebbe per il cambiamento?",
+      "Chi dovrebbe agire per primo?",
+      "Quale ostacolo va rimosso?"
     ]
   },
   {
@@ -7778,9 +7778,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando della campagna?",
-      "Quale gruppo ne è più toccato parlando della campagna?",
-      "Quale esempio concreto mostra questa tensione parlando della campagna?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -7796,9 +7796,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando dei soldi?",
-      "Quale argomento contro riconosci parlando dei soldi?",
-      "Quale posizione personale scegli alla fine parlando dei soldi?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -7814,9 +7814,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale contraddizione interna riveli parlando del lavoro?",
-      "Come spieghi questa contraddizione senza semplificarla parlando del lavoro?",
-      "Quale esempio la rende visibile parlando del lavoro?"
+      "Quale contraddizione interna riveli?",
+      "Come spieghi questa contraddizione senza semplificarla?",
+      "Quale esempio la rende visibile?"
     ]
   },
   {
@@ -7832,9 +7832,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale dimensione individuale descrivi parlando della disoccupazione?",
-      "Quale dimensione collettiva colleghi parlando della disoccupazione?",
-      "Come tieni insieme le due dimensioni parlando della disoccupazione?"
+      "Quale dimensione individuale descrivi?",
+      "Quale dimensione collettiva colleghi?",
+      "Come tieni insieme le due dimensioni?"
     ]
   },
   {
@@ -7850,9 +7850,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale condizione servirebbe per il cambiamento parlando della formazione?",
-      "Chi dovrebbe agire per primo parlando della formazione?",
-      "Quale ostacolo va rimosso parlando della formazione?"
+      "Quale condizione servirebbe per il cambiamento?",
+      "Chi dovrebbe agire per primo?",
+      "Quale ostacolo va rimosso?"
     ]
   },
   {
@@ -7868,9 +7868,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando della scuola?",
-      "Quale gruppo ne è più toccato parlando della scuola?",
-      "Quale esempio concreto mostra questa tensione parlando della scuola?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -7886,9 +7886,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando delle lingue?",
-      "Quale argomento contro riconosci parlando delle lingue?",
-      "Quale posizione personale scegli alla fine parlando delle lingue?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -7904,9 +7904,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale contraddizione interna riveli parlando dell’immigrazione?",
-      "Come spieghi questa contraddizione senza semplificarla parlando dell’immigrazione?",
-      "Quale esempio la rende visibile parlando dell’immigrazione?"
+      "Quale contraddizione interna riveli?",
+      "Come spieghi questa contraddizione senza semplificarla?",
+      "Quale esempio la rende visibile?"
     ]
   },
   {
@@ -7922,9 +7922,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale dimensione individuale descrivi parlando della diversità?",
-      "Quale dimensione collettiva colleghi parlando della diversità?",
-      "Come tieni insieme le due dimensioni parlando della diversità?"
+      "Quale dimensione individuale descrivi?",
+      "Quale dimensione collettiva colleghi?",
+      "Come tieni insieme le due dimensioni?"
     ]
   },
   {
@@ -7940,9 +7940,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale condizione servirebbe per il cambiamento parlando delle tradizioni?",
-      "Chi dovrebbe agire per primo parlando delle tradizioni?",
-      "Quale ostacolo va rimosso parlando delle tradizioni?"
+      "Quale condizione servirebbe per il cambiamento?",
+      "Chi dovrebbe agire per primo?",
+      "Quale ostacolo va rimosso?"
     ]
   },
   {
@@ -7958,9 +7958,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando delle feste?",
-      "Quale gruppo ne è più toccato parlando delle feste?",
-      "Quale esempio concreto mostra questa tensione parlando delle feste?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -7976,9 +7976,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando della gastronomia?",
-      "Quale argomento contro riconosci parlando della gastronomia?",
-      "Quale posizione personale scegli alla fine parlando della gastronomia?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -7994,9 +7994,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale contraddizione interna riveli parlando del clima?",
-      "Come spieghi questa contraddizione senza semplificarla parlando del clima?",
-      "Quale esempio la rende visibile parlando del clima?"
+      "Quale contraddizione interna riveli?",
+      "Come spieghi questa contraddizione senza semplificarla?",
+      "Quale esempio la rende visibile?"
     ]
   },
   {
@@ -8012,9 +8012,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale dimensione individuale descrivi parlando dell’energia?",
-      "Quale dimensione collettiva colleghi parlando dell’energia?",
-      "Come tieni insieme le due dimensioni parlando dell’energia?"
+      "Quale dimensione individuale descrivi?",
+      "Quale dimensione collettiva colleghi?",
+      "Come tieni insieme le due dimensioni?"
     ]
   },
   {
@@ -8030,9 +8030,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale condizione servirebbe per il cambiamento parlando dell’inquinamento?",
-      "Chi dovrebbe agire per primo parlando dell’inquinamento?",
-      "Quale ostacolo va rimosso parlando dell’inquinamento?"
+      "Quale condizione servirebbe per il cambiamento?",
+      "Chi dovrebbe agire per primo?",
+      "Quale ostacolo va rimosso?"
     ]
   },
   {
@@ -8048,9 +8048,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tensione della società rivela il tema parlando della mobilità?",
-      "Quale gruppo ne è più toccato parlando della mobilità?",
-      "Quale esempio concreto mostra questa tensione parlando della mobilità?"
+      "Quale tensione della società rivela il tema?",
+      "Quale gruppo ne è più toccato?",
+      "Quale esempio concreto mostra questa tensione?"
     ]
   },
   {
@@ -8066,9 +8066,9 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale argomento a favore difendi parlando del digitale?",
-      "Quale argomento contro riconosci parlando del digitale?",
-      "Quale posizione personale scegli alla fine parlando del digitale?"
+      "Quale argomento a favore difendi?",
+      "Quale argomento contro riconosci?",
+      "Quale posizione personale scegli alla fine?"
     ]
   },
   {
@@ -8083,9 +8083,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale ipotesi sul futuro è la più plausibile parlando della vita professionale?",
-      "Quale ipotesi è più difficile da verificare parlando della vita professionale?",
-      "Quale prova cambierebbe la tua ipotesi parlando della vita professionale?"
+      "Quale ipotesi sul futuro è la più plausibile?",
+      "Quale ipotesi è più difficile da verificare?",
+      "Quale prova cambierebbe la tua ipotesi?"
     ]
   },
   {
@@ -8100,9 +8100,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale presupposto resiste alla critica parlando degli studi universitari?",
-      "Quale presupposto va messo in discussione parlando degli studi universitari?",
-      "Quale esempio indebolisce l’analisi parlando degli studi universitari?"
+      "Quale presupposto resiste alla critica?",
+      "Quale presupposto va messo in discussione?",
+      "Quale esempio indebolisce l’analisi?"
     ]
   },
   {
@@ -8117,9 +8117,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale continuità descrivi per prima parlando della salute quotidiana?",
-      "Quale rottura descrivi parlando della salute quotidiana?",
-      "Cosa distingue il discorso dalla realtà parlando della salute quotidiana?"
+      "Quale continuità descrivi per prima?",
+      "Quale rottura descrivi?",
+      "Cosa distingue il discorso dalla realtà?"
     ]
   },
   {
@@ -8134,14 +8134,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale valore oppone le due concezioni parlando dell’alimentazione?",
-      "Quale concezione ti convince di più parlando dell’alimentazione?",
-      "Quale compromesso sarebbe possibile parlando dell’alimentazione?"
+      "Quale valore oppone le due concezioni?",
+      "Quale concezione ti convince di più?",
+      "Quale compromesso sarebbe possibile?"
     ]
   },
   {
     "id": "it:speaking:c1g5",
-    "prompt": "«lo sport e la salute»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
+    "prompt": "«Lo sport e la salute»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
     "topic": "lo sport e la salute",
     "level": "C1",
     "curated": true,
@@ -8151,9 +8151,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale argomento supera l’opposizione parlando dello sport e la salute?",
-      "Quale rischio nasconde il progresso parlando dello sport e la salute?",
-      "Quale costo del regresso va considerato parlando dello sport e la salute?"
+      "Quale argomento supera l’opposizione?",
+      "Quale rischio nasconde il progresso?",
+      "Quale costo del regresso va considerato?"
     ]
   },
   {
@@ -8168,9 +8168,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale episodio ha cambiato la tua comprensione parlando dei viaggi?",
-      "Quale distinzione hai scoperto parlando dei viaggi?",
-      "Come racconteresti questo episodio a chi non c’era parlando dei viaggi?"
+      "Quale episodio ha cambiato la tua comprensione?",
+      "Quale distinzione hai scoperto?",
+      "Come racconteresti questo episodio a chi non c’era?"
     ]
   },
   {
@@ -8185,9 +8185,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale concessione sarebbe accettabile parlando del turismo?",
-      "A quale prezzo accetteresti questa concessione parlando del turismo?",
-      "Quale interesse opposto difenderesti parlando del turismo?"
+      "Quale concessione sarebbe accettabile?",
+      "A quale prezzo accetteresti questa concessione?",
+      "Quale interesse opposto difenderesti?"
     ]
   },
   {
@@ -8202,9 +8202,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale effetto indesiderato previeni parlando dell’ambiente?",
-      "Quale misura costa meno parlando dell’ambiente?",
-      "Come misureresti il successo della politica parlando dell’ambiente?"
+      "Quale effetto indesiderato previeni?",
+      "Quale misura costa meno?",
+      "Come misureresti il successo della politica?"
     ]
   },
   {
@@ -8219,9 +8219,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale domanda di ricerca è più utile parlando della raccolta differenziata?",
-      "Quale metodo risponderebbe alla domanda parlando della raccolta differenziata?",
-      "Quale dato manca parlando della raccolta differenziata?"
+      "Quale domanda di ricerca è più utile?",
+      "Quale metodo risponderebbe alla domanda?",
+      "Quale dato manca?"
     ]
   },
   {
@@ -8236,9 +8236,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale compromesso è inevitabile parlando dei trasporti?",
-      "Quale prima mossa faresti parlando dei trasporti?",
-      "Quale attore va coinvolto per primo parlando dei trasporti?"
+      "Quale compromesso è inevitabile?",
+      "Quale prima mossa faresti?",
+      "Quale attore va coinvolto per primo?"
     ]
   },
   {
@@ -8253,9 +8253,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale conclusione è solida parlando della tecnologia?",
-      "Quale conclusione resta speculativa parlando della tecnologia?",
-      "Quale obiezione anticipi parlando della tecnologia?"
+      "Quale conclusione è solida?",
+      "Quale conclusione resta speculativa?",
+      "Quale obiezione anticipi?"
     ]
   },
   {
@@ -8270,9 +8270,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale paradosso spieghi per primo parlando dei social network?",
-      "Come spieghi il paradosso senza ridurlo parlando dei social network?",
-      "Quale esempio illustra il paradosso parlando dei social network?"
+      "Quale paradosso spieghi per primo?",
+      "Come spieghi il paradosso senza ridurlo?",
+      "Quale esempio illustra il paradosso?"
     ]
   },
   {
@@ -8287,9 +8287,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale ipotesi sul futuro è la più plausibile parlando della vita online?",
-      "Quale ipotesi è più difficile da verificare parlando della vita online?",
-      "Quale prova cambierebbe la tua ipotesi parlando della vita online?"
+      "Quale ipotesi sul futuro è la più plausibile?",
+      "Quale ipotesi è più difficile da verificare?",
+      "Quale prova cambierebbe la tua ipotesi?"
     ]
   },
   {
@@ -8304,9 +8304,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale presupposto resiste alla critica parlando dei media?",
-      "Quale presupposto va messo in discussione parlando dei media?",
-      "Quale esempio indebolisce l’analisi parlando dei media?"
+      "Quale presupposto resiste alla critica?",
+      "Quale presupposto va messo in discussione?",
+      "Quale esempio indebolisce l’analisi?"
     ]
   },
   {
@@ -8321,9 +8321,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale continuità descrivi per prima parlando della cultura?",
-      "Quale rottura descrivi parlando della cultura?",
-      "Cosa distingue il discorso dalla realtà parlando della cultura?"
+      "Quale continuità descrivi per prima?",
+      "Quale rottura descrivi?",
+      "Cosa distingue il discorso dalla realtà?"
     ]
   },
   {
@@ -8338,14 +8338,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale valore oppone le due concezioni parlando della musica?",
-      "Quale concezione ti convince di più parlando della musica?",
-      "Quale compromesso sarebbe possibile parlando della musica?"
+      "Quale valore oppone le due concezioni?",
+      "Quale concezione ti convince di più?",
+      "Quale compromesso sarebbe possibile?"
     ]
   },
   {
     "id": "it:speaking:c1g17",
-    "prompt": "«il cinema»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
+    "prompt": "«Il cinema»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
     "topic": "il cinema",
     "level": "C1",
     "curated": true,
@@ -8355,9 +8355,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale argomento supera l’opposizione parlando del cinema?",
-      "Quale rischio nasconde il progresso parlando del cinema?",
-      "Quale costo del regresso va considerato parlando del cinema?"
+      "Quale argomento supera l’opposizione?",
+      "Quale rischio nasconde il progresso?",
+      "Quale costo del regresso va considerato?"
     ]
   },
   {
@@ -8372,9 +8372,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale episodio ha cambiato la tua comprensione parlando della lettura?",
-      "Quale distinzione hai scoperto parlando della lettura?",
-      "Come racconteresti questo episodio a chi non c’era parlando della lettura?"
+      "Quale episodio ha cambiato la tua comprensione?",
+      "Quale distinzione hai scoperto?",
+      "Come racconteresti questo episodio a chi non c’era?"
     ]
   },
   {
@@ -8389,9 +8389,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale concessione sarebbe accettabile parlando delle attività del tempo libero?",
-      "A quale prezzo accetteresti questa concessione parlando delle attività del tempo libero?",
-      "Quale interesse opposto difenderesti parlando delle attività del tempo libero?"
+      "Quale concessione sarebbe accettabile?",
+      "A quale prezzo accetteresti questa concessione?",
+      "Quale interesse opposto difenderesti?"
     ]
   },
   {
@@ -8406,9 +8406,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale effetto indesiderato previeni parlando del volontariato?",
-      "Quale misura costa meno parlando del volontariato?",
-      "Come misureresti il successo della politica parlando del volontariato?"
+      "Quale effetto indesiderato previeni?",
+      "Quale misura costa meno?",
+      "Come misureresti il successo della politica?"
     ]
   },
   {
@@ -8423,9 +8423,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale domanda di ricerca è più utile parlando della vita associativa?",
-      "Quale metodo risponderebbe alla domanda parlando della vita associativa?",
-      "Quale dato manca parlando della vita associativa?"
+      "Quale domanda di ricerca è più utile?",
+      "Quale metodo risponderebbe alla domanda?",
+      "Quale dato manca?"
     ]
   },
   {
@@ -8440,9 +8440,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale compromesso è inevitabile parlando della famiglia?",
-      "Quale prima mossa faresti parlando della famiglia?",
-      "Quale attore va coinvolto per primo parlando della famiglia?"
+      "Quale compromesso è inevitabile?",
+      "Quale prima mossa faresti?",
+      "Quale attore va coinvolto per primo?"
     ]
   },
   {
@@ -8457,9 +8457,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale conclusione è solida parlando degli amici?",
-      "Quale conclusione resta speculativa parlando degli amici?",
-      "Quale obiezione anticipi parlando degli amici?"
+      "Quale conclusione è solida?",
+      "Quale conclusione resta speculativa?",
+      "Quale obiezione anticipi?"
     ]
   },
   {
@@ -8474,9 +8474,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale paradosso spieghi per primo parlando della casa?",
-      "Come spieghi il paradosso senza ridurlo parlando della casa?",
-      "Quale esempio illustra il paradosso parlando della casa?"
+      "Quale paradosso spieghi per primo?",
+      "Come spieghi il paradosso senza ridurlo?",
+      "Quale esempio illustra il paradosso?"
     ]
   },
   {
@@ -8491,9 +8491,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale ipotesi sul futuro è la più plausibile parlando della città?",
-      "Quale ipotesi è più difficile da verificare parlando della città?",
-      "Quale prova cambierebbe la tua ipotesi parlando della città?"
+      "Quale ipotesi sul futuro è la più plausibile?",
+      "Quale ipotesi è più difficile da verificare?",
+      "Quale prova cambierebbe la tua ipotesi?"
     ]
   },
   {
@@ -8508,9 +8508,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale presupposto resiste alla critica parlando della campagna?",
-      "Quale presupposto va messo in discussione parlando della campagna?",
-      "Quale esempio indebolisce l’analisi parlando della campagna?"
+      "Quale presupposto resiste alla critica?",
+      "Quale presupposto va messo in discussione?",
+      "Quale esempio indebolisce l’analisi?"
     ]
   },
   {
@@ -8525,9 +8525,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale continuità descrivi per prima parlando dei soldi?",
-      "Quale rottura descrivi parlando dei soldi?",
-      "Cosa distingue il discorso dalla realtà parlando dei soldi?"
+      "Quale continuità descrivi per prima?",
+      "Quale rottura descrivi?",
+      "Cosa distingue il discorso dalla realtà?"
     ]
   },
   {
@@ -8542,14 +8542,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale valore oppone le due concezioni parlando del lavoro?",
-      "Quale concezione ti convince di più parlando del lavoro?",
-      "Quale compromesso sarebbe possibile parlando del lavoro?"
+      "Quale valore oppone le due concezioni?",
+      "Quale concezione ti convince di più?",
+      "Quale compromesso sarebbe possibile?"
     ]
   },
   {
     "id": "it:speaking:c1g29",
-    "prompt": "«la disoccupazione»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
+    "prompt": "«La disoccupazione»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
     "topic": "la disoccupazione",
     "level": "C1",
     "curated": true,
@@ -8559,9 +8559,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale argomento supera l’opposizione parlando della disoccupazione?",
-      "Quale rischio nasconde il progresso parlando della disoccupazione?",
-      "Quale costo del regresso va considerato parlando della disoccupazione?"
+      "Quale argomento supera l’opposizione?",
+      "Quale rischio nasconde il progresso?",
+      "Quale costo del regresso va considerato?"
     ]
   },
   {
@@ -8576,9 +8576,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale episodio ha cambiato la tua comprensione parlando della formazione?",
-      "Quale distinzione hai scoperto parlando della formazione?",
-      "Come racconteresti questo episodio a chi non c’era parlando della formazione?"
+      "Quale episodio ha cambiato la tua comprensione?",
+      "Quale distinzione hai scoperto?",
+      "Come racconteresti questo episodio a chi non c’era?"
     ]
   },
   {
@@ -8593,9 +8593,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale concessione sarebbe accettabile parlando della scuola?",
-      "A quale prezzo accetteresti questa concessione parlando della scuola?",
-      "Quale interesse opposto difenderesti parlando della scuola?"
+      "Quale concessione sarebbe accettabile?",
+      "A quale prezzo accetteresti questa concessione?",
+      "Quale interesse opposto difenderesti?"
     ]
   },
   {
@@ -8610,9 +8610,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale effetto indesiderato previeni parlando delle lingue?",
-      "Quale misura costa meno parlando delle lingue?",
-      "Come misureresti il successo della politica parlando delle lingue?"
+      "Quale effetto indesiderato previeni?",
+      "Quale misura costa meno?",
+      "Come misureresti il successo della politica?"
     ]
   },
   {
@@ -8627,9 +8627,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale domanda di ricerca è più utile parlando dell’immigrazione?",
-      "Quale metodo risponderebbe alla domanda parlando dell’immigrazione?",
-      "Quale dato manca parlando dell’immigrazione?"
+      "Quale domanda di ricerca è più utile?",
+      "Quale metodo risponderebbe alla domanda?",
+      "Quale dato manca?"
     ]
   },
   {
@@ -8644,9 +8644,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale compromesso è inevitabile parlando della diversità?",
-      "Quale prima mossa faresti parlando della diversità?",
-      "Quale attore va coinvolto per primo parlando della diversità?"
+      "Quale compromesso è inevitabile?",
+      "Quale prima mossa faresti?",
+      "Quale attore va coinvolto per primo?"
     ]
   },
   {
@@ -8661,9 +8661,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale conclusione è solida parlando delle tradizioni?",
-      "Quale conclusione resta speculativa parlando delle tradizioni?",
-      "Quale obiezione anticipi parlando delle tradizioni?"
+      "Quale conclusione è solida?",
+      "Quale conclusione resta speculativa?",
+      "Quale obiezione anticipi?"
     ]
   },
   {
@@ -8678,9 +8678,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale paradosso spieghi per primo parlando delle feste?",
-      "Come spieghi il paradosso senza ridurlo parlando delle feste?",
-      "Quale esempio illustra il paradosso parlando delle feste?"
+      "Quale paradosso spieghi per primo?",
+      "Come spieghi il paradosso senza ridurlo?",
+      "Quale esempio illustra il paradosso?"
     ]
   },
   {
@@ -8695,9 +8695,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale ipotesi sul futuro è la più plausibile parlando della gastronomia?",
-      "Quale ipotesi è più difficile da verificare parlando della gastronomia?",
-      "Quale prova cambierebbe la tua ipotesi parlando della gastronomia?"
+      "Quale ipotesi sul futuro è la più plausibile?",
+      "Quale ipotesi è più difficile da verificare?",
+      "Quale prova cambierebbe la tua ipotesi?"
     ]
   },
   {
@@ -8712,9 +8712,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale presupposto resiste alla critica parlando del clima?",
-      "Quale presupposto va messo in discussione parlando del clima?",
-      "Quale esempio indebolisce l’analisi parlando del clima?"
+      "Quale presupposto resiste alla critica?",
+      "Quale presupposto va messo in discussione?",
+      "Quale esempio indebolisce l’analisi?"
     ]
   },
   {
@@ -8729,9 +8729,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale continuità descrivi per prima parlando dell’energia?",
-      "Quale rottura descrivi parlando dell’energia?",
-      "Cosa distingue il discorso dalla realtà parlando dell’energia?"
+      "Quale continuità descrivi per prima?",
+      "Quale rottura descrivi?",
+      "Cosa distingue il discorso dalla realtà?"
     ]
   },
   {
@@ -8746,14 +8746,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale valore oppone le due concezioni parlando dell’inquinamento?",
-      "Quale concezione ti convince di più parlando dell’inquinamento?",
-      "Quale compromesso sarebbe possibile parlando dell’inquinamento?"
+      "Quale valore oppone le due concezioni?",
+      "Quale concezione ti convince di più?",
+      "Quale compromesso sarebbe possibile?"
     ]
   },
   {
     "id": "it:speaking:c1g41",
-    "prompt": "«la mobilità»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
+    "prompt": "«La mobilità»: progresso o regresso? Costruisci una risposta che superi l'opposizione.",
     "topic": "la mobilità",
     "level": "C1",
     "curated": true,
@@ -8763,9 +8763,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale argomento supera l’opposizione parlando della mobilità?",
-      "Quale rischio nasconde il progresso parlando della mobilità?",
-      "Quale costo del regresso va considerato parlando della mobilità?"
+      "Quale argomento supera l’opposizione?",
+      "Quale rischio nasconde il progresso?",
+      "Quale costo del regresso va considerato?"
     ]
   },
   {
@@ -8780,9 +8780,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale episodio ha cambiato la tua comprensione parlando del digitale?",
-      "Quale distinzione hai scoperto parlando del digitale?",
-      "Come racconteresti questo episodio a chi non c’era parlando del digitale?"
+      "Quale episodio ha cambiato la tua comprensione?",
+      "Quale distinzione hai scoperto?",
+      "Come racconteresti questo episodio a chi non c’era?"
     ]
   },
   {
@@ -8797,9 +8797,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale concessione sarebbe accettabile parlando della pubblicità?",
-      "A quale prezzo accetteresti questa concessione parlando della pubblicità?",
-      "Quale interesse opposto difenderesti parlando della pubblicità?"
+      "Quale concessione sarebbe accettabile?",
+      "A quale prezzo accetteresti questa concessione?",
+      "Quale interesse opposto difenderesti?"
     ]
   },
   {
@@ -8814,9 +8814,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale effetto indesiderato previeni parlando del consumo?",
-      "Quale misura costa meno parlando del consumo?",
-      "Come misureresti il successo della politica parlando del consumo?"
+      "Quale effetto indesiderato previeni?",
+      "Quale misura costa meno?",
+      "Come misureresti il successo della politica?"
     ]
   },
   {
@@ -8831,9 +8831,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quale domanda di ricerca è più utile parlando del tempo libero?",
-      "Quale metodo risponderebbe alla domanda parlando del tempo libero?",
-      "Quale dato manca parlando del tempo libero?"
+      "Quale domanda di ricerca è più utile?",
+      "Quale metodo risponderebbe alla domanda?",
+      "Quale dato manca?"
     ]
   },
   {
@@ -8849,9 +8849,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando della vita professionale?",
-      "Perché questo presupposto sembra ovvio parlando della vita professionale?",
-      "Cosa cambierebbe se lo abbandonassimo parlando della vita professionale?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -8867,9 +8867,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale problematica costruisci parlando degli studi universitari?",
-      "Perché resiste a una risposta semplice parlando degli studi universitari?",
-      "Quale risposta semplice rifiuti parlando degli studi universitari?"
+      "Quale problematica costruisci?",
+      "Perché resiste a una risposta semplice?",
+      "Quale risposta semplice rifiuti?"
     ]
   },
   {
@@ -8885,9 +8885,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale tensione tra libertà e uguaglianza emerge parlando della salute quotidiana?",
-      "Quale tensione con l’efficienza emerge parlando della salute quotidiana?",
-      "Come bilanci le tre tensioni parlando della salute quotidiana?"
+      "Quale tensione tra libertà e uguaglianza emerge?",
+      "Quale tensione con l’efficienza emerge?",
+      "Come bilanci le tre tensioni?"
     ]
   },
   {
@@ -8903,9 +8903,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale categoria morale mette alla prova il tema parlando dell’alimentazione?",
-      "Quale categoria politica mette alla prova parlando dell’alimentazione?",
-      "Quale caso limite rivela il limite delle categorie parlando dell’alimentazione?"
+      "Quale categoria morale mette alla prova il tema?",
+      "Quale categoria politica mette alla prova?",
+      "Quale caso limite rivela il limite delle categorie?"
     ]
   },
   {
@@ -8921,9 +8921,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale interpretazione originale proponi parlando dello sport e la salute?",
-      "Quale prima obiezione la mette alla prova parlando dello sport e la salute?",
-      "Quale seconda obiezione la mette alla prova parlando dello sport e la salute?"
+      "Quale interpretazione originale proponi?",
+      "Quale prima obiezione la mette alla prova?",
+      "Quale seconda obiezione la mette alla prova?"
     ]
   },
   {
@@ -8939,9 +8939,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando dei viaggi?",
-      "Perché questo presupposto sembra ovvio parlando dei viaggi?",
-      "Cosa cambierebbe se lo abbandonassimo parlando dei viaggi?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -8957,9 +8957,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale problematica costruisci parlando del turismo?",
-      "Perché resiste a una risposta semplice parlando del turismo?",
-      "Quale risposta semplice rifiuti parlando del turismo?"
+      "Quale problematica costruisci?",
+      "Perché resiste a una risposta semplice?",
+      "Quale risposta semplice rifiuti?"
     ]
   },
   {
@@ -8975,9 +8975,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale tensione tra libertà e uguaglianza emerge parlando dell’ambiente?",
-      "Quale tensione con l’efficienza emerge parlando dell’ambiente?",
-      "Come bilanci le tre tensioni parlando dell’ambiente?"
+      "Quale tensione tra libertà e uguaglianza emerge?",
+      "Quale tensione con l’efficienza emerge?",
+      "Come bilanci le tre tensioni?"
     ]
   },
   {
@@ -8993,9 +8993,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale categoria morale mette alla prova il tema parlando della raccolta differenziata?",
-      "Quale categoria politica mette alla prova parlando della raccolta differenziata?",
-      "Quale caso limite rivela il limite delle categorie parlando della raccolta differenziata?"
+      "Quale categoria morale mette alla prova il tema?",
+      "Quale categoria politica mette alla prova?",
+      "Quale caso limite rivela il limite delle categorie?"
     ]
   },
   {
@@ -9011,9 +9011,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale interpretazione originale proponi parlando dei trasporti?",
-      "Quale prima obiezione la mette alla prova parlando dei trasporti?",
-      "Quale seconda obiezione la mette alla prova parlando dei trasporti?"
+      "Quale interpretazione originale proponi?",
+      "Quale prima obiezione la mette alla prova?",
+      "Quale seconda obiezione la mette alla prova?"
     ]
   },
   {
@@ -9029,9 +9029,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando della tecnologia?",
-      "Perché questo presupposto sembra ovvio parlando della tecnologia?",
-      "Cosa cambierebbe se lo abbandonassimo parlando della tecnologia?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -9047,9 +9047,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale problematica costruisci parlando dei social network?",
-      "Perché resiste a una risposta semplice parlando dei social network?",
-      "Quale risposta semplice rifiuti parlando dei social network?"
+      "Quale problematica costruisci?",
+      "Perché resiste a una risposta semplice?",
+      "Quale risposta semplice rifiuti?"
     ]
   },
   {
@@ -9065,9 +9065,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale tensione tra libertà e uguaglianza emerge parlando della vita online?",
-      "Quale tensione con l’efficienza emerge parlando della vita online?",
-      "Come bilanci le tre tensioni parlando della vita online?"
+      "Quale tensione tra libertà e uguaglianza emerge?",
+      "Quale tensione con l’efficienza emerge?",
+      "Come bilanci le tre tensioni?"
     ]
   },
   {
@@ -9083,9 +9083,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale categoria morale mette alla prova il tema parlando dei media?",
-      "Quale categoria politica mette alla prova parlando dei media?",
-      "Quale caso limite rivela il limite delle categorie parlando dei media?"
+      "Quale categoria morale mette alla prova il tema?",
+      "Quale categoria politica mette alla prova?",
+      "Quale caso limite rivela il limite delle categorie?"
     ]
   },
   {
@@ -9101,9 +9101,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale interpretazione originale proponi parlando della cultura?",
-      "Quale prima obiezione la mette alla prova parlando della cultura?",
-      "Quale seconda obiezione la mette alla prova parlando della cultura?"
+      "Quale interpretazione originale proponi?",
+      "Quale prima obiezione la mette alla prova?",
+      "Quale seconda obiezione la mette alla prova?"
     ]
   },
   {
@@ -9119,9 +9119,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando della musica?",
-      "Perché questo presupposto sembra ovvio parlando della musica?",
-      "Cosa cambierebbe se lo abbandonassimo parlando della musica?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -9137,9 +9137,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale problematica costruisci parlando del cinema?",
-      "Perché resiste a una risposta semplice parlando del cinema?",
-      "Quale risposta semplice rifiuti parlando del cinema?"
+      "Quale problematica costruisci?",
+      "Perché resiste a una risposta semplice?",
+      "Quale risposta semplice rifiuti?"
     ]
   },
   {
@@ -9155,9 +9155,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale tensione tra libertà e uguaglianza emerge parlando della lettura?",
-      "Quale tensione con l’efficienza emerge parlando della lettura?",
-      "Come bilanci le tre tensioni parlando della lettura?"
+      "Quale tensione tra libertà e uguaglianza emerge?",
+      "Quale tensione con l’efficienza emerge?",
+      "Come bilanci le tre tensioni?"
     ]
   },
   {
@@ -9173,9 +9173,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale categoria morale mette alla prova il tema parlando delle attività del tempo libero?",
-      "Quale categoria politica mette alla prova parlando delle attività del tempo libero?",
-      "Quale caso limite rivela il limite delle categorie parlando delle attività del tempo libero?"
+      "Quale categoria morale mette alla prova il tema?",
+      "Quale categoria politica mette alla prova?",
+      "Quale caso limite rivela il limite delle categorie?"
     ]
   },
   {
@@ -9191,9 +9191,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale interpretazione originale proponi parlando del volontariato?",
-      "Quale prima obiezione la mette alla prova parlando del volontariato?",
-      "Quale seconda obiezione la mette alla prova parlando del volontariato?"
+      "Quale interpretazione originale proponi?",
+      "Quale prima obiezione la mette alla prova?",
+      "Quale seconda obiezione la mette alla prova?"
     ]
   },
   {
@@ -9209,9 +9209,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando della vita associativa?",
-      "Perché questo presupposto sembra ovvio parlando della vita associativa?",
-      "Cosa cambierebbe se lo abbandonassimo parlando della vita associativa?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -9227,9 +9227,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale problematica costruisci parlando della famiglia?",
-      "Perché resiste a una risposta semplice parlando della famiglia?",
-      "Quale risposta semplice rifiuti parlando della famiglia?"
+      "Quale problematica costruisci?",
+      "Perché resiste a una risposta semplice?",
+      "Quale risposta semplice rifiuti?"
     ]
   },
   {
@@ -9245,9 +9245,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale tensione tra libertà e uguaglianza emerge parlando degli amici?",
-      "Quale tensione con l’efficienza emerge parlando degli amici?",
-      "Come bilanci le tre tensioni parlando degli amici?"
+      "Quale tensione tra libertà e uguaglianza emerge?",
+      "Quale tensione con l’efficienza emerge?",
+      "Come bilanci le tre tensioni?"
     ]
   },
   {
@@ -9263,9 +9263,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale categoria morale mette alla prova il tema parlando della casa?",
-      "Quale categoria politica mette alla prova parlando della casa?",
-      "Quale caso limite rivela il limite delle categorie parlando della casa?"
+      "Quale categoria morale mette alla prova il tema?",
+      "Quale categoria politica mette alla prova?",
+      "Quale caso limite rivela il limite delle categorie?"
     ]
   },
   {
@@ -9281,9 +9281,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale interpretazione originale proponi parlando della città?",
-      "Quale prima obiezione la mette alla prova parlando della città?",
-      "Quale seconda obiezione la mette alla prova parlando della città?"
+      "Quale interpretazione originale proponi?",
+      "Quale prima obiezione la mette alla prova?",
+      "Quale seconda obiezione la mette alla prova?"
     ]
   },
   {
@@ -9299,9 +9299,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando della campagna?",
-      "Perché questo presupposto sembra ovvio parlando della campagna?",
-      "Cosa cambierebbe se lo abbandonassimo parlando della campagna?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -9317,9 +9317,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale problematica costruisci parlando dei soldi?",
-      "Perché resiste a una risposta semplice parlando dei soldi?",
-      "Quale risposta semplice rifiuti parlando dei soldi?"
+      "Quale problematica costruisci?",
+      "Perché resiste a una risposta semplice?",
+      "Quale risposta semplice rifiuti?"
     ]
   },
   {
@@ -9335,9 +9335,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale tensione tra libertà e uguaglianza emerge parlando del lavoro?",
-      "Quale tensione con l’efficienza emerge parlando del lavoro?",
-      "Come bilanci le tre tensioni parlando del lavoro?"
+      "Quale tensione tra libertà e uguaglianza emerge?",
+      "Quale tensione con l’efficienza emerge?",
+      "Come bilanci le tre tensioni?"
     ]
   },
   {
@@ -9353,9 +9353,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale categoria morale mette alla prova il tema parlando della disoccupazione?",
-      "Quale categoria politica mette alla prova parlando della disoccupazione?",
-      "Quale caso limite rivela il limite delle categorie parlando della disoccupazione?"
+      "Quale categoria morale mette alla prova il tema?",
+      "Quale categoria politica mette alla prova?",
+      "Quale caso limite rivela il limite delle categorie?"
     ]
   },
   {
@@ -9371,9 +9371,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale interpretazione originale proponi parlando della formazione?",
-      "Quale prima obiezione la mette alla prova parlando della formazione?",
-      "Quale seconda obiezione la mette alla prova parlando della formazione?"
+      "Quale interpretazione originale proponi?",
+      "Quale prima obiezione la mette alla prova?",
+      "Quale seconda obiezione la mette alla prova?"
     ]
   },
   {
@@ -9389,9 +9389,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando della scuola?",
-      "Perché questo presupposto sembra ovvio parlando della scuola?",
-      "Cosa cambierebbe se lo abbandonassimo parlando della scuola?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -9407,9 +9407,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale problematica costruisci parlando delle lingue?",
-      "Perché resiste a una risposta semplice parlando delle lingue?",
-      "Quale risposta semplice rifiuti parlando delle lingue?"
+      "Quale problematica costruisci?",
+      "Perché resiste a una risposta semplice?",
+      "Quale risposta semplice rifiuti?"
     ]
   },
   {
@@ -9425,9 +9425,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale tensione tra libertà e uguaglianza emerge parlando dell’immigrazione?",
-      "Quale tensione con l’efficienza emerge parlando dell’immigrazione?",
-      "Come bilanci le tre tensioni parlando dell’immigrazione?"
+      "Quale tensione tra libertà e uguaglianza emerge?",
+      "Quale tensione con l’efficienza emerge?",
+      "Come bilanci le tre tensioni?"
     ]
   },
   {
@@ -9443,9 +9443,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale categoria morale mette alla prova il tema parlando della diversità?",
-      "Quale categoria politica mette alla prova parlando della diversità?",
-      "Quale caso limite rivela il limite delle categorie parlando della diversità?"
+      "Quale categoria morale mette alla prova il tema?",
+      "Quale categoria politica mette alla prova?",
+      "Quale caso limite rivela il limite delle categorie?"
     ]
   },
   {
@@ -9461,9 +9461,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale interpretazione originale proponi parlando delle tradizioni?",
-      "Quale prima obiezione la mette alla prova parlando delle tradizioni?",
-      "Quale seconda obiezione la mette alla prova parlando delle tradizioni?"
+      "Quale interpretazione originale proponi?",
+      "Quale prima obiezione la mette alla prova?",
+      "Quale seconda obiezione la mette alla prova?"
     ]
   },
   {
@@ -9479,9 +9479,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando delle feste?",
-      "Perché questo presupposto sembra ovvio parlando delle feste?",
-      "Cosa cambierebbe se lo abbandonassimo parlando delle feste?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -9497,9 +9497,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale problematica costruisci parlando della gastronomia?",
-      "Perché resiste a una risposta semplice parlando della gastronomia?",
-      "Quale risposta semplice rifiuti parlando della gastronomia?"
+      "Quale problematica costruisci?",
+      "Perché resiste a una risposta semplice?",
+      "Quale risposta semplice rifiuti?"
     ]
   },
   {
@@ -9515,9 +9515,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale tensione tra libertà e uguaglianza emerge parlando del clima?",
-      "Quale tensione con l’efficienza emerge parlando del clima?",
-      "Come bilanci le tre tensioni parlando del clima?"
+      "Quale tensione tra libertà e uguaglianza emerge?",
+      "Quale tensione con l’efficienza emerge?",
+      "Come bilanci le tre tensioni?"
     ]
   },
   {
@@ -9533,9 +9533,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale categoria morale mette alla prova il tema parlando dell’energia?",
-      "Quale categoria politica mette alla prova parlando dell’energia?",
-      "Quale caso limite rivela il limite delle categorie parlando dell’energia?"
+      "Quale categoria morale mette alla prova il tema?",
+      "Quale categoria politica mette alla prova?",
+      "Quale caso limite rivela il limite delle categorie?"
     ]
   },
   {
@@ -9551,9 +9551,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale interpretazione originale proponi parlando dell’inquinamento?",
-      "Quale prima obiezione la mette alla prova parlando dell’inquinamento?",
-      "Quale seconda obiezione la mette alla prova parlando dell’inquinamento?"
+      "Quale interpretazione originale proponi?",
+      "Quale prima obiezione la mette alla prova?",
+      "Quale seconda obiezione la mette alla prova?"
     ]
   },
   {
@@ -9569,9 +9569,9 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Quale presupposto merita di essere ripensato parlando della mobilità?",
-      "Perché questo presupposto sembra ovvio parlando della mobilità?",
-      "Cosa cambierebbe se lo abbandonassimo parlando della mobilità?"
+      "Quale presupposto merita di essere ripensato?",
+      "Perché questo presupposto sembra ovvio?",
+      "Cosa cambierebbe se lo abbandonassimo?"
     ]
   },
   {
@@ -9586,9 +9586,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale congettura è più feconda per la ricerca parlando della vita professionale?",
-      "Quale congettura è più difficile da falsificare parlando della vita professionale?",
-      "Quale osservazione potrebbe smentirla parlando della vita professionale?"
+      "Quale congettura è più feconda per la ricerca?",
+      "Quale congettura è più difficile da falsificare?",
+      "Quale osservazione potrebbe smentirla?"
     ]
   },
   {
@@ -9603,9 +9603,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale interesse serve il discorso parlando degli studi universitari?",
-      "Quale genealogia ricostruisci parlando degli studi universitari?",
-      "Quale punto cieco rivela l’analisi parlando degli studi universitari?"
+      "Quale interesse serve il discorso?",
+      "Quale genealogia ricostruisci?",
+      "Quale punto cieco rivela l’analisi?"
     ]
   },
   {
@@ -9620,9 +9620,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale paradosso descrivi per primo parlando della salute quotidiana?",
-      "Come coesistono questi paradossi parlando della salute quotidiana?",
-      "Perché non si risolvono parlando della salute quotidiana?"
+      "Quale paradosso descrivi per primo?",
+      "Come coesistono questi paradossi?",
+      "Perché non si risolvono?"
     ]
   },
   {
@@ -9637,14 +9637,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Che cosa offre la prima tradizione parlando dell’alimentazione?",
-      "Che cosa ignora la seconda tradizione parlando dell’alimentazione?",
-      "Quale sintesi sarebbe possibile parlando dell’alimentazione?"
+      "Che cosa offre la prima tradizione?",
+      "Che cosa ignora la seconda tradizione?",
+      "Quale sintesi sarebbe possibile?"
     ]
   },
   {
     "id": "it:speaking:c2g5",
-    "prompt": "«lo sport e la salute»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
+    "prompt": "«Lo sport e la salute»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
     "topic": "lo sport e la salute",
     "level": "C2",
     "curated": true,
@@ -9654,9 +9654,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Come sposti i termini del dibattito parlando dello sport e la salute?",
-      "Quale forma di controllo nasconde l’emancipazione parlando dello sport e la salute?",
-      "Quale principio difendi parlando dello sport e la salute?"
+      "Come sposti i termini del dibattito?",
+      "Quale forma di controllo nasconde l’emancipazione?",
+      "Quale principio difendi?"
     ]
   },
   {
@@ -9672,8 +9672,8 @@
     "speak_seconds": 240,
     "follow_ups": [
       "Quale cornice è crollata nella tua esperienza con i viaggi?",
-      "Che cosa hai ricostruito parlando dei viaggi?",
-      "Come racconteresti questa trasformazione parlando dei viaggi?"
+      "Che cosa hai ricostruito?",
+      "Come racconteresti questa trasformazione?"
     ]
   },
   {
@@ -9688,9 +9688,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale principio invoca ogni parte parlando del turismo?",
-      "Come esci dall’impasse senza tradire i principi parlando del turismo?",
-      "Quale concessione reciproca proporresti parlando del turismo?"
+      "Quale principio invoca ogni parte?",
+      "Come esci dall’impasse senza tradire i principi?",
+      "Quale concessione reciproca proporresti?"
     ]
   },
   {
@@ -9705,9 +9705,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale effetto perverso previeni nella riforma parlando dell’ambiente?",
-      "A quali condizioni la riforma sarebbe reversibile parlando dell’ambiente?",
-      "Quale costo accetti parlando dell’ambiente?"
+      "Quale effetto perverso previeni nella riforma?",
+      "A quali condizioni la riforma sarebbe reversibile?",
+      "Quale costo accetti?"
     ]
   },
   {
@@ -9722,9 +9722,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale ipotesi rivale formuli per prima parlando della raccolta differenziata?",
-      "Quale osservazione distinguerebbe le ipotesi parlando della raccolta differenziata?",
-      "Quale dato manca per decidere parlando della raccolta differenziata?"
+      "Quale ipotesi rivale formuli per prima?",
+      "Quale osservazione distinguerebbe le ipotesi?",
+      "Quale dato manca per decidere?"
     ]
   },
   {
@@ -9739,9 +9739,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale sacrificio impone la strategia parlando dei trasporti?",
-      "Come giustifichi questo sacrificio parlando dei trasporti?",
-      "Quale primo passo faresti parlando dei trasporti?"
+      "Quale sacrificio impone la strategia?",
+      "Come giustifichi questo sacrificio?",
+      "Quale primo passo faresti?"
     ]
   },
   {
@@ -9756,9 +9756,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tesi controintuitiva presenti parlando della tecnologia?",
-      "Cosa la rende difendibile parlando della tecnologia?",
-      "Dove incontra il suo limite parlando della tecnologia?"
+      "Quale tesi controintuitiva presenti?",
+      "Cosa la rende difendibile?",
+      "Dove incontra il suo limite?"
     ]
   },
   {
@@ -9773,9 +9773,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale aporia individui per prima parlando dei social network?",
-      "Come convivere con questa aporia senza negarla parlando dei social network?",
-      "Quale esempio la mostra parlando dei social network?"
+      "Quale aporia individui per prima?",
+      "Come convivere con questa aporia senza negarla?",
+      "Quale esempio la mostra?"
     ]
   },
   {
@@ -9790,9 +9790,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale congettura è più feconda per la ricerca parlando della vita online?",
-      "Quale congettura è più difficile da falsificare parlando della vita online?",
-      "Quale osservazione potrebbe smentirla parlando della vita online?"
+      "Quale congettura è più feconda per la ricerca?",
+      "Quale congettura è più difficile da falsificare?",
+      "Quale osservazione potrebbe smentirla?"
     ]
   },
   {
@@ -9807,9 +9807,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale interesse serve il discorso parlando dei media?",
-      "Quale genealogia ricostruisci parlando dei media?",
-      "Quale punto cieco rivela l’analisi parlando dei media?"
+      "Quale interesse serve il discorso?",
+      "Quale genealogia ricostruisci?",
+      "Quale punto cieco rivela l’analisi?"
     ]
   },
   {
@@ -9824,9 +9824,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale paradosso descrivi per primo parlando della cultura?",
-      "Come coesistono questi paradossi parlando della cultura?",
-      "Perché non si risolvono parlando della cultura?"
+      "Quale paradosso descrivi per primo?",
+      "Come coesistono questi paradossi?",
+      "Perché non si risolvono?"
     ]
   },
   {
@@ -9841,14 +9841,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Che cosa offre la prima tradizione parlando della musica?",
-      "Che cosa ignora la seconda tradizione parlando della musica?",
-      "Quale sintesi sarebbe possibile parlando della musica?"
+      "Che cosa offre la prima tradizione?",
+      "Che cosa ignora la seconda tradizione?",
+      "Quale sintesi sarebbe possibile?"
     ]
   },
   {
     "id": "it:speaking:c2g17",
-    "prompt": "«il cinema»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
+    "prompt": "«Il cinema»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
     "topic": "il cinema",
     "level": "C2",
     "curated": true,
@@ -9858,9 +9858,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Come sposti i termini del dibattito parlando del cinema?",
-      "Quale forma di controllo nasconde l’emancipazione parlando del cinema?",
-      "Quale principio difendi parlando del cinema?"
+      "Come sposti i termini del dibattito?",
+      "Quale forma di controllo nasconde l’emancipazione?",
+      "Quale principio difendi?"
     ]
   },
   {
@@ -9876,8 +9876,8 @@
     "speak_seconds": 240,
     "follow_ups": [
       "Quale cornice è crollata nella tua esperienza con la lettura?",
-      "Che cosa hai ricostruito parlando della lettura?",
-      "Come racconteresti questa trasformazione parlando della lettura?"
+      "Che cosa hai ricostruito?",
+      "Come racconteresti questa trasformazione?"
     ]
   },
   {
@@ -9892,9 +9892,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale principio invoca ogni parte parlando delle attività del tempo libero?",
-      "Come esci dall’impasse senza tradire i principi parlando delle attività del tempo libero?",
-      "Quale concessione reciproca proporresti parlando delle attività del tempo libero?"
+      "Quale principio invoca ogni parte?",
+      "Come esci dall’impasse senza tradire i principi?",
+      "Quale concessione reciproca proporresti?"
     ]
   },
   {
@@ -9909,9 +9909,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale effetto perverso previeni nella riforma parlando del volontariato?",
-      "A quali condizioni la riforma sarebbe reversibile parlando del volontariato?",
-      "Quale costo accetti parlando del volontariato?"
+      "Quale effetto perverso previeni nella riforma?",
+      "A quali condizioni la riforma sarebbe reversibile?",
+      "Quale costo accetti?"
     ]
   },
   {
@@ -9926,9 +9926,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale ipotesi rivale formuli per prima parlando della vita associativa?",
-      "Quale osservazione distinguerebbe le ipotesi parlando della vita associativa?",
-      "Quale dato manca per decidere parlando della vita associativa?"
+      "Quale ipotesi rivale formuli per prima?",
+      "Quale osservazione distinguerebbe le ipotesi?",
+      "Quale dato manca per decidere?"
     ]
   },
   {
@@ -9943,9 +9943,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale sacrificio impone la strategia parlando della famiglia?",
-      "Come giustifichi questo sacrificio parlando della famiglia?",
-      "Quale primo passo faresti parlando della famiglia?"
+      "Quale sacrificio impone la strategia?",
+      "Come giustifichi questo sacrificio?",
+      "Quale primo passo faresti?"
     ]
   },
   {
@@ -9960,9 +9960,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tesi controintuitiva presenti parlando degli amici?",
-      "Cosa la rende difendibile parlando degli amici?",
-      "Dove incontra il suo limite parlando degli amici?"
+      "Quale tesi controintuitiva presenti?",
+      "Cosa la rende difendibile?",
+      "Dove incontra il suo limite?"
     ]
   },
   {
@@ -9977,9 +9977,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale aporia individui per prima parlando della casa?",
-      "Come convivere con questa aporia senza negarla parlando della casa?",
-      "Quale esempio la mostra parlando della casa?"
+      "Quale aporia individui per prima?",
+      "Come convivere con questa aporia senza negarla?",
+      "Quale esempio la mostra?"
     ]
   },
   {
@@ -9994,9 +9994,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale congettura è più feconda per la ricerca parlando della città?",
-      "Quale congettura è più difficile da falsificare parlando della città?",
-      "Quale osservazione potrebbe smentirla parlando della città?"
+      "Quale congettura è più feconda per la ricerca?",
+      "Quale congettura è più difficile da falsificare?",
+      "Quale osservazione potrebbe smentirla?"
     ]
   },
   {
@@ -10011,9 +10011,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale interesse serve il discorso parlando della campagna?",
-      "Quale genealogia ricostruisci parlando della campagna?",
-      "Quale punto cieco rivela l’analisi parlando della campagna?"
+      "Quale interesse serve il discorso?",
+      "Quale genealogia ricostruisci?",
+      "Quale punto cieco rivela l’analisi?"
     ]
   },
   {
@@ -10028,9 +10028,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale paradosso descrivi per primo parlando dei soldi?",
-      "Come coesistono questi paradossi parlando dei soldi?",
-      "Perché non si risolvono parlando dei soldi?"
+      "Quale paradosso descrivi per primo?",
+      "Come coesistono questi paradossi?",
+      "Perché non si risolvono?"
     ]
   },
   {
@@ -10045,14 +10045,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Che cosa offre la prima tradizione parlando del lavoro?",
-      "Che cosa ignora la seconda tradizione parlando del lavoro?",
-      "Quale sintesi sarebbe possibile parlando del lavoro?"
+      "Che cosa offre la prima tradizione?",
+      "Che cosa ignora la seconda tradizione?",
+      "Quale sintesi sarebbe possibile?"
     ]
   },
   {
     "id": "it:speaking:c2g29",
-    "prompt": "«la disoccupazione»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
+    "prompt": "«La disoccupazione»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
     "topic": "la disoccupazione",
     "level": "C2",
     "curated": true,
@@ -10062,9 +10062,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Come sposti i termini del dibattito parlando della disoccupazione?",
-      "Quale forma di controllo nasconde l’emancipazione parlando della disoccupazione?",
-      "Quale principio difendi parlando della disoccupazione?"
+      "Come sposti i termini del dibattito?",
+      "Quale forma di controllo nasconde l’emancipazione?",
+      "Quale principio difendi?"
     ]
   },
   {
@@ -10080,8 +10080,8 @@
     "speak_seconds": 240,
     "follow_ups": [
       "Quale cornice è crollata nella tua esperienza con la formazione?",
-      "Che cosa hai ricostruito parlando della formazione?",
-      "Come racconteresti questa trasformazione parlando della formazione?"
+      "Che cosa hai ricostruito?",
+      "Come racconteresti questa trasformazione?"
     ]
   },
   {
@@ -10096,9 +10096,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale principio invoca ogni parte parlando della scuola?",
-      "Come esci dall’impasse senza tradire i principi parlando della scuola?",
-      "Quale concessione reciproca proporresti parlando della scuola?"
+      "Quale principio invoca ogni parte?",
+      "Come esci dall’impasse senza tradire i principi?",
+      "Quale concessione reciproca proporresti?"
     ]
   },
   {
@@ -10113,9 +10113,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale effetto perverso previeni nella riforma parlando delle lingue?",
-      "A quali condizioni la riforma sarebbe reversibile parlando delle lingue?",
-      "Quale costo accetti parlando delle lingue?"
+      "Quale effetto perverso previeni nella riforma?",
+      "A quali condizioni la riforma sarebbe reversibile?",
+      "Quale costo accetti?"
     ]
   },
   {
@@ -10130,9 +10130,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale ipotesi rivale formuli per prima parlando dell’immigrazione?",
-      "Quale osservazione distinguerebbe le ipotesi parlando dell’immigrazione?",
-      "Quale dato manca per decidere parlando dell’immigrazione?"
+      "Quale ipotesi rivale formuli per prima?",
+      "Quale osservazione distinguerebbe le ipotesi?",
+      "Quale dato manca per decidere?"
     ]
   },
   {
@@ -10147,9 +10147,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale sacrificio impone la strategia parlando della diversità?",
-      "Come giustifichi questo sacrificio parlando della diversità?",
-      "Quale primo passo faresti parlando della diversità?"
+      "Quale sacrificio impone la strategia?",
+      "Come giustifichi questo sacrificio?",
+      "Quale primo passo faresti?"
     ]
   },
   {
@@ -10164,9 +10164,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale tesi controintuitiva presenti parlando delle tradizioni?",
-      "Cosa la rende difendibile parlando delle tradizioni?",
-      "Dove incontra il suo limite parlando delle tradizioni?"
+      "Quale tesi controintuitiva presenti?",
+      "Cosa la rende difendibile?",
+      "Dove incontra il suo limite?"
     ]
   },
   {
@@ -10181,9 +10181,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale aporia individui per prima parlando delle feste?",
-      "Come convivere con questa aporia senza negarla parlando delle feste?",
-      "Quale esempio la mostra parlando delle feste?"
+      "Quale aporia individui per prima?",
+      "Come convivere con questa aporia senza negarla?",
+      "Quale esempio la mostra?"
     ]
   },
   {
@@ -10198,9 +10198,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale congettura è più feconda per la ricerca parlando della gastronomia?",
-      "Quale congettura è più difficile da falsificare parlando della gastronomia?",
-      "Quale osservazione potrebbe smentirla parlando della gastronomia?"
+      "Quale congettura è più feconda per la ricerca?",
+      "Quale congettura è più difficile da falsificare?",
+      "Quale osservazione potrebbe smentirla?"
     ]
   },
   {
@@ -10215,9 +10215,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale interesse serve il discorso parlando del clima?",
-      "Quale genealogia ricostruisci parlando del clima?",
-      "Quale punto cieco rivela l’analisi parlando del clima?"
+      "Quale interesse serve il discorso?",
+      "Quale genealogia ricostruisci?",
+      "Quale punto cieco rivela l’analisi?"
     ]
   },
   {
@@ -10232,9 +10232,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale paradosso descrivi per primo parlando dell’energia?",
-      "Come coesistono questi paradossi parlando dell’energia?",
-      "Perché non si risolvono parlando dell’energia?"
+      "Quale paradosso descrivi per primo?",
+      "Come coesistono questi paradossi?",
+      "Perché non si risolvono?"
     ]
   },
   {
@@ -10249,14 +10249,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Che cosa offre la prima tradizione parlando dell’inquinamento?",
-      "Che cosa ignora la seconda tradizione parlando dell’inquinamento?",
-      "Quale sintesi sarebbe possibile parlando dell’inquinamento?"
+      "Che cosa offre la prima tradizione?",
+      "Che cosa ignora la seconda tradizione?",
+      "Quale sintesi sarebbe possibile?"
     ]
   },
   {
     "id": "it:speaking:c2g41",
-    "prompt": "«la mobilità»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
+    "prompt": "«La mobilità»: emancipazione o nuova forma di controllo? Sposta i termini del dibattito.",
     "topic": "la mobilità",
     "level": "C2",
     "curated": true,
@@ -10266,9 +10266,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Come sposti i termini del dibattito parlando della mobilità?",
-      "Quale forma di controllo nasconde l’emancipazione parlando della mobilità?",
-      "Quale principio difendi parlando della mobilità?"
+      "Come sposti i termini del dibattito?",
+      "Quale forma di controllo nasconde l’emancipazione?",
+      "Quale principio difendi?"
     ]
   },
   {
@@ -10284,8 +10284,8 @@
     "speak_seconds": 240,
     "follow_ups": [
       "Quale cornice è crollata nella tua esperienza con il digitale?",
-      "Che cosa hai ricostruito parlando del digitale?",
-      "Come racconteresti questa trasformazione parlando del digitale?"
+      "Che cosa hai ricostruito?",
+      "Come racconteresti questa trasformazione?"
     ]
   },
   {
@@ -10300,9 +10300,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale principio invoca ogni parte parlando della pubblicità?",
-      "Come esci dall’impasse senza tradire i principi parlando della pubblicità?",
-      "Quale concessione reciproca proporresti parlando della pubblicità?"
+      "Quale principio invoca ogni parte?",
+      "Come esci dall’impasse senza tradire i principi?",
+      "Quale concessione reciproca proporresti?"
     ]
   },
   {
@@ -10317,9 +10317,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale effetto perverso previeni nella riforma parlando del consumo?",
-      "A quali condizioni la riforma sarebbe reversibile parlando del consumo?",
-      "Quale costo accetti parlando del consumo?"
+      "Quale effetto perverso previeni nella riforma?",
+      "A quali condizioni la riforma sarebbe reversibile?",
+      "Quale costo accetti?"
     ]
   },
   {
@@ -10334,9 +10334,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quale ipotesi rivale formuli per prima parlando del tempo libero?",
-      "Quale osservazione distinguerebbe le ipotesi parlando del tempo libero?",
-      "Quale dato manca per decidere parlando del tempo libero?"
+      "Quale ipotesi rivale formuli per prima?",
+      "Quale osservazione distinguerebbe le ipotesi?",
+      "Quale dato manca per decidere?"
     ]
   }
 ]

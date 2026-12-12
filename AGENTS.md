@@ -653,6 +653,30 @@ own quote block. `item.meta` keeps the old flat bullet string for tests and othe
 consumers. A host can name its own directory card
 with `data-directory-self`; the default is `languages`.
 
+### Daily bank: no template scaffolding
+
+The generated speaking, writing and journal cards once embedded the topic or task
+in a fixed skeleton — `sobre el tema «la salud»`, `Zum Thema „…“`,
+`Para a tarefa «…»: …`, `Che cosa cambieresti parlando della …?`. Those labels are
+not content. `scripts/repair-daily-templates.py` removes them (idempotent, `--check`
+reports without writing) and is the script to rerun after a bulk card import. It
+keeps every id, count and level intact. The same pass also strips topic-derived
+German compounds after `Welcher/Welches/Welche` (`Welches Internetopfer…` →
+`Welches Opfer…`), collapses French `de de`, fixes `?.` and double spaces, and
+aligns the Italian/Spanish closing question with the prompt's register
+(`Presentati… Puoi dirmi di più?`).
+
+`scripts/audit-daily-quality.js` now fails on a surviving label: a follow-up whose
+colon prefix names the task, topic or exam; the Spanish/Portuguese `el tema «…»`
+wrapper; the German `Thema „…“` wrapper; the Italian `parlando di…` tail; and a
+quoted topic in Armenian, Georgian, Tatar, Bashkir, Chuvash or Breton. Russian and
+Greek prompts keep the standard `на тему «…»` / `θέμα «…»` citation because removing
+the quotes would need case declension, but their follow-ups use `этой теме` /
+`αυτό το θέμα`. The same script normalises exam metadata: duplicate exam names are
+collapsed (`C1 Advanced (CAE)` → `Cambridge C1 Advanced`), clearly wrong part
+labels are corrected, and a small `CARD_OVERRIDES` map tags cards whose activity or
+exam label must point at a COSYgames surface.
+
 ### Speaking tab (curated CEFR prompts + exam brief)
 
 The Speaking tab reads COSYpractice `data/daily/<lang>/speaking.json`. Every one of
@@ -679,7 +703,10 @@ in COSYpractice with `node scripts/validate-daily-prompts.js`. Tests:
 `tests/daily-strip.test.js`.
 
 French cards also carry `theme`, the category id from
-`COSYpractice/data/exam/fr/delf-dalf-themes.json`. The catalogue lists the DELF B1,
+`COSYpractice/data/exam/fr/delf-dalf-themes.json`. It is optional metadata: only
+cards already mapped to a catalogue category carry it. Do not fill it with keyword
+guesses — a book review about food belongs to `alimentation`, not
+`loisirs-culture`, and a simple matcher gets that wrong. The catalogue lists the DELF B1,
 DELF B2, DALF C1 and DALF C2 themes supplied for exam preparation (55 categories,
 545 themes) with the official task shapes, exam-format notes, method advice and
 example subjects. The Exam Preparation course page (`courses/exam-preparation.html`)
@@ -806,7 +833,12 @@ selects that exact card, 100 Questions renders a dedicated exact-card screen, an
 Scene Match auto-starts with the exact prompt and follow-ups. If the id is missing
 or the fetch fails, each game falls back to its normal level-based card.
 `gamePracticeLink()` in `js/daily-strip.js` derives the URL from the card, so no
-game URL is stored in the daily JSON. The link is only shown where the game has
+game URL is stored in the daily JSON. Exam role-play links add `&mode=exam`;
+COSYgames Roleplay then opens two cards — an **Examiner** card with the exam
+script, hints, follow-up questions and marking criteria, and a **Student** card
+with the task and timing. The examiner briefs live in
+`COSYgames/roleplay/exam-briefs.js` and cover IELTS, Cambridge, Trinity, TOEFL,
+ECPE, DELF/DALF, TCF, CILS, CELI, ТБУ/ТРКИ and Ελληνομάθεια. The link is only shown where the game has
 content: Roleplay covers en/fr/it/ru/el, and the interview deck covers en/fr/ru.
 Both games have **General** and **Exam** controls: Roleplay filters general
 `role-play` cards or exam speaking cards; 100 Questions offers a general
@@ -815,6 +847,17 @@ conversation path (A2-B1 stages) or the full exam interview. Photo Description
 photographs. Labels are `strip_game_role_play` and `strip_game_interview` in the
 five UI dictionaries, and the link opens in a new tab with
 `rel="noopener noreferrer"`. Tests: `tests/daily-strip.test.js`.
+
+Dialogue, role-play and picture-description practice is owned by COSYgames, so the
+gateway does not author those cards. It tags the matching daily cards with the
+activity the strip needs, and the exam page links the CILS `Dialogo con
+l'esaminatore`, the Russian dialogue line and the Greek picture-description and
+dialogue line to the same games. A missing CILS Parte 1 card at B2-C2 is therefore
+intentional: the dialogue lives in COSYgames Roleplay, not in this bank. Greek oral
+cards carry task labels from their leading verb (`Περιγραφή`, `Ανάλυση`, …), and
+`Είστε σε …` prompts are tagged `role-play` so the strip opens COSYgames Roleplay.
+English exam timers are per-card speaking times from `EN_SPEAK_SECONDS` in
+`scripts/repair-daily-templates.py`, not whole exam-part durations.
 
 ## Daily writing prompts: exam and general tracks
 
