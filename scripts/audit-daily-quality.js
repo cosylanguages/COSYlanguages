@@ -47,6 +47,20 @@ function checkCards(lang, slot) {
             const declared = String(card.exam || '').match(/\b(A1|A2|B1|B2|C1|C2)\b/);
             if (declared && declared[1] !== card.level) errors.push(`${lang}/${slot}: exam label ${card.exam} does not match ${card.level} (${card.id})`);
         }
+        if (slot === 'speaking' && !(Number(card.speak_seconds) > 0)) {
+            errors.push(`${lang}/${slot}: speak_seconds must be positive (${card.id})`);
+        }
+        if (slot === 'writing' || slot === 'journal') {
+            if (!Array.isArray(card.checklist) || card.checklist.length < 2 || card.checklist.length > 3) {
+                errors.push(`${lang}/${slot}: checklist must have 2-3 items (${card.id})`);
+            }
+            if (!(Number(card.word_min) > 0) || !(Number(card.word_max) > Number(card.word_min))) {
+                errors.push(`${lang}/${slot}: word range is invalid (${card.id})`);
+            }
+            if (!(Number(card.write_minutes) > 0)) {
+                errors.push(`${lang}/${slot}: write_minutes must be positive (${card.id})`);
+            }
+        }
     }
     counts[`${lang}/${slot}`] = curated.length;
     return curated;

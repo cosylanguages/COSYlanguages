@@ -1303,7 +1303,7 @@
   },
   {
     "id": "en:writing:wgx8",
-    "prompt": "Explain how to get from your home to the nearest station in five steps. Use words like turn left, go straight and next to.",
+    "prompt": "Explain how to get from your home to the nearest station in five steps. Use phrases such as “turn left”, “go straight” and “next to”.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -2890,7 +2890,7 @@
   },
   {
     "id": "en:writing:gx20",
-    "prompt": "Explain how to get from your home to the nearest station. Use landmarks and turn left or right.",
+    "prompt": "Explain how to get from your home to the nearest station. Use landmarks and phrases such as “turn left” or “turn right”.",
     "level": "A1",
     "curated": true,
     "track": "general",
