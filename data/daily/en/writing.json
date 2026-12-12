@@ -1441,7 +1441,7 @@
   },
   {
     "id": "en:writing:wgx14",
-    "prompt": "Summarise the main arguments for and against remote work in about 220 words, keeping the argument and the evidence but cutting the examples.",
+    "prompt": "Write a balanced summary of the main arguments for and against remote work. Keep it to about 220 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -11843,7 +11843,7 @@
   },
   {
     "id": "en:writing:c2e1",
-    "prompt": "Write an essay examining the claim that moral luck exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether the role of luck in success undermines the idea that people deserve what they achieve. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11867,7 +11867,7 @@
   },
   {
     "id": "en:writing:c2e2",
-    "prompt": "Write an article for a serious magazine analysing why algorithmic governance attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Write an article for a serious magazine analysing why algorithmic decision-making provokes such strong public reactions. Use examples and a measured conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11891,7 +11891,7 @@
   },
   {
     "id": "en:writing:c2e3",
-    "prompt": "Write a critical review of a work that engages with the attention economy. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that explores the attention economy. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11915,7 +11915,7 @@
   },
   {
     "id": "en:writing:c2e4",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with epistemic trust. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of declining trust in experts. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11963,7 +11963,7 @@
   },
   {
     "id": "en:writing:c2e6",
-    "prompt": "Write an essay examining the claim that restorative justice exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether restorative justice offers a coherent alternative to punishment. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12011,7 +12011,7 @@
   },
   {
     "id": "en:writing:c2e8",
-    "prompt": "Write a critical review of a work that engages with the right to be forgotten. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that deals with the right to be forgotten. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12035,7 +12035,7 @@
   },
   {
     "id": "en:writing:c2e9",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with universal basic services. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of universal basic services. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12083,7 +12083,7 @@
   },
   {
     "id": "en:writing:c2e11",
-    "prompt": "Write an essay examining the claim that synthetic media exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether synthetic media exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12107,7 +12107,7 @@
   },
   {
     "id": "en:writing:c2e12",
-    "prompt": "Write an article for a serious magazine analysing why climate reparations attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Write an article for a serious magazine analysing why climate reparations attract such strong reactions. Use examples and a measured conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12131,7 +12131,7 @@
   },
   {
     "id": "en:writing:c2e13",
-    "prompt": "Write a critical review of a work that engages with platform monopolies. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that deals with platform monopolies. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12155,7 +12155,7 @@
   },
   {
     "id": "en:writing:c2e14",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with civic virtue. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of promoting civic virtue through public policy. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12203,7 +12203,7 @@
   },
   {
     "id": "en:writing:c2e16",
-    "prompt": "Write an essay examining the claim that deliberative democracy exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether deliberative democracy can deliver better decisions than representative politics. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12251,7 +12251,7 @@
   },
   {
     "id": "en:writing:c2e18",
-    "prompt": "Write a critical review of a work that engages with autonomous weapons. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that deals with autonomous weapons. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12275,7 +12275,7 @@
   },
   {
     "id": "en:writing:c2e19",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with the ethics of care. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of applying an ethics of care to public services. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12323,7 +12323,7 @@
   },
   {
     "id": "en:writing:c2e21",
-    "prompt": "Write an essay examining the claim that historical memory exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether historical memory exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12371,7 +12371,7 @@
   },
   {
     "id": "en:writing:c2e23",
-    "prompt": "Write a critical review of a work that engages with aesthetic value. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that engages with aesthetic value. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12395,7 +12395,7 @@
   },
   {
     "id": "en:writing:c2e24",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with institutional trust. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of declining institutional trust. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12443,7 +12443,7 @@
   },
   {
     "id": "en:writing:c2e26",
-    "prompt": "Write an essay examining the claim that free speech on campus exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether campus free speech exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12491,7 +12491,7 @@
   },
   {
     "id": "en:writing:c2e28",
-    "prompt": "Write a critical review of a work that engages with consumer sovereignty. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that deals with consumer sovereignty. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12515,7 +12515,7 @@
   },
   {
     "id": "en:writing:c2e29",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with the tragedy of the commons. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of commons-based governance. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12563,7 +12563,7 @@
   },
   {
     "id": "en:writing:c2e31",
-    "prompt": "Write an essay examining the claim that the politics of nostalgia exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether the politics of nostalgia exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12611,7 +12611,7 @@
   },
   {
     "id": "en:writing:c2e33",
-    "prompt": "Write a critical review of a work that engages with digital sovereignty. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that deals with digital sovereignty. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12635,7 +12635,7 @@
   },
   {
     "id": "en:writing:c2e34",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with the purpose of education. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of redefining the purpose of education. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12683,7 +12683,7 @@
   },
   {
     "id": "en:writing:c2e36",
-    "prompt": "Write an essay examining the claim that the distribution of attention exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether the distribution of attention exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12731,7 +12731,7 @@
   },
   {
     "id": "en:writing:c2e38",
-    "prompt": "Write a critical review of a work that engages with the authority of science. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that deals with the authority of science. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12755,7 +12755,7 @@
   },
   {
     "id": "en:writing:c2e39",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with the ethics of prediction. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of predictive decision-making. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12803,7 +12803,7 @@
   },
   {
     "id": "en:writing:c2e41",
-    "prompt": "Write an essay examining the claim that the meaning of merit exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether the meaning of merit exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12827,7 +12827,7 @@
   },
   {
     "id": "en:writing:c2e42",
-    "prompt": "Write an article for a serious magazine analysing why the limits of empathy attracts such strong reactions. Use examples and a measured conclusion.",
+    "prompt": "Write an article for a serious magazine analysing why the limits of empathy attract such strong reactions. Use examples and a measured conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12851,7 +12851,7 @@
   },
   {
     "id": "en:writing:c2e43",
-    "prompt": "Write a critical review of a work that engages with the ethics of humour. Assess its argument, evidence and cultural significance.",
+    "prompt": "Write a critical review of a book, film or exhibition that deals with the ethics of humour. Assess its argument, evidence and cultural significance.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12875,7 +12875,7 @@
   },
   {
     "id": "en:writing:c2e44",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities associated with the politics of memory. Recommend a course of action.",
+    "prompt": "Write a report for a policy institute assessing the risks and opportunities of public memory projects. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12923,7 +12923,7 @@
   },
   {
     "id": "en:writing:c2e46",
-    "prompt": "Write an essay examining the claim that the common good exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether the idea of the common good exposes a contradiction in contemporary values. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12947,7 +12947,7 @@
   },
   {
     "id": "en:writing:c2g1",
-    "prompt": "Describe how moral luck has changed in your community. What has been gained, what has been lost, and who decides?",
+    "prompt": "Write an article describing how ideas about luck and merit have changed in your community. Explain what has been gained, what has been lost and who decides.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12970,7 +12970,7 @@
   },
   {
     "id": "en:writing:c2g2",
-    "prompt": "Write a case study about a decision involving algorithmic governance. What happened, and what does it reveal about responsibility?",
+    "prompt": "Write a case study about a decision made by an algorithm that affected real people. What happened, and what does it reveal about responsibility?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13016,7 +13016,7 @@
   },
   {
     "id": "en:writing:c2g4",
-    "prompt": "Write a proposal persuading a decision-maker to act on epistemic trust. Address the strongest objection.",
+    "prompt": "Write a proposal persuading a decision-maker to rebuild trust in expert advice. Address the strongest objection.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13039,7 +13039,7 @@
   },
   {
     "id": "en:writing:c2g5",
-    "prompt": "Explain the trade-offs involved in cultural appropriation for an intelligent general reader.",
+    "prompt": "Explain the trade-offs involved in debates about cultural appropriation for an intelligent general reader. Use concrete examples.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13062,7 +13062,7 @@
   },
   {
     "id": "en:writing:c2g6",
-    "prompt": "Write guidance for a team on how to handle restorative justice fairly and consistently.",
+    "prompt": "Write guidance for a community organisation on how to run a restorative justice process fairly. Include the principles and two examples.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13085,7 +13085,7 @@
   },
   {
     "id": "en:writing:c2g7",
-    "prompt": "Summarise the main arguments for and against intergenerational fairness in about 240 words.",
+    "prompt": "Write a balanced summary of the main arguments for and against treating intergenerational fairness as a policy priority. Keep it to about 240 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13108,7 +13108,7 @@
   },
   {
     "id": "en:writing:c2g8",
-    "prompt": "Write a critical review of a policy, service or publication concerned with the right to be forgotten.",
+    "prompt": "Write a critical review of a book or report about the right to be forgotten. Evaluate its argument, evidence and practical proposals.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13154,7 +13154,7 @@
   },
   {
     "id": "en:writing:c2g10",
-    "prompt": "Write a formal message to an organisation about neurotechnology. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message to a research organisation about neurotechnology. State the concern, its impact and what you want them to do.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13177,7 +13177,7 @@
   },
   {
     "id": "en:writing:c2g11",
-    "prompt": "Write a short scene in which two people disagree about synthetic media without naming it directly.",
+    "prompt": "Write a short scene in which two people disagree about synthetic media without naming it directly. Show the disagreement through what they say and do.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13200,7 +13200,7 @@
   },
   {
     "id": "en:writing:c2g12",
-    "prompt": "Write a reflective journal entry about your own changing view on climate reparations.",
+    "prompt": "Write a reflective journal entry about how your view on climate reparations has changed.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13223,7 +13223,7 @@
   },
   {
     "id": "en:writing:c2g13",
-    "prompt": "Describe how platform monopolies has changed in your community. What has been gained, what has been lost, and who decides?",
+    "prompt": "Write an article describing how platform monopolies have changed life in your community. Explain what has been gained, what has been lost and who decides.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13246,7 +13246,7 @@
   },
   {
     "id": "en:writing:c2g14",
-    "prompt": "Write a case study about a decision involving civic virtue. What happened, and what does it reveal about responsibility?",
+    "prompt": "Write a case study about a decision that tested civic virtue in a community. What happened, and what does it reveal about responsibility?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13269,7 +13269,7 @@
   },
   {
     "id": "en:writing:c2g15",
-    "prompt": "Write a briefing note explaining the main tensions around the meaning of work. What should readers understand first?",
+    "prompt": "Write a briefing note explaining the main tensions around the meaning of work today. What should readers understand first?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13292,7 +13292,7 @@
   },
   {
     "id": "en:writing:c2g16",
-    "prompt": "Write a proposal persuading a decision-maker to act on deliberative democracy. Address the strongest objection.",
+    "prompt": "Write a proposal persuading a decision-maker to strengthen deliberative democracy in your area. Address the strongest objection.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13315,7 +13315,7 @@
   },
   {
     "id": "en:writing:c2g17",
-    "prompt": "Explain the trade-offs involved in genetic privacy for an intelligent general reader.",
+    "prompt": "Explain the trade-offs involved in protecting genetic privacy for an intelligent general reader. Use concrete examples.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13338,7 +13338,7 @@
   },
   {
     "id": "en:writing:c2g18",
-    "prompt": "Write guidance for a team on how to handle autonomous weapons fairly and consistently.",
+    "prompt": "Write guidance for a policy team on how to assess the ethical risks of autonomous weapons. Include the principles and two examples.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13361,7 +13361,7 @@
   },
   {
     "id": "en:writing:c2g19",
-    "prompt": "Summarise the main arguments for and against the ethics of care in about 240 words.",
+    "prompt": "Write a balanced summary of the main arguments for and against applying an ethics of care to public policy. Keep it to about 240 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13384,7 +13384,7 @@
   },
   {
     "id": "en:writing:c2g20",
-    "prompt": "Write a critical review of a policy, service or publication concerned with public reason.",
+    "prompt": "Write a critical review of a book or report about public reason in politics. Evaluate its argument, evidence and practical proposals.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13430,7 +13430,7 @@
   },
   {
     "id": "en:writing:c2g22",
-    "prompt": "Write a formal message to an organisation about language extinction. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message to a cultural organisation about language extinction. State the concern, its impact and what you want them to do.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13453,7 +13453,7 @@
   },
   {
     "id": "en:writing:c2g23",
-    "prompt": "Write a short scene in which two people disagree about aesthetic value without naming it directly.",
+    "prompt": "Write a short scene in which two people disagree about aesthetic value without naming it directly. Show the disagreement through what they say and do.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13476,7 +13476,7 @@
   },
   {
     "id": "en:writing:c2g24",
-    "prompt": "Write a reflective journal entry about your own changing view on institutional trust.",
+    "prompt": "Write a reflective journal entry about how your view on institutional trust has changed.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13499,7 +13499,7 @@
   },
   {
     "id": "en:writing:c2g25",
-    "prompt": "Describe how the limits of expertise has changed in your community. What has been gained, what has been lost, and who decides?",
+    "prompt": "Write an article describing how the limits of expertise have changed in your community. Explain what has been gained, what has been lost and who decides.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13522,7 +13522,7 @@
   },
   {
     "id": "en:writing:c2g26",
-    "prompt": "Write a case study about a decision involving free speech on campus. What happened, and what does it reveal about responsibility?",
+    "prompt": "Write a case study about a free-speech dispute on a campus. What happened, and what does it reveal about responsibility?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13568,7 +13568,7 @@
   },
   {
     "id": "en:writing:c2g28",
-    "prompt": "Write a proposal persuading a decision-maker to act on consumer sovereignty. Address the strongest objection.",
+    "prompt": "Write a proposal persuading a decision-maker to strengthen consumer sovereignty. Address the strongest objection.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13591,7 +13591,7 @@
   },
   {
     "id": "en:writing:c2g29",
-    "prompt": "Explain the trade-offs involved in the tragedy of the commons for an intelligent general reader.",
+    "prompt": "Explain the trade-offs involved in managing a common resource for an intelligent general reader. Use concrete examples.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13614,7 +13614,7 @@
   },
   {
     "id": "en:writing:c2g30",
-    "prompt": "Write guidance for a team on how to handle identity and citizenship fairly and consistently.",
+    "prompt": "Write guidance for a school on how to teach identity and citizenship fairly. Include the principles and two examples.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13637,7 +13637,7 @@
   },
   {
     "id": "en:writing:c2g31",
-    "prompt": "Summarise the main arguments for and against the politics of nostalgia in about 240 words.",
+    "prompt": "Write a balanced summary of the main arguments for and against the politics of nostalgia. Keep it to about 240 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13660,7 +13660,7 @@
   },
   {
     "id": "en:writing:c2g32",
-    "prompt": "Write a critical review of a policy, service or publication concerned with the ethics of storytelling.",
+    "prompt": "Write a critical review of a book or report about the ethics of storytelling. Evaluate its argument, evidence and practical proposals.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13706,7 +13706,7 @@
   },
   {
     "id": "en:writing:c2g34",
-    "prompt": "Write a formal message to an organisation about the purpose of education. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message to a school board about the purpose of education. State the concern, its impact and what you want them to do.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13729,7 +13729,7 @@
   },
   {
     "id": "en:writing:c2g35",
-    "prompt": "Write a short scene in which two people disagree about the moral status of animals without naming it directly.",
+    "prompt": "Write a short scene in which two people disagree about the moral status of animals without naming it directly. Show the disagreement through what they say and do.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13752,7 +13752,7 @@
   },
   {
     "id": "en:writing:c2g36",
-    "prompt": "Write a reflective journal entry about your own changing view on the distribution of attention.",
+    "prompt": "Write a reflective journal entry about how your view on the distribution of attention has changed.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13775,7 +13775,7 @@
   },
   {
     "id": "en:writing:c2g37",
-    "prompt": "Describe how the future of friendship has changed in your community. What has been gained, what has been lost, and who decides?",
+    "prompt": "Write an article describing how friendship has changed in your community. Explain what has been gained, what has been lost and who decides.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13798,7 +13798,7 @@
   },
   {
     "id": "en:writing:c2g38",
-    "prompt": "Write a case study about a decision involving the authority of science. What happened, and what does it reveal about responsibility?",
+    "prompt": "Write a case study about a decision that tested the authority of science. What happened, and what does it reveal about responsibility?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13821,7 +13821,7 @@
   },
   {
     "id": "en:writing:c2g39",
-    "prompt": "Write a briefing note explaining the main tensions around the ethics of prediction. What should readers understand first?",
+    "prompt": "Write a briefing note explaining the main tensions around predictive decision-making. What should readers understand first?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13844,7 +13844,7 @@
   },
   {
     "id": "en:writing:c2g40",
-    "prompt": "Write a proposal persuading a decision-maker to act on the ownership of data. Address the strongest objection.",
+    "prompt": "Write a proposal persuading a decision-maker to change how data ownership works. Address the strongest objection.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13867,7 +13867,7 @@
   },
   {
     "id": "en:writing:c2g41",
-    "prompt": "Explain the trade-offs involved in the meaning of merit for an intelligent general reader.",
+    "prompt": "Explain the trade-offs involved in defining merit for an intelligent general reader. Use concrete examples.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13890,7 +13890,7 @@
   },
   {
     "id": "en:writing:c2g42",
-    "prompt": "Write guidance for a team on how to handle the limits of empathy fairly and consistently.",
+    "prompt": "Write guidance for a public service team on how to make decisions when empathy reaches its limits. Include the principles and two examples.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13913,7 +13913,7 @@
   },
   {
     "id": "en:writing:c2g43",
-    "prompt": "Summarise the main arguments for and against the ethics of humour in about 240 words.",
+    "prompt": "Write a balanced summary of the main arguments for and against regulating humour. Keep it to about 240 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13936,7 +13936,7 @@
   },
   {
     "id": "en:writing:c2g44",
-    "prompt": "Write a critical review of a policy, service or publication concerned with the politics of memory.",
+    "prompt": "Write a critical review of a book or report about the politics of memory. Evaluate its argument, evidence and practical proposals.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13982,7 +13982,7 @@
   },
   {
     "id": "en:writing:c2g46",
-    "prompt": "Write a formal message to an organisation about the common good. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message to a public body about the common good. State the concern, its impact and what you want them to do.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14005,7 +14005,7 @@
   },
   {
     "id": "en:writing:c2g47",
-    "prompt": "Write a short scene in which two people disagree about the ethics of risk without naming it directly.",
+    "prompt": "Write a short scene in which two people disagree about the ethics of risk without naming it directly. Show the disagreement through what they say and do.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14028,7 +14028,7 @@
   },
   {
     "id": "en:writing:c2g48",
-    "prompt": "Write a reflective journal entry about your own changing view on the value of uncertainty.",
+    "prompt": "Write a reflective journal entry about how your view on the value of uncertainty has changed.",
     "level": "C2",
     "curated": true,
     "track": "general",

@@ -8654,7 +8654,7 @@
   },
   {
     "id": "en:speaking:c2e1",
-    "prompt": "Critically examine the claim that moral luck is widely misunderstood. What would a more accurate account look like?",
+    "prompt": "To what extent are people responsible for outcomes that depend on luck rather than effort? Use examples to examine where moral judgement should stop.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8671,7 +8671,7 @@
   },
   {
     "id": "en:speaking:c2e2",
-    "prompt": "Discuss the ethical and practical tensions involved in algorithmic governance. Which tension is hardest to resolve?",
+    "prompt": "What ethical and practical problems arise when algorithms make decisions about people's lives? Which problem is hardest to solve?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8688,7 +8688,7 @@
   },
   {
     "id": "en:speaking:c2e3",
-    "prompt": "To what extent should the attention economy shape public policy? Defend your position against the strongest objection.",
+    "prompt": "Should governments intervene in the attention economy to protect public wellbeing? Defend your view against the strongest objection.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8705,7 +8705,7 @@
   },
   {
     "id": "en:speaking:c2e4",
-    "prompt": "Analyse how epistemic trust is changing. Which consequences deserve most attention, and why?",
+    "prompt": "How is trust in experts and institutions changing, and which consequences matter most? Give examples.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8722,7 +8722,7 @@
   },
   {
     "id": "en:speaking:c2e5",
-    "prompt": "Evaluate the view that cultural appropriation reveals a deeper conflict in contemporary society.",
+    "prompt": "Does the debate about cultural appropriation reveal a deeper conflict about power and identity in contemporary society? Explain your view.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8739,7 +8739,7 @@
   },
   {
     "id": "en:speaking:c2e6",
-    "prompt": "What does restorative justice require of individuals and institutions? Are those demands reasonable?",
+    "prompt": "What does restorative justice ask of offenders, victims and institutions? Are those demands realistic?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8756,7 +8756,7 @@
   },
   {
     "id": "en:speaking:c2e7",
-    "prompt": "Discuss whether intergenerational fairness is a matter of personal responsibility or collective obligation.",
+    "prompt": "Is intergenerational fairness mainly a personal responsibility or a collective obligation? Justify your position.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8773,7 +8773,7 @@
   },
   {
     "id": "en:speaking:c2e8",
-    "prompt": "Critically assess the assumption that the right to be forgotten can be managed through better rules.",
+    "prompt": "Can the right to be forgotten be made workable through better regulation, or does it require a different approach? Explain.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8790,7 +8790,7 @@
   },
   {
     "id": "en:speaking:c2e9",
-    "prompt": "Critically examine the claim that universal basic services is widely misunderstood. What would a more accurate account look like?",
+    "prompt": "Is universal basic services widely misunderstood? What would a more accurate account of their costs and benefits look like?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8807,7 +8807,7 @@
   },
   {
     "id": "en:speaking:c2e10",
-    "prompt": "Discuss the ethical and practical tensions involved in neurotechnology. Which tension is hardest to resolve?",
+    "prompt": "What ethical and practical tensions does neurotechnology create? Which tension is hardest to resolve?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8824,7 +8824,7 @@
   },
   {
     "id": "en:speaking:c2e11",
-    "prompt": "To what extent should synthetic media shape public policy? Defend your position against the strongest objection.",
+    "prompt": "To what extent should synthetic media be regulated in the public interest? Answer the strongest objection to your view.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8841,7 +8841,7 @@
   },
   {
     "id": "en:speaking:c2e12",
-    "prompt": "Analyse how climate reparations is changing. Which consequences deserve most attention, and why?",
+    "prompt": "How is the debate about climate reparations changing, and which consequences deserve most attention?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8858,7 +8858,7 @@
   },
   {
     "id": "en:speaking:c2e13",
-    "prompt": "Evaluate the view that platform monopolies reveals a deeper conflict in contemporary society.",
+    "prompt": "Do platform monopolies reveal a deeper conflict between private power and public accountability? Discuss.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8875,7 +8875,7 @@
   },
   {
     "id": "en:speaking:c2e14",
-    "prompt": "What does civic virtue require of individuals and institutions? Are those demands reasonable?",
+    "prompt": "What does civic virtue require of citizens and institutions today? Are those expectations reasonable?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8892,7 +8892,7 @@
   },
   {
     "id": "en:speaking:c2e15",
-    "prompt": "Discuss whether the meaning of work is a matter of personal responsibility or collective obligation.",
+    "prompt": "Is the meaning people find in work a personal responsibility or a collective obligation? Explain your view.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8909,7 +8909,7 @@
   },
   {
     "id": "en:speaking:c2e16",
-    "prompt": "Critically assess the assumption that deliberative democracy can be managed through better rules.",
+    "prompt": "Can deliberative democracy be strengthened through better rules, or does it need a deeper cultural change? Discuss.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8926,7 +8926,7 @@
   },
   {
     "id": "en:speaking:c2e17",
-    "prompt": "Critically examine the claim that genetic privacy is widely misunderstood. What would a more accurate account look like?",
+    "prompt": "Is genetic privacy widely misunderstood? What would a more accurate account of its risks look like?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8943,7 +8943,7 @@
   },
   {
     "id": "en:speaking:c2e18",
-    "prompt": "Discuss the ethical and practical tensions involved in autonomous weapons. Which tension is hardest to resolve?",
+    "prompt": "What ethical and practical tensions do autonomous weapons raise? Which tension is hardest to resolve?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8960,7 +8960,7 @@
   },
   {
     "id": "en:speaking:c2e19",
-    "prompt": "To what extent should the ethics of care shape public policy? Defend your position against the strongest objection.",
+    "prompt": "To what extent should an ethics of care shape public policy? Defend your position against the strongest objection.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8977,7 +8977,7 @@
   },
   {
     "id": "en:speaking:c2e20",
-    "prompt": "Analyse how public reason is changing. Which consequences deserve most attention, and why?",
+    "prompt": "How is the idea of public reason changing in contemporary politics, and which consequences matter most?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8994,7 +8994,7 @@
   },
   {
     "id": "en:speaking:c2e21",
-    "prompt": "Evaluate the view that historical memory reveals a deeper conflict in contemporary society.",
+    "prompt": "Does the politics of historical memory reveal a deeper conflict in contemporary society? Discuss with examples.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9011,7 +9011,7 @@
   },
   {
     "id": "en:speaking:c2e22",
-    "prompt": "What does language extinction require of individuals and institutions? Are those demands reasonable?",
+    "prompt": "What does language extinction ask of governments, communities and individuals? Are those demands reasonable?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9028,7 +9028,7 @@
   },
   {
     "id": "en:speaking:c2e23",
-    "prompt": "Discuss whether aesthetic value is a matter of personal responsibility or collective obligation.",
+    "prompt": "Is aesthetic value a matter of personal responsibility or collective obligation? Explain your view.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9045,7 +9045,7 @@
   },
   {
     "id": "en:speaking:c2e24",
-    "prompt": "Critically assess the assumption that institutional trust can be managed through better rules.",
+    "prompt": "Can institutional trust be rebuilt through better rules, or does it require something more? Discuss.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9062,7 +9062,7 @@
   },
   {
     "id": "en:speaking:c2e25",
-    "prompt": "Critically examine the claim that the limits of expertise is widely misunderstood. What would a more accurate account look like?",
+    "prompt": "Are the limits of expertise widely misunderstood? What would a more accurate account of expert authority look like?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9079,7 +9079,7 @@
   },
   {
     "id": "en:speaking:c2e26",
-    "prompt": "Discuss the ethical and practical tensions involved in free speech on campus. Which tension is hardest to resolve?",
+    "prompt": "What ethical and practical tensions surround free speech on campus? Which tension is hardest to resolve?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9096,7 +9096,7 @@
   },
   {
     "id": "en:speaking:c2e27",
-    "prompt": "To what extent should the future of intimacy shape public policy? Defend your position against the strongest objection.",
+    "prompt": "To what extent should the future of intimacy be a public policy concern? Defend your view against the strongest objection.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9113,7 +9113,7 @@
   },
   {
     "id": "en:speaking:c2e28",
-    "prompt": "Analyse how consumer sovereignty is changing. Which consequences deserve most attention, and why?",
+    "prompt": "How is consumer sovereignty changing, and which consequences deserve most attention? Give examples.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9130,7 +9130,7 @@
   },
   {
     "id": "en:speaking:c2e29",
-    "prompt": "Evaluate the view that the tragedy of the commons reveals a deeper conflict in contemporary society.",
+    "prompt": "Does the tragedy of the commons reveal a deeper conflict between individual and collective interests? Discuss.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9147,7 +9147,7 @@
   },
   {
     "id": "en:speaking:c2e30",
-    "prompt": "What does identity and citizenship require of individuals and institutions? Are those demands reasonable?",
+    "prompt": "What do identity and citizenship require of individuals and institutions? Are those demands reasonable?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9164,7 +9164,7 @@
   },
   {
     "id": "en:speaking:c2e31",
-    "prompt": "Discuss whether the politics of nostalgia is a matter of personal responsibility or collective obligation.",
+    "prompt": "Is the politics of nostalgia a personal responsibility or a collective obligation? Explain your view.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9181,7 +9181,7 @@
   },
   {
     "id": "en:speaking:c2e32",
-    "prompt": "Critically assess the assumption that the ethics of storytelling can be managed through better rules.",
+    "prompt": "Can the ethics of storytelling be managed through better rules, or does it require a different approach? Discuss.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9198,7 +9198,7 @@
   },
   {
     "id": "en:speaking:c2e33",
-    "prompt": "Critically examine the claim that digital sovereignty is widely misunderstood. What would a more accurate account look like?",
+    "prompt": "Is digital sovereignty widely misunderstood? What would a more accurate account look like?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9215,7 +9215,7 @@
   },
   {
     "id": "en:speaking:c2e34",
-    "prompt": "Discuss the ethical and practical tensions involved in the purpose of education. Which tension is hardest to resolve?",
+    "prompt": "What ethical and practical tensions surround the purpose of education? Which tension is hardest to resolve?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9232,7 +9232,7 @@
   },
   {
     "id": "en:speaking:c2e35",
-    "prompt": "To what extent should the moral status of animals shape public policy? Defend your position against the strongest objection.",
+    "prompt": "To what extent should the moral status of animals shape public policy? Answer the strongest objection to your view.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9249,7 +9249,7 @@
   },
   {
     "id": "en:speaking:c2e36",
-    "prompt": "Analyse how the distribution of attention is changing. Which consequences deserve most attention, and why?",
+    "prompt": "How is the distribution of attention changing, and which consequences deserve most attention? Give examples.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9266,7 +9266,7 @@
   },
   {
     "id": "en:speaking:c2e37",
-    "prompt": "Evaluate the view that the future of friendship reveals a deeper conflict in contemporary society.",
+    "prompt": "Does the future of friendship reveal a deeper conflict in contemporary society? Discuss.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9283,7 +9283,7 @@
   },
   {
     "id": "en:speaking:c2e38",
-    "prompt": "What does the authority of science require of individuals and institutions? Are those demands reasonable?",
+    "prompt": "What does the authority of science require of scientists and institutions? Are those demands reasonable?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9300,7 +9300,7 @@
   },
   {
     "id": "en:speaking:c2e39",
-    "prompt": "Discuss whether the ethics of prediction is a matter of personal responsibility or collective obligation.",
+    "prompt": "Is the ethics of prediction a personal responsibility or a collective obligation? Explain your view.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9317,7 +9317,7 @@
   },
   {
     "id": "en:speaking:c2e40",
-    "prompt": "Critically assess the assumption that the ownership of data can be managed through better rules.",
+    "prompt": "Can the ownership of data be managed through better rules, or does it need a different model? Discuss.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9334,7 +9334,7 @@
   },
   {
     "id": "en:speaking:c2e41",
-    "prompt": "Critically examine the claim that the meaning of merit is widely misunderstood. What would a more accurate account look like?",
+    "prompt": "Is the meaning of merit widely misunderstood? What would a more accurate account of merit look like?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9351,7 +9351,7 @@
   },
   {
     "id": "en:speaking:c2g1",
-    "prompt": "Brainstorm five ways to address moral luck. Which would you defend first, and why?",
+    "prompt": "What practical steps could make people more aware of the role of luck in success? Which step would you defend first, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9367,7 +9367,7 @@
   },
   {
     "id": "en:speaking:c2g2",
-    "prompt": "Analyse the hidden assumptions behind algorithmic governance. Which assumption is most vulnerable?",
+    "prompt": "What assumptions about fairness and accountability lie behind algorithmic decision-making? Which assumption is most vulnerable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9383,7 +9383,7 @@
   },
   {
     "id": "en:speaking:c2g3",
-    "prompt": "Describe a situation in which the attention economy became visible. What did it reveal about the people involved?",
+    "prompt": "Describe a moment when you noticed the attention economy at work in your own life. What did it reveal about how you make choices?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9399,7 +9399,7 @@
   },
   {
     "id": "en:speaking:c2g4",
-    "prompt": "Compare two competing responses to epistemic trust. Which is more defensible, and why?",
+    "prompt": "Compare two ways of rebuilding trust in experts: transparency and public participation. Which is more defensible, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9415,7 +9415,7 @@
   },
   {
     "id": "en:speaking:c2g5",
-    "prompt": "Discuss the claim that cultural appropriation cannot be resolved by policy alone. What is the strongest objection?",
+    "prompt": "Some people argue that cultural appropriation is mainly a matter of respect, not ownership. What is the strongest objection to that view?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9431,7 +9431,7 @@
   },
   {
     "id": "en:speaking:c2g6",
-    "prompt": "Tell the story of a decision shaped by restorative justice. What did it reveal about responsibility?",
+    "prompt": "Tell the story of a conflict that was resolved through dialogue rather than punishment. What did it reveal about responsibility?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9447,7 +9447,7 @@
   },
   {
     "id": "en:speaking:c2g7",
-    "prompt": "Imagine you must defend a controversial position on intergenerational fairness. What would you say, and how would you answer the strongest criticism?",
+    "prompt": "You are defending a controversial proposal on intergenerational fairness to a sceptical audience. What would you say, and how would you answer the strongest criticism?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9463,7 +9463,7 @@
   },
   {
     "id": "en:speaking:c2g8",
-    "prompt": "You are responsible for reducing the harm caused by the right to be forgotten. What would you do first, and how would you judge success?",
+    "prompt": "You are advising a regulator on how to make the right to be forgotten workable. What would you do first, and how would you judge success?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9479,7 +9479,7 @@
   },
   {
     "id": "en:speaking:c2g9",
-    "prompt": "Ask yourself three questions about universal basic services. Which answer exposes a tension in your own view?",
+    "prompt": "What three questions would you ask a policy expert about universal basic services? Which answer would expose the biggest tension?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9495,7 +9495,7 @@
   },
   {
     "id": "en:speaking:c2g10",
-    "prompt": "Plan an inquiry into neurotechnology. What would you ask, and how would you avoid drawing premature conclusions?",
+    "prompt": "Plan a public inquiry into neurotechnology. What would you ask, and how would you avoid drawing premature conclusions?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9511,7 +9511,7 @@
   },
   {
     "id": "en:speaking:c2g11",
-    "prompt": "Present a reasoned case about synthetic media. What are your three strongest points, and what remains uncertain?",
+    "prompt": "Present a reasoned case for or against stricter regulation of synthetic media. What are your three strongest points, and what remains uncertain?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9527,7 +9527,7 @@
   },
   {
     "id": "en:speaking:c2g12",
-    "prompt": "Identify three assumptions behind climate reparations. Which one would you challenge first, and why?",
+    "prompt": "Identify three assumptions behind the case for climate reparations. Which one would you challenge first, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9543,7 +9543,7 @@
   },
   {
     "id": "en:speaking:c2g13",
-    "prompt": "Brainstorm five ways to address platform monopolies. Which would you defend first, and why?",
+    "prompt": "What practical remedies could reduce the power of platform monopolies? Which would you defend first, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9559,7 +9559,7 @@
   },
   {
     "id": "en:speaking:c2g14",
-    "prompt": "Analyse the hidden assumptions behind civic virtue. Which assumption is most vulnerable?",
+    "prompt": "What assumptions about citizenship lie behind the idea of civic virtue? Which assumption is most vulnerable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9575,7 +9575,7 @@
   },
   {
     "id": "en:speaking:c2g15",
-    "prompt": "Describe a situation in which the meaning of work became visible. What did it reveal about the people involved?",
+    "prompt": "Describe a workplace situation that revealed what work means to the people involved. What did it show?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9591,7 +9591,7 @@
   },
   {
     "id": "en:speaking:c2g16",
-    "prompt": "Compare two competing responses to deliberative democracy. Which is more defensible, and why?",
+    "prompt": "Compare two ways of strengthening deliberative democracy: citizens' assemblies and open online consultation. Which is more defensible, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9607,7 +9607,7 @@
   },
   {
     "id": "en:speaking:c2g17",
-    "prompt": "Discuss the claim that genetic privacy cannot be resolved by policy alone. What is the strongest objection?",
+    "prompt": "Some people argue that genetic privacy cannot be protected by policy alone. What is the strongest objection to that view?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9623,7 +9623,7 @@
   },
   {
     "id": "en:speaking:c2g18",
-    "prompt": "Tell the story of a decision shaped by autonomous weapons. What did it reveal about responsibility?",
+    "prompt": "Tell the story of a decision about autonomous weapons that revealed a conflict about responsibility. What happened?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9639,7 +9639,7 @@
   },
   {
     "id": "en:speaking:c2g19",
-    "prompt": "Imagine you must defend a controversial position on the ethics of care. What would you say, and how would you answer the strongest criticism?",
+    "prompt": "You are defending an ethics-of-care approach to public policy to a sceptical audience. What would you say, and how would you answer the strongest criticism?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9655,7 +9655,7 @@
   },
   {
     "id": "en:speaking:c2g20",
-    "prompt": "You are responsible for reducing the harm caused by public reason. What would you do first, and how would you judge success?",
+    "prompt": "You are advising a government on how to improve public reason in political debate. What would you do first, and how would you judge success?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9671,7 +9671,7 @@
   },
   {
     "id": "en:speaking:c2g21",
-    "prompt": "Ask yourself three questions about historical memory. Which answer exposes a tension in your own view?",
+    "prompt": "What three questions would you ask a historian about the politics of memory? Which answer would expose the biggest tension?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9687,7 +9687,7 @@
   },
   {
     "id": "en:speaking:c2g22",
-    "prompt": "Plan an inquiry into language extinction. What would you ask, and how would you avoid drawing premature conclusions?",
+    "prompt": "Plan a project to document an endangered language. What would you ask, and how would you avoid drawing premature conclusions?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9703,7 +9703,7 @@
   },
   {
     "id": "en:speaking:c2g23",
-    "prompt": "Present a reasoned case about aesthetic value. What are your three strongest points, and what remains uncertain?",
+    "prompt": "Present a reasoned case for the public funding of art. What are your three strongest points, and what remains uncertain?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9719,7 +9719,7 @@
   },
   {
     "id": "en:speaking:c2g24",
-    "prompt": "Identify three assumptions behind institutional trust. Which one would you challenge first, and why?",
+    "prompt": "Identify three assumptions behind the idea that institutional trust can be rebuilt. Which one would you challenge first, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9735,7 +9735,7 @@
   },
   {
     "id": "en:speaking:c2g25",
-    "prompt": "Brainstorm five ways to address the limits of expertise. Which would you defend first, and why?",
+    "prompt": "What practical steps could help experts communicate uncertainty better? Which would you defend first, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9751,7 +9751,7 @@
   },
   {
     "id": "en:speaking:c2g26",
-    "prompt": "Analyse the hidden assumptions behind free speech on campus. Which assumption is most vulnerable?",
+    "prompt": "What assumptions about harm and liberty lie behind campus speech rules? Which assumption is most vulnerable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9767,7 +9767,7 @@
   },
   {
     "id": "en:speaking:c2g27",
-    "prompt": "Describe a situation in which the future of intimacy became visible. What did it reveal about the people involved?",
+    "prompt": "Describe a situation in which technology changed how people formed close relationships. What did it reveal?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9783,7 +9783,7 @@
   },
   {
     "id": "en:speaking:c2g28",
-    "prompt": "Compare two competing responses to consumer sovereignty. Which is more defensible, and why?",
+    "prompt": "Compare two views of consumer power: consumers as rational choosers and consumers as manipulated targets. Which is more defensible, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9799,7 +9799,7 @@
   },
   {
     "id": "en:speaking:c2g29",
-    "prompt": "Discuss the claim that the tragedy of the commons cannot be resolved by policy alone. What is the strongest objection?",
+    "prompt": "Some people argue that the tragedy of the commons is mainly a problem of governance, not human nature. What is the strongest objection to that view?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9815,7 +9815,7 @@
   },
   {
     "id": "en:speaking:c2g30",
-    "prompt": "Evaluate how a decision shaped by identity and citizenship reveals responsibility. What does it show about belonging and duty?",
+    "prompt": "How does a sense of identity shape what citizens owe one another? Use examples to explain your view.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9831,7 +9831,7 @@
   },
   {
     "id": "en:speaking:c2g31",
-    "prompt": "Imagine you must defend a controversial position on the politics of nostalgia. What would you say, and how would you answer the strongest criticism?",
+    "prompt": "You are defending a controversial position on the politics of nostalgia. What would you say, and how would you answer the strongest criticism?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9847,7 +9847,7 @@
   },
   {
     "id": "en:speaking:c2g32",
-    "prompt": "You are responsible for reducing the harm caused by the ethics of storytelling. What would you do first, and how would you judge success?",
+    "prompt": "You are advising a publisher on how to handle ethical problems in storytelling. What would you do first, and how would you judge success?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9863,7 +9863,7 @@
   },
   {
     "id": "en:speaking:c2g33",
-    "prompt": "Ask yourself three questions about digital sovereignty. Which answer exposes a tension in your own view?",
+    "prompt": "What three questions would you ask a technology lawyer about digital sovereignty? Which answer would expose the biggest tension?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9879,7 +9879,7 @@
   },
   {
     "id": "en:speaking:c2g34",
-    "prompt": "Evaluate the purpose of education. What should an inquiry ask, and what would count as evidence?",
+    "prompt": "What should the main purpose of education be today, and what would count as evidence that a school is achieving it?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9895,7 +9895,7 @@
   },
   {
     "id": "en:speaking:c2g35",
-    "prompt": "Present a reasoned case about the moral status of animals. What are your three strongest points, and what remains uncertain?",
+    "prompt": "Present a reasoned case for or against giving animals stronger legal protection. What are your three strongest points, and what remains uncertain?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9911,7 +9911,7 @@
   },
   {
     "id": "en:speaking:c2g36",
-    "prompt": "Identify three assumptions behind the distribution of attention. Which one would you challenge first, and why?",
+    "prompt": "Identify three assumptions behind the idea that attention is a scarce resource. Which one would you challenge first, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9927,7 +9927,7 @@
   },
   {
     "id": "en:speaking:c2g37",
-    "prompt": "Brainstorm five ways to address the future of friendship. Which would you defend first, and why?",
+    "prompt": "What practical changes could help people build stronger friendships in a digital age? Which would you defend first, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9943,7 +9943,7 @@
   },
   {
     "id": "en:speaking:c2g38",
-    "prompt": "Analyse the hidden assumptions behind the authority of science. Which assumption is most vulnerable?",
+    "prompt": "What assumptions about objectivity and expertise lie behind the authority of science? Which assumption is most vulnerable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9959,7 +9959,7 @@
   },
   {
     "id": "en:speaking:c2g39",
-    "prompt": "Describe a situation in which the ethics of prediction became visible. What did it reveal about the people involved?",
+    "prompt": "Describe a situation in which a prediction about the future shaped a decision unfairly. What did it reveal?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9975,7 +9975,7 @@
   },
   {
     "id": "en:speaking:c2g40",
-    "prompt": "Compare two competing responses to the ownership of data. Which is more defensible, and why?",
+    "prompt": "Compare two models of data ownership: individual control and public trusteeship. Which is more defensible, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9991,7 +9991,7 @@
   },
   {
     "id": "en:speaking:c2g41",
-    "prompt": "Discuss the claim that the meaning of merit cannot be resolved by policy alone. What is the strongest objection?",
+    "prompt": "Some people argue that merit is mainly a social construct. What is the strongest objection to that view?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10007,7 +10007,7 @@
   },
   {
     "id": "en:speaking:c2g42",
-    "prompt": "Evaluate how a decision shaped by the limits of empathy reveals responsibility. What does it show about duty?",
+    "prompt": "What are the limits of empathy in public decision-making? Give an example of a decision where empathy was not enough.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10023,7 +10023,7 @@
   },
   {
     "id": "en:speaking:c2g43",
-    "prompt": "Imagine you must defend a controversial position on the ethics of humour. What would you say, and how would you answer the strongest criticism?",
+    "prompt": "You are defending a controversial position on the ethics of humour. What would you say, and how would you answer the strongest criticism?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10039,7 +10039,7 @@
   },
   {
     "id": "en:speaking:c2g44",
-    "prompt": "You are responsible for reducing the harm caused by the politics of memory. What would you do first, and how would you judge success?",
+    "prompt": "You are advising a museum on how to handle a contested memory. What would you do first, and how would you judge success?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10055,7 +10055,7 @@
   },
   {
     "id": "en:speaking:c2g45",
-    "prompt": "Ask yourself three questions about the idea of progress. Which answer exposes a tension in your own view?",
+    "prompt": "What three questions would you ask a historian about the idea of progress? Which answer would expose the biggest tension?",
     "level": "C2",
     "curated": true,
     "track": "general",
