@@ -6815,7 +6815,7 @@
   },
   {
     "id": "fr:speaking:b2e1",
-    "prompt": "Analysez les enjeux de la vie professionnelle. Pourquoi sont-ils particulièrement importants aujourd'hui ?",
+    "prompt": "Analysez les principaux enjeux de la vie professionnelle aujourd'hui. Quels changements vous semblent les plus importants, et pourquoi ?",
     "topic": "la vie professionnelle",
     "level": "B2",
     "curated": true,
@@ -6833,7 +6833,7 @@
   },
   {
     "id": "fr:speaking:b2e2",
-    "prompt": "Prenez position sur les études supérieures. Justifiez votre point de vue et répondez à une objection.",
+    "prompt": "Prenez position sur la question des études supérieures : faut-il les rendre plus accessibles ou plus sélectives ? Justifiez votre point de vue et répondez à une objection.",
     "topic": "les études supérieures",
     "level": "B2",
     "curated": true,
@@ -6851,7 +6851,7 @@
   },
   {
     "id": "fr:speaking:b2e3",
-    "prompt": "Analysez l'impact de la santé au quotidien sur la société. Quels effets sont les plus visibles ?",
+    "prompt": "Analysez l'impact des habitudes de santé quotidiennes sur la société. Quels effets sont les plus visibles ?",
     "topic": "la santé au quotidien",
     "level": "B2",
     "curated": true,
@@ -6869,7 +6869,7 @@
   },
   {
     "id": "fr:speaking:b2e4",
-    "prompt": "Comparez deux approches de l'alimentation. Laquelle vous semble la plus efficace, et pourquoi ?",
+    "prompt": "Comparez deux approches de l'alimentation : manger local ou réduire la viande. Laquelle vous semble la plus efficace, et pourquoi ?",
     "topic": "l'alimentation",
     "level": "B2",
     "curated": true,
@@ -6887,7 +6887,7 @@
   },
   {
     "id": "fr:speaking:b2e5",
-    "prompt": "À quelles conditions faudrait-il faire du sport et la santé une priorité publique ?",
+    "prompt": "À quelles conditions le sport pourrait-il devenir une véritable priorité de santé publique ?",
     "topic": "le sport et la santé",
     "level": "B2",
     "curated": true,
@@ -6898,14 +6898,14 @@
     "prep_seconds": 1800,
     "speak_seconds": 420,
     "follow_ups": [
-      "À quelle condition le sport deviendrait-il une priorité publique ?",
-      "Qui devrait financer cette priorité sportive ?",
-      "Quel résultat mesurerait le succès du sport à l’école ?"
+      "Quelles conditions faut-il réunir pour faire du sport une priorité ?",
+      "Qui devrait financer cette priorité ?",
+      "Quel résultat mesurerait le succès ?"
     ]
   },
   {
     "id": "fr:speaking:b2e6",
-    "prompt": "Analysez les enjeux des voyages. Pourquoi sont-ils particulièrement importants aujourd'hui ?",
+    "prompt": "Analysez les enjeux des voyages aujourd'hui. Quels bénéfices et quels problèmes faut-il prendre en compte ?",
     "topic": "les voyages",
     "level": "B2",
     "curated": true,
@@ -6923,7 +6923,7 @@
   },
   {
     "id": "fr:speaking:b2e7",
-    "prompt": "Prenez position sur le tourisme. Justifiez votre point de vue et répondez à une objection.",
+    "prompt": "Prenez position sur le tourisme de masse. Justifiez votre point de vue et répondez à une objection.",
     "topic": "le tourisme",
     "level": "B2",
     "curated": true,
@@ -6941,7 +6941,7 @@
   },
   {
     "id": "fr:speaking:b2e8",
-    "prompt": "Analysez l'impact de l'environnement sur la société. Quels effets sont les plus visibles ?",
+    "prompt": "Analysez l'impact des politiques environnementales sur la société. Quels effets sont les plus visibles ?",
     "topic": "l'environnement",
     "level": "B2",
     "curated": true,
@@ -6959,7 +6959,7 @@
   },
   {
     "id": "fr:speaking:b2e9",
-    "prompt": "Comparez deux approches du recyclage. Laquelle vous semble la plus efficace, et pourquoi ?",
+    "prompt": "Comparez deux approches du recyclage : améliorer le tri ou réduire les emballages. Laquelle vous semble la plus efficace, et pourquoi ?",
     "topic": "le recyclage",
     "level": "B2",
     "curated": true,
@@ -6977,7 +6977,7 @@
   },
   {
     "id": "fr:speaking:b2e10",
-    "prompt": "À quelles conditions faudrait-il faire des transports une priorité publique ?",
+    "prompt": "À quelles conditions les transports en commun pourraient-ils devenir une priorité publique ?",
     "topic": "les transports",
     "level": "B2",
     "curated": true,
@@ -6995,7 +6995,7 @@
   },
   {
     "id": "fr:speaking:b2e11",
-    "prompt": "Analysez les enjeux de la technologie. Pourquoi sont-ils particulièrement importants aujourd'hui ?",
+    "prompt": "Analysez les enjeux de la technologie dans la vie quotidienne. Pourquoi sont-ils particulièrement importants aujourd'hui ?",
     "topic": "la technologie",
     "level": "B2",
     "curated": true,
@@ -7013,7 +7013,7 @@
   },
   {
     "id": "fr:speaking:b2e12",
-    "prompt": "Prenez position sur les réseaux sociaux. Justifiez votre point de vue et répondez à une objection.",
+    "prompt": "Prenez position sur l'usage des réseaux sociaux par les jeunes. Justifiez votre point de vue et répondez à une objection.",
     "topic": "les réseaux sociaux",
     "level": "B2",
     "curated": true,
@@ -7049,7 +7049,7 @@
   },
   {
     "id": "fr:speaking:b2e14",
-    "prompt": "Comparez deux approches des médias. Laquelle vous semble la plus efficace, et pourquoi ?",
+    "prompt": "Comparez deux approches de l'information : les médias traditionnels et les réseaux sociaux. Laquelle vous semble la plus fiable, et pourquoi ?",
     "topic": "les médias",
     "level": "B2",
     "curated": true,
@@ -7067,7 +7067,7 @@
   },
   {
     "id": "fr:speaking:b2e15",
-    "prompt": "À quelles conditions faudrait-il faire de la culture une priorité publique ?",
+    "prompt": "À quelles conditions la culture pourrait-elle devenir une priorité publique ?",
     "topic": "la culture",
     "level": "B2",
     "curated": true,
@@ -7085,7 +7085,7 @@
   },
   {
     "id": "fr:speaking:b2e16",
-    "prompt": "Analysez les enjeux de la musique. Pourquoi sont-ils particulièrement importants aujourd'hui ?",
+    "prompt": "Analysez les enjeux de la musique aujourd'hui. Quels effets a-t-elle sur la société ?",
     "topic": "la musique",
     "level": "B2",
     "curated": true,
@@ -7103,7 +7103,7 @@
   },
   {
     "id": "fr:speaking:b2e17",
-    "prompt": "Prenez position sur le cinéma. Justifiez votre point de vue et répondez à une objection.",
+    "prompt": "Prenez position sur l'avenir du cinéma en salle. Justifiez votre point de vue et répondez à une objection.",
     "topic": "le cinéma",
     "level": "B2",
     "curated": true,
@@ -7139,7 +7139,7 @@
   },
   {
     "id": "fr:speaking:b2e19",
-    "prompt": "Comparez deux approches des loisirs. Laquelle vous semble la plus efficace, et pourquoi ?",
+    "prompt": "Comparez deux approches des loisirs : activités gratuites ou activités payantes. Laquelle vous semble la plus accessible, et pourquoi ?",
     "topic": "les loisirs",
     "level": "B2",
     "curated": true,
@@ -7157,7 +7157,7 @@
   },
   {
     "id": "fr:speaking:b2e20",
-    "prompt": "À quelles conditions faudrait-il faire du bénévolat une priorité publique ?",
+    "prompt": "À quelles conditions le bénévolat pourrait-il devenir une priorité publique ?",
     "topic": "le bénévolat",
     "level": "B2",
     "curated": true,
@@ -7175,7 +7175,7 @@
   },
   {
     "id": "fr:speaking:b2e21",
-    "prompt": "Analysez les enjeux de la vie associative. Pourquoi sont-ils particulièrement importants aujourd'hui ?",
+    "prompt": "Analysez les enjeux de la vie associative. Pourquoi sont-ils importants pour la société ?",
     "topic": "la vie associative",
     "level": "B2",
     "curated": true,
@@ -7193,7 +7193,7 @@
   },
   {
     "id": "fr:speaking:b2e22",
-    "prompt": "Prenez position sur la famille. Justifiez votre point de vue et répondez à une objection.",
+    "prompt": "Prenez position sur l'équilibre entre vie familiale et vie professionnelle. Justifiez votre point de vue et répondez à une objection.",
     "topic": "la famille",
     "level": "B2",
     "curated": true,
@@ -7211,7 +7211,7 @@
   },
   {
     "id": "fr:speaking:b2e23",
-    "prompt": "Analysez l'impact des amis sur la société. Quels effets sont les plus visibles ?",
+    "prompt": "Analysez l'impact de l'amitié sur la société. Quels effets sont les plus visibles ?",
     "topic": "les amis",
     "level": "B2",
     "curated": true,
@@ -7229,7 +7229,7 @@
   },
   {
     "id": "fr:speaking:b2e24",
-    "prompt": "Comparez deux approches du logement. Laquelle vous semble la plus efficace, et pourquoi ?",
+    "prompt": "Comparez deux approches du logement : construire plus ou encadrer les loyers. Laquelle vous semble la plus efficace, et pourquoi ?",
     "topic": "le logement",
     "level": "B2",
     "curated": true,
@@ -7247,7 +7247,7 @@
   },
   {
     "id": "fr:speaking:b2e25",
-    "prompt": "À quelles conditions faudrait-il faire de la ville une priorité publique ?",
+    "prompt": "À quelles conditions la ville pourrait-elle devenir plus agréable à vivre ?",
     "topic": "la ville",
     "level": "B2",
     "curated": true,
@@ -7265,7 +7265,7 @@
   },
   {
     "id": "fr:speaking:b2g1",
-    "prompt": "Proposez cinq mesures concrètes pour la vie professionnelle. Laquelle serait la plus réaliste, et pourquoi ?",
+    "prompt": "Proposez cinq mesures pour améliorer la vie au travail. Laquelle serait la plus réaliste, et pourquoi ?",
     "topic": "la vie professionnelle",
     "level": "B2",
     "curated": true,
@@ -7275,14 +7275,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels salariés seraient les plus affectés par ces mesures ?",
-      "Comment concilier les intérêts des salariés et des employeurs ?",
-      "Quelle mesure professionnelle serait la plus rentable ?"
+      "Quelles cinq mesures proposez-vous ?",
+      "Laquelle serait la plus réaliste, et pourquoi ?",
+      "Quelle difficulté faudrait-il anticiper ?"
     ]
   },
   {
     "id": "fr:speaking:b2g2",
-    "prompt": "Analysez les causes profondes des études supérieures. Quels facteurs se renforcent mutuellement ?",
+    "prompt": "Analysez les causes de l'allongement des études supérieures. Quels facteurs se renforcent mutuellement ?",
     "topic": "les études supérieures",
     "level": "B2",
     "curated": true,
@@ -7292,14 +7292,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels étudiants seraient les plus affectés par ces causes ?",
-      "Comment concilier les intérêts des étudiants et des enseignants ?",
-      "Quels effets à long terme sur les carrières faut-il anticiper ?"
+      "Quelles sont les principales causes de cet allongement ?",
+      "Quels facteurs se renforcent mutuellement ?",
+      "Quelles conséquences pour les étudiants et la société ?"
     ]
   },
   {
     "id": "fr:speaking:b2g3",
-    "prompt": "Décrivez l'évolution de la santé au quotidien dans votre pays. Quels changements vous semblent durables ?",
+    "prompt": "Décrivez l'évolution des habitudes de santé dans votre pays. Quels changements vous semblent durables ?",
     "topic": "la santé au quotidien",
     "level": "B2",
     "curated": true,
@@ -7309,14 +7309,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus touchés par ces changements de santé ?",
-      "Comment concilier les intérêts des patients et des soignants ?",
-      "Ces changements de santé sont-ils valables dans d’autres pays ?"
+      "Quels changements de santé avez-vous observés ?",
+      "Lesquels vous semblent durables, et pourquoi ?",
+      "Quels groupes en bénéficient le plus ?"
     ]
   },
   {
     "id": "fr:speaking:b2g4",
-    "prompt": "Comparez deux modèles de l'alimentation. Lequel répond mieux aux besoins actuels, et pourquoi ?",
+    "prompt": "Comparez deux modèles alimentaires : le régime méditerranéen et le repas rapide. Lequel répond mieux aux besoins actuels, et pourquoi ?",
     "topic": "l'alimentation",
     "level": "B2",
     "curated": true,
@@ -7326,14 +7326,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par ce modèle alimentaire ?",
-      "Comment concilier les intérêts des producteurs et des consommateurs ?",
-      "Quelle nuance sur le coût de l’alimentation faudrait-il ajouter ?"
+      "Quels sont les avantages du régime méditerranéen ?",
+      "Quels sont les avantages du repas rapide ?",
+      "Lequel répond mieux aux besoins actuels, et pourquoi ?"
     ]
   },
   {
     "id": "fr:speaking:b2g5",
-    "prompt": "« Le sport et la santé » : chance ou menace ? Défendez une position nuancée.",
+    "prompt": "Le sport est-il toujours bénéfique pour la santé ? Défendez une position nuancée.",
     "topic": "le sport et la santé",
     "level": "B2",
     "curated": true,
@@ -7350,7 +7350,7 @@
   },
   {
     "id": "fr:speaking:b2g6",
-    "prompt": "Racontez un épisode lié aux voyages qui a changé votre regard. Qu'en avez-vous conclu ?",
+    "prompt": "Racontez un voyage qui a changé votre regard sur une culture. Qu'en avez-vous conclu ?",
     "topic": "les voyages",
     "level": "B2",
     "curated": true,
@@ -7367,7 +7367,7 @@
   },
   {
     "id": "fr:speaking:b2g7",
-    "prompt": "Vous devez défendre le tourisme devant des décideurs sceptiques. Quel argument développez-vous en premier, et pourquoi ?",
+    "prompt": "Vous représentez un office de tourisme face à des habitants inquiets du tourisme de masse. Que leur répondez-vous ?",
     "topic": "le tourisme",
     "level": "B2",
     "curated": true,
@@ -7377,14 +7377,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par le tourisme ?",
-      "Comment concilier les intérêts des touristes et des habitants ?",
-      "Quelle priorité touristique choisiriez-vous avec un budget limité ?"
+      "Quelles inquiétudes les habitants expriment-ils ?",
+      "Quelles mesures proposez-vous pour limiter le tourisme de masse ?",
+      "Comment mesurer l'effet de ces mesures ?"
     ]
   },
   {
     "id": "fr:speaking:b2g8",
-    "prompt": "Concevez une solution réaliste pour l'environnement. Quelles difficultés faudrait-il anticiper ?",
+    "prompt": "Concevez une solution réaliste pour réduire les déchets de votre quartier. Quelles difficultés faut-il anticiper ?",
     "topic": "l'environnement",
     "level": "B2",
     "curated": true,
@@ -7411,14 +7411,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par le recyclage ?",
-      "Quelle mesure de recyclage aurait le meilleur rapport coût-efficacité ?",
-      "Quels effets à long terme du recyclage faut-il anticiper ?"
+      "Quelles trois questions critiques posez-vous sur le recyclage ?",
+      "À laquelle est-il le plus difficile de répondre ?",
+      "Pourquoi cette question est-elle difficile ?"
     ]
   },
   {
     "id": "fr:speaking:b2g10",
-    "prompt": "Élaborez un plan d'action pour les transports. Quelles étapes seraient prioritaires, et pourquoi ?",
+    "prompt": "Élaborez un plan pour réduire la circulation en ville. Quelles étapes seraient prioritaires, et pourquoi ?",
     "topic": "les transports",
     "level": "B2",
     "curated": true,
@@ -7428,14 +7428,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par ce plan de transport ?",
-      "Quelle mesure de transport aurait le meilleur rapport coût-efficacité ?",
-      "Ce plan de transport reste-t-il valable dans une autre ville ?"
+      "Quelles étapes seraient prioritaires ?",
+      "Qui devrait participer au plan ?",
+      "Quel résultat mesurerait son succès ?"
     ]
   },
   {
     "id": "fr:speaking:b2g11",
-    "prompt": "Présentez une thèse sur la technologie, puis nuancez-la. Quels arguments tiennent le mieux ?",
+    "prompt": "Présentez une thèse sur les effets de la technologie au travail, puis nuancez-la. Quels arguments tiennent le mieux ?",
     "topic": "la technologie",
     "level": "B2",
     "curated": true,
@@ -7452,7 +7452,7 @@
   },
   {
     "id": "fr:speaking:b2g12",
-    "prompt": "Identifiez trois tensions des réseaux sociaux. Comment pourraient-elles être conciliées ?",
+    "prompt": "Identifiez trois tensions dans l'usage des réseaux sociaux. Comment pourraient-elles être conciliées ?",
     "topic": "les réseaux sociaux",
     "level": "B2",
     "curated": true,
@@ -7462,14 +7462,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par les réseaux sociaux ?",
-      "Quelle mesure sur les réseaux aurait le meilleur rapport coût-efficacité ?",
-      "Comment répondriez-vous à une critique des réseaux sociaux ?"
+      "Quelles trois tensions identifiez-vous ?",
+      "Laquelle est la plus difficile à concilier ?",
+      "Comment pourriez-vous la concilier ?"
     ]
   },
   {
     "id": "fr:speaking:b2g13",
-    "prompt": "Proposez cinq mesures concrètes pour la vie en ligne. Laquelle serait la plus réaliste, et pourquoi ?",
+    "prompt": "Proposez cinq mesures pour une vie en ligne plus saine. Laquelle serait la plus réaliste, et pourquoi ?",
     "topic": "la vie en ligne",
     "level": "B2",
     "curated": true,
@@ -7486,7 +7486,7 @@
   },
   {
     "id": "fr:speaking:b2g14",
-    "prompt": "Analysez les causes profondes des médias. Quels facteurs se renforcent mutuellement ?",
+    "prompt": "Analysez les causes de la perte de confiance dans les médias. Quels facteurs se renforcent mutuellement ?",
     "topic": "les médias",
     "level": "B2",
     "curated": true,
@@ -7503,7 +7503,7 @@
   },
   {
     "id": "fr:speaking:b2g15",
-    "prompt": "Décrivez l'évolution de la culture dans votre pays. Quels changements vous semblent durables ?",
+    "prompt": "Décrivez l'évolution de la vie culturelle dans votre région. Quels changements vous semblent durables ?",
     "topic": "la culture",
     "level": "B2",
     "curated": true,
@@ -7520,7 +7520,7 @@
   },
   {
     "id": "fr:speaking:b2g16",
-    "prompt": "Comparez deux modèles de la musique. Lequel répond mieux aux besoins actuels, et pourquoi ?",
+    "prompt": "Comparez deux façons de découvrir la musique : les plateformes de streaming et les concerts. Quels sont les avantages de chacune ?",
     "topic": "la musique",
     "level": "B2",
     "curated": true,
@@ -7537,7 +7537,7 @@
   },
   {
     "id": "fr:speaking:b2g17",
-    "prompt": "« Le cinéma » : chance ou menace ? Défendez une position nuancée.",
+    "prompt": "Le cinéma en salle a-t-il encore un avenir ? Défendez une position nuancée.",
     "topic": "le cinéma",
     "level": "B2",
     "curated": true,
@@ -7554,7 +7554,7 @@
   },
   {
     "id": "fr:speaking:b2g18",
-    "prompt": "Racontez un épisode lié à la lecture qui a changé votre regard. Qu'en avez-vous conclu ?",
+    "prompt": "Racontez comment un livre a changé votre regard sur un sujet. Qu'en avez-vous conclu ?",
     "topic": "la lecture",
     "level": "B2",
     "curated": true,
@@ -7571,7 +7571,7 @@
   },
   {
     "id": "fr:speaking:b2g19",
-    "prompt": "Vous devez défendre les loisirs devant des décideurs sceptiques. Quel argument développez-vous en premier, et pourquoi ?",
+    "prompt": "Vous devez convaincre un employeur d'accorder plus de temps libre aux salariés. Quel argument développez-vous en premier ?",
     "topic": "les loisirs",
     "level": "B2",
     "curated": true,
@@ -7581,14 +7581,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par les loisirs ?",
-      "Quels effets à long terme des loisirs faut-il anticiper ?",
-      "Quel exemple contredit votre idée sur les loisirs ?"
+      "Quel argument développez-vous en premier ?",
+      "Quelle objection l'employeur pourrait-il faire ?",
+      "Comment y répondriez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b2g20",
-    "prompt": "Concevez une solution réaliste pour le bénévolat. Quelles difficultés faudrait-il anticiper ?",
+    "prompt": "Concevez une action pour attirer de nouveaux bénévoles dans une association. Quelles difficultés faut-il anticiper ?",
     "topic": "le bénévolat",
     "level": "B2",
     "curated": true,
@@ -7598,14 +7598,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par le bénévolat ?",
-      "Quels effets à long terme du bénévolat faut-il anticiper ?",
-      "Quelle priorité de bénévolat choisiriez-vous avec un budget limité ?"
+      "Quelle action proposez-vous en premier ?",
+      "Quelles difficultés faut-il anticiper ?",
+      "Comment mesurer le succès ?"
     ]
   },
   {
     "id": "fr:speaking:b2g21",
-    "prompt": "Formulez trois questions critiques sur la vie associative. À laquelle est-il le plus difficile de répondre ?",
+    "prompt": "Formulez trois questions critiques sur l'engagement associatif. À laquelle est-il le plus difficile de répondre ?",
     "topic": "la vie associative",
     "level": "B2",
     "curated": true,
@@ -7615,14 +7615,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par la vie associative ?",
-      "Quels effets à long terme de la vie associative faut-il anticiper ?",
-      "Quelle preuve rendrait votre argument associatif plus convaincant ?"
+      "Quelles trois questions critiques posez-vous ?",
+      "À laquelle est-il le plus difficile de répondre ?",
+      "Pourquoi cette question est-elle difficile ?"
     ]
   },
   {
     "id": "fr:speaking:b2g22",
-    "prompt": "Élaborez un plan d'action pour la famille. Quelles étapes seraient prioritaires, et pourquoi ?",
+    "prompt": "Élaborez un plan pour mieux concilier vie familiale et vie professionnelle. Quelles étapes seraient prioritaires ?",
     "topic": "la famille",
     "level": "B2",
     "curated": true,
@@ -7632,14 +7632,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par ce plan familial ?",
-      "Ce plan familial reste-t-il valable dans un autre contexte ?",
-      "Quelle nuance sur la famille faudrait-il ajouter ?"
+      "Quelles étapes seraient prioritaires dans ce plan ?",
+      "Qui devrait participer à ce plan ?",
+      "Quel résultat mesurerait son succès ?"
     ]
   },
   {
     "id": "fr:speaking:b2g23",
-    "prompt": "Présentez une thèse sur les amis, puis nuancez-la. Quels arguments tiennent le mieux ?",
+    "prompt": "Présentez une thèse sur l'importance de l'amitié à l'âge adulte, puis nuancez-la.",
     "topic": "les amis",
     "level": "B2",
     "curated": true,
@@ -7656,7 +7656,7 @@
   },
   {
     "id": "fr:speaking:b2g24",
-    "prompt": "Identifiez trois tensions du logement. Comment pourraient-elles être conciliées ?",
+    "prompt": "Identifiez trois tensions du marché du logement. Comment pourraient-elles être conciliées ?",
     "topic": "le logement",
     "level": "B2",
     "curated": true,
@@ -7673,7 +7673,7 @@
   },
   {
     "id": "fr:speaking:b2g25",
-    "prompt": "Proposez cinq mesures concrètes pour la ville. Laquelle serait la plus réaliste, et pourquoi ?",
+    "prompt": "Proposez cinq mesures pour rendre votre ville plus agréable. Laquelle serait la plus réaliste, et pourquoi ?",
     "topic": "la ville",
     "level": "B2",
     "curated": true,
@@ -7690,7 +7690,7 @@
   },
   {
     "id": "fr:speaking:b2g26",
-    "prompt": "Analysez les causes profondes de la campagne. Quels facteurs se renforcent mutuellement ?",
+    "prompt": "Analysez les causes de l'exode urbain vers la campagne. Quels facteurs se renforcent mutuellement ?",
     "topic": "la campagne",
     "level": "B2",
     "curated": true,
@@ -7707,7 +7707,7 @@
   },
   {
     "id": "fr:speaking:b2g27",
-    "prompt": "Décrivez l'évolution de l'argent dans votre pays. Quels changements vous semblent durables ?",
+    "prompt": "Décrivez l'évolution des habitudes financières dans votre pays. Quels changements vous semblent durables ?",
     "topic": "l'argent",
     "level": "B2",
     "curated": true,
@@ -7724,7 +7724,7 @@
   },
   {
     "id": "fr:speaking:b2g28",
-    "prompt": "Comparez deux modèles du travail. Lequel répond mieux aux besoins actuels, et pourquoi ?",
+    "prompt": "Comparez deux modèles de travail : le salariat classique et le travail indépendant. Lequel répond mieux aux besoins actuels ?",
     "topic": "le travail",
     "level": "B2",
     "curated": true,
@@ -7741,7 +7741,7 @@
   },
   {
     "id": "fr:speaking:b2g29",
-    "prompt": "« Le chômage » : chance ou menace ? Défendez une position nuancée.",
+    "prompt": "Le chômage est-il surtout une responsabilité individuelle ou collective ? Défendez une position nuancée.",
     "topic": "le chômage",
     "level": "B2",
     "curated": true,
@@ -7758,7 +7758,7 @@
   },
   {
     "id": "fr:speaking:b2g30",
-    "prompt": "Racontez un épisode lié à la formation qui a changé votre regard. Qu'en avez-vous conclu ?",
+    "prompt": "Racontez une formation qui a changé votre façon de travailler. Qu'en avez-vous conclu ?",
     "topic": "la formation",
     "level": "B2",
     "curated": true,
@@ -7775,7 +7775,7 @@
   },
   {
     "id": "fr:speaking:b2g31",
-    "prompt": "Vous devez défendre l'école devant des décideurs sceptiques. Quel argument développez-vous en premier, et pourquoi ?",
+    "prompt": "Vous devez défendre une réforme de l'école devant des parents sceptiques. Quel argument développez-vous en premier ?",
     "topic": "l'école",
     "level": "B2",
     "curated": true,
@@ -7785,14 +7785,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par l’école ?",
-      "Comment répondriez-vous à une critique de l’école ?",
-      "Quel exemple contredit votre idée sur l’école ?"
+      "Quel argument développez-vous en premier ?",
+      "Quelle objection les parents pourraient-ils faire ?",
+      "Comment y répondriez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b2g32",
-    "prompt": "Concevez une solution réaliste pour les langues. Quelles difficultés faudrait-il anticiper ?",
+    "prompt": "Concevez une solution pour aider les adultes à progresser en langues. Quelles difficultés faut-il anticiper ?",
     "topic": "les langues",
     "level": "B2",
     "curated": true,
@@ -7826,7 +7826,7 @@
   },
   {
     "id": "fr:speaking:b2g34",
-    "prompt": "Élaborez un plan d'action pour la diversité. Quelles étapes seraient prioritaires, et pourquoi ?",
+    "prompt": "Élaborez un plan pour favoriser la diversité dans une entreprise. Quelles étapes seraient prioritaires ?",
     "topic": "la diversité",
     "level": "B2",
     "curated": true,
@@ -7836,14 +7836,14 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quels groupes seraient les plus affectés par la diversité ?",
-      "Quel exemple contredit votre idée sur la diversité ?",
-      "Quelle priorité pour la diversité choisiriez-vous avec un budget limité ?"
+      "Quelles étapes seraient prioritaires ?",
+      "Qui devrait participer au plan ?",
+      "Quel résultat mesurerait son succès ?"
     ]
   },
   {
     "id": "fr:speaking:b2g35",
-    "prompt": "Présentez une thèse sur les traditions, puis nuancez-la. Quels arguments tiennent le mieux ?",
+    "prompt": "Présentez une thèse sur la place des traditions aujourd'hui, puis nuancez-la.",
     "topic": "les traditions",
     "level": "B2",
     "curated": true,
@@ -7860,7 +7860,7 @@
   },
   {
     "id": "fr:speaking:b2g36",
-    "prompt": "Identifiez trois tensions des fêtes. Comment pourraient-elles être conciliées ?",
+    "prompt": "Identifiez trois tensions autour des fêtes publiques. Comment pourraient-elles être conciliées ?",
     "topic": "les fêtes",
     "level": "B2",
     "curated": true,
@@ -7877,7 +7877,7 @@
   },
   {
     "id": "fr:speaking:b2g37",
-    "prompt": "Proposez cinq mesures concrètes pour la gastronomie. Laquelle serait la plus réaliste, et pourquoi ?",
+    "prompt": "Proposez cinq mesures pour défendre la gastronomie locale. Laquelle serait la plus réaliste ?",
     "topic": "la gastronomie",
     "level": "B2",
     "curated": true,
@@ -7894,7 +7894,7 @@
   },
   {
     "id": "fr:speaking:b2g38",
-    "prompt": "Analysez les causes profondes du climat. Quels facteurs se renforcent mutuellement ?",
+    "prompt": "Analysez les causes de l'inaction face au climat. Quels facteurs se renforcent mutuellement ?",
     "topic": "le climat",
     "level": "B2",
     "curated": true,
@@ -7911,7 +7911,7 @@
   },
   {
     "id": "fr:speaking:b2g39",
-    "prompt": "Décrivez l'évolution de l'énergie dans votre pays. Quels changements vous semblent durables ?",
+    "prompt": "Décrivez l'évolution de la consommation d'énergie dans votre pays. Quels changements vous semblent durables ?",
     "topic": "l'énergie",
     "level": "B2",
     "curated": true,
@@ -7928,7 +7928,7 @@
   },
   {
     "id": "fr:speaking:b2g40",
-    "prompt": "Comparez deux modèles de la pollution. Lequel répond mieux aux besoins actuels, et pourquoi ?",
+    "prompt": "Comparez deux solutions contre la pollution : taxer ou interdire. Laquelle vous semble la plus efficace ?",
     "topic": "la pollution",
     "level": "B2",
     "curated": true,
@@ -7945,7 +7945,7 @@
   },
   {
     "id": "fr:speaking:b2g41",
-    "prompt": "« La mobilité » : chance ou menace ? Défendez une position nuancée.",
+    "prompt": "Faut-il limiter la mobilité individuelle pour protéger l'environnement ? Défendez une position nuancée.",
     "topic": "la mobilité",
     "level": "B2",
     "curated": true,
@@ -7962,7 +7962,7 @@
   },
   {
     "id": "fr:speaking:b2g42",
-    "prompt": "Racontez un épisode lié au numérique qui a changé votre regard. Qu'en avez-vous conclu ?",
+    "prompt": "Racontez comment le numérique a changé votre rapport au travail ou aux autres. Qu'en avez-vous conclu ?",
     "topic": "le numérique",
     "level": "B2",
     "curated": true,
@@ -7979,7 +7979,7 @@
   },
   {
     "id": "fr:speaking:b2g43",
-    "prompt": "Vous devez défendre la publicité devant des décideurs sceptiques. Quel argument développez-vous en premier, et pourquoi ?",
+    "prompt": "Vous devez défendre une régulation de la publicité devant des professionnels sceptiques. Quel argument développez-vous en premier ?",
     "topic": "la publicité",
     "level": "B2",
     "curated": true,
@@ -7996,7 +7996,7 @@
   },
   {
     "id": "fr:speaking:b2g44",
-    "prompt": "Concevez une solution réaliste pour la consommation. Quelles difficultés faudrait-il anticiper ?",
+    "prompt": "Concevez une solution pour réduire la surconsommation. Quelles difficultés faut-il anticiper ?",
     "topic": "la consommation",
     "level": "B2",
     "curated": true,
@@ -8013,7 +8013,7 @@
   },
   {
     "id": "fr:speaking:b2g45",
-    "prompt": "Formulez trois questions critiques sur le temps libre. À laquelle est-il le plus difficile de répondre ?",
+    "prompt": "Formulez trois questions critiques sur la place du temps libre aujourd'hui. À laquelle est-il le plus difficile de répondre ?",
     "topic": "le temps libre",
     "level": "B2",
     "curated": true,
@@ -8023,9 +8023,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Comment concilier les intérêts du travail et du temps libre ?",
-      "Quels effets à long terme du temps libre faut-il anticiper ?",
-      "Quelle nuance sur le temps libre faudrait-il ajouter ?"
+      "Quelles trois questions critiques posez-vous ?",
+      "À laquelle est-il le plus difficile de répondre ?",
+      "Pourquoi cette question est-elle difficile ?"
     ]
   },
   {

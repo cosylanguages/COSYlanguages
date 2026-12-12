@@ -8617,7 +8617,7 @@
   },
   {
     "id": "fr:writing:b2e1",
-    "prompt": "Écrivez une lettre formelle à un élu au sujet de la vie professionnelle. Présentez le problème, proposez une mesure et justifiez-la.",
+    "prompt": "Écrivez une lettre formelle à un élu pour proposer une mesure qui améliore l'équilibre entre vie professionnelle et vie personnelle. Présentez le problème et justifiez votre proposition.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8641,7 +8641,7 @@
   },
   {
     "id": "fr:writing:b2e2",
-    "prompt": "Rédigez un essai argumentatif sur les études supérieures. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Rédigez un essai argumentatif sur l'accès aux études supérieures. Présentez une thèse, une antithèse et une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8665,7 +8665,7 @@
   },
   {
     "id": "fr:writing:b2e3",
-    "prompt": "Rédigez un article sur la santé au quotidien pour un magazine. Analysez le problème et proposez des solutions réalistes.",
+    "prompt": "Rédigez un article sur les habitudes de santé des jeunes pour un magazine. Analysez le problème et proposez des solutions réalistes.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8689,7 +8689,7 @@
   },
   {
     "id": "fr:writing:b2e4",
-    "prompt": "Rédigez un rapport sur l'alimentation. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur le gaspillage alimentaire dans votre région. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8713,7 +8713,7 @@
   },
   {
     "id": "fr:writing:b2e5",
-    "prompt": "Écrivez une lettre formelle à un élu au sujet du sport et la santé. Présentez le problème, proposez une mesure et justifiez-la.",
+    "prompt": "Écrivez une lettre formelle à un élu pour proposer de développer le sport à l'école. Présentez le problème, proposez une mesure et justifiez-la.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8737,7 +8737,7 @@
   },
   {
     "id": "fr:writing:b2e6",
-    "prompt": "Rédigez un essai argumentatif sur les voyages. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Rédigez un essai argumentatif sur les voyages à bas coût. Présentez une thèse, une antithèse et une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8761,7 +8761,7 @@
   },
   {
     "id": "fr:writing:b2e7",
-    "prompt": "Rédigez un article sur le tourisme pour un magazine. Analysez le problème et proposez des solutions réalistes.",
+    "prompt": "Rédigez un article sur le tourisme de masse dans votre région pour un magazine. Analysez le problème et proposez des solutions réalistes.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8785,7 +8785,7 @@
   },
   {
     "id": "fr:writing:b2e8",
-    "prompt": "Rédigez un rapport sur l'environnement. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur la qualité de l'environnement dans votre ville. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8809,7 +8809,7 @@
   },
   {
     "id": "fr:writing:b2e9",
-    "prompt": "Écrivez une lettre formelle à un élu au sujet du recyclage. Présentez le problème, proposez une mesure et justifiez-la.",
+    "prompt": "Écrivez une lettre formelle à un élu pour améliorer le recyclage dans votre quartier. Présentez le problème, proposez une mesure et justifiez-la.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8833,7 +8833,7 @@
   },
   {
     "id": "fr:writing:b2e10",
-    "prompt": "Rédigez un essai argumentatif sur les transports. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Rédigez un essai argumentatif sur la gratuité des transports en commun. Présentez une thèse, une antithèse et une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8857,7 +8857,7 @@
   },
   {
     "id": "fr:writing:b2e11",
-    "prompt": "Rédigez un article sur la technologie pour un magazine. Analysez le problème et proposez des solutions réalistes.",
+    "prompt": "Rédigez un article sur l'usage du téléphone portable au travail pour un magazine. Analysez le problème et proposez des solutions réalistes.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8881,7 +8881,7 @@
   },
   {
     "id": "fr:writing:b2e12",
-    "prompt": "Rédigez un rapport sur les réseaux sociaux. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur l'impact des réseaux sociaux sur les jeunes. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8905,7 +8905,7 @@
   },
   {
     "id": "fr:writing:b2e13",
-    "prompt": "Écrivez une lettre formelle à un élu au sujet de la vie en ligne. Présentez le problème, proposez une mesure et justifiez-la.",
+    "prompt": "Écrivez une lettre formelle à un élu pour proposer une meilleure protection des données personnelles. Présentez le problème, proposez une mesure et justifiez-la.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8929,7 +8929,7 @@
   },
   {
     "id": "fr:writing:b2e14",
-    "prompt": "Rédigez un essai argumentatif sur les médias. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Rédigez un essai argumentatif sur la confiance dans les médias. Présentez une thèse, une antithèse et une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8953,7 +8953,7 @@
   },
   {
     "id": "fr:writing:b2e15",
-    "prompt": "Rédigez un article sur la culture pour un magazine. Analysez le problème et proposez des solutions réalistes.",
+    "prompt": "Rédigez un article sur l'accès à la culture dans votre ville pour un magazine. Analysez le problème et proposez des solutions réalistes.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8977,7 +8977,7 @@
   },
   {
     "id": "fr:writing:b2e16",
-    "prompt": "Rédigez un rapport sur la musique. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur la place de la musique à l'école. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9001,7 +9001,7 @@
   },
   {
     "id": "fr:writing:b2e17",
-    "prompt": "Écrivez une lettre formelle à un élu au sujet du cinéma. Présentez le problème, proposez une mesure et justifiez-la.",
+    "prompt": "Écrivez une lettre formelle à un élu pour défendre le cinéma municipal. Présentez le problème, proposez une mesure et justifiez-la.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9025,7 +9025,7 @@
   },
   {
     "id": "fr:writing:b2e18",
-    "prompt": "Rédigez un essai argumentatif sur la lecture. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Rédigez un essai argumentatif sur l'avenir de la lecture. Présentez une thèse, une antithèse et une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9049,7 +9049,7 @@
   },
   {
     "id": "fr:writing:b2e19",
-    "prompt": "Rédigez un article sur les loisirs pour un magazine. Analysez le problème et proposez des solutions réalistes.",
+    "prompt": "Rédigez un article sur l'accès aux loisirs pour tous pour un magazine. Analysez le problème et proposez des solutions réalistes.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9073,7 +9073,7 @@
   },
   {
     "id": "fr:writing:b2e20",
-    "prompt": "Rédigez un rapport sur le bénévolat. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur le bénévolat dans votre région. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9097,7 +9097,7 @@
   },
   {
     "id": "fr:writing:b2e21",
-    "prompt": "Écrivez une lettre formelle à un élu au sujet de la vie associative. Présentez le problème, proposez une mesure et justifiez-la.",
+    "prompt": "Écrivez une lettre formelle à un élu pour soutenir les associations locales. Présentez le problème, proposez une mesure et justifiez-la.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9121,7 +9121,7 @@
   },
   {
     "id": "fr:writing:b2e22",
-    "prompt": "Rédigez un essai argumentatif sur la famille. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Rédigez un essai argumentatif sur les repas en famille. Présentez une thèse, une antithèse et une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9145,7 +9145,7 @@
   },
   {
     "id": "fr:writing:b2e23",
-    "prompt": "Rédigez un article sur les amis pour un magazine. Analysez le problème et proposez des solutions réalistes.",
+    "prompt": "Rédigez un article sur l'amitié à l'âge adulte pour un magazine. Analysez le problème et proposez des solutions réalistes.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9169,7 +9169,7 @@
   },
   {
     "id": "fr:writing:b2e24",
-    "prompt": "Rédigez un rapport sur le logement. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur la crise du logement dans votre ville. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9193,7 +9193,7 @@
   },
   {
     "id": "fr:writing:b2e25",
-    "prompt": "Écrivez une lettre formelle à un élu au sujet de la ville. Présentez le problème, proposez une mesure et justifiez-la.",
+    "prompt": "Écrivez une lettre formelle à un élu pour rendre le centre-ville plus agréable. Présentez le problème, proposez une mesure et justifiez-la.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9217,7 +9217,7 @@
   },
   {
     "id": "fr:writing:b2e26",
-    "prompt": "Rédigez un essai argumentatif sur la campagne. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Rédigez un essai argumentatif sur la vie à la campagne. Présentez une thèse, une antithèse et une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9241,7 +9241,7 @@
   },
   {
     "id": "fr:writing:b2e27",
-    "prompt": "Rédigez un article sur l'argent pour un magazine. Analysez le problème et proposez des solutions réalistes.",
+    "prompt": "Rédigez un article sur la gestion de l'argent chez les jeunes pour un magazine. Analysez le problème et proposez des solutions réalistes.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9265,7 +9265,7 @@
   },
   {
     "id": "fr:writing:b2e28",
-    "prompt": "Rédigez un rapport sur le travail. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur la qualité de vie au travail dans votre entreprise. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9289,7 +9289,7 @@
   },
   {
     "id": "fr:writing:b2e29",
-    "prompt": "Écrivez une lettre formelle à un élu au sujet du chômage. Présentez le problème, proposez une mesure et justifiez-la.",
+    "prompt": "Écrivez une lettre formelle à un élu pour proposer une mesure contre le chômage des jeunes. Présentez le problème, proposez une mesure et justifiez-la.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9313,7 +9313,7 @@
   },
   {
     "id": "fr:writing:b2e30",
-    "prompt": "Rédigez un essai argumentatif sur la formation. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Rédigez un essai argumentatif sur la formation continue. Présentez une thèse, une antithèse et une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9337,7 +9337,7 @@
   },
   {
     "id": "fr:writing:b2e31",
-    "prompt": "Rédigez un article sur l'école pour un magazine. Analysez le problème et proposez des solutions réalistes.",
+    "prompt": "Rédigez un article sur les devoirs à la maison pour un magazine. Analysez le problème et proposez des solutions réalistes.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9361,7 +9361,7 @@
   },
   {
     "id": "fr:writing:b2e32",
-    "prompt": "Rédigez un rapport sur les langues. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur l'apprentissage des langues dans votre région. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9431,7 +9431,7 @@
   },
   {
     "id": "fr:writing:b2g3",
-    "prompt": "Rédigez un texte informatif sur la santé au quotidien pour un public non spécialiste. Expliquez les enjeux sans les simplifier à l'excès.",
+    "prompt": "Rédigez un texte informatif sur les habitudes de santé qui comptent vraiment, pour un public non spécialiste. Expliquez les enjeux sans les simplifier à l'excès.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9454,7 +9454,7 @@
   },
   {
     "id": "fr:writing:b2g4",
-    "prompt": "Rédigez un plaidoyer pour convaincre un décideur d'agir sur l'alimentation. Anticipez deux objections.",
+    "prompt": "Rédigez un plaidoyer pour convaincre un décideur de lutter contre le gaspillage alimentaire. Anticipez deux objections.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9477,7 +9477,7 @@
   },
   {
     "id": "fr:writing:b2g5",
-    "prompt": "Expliquez les mécanismes du sport et la santé et leurs conséquences à long terme. Illustrez par un exemple.",
+    "prompt": "Expliquez les effets du sport sur la santé à long terme. Illustrez par un exemple.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9500,7 +9500,7 @@
   },
   {
     "id": "fr:writing:b2g6",
-    "prompt": "Rédigez un guide méthodologique pour mieux gérer les voyages. Distinguez les étapes essentielles des options.",
+    "prompt": "Rédigez un guide méthodologique pour préparer un voyage responsable. Distinguez les étapes essentielles des options.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9523,7 +9523,7 @@
   },
   {
     "id": "fr:writing:b2g7",
-    "prompt": "Résumez un débat sur le tourisme en présentant les positions principales et leurs points faibles.",
+    "prompt": "Résumez un débat sur le tourisme de masse en présentant les positions principales et leurs points faibles.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9546,7 +9546,7 @@
   },
   {
     "id": "fr:writing:b2g8",
-    "prompt": "Rédigez une critique argumentée sur l'environnement. Évaluez sa pertinence et ses limites.",
+    "prompt": "Rédigez une critique argumentée d'un livre ou d'un film sur l'environnement. Évaluez sa pertinence et ses limites.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9562,9 +9562,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle mesure environnementale récente évaluez-vous ?",
+      "Quel livre ou film sur l'environnement critiquez-vous ?",
       "Quelle est sa pertinence ?",
-      "Quelle est la limite de cette politique environnementale ?"
+      "Quelle est sa limite ?"
     ]
   },
   {
@@ -9592,7 +9592,7 @@
   },
   {
     "id": "fr:writing:b2g10",
-    "prompt": "Écrivez un message formel au sujet des transports. Exposez votre demande, vos arguments et les résultats attendus.",
+    "prompt": "Écrivez un message formel à la mairie pour demander une amélioration des transports. Exposez votre demande, vos arguments et les résultats attendus.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9707,7 +9707,7 @@
   },
   {
     "id": "fr:writing:b2g15",
-    "prompt": "Rédigez un texte informatif sur la culture pour un public non spécialiste. Expliquez les enjeux sans les simplifier à l'excès.",
+    "prompt": "Rédigez un texte informatif sur l'accès à la culture dans votre région, pour un public non spécialiste. Expliquez les enjeux sans les simplifier à l'excès.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9730,7 +9730,7 @@
   },
   {
     "id": "fr:writing:b2g16",
-    "prompt": "Rédigez un plaidoyer pour convaincre un décideur d'agir sur la musique. Anticipez deux objections.",
+    "prompt": "Rédigez un plaidoyer pour convaincre un décideur de soutenir la musique à l'école. Anticipez deux objections.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9753,7 +9753,7 @@
   },
   {
     "id": "fr:writing:b2g17",
-    "prompt": "Expliquez les mécanismes du cinéma et leurs conséquences à long terme. Illustrez par un exemple.",
+    "prompt": "Expliquez les raisons du succès du cinéma en salle. Illustrez par un exemple.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9776,7 +9776,7 @@
   },
   {
     "id": "fr:writing:b2g18",
-    "prompt": "Rédigez un guide méthodologique pour mieux gérer la lecture. Distinguez les étapes essentielles des options.",
+    "prompt": "Rédigez un guide méthodologique pour prendre l'habitude de lire. Distinguez les étapes essentielles des options.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9799,7 +9799,7 @@
   },
   {
     "id": "fr:writing:b2g19",
-    "prompt": "Résumez un débat sur les loisirs en présentant les positions principales et leurs points faibles.",
+    "prompt": "Résumez un débat sur l'accès aux loisirs en présentant les positions principales et leurs points faibles.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9822,7 +9822,7 @@
   },
   {
     "id": "fr:writing:b2g20",
-    "prompt": "Rédigez une critique argumentée sur le bénévolat. Évaluez sa pertinence et ses limites.",
+    "prompt": "Rédigez une critique argumentée d'un projet bénévole. Évaluez sa pertinence et ses limites.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9868,7 +9868,7 @@
   },
   {
     "id": "fr:writing:b2g22",
-    "prompt": "Écrivez un message formel au sujet de la famille. Exposez votre demande, vos arguments et les résultats attendus.",
+    "prompt": "Écrivez un message formel à un centre social pour proposer une activité familiale. Exposez votre demande, vos arguments et les résultats attendus.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9891,7 +9891,7 @@
   },
   {
     "id": "fr:writing:b2g23",
-    "prompt": "Écrivez une scène où deux personnages défendent des positions opposées sur les amis. Faites entendre les deux logiques.",
+    "prompt": "Écrivez une scène où deux amis défendent des positions opposées sur l'amitié. Faites entendre les deux logiques.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9937,7 +9937,7 @@
   },
   {
     "id": "fr:writing:b2g25",
-    "prompt": "Décrivez les transformations de la ville dans votre région. Quels effets méritent une attention particulière ?",
+    "prompt": "Décrivez les transformations de votre ville. Quels effets méritent une attention particulière ?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9983,7 +9983,7 @@
   },
   {
     "id": "fr:writing:b2g27",
-    "prompt": "Rédigez un texte informatif sur l'argent pour un public non spécialiste. Expliquez les enjeux sans les simplifier à l'excès.",
+    "prompt": "Rédigez un texte informatif sur la gestion de l'argent chez les jeunes, pour un public non spécialiste. Expliquez les enjeux sans les simplifier à l'excès.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10006,7 +10006,7 @@
   },
   {
     "id": "fr:writing:b2g28",
-    "prompt": "Rédigez un plaidoyer pour convaincre un décideur d'agir sur le travail. Anticipez deux objections.",
+    "prompt": "Rédigez un plaidoyer pour convaincre un décideur d'améliorer la qualité de vie au travail. Anticipez deux objections.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10029,7 +10029,7 @@
   },
   {
     "id": "fr:writing:b2g29",
-    "prompt": "Expliquez les mécanismes du chômage et leurs conséquences à long terme. Illustrez par un exemple.",
+    "prompt": "Expliquez les causes et les conséquences du chômage des jeunes. Illustrez par un exemple.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10052,7 +10052,7 @@
   },
   {
     "id": "fr:writing:b2g30",
-    "prompt": "Rédigez un guide méthodologique pour mieux gérer la formation. Distinguez les étapes essentielles des options.",
+    "prompt": "Rédigez un guide méthodologique pour choisir une formation utile. Distinguez les étapes essentielles des options.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10075,7 +10075,7 @@
   },
   {
     "id": "fr:writing:b2g31",
-    "prompt": "Résumez un débat sur l'école en présentant les positions principales et leurs points faibles.",
+    "prompt": "Résumez un débat sur les devoirs à la maison en présentant les positions principales et leurs points faibles.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10091,14 +10091,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle est la première position du débat sur l’école ?",
-      "Quel est le point faible de cette position sur l’école ?",
-      "Quelle est la seconde position sur l’école ?"
+      "Quelle est la première position du débat sur les devoirs ?",
+      "Quel est le point faible de cette position ?",
+      "Quelle est la seconde position sur les devoirs ?"
     ]
   },
   {
     "id": "fr:writing:b2g32",
-    "prompt": "Rédigez une critique argumentée sur les langues. Évaluez sa pertinence et ses limites.",
+    "prompt": "Rédigez une critique argumentée d'une méthode d'apprentissage des langues. Évaluez sa pertinence et ses limites.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10144,7 +10144,7 @@
   },
   {
     "id": "fr:writing:b2g34",
-    "prompt": "Écrivez un message formel au sujet de la diversité. Exposez votre demande, vos arguments et les résultats attendus.",
+    "prompt": "Écrivez un message formel à une entreprise pour proposer une action en faveur de la diversité. Exposez votre demande, vos arguments et les résultats attendus.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10259,7 +10259,7 @@
   },
   {
     "id": "fr:writing:b2g39",
-    "prompt": "Rédigez un texte informatif sur l'énergie pour un public non spécialiste. Expliquez les enjeux sans les simplifier à l'excès.",
+    "prompt": "Rédigez un texte informatif sur les économies d'énergie, pour un public non spécialiste. Expliquez les enjeux sans les simplifier à l'excès.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10282,7 +10282,7 @@
   },
   {
     "id": "fr:writing:b2g40",
-    "prompt": "Rédigez un plaidoyer pour convaincre un décideur d'agir sur la pollution. Anticipez deux objections.",
+    "prompt": "Rédigez un plaidoyer pour convaincre un décideur de réduire la pollution. Anticipez deux objections.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10305,7 +10305,7 @@
   },
   {
     "id": "fr:writing:b2g41",
-    "prompt": "Expliquez les mécanismes de la mobilité et leurs conséquences à long terme. Illustrez par un exemple.",
+    "prompt": "Expliquez les causes et les conséquences de la mobilité en ville. Illustrez par un exemple.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10328,7 +10328,7 @@
   },
   {
     "id": "fr:writing:b2g42",
-    "prompt": "Rédigez un guide méthodologique pour mieux gérer le numérique. Distinguez les étapes essentielles des options.",
+    "prompt": "Rédigez un guide méthodologique pour mieux gérer le temps passé devant les écrans. Distinguez les étapes essentielles des options.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10374,7 +10374,7 @@
   },
   {
     "id": "fr:writing:b2g44",
-    "prompt": "Rédigez une critique argumentée sur la consommation. Évaluez sa pertinence et ses limites.",
+    "prompt": "Rédigez une critique argumentée sur la consommation responsable. Évaluez sa pertinence et ses limites.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10420,7 +10420,7 @@
   },
   {
     "id": "fr:writing:b2g46",
-    "prompt": "Écrivez un message formel au sujet du sommeil. Exposez votre demande, vos arguments et les résultats attendus.",
+    "prompt": "Écrivez un message formel à un centre de santé pour proposer une campagne sur le sommeil. Exposez votre demande, vos arguments et les résultats attendus.",
     "level": "B2",
     "curated": true,
     "track": "general",
