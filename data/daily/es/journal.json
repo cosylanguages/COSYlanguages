@@ -721,7 +721,7 @@
   },
   {
     "id": "es:writing:jA131",
-    "prompt": "Querido diario, ¿qué hice hoy? ¿Qué comí? ¿Cómo me siento?",
+    "prompt": "Querido diario, ¿qué hago cada mañana?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -745,7 +745,7 @@
   },
   {
     "id": "es:writing:jA132",
-    "prompt": "Querido diario, ¿qué fue lo primero que hice esta mañana?",
+    "prompt": "Querido diario, ¿qué comí en el almuerzo hoy?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -769,7 +769,7 @@
   },
   {
     "id": "es:writing:jA133",
-    "prompt": "Querido diario, ¿con quién pasé tiempo hoy? ¿Qué hicimos?",
+    "prompt": "Querido diario, ¿qué comí en la cena hoy?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -793,7 +793,7 @@
   },
   {
     "id": "es:writing:jA134",
-    "prompt": "Querido diario, ¿qué pequeño momento me hizo feliz hoy?",
+    "prompt": "Querido diario, ¿cuál es mi bebida favorita?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -817,7 +817,7 @@
   },
   {
     "id": "es:writing:jA135",
-    "prompt": "Querido diario, ¿qué quiero hacer mañana?",
+    "prompt": "Querido diario, ¿cuál es mi color favorito? ¿Por qué?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -841,7 +841,7 @@
   },
   {
     "id": "es:writing:jA136",
-    "prompt": "Querido diario, ¿cuál es mi lugar favorito en casa? ¿Por qué?",
+    "prompt": "Querido diario, ¿qué llevo puesto hoy?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -865,7 +865,7 @@
   },
   {
     "id": "es:writing:jA137",
-    "prompt": "Querido diario, ¿qué vi de camino hoy?",
+    "prompt": "Querido diario, ¿cómo es mi barrio?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -889,7 +889,7 @@
   },
   {
     "id": "es:writing:jA138",
-    "prompt": "Querido diario, ¿qué quiero cambiar en mi rutina?",
+    "prompt": "Querido diario, ¿qué tienda hay cerca de mi casa?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -913,7 +913,7 @@
   },
   {
     "id": "es:writing:jA139",
-    "prompt": "Querido diario, ¿qué desayuné hoy?",
+    "prompt": "Querido diario, ¿qué café o restaurante me gusta?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -937,7 +937,7 @@
   },
   {
     "id": "es:writing:jA140",
-    "prompt": "Querido diario, ¿qué hice esta noche?",
+    "prompt": "Querido diario, ¿quiénes son mis vecinos?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -961,7 +961,7 @@
   },
   {
     "id": "es:writing:jA141",
-    "prompt": "Querido diario, ¿quién es mi mejor amigo? ¿Qué hacemos juntos?",
+    "prompt": "Querido diario, ¿tengo una mascota? ¿Cómo es?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -985,7 +985,7 @@
   },
   {
     "id": "es:writing:jA142",
-    "prompt": "Querido diario, ¿cuál es mi comida favorita? ¿Cuándo la como?",
+    "prompt": "Querido diario, ¿qué película o serie me gusta?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1009,7 +1009,7 @@
   },
   {
     "id": "es:writing:jA143",
-    "prompt": "Querido diario, ¿qué música me gusta? ¿Cuándo la escucho?",
+    "prompt": "Querido diario, ¿qué libro o historia me gusta?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1033,7 +1033,7 @@
   },
   {
     "id": "es:writing:jA144",
-    "prompt": "Querido diario, ¿qué hago en mi teléfono cada día?",
+    "prompt": "Querido diario, ¿a qué juego me gusta jugar?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1057,7 +1057,7 @@
   },
   {
     "id": "es:writing:jA145",
-    "prompt": "Querido diario, ¿cuál es mi habitación favorita en casa? ¿Qué hay en ella?",
+    "prompt": "Querido diario, ¿cuál es mi plan para el fin de semana?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1081,7 +1081,7 @@
   },
   {
     "id": "es:writing:jA146",
-    "prompt": "Querido diario, ¿qué hice el fin de semana pasado?",
+    "prompt": "Querido diario, ¿qué lugar quiero visitar?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1105,7 +1105,7 @@
   },
   {
     "id": "es:writing:jA147",
-    "prompt": "Querido diario, ¿qué quiero comprar la próxima vez?",
+    "prompt": "Querido diario, ¿a quién quiero ver pronto?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1129,7 +1129,7 @@
   },
   {
     "id": "es:writing:jA148",
-    "prompt": "Querido diario, ¿qué tiempo hace hoy? ¿Cómo me siento?",
+    "prompt": "Querido diario, ¿qué cosa nueva probé?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1153,7 +1153,7 @@
   },
   {
     "id": "es:writing:jA149",
-    "prompt": "Querido diario, ¿qué leí o vi hoy?",
+    "prompt": "Querido diario, ¿qué fue difícil hoy?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -1177,7 +1177,7 @@
   },
   {
     "id": "es:writing:jA150",
-    "prompt": "Querido diario, ¿qué deporte o ejercicio me gusta?",
+    "prompt": "Querido diario, ¿qué es una cosa que quiero hacer para mí?",
     "level": "A1",
     "curated": true,
     "track": "journal",
