@@ -10778,7 +10778,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What decision about social media are you describing?",
+      "What was the decision, and who made it?",
       "What did the decision reveal about the people involved?",
       "What would a sceptical reader question about your account?"
     ]
@@ -11054,7 +11054,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What decision about consumer culture are you describing?",
+      "What was the decision, and who made it?",
       "What did the decision reveal about values?",
       "What would a sceptical reader question about consumer culture?"
     ]
@@ -11330,7 +11330,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What decision about climate policy are you describing?",
+      "What was the decision, and who made it?",
       "What did the decision reveal about priorities?",
       "What would a sceptical reader question about climate policy?"
     ]
@@ -11606,7 +11606,7 @@
       "Register and tone are consistent and appropriate."
     ],
     "follow_ups": [
-      "What decision about universal basic income are you describing?",
+      "What was the decision, and who made it?",
       "What did the decision reveal about work and security?",
       "What would a sceptical reader question about basic income?"
     ]
@@ -12150,7 +12150,7 @@
     "follow_ups": [
       "Which claim about platform power does the work support best?",
       "How does the work's evidence connect market dominance to cultural influence?",
-      "What would a critic who says platforms face strong competition say about the work?"
+      "How would you answer a critic who says platforms face strong competition?"
     ]
   },
   {
@@ -12270,7 +12270,7 @@
     "follow_ups": [
       "Which ethical claim about autonomous weapons does the work support best?",
       "How does the work's evidence connect automation to responsibility?",
-      "What would a critic who says autonomous weapons can reduce harm say about the work?"
+      "How would you answer a critic who says autonomous weapons can reduce harm?"
     ]
   },
   {
@@ -12390,7 +12390,7 @@
     "follow_ups": [
       "Which claim about aesthetic value does the work support best?",
       "How does the work's evidence connect beauty to culture?",
-      "What would a critic who says beauty is entirely subjective say about the work?"
+      "How would you answer a critic who says beauty is entirely subjective?"
     ]
   },
   {
@@ -12870,7 +12870,7 @@
     "follow_ups": [
       "Which claim about humour does the work support best?",
       "How does the work's evidence connect comedy to harm?",
-      "What would a critic who says humour should have no limits say about the work?"
+      "How would you answer a critic who says humour should have no limits?"
     ]
   },
   {
@@ -12986,9 +12986,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What decision about algorithmic governance are you describing?",
+      "What was the decision, and who made it?",
       "What does it reveal about responsibility in algorithmic governance?",
-      "Which distinction would sharpen your governance case?"
+      "Which part of the decision was most clearly a matter of responsibility?"
     ]
   },
   {
@@ -13032,9 +13032,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What action are you asking the decision-maker to take on epistemic trust?",
-      "Which objection to epistemic trust would you answer first?",
-      "Where do you acknowledge complexity in it?"
+      "What action are you asking the decision-maker to take?",
+      "Which objection to your proposal would you answer first?",
+      "What would a sceptical decision-maker say about your proposal?"
     ]
   },
   {
@@ -13262,7 +13262,7 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What decision about civic virtue are you describing?",
+      "What was the decision, and who made it?",
       "What does it reveal about responsibility in civic life?",
       "What evidence would a sceptical reader demand about civic virtue?"
     ]
@@ -13286,8 +13286,8 @@
     ],
     "follow_ups": [
       "What should readers understand first about the meaning of work?",
-      "Which work-meaning tension is hardest to explain?",
-      "Which distinction would sharpen your work briefing?"
+      "Which tension around the meaning of work is hardest to explain?",
+      "Which distinction between different kinds of work would make your briefing clearer?"
     ]
   },
   {
@@ -13333,7 +13333,7 @@
     "follow_ups": [
       "Which trade-off in genetic privacy matters most?",
       "Who gains and who loses from genetic data?",
-      "Where do you acknowledge complexity in genetic privacy?"
+      "What would a critic who says privacy is already protected say?"
     ]
   },
   {
@@ -13494,7 +13494,7 @@
     "follow_ups": [
       "How has your view on institutional trust changed?",
       "What experience changed your view on institutional trust?",
-      "Where do you acknowledge complexity in your trust view?"
+      "What would someone who trusts institutions more than you do say?"
     ]
   },
   {
@@ -13538,9 +13538,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What decision about campus free speech are you describing?",
+      "What was the decision, and who made it?",
       "What does it reveal about responsibility on campus?",
-      "Where do you acknowledge complexity in the campus case?"
+      "What would someone who disagrees with your account say?"
     ]
   },
   {
@@ -13770,7 +13770,7 @@
     "follow_ups": [
       "How has your view on the distribution of attention changed?",
       "What experience changed your view on attention?",
-      "Which distinction would sharpen your attention view?"
+      "Which distinction between different kinds of attention matters most?"
     ]
   },
   {
@@ -13814,9 +13814,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What decision about the authority of science are you describing?",
+      "What was the decision, and who made it?",
       "What does it reveal about responsibility in science?",
-      "Where does your science case rely on assertion?"
+      "What evidence would strengthen your account?"
     ]
   },
   {
