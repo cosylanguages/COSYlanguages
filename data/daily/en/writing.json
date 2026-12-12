@@ -1441,7 +1441,7 @@
   },
   {
     "id": "en:writing:wgx14",
-    "prompt": "Write a balanced summary of the main arguments for and against remote work. Keep it to about 220 words.",
+    "prompt": "Summarise the debate on remote work by separating empirical disagreements from value disagreements. Keep it to about 220 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -1457,9 +1457,9 @@
       "The summary stays within the word limit."
     ],
     "follow_ups": [
-      "What is the strongest argument for remote work?",
-      "What is the strongest argument against remote work?",
-      "Which remote work evidence is weakest?"
+      "What empirical disagreement remains?",
+      "What value disagreement remains?",
+      "What is the unresolved question?"
     ]
   },
   {
@@ -11891,7 +11891,7 @@
   },
   {
     "id": "en:writing:c2e3",
-    "prompt": "Write a critical review of a book, film or exhibition that explores the attention economy. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on the attention economy as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11908,9 +11908,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which claim in the work is best supported by evidence?",
-      "How does the work's cultural position shape its argument?",
-      "What would a critic who sees attention as a private matter say?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12011,7 +12011,7 @@
   },
   {
     "id": "en:writing:c2e8",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with the right to be forgotten. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on the right to be forgotten as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12028,9 +12028,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which part of the right to be forgotten does the work defend most convincingly?",
-      "How does the work's evidence connect privacy to public memory?",
-      "What would a critic who prioritises public memory say about the work?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12131,7 +12131,7 @@
   },
   {
     "id": "en:writing:c2e13",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with platform monopolies. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on platform monopolies as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12148,9 +12148,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which claim about platform power does the work support best?",
-      "How does the work's evidence connect market dominance to cultural influence?",
-      "How would you answer a critic who says platforms face strong competition?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12251,7 +12251,7 @@
   },
   {
     "id": "en:writing:c2e18",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with autonomous weapons. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on autonomous weapons as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12268,9 +12268,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which ethical claim about autonomous weapons does the work support best?",
-      "How does the work's evidence connect automation to responsibility?",
-      "How would you answer a critic who says autonomous weapons can reduce harm?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12371,7 +12371,7 @@
   },
   {
     "id": "en:writing:c2e23",
-    "prompt": "Write a critical review of a book, film or exhibition that engages with aesthetic value. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on aesthetic value as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12388,9 +12388,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which claim about aesthetic value does the work support best?",
-      "How does the work's evidence connect beauty to culture?",
-      "How would you answer a critic who says beauty is entirely subjective?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12491,7 +12491,7 @@
   },
   {
     "id": "en:writing:c2e28",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with consumer sovereignty. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on consumer sovereignty as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12508,9 +12508,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which claim about consumer sovereignty does the work support best?",
-      "How does the work's evidence connect choice to market power?",
-      "What would a critic who trusts markets to correct themselves say about the work?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12611,7 +12611,7 @@
   },
   {
     "id": "en:writing:c2e33",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with digital sovereignty. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on digital sovereignty as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12628,9 +12628,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which claim about digital sovereignty does the work support best?",
-      "How does the work's evidence connect data control to state power?",
-      "What would a critic who favours open data borders say about the work?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12731,7 +12731,7 @@
   },
   {
     "id": "en:writing:c2e38",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with the authority of science. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on the authority of science as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12748,9 +12748,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which claim about scientific authority does the work support best?",
-      "How does the work's evidence connect expertise to public trust?",
-      "What would a critic who distrusts scientific institutions say about the work?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12851,7 +12851,7 @@
   },
   {
     "id": "en:writing:c2e43",
-    "prompt": "Write a critical review of a book, film or exhibition that deals with the ethics of humour. Assess its argument, evidence and cultural significance.",
+    "prompt": "Review a book, film or exhibition on the ethics of humour as an intervention in a live controversy. Assess what it makes visible, what it leaves out and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12868,9 +12868,9 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "Which claim about humour does the work support best?",
-      "How does the work's evidence connect comedy to harm?",
-      "How would you answer a critic who says humour should have no limits?"
+      "What does the work make visible?",
+      "What does it leave out?",
+      "What can it not settle?"
     ]
   },
   {
@@ -12947,7 +12947,7 @@
   },
   {
     "id": "en:writing:c2g1",
-    "prompt": "Write an article describing how ideas about luck and merit have changed in your community. Explain what has been gained, what has been lost and who decides.",
+    "prompt": "Write an analytical article on the contested meaning of the role of luck in success. Show how different groups define it and what is at stake.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12963,14 +12963,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What has moral luck gained your community?",
-      "What has it cost, and who decides blame?",
-      "What would a sceptical reader challenge about your account?"
+      "How do different groups define the issue?",
+      "What is at stake in the definition?",
+      "What does the framing obscure?"
     ]
   },
   {
     "id": "en:writing:c2g2",
-    "prompt": "Write a case study about a decision made by an algorithm that affected real people. What happened, and what does it reveal about responsibility?",
+    "prompt": "Reconstruct a decision made by an algorithm that affected real people as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12986,14 +12986,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What does it reveal about responsibility in algorithmic governance?",
-      "Which part of the decision was most clearly a matter of responsibility?"
+      "Who acted?",
+      "What constraint shaped the decision?",
+      "Where does accountability become unclear?"
     ]
   },
   {
     "id": "en:writing:c2g3",
-    "prompt": "Write a briefing note explaining the main tensions around the attention economy. What should readers understand first?",
+    "prompt": "Draft a briefing note that maps the unresolved tensions in the attention economy. Separate what is settled, what is contested and what is unknowable.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13009,14 +13009,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What should readers understand first about the attention economy?",
-      "Which attention economy tension is hardest to explain?",
-      "Which concession would make your briefing stronger?"
+      "What is settled?",
+      "What is contested?",
+      "What is unknowable?"
     ]
   },
   {
     "id": "en:writing:c2g4",
-    "prompt": "Write a proposal persuading a decision-maker to rebuild trust in expert advice. Address the strongest objection.",
+    "prompt": "Write a proposal that reframes trust in expert advice as a question of institutional design. Anticipate the objection that your proposal merely displaces the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13032,14 +13032,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What action are you asking the decision-maker to take?",
-      "Which objection to your proposal would you answer first?",
-      "What would a sceptical decision-maker say about your proposal?"
+      "What institutional design do you propose?",
+      "Which objection do you anticipate?",
+      "How does it avoid displacing the problem?"
     ]
   },
   {
     "id": "en:writing:c2g5",
-    "prompt": "Explain the trade-offs involved in debates about cultural appropriation for an intelligent general reader. Use concrete examples.",
+    "prompt": "Explain why cultural appropriation cannot be reduced to a simple trade-off. Show what the framing itself obscures.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13055,14 +13055,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which trade-off in cultural appropriation matters most?",
-      "Who gains and who loses from current norms?",
-      "Which link in your appropriation argument is weakest?"
+      "How do different groups define the issue?",
+      "What is at stake in the definition?",
+      "What does the framing obscure?"
     ]
   },
   {
     "id": "en:writing:c2g6",
-    "prompt": "Write guidance for a community organisation on how to run a restorative justice process fairly. Include the principles and two examples.",
+    "prompt": "Write guidance for a team facing a dilemma about restorative justice. Give a decision procedure, two hard cases and a rule for when to stop.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13078,14 +13078,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What does fair handling of restorative justice require?",
-      "Which assumption about accountability holds your approach together?",
-      "Which fairness problem would a sceptical reader raise?"
+      "What decision procedure do you recommend?",
+      "Which hard case tests it?",
+      "When should the team stop?"
     ]
   },
   {
     "id": "en:writing:c2g7",
-    "prompt": "Write a balanced summary of the main arguments for and against treating intergenerational fairness as a policy priority. Keep it to about 240 words.",
+    "prompt": "Summarise the debate on intergenerational fairness by distinguishing empirical disagreement from normative disagreement. Keep it to about 240 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13101,14 +13101,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the strongest argument for intergenerational fairness?",
-      "What is the strongest argument against intergenerational fairness?",
-      "Which fairness evidence is weakest?"
+      "What empirical disagreement remains?",
+      "What normative disagreement remains?",
+      "What is the unresolved question?"
     ]
   },
   {
     "id": "en:writing:c2g8",
-    "prompt": "Write a critical review of a book or report about the right to be forgotten. Evaluate its argument, evidence and practical proposals.",
+    "prompt": "Review a book or report on the right to be forgotten as a contribution to a live controversy. Assess what it adds, what it ignores and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13124,14 +13124,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which case did you choose to assess?",
-      "Which claim in it is weakest, and why?",
-      "Which claim needs a clearer source?"
+      "What does the work add?",
+      "What does it ignore?",
+      "What can it not settle?"
     ]
   },
   {
     "id": "en:writing:c2g9",
-    "prompt": "Write a message to a colleague explaining your view on universal basic services and inviting a considered response.",
+    "prompt": "Write a message to a colleague who holds the opposite view on universal basic services. Concede what is valid in their position before explaining where you cannot follow them.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13147,14 +13147,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is your view on universal basic services?",
-      "Which part of your basic services view would a colleague challenge?",
-      "Which distinction would make your argument clearer?"
+      "What is valid in the other view?",
+      "Where can you not follow it?",
+      "What question do you leave open?"
     ]
   },
   {
     "id": "en:writing:c2g10",
-    "prompt": "Write a formal message to a research organisation about neurotechnology. State the concern, its impact and what you want them to do.",
+    "prompt": "Write a formal message that puts a precise question about neurotechnology to an organisation. Explain why the answer matters and what you will do with it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13170,14 +13170,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the issue with neurotechnology?",
-      "What impact does neurotechnology have?",
-      "What exactly do you want them to do about neurotechnology?"
+      "What precise question do you ask?",
+      "Why does the answer matter?",
+      "What will you do with it?"
     ]
   },
   {
     "id": "en:writing:c2g11",
-    "prompt": "Write a short scene in which two people disagree about synthetic media without naming it directly. Show the disagreement through what they say and do.",
+    "prompt": "Write a short scene in which two people argue about synthetic media, but the real disagreement is about who has the right to speak. Do not name synthetic media.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13193,14 +13193,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What synthetic media issue are they disagreeing about?",
-      "Which character makes the better synthetic media case?",
-      "Which question about synthetic media remains open?"
+      "What is the stated argument?",
+      "Who has the right to speak?",
+      "How does the scene show the real disagreement?"
     ]
   },
   {
     "id": "en:writing:c2g12",
-    "prompt": "Write a reflective journal entry about how your view on climate reparations has changed.",
+    "prompt": "Write a reflective journal entry in which you reconstruct the moment your view on climate reparations became unstable. Do not resolve it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13216,14 +13216,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How has your view on climate reparations changed?",
-      "What experience changed your view on climate reparations?",
-      "Which assumption underpins your current view?"
+      "What made your view unstable?",
+      "What did you not resolve?",
+      "What question remains?"
     ]
   },
   {
     "id": "en:writing:c2g13",
-    "prompt": "Write an article describing how platform monopolies have changed life in your community. Explain what has been gained, what has been lost and who decides.",
+    "prompt": "Write an analytical article on the contested meaning of platform monopolies. Show how different groups define it and what is at stake.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13239,14 +13239,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What have platform monopolies gained your community?",
-      "What have they cost, and who decides?",
-      "Which assumption underpins your monopoly argument?"
+      "How do different groups define the issue?",
+      "What is at stake in the definition?",
+      "What does the framing obscure?"
     ]
   },
   {
     "id": "en:writing:c2g14",
-    "prompt": "Write a case study about a decision that tested civic virtue in a community. What happened, and what does it reveal about responsibility?",
+    "prompt": "Reconstruct a decision that tested civic virtue in a community as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13262,14 +13262,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What does it reveal about responsibility in civic life?",
-      "What evidence would a sceptical reader demand about civic virtue?"
+      "Who acted?",
+      "What constraint shaped the decision?",
+      "Where does accountability become unclear?"
     ]
   },
   {
     "id": "en:writing:c2g15",
-    "prompt": "Write a briefing note explaining the main tensions around the meaning of work today. What should readers understand first?",
+    "prompt": "Draft a briefing note that maps the unresolved tensions in the meaning of work. Separate what is settled, what is contested and what is unknowable.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13285,14 +13285,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What should readers understand first about the meaning of work?",
-      "Which tension around the meaning of work is hardest to explain?",
-      "Which distinction between different kinds of work would make your briefing clearer?"
+      "What is settled?",
+      "What is contested?",
+      "What is unknowable?"
     ]
   },
   {
     "id": "en:writing:c2g16",
-    "prompt": "Write a proposal persuading a decision-maker to strengthen deliberative democracy in your area. Address the strongest objection.",
+    "prompt": "Write a proposal that reframes deliberative democracy as a question of institutional design. Anticipate the objection that your proposal merely displaces the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13308,14 +13308,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What action are you asking the decision-maker to take on deliberation?",
-      "Which objection to deliberative democracy would you answer first?",
-      "Which sentence carries your central claim?"
+      "What institutional design do you propose?",
+      "Which objection do you anticipate?",
+      "How does it avoid displacing the problem?"
     ]
   },
   {
     "id": "en:writing:c2g17",
-    "prompt": "Explain the trade-offs involved in protecting genetic privacy for an intelligent general reader. Use concrete examples.",
+    "prompt": "Explain why genetic privacy cannot be reduced to a simple trade-off. Show what the framing itself obscures.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13331,14 +13331,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which trade-off in genetic privacy matters most?",
-      "Who gains and who loses from genetic data?",
-      "What would a critic who says privacy is already protected say?"
+      "How do different groups define the issue?",
+      "What is at stake in the definition?",
+      "What does the framing obscure?"
     ]
   },
   {
     "id": "en:writing:c2g18",
-    "prompt": "Write guidance for a policy team on how to assess the ethical risks of autonomous weapons. Include the principles and two examples.",
+    "prompt": "Write guidance for a team facing a dilemma about autonomous weapons. Give a decision procedure, two hard cases and a rule for when to stop.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13354,14 +13354,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What does fair handling of autonomous weapons require?",
-      "Which assumption about accountability holds your argument together?",
-      "Which assertion needs a clearer source?"
+      "What decision procedure do you recommend?",
+      "Which hard case tests it?",
+      "When should the team stop?"
     ]
   },
   {
     "id": "en:writing:c2g19",
-    "prompt": "Write a balanced summary of the main arguments for and against applying an ethics of care to public policy. Keep it to about 240 words.",
+    "prompt": "Summarise the debate on an ethics of care by distinguishing empirical disagreement from normative disagreement. Keep it to about 240 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13377,14 +13377,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the strongest argument for the ethics of care?",
-      "What is the strongest argument against the ethics of care?",
-      "Which assumption remains unexamined in your comparison?"
+      "What empirical disagreement remains?",
+      "What normative disagreement remains?",
+      "What is the unresolved question?"
     ]
   },
   {
     "id": "en:writing:c2g20",
-    "prompt": "Write a critical review of a book or report about public reason in politics. Evaluate its argument, evidence and practical proposals.",
+    "prompt": "Review a book or report on public reason as a contribution to a live controversy. Assess what it adds, what it ignores and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13400,14 +13400,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which example did you choose to assess?",
-      "Which public reason claim in it is weakest?",
-      "What are the wider implications of your public reason judgement?"
+      "What does the work add?",
+      "What does it ignore?",
+      "What can it not settle?"
     ]
   },
   {
     "id": "en:writing:c2g21",
-    "prompt": "Write a message to a colleague explaining your view on historical memory and inviting a considered response.",
+    "prompt": "Write a message to a colleague who holds the opposite view on historical memory. Concede what is valid in their position before explaining where you cannot follow them.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13423,14 +13423,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is your view on historical memory?",
-      "Which part of your historical memory view would a colleague challenge?",
-      "Which paragraph needs a clearer example?"
+      "What is valid in the other view?",
+      "Where can you not follow it?",
+      "What question do you leave open?"
     ]
   },
   {
     "id": "en:writing:c2g22",
-    "prompt": "Write a formal message to a cultural organisation about language extinction. State the concern, its impact and what you want them to do.",
+    "prompt": "Write a formal message that puts a precise question about language extinction to an organisation. Explain why the answer matters and what you will do with it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13446,14 +13446,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the issue with language extinction?",
-      "What impact does language extinction have?",
-      "What exactly do you want them to do about language extinction?"
+      "What precise question do you ask?",
+      "Why does the answer matter?",
+      "What will you do with it?"
     ]
   },
   {
     "id": "en:writing:c2g23",
-    "prompt": "Write a short scene in which two people disagree about aesthetic value without naming it directly. Show the disagreement through what they say and do.",
+    "prompt": "Write a short scene in which two people argue about aesthetic value, but the real disagreement is about who has the right to speak. Do not name aesthetic value.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13469,14 +13469,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What aesthetic value issue are they disagreeing about?",
-      "Which character makes the better aesthetic case?",
-      "Which question about aesthetic value remains open?"
+      "What is the stated argument?",
+      "Who has the right to speak?",
+      "How does the scene show the real disagreement?"
     ]
   },
   {
     "id": "en:writing:c2g24",
-    "prompt": "Write a reflective journal entry about how your view on institutional trust has changed.",
+    "prompt": "Write a reflective journal entry in which you reconstruct the moment your view on institutional trust became unstable. Do not resolve it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13492,14 +13492,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How has your view on institutional trust changed?",
-      "What experience changed your view on institutional trust?",
-      "What would someone who trusts institutions more than you do say?"
+      "What made your view unstable?",
+      "What did you not resolve?",
+      "What question remains?"
     ]
   },
   {
     "id": "en:writing:c2g25",
-    "prompt": "Write an article describing how the limits of expertise have changed in your community. Explain what has been gained, what has been lost and who decides.",
+    "prompt": "Write an analytical article on the contested meaning of the limits of expertise. Show how different groups define it and what is at stake.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13515,14 +13515,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What has the limits of expertise gained your community?",
-      "What has it cost, and who decides?",
-      "Which sentence carries your expertise claim?"
+      "How do different groups define the issue?",
+      "What is at stake in the definition?",
+      "What does the framing obscure?"
     ]
   },
   {
     "id": "en:writing:c2g26",
-    "prompt": "Write a case study about a free-speech dispute on a campus. What happened, and what does it reveal about responsibility?",
+    "prompt": "Reconstruct a free-speech dispute on a campus as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13538,14 +13538,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What does it reveal about responsibility on campus?",
-      "What would someone who disagrees with your account say?"
+      "Who acted?",
+      "What constraint shaped the decision?",
+      "Where does accountability become unclear?"
     ]
   },
   {
     "id": "en:writing:c2g27",
-    "prompt": "Write a briefing note explaining the main tensions around the future of intimacy. What should readers understand first?",
+    "prompt": "Draft a briefing note that maps the unresolved tensions in the future of intimacy. Separate what is settled, what is contested and what is unknowable.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13561,14 +13561,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What should readers understand first about the future of intimacy?",
-      "Which intimacy tension is hardest to explain?",
-      "Which link in your intimacy briefing is weakest?"
+      "What is settled?",
+      "What is contested?",
+      "What is unknowable?"
     ]
   },
   {
     "id": "en:writing:c2g28",
-    "prompt": "Write a proposal persuading a decision-maker to strengthen consumer sovereignty. Address the strongest objection.",
+    "prompt": "Write a proposal that reframes consumer sovereignty as a question of institutional design. Anticipate the objection that your proposal merely displaces the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13584,14 +13584,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What action are you asking the decision-maker to take on consumer sovereignty?",
-      "Which objection to consumer sovereignty would you answer first?",
-      "What would a sceptical reader challenge first?"
+      "What institutional design do you propose?",
+      "Which objection do you anticipate?",
+      "How does it avoid displacing the problem?"
     ]
   },
   {
     "id": "en:writing:c2g29",
-    "prompt": "Explain the trade-offs involved in managing a common resource for an intelligent general reader. Use concrete examples.",
+    "prompt": "Explain why commons-based governance cannot be reduced to a simple trade-off. Show what the framing itself obscures.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13607,14 +13607,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which trade-off in the tragedy of the commons matters most?",
-      "Who gains and who loses from collective action?",
-      "How does your commons conclusion follow from the body?"
+      "How do different groups define the issue?",
+      "What is at stake in the definition?",
+      "What does the framing obscure?"
     ]
   },
   {
     "id": "en:writing:c2g30",
-    "prompt": "Write guidance for a school on how to teach identity and citizenship fairly. Include the principles and two examples.",
+    "prompt": "Write guidance for a team facing a dilemma about identity and citizenship. Give a decision procedure, two hard cases and a rule for when to stop.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13630,14 +13630,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What does fair handling of identity and citizenship require?",
-      "Which assumption about belonging holds your approach together?",
-      "Which section needs a clearer example?"
+      "What decision procedure do you recommend?",
+      "Which hard case tests it?",
+      "When should the team stop?"
     ]
   },
   {
     "id": "en:writing:c2g31",
-    "prompt": "Write a balanced summary of the main arguments for and against the politics of nostalgia. Keep it to about 240 words.",
+    "prompt": "Summarise the debate on the politics of nostalgia by distinguishing empirical disagreement from normative disagreement. Keep it to about 240 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13653,14 +13653,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the strongest argument for the politics of nostalgia?",
-      "What is the strongest argument against nostalgia politics?",
-      "Which problem with nostalgia politics would a reader raise?"
+      "What empirical disagreement remains?",
+      "What normative disagreement remains?",
+      "What is the unresolved question?"
     ]
   },
   {
     "id": "en:writing:c2g32",
-    "prompt": "Write a critical review of a book or report about the ethics of storytelling. Evaluate its argument, evidence and practical proposals.",
+    "prompt": "Review a book or report on the ethics of storytelling as a contribution to a live controversy. Assess what it adds, what it ignores and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13676,14 +13676,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which choice did you choose to assess?",
-      "Which storytelling claim in it is weakest?",
-      "Which phrase best shows your tone?"
+      "What does the work add?",
+      "What does it ignore?",
+      "What can it not settle?"
     ]
   },
   {
     "id": "en:writing:c2g33",
-    "prompt": "Write a message to a colleague explaining your view on digital sovereignty and inviting a considered response.",
+    "prompt": "Write a message to a colleague who holds the opposite view on digital sovereignty. Concede what is valid in their position before explaining where you cannot follow them.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13699,14 +13699,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is your view on digital sovereignty?",
-      "Which part of your digital sovereignty view would a colleague challenge?",
-      "Which sentence carries your sovereignty claim?"
+      "What is valid in the other view?",
+      "Where can you not follow it?",
+      "What question do you leave open?"
     ]
   },
   {
     "id": "en:writing:c2g34",
-    "prompt": "Write a formal message to a school board about the purpose of education. State the concern, its impact and what you want them to do.",
+    "prompt": "Write a formal message that puts a precise question about the purpose of education to an organisation. Explain why the answer matters and what you will do with it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13722,14 +13722,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the issue with the purpose of education?",
-      "What impact does the education issue have?",
-      "What exactly do you want them to do about education?"
+      "What precise question do you ask?",
+      "Why does the answer matter?",
+      "What will you do with it?"
     ]
   },
   {
     "id": "en:writing:c2g35",
-    "prompt": "Write a short scene in which two people disagree about the moral status of animals without naming it directly. Show the disagreement through what they say and do.",
+    "prompt": "Write a short scene in which two people argue about the moral status of animals, but the real disagreement is about who has the right to speak. Do not name the moral status of animals.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13745,14 +13745,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What animal welfare issue are they disagreeing about?",
-      "Which character makes the better animal case?",
-      "Which question about animal ethics remains open?"
+      "What is the stated argument?",
+      "Who has the right to speak?",
+      "How does the scene show the real disagreement?"
     ]
   },
   {
     "id": "en:writing:c2g36",
-    "prompt": "Write a reflective journal entry about how your view on the distribution of attention has changed.",
+    "prompt": "Write a reflective journal entry in which you reconstruct the moment your view on the distribution of attention became unstable. Do not resolve it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13768,14 +13768,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How has your view on the distribution of attention changed?",
-      "What experience changed your view on attention?",
-      "Which distinction between different kinds of attention matters most?"
+      "What made your view unstable?",
+      "What did you not resolve?",
+      "What question remains?"
     ]
   },
   {
     "id": "en:writing:c2g37",
-    "prompt": "Write an article describing how friendship has changed in your community. Explain what has been gained, what has been lost and who decides.",
+    "prompt": "Write an analytical article on the contested meaning of friendship. Show how different groups define it and what is at stake.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13791,14 +13791,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What has the future of friendship gained your community?",
-      "What has the change in friendship cost, and who decides?",
-      "What would a sceptical reader challenge about friendship?"
+      "How do different groups define the issue?",
+      "What is at stake in the definition?",
+      "What does the framing obscure?"
     ]
   },
   {
     "id": "en:writing:c2g38",
-    "prompt": "Write a case study about a decision that tested the authority of science. What happened, and what does it reveal about responsibility?",
+    "prompt": "Reconstruct a decision that tested the authority of science as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13814,14 +13814,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What does it reveal about responsibility in science?",
-      "What evidence would strengthen your account?"
+      "Who acted?",
+      "What constraint shaped the decision?",
+      "Where does accountability become unclear?"
     ]
   },
   {
     "id": "en:writing:c2g39",
-    "prompt": "Write a briefing note explaining the main tensions around predictive decision-making. What should readers understand first?",
+    "prompt": "Draft a briefing note that maps the unresolved tensions in predictive decision-making. Separate what is settled, what is contested and what is unknowable.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13837,14 +13837,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What should readers understand first about the ethics of prediction?",
-      "Which prediction tension is hardest to explain?",
-      "Which paragraph of your prediction briefing could be tightened?"
+      "What is settled?",
+      "What is contested?",
+      "What is unknowable?"
     ]
   },
   {
     "id": "en:writing:c2g40",
-    "prompt": "Write a proposal persuading a decision-maker to change how data ownership works. Address the strongest objection.",
+    "prompt": "Write a proposal that reframes data ownership as a question of institutional design. Anticipate the objection that your proposal merely displaces the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13860,14 +13860,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What action are you asking the decision-maker to take on data ownership?",
-      "Which objection to data ownership would you answer first?",
-      "Which assumption about control holds your argument together?"
+      "What institutional design do you propose?",
+      "Which objection do you anticipate?",
+      "How does it avoid displacing the problem?"
     ]
   },
   {
     "id": "en:writing:c2g41",
-    "prompt": "Explain the trade-offs involved in defining merit for an intelligent general reader. Use concrete examples.",
+    "prompt": "Explain why the meaning of merit cannot be reduced to a simple trade-off. Show what the framing itself obscures.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13883,14 +13883,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which trade-off in the meaning of merit matters most?",
-      "Who gains and who loses from current ideas of merit?",
-      "Which assertion needs firmer support?"
+      "How do different groups define the issue?",
+      "What is at stake in the definition?",
+      "What does the framing obscure?"
     ]
   },
   {
     "id": "en:writing:c2g42",
-    "prompt": "Write guidance for a public service team on how to make decisions when empathy reaches its limits. Include the principles and two examples.",
+    "prompt": "Write guidance for a team facing a dilemma about the limits of empathy. Give a decision procedure, two hard cases and a rule for when to stop.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13906,14 +13906,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What does fair handling of the limits of empathy require?",
-      "Which assumption about understanding holds your approach together?",
-      "Which step makes your empathy conclusion follow?"
+      "What decision procedure do you recommend?",
+      "Which hard case tests it?",
+      "When should the team stop?"
     ]
   },
   {
     "id": "en:writing:c2g43",
-    "prompt": "Write a balanced summary of the main arguments for and against regulating humour. Keep it to about 240 words.",
+    "prompt": "Summarise the debate on the ethics of humour by distinguishing empirical disagreement from normative disagreement. Keep it to about 240 words.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13929,14 +13929,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the strongest argument for the ethics of humour?",
-      "What is the strongest argument against the ethics of humour?",
-      "Which example would make your conclusion more convincing?"
+      "What empirical disagreement remains?",
+      "What normative disagreement remains?",
+      "What is the unresolved question?"
     ]
   },
   {
     "id": "en:writing:c2g44",
-    "prompt": "Write a critical review of a book or report about the politics of memory. Evaluate its argument, evidence and practical proposals.",
+    "prompt": "Review a book or report on public memory projects as a contribution to a live controversy. Assess what it adds, what it ignores and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13952,14 +13952,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "Which decision did you choose to evaluate?",
-      "Which memory claim in it is weakest?",
-      "Which distinction would make your judgement clearer?"
+      "What does the work add?",
+      "What does it ignore?",
+      "What can it not settle?"
     ]
   },
   {
     "id": "en:writing:c2g45",
-    "prompt": "Write a message to a colleague explaining your view on the idea of progress and inviting a considered response.",
+    "prompt": "Write a message to a colleague who holds the opposite view on the idea of progress. Concede what is valid in their position before explaining where you cannot follow them.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13975,14 +13975,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is your view on the idea of progress?",
-      "Which part of your progress view would a colleague challenge?",
-      "Which link in your progress argument is weakest?"
+      "What is valid in the other view?",
+      "Where can you not follow it?",
+      "What question do you leave open?"
     ]
   },
   {
     "id": "en:writing:c2g46",
-    "prompt": "Write a formal message to a public body about the common good. State the concern, its impact and what you want them to do.",
+    "prompt": "Write a formal message that puts a precise question about the common good to an organisation. Explain why the answer matters and what you will do with it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13998,14 +13998,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What is the issue with the common good?",
-      "What impact does the common good issue have?",
-      "What exactly do you want them to do about the common good?"
+      "What precise question do you ask?",
+      "Why does the answer matter?",
+      "What will you do with it?"
     ]
   },
   {
     "id": "en:writing:c2g47",
-    "prompt": "Write a short scene in which two people disagree about the ethics of risk without naming it directly. Show the disagreement through what they say and do.",
+    "prompt": "Write a short scene in which two people argue about the ethics of risk, but the real disagreement is about who has the right to speak. Do not name the ethics of risk.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14021,14 +14021,14 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "What risk issue are they disagreeing about?",
-      "Which character makes the better risk case?",
-      "Which question about risk remains open?"
+      "What is the stated argument?",
+      "Who has the right to speak?",
+      "How does the scene show the real disagreement?"
     ]
   },
   {
     "id": "en:writing:c2g48",
-    "prompt": "Write a reflective journal entry about how your view on the value of uncertainty has changed.",
+    "prompt": "Write a reflective journal entry in which you reconstruct the moment your view on the value of uncertainty became unstable. Do not resolve it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14044,9 +14044,9 @@
       "Register, tone and structure are controlled throughout."
     ],
     "follow_ups": [
-      "How has your view on uncertainty changed?",
-      "What experience changed your view on uncertainty?",
-      "Which paragraph of your uncertainty entry could be tightened?"
+      "What made your view unstable?",
+      "What did you not resolve?",
+      "What question remains?"
     ]
   }
 ]
