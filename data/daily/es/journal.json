@@ -42,9 +42,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -66,9 +66,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -90,9 +90,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -138,9 +138,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -162,9 +162,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -186,9 +186,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -210,9 +210,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -234,9 +234,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -258,9 +258,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -282,9 +282,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -306,9 +306,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -330,110 +330,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
     "id": "es:writing:jA115",
     "prompt": "Querido diario, ¿cuál es mi habitación favorita en casa? ¿Qué hay en ella?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
-    ]
-  },
-  {
-    "id": "es:writing:jA116",
-    "prompt": "Querido diario, ¿qué hice el fin de semana pasado?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
-    ]
-  },
-  {
-    "id": "es:writing:jA117",
-    "prompt": "Querido diario, ¿qué quiero comprar la próxima vez?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
-    ]
-  },
-  {
-    "id": "es:writing:jA118",
-    "prompt": "Querido diario, ¿qué tiempo hace hoy? ¿Cómo me siento?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
-    ]
-  },
-  {
-    "id": "es:writing:jA119",
-    "prompt": "Querido diario, ¿qué leí o vi hoy?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -456,6 +360,102 @@
     ]
   },
   {
+    "id": "es:writing:jA116",
+    "prompt": "Querido diario, ¿qué hice el fin de semana pasado?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
+    ]
+  },
+  {
+    "id": "es:writing:jA117",
+    "prompt": "Querido diario, ¿qué quiero comprar la próxima vez?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
+    ]
+  },
+  {
+    "id": "es:writing:jA118",
+    "prompt": "Querido diario, ¿qué tiempo hace hoy? ¿Cómo me siento?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
+    ]
+  },
+  {
+    "id": "es:writing:jA119",
+    "prompt": "Querido diario, ¿qué leí o vi hoy?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
+    ]
+  },
+  {
     "id": "es:writing:jA120",
     "prompt": "Querido diario, ¿qué deporte o ejercicio me gusta?",
     "level": "A1",
@@ -474,9 +474,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -498,9 +498,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -522,9 +522,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -546,9 +546,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -570,9 +570,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -618,9 +618,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -642,9 +642,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -666,9 +666,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -714,9 +714,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -738,9 +738,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -762,9 +762,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -786,9 +786,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -810,9 +810,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -834,9 +834,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -858,9 +858,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -882,9 +882,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -906,9 +906,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
@@ -930,9 +930,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?"
     ]
   },
   {
@@ -954,9 +954,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
     ]
   },
   {
@@ -978,9 +978,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
     ]
   },
   {
@@ -1002,9 +1002,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
     ]
   },
   {
@@ -1026,9 +1026,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
     ]
   },
   {
@@ -1050,9 +1050,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -1074,9 +1074,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -1098,9 +1098,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -1122,9 +1122,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -1146,9 +1146,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -1194,9 +1194,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -1218,9 +1218,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -1242,9 +1242,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -1290,9 +1290,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -1314,9 +1314,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -1338,9 +1338,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -1362,9 +1362,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -1386,9 +1386,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -1410,9 +1410,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -1434,9 +1434,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -1458,9 +1458,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -1482,110 +1482,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
     "id": "es:writing:jA213",
     "prompt": "Querido diario, quiero describir cómo ha cambiado el tema de la salud en mi vida. ¿Qué le diría a alguien que siente lo mismo?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
-    ]
-  },
-  {
-    "id": "es:writing:jA214",
-    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Elige una foto de tu teléfono y cuenta su historia. ¿Dónde se hizo? ¿Quién sale? ¿Qué pasó antes y después?» ¿Qué me viene a la mente mientras escribo?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
-    ]
-  },
-  {
-    "id": "es:writing:jA215",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo». ¿Qué siento al respecto?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
-    ]
-  },
-  {
-    "id": "es:writing:jA216",
-    "prompt": "Querido diario, quiero describir cómo ha cambiado el tema del pueblo en mi vida. ¿Qué quiero guardar de esto?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
-    ]
-  },
-  {
-    "id": "es:writing:jA217",
-    "prompt": "Querido diario, quiero describir cómo ha cambiado el tema de la música en mi vida. ¿Qué le diría a un amigo sobre esto?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1608,6 +1512,102 @@
     ]
   },
   {
+    "id": "es:writing:jA214",
+    "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Elige una foto de tu teléfono y cuenta su historia. ¿Dónde se hizo? ¿Quién sale? ¿Qué pasó antes y después?» ¿Qué me viene a la mente mientras escribo?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
+    ]
+  },
+  {
+    "id": "es:writing:jA215",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo». ¿Qué siento al respecto?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
+    ]
+  },
+  {
+    "id": "es:writing:jA216",
+    "prompt": "Querido diario, quiero describir cómo ha cambiado el tema del pueblo en mi vida. ¿Qué quiero guardar de esto?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
+    ]
+  },
+  {
+    "id": "es:writing:jA217",
+    "prompt": "Querido diario, quiero describir cómo ha cambiado el tema de la música en mi vida. ¿Qué le diría a un amigo sobre esto?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
+    ]
+  },
+  {
     "id": "es:writing:jA218",
     "prompt": "Querido diario, quiero describir cómo ha cambiado el tema del sueño en mi vida. ¿Qué ha cambiado en cómo lo veo?",
     "level": "A2",
@@ -1626,9 +1626,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -1650,9 +1650,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -1674,9 +1674,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -1698,9 +1698,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -1722,9 +1722,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -1770,9 +1770,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -1794,9 +1794,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -1818,9 +1818,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -1866,9 +1866,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -1890,9 +1890,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -1914,9 +1914,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -1938,9 +1938,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -1962,9 +1962,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -1986,9 +1986,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -2010,9 +2010,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -2034,9 +2034,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -2058,110 +2058,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
     "id": "es:writing:jA237",
     "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
-    ]
-  },
-  {
-    "id": "es:writing:jA238",
-    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
-    ]
-  },
-  {
-    "id": "es:writing:jA239",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
-    ]
-  },
-  {
-    "id": "es:writing:jA240",
-    "prompt": "Querido diario, hoy quiero escribir sobre «internet». ¿Qué siento al respecto?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
-    ]
-  },
-  {
-    "id": "es:writing:jA241",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo para mis vecinos». ¿Qué siento al respecto?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2184,6 +2088,102 @@
     ]
   },
   {
+    "id": "es:writing:jA238",
+    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
+    ]
+  },
+  {
+    "id": "es:writing:jA239",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
+    ]
+  },
+  {
+    "id": "es:writing:jA240",
+    "prompt": "Querido diario, hoy quiero escribir sobre «internet». ¿Qué siento al respecto?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
+    ]
+  },
+  {
+    "id": "es:writing:jA241",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo para mis vecinos». ¿Qué siento al respecto?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
+    ]
+  },
+  {
     "id": "es:writing:jA242",
     "prompt": "Querido diario, hoy quiero escribir sobre «la televisión para mis vecinos». ¿Qué siento al respecto?",
     "level": "A2",
@@ -2202,9 +2202,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -2226,9 +2226,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -2250,9 +2250,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -2274,9 +2274,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -2298,9 +2298,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -2346,9 +2346,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -2370,9 +2370,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -2394,9 +2394,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -2442,9 +2442,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -2466,9 +2466,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -2490,9 +2490,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -2514,9 +2514,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -2538,9 +2538,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -2562,9 +2562,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -2586,9 +2586,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -2610,9 +2610,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -2634,9 +2634,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
@@ -2658,9 +2658,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?"
     ]
   },
   {
@@ -2682,9 +2682,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
     ]
   },
   {
@@ -2706,9 +2706,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
     ]
   },
   {
@@ -2730,9 +2730,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
     ]
   },
   {
@@ -2754,14 +2754,62 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
     ]
   },
   {
     "id": "es:writing:jB116",
     "prompt": "Querido diario, quiero describir cómo ha evolucionado el tema de la música en mi entorno. ¿Qué quiero guardar de esto?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
+    ]
+  },
+  {
+    "id": "es:writing:jB117",
+    "prompt": "Querido diario, quiero describir cómo ha evolucionado el tema del sueño en mi entorno. ¿Qué le diría a un amigo sobre esto?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
+    ]
+  },
+  {
+    "id": "es:writing:jB118",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la vivienda». ¿Qué siento al respecto?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2784,54 +2832,6 @@
     ]
   },
   {
-    "id": "es:writing:jB117",
-    "prompt": "Querido diario, quiero describir cómo ha evolucionado el tema del sueño en mi entorno. ¿Qué le diría a un amigo sobre esto?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
-    ]
-  },
-  {
-    "id": "es:writing:jB118",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la vivienda». ¿Qué siento al respecto?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
-    ]
-  },
-  {
     "id": "es:writing:jB119",
     "prompt": "Querido diario, hoy quiero escribir sobre «la televisión». ¿Qué siento al respecto?",
     "level": "B1",
@@ -2850,9 +2850,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -2874,9 +2874,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -2922,9 +2922,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -2946,9 +2946,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -2970,9 +2970,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -3018,9 +3018,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -3042,9 +3042,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -3066,9 +3066,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -3090,9 +3090,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -3114,9 +3114,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -3138,9 +3138,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -3162,9 +3162,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -3186,9 +3186,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -3210,110 +3210,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
     "id": "es:writing:jB135",
     "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «Propón cinco formas de hacer tu calle o tu barrio más agradable. ¿Qué cambiaría cada una? ¿A quién ayudaría?» ¿Qué me viene a la mente mientras escribo?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
-    ]
-  },
-  {
-    "id": "es:writing:jB136",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
-    ]
-  },
-  {
-    "id": "es:writing:jB137",
-    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
-    ]
-  },
-  {
-    "id": "es:writing:jB138",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo para una revista local». ¿Qué siento al respecto?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
-    ]
-  },
-  {
-    "id": "es:writing:jB139",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3336,6 +3240,102 @@
     ]
   },
   {
+    "id": "es:writing:jB136",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
+    ]
+  },
+  {
+    "id": "es:writing:jB137",
+    "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
+    ]
+  },
+  {
+    "id": "es:writing:jB138",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el tiempo para una revista local». ¿Qué siento al respecto?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
+    ]
+  },
+  {
+    "id": "es:writing:jB139",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
+    ]
+  },
+  {
     "id": "es:writing:jB140",
     "prompt": "Querido diario, hoy quiero escribir sobre «internet». ¿Qué siento al respecto?",
     "level": "B1",
@@ -3354,9 +3354,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -3378,9 +3378,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -3402,9 +3402,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -3426,9 +3426,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -3450,9 +3450,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -3498,9 +3498,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -3522,9 +3522,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -3546,9 +3546,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -3594,9 +3594,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -3618,9 +3618,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -3642,9 +3642,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -3666,9 +3666,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -3690,9 +3690,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -3714,9 +3714,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -3738,9 +3738,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -3762,9 +3762,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -3786,9 +3786,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
@@ -3810,9 +3810,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?"
     ]
   },
   {
@@ -3834,9 +3834,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
     ]
   },
   {
@@ -3858,9 +3858,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
     ]
   },
   {
@@ -3882,9 +3882,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
     ]
   },
   {
@@ -3906,9 +3906,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
     ]
   },
   {
@@ -3930,9 +3930,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -3954,9 +3954,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -3978,9 +3978,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -4002,9 +4002,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -4026,9 +4026,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -4074,9 +4074,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -4098,9 +4098,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -4122,9 +4122,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -4170,9 +4170,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -4194,9 +4194,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -4218,9 +4218,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -4242,9 +4242,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -4266,9 +4266,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -4290,9 +4290,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -4314,9 +4314,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -4338,9 +4338,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -4362,110 +4362,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
     "id": "es:writing:jB233",
     "prompt": "Querido diario, hoy quiero escribir sobre «la tecnología». ¿Qué siento al respecto?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
-    ]
-  },
-  {
-    "id": "es:writing:jB234",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el sueño». ¿Qué siento al respecto?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
-    ]
-  },
-  {
-    "id": "es:writing:jB235",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
-    ]
-  },
-  {
-    "id": "es:writing:jB236",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
-    ]
-  },
-  {
-    "id": "es:writing:jB237",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4488,6 +4392,102 @@
     ]
   },
   {
+    "id": "es:writing:jB234",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el sueño». ¿Qué siento al respecto?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
+    ]
+  },
+  {
+    "id": "es:writing:jB235",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el dinero». ¿Qué siento al respecto?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
+    ]
+  },
+  {
+    "id": "es:writing:jB236",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
+    ]
+  },
+  {
+    "id": "es:writing:jB237",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
+    ]
+  },
+  {
     "id": "es:writing:jB238",
     "prompt": "Querido diario, hoy quiero escribir sobre «los estudios». ¿Qué siento al respecto?",
     "level": "B2",
@@ -4506,9 +4506,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -4530,9 +4530,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -4554,9 +4554,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -4578,9 +4578,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -4602,9 +4602,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -4650,9 +4650,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -4674,9 +4674,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -4698,9 +4698,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -4746,9 +4746,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -4770,9 +4770,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -4794,9 +4794,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -4818,9 +4818,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -4842,9 +4842,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -4866,9 +4866,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -4890,9 +4890,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -4914,9 +4914,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -4938,110 +4938,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
     "id": "es:writing:jC107",
     "prompt": "Querido diario, hoy quiero escribir sobre «el medio ambiente en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
-    ]
-  },
-  {
-    "id": "es:writing:jC108",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
-    ]
-  },
-  {
-    "id": "es:writing:jC109",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la política que sacudió mi visión». ¿Qué siento al respecto?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
-    ]
-  },
-  {
-    "id": "es:writing:jC110",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el trabajo que sacudió mi visión». ¿Qué siento al respecto?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
-    ]
-  },
-  {
-    "id": "es:writing:jC111",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el cine en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5064,6 +4968,102 @@
     ]
   },
   {
+    "id": "es:writing:jC108",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
+    ]
+  },
+  {
+    "id": "es:writing:jC109",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la política que sacudió mi visión». ¿Qué siento al respecto?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
+    ]
+  },
+  {
+    "id": "es:writing:jC110",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el trabajo que sacudió mi visión». ¿Qué siento al respecto?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
+    ]
+  },
+  {
+    "id": "es:writing:jC111",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el cine en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
+    ]
+  },
+  {
     "id": "es:writing:jC112",
     "prompt": "Querido diario, hoy quiero escribir sobre «el estrés en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
     "level": "C1",
@@ -5082,9 +5082,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -5106,9 +5106,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -5130,9 +5130,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -5154,9 +5154,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -5178,9 +5178,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -5226,9 +5226,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -5250,9 +5250,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -5274,9 +5274,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -5322,9 +5322,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -5346,9 +5346,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -5370,9 +5370,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -5394,9 +5394,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -5418,9 +5418,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -5442,9 +5442,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -5466,9 +5466,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -5490,9 +5490,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -5514,9 +5514,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
@@ -5538,9 +5538,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?"
     ]
   },
   {
@@ -5562,9 +5562,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
     ]
   },
   {
@@ -5586,9 +5586,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
     ]
   },
   {
@@ -5610,9 +5610,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
     ]
   },
   {
@@ -5634,14 +5634,62 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
     ]
   },
   {
     "id": "es:writing:jC136",
     "prompt": "Querido diario, hoy quiero escribir sobre «la tecnología». ¿Qué siento al respecto?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
+    ]
+  },
+  {
+    "id": "es:writing:jC137",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
+    ]
+  },
+  {
+    "id": "es:writing:jC138",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5664,54 +5712,6 @@
     ]
   },
   {
-    "id": "es:writing:jC137",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la ropa». ¿Qué siento al respecto?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
-    ]
-  },
-  {
-    "id": "es:writing:jC138",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la migración». ¿Qué siento al respecto?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
-    ]
-  },
-  {
     "id": "es:writing:jC139",
     "prompt": "Querido diario, hoy quiero escribir sobre «las compras». ¿Qué siento al respecto?",
     "level": "C1",
@@ -5730,9 +5730,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -5754,9 +5754,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -5802,9 +5802,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -5826,9 +5826,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -5850,9 +5850,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -5898,9 +5898,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -5922,9 +5922,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -5946,9 +5946,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -5970,9 +5970,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -5994,9 +5994,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -6018,9 +6018,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -6042,9 +6042,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -6066,9 +6066,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -6090,110 +6090,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
     "id": "es:writing:jC205",
     "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas que sacudió un marco que daba por evidente». ¿Qué siento al respecto?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
-    ]
-  },
-  {
-    "id": "es:writing:jC206",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el equilibrio vida-trabajo». ¿Qué siento al respecto?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
-    ]
-  },
-  {
-    "id": "es:writing:jC207",
-    "prompt": "Querido diario, hoy quiero escribir sobre «el medio ambiente en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
-    ]
-  },
-  {
-    "id": "es:writing:jC208",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
-    ]
-  },
-  {
-    "id": "es:writing:jC209",
-    "prompt": "Querido diario, hoy quiero escribir sobre «la política que sacudió un marco que daba por evidente». ¿Qué siento al respecto?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6216,6 +6120,102 @@
     ]
   },
   {
+    "id": "es:writing:jC206",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el equilibrio vida-trabajo». ¿Qué siento al respecto?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
+    ]
+  },
+  {
+    "id": "es:writing:jC207",
+    "prompt": "Querido diario, hoy quiero escribir sobre «el medio ambiente en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
+    ]
+  },
+  {
+    "id": "es:writing:jC208",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la alimentación en la que mi juicio dependía de un punto ciego». ¿Qué siento al respecto?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
+    ]
+  },
+  {
+    "id": "es:writing:jC209",
+    "prompt": "Querido diario, hoy quiero escribir sobre «la política que sacudió un marco que daba por evidente». ¿Qué siento al respecto?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
+    ]
+  },
+  {
     "id": "es:writing:jC210",
     "prompt": "Querido diario, hoy quiero escribir sobre «el trabajo que sacudió un marco que daba por evidente». ¿Qué siento al respecto?",
     "level": "C2",
@@ -6234,9 +6234,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -6258,9 +6258,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -6282,9 +6282,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -6306,9 +6306,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -6330,9 +6330,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -6378,9 +6378,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -6402,9 +6402,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -6426,9 +6426,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -6474,9 +6474,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -6498,9 +6498,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
@@ -6522,9 +6522,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Cómo me hizo sentir?",
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?"
     ]
   },
   {
@@ -6546,9 +6546,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
     ]
   },
   {
@@ -6570,9 +6570,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
     ]
   },
   {
@@ -6594,9 +6594,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -6618,9 +6618,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   },
   {
@@ -6642,9 +6642,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?"
     ]
   },
   {
@@ -6666,9 +6666,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?"
     ]
   },
   {
@@ -6690,9 +6690,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué le diría a un amigo?",
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?"
     ]
   },
   {
@@ -6714,9 +6714,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?"
     ]
   },
   {
@@ -6738,9 +6738,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?"
     ]
   },
   {
@@ -6762,9 +6762,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?",
+      "¿Cómo me hizo sentir?"
     ]
   },
   {
@@ -6786,9 +6786,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?"
     ]
   },
   {
@@ -6810,9 +6810,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Cómo se conecta con mi semana?",
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?"
     ]
   },
   {
@@ -6834,9 +6834,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué le diría a alguien que siente lo mismo?",
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?"
     ]
   },
   {
@@ -6858,9 +6858,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué pequeño detalle no quiero olvidar?",
+      "¿Qué haría diferente la próxima vez?",
+      "¿Por qué estoy agradecido hoy?"
     ]
   },
   {
@@ -6882,9 +6882,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero entender mejor?",
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?"
     ]
   },
   {
@@ -6906,9 +6906,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué estoy aprendiendo sobre mí?",
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?"
     ]
   },
   {
@@ -6954,9 +6954,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué quiero llevarme mañana?",
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?"
     ]
   },
   {
@@ -6978,9 +6978,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Qué me sorprendió?",
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?"
     ]
   },
   {
@@ -7002,9 +7002,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué quiero cambiar la próxima vez?",
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?"
     ]
   },
   {
@@ -7050,9 +7050,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Qué haría de otra manera?",
+      "¿Qué detalle quiero recordar?",
+      "¿Cómo se conecta con mi semana?"
     ]
   },
   {
@@ -7074,62 +7074,14 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué quiero soltar?",
+      "¿Qué me hizo sonreír?",
+      "¿Qué le diría a alguien que siente lo mismo?"
     ]
   },
   {
     "id": "es:writing:jC246",
     "prompt": "Querido diario, hoy quiero escribir sobre «la amistad». ¿Qué siento al respecto?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
-    ]
-  },
-  {
-    "id": "es:writing:jC247",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Entrada de diario",
-    "activity": "journal",
-    "genre": "Diario",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
-    ],
-    "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
-    ]
-  },
-  {
-    "id": "es:writing:jC248",
-    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -7152,6 +7104,54 @@
     ]
   },
   {
+    "id": "es:writing:jC247",
+    "prompt": "Querido diario, hoy quiero escribir sobre «las vacaciones». ¿Qué siento al respecto?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué le diría a un amigo sobre esto?",
+      "¿Qué ha cambiado en cómo lo veo?",
+      "¿Qué quiero entender mejor?"
+    ]
+  },
+  {
+    "id": "es:writing:jC248",
+    "prompt": "Querido diario, hoy quiero escribir sobre «las fiestas». ¿Qué siento al respecto?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Entrada de diario",
+    "activity": "journal",
+    "genre": "Diario",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Escribí en primera persona.",
+      "Incluí qué pasó y cómo me sentí.",
+      "Revisé los tiempos pasados y presentes."
+    ],
+    "follow_ups": [
+      "¿Qué quiero probar después?",
+      "¿Con quién podría hablar de esto?",
+      "¿Qué estoy aprendiendo sobre mí?"
+    ]
+  },
+  {
     "id": "es:writing:jC249",
     "prompt": "Querido diario, hoy quiero escribir a partir de esta idea: «el voluntariado: ¿emancipación o nueva forma de control? Desplace los términos del debate.» ¿Qué me viene a la mente mientras escribo?",
     "level": "C2",
@@ -7170,9 +7170,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Cuál es la parte más importante para mí?",
+      "¿Qué quiero guardar de esto?",
+      "¿Qué quiero recordar de esto?"
     ]
   },
   {
@@ -7194,9 +7194,9 @@
       "Revisé los tiempos pasados y presentes."
     ],
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Por qué estoy agradecido hoy?",
+      "¿Qué aprendí sobre mí?",
+      "¿Qué quiero llevarme mañana?"
     ]
   }
 ]

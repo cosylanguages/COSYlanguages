@@ -45,7 +45,9 @@ test('every daily language ships journaling cards for all six levels', () => {
             assert.ok(Number.isInteger(card.word_min) && Number.isInteger(card.word_max), `${card.id}: word target`);
             assert.ok(Number.isInteger(card.write_minutes), `${card.id}: time limit`);
             assert.ok(Array.isArray(card.follow_ups) && card.follow_ups.length === 3, `${card.id}: three follow-ups`);
+            assert.equal(new Set(card.follow_ups).size, 3, `${card.id}: distinct follow-ups`);
         }
+        assert.ok(new Set(cards.flatMap((card) => card.follow_ups)).size >= 20, `${lang}: expected at least 20 distinct follow-ups`);
     }
 });
 

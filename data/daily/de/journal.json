@@ -42,9 +42,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -66,9 +66,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -90,9 +90,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
     ]
   },
   {
@@ -114,9 +114,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
       "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
     ]
   },
   {
@@ -138,9 +138,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -162,110 +162,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
     "id": "de:writing:jA108",
     "prompt": "Liebes Tagebuch, was möchte ich in meiner Routine ändern?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
-    ]
-  },
-  {
-    "id": "de:writing:jA109",
-    "prompt": "Liebes Tagebuch, was habe ich heute zum Frühstück gegessen?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA110",
-    "prompt": "Liebes Tagebuch, was habe ich heute Abend gemacht?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA111",
-    "prompt": "Liebes Tagebuch, wer ist mein bester Freund? Was machen wir zusammen?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA112",
-    "prompt": "Liebes Tagebuch, was ist mein Lieblingsessen? Wann esse ich es?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -288,6 +192,102 @@
     ]
   },
   {
+    "id": "de:writing:jA109",
+    "prompt": "Liebes Tagebuch, was habe ich heute zum Frühstück gegessen?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
+    ]
+  },
+  {
+    "id": "de:writing:jA110",
+    "prompt": "Liebes Tagebuch, was habe ich heute Abend gemacht?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
+    ]
+  },
+  {
+    "id": "de:writing:jA111",
+    "prompt": "Liebes Tagebuch, wer ist mein bester Freund? Was machen wir zusammen?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA112",
+    "prompt": "Liebes Tagebuch, was ist mein Lieblingsessen? Wann esse ich es?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
+    ]
+  },
+  {
     "id": "de:writing:jA113",
     "prompt": "Liebes Tagebuch, welche Musik mag ich? Wann höre ich sie?",
     "level": "A1",
@@ -306,9 +306,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -330,9 +330,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -356,7 +356,7 @@
     "follow_ups": [
       "Was habe ich über mich gelernt?",
       "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -378,9 +378,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -402,9 +402,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
@@ -426,9 +426,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
     ]
   },
   {
@@ -450,9 +450,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -474,158 +474,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
     "id": "de:writing:jA121",
     "prompt": "Liebes Tagebuch, wer hilft mir, wenn ich ein Problem habe?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
-    ]
-  },
-  {
-    "id": "de:writing:jA122",
-    "prompt": "Liebes Tagebuch, was kann ich gut?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA123",
-    "prompt": "Liebes Tagebuch, was möchte ich lernen?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
-    ]
-  },
-  {
-    "id": "de:writing:jA124",
-    "prompt": "Liebes Tagebuch, was habe ich heute gekocht oder gegessen?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
-    ]
-  },
-  {
-    "id": "de:writing:jA125",
-    "prompt": "Liebes Tagebuch, was ist mein Lieblingstag der Woche? Warum?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA126",
-    "prompt": "Liebes Tagebuch, was mache ich, bevor ich schlafen gehe?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA127",
-    "prompt": "Liebes Tagebuch, wofür bin ich heute dankbar?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -648,8 +504,224 @@
     ]
   },
   {
+    "id": "de:writing:jA122",
+    "prompt": "Liebes Tagebuch, was kann ich gut?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA123",
+    "prompt": "Liebes Tagebuch, was möchte ich lernen?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA124",
+    "prompt": "Liebes Tagebuch, was habe ich heute gekocht oder gegessen?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA125",
+    "prompt": "Liebes Tagebuch, was ist mein Lieblingstag der Woche? Warum?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
+    ]
+  },
+  {
+    "id": "de:writing:jA126",
+    "prompt": "Liebes Tagebuch, was mache ich, bevor ich schlafen gehe?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA127",
+    "prompt": "Liebes Tagebuch, wofür bin ich heute dankbar?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
+    ]
+  },
+  {
     "id": "de:writing:jA128",
     "prompt": "Liebes Tagebuch, was habe ich diese Woche mit meiner Familie gemacht?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA129",
+    "prompt": "Liebes Tagebuch, welches kleine Problem hatte ich heute?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
+    ]
+  },
+  {
+    "id": "de:writing:jA130",
+    "prompt": "Liebes Tagebuch, was möchte ich von dieser Woche behalten?",
+    "level": "A1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 20,
+    "word_max": 40,
+    "write_minutes": 10,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
+    ]
+  },
+  {
+    "id": "de:writing:jA131",
+    "prompt": "Liebes Tagebuch, was mache ich jeden Morgen?",
     "level": "A1",
     "curated": true,
     "track": "journal",
@@ -672,78 +744,6 @@
     ]
   },
   {
-    "id": "de:writing:jA129",
-    "prompt": "Liebes Tagebuch, welches kleine Problem hatte ich heute?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
-    ]
-  },
-  {
-    "id": "de:writing:jA130",
-    "prompt": "Liebes Tagebuch, was möchte ich von dieser Woche behalten?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA131",
-    "prompt": "Liebes Tagebuch, was mache ich jeden Morgen?",
-    "level": "A1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 20,
-    "word_max": 40,
-    "write_minutes": 10,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
-    ]
-  },
-  {
     "id": "de:writing:jA132",
     "prompt": "Liebes Tagebuch, was habe ich heute zu Mittag gegessen?",
     "level": "A1",
@@ -762,9 +762,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -786,9 +786,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
@@ -834,9 +834,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -858,9 +858,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -882,9 +882,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -906,9 +906,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
       "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -930,9 +930,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -954,9 +954,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
@@ -978,9 +978,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
     ]
   },
   {
@@ -1002,9 +1002,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -1026,9 +1026,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
@@ -1050,9 +1050,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
+      "Was würde ich einem Freund erzählen?",
       "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was würde ich beim nächsten Mal anders machen?"
     ]
   },
   {
@@ -1074,9 +1074,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
@@ -1098,9 +1098,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
     ]
   },
   {
@@ -1122,9 +1122,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
     ]
   },
   {
@@ -1147,8 +1147,8 @@
     ],
     "follow_ups": [
       "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -1170,9 +1170,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -1194,9 +1194,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
     ]
   },
   {
@@ -1218,9 +1218,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
     ]
   },
   {
@@ -1242,9 +1242,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -1266,158 +1266,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
     "id": "de:writing:jA204",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA205",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
-    ]
-  },
-  {
-    "id": "de:writing:jA206",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Umwelt“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
-    ]
-  },
-  {
-    "id": "de:writing:jA207",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Ernährung“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA208",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Kino“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA209",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Politik“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA210",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Arbeit“ schreiben. Wie fühle ich mich dabei?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1440,6 +1296,150 @@
     ]
   },
   {
+    "id": "de:writing:jA205",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
+    ]
+  },
+  {
+    "id": "de:writing:jA206",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Umwelt“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
+    ]
+  },
+  {
+    "id": "de:writing:jA207",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Ernährung“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA208",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Kino“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA209",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Politik“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
+    ]
+  },
+  {
+    "id": "de:writing:jA210",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Arbeit“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
+    ]
+  },
+  {
     "id": "de:writing:jA211",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Stress“ schreiben. Wie fühle ich mich dabei?",
     "level": "A2",
@@ -1458,9 +1458,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -1482,9 +1482,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -1506,9 +1506,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
@@ -1530,9 +1530,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
     ]
   },
   {
@@ -1554,9 +1554,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -1578,9 +1578,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
@@ -1626,9 +1626,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
@@ -1650,9 +1650,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
     ]
   },
   {
@@ -1674,9 +1674,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
     ]
   },
   {
@@ -1698,9 +1698,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
       "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -1722,9 +1722,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -1746,9 +1746,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
     ]
   },
   {
@@ -1770,9 +1770,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
     ]
   },
   {
@@ -1794,9 +1794,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -1818,9 +1818,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -1842,9 +1842,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
+      "Welches kleine Detail möchte ich nicht vergessen?",
       "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Wofür bin ich heute dankbar?"
     ]
   },
   {
@@ -1866,9 +1866,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -1890,9 +1890,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
@@ -1914,9 +1914,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
     ]
   },
   {
@@ -1938,9 +1938,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -1962,9 +1962,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -1986,9 +1986,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -2010,9 +2010,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -2034,9 +2034,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -2058,158 +2058,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
     "id": "de:writing:jA237",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Migration“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
-    ]
-  },
-  {
-    "id": "de:writing:jA238",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Studium“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
-    ]
-  },
-  {
-    "id": "de:writing:jA239",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA240",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Geld“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA241",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter für die Nachbarn“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA242",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen für die Nachbarn“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
-    ]
-  },
-  {
-    "id": "de:writing:jA243",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport für die Nachbarn“ schreiben. Wie fühle ich mich dabei?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2232,56 +2088,8 @@
     ]
   },
   {
-    "id": "de:writing:jA244",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
-    ]
-  },
-  {
-    "id": "de:writing:jA245",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
-    "level": "A2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 40,
-    "word_max": 70,
-    "write_minutes": 15,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
-    ]
-  },
-  {
-    "id": "de:writing:jA246",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft für die Nachbarn“ schreiben. Wie fühle ich mich dabei?",
+    "id": "de:writing:jA238",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Studium“ schreiben. Wie fühle ich mich dabei?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2298,14 +2106,110 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
-    "id": "de:writing:jA247",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
+    "id": "de:writing:jA239",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
+    ]
+  },
+  {
+    "id": "de:writing:jA240",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Geld“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA241",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter für die Nachbarn“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA242",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen für die Nachbarn“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA243",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport für die Nachbarn“ schreiben. Wie fühle ich mich dabei?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2328,6 +2232,102 @@
     ]
   },
   {
+    "id": "de:writing:jA244",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
+    ]
+  },
+  {
+    "id": "de:writing:jA245",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
+    ]
+  },
+  {
+    "id": "de:writing:jA246",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft für die Nachbarn“ schreiben. Wie fühle ich mich dabei?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
+    ]
+  },
+  {
+    "id": "de:writing:jA247",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
+    "level": "A2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 40,
+    "word_max": 70,
+    "write_minutes": 15,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
+    ]
+  },
+  {
     "id": "de:writing:jA248",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
     "level": "A2",
@@ -2346,9 +2346,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -2370,9 +2370,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -2418,9 +2418,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -2442,9 +2442,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
@@ -2466,9 +2466,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
     ]
   },
   {
@@ -2490,9 +2490,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -2514,9 +2514,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -2538,9 +2538,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -2562,9 +2562,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -2586,14 +2586,38 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
     "id": "de:writing:jB109",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Politik“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
+    ]
+  },
+  {
+    "id": "de:writing:jB110",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Arbeit“ schreiben. Wie fühle ich mich dabei?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2616,30 +2640,6 @@
     ]
   },
   {
-    "id": "de:writing:jB110",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Arbeit“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
-    ]
-  },
-  {
     "id": "de:writing:jB111",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Stress“ schreiben. Wie fühle ich mich dabei?",
     "level": "B1",
@@ -2658,9 +2658,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -2682,14 +2682,86 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
     "id": "de:writing:jB113",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf in meiner Umgebung entwickelt hat“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
+    ]
+  },
+  {
+    "id": "de:writing:jB114",
+    "prompt": "Liebes Tagebuch, heute möchte ich über diese Idee schreiben: „Denk an ein Buch, einen Film oder ein Spiel, das du als Kind geliebt hast. Worum ging es, warum mochtest du es und würdest du es heute empfehlen?“ Was kommt mir beim Schreiben in den Sinn?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
+    ]
+  },
+  {
+    "id": "de:writing:jB115",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
+    ]
+  },
+  {
+    "id": "de:writing:jB116",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Musik in meiner Umgebung entwickelt hat“ schreiben. Wie fühle ich mich dabei?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2712,78 +2784,6 @@
     ]
   },
   {
-    "id": "de:writing:jB114",
-    "prompt": "Liebes Tagebuch, heute möchte ich über diese Idee schreiben: „Denk an ein Buch, einen Film oder ein Spiel, das du als Kind geliebt hast. Worum ging es, warum mochtest du es und würdest du es heute empfehlen?“ Was kommt mir beim Schreiben in den Sinn?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ]
-  },
-  {
-    "id": "de:writing:jB115",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
-    ]
-  },
-  {
-    "id": "de:writing:jB116",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Musik in meiner Umgebung entwickelt hat“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
-    ]
-  },
-  {
     "id": "de:writing:jB117",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf in meiner Umgebung entwickelt hat“ schreiben. Wie fühle ich mich dabei?",
     "level": "B1",
@@ -2802,9 +2802,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -2826,9 +2826,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -2850,8 +2850,8 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
       "Was möchte ich davon behalten?"
     ]
   },
@@ -2874,9 +2874,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
     ]
   },
   {
@@ -2898,9 +2898,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -2922,9 +2922,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -2946,9 +2946,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
       "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?"
     ]
   },
   {
@@ -2970,9 +2970,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -2994,9 +2994,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
@@ -3018,9 +3018,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
     ]
   },
   {
@@ -3042,9 +3042,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -3066,9 +3066,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -3090,9 +3090,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
+      "Was ist für mich der wichtigste Teil?",
       "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -3114,9 +3114,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -3138,9 +3138,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -3162,9 +3162,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
@@ -3210,9 +3210,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -3234,9 +3234,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
@@ -3258,9 +3258,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
     ]
   },
   {
@@ -3282,9 +3282,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
@@ -3306,158 +3306,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
     ]
   },
   {
     "id": "de:writing:jB139",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Geld“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
-    ]
-  },
-  {
-    "id": "de:writing:jB140",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
-    ]
-  },
-  {
-    "id": "de:writing:jB141",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen für ein lokales Magazin“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
-    ]
-  },
-  {
-    "id": "de:writing:jB142",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport für ein lokales Magazin“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
-    ]
-  },
-  {
-    "id": "de:writing:jB143",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft für ein lokales Magazin“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
-    ]
-  },
-  {
-    "id": "de:writing:jB144",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
-    ]
-  },
-  {
-    "id": "de:writing:jB145",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise“ schreiben. Wie fühle ich mich dabei?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3480,56 +3336,152 @@
     ]
   },
   {
+    "id": "de:writing:jB140",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
+    ]
+  },
+  {
+    "id": "de:writing:jB141",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen für ein lokales Magazin“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
+    ]
+  },
+  {
+    "id": "de:writing:jB142",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport für ein lokales Magazin“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
+    ]
+  },
+  {
+    "id": "de:writing:jB143",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft für ein lokales Magazin“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
+    ]
+  },
+  {
+    "id": "de:writing:jB144",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
+    ]
+  },
+  {
+    "id": "de:writing:jB145",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
+    ]
+  },
+  {
     "id": "de:writing:jB146",
     "prompt": "Liebes Tagebuch, heute möchte ich über „eine Änderung des Tages der Müllabfuhr“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ]
-  },
-  {
-    "id": "de:writing:jB147",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
-    "level": "B1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 80,
-    "word_max": 130,
-    "write_minutes": 20,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
-    ]
-  },
-  {
-    "id": "de:writing:jB148",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3552,6 +3504,54 @@
     ]
   },
   {
+    "id": "de:writing:jB147",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
+    ]
+  },
+  {
+    "id": "de:writing:jB148",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
+    "level": "B1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 80,
+    "word_max": 130,
+    "write_minutes": 20,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
+    ]
+  },
+  {
     "id": "de:writing:jB149",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Kultur“ schreiben. Wie fühle ich mich dabei?",
     "level": "B1",
@@ -3570,9 +3570,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
     ]
   },
   {
@@ -3594,9 +3594,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -3618,9 +3618,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -3642,7 +3642,7 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was ist für mich der wichtigste Teil?",
       "Was möchte ich davon behalten?",
       "Wie hat es sich angefühlt?"
     ]
@@ -3666,9 +3666,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -3690,9 +3690,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -3714,38 +3714,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
     "id": "de:writing:jB206",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Umwelt, das meine Haltung verändert hat“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
-    ]
-  },
-  {
-    "id": "de:writing:jB207",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Ernährung, das meine Haltung verändert hat“ schreiben. Wie fühle ich mich dabei?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3768,6 +3744,30 @@
     ]
   },
   {
+    "id": "de:writing:jB207",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Ernährung, das meine Haltung verändert hat“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
+    ]
+  },
+  {
     "id": "de:writing:jB208",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Kino, das meine Haltung verändert hat“ schreiben. Wie fühle ich mich dabei?",
     "level": "B2",
@@ -3786,9 +3786,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
@@ -3810,9 +3810,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
     ]
   },
   {
@@ -3834,14 +3834,38 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
     "id": "de:writing:jB211",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Stress, das meine Haltung verändert hat“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
+    ]
+  },
+  {
+    "id": "de:writing:jB212",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit und erklären Sie, welche Faktoren sie beeinflusst haben“ schreiben. Wie fühle ich mich dabei?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3864,30 +3888,6 @@
     ]
   },
   {
-    "id": "de:writing:jB212",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit und erklären Sie, welche Faktoren sie beeinflusst haben“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ]
-  },
-  {
     "id": "de:writing:jB213",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf und erklären Sie, welche Faktoren sie beeinflusst haben“ schreiben. Wie fühle ich mich dabei?",
     "level": "B2",
@@ -3906,9 +3906,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -3930,9 +3930,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -3954,9 +3954,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
     ]
   },
   {
@@ -4002,9 +4002,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -4026,9 +4026,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -4050,9 +4050,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?"
     ]
   },
   {
@@ -4074,9 +4074,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -4098,158 +4098,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
     "id": "de:writing:jB222",
     "prompt": "Liebes Tagebuch, heute möchte ich über „sozialen Medien, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
-    ]
-  },
-  {
-    "id": "de:writing:jB223",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freizeit, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
-    ]
-  },
-  {
-    "id": "de:writing:jB224",
-    "prompt": "Liebes Tagebuch, heute möchte ich einen Tag beschreiben, der mir kürzlich gefallen hat. Was habe ich gemacht, mit wem war ich zusammen, und was hat den Tag gut gemacht?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
-    ]
-  },
-  {
-    "id": "de:writing:jB225",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
-    ]
-  },
-  {
-    "id": "de:writing:jB226",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Tradition, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
-    ]
-  },
-  {
-    "id": "de:writing:jB227",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise und ihre Folgen“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
-    ]
-  },
-  {
-    "id": "de:writing:jB228",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Kultur und ihre Folgen“ schreiben. Wie fühle ich mich dabei?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4272,6 +4128,150 @@
     ]
   },
   {
+    "id": "de:writing:jB223",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Freizeit, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
+    ]
+  },
+  {
+    "id": "de:writing:jB224",
+    "prompt": "Liebes Tagebuch, heute möchte ich einen Tag beschreiben, der mir kürzlich gefallen hat. Was habe ich gemacht, mit wem war ich zusammen, und was hat den Tag gut gemacht?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
+    ]
+  },
+  {
+    "id": "de:writing:jB225",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
+    ]
+  },
+  {
+    "id": "de:writing:jB226",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Tradition, in der zwei Personen merken, dass ihr Streit auf einem Missverständnis beruht“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
+    ]
+  },
+  {
+    "id": "de:writing:jB227",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise und ihre Folgen“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
+    ]
+  },
+  {
+    "id": "de:writing:jB228",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Kultur und ihre Folgen“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
+    ]
+  },
+  {
     "id": "de:writing:jB229",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf“ schreiben. Wie fühle ich mich dabei?",
     "level": "B2",
@@ -4290,9 +4290,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
     ]
   },
   {
@@ -4314,9 +4314,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -4338,9 +4338,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
@@ -4362,9 +4362,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
     ]
   },
   {
@@ -4386,9 +4386,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
@@ -4410,9 +4410,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
     ]
   },
   {
@@ -4458,9 +4458,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -4482,9 +4482,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -4506,38 +4506,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
     ]
   },
   {
     "id": "de:writing:jB239",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Internet“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
-    ]
-  },
-  {
-    "id": "de:writing:jB240",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4560,6 +4536,30 @@
     ]
   },
   {
+    "id": "de:writing:jB240",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Einkaufen“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
+    ]
+  },
+  {
     "id": "de:writing:jB241",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
     "level": "B2",
@@ -4578,9 +4578,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -4602,9 +4602,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?"
     ]
   },
   {
@@ -4626,14 +4626,38 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
     "id": "de:writing:jB244",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Vielfalt“ schreiben. Wie fühle ich mich dabei?",
+    "level": "B2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 25,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
+    ]
+  },
+  {
+    "id": "de:writing:jB245",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise eher Chance oder Risiko“ schreiben. Wie fühle ich mich dabei?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4656,30 +4680,6 @@
     ]
   },
   {
-    "id": "de:writing:jB245",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise eher Chance oder Risiko“ schreiben. Wie fühle ich mich dabei?",
-    "level": "B2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 120,
-    "word_max": 180,
-    "write_minutes": 25,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
-    ]
-  },
-  {
     "id": "de:writing:jB246",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei? Was würde ich anders machen?",
     "level": "B2",
@@ -4698,9 +4698,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -4722,9 +4722,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -4746,9 +4746,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -4772,7 +4772,7 @@
     "follow_ups": [
       "Was habe ich über mich gelernt?",
       "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -4794,9 +4794,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -4818,9 +4818,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
@@ -4842,9 +4842,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
     ]
   },
   {
@@ -4866,9 +4866,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -4890,9 +4890,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
@@ -4914,9 +4914,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
     ]
   },
   {
@@ -4938,9 +4938,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
@@ -4962,9 +4962,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
     ]
   },
   {
@@ -4986,9 +4986,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
       "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
     ]
   },
   {
@@ -5010,9 +5010,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -5034,9 +5034,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -5058,9 +5058,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
     ]
   },
   {
@@ -5082,9 +5082,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
     ]
   },
   {
@@ -5106,9 +5106,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -5130,9 +5130,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -5154,9 +5154,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?"
     ]
   },
   {
@@ -5178,9 +5178,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -5202,9 +5202,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
@@ -5250,9 +5250,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -5274,9 +5274,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -5298,9 +5298,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -5322,9 +5322,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
       "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -5346,9 +5346,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -5370,9 +5370,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
@@ -5394,9 +5394,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
     ]
   },
   {
@@ -5418,14 +5418,38 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
     "id": "de:writing:jC127",
     "prompt": "Liebes Tagebuch, heute möchte ich über „des Streits je zu nennen“ schreiben. Wie fühle ich mich dabei?",
+    "level": "C1",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 180,
+    "word_max": 250,
+    "write_minutes": 30,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
+    ]
+  },
+  {
+    "id": "de:writing:jC128",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise und ihre Rückwirkungen“ schreiben. Wie fühle ich mich dabei?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5448,30 +5472,6 @@
     ]
   },
   {
-    "id": "de:writing:jC128",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise und ihre Rückwirkungen“ schreiben. Wie fühle ich mich dabei?",
-    "level": "C1",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 180,
-    "word_max": 250,
-    "write_minutes": 30,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
-    ]
-  },
-  {
     "id": "de:writing:jC129",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Musik“ schreiben. Wie fühle ich mich dabei?",
     "level": "C1",
@@ -5490,9 +5490,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
@@ -5514,9 +5514,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
     ]
   },
   {
@@ -5538,9 +5538,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
     ]
   },
   {
@@ -5563,8 +5563,8 @@
     ],
     "follow_ups": [
       "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -5586,9 +5586,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -5610,9 +5610,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
     ]
   },
   {
@@ -5634,9 +5634,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
     ]
   },
   {
@@ -5658,9 +5658,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -5682,9 +5682,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -5706,9 +5706,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?"
     ]
   },
   {
@@ -5730,9 +5730,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -5754,9 +5754,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
@@ -5778,9 +5778,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
       "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
     ]
   },
   {
@@ -5802,9 +5802,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -5826,9 +5826,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -5850,9 +5850,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -5874,9 +5874,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -5898,9 +5898,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -5922,9 +5922,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
@@ -5946,9 +5946,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich beim nächsten Mal anders machen?",
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?"
     ]
   },
   {
@@ -5970,9 +5970,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -5994,9 +5994,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
@@ -6042,9 +6042,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
@@ -6066,9 +6066,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
     ]
   },
   {
@@ -6090,9 +6090,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
     ]
   },
   {
@@ -6114,9 +6114,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
       "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
     ]
   },
   {
@@ -6138,9 +6138,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
     ]
   },
   {
@@ -6162,9 +6162,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
     ]
   },
   {
@@ -6186,9 +6186,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
     ]
   },
   {
@@ -6210,9 +6210,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -6234,9 +6234,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -6258,9 +6258,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
+      "Welches kleine Detail möchte ich nicht vergessen?",
       "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Wofür bin ich heute dankbar?"
     ]
   },
   {
@@ -6282,9 +6282,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -6306,9 +6306,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
@@ -6330,9 +6330,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
     ]
   },
   {
@@ -6354,9 +6354,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -6378,9 +6378,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -6402,9 +6402,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -6426,9 +6426,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -6450,9 +6450,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -6474,158 +6474,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
     "id": "de:writing:jC221",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Wohnung einen unversöhnlichen Wertekonflikt verdeckt“ schreiben. Wie fühle ich mich dabei?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
-    ]
-  },
-  {
-    "id": "de:writing:jC222",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „sozialen Medien einen unversöhnlichen Wertekonflikt verdeckt“ schreiben. Wie fühle ich mich dabei?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
-    ]
-  },
-  {
-    "id": "de:writing:jC223",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freizeit einen unversöhnlichen Wertekonflikt verdeckt“ schreiben. Wie fühle ich mich dabei?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
-    ]
-  },
-  {
-    "id": "de:writing:jC224",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit“ schreiben. Wie fühle ich mich dabei?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
-    ]
-  },
-  {
-    "id": "de:writing:jC225",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf“ schreiben. Wie fühle ich mich dabei?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "speaking",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
-    ]
-  },
-  {
-    "id": "de:writing:jC226",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Tradition einen unversöhnlichen Wertekonflikt verdeckt“ schreiben. Wie fühle ich mich dabei?",
-    "level": "C2",
-    "curated": true,
-    "track": "journal",
-    "source": "writing",
-    "task": "Tagebucheintrag",
-    "activity": "journal",
-    "genre": "Tagebuch",
-    "word_min": 220,
-    "word_max": 300,
-    "write_minutes": 35,
-    "checklist": [
-      "Ich habe in der ersten Person geschrieben.",
-      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
-      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
-    ],
-    "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
-    ]
-  },
-  {
-    "id": "de:writing:jC227",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise und ihre Rückkopplungseffekte“ schreiben. Wie fühle ich mich dabei?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6648,8 +6504,8 @@
     ]
   },
   {
-    "id": "de:writing:jC228",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Kultur und ihre Rückkopplungseffekte“ schreiben. Wie fühle ich mich dabei?",
+    "id": "de:writing:jC222",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „sozialen Medien einen unversöhnlichen Wertekonflikt verdeckt“ schreiben. Wie fühle ich mich dabei?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6666,14 +6522,38 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
-    "id": "de:writing:jC229",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Musik“ schreiben. Wie fühle ich mich dabei?",
+    "id": "de:writing:jC223",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Freizeit einen unversöhnlichen Wertekonflikt verdeckt“ schreiben. Wie fühle ich mich dabei?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
+    ]
+  },
+  {
+    "id": "de:writing:jC224",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Gesundheit“ schreiben. Wie fühle ich mich dabei?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6690,14 +6570,14 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
     ]
   },
   {
-    "id": "de:writing:jC230",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf“ schreiben. Wie fühle ich mich dabei?",
+    "id": "de:writing:jC225",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Dorf“ schreiben. Wie fühle ich mich dabei?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6714,14 +6594,38 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
-    "id": "de:writing:jC231",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Ehrenamt und ihre Rückkopplungseffekte“ schreiben. Wie fühle ich mich dabei?",
+    "id": "de:writing:jC226",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Tradition einen unversöhnlichen Wertekonflikt verdeckt“ schreiben. Wie fühle ich mich dabei?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
+    ]
+  },
+  {
+    "id": "de:writing:jC227",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Reise und ihre Rückkopplungseffekte“ schreiben. Wie fühle ich mich dabei?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6744,6 +6648,102 @@
     ]
   },
   {
+    "id": "de:writing:jC228",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Kultur und ihre Rückkopplungseffekte“ schreiben. Wie fühle ich mich dabei?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?"
+    ]
+  },
+  {
+    "id": "de:writing:jC229",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Musik“ schreiben. Wie fühle ich mich dabei?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?"
+    ]
+  },
+  {
+    "id": "de:writing:jC230",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Schlaf“ schreiben. Wie fühle ich mich dabei?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "speaking",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?"
+    ]
+  },
+  {
+    "id": "de:writing:jC231",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Ehrenamt und ihre Rückkopplungseffekte“ schreiben. Wie fühle ich mich dabei?",
+    "level": "C2",
+    "curated": true,
+    "track": "journal",
+    "source": "writing",
+    "task": "Tagebucheintrag",
+    "activity": "journal",
+    "genre": "Tagebuch",
+    "word_min": 220,
+    "word_max": 300,
+    "write_minutes": 35,
+    "checklist": [
+      "Ich habe in der ersten Person geschrieben.",
+      "Ich habe beschrieben, was passiert ist und wie ich mich gefühlt habe.",
+      "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
+    ],
+    "follow_ups": [
+      "Wofür bin ich heute dankbar?",
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?"
+    ]
+  },
+  {
     "id": "de:writing:jC232",
     "prompt": "Liebes Tagebuch, heute möchte ich über „Freunde und ihre Rückkopplungseffekte“ schreiben. Wie fühle ich mich dabei?",
     "level": "C2",
@@ -6762,9 +6762,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?"
     ]
   },
   {
@@ -6786,9 +6786,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?"
     ]
   },
   {
@@ -6834,9 +6834,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?"
     ]
   },
   {
@@ -6858,9 +6858,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?"
     ]
   },
   {
@@ -6882,9 +6882,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?"
     ]
   },
   {
@@ -6906,9 +6906,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was würde ich einem Freund darüber erzählen?",
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?"
     ]
   },
   {
@@ -6930,9 +6930,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was möchte ich als Nächstes ausprobieren?",
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?"
     ]
   },
   {
@@ -6954,9 +6954,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was ist für mich der wichtigste Teil?",
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?"
     ]
   },
   {
@@ -6978,9 +6978,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Was habe ich über mich gelernt?",
+      "Was möchte ich mit in den morgigen Tag nehmen?",
+      "Was würde ich einem Freund darüber erzählen?"
     ]
   },
   {
@@ -7002,9 +7002,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Wie hängt das mit meiner Woche zusammen?",
+      "Was hat mich überrascht?",
+      "Was möchte ich als Nächstes ausprobieren?"
     ]
   },
   {
@@ -7026,9 +7026,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?"
+      "Was würde ich jemandem sagen, dem es genauso geht?",
+      "Was möchte ich beim nächsten Mal ändern?",
+      "Was ist für mich der wichtigste Teil?"
     ]
   },
   {
@@ -7050,9 +7050,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
+      "Was würde ich beim nächsten Mal anders machen?",
       "Wofür bin ich heute dankbar?",
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?"
+      "Was habe ich über mich gelernt?"
     ]
   },
   {
@@ -7074,9 +7074,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was habe ich über mich gelernt?",
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?"
+      "Was würde ich anders machen?",
+      "Welches Detail möchte ich behalten?",
+      "Wie hängt das mit meiner Woche zusammen?"
     ]
   },
   {
@@ -7098,9 +7098,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich mit in den morgigen Tag nehmen?",
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?"
+      "Was möchte ich loslassen?",
+      "Was hat mich zum Lächeln gebracht?",
+      "Was würde ich jemandem sagen, dem es genauso geht?"
     ]
   },
   {
@@ -7122,9 +7122,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was möchte ich davon behalten?",
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?"
+      "Was würde ich einem Freund erzählen?",
+      "Welches kleine Detail möchte ich nicht vergessen?",
+      "Was würde ich beim nächsten Mal anders machen?"
     ]
   },
   {
@@ -7146,9 +7146,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Wie hat es sich angefühlt?",
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?"
+      "Was hat sich in meiner Sicht darauf verändert?",
+      "Was möchte ich besser verstehen?",
+      "Was würde ich anders machen?"
     ]
   },
   {
@@ -7170,9 +7170,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Was würde ich einem Freund erzählen?",
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?"
+      "Mit wem könnte ich darüber sprechen?",
+      "Was lerne ich über mich selbst?",
+      "Was möchte ich loslassen?"
     ]
   },
   {
@@ -7194,9 +7194,9 @@
       "Ich habe die Vergangenheits- und Gegenwartsformen geprüft."
     ],
     "follow_ups": [
-      "Welches kleine Detail möchte ich nicht vergessen?",
-      "Was würde ich beim nächsten Mal anders machen?",
-      "Wofür bin ich heute dankbar?"
+      "Was möchte ich davon behalten?",
+      "Wie hat es sich angefühlt?",
+      "Was würde ich einem Freund erzählen?"
     ]
   }
 ]
