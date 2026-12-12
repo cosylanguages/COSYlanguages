@@ -1537,7 +1537,7 @@
   },
   {
     "id": "de:writing:jA215",
-    "prompt": "Liebes Tagebuch, heute möchte ich über diese Idee schreiben: „Wählen Sie ein Foto auf Ihrem Handy und erzählen Sie seine Geschichte. Wo wurde es gemacht? Wer ist darauf? Was geschah davor und danach?“ Was kommt mir beim Schreiben in den Sinn?",
+    "prompt": "Liebes Tagebuch, heute möchte ich ein Foto auf meinem Handy beschreiben. Wo wurde es gemacht? Wer ist darauf? Was geschah davor und danach?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "de:writing:jA247",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "de:writing:jA248",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -3505,7 +3505,7 @@
   },
   {
     "id": "de:writing:jB147",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Urlaub“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "de:writing:jB148",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Feste“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -4009,7 +4009,7 @@
   },
   {
     "id": "de:writing:jB218",
-    "prompt": "Liebes Tagebuch, heute möchte ich über diese Idee schreiben: „Beschreiben Sie einen Ort, der Ihnen wichtig ist, mit Sinneseindrücken (Bild, Klang, Geruch) und erklären Sie, warum er zählt.“ Was kommt mir beim Schreiben in den Sinn?",
+    "prompt": "Liebes Tagebuch, heute möchte ich einen Ort beschreiben, der mir wichtig ist, mit Sinneseindrücken (Bild, Klang, Geruch). Warum zählt er für mich?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4153,7 +4153,7 @@
   },
   {
     "id": "de:writing:jB224",
-    "prompt": "Liebes Tagebuch, heute möchte ich über diese Idee schreiben: „Beschreiben Sie einen Tag, der Ihnen kürzlich gefallen hat. Was haben Sie gemacht, mit wem waren Sie zusammen und was hat den Tag gut gemacht?“ Was kommt mir beim Schreiben in den Sinn?",
+    "prompt": "Liebes Tagebuch, heute möchte ich einen Tag beschreiben, der mir kürzlich gefallen hat. Was habe ich gemacht, mit wem war ich zusammen, und was hat den Tag gut gemacht?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "de:writing:jB241",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4585,7 +4585,7 @@
   },
   {
     "id": "de:writing:jB242",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4609,7 +4609,7 @@
   },
   {
     "id": "de:writing:jB243",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei? Was möchte ich besser verstehen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4681,7 +4681,7 @@
   },
   {
     "id": "de:writing:jB246",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei? Was würde ich anders machen?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -5785,7 +5785,7 @@
   },
   {
     "id": "de:writing:jC142",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Wetter“ schreiben. Wie fühle ich mich dabei? Was würde ich einem Freund darüber erzählen?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5809,7 +5809,7 @@
   },
   {
     "id": "de:writing:jC143",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Fernsehen“ schreiben. Wie fühle ich mich dabei? Was hat sich in meiner Sicht darauf verändert?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5881,7 +5881,7 @@
   },
   {
     "id": "de:writing:jC146",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Sport“ schreiben. Wie fühle ich mich dabei? Was möchte ich besser verstehen?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5905,7 +5905,7 @@
   },
   {
     "id": "de:writing:jC147",
-    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei?",
+    "prompt": "Liebes Tagebuch, heute möchte ich über „Freundschaft“ schreiben. Wie fühle ich mich dabei? Was würde ich anders machen?",
     "level": "C1",
     "curated": true,
     "track": "journal",

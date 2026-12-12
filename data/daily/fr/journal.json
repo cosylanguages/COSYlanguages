@@ -1273,7 +1273,7 @@
   },
   {
     "id": "fr:writing:jA204",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une histoire liée aux habitudes saines. Que s'est-il passé, et comment vous êtes-vous senti ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une histoire liée aux habitudes saines. Qu'est-ce que je ferais autrement ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1297,7 +1297,7 @@
   },
   {
     "id": "fr:writing:jA205",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une histoire liée à un passe-temps. Que s'est-il passé, et comment vous êtes-vous senti ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une histoire liée à un passe-temps. Quel détail je veux retenir ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1321,7 +1321,7 @@
   },
   {
     "id": "fr:writing:jA206",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée à la musique. Utilisez le passé composé et trois indicateurs de temps. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée à la musique. Comment cela se relie-t-il à ma semaine ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1345,7 +1345,7 @@
   },
   {
     "id": "fr:writing:jA207",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée aux vacances. Utilisez le passé composé et trois indicateurs de temps. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée aux vacances. Qu'est-ce qui m'a surpris ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1369,7 +1369,7 @@
   },
   {
     "id": "fr:writing:jA208",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée aux règles au travail ou en formation. Utilisez le passé composé et trois indicateurs de temps. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée aux règles au travail ou en formation. Qu'est-ce que je veux essayer ensuite ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1393,7 +1393,7 @@
   },
   {
     "id": "fr:writing:jA209",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une histoire liée à un lieu à visiter. Que s'est-il passé, et comment vous êtes-vous senti ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une histoire liée à un lieu à visiter. À qui pourrais-je en parler ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1417,7 +1417,7 @@
   },
   {
     "id": "fr:writing:jA210",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez votre dernier anniversaire. Qu'est-ce que vous avez fait ? Qui était là ? Qu'est-ce que vous avez mangé ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter mon dernier anniversaire. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1441,7 +1441,7 @@
   },
   {
     "id": "fr:writing:jA211",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée aux saisons. Utilisez le passé composé et trois indicateurs de temps. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée aux saisons. Qu'est-ce que je veux lâcher ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1465,7 +1465,7 @@
   },
   {
     "id": "fr:writing:jA212",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une journée où tout a mal tourné. Utilisez le passé composé et au moins trois indicateurs de temps. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une journée où tout a mal tourné. Qu'est-ce qui m'a fait sourire ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1489,7 +1489,7 @@
   },
   {
     "id": "fr:writing:jA213",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez la routine du matin dans votre vie. Expliquez ce qui est important pour vous. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire la routine du matin dans ma vie. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1513,7 +1513,7 @@
   },
   {
     "id": "fr:writing:jA214",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez la lecture dans votre vie. Qu'est-ce qui est important pour vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire la lecture dans ma vie. Qu'est-ce que je veux changer la prochaine fois ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1537,7 +1537,7 @@
   },
   {
     "id": "fr:writing:jA215",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez une célébration dans votre vie. Qu'est-ce qui est important pour vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire une célébration dans ma vie. Quelle est la partie la plus importante pour moi ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1561,7 +1561,7 @@
   },
   {
     "id": "fr:writing:jA216",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez le sport dans votre vie. Expliquez ce qui est important pour vous. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire le sport dans ma vie. Qu'est-ce que je veux garder de tout cela ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1585,7 +1585,7 @@
   },
   {
     "id": "fr:writing:jA217",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les projets d'avenir dans votre vie. Expliquez ce qui est important pour vous. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les projets d'avenir dans ma vie. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1609,7 +1609,7 @@
   },
   {
     "id": "fr:writing:jA218",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les animaux dans votre vie. Expliquez ce qui est important pour vous. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les animaux dans ma vie. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1633,7 +1633,7 @@
   },
   {
     "id": "fr:writing:jA219",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez la ville dans votre vie. Qu'est-ce qui est important pour vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire la ville dans ma vie. Qu'est-ce que je veux mieux comprendre ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1657,7 +1657,7 @@
   },
   {
     "id": "fr:writing:jA220",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les études dans votre vie. Qu'est-ce qui est important pour vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les études dans ma vie. Qu'est-ce que je ferais autrement ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1753,7 +1753,7 @@
   },
   {
     "id": "fr:writing:jA224",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez votre magasin préféré. Qu'est-ce qu'on y vend ? Avec qui y allez-vous ? Pourquoi l'aimez-vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire mon magasin préféré. Qu'est-ce que je veux essayer ensuite ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1777,7 +1777,7 @@
   },
   {
     "id": "fr:writing:jA225",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Qu'est-ce que vous avez mangé hier ? Nommez trois choses. Laquelle était la meilleure ? Qui a cuisiné ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Qu'est-ce que je avez mangé hier ? À qui pourrais-je en parler ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1801,7 +1801,7 @@
   },
   {
     "id": "fr:writing:jA226",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez l'importance des transports en commun dans votre quotidien. Donnez un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer l'importance des transports en commun dans mon quotidien. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1825,7 +1825,7 @@
   },
   {
     "id": "fr:writing:jA227",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez l'importance de l'exercice physique dans votre quotidien. Donnez un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer l'importance de l'exercice physique dans mon quotidien. Qu'est-ce que je veux lâcher ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1849,7 +1849,7 @@
   },
   {
     "id": "fr:writing:jA228",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez l'importance des loisirs dans votre quotidien. Donnez un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer l'importance des loisirs dans mon quotidien. Qu'est-ce qui m'a fait sourire ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1873,7 +1873,7 @@
   },
   {
     "id": "fr:writing:jA229",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Trouvez cinq idées autour de la routine du matin. Laquelle choisiriez-vous d'abord, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Trouvez cinq idées autour de la routine du matin. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1897,7 +1897,7 @@
   },
   {
     "id": "fr:writing:jA230",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Trouvez cinq idées autour du sport. Laquelle choisiriez-vous d'abord, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Trouvez cinq idées autour du sport. Qu'est-ce que je veux changer la prochaine fois ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1921,7 +1921,7 @@
   },
   {
     "id": "fr:writing:jA231",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez l'importance d'un film dans votre quotidien. Donnez un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer l'importance d'un film dans mon quotidien. Quelle est la partie la plus importante pour moi ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -1993,7 +1993,7 @@
   },
   {
     "id": "fr:writing:jA234",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Trouvez cinq idées autour des projets d'avenir. Laquelle choisiriez-vous d'abord, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Trouvez cinq idées autour des projets d'avenir. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "fr:writing:jA235",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Trouvez cinq idées autour des animaux. Laquelle choisiriez-vous d'abord, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Trouvez cinq idées autour des animaux. Qu'est-ce que je veux mieux comprendre ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2065,7 +2065,7 @@
   },
   {
     "id": "fr:writing:jA237",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet des amis d'enfance. Posez-lui deux questions. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet des amis d'enfance. Quel détail je veux retenir ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "fr:writing:jA238",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet des amis. Posez-lui deux questions. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet des amis. Comment cela se relie-t-il à ma semaine ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "fr:writing:jA239",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Planifiez une activité liée à une fête de famille. Que ferez-vous d'abord, et de quoi aurez-vous besoin ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Planifiez une activité liée à une fête de famille. Qu'est-ce qui m'a surpris ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2137,7 +2137,7 @@
   },
   {
     "id": "fr:writing:jA240",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Planifiez une activité liée au logement. Que ferez-vous d'abord, et de quoi aurez-vous besoin ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Planifiez une activité liée au logement. Qu'est-ce que je veux essayer ensuite ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2185,7 +2185,7 @@
   },
   {
     "id": "fr:writing:jA242",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un petit texte pour informer vos voisins au sujet d'une célébration. Donnez les informations essentielles. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un petit texte pour informer mes voisins au sujet d'une célébration. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2233,7 +2233,7 @@
   },
   {
     "id": "fr:writing:jA244",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Planifiez une activité liée à une fête locale. Que ferez-vous d'abord, et de quoi aurez-vous besoin ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Planifiez une activité liée à une fête locale. Qu'est-ce qui m'a fait sourire ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2257,7 +2257,7 @@
   },
   {
     "id": "fr:writing:jA245",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Planifiez un samedi libre avec un ami. Que ferez-vous le matin, l'après-midi et le soir ? Qui apporte quoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Planifiez un samedi libre avec un ami. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2281,7 +2281,7 @@
   },
   {
     "id": "fr:writing:jA246",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un petit texte pour informer vos voisins au sujet des études. Donnez les informations essentielles. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un petit texte pour informer mes voisins au sujet des études. Qu'est-ce que je veux changer la prochaine fois ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2305,7 +2305,7 @@
   },
   {
     "id": "fr:writing:jA247",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez des instructions simples pour les habitudes saines. Utilisez d'abord, ensuite et enfin. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire des instructions simples pour les habitudes saines. Quelle est la partie la plus importante pour moi ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2329,7 +2329,7 @@
   },
   {
     "id": "fr:writing:jA248",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez des instructions simples pour un passe-temps. Utilisez d'abord, ensuite et enfin. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire des instructions simples pour un passe-temps. Qu'est-ce que je veux garder de tout cela ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2353,7 +2353,7 @@
   },
   {
     "id": "fr:writing:jA249",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Organisez une petite fête avec un ami. Quel jour ce sera ? Qu'est-ce que vous mangerez ? Qui allez-vous inviter ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Organisez une petite fête avec un ami. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2377,7 +2377,7 @@
   },
   {
     "id": "fr:writing:jA250",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Certaines personnes pensent qu'on parle trop des transports en commun aujourd'hui. Qu'en pensez-vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Certaines personnes pensent qu'on parle trop des transports en commun aujourd'hui. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "A2",
     "curated": true,
     "track": "journal",
@@ -2473,7 +2473,7 @@
   },
   {
     "id": "fr:writing:jB104",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée à la lecture. Qu'avez-vous appris ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée à la lecture. Qu'est-ce que je ferais autrement ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2497,7 +2497,7 @@
   },
   {
     "id": "fr:writing:jB105",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée à la formation. Qu'avez-vous appris ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée à la formation. Quel détail je veux retenir ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2521,7 +2521,7 @@
   },
   {
     "id": "fr:writing:jB106",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée aux médias. Qu'avez-vous appris ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée aux médias. Comment cela se relie-t-il à ma semaine ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2545,7 +2545,7 @@
   },
   {
     "id": "fr:writing:jB107",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée aux études supérieures. Qu'avez-vous appris ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée aux études supérieures. Qu'est-ce qui m'a surpris ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2569,7 +2569,7 @@
   },
   {
     "id": "fr:writing:jB108",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée à la campagne. Qu'avez-vous appris ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée à la campagne. Qu'est-ce que je veux essayer ensuite ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2593,7 +2593,7 @@
   },
   {
     "id": "fr:writing:jB109",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée au numérique. Qu'avez-vous appris ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée au numérique. À qui pourrais-je en parler ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2617,7 +2617,7 @@
   },
   {
     "id": "fr:writing:jB110",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée aux voyages. Qu'avez-vous appris ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée aux voyages. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2641,7 +2641,7 @@
   },
   {
     "id": "fr:writing:jB111",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée au climat. Qu'avez-vous appris ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée au climat. Qu'est-ce que je veux lâcher ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2665,7 +2665,7 @@
   },
   {
     "id": "fr:writing:jB112",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la vie professionnelle dans votre pays. Qu'est-ce qui a changé, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la vie professionnelle dans mon pays. Qu'est-ce qui m'a fait sourire ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2689,7 +2689,7 @@
   },
   {
     "id": "fr:writing:jB113",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la vie en ligne dans votre pays. Qu'est-ce qui a changé, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la vie en ligne dans mon pays. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2713,7 +2713,7 @@
   },
   {
     "id": "fr:writing:jB114",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez votre expérience de la culture. Qu'est-ce qui a changé pour vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire mon expérience de la culture. Qu'est-ce que je veux changer la prochaine fois ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2737,7 +2737,7 @@
   },
   {
     "id": "fr:writing:jB115",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez votre expérience de l'argent. Qu'est-ce qui a changé pour vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire mon expérience de l'argent. Quelle est la partie la plus importante pour moi ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2761,7 +2761,7 @@
   },
   {
     "id": "fr:writing:jB116",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la ville dans votre pays. Qu'est-ce qui a changé, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la ville dans mon pays. Qu'est-ce que je veux garder de tout cela ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2785,7 +2785,7 @@
   },
   {
     "id": "fr:writing:jB117",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la gastronomie dans votre pays. Qu'est-ce qui a changé, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la gastronomie dans mon pays. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2809,7 +2809,7 @@
   },
   {
     "id": "fr:writing:jB118",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez une courte scène où deux personnes discutent de la technologie sans se mettre d'accord. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire une courte scène où deux personnes discutent de la technologie sans se mettre d'accord. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2833,7 +2833,7 @@
   },
   {
     "id": "fr:writing:jB119",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez votre expérience de la santé au quotidien. Qu'est-ce qui a changé pour vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire mon expérience de la santé au quotidien. Qu'est-ce que je veux mieux comprendre ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "fr:writing:jB120",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez votre expérience de l'énergie. Qu'est-ce qui a changé pour vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire mon expérience de l'énergie. Qu'est-ce que je ferais autrement ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2881,7 +2881,7 @@
   },
   {
     "id": "fr:writing:jB121",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez une courte scène où deux personnes discutent des amis sans se mettre d'accord. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire une courte scène où deux personnes discutent des amis sans se mettre d'accord. Quel détail je veux retenir ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2905,7 +2905,7 @@
   },
   {
     "id": "fr:writing:jB122",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez une courte scène où deux personnes discutent des traditions sans se mettre d'accord. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire une courte scène où deux personnes discutent des traditions sans se mettre d'accord. Comment cela se relie-t-il à ma semaine ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2929,7 +2929,7 @@
   },
   {
     "id": "fr:writing:jB123",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez une courte scène où deux personnes discutent du stress sans se mettre d'accord. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire une courte scène où deux personnes discutent du stress sans se mettre d'accord. Qu'est-ce qui m'a surpris ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2953,7 +2953,7 @@
   },
   {
     "id": "fr:writing:jB124",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Trouvez cinq idées pour la vie professionnelle. Laquelle choisiriez-vous d'abord, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Trouvez cinq idées pour la vie professionnelle. Qu'est-ce que je veux essayer ensuite ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -2977,7 +2977,7 @@
   },
   {
     "id": "fr:writing:jB125",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Trouvez cinq idées pour la vie en ligne. Laquelle choisiriez-vous d'abord, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Trouvez cinq idées pour la vie en ligne. À qui pourrais-je en parler ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3001,7 +3001,7 @@
   },
   {
     "id": "fr:writing:jB126",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les causes et les conséquences du cinéma. Donnez un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les causes et les conséquences du cinéma. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3025,7 +3025,7 @@
   },
   {
     "id": "fr:writing:jB127",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les causes et les conséquences du chômage. Donnez un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les causes et les conséquences du chômage. Qu'est-ce que je veux lâcher ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3049,7 +3049,7 @@
   },
   {
     "id": "fr:writing:jB128",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les causes et les conséquences de la mobilité. Donnez un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les causes et les conséquences de la mobilité. Qu'est-ce qui m'a fait sourire ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3073,7 +3073,7 @@
   },
   {
     "id": "fr:writing:jB129",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Trouvez cinq idées pour la ville. Laquelle choisiriez-vous d'abord, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Trouvez cinq idées pour la ville. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3097,7 +3097,7 @@
   },
   {
     "id": "fr:writing:jB130",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Trouvez cinq idées pour la gastronomie. Laquelle choisiriez-vous d'abord, et pourquoi ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Trouvez cinq idées pour la gastronomie. Qu'est-ce que je veux changer la prochaine fois ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3121,7 +3121,7 @@
   },
   {
     "id": "fr:writing:jB131",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les causes et les conséquences du sport et la santé. Donnez un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les causes et les conséquences du sport et la santé. Quelle est la partie la plus importante pour moi ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3241,7 +3241,7 @@
   },
   {
     "id": "fr:writing:jB136",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet du temps libre. Expliquez votre opinion et invitez-le à répondre. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Qu'est-ce que je ferais autrement ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3265,7 +3265,7 @@
   },
   {
     "id": "fr:writing:jB137",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet du recyclage. Expliquez votre opinion et invitez-le à répondre. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du recyclage. Quel détail je veux retenir ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3433,7 +3433,7 @@
   },
   {
     "id": "fr:writing:jB144",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Certaines personnes pensent qu'on accorde trop d'importance au cinéma. Qu'en pensez-vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Certaines personnes pensent qu'on accorde trop d'importance au cinéma. Qu'est-ce qui m'a fait sourire ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3457,7 +3457,7 @@
   },
   {
     "id": "fr:writing:jB145",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Certaines personnes pensent qu'on accorde trop d'importance au chômage. Qu'en pensez-vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Certaines personnes pensent qu'on accorde trop d'importance au chômage. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3553,7 +3553,7 @@
   },
   {
     "id": "fr:writing:jB149",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Certaines personnes pensent qu'on accorde trop d'importance à la mobilité. Qu'en pensez-vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Certaines personnes pensent qu'on accorde trop d'importance à la mobilité. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3577,7 +3577,7 @@
   },
   {
     "id": "fr:writing:jB150",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Certaines personnes pensent qu'on accorde trop d'importance au sport et la santé. Qu'en pensez-vous ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Certaines personnes pensent qu'on accorde trop d'importance au sport et la santé. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "B1",
     "curated": true,
     "track": "journal",
@@ -3673,7 +3673,7 @@
   },
   {
     "id": "fr:writing:jB204",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié à la lecture qui a changé votre regard. Qu'en avez-vous conclu ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié à la lecture qui a changé mon regard. Qu'est-ce que je ferais autrement ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3697,7 +3697,7 @@
   },
   {
     "id": "fr:writing:jB205",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié à la formation qui a changé votre regard. Qu'en avez-vous conclu ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié à la formation qui a changé mon regard. Quel détail je veux retenir ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3745,7 +3745,7 @@
   },
   {
     "id": "fr:writing:jB207",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié aux médias qui vous a fait changer d'avis. Qu'est-ce qui vous a convaincu ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux médias qui je a fait changer d'avis. Qu'est-ce qui m'a surpris ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3769,7 +3769,7 @@
   },
   {
     "id": "fr:writing:jB208",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié aux études supérieures qui vous a fait changer d'avis. Qu'est-ce qui vous a convaincu ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux études supérieures qui je a fait changer d'avis. Qu'est-ce que je veux essayer ensuite ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3793,7 +3793,7 @@
   },
   {
     "id": "fr:writing:jB209",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié au numérique qui a changé votre regard. Qu'en avez-vous conclu ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié au numérique qui a changé mon regard. À qui pourrais-je en parler ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3817,7 +3817,7 @@
   },
   {
     "id": "fr:writing:jB210",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié aux voyages qui a changé votre regard. Qu'en avez-vous conclu ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux voyages qui a changé mon regard. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3841,7 +3841,7 @@
   },
   {
     "id": "fr:writing:jB211",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié à la campagne qui vous a fait changer d'avis. Qu'est-ce qui vous a convaincu ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié à la campagne qui je a fait changer d'avis. Qu'est-ce que je veux lâcher ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3865,7 +3865,7 @@
   },
   {
     "id": "fr:writing:jB212",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié au climat qui vous a fait changer d'avis. Qu'est-ce qui vous a convaincu ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié au climat qui je a fait changer d'avis. Qu'est-ce qui m'a fait sourire ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3889,7 +3889,7 @@
   },
   {
     "id": "fr:writing:jB213",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les transformations de la vie professionnelle dans votre région. Quels effets méritent une attention particulière ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les transformations de la vie professionnelle dans mon région. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3913,7 +3913,7 @@
   },
   {
     "id": "fr:writing:jB214",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la culture dans votre pays. Quels changements vous semblent durables ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la culture dans mon pays. Qu'est-ce que je veux changer la prochaine fois ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3937,7 +3937,7 @@
   },
   {
     "id": "fr:writing:jB215",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de l'argent dans votre pays. Quels changements vous semblent durables ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de l'argent dans mon pays. Quelle est la partie la plus importante pour moi ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3961,7 +3961,7 @@
   },
   {
     "id": "fr:writing:jB216",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les transformations de la vie en ligne dans votre région. Quels effets méritent une attention particulière ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les transformations de la vie en ligne dans mon région. Qu'est-ce que je veux garder de tout cela ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -3985,7 +3985,7 @@
   },
   {
     "id": "fr:writing:jB217",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les transformations de la ville dans votre région. Quels effets méritent une attention particulière ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les transformations de la ville dans mon région. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4009,7 +4009,7 @@
   },
   {
     "id": "fr:writing:jB218",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les transformations de la gastronomie dans votre région. Quels effets méritent une attention particulière ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les transformations de la gastronomie dans mon région. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4033,7 +4033,7 @@
   },
   {
     "id": "fr:writing:jB219",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la santé au quotidien dans votre pays. Quels changements vous semblent durables ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la santé au quotidien dans mon pays. Qu'est-ce que je veux mieux comprendre ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4057,7 +4057,7 @@
   },
   {
     "id": "fr:writing:jB220",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de l'énergie dans votre pays. Quels changements vous semblent durables ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de l'énergie dans mon pays. Qu'est-ce que je ferais autrement ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "fr:writing:jB221",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez un lieu qui compte pour vous, avec des détails sensoriels (vue, sons, odeurs) et expliquez pourquoi il compte. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire un lieu qui compte pour je, avec des détails sensoriels (vue, sons, odeurs) et expliquez pourquoi il compte. Quel détail je veux retenir ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4249,7 +4249,7 @@
   },
   {
     "id": "fr:writing:jB228",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du cinéma et leurs conséquences à long terme. Illustrez par un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du cinéma et leurs conséquences à long terme. Qu'est-ce qui m'a fait sourire ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4321,7 +4321,7 @@
   },
   {
     "id": "fr:writing:jB231",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du chômage et leurs conséquences à long terme. Illustrez par un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du chômage et leurs conséquences à long terme. Quelle est la partie la plus importante pour moi ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4345,7 +4345,7 @@
   },
   {
     "id": "fr:writing:jB232",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes de la mobilité et leurs conséquences à long terme. Illustrez par un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes de la mobilité et leurs conséquences à long terme. Qu'est-ce que je veux garder de tout cela ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4369,7 +4369,7 @@
   },
   {
     "id": "fr:writing:jB233",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du sport et la santé et leurs conséquences à long terme. Illustrez par un exemple. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du sport et la santé et leurs conséquences à long terme. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4489,7 +4489,7 @@
   },
   {
     "id": "fr:writing:jB238",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet du temps libre. Confrontez votre point de vue au sien et proposez une conclusion commune. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Comment cela se relie-t-il à ma semaine ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4561,7 +4561,7 @@
   },
   {
     "id": "fr:writing:jB241",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet du recyclage. Confrontez votre point de vue au sien et proposez une conclusion commune. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du recyclage. À qui pourrais-je en parler ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4777,7 +4777,7 @@
   },
   {
     "id": "fr:writing:jB250",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Certains disent que la vie moderne laisse trop peu de temps libre. Êtes-vous d'accord ? Donnez des raisons et un exemple de votre semaine. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, Certains disent que la vie moderne laisse trop peu de temps libre. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "B2",
     "curated": true,
     "track": "journal",
@@ -4873,7 +4873,7 @@
   },
   {
     "id": "fr:writing:jC104",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié à la lecture qui a transformé votre compréhension du problème. Quelle distinction avez-vous découverte ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié à la lecture qui a transformé mon compréhension du problème. Qu'est-ce que je ferais autrement ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4897,7 +4897,7 @@
   },
   {
     "id": "fr:writing:jC105",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié à la formation qui a transformé votre compréhension du problème. Quelle distinction avez-vous découverte ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié à la formation qui a transformé mon compréhension du problème. Quel détail je veux retenir ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4945,7 +4945,7 @@
   },
   {
     "id": "fr:writing:jC107",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié aux médias qui a modifié vos certitudes. Quelle nuance en avez-vous tirée ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux médias qui a modifié mes certitudes. Qu'est-ce qui m'a surpris ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4969,7 +4969,7 @@
   },
   {
     "id": "fr:writing:jC108",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié aux études supérieures qui a modifié vos certitudes. Quelle nuance en avez-vous tirée ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux études supérieures qui a modifié mes certitudes. Qu'est-ce que je veux essayer ensuite ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -4993,7 +4993,7 @@
   },
   {
     "id": "fr:writing:jC109",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié au numérique qui a transformé votre compréhension du problème. Quelle distinction avez-vous découverte ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié au numérique qui a transformé mon compréhension du problème. À qui pourrais-je en parler ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5017,7 +5017,7 @@
   },
   {
     "id": "fr:writing:jC110",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié aux voyages qui a transformé votre compréhension du problème. Quelle distinction avez-vous découverte ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux voyages qui a transformé mon compréhension du problème. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5041,7 +5041,7 @@
   },
   {
     "id": "fr:writing:jC111",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié à la campagne qui a modifié vos certitudes. Quelle nuance en avez-vous tirée ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié à la campagne qui a modifié mes certitudes. Qu'est-ce que je veux lâcher ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5065,7 +5065,7 @@
   },
   {
     "id": "fr:writing:jC112",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié au climat qui a modifié vos certitudes. Quelle nuance en avez-vous tirée ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié au climat qui a modifié mes certitudes. Qu'est-ce qui m'a fait sourire ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5089,7 +5089,7 @@
   },
   {
     "id": "fr:writing:jC113",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la vie professionnelle en distinguant les tendances profondes des phénomènes de surface. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la vie professionnelle en distinguant les tendances profondes des phénomènes de surface. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5113,7 +5113,7 @@
   },
   {
     "id": "fr:writing:jC114",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les continuités et les ruptures de la culture dans votre pays. Qu'est-ce qui relève du discours et qu'est-ce qui relève du réel ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les continuités et les ruptures de la culture dans mon pays. Qu'est-ce que je veux changer la prochaine fois ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5137,7 +5137,7 @@
   },
   {
     "id": "fr:writing:jC115",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les continuités et les ruptures de l'argent dans votre pays. Qu'est-ce qui relève du discours et qu'est-ce qui relève du réel ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les continuités et les ruptures de l'argent dans mon pays. Quelle est la partie la plus importante pour moi ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5161,7 +5161,7 @@
   },
   {
     "id": "fr:writing:jC116",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la vie en ligne en distinguant les tendances profondes des phénomènes de surface. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la vie en ligne en distinguant les tendances profondes des phénomènes de surface. Qu'est-ce que je veux garder de tout cela ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5185,7 +5185,7 @@
   },
   {
     "id": "fr:writing:jC117",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la ville en distinguant les tendances profondes des phénomènes de surface. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la ville en distinguant les tendances profondes des phénomènes de surface. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5209,7 +5209,7 @@
   },
   {
     "id": "fr:writing:jC118",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez l'évolution de la gastronomie en distinguant les tendances profondes des phénomènes de surface. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire l'évolution de la gastronomie en distinguant les tendances profondes des phénomènes de surface. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5233,7 +5233,7 @@
   },
   {
     "id": "fr:writing:jC119",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les continuités et les ruptures de la santé au quotidien dans votre pays. Qu'est-ce qui relève du discours et qu'est-ce qui relève du réel ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les continuités et les ruptures de la santé au quotidien dans mon pays. Qu'est-ce que je veux mieux comprendre ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5257,7 +5257,7 @@
   },
   {
     "id": "fr:writing:jC120",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les continuités et les ruptures de l'énergie dans votre pays. Qu'est-ce qui relève du discours et qu'est-ce qui relève du réel ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les continuités et les ruptures de l'énergie dans mon pays. Qu'est-ce que je ferais autrement ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5425,7 +5425,7 @@
   },
   {
     "id": "fr:writing:jC127",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez une courte scène où deux personnes se disputent sans jamais nommer le sujet du désaccord. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire une courte scène où deux personnes se disputent sans jamais nommer le sujet du désaccord. Qu'est-ce que je veux lâcher ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5449,7 +5449,7 @@
   },
   {
     "id": "fr:writing:jC128",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du cinéma et leurs effets systémiques. Montrez les limites de l'explication. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du cinéma et leurs effets systémiques. Qu'est-ce qui m'a fait sourire ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5521,7 +5521,7 @@
   },
   {
     "id": "fr:writing:jC131",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du chômage et leurs effets systémiques. Montrez les limites de l'explication. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du chômage et leurs effets systémiques. Quelle est la partie la plus importante pour moi ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5545,7 +5545,7 @@
   },
   {
     "id": "fr:writing:jC132",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes de la mobilité et leurs effets systémiques. Montrez les limites de l'explication. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes de la mobilité et leurs effets systémiques. Qu'est-ce que je veux garder de tout cela ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5569,7 +5569,7 @@
   },
   {
     "id": "fr:writing:jC133",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du sport et la santé et leurs effets systémiques. Montrez les limites de l'explication. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du sport et la santé et leurs effets systémiques. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5689,7 +5689,7 @@
   },
   {
     "id": "fr:writing:jC138",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet du temps libre. Complexifiez une opinion que vous partagiez. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Comment cela se relie-t-il à ma semaine ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -5761,7 +5761,7 @@
   },
   {
     "id": "fr:writing:jC141",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet du recyclage. Complexifiez une opinion que vous partagiez. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du recyclage. À qui pourrais-je en parler ?",
     "level": "C1",
     "curated": true,
     "track": "journal",
@@ -6073,7 +6073,7 @@
   },
   {
     "id": "fr:writing:jC204",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée à la lecture qui a ébranlé un cadre que vous teniez pour évident. Qu'avez-vous reconstruit ensuite ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée à la lecture qui a ébranlé un cadre que je teniez pour évident. Qu'est-ce que je ferais autrement ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6097,7 +6097,7 @@
   },
   {
     "id": "fr:writing:jC205",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée à la formation qui a ébranlé un cadre que vous teniez pour évident. Qu'avez-vous reconstruit ensuite ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée à la formation qui a ébranlé un cadre que je teniez pour évident. Quel détail je veux retenir ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6145,7 +6145,7 @@
   },
   {
     "id": "fr:writing:jC207",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié aux médias où votre jugement s'est révélé tributaire d'un angle mort. Comment l'avez-vous découvert ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux médias où mon jugement s'est révélé tributaire d'un angle mort. Qu'est-ce qui m'a surpris ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6169,7 +6169,7 @@
   },
   {
     "id": "fr:writing:jC208",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié aux études supérieures où votre jugement s'est révélé tributaire d'un angle mort. Comment l'avez-vous découvert ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié aux études supérieures où mon jugement s'est révélé tributaire d'un angle mort. Qu'est-ce que je veux essayer ensuite ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6193,7 +6193,7 @@
   },
   {
     "id": "fr:writing:jC209",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée au numérique qui a ébranlé un cadre que vous teniez pour évident. Qu'avez-vous reconstruit ensuite ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée au numérique qui a ébranlé un cadre que je teniez pour évident. À qui pourrais-je en parler ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6217,7 +6217,7 @@
   },
   {
     "id": "fr:writing:jC210",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez une expérience liée aux voyages qui a ébranlé un cadre que vous teniez pour évident. Qu'avez-vous reconstruit ensuite ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter une expérience liée aux voyages qui a ébranlé un cadre que je teniez pour évident. Qu'est-ce que j'apprends sur moi-même ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6241,7 +6241,7 @@
   },
   {
     "id": "fr:writing:jC211",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié à la campagne où votre jugement s'est révélé tributaire d'un angle mort. Comment l'avez-vous découvert ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié à la campagne où mon jugement s'est révélé tributaire d'un angle mort. Qu'est-ce que je veux lâcher ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6265,7 +6265,7 @@
   },
   {
     "id": "fr:writing:jC212",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Racontez un épisode lié au climat où votre jugement s'est révélé tributaire d'un angle mort. Comment l'avez-vous découvert ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux raconter un épisode lié au climat où mon jugement s'est révélé tributaire d'un angle mort. Qu'est-ce qui m'a fait sourire ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6289,7 +6289,7 @@
   },
   {
     "id": "fr:writing:jC213",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez la transformation de la vie professionnelle en montrant comment les catégories disponibles rendent certains phénomènes invisibles. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire la transformation de la vie professionnelle en montrant comment les catégories disponibles rendent certains phénomènes invisibles. Que dirais-je à quelqu'un qui ressent la même chose ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6313,7 +6313,7 @@
   },
   {
     "id": "fr:writing:jC214",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les paradoxes de la culture dans votre société. Comment coexistent-ils sans être résolus ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les paradoxes de la culture dans mon société. Qu'est-ce que je veux changer la prochaine fois ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6337,7 +6337,7 @@
   },
   {
     "id": "fr:writing:jC215",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les paradoxes de l'argent dans votre société. Comment coexistent-ils sans être résolus ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les paradoxes de l'argent dans mon société. Quelle est la partie la plus importante pour moi ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6361,7 +6361,7 @@
   },
   {
     "id": "fr:writing:jC216",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez la transformation de la vie en ligne en montrant comment les catégories disponibles rendent certains phénomènes invisibles. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire la transformation de la vie en ligne en montrant comment les catégories disponibles rendent certains phénomènes invisibles. Qu'est-ce que je veux garder de tout cela ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6385,7 +6385,7 @@
   },
   {
     "id": "fr:writing:jC217",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez la transformation de la ville en montrant comment les catégories disponibles rendent certains phénomènes invisibles. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire la transformation de la ville en montrant comment les catégories disponibles rendent certains phénomènes invisibles. Qu'est-ce que je dirais à un ami à ce sujet ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6409,7 +6409,7 @@
   },
   {
     "id": "fr:writing:jC218",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez la transformation de la gastronomie en montrant comment les catégories disponibles rendent certains phénomènes invisibles. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire la transformation de la gastronomie en montrant comment les catégories disponibles rendent certains phénomènes invisibles. Qu'est-ce qui a changé dans ma façon de voir les choses ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6433,7 +6433,7 @@
   },
   {
     "id": "fr:writing:jC219",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les paradoxes de la santé au quotidien dans votre société. Comment coexistent-ils sans être résolus ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les paradoxes de la santé au quotidien dans mon société. Qu'est-ce que je veux mieux comprendre ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6457,7 +6457,7 @@
   },
   {
     "id": "fr:writing:jC220",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Décrivez les paradoxes de l'énergie dans votre société. Comment coexistent-ils sans être résolus ? » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux décrire les paradoxes de l'énergie dans mon société. Qu'est-ce que je ferais autrement ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6625,7 +6625,7 @@
   },
   {
     "id": "fr:writing:jC227",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du cinéma et leurs effets de rétroaction. Montrez pourquoi une explication simple serait trompeuse. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du cinéma et leurs effets de rétroaction. Qu'est-ce que je veux lâcher ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6649,7 +6649,7 @@
   },
   {
     "id": "fr:writing:jC228",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du chômage et leurs effets de rétroaction. Montrez pourquoi une explication simple serait trompeuse. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du chômage et leurs effets de rétroaction. Qu'est-ce qui m'a fait sourire ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6721,7 +6721,7 @@
   },
   {
     "id": "fr:writing:jC231",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes de la mobilité et leurs effets de rétroaction. Montrez pourquoi une explication simple serait trompeuse. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes de la mobilité et leurs effets de rétroaction. Quelle est la partie la plus importante pour moi ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6745,7 +6745,7 @@
   },
   {
     "id": "fr:writing:jC232",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Expliquez les mécanismes du sport et la santé et leurs effets de rétroaction. Montrez pourquoi une explication simple serait trompeuse. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux expliquer les mécanismes du sport et la santé et leurs effets de rétroaction. Qu'est-ce que je veux garder de tout cela ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6865,7 +6865,7 @@
   },
   {
     "id": "fr:writing:jC237",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet du temps libre. Faites évoluer une conviction en révélant ce qui l'a fragilisée. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du temps libre. Quel détail je veux retenir ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
@@ -6889,7 +6889,7 @@
   },
   {
     "id": "fr:writing:jC238",
-    "prompt": "Cher journal, aujourd'hui je veux écrire à partir de ceci : « Écrivez un message à un ami au sujet du recyclage. Faites évoluer une conviction en révélant ce qui l'a fragilisée. » Qu'est-ce qui me vient à l'esprit ?",
+    "prompt": "Cher journal, je veux écrire un message à un ami au sujet du recyclage. Comment cela se relie-t-il à ma semaine ?",
     "level": "C2",
     "curated": true,
     "track": "journal",
