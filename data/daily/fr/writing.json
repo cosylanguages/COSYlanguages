@@ -3273,7 +3273,7 @@
   },
   {
     "id": "fr:writing:wx54",
-    "prompt": "Vous êtes à la montagne. Écrivez une carte postale à une personne que vous connaissez : dites où vous êtes, ce que vous voyez et ce que vous faites.",
+    "prompt": "Vous êtes à la montagne. Écrivez une carte postale : décrivez le paysage, la météo et une activité que vous avez faite.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3342,7 +3342,7 @@
   },
   {
     "id": "fr:writing:wx57",
-    "prompt": "Vous êtes à la campagne. Écrivez une carte postale à une personne que vous connaissez : dites où vous êtes, ce que vous voyez et ce que vous faites.",
+    "prompt": "Vous êtes à la campagne. Écrivez une carte postale : racontez une promenade, ce que vous avez vu et ce que vous mangez ce soir.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3365,7 +3365,7 @@
   },
   {
     "id": "fr:writing:wx58",
-    "prompt": "Vous êtes sur une île. Écrivez une carte postale à une personne que vous connaissez : où vous êtes, ce que vous voyez et ce que vous faites.",
+    "prompt": "Vous êtes sur une île. Écrivez une carte postale : dites ce qui vous surprend, ce que vous faites et ce que vous rapportez.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -4400,7 +4400,7 @@
   },
   {
     "id": "fr:writing:wgx54",
-    "prompt": "Écrivez un message à une personne avec qui vous travaillez : vous avez besoin d’aide pour une tâche. Dites de quoi vous avez besoin et quand.",
+    "prompt": "Écrivez à un collègue pour lui demander de l'aide sur une tâche. Expliquez ce qui vous bloque et proposez un moment pour en parler.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -5350,7 +5350,7 @@
   },
   {
     "id": "fr:writing:a2e31",
-    "prompt": "Écrivez un courriel à un ami pour parler d'une action d'aide. Dites ce que vous avez fait et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour raconter une action d'aide. Expliquez pourquoi vous l'avez fait et demandez-lui s'il a déjà aidé quelqu'un.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -6466,7 +6466,7 @@
   },
   {
     "id": "fr:writing:a2g37",
-    "prompt": "Décrivez un animal dans votre vie. Expliquez ce qui est important pour vous.",
+    "prompt": "Parlez de l'animal qui compte le plus pour vous. Décrivez son caractère et ce qu'il vous apporte.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -6768,7 +6768,7 @@
   },
   {
     "id": "fr:writing:b1e4",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite de l'alimentation. Évaluez son message et sa présentation.",
+    "prompt": "Critiquez un livre, un film ou une émission sur l'alimentation. Dites ce qu'il défend, ce qu'il oublie et à qui il s'adresse.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6785,9 +6785,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel livre, film ou émission sur l'alimentation analysez-vous ?",
-      "Quel message ce document défend-il ?",
-      "Comment ce document présente-t-il l'alimentation ?"
+      "Quel est le message principal ?",
+      "Qu'est-ce qui manque ou exagère ?",
+      "À qui s'adresse l'œuvre ?"
     ]
   },
   {
@@ -6840,7 +6840,7 @@
   },
   {
     "id": "fr:writing:b1e7",
-    "prompt": "Écrivez un article sur le tourisme dans votre région. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur le tourisme dans votre région. Décrivez un problème concret et proposez une solution réaliste.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6857,14 +6857,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel enjeu du tourisme décrivez-vous ?",
-      "Quelle solution proposez-vous pour le tourisme ?",
-      "Qui devrait appliquer cette solution touristique ?"
+      "Quel problème décrivez-vous ?",
+      "Quelle solution proposez-vous ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:writing:b1e8",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite de l'environnement. Évaluez son message et sa présentation.",
+    "prompt": "Critiquez un documentaire sur l'environnement. Évaluez ses preuves, son message et ses partis pris.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6881,14 +6881,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur l’environnement retenez-vous ?",
-      "Quel message ce film sur l’environnement défend-il ?",
-      "Comment ce film présente-t-il l’environnement ?"
+      "Quel est le message principal ?",
+      "Qu'est-ce qui manque ou exagère ?",
+      "À qui s'adresse l'œuvre ?"
     ]
   },
   {
     "id": "fr:writing:b1e9",
-    "prompt": "Rédigez un essai sur le recyclage. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "Le recyclage suffit-il à répondre à la crise des déchets ? Présentez deux réponses opposées et votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6905,9 +6905,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est le premier point de vue sur le recyclage ?",
-      "Quel est le second point de vue sur le recyclage ?",
-      "Quelle est votre position sur le recyclage ?"
+      "Quels deux points de vue présentez-vous ?",
+      "Lequel défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?"
     ]
   },
   {
@@ -6960,7 +6960,7 @@
   },
   {
     "id": "fr:writing:b1e12",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite des réseaux sociaux. Évaluez son message et sa présentation.",
+    "prompt": "Critiquez un livre ou un film sur les réseaux sociaux. Dites ce qu'il montre bien et ce qu'il exagère.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6977,14 +6977,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle œuvre sur les réseaux sociaux évaluez-vous ?",
-      "Quel message ce film sur les réseaux sociaux défend-il ?",
-      "Comment ce film présente-t-il les réseaux sociaux ?"
+      "Quel est le message principal ?",
+      "Qu'est-ce qui manque ou exagère ?",
+      "À qui s'adresse l'œuvre ?"
     ]
   },
   {
     "id": "fr:writing:b1e13",
-    "prompt": "Rédigez un essai sur la vie en ligne. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "La vie en ligne nous rapproche-t-elle ou nous isole-t-elle ? Confrontez deux points de vue et prenez position.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7001,9 +7001,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est le premier point de vue sur la vie en ligne ?",
-      "Quel est le second point de vue sur la vie en ligne ?",
-      "Quelle est votre opinion sur la vie en ligne ?"
+      "Quels deux points de vue présentez-vous ?",
+      "Lequel défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?"
     ]
   },
   {
@@ -7056,7 +7056,7 @@
   },
   {
     "id": "fr:writing:b1e16",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite de la musique. Évaluez son message et sa présentation.",
+    "prompt": "Critiquez un album, un concert ou un film sur la musique. Évaluez ce qu'il apporte et ce qui manque.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7073,14 +7073,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur la musique présentez-vous ?",
-      "Quel message ce film sur la musique défend-il ?",
-      "Comment ce film présente-t-il la musique ?"
+      "Quel est le message principal ?",
+      "Qu'est-ce qui manque ou exagère ?",
+      "À qui s'adresse l'œuvre ?"
     ]
   },
   {
     "id": "fr:writing:b1e17",
-    "prompt": "Rédigez un essai sur l'avenir du cinéma. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "Le cinéma en salle a-t-il encore un avenir ? Présentez deux points de vue et donnez votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7097,9 +7097,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est le premier point de vue sur le cinéma ?",
-      "Quel est le second point de vue sur le cinéma ?",
-      "Quelle est votre opinion sur le cinéma ?"
+      "Quels deux points de vue présentez-vous ?",
+      "Lequel défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?"
     ]
   },
   {
@@ -7152,7 +7152,7 @@
   },
   {
     "id": "fr:writing:b1e20",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite du bénévolat. Évaluez son message et sa présentation.",
+    "prompt": "Critiquez un livre ou un reportage sur le bénévolat. Dites ce qu'il révèle et ce qu'il passe sous silence.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7169,14 +7169,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle œuvre avez-vous choisie ?",
-      "Quel message ce film sur le bénévolat défend-il ?",
-      "Comment ce film présente-t-il le bénévolat ?"
+      "Quel est le message principal ?",
+      "Qu'est-ce qui manque ou exagère ?",
+      "À qui s'adresse l'œuvre ?"
     ]
   },
   {
     "id": "fr:writing:b1e21",
-    "prompt": "Rédigez un essai sur la vie associative. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "La vie associative peut-elle remplacer certains services publics ? Discutez et prenez position.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7193,9 +7193,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est le premier point de vue sur la vie associative ?",
-      "Quel est le second point de vue sur la vie associative ?",
-      "Quelle est votre position sur la vie associative ?"
+      "Quels deux points de vue présentez-vous ?",
+      "Lequel défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?"
     ]
   },
   {
@@ -7248,7 +7248,7 @@
   },
   {
     "id": "fr:writing:b1e24",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite du logement. Évaluez son message et sa présentation.",
+    "prompt": "Critiquez un film ou un documentaire sur le logement. Évaluez son message et sa façon de le défendre.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7265,14 +7265,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur le logement analysez-vous ?",
-      "Quel message ce film sur le logement défend-il ?",
-      "Comment ce film présente-t-il le logement ?"
+      "Quel est le message principal ?",
+      "Qu'est-ce qui manque ou exagère ?",
+      "À qui s'adresse l'œuvre ?"
     ]
   },
   {
     "id": "fr:writing:b1e25",
-    "prompt": "Rédigez un essai sur la vie en ville. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "La vie en ville est-elle encore désirable ? Confrontez deux points de vue et donnez votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7289,9 +7289,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est le premier point de vue sur la ville ?",
-      "Quel est le second point de vue sur la ville ?",
-      "Quelle est votre opinion sur la ville ?"
+      "Quels deux points de vue présentez-vous ?",
+      "Lequel défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?"
     ]
   },
   {
@@ -7344,7 +7344,7 @@
   },
   {
     "id": "fr:writing:b1e28",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite du travail. Évaluez son message et sa présentation.",
+    "prompt": "Critiquez un livre ou une série sur le travail. Dites ce qu'il montre de juste et ce qu'il simplifie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7361,9 +7361,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle œuvre sur le travail évaluez-vous ?",
-      "Quel message ce film sur le travail défend-il ?",
-      "Comment ce film présente-t-il le travail ?"
+      "Quel est le message principal ?",
+      "Qu'est-ce qui manque ou exagère ?",
+      "À qui s'adresse l'œuvre ?"
     ]
   },
   {
@@ -7440,7 +7440,7 @@
   },
   {
     "id": "fr:writing:b1e32",
-    "prompt": "Rédigez une critique d'un livre, d'un film ou d'une émission qui traite des langues. Évaluez son message et sa présentation.",
+    "prompt": "Critiquez une méthode ou une émission d'apprentissage des langues. Évaluez son efficacité et ses limites.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7457,14 +7457,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel film ou livre sur les langues présentez-vous ?",
-      "Quel message ce film sur les langues défend-il ?",
-      "Comment ce film présente-t-il les langues ?"
+      "Quel est le message principal ?",
+      "Qu'est-ce qui manque ou exagère ?",
+      "À qui s'adresse l'œuvre ?"
     ]
   },
   {
     "id": "fr:writing:b1e33",
-    "prompt": "Rédigez un essai sur l'immigration. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "L'immigration est-elle une chance ou une difficulté pour votre région ? Présentez deux points de vue et votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7481,9 +7481,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est le premier point de vue sur l’immigration ?",
-      "Quel est le second point de vue sur l’immigration ?",
-      "Quelle est votre position sur l’immigration ?"
+      "Quels deux points de vue présentez-vous ?",
+      "Lequel défendez-vous ?",
+      "Quelle objection reconnaissez-vous ?"
     ]
   },
   {
@@ -7512,7 +7512,7 @@
   },
   {
     "id": "fr:writing:b1e35",
-    "prompt": "Écrivez un article sur les traditions de votre région. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur une tradition de votre région. Expliquez son origine, son évolution et un défi qu'elle rencontre.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7529,14 +7529,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel enjeu des traditions décrivez-vous ?",
-      "Quelle solution proposez-vous pour les traditions ?",
-      "Qui devrait préserver ces traditions ?"
+      "Quel problème décrivez-vous ?",
+      "Quelle solution proposez-vous ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:writing:b1g1",
-    "prompt": "Décrivez l'évolution de la vie professionnelle dans votre pays. Qu'est-ce qui a changé, et pourquoi ?",
+    "prompt": "Décrivez comment le travail a changé dans votre pays. Donnez deux exemples et expliquez ce qui les relie.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7552,9 +7552,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui a changé dans la vie professionnelle ?",
-      "Pourquoi ce changement a-t-il eu lieu ?",
-      "Qui en profite le plus ?"
+      "Quel problème décrivez-vous ?",
+      "Quelle solution proposez-vous ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
@@ -7605,7 +7605,7 @@
   },
   {
     "id": "fr:writing:b1g4",
-    "prompt": "Écrivez un texte pour convaincre vos voisins de mieux manger. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Convainquez vos voisins de mieux manger. Donnez trois raisons et répondez à l'objection du prix.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7621,9 +7621,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle raison donner pour s’intéresser à l’alimentation ?",
-      "Quelle objection faut-il réfuter ?",
-      "Quel conseil pratique proposez-vous ?"
+      "Quelles trois raisons donnez-vous ?",
+      "Quelle objection traitez-vous ?",
+      "Quel appel final faites-vous ?"
     ]
   },
   {
@@ -7720,7 +7720,7 @@
   },
   {
     "id": "fr:writing:b1g9",
-    "prompt": "Écrivez un message à un ami au sujet du recyclage. Expliquez votre opinion et invitez-le à répondre.",
+    "prompt": "Écrivez à un ami qui ne recycle pas. Expliquez votre point de vue sans le juger et posez-lui une question.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7736,9 +7736,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle est votre opinion sur le recyclage ?",
-      "Que faites-vous personnellement ?",
-      "Quelle question posez-vous à votre ami ?"
+      "Quelle position défendez-vous ?",
+      "Qu'est-ce que vous reconnaissez chez votre ami ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -7789,7 +7789,7 @@
   },
   {
     "id": "fr:writing:b1g12",
-    "prompt": "Écrivez une page de journal sur votre rapport aux réseaux sociaux. Qu'avez-vous compris de vous-même ?",
+    "prompt": "Écrivez une page de journal sur votre usage des réseaux sociaux. Qu'avez-vous compris de vos habitudes ?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7805,14 +7805,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel rapport avez-vous aux réseaux sociaux ?",
-      "Quelle prise de conscience avez-vous eue ?",
-      "Qu’allez-vous changer ?"
+      "Quelle certitude a changé ?",
+      "Qu'avez-vous compris de vous-même ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:b1g13",
-    "prompt": "Décrivez l'évolution de la vie en ligne dans votre pays. Qu'est-ce qui a changé, et pourquoi ?",
+    "prompt": "Décrivez l'évolution de la vie en ligne dans votre pays. Qu'est-ce qui a changé pour les relations ?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7828,14 +7828,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu’est-ce qui a changé dans la vie en ligne ?",
-      "Pourquoi la vie en ligne a-t-elle changé ?",
-      "Qui profite le plus de la vie en ligne ?"
+      "Quel problème décrivez-vous ?",
+      "Quelle solution proposez-vous ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:writing:b1g14",
-    "prompt": "Racontez une expérience liée aux médias. Qu'avez-vous appris ?",
+    "prompt": "Racontez un moment où les médias ont changé votre façon de voir un événement. Qu'avez-vous appris ?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7851,9 +7851,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle expérience des médias racontez-vous ?",
-      "Qu’avez-vous appris sur les médias ?",
-      "Comment vérifiez-vous une information ?"
+      "Quel épisode racontez-vous ?",
+      "Qu'avez-vous appris ?",
+      "Qu'est-ce qui a été décisif ?"
     ]
   },
   {
@@ -7881,7 +7881,7 @@
   },
   {
     "id": "fr:writing:b1g16",
-    "prompt": "Écrivez un texte pour convaincre vos voisins de découvrir un genre musical. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Convainquez vos voisins de découvrir un genre musical. Donnez trois raisons et répondez à l'objection du bruit.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7897,9 +7897,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle raison donner pour s’intéresser à la musique ?",
-      "Quelle objection à la musique faut-il réfuter ?",
-      "Quel concert conseillez-vous ?"
+      "Quelles trois raisons donnez-vous ?",
+      "Quelle objection traitez-vous ?",
+      "Quel appel final faites-vous ?"
     ]
   },
   {
@@ -7996,7 +7996,7 @@
   },
   {
     "id": "fr:writing:b1g21",
-    "prompt": "Écrivez un message à un ami au sujet de la vie associative. Expliquez votre opinion et invitez-le à répondre.",
+    "prompt": "Écrivez à un ami qui hésite à rejoindre une association. Expliquez ce que vous y avez trouvé et posez-lui une question.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8012,9 +8012,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle est votre opinion sur la vie associative ?",
-      "Que faites-vous dans une association ?",
-      "Quelle question posez-vous sur la vie associative ?"
+      "Quelle position défendez-vous ?",
+      "Qu'est-ce que vous reconnaissez chez votre ami ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -8065,7 +8065,7 @@
   },
   {
     "id": "fr:writing:b1g24",
-    "prompt": "Écrivez une page de journal sur votre rapport au logement. Qu'avez-vous compris de vous-même ?",
+    "prompt": "Écrivez une page de journal sur votre rapport au logement. Qu'avez-vous compris de ce qui compte pour vous ?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8081,9 +8081,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel rapport avez-vous au logement ?",
-      "Qu’avez-vous compris de votre rapport au logement ?",
-      "Qu’allez-vous changer dans votre logement ?"
+      "Quelle certitude a changé ?",
+      "Qu'avez-vous compris de vous-même ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
@@ -8157,7 +8157,7 @@
   },
   {
     "id": "fr:writing:b1g28",
-    "prompt": "Écrivez un texte pour convaincre vos voisins de découvrir un métier. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Convainquez vos voisins de découvrir un métier mal connu. Donnez trois raisons et répondez à une objection.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8173,9 +8173,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle raison donner pour s’intéresser au travail ?",
-      "Quelle objection au travail faut-il réfuter ?",
-      "Quel conseil pratique donnez-vous sur le travail ?"
+      "Quelles trois raisons donnez-vous ?",
+      "Quelle objection traitez-vous ?",
+      "Quel appel final faites-vous ?"
     ]
   },
   {
@@ -8272,7 +8272,7 @@
   },
   {
     "id": "fr:writing:b1g33",
-    "prompt": "Écrivez un message à un ami au sujet de l'immigration. Expliquez votre opinion et invitez-le à répondre.",
+    "prompt": "Écrivez à un ami au sujet de l'immigration. Expliquez votre opinion et demandez-lui ce qu'il en pense.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8288,9 +8288,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle est votre opinion sur l’immigration ?",
-      "Quelle expérience personnelle citez-vous ?",
-      "Quelle question posez-vous sur l’immigration ?"
+      "Quelle position défendez-vous ?",
+      "Qu'est-ce que vous reconnaissez chez votre ami ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -8318,7 +8318,7 @@
   },
   {
     "id": "fr:writing:b1g35",
-    "prompt": "Écrivez une courte scène où deux personnes discutent des traditions sans se mettre d'accord.",
+    "prompt": "Écrivez une scène où deux personnes défendent des traditions différentes sans se mettre d'accord.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8334,14 +8334,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel sujet sur les traditions oppose les deux personnes ?",
-      "Quel argument sur les traditions défend la première personne ?",
-      "Comment se termine la discussion sur les traditions ?"
+      "Quel est le vrai conflit ?",
+      "Quel détail le révèle ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:b1g36",
-    "prompt": "Écrivez une page de journal sur votre rapport aux fêtes. Qu'avez-vous compris de vous-même ?",
+    "prompt": "Écrivez une page de journal sur une fête qui vous a marqué. Qu'avez-vous compris de ce qui rassemble ?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8357,9 +8357,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel rapport avez-vous aux fêtes ?",
-      "Qu’avez-vous compris de votre rapport aux fêtes ?",
-      "Qu’allez-vous changer dans votre façon de fêter ?"
+      "Quelle certitude a changé ?",
+      "Qu'avez-vous compris de vous-même ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
@@ -8387,7 +8387,7 @@
   },
   {
     "id": "fr:writing:b1g38",
-    "prompt": "Racontez une expérience liée au climat. Qu'avez-vous appris ?",
+    "prompt": "Racontez une expérience qui a changé votre façon de voir le climat. Qu'avez-vous appris ?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8403,9 +8403,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle expérience du climat racontez-vous ?",
-      "Qu’avez-vous appris sur le climat ?",
-      "Que feriez-vous différemment face au climat ?"
+      "Quel épisode racontez-vous ?",
+      "Qu'avez-vous appris ?",
+      "Qu'est-ce qui a été décisif ?"
     ]
   },
   {
@@ -8433,7 +8433,7 @@
   },
   {
     "id": "fr:writing:b1g40",
-    "prompt": "Écrivez un texte pour convaincre vos voisins de réduire la pollution. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Convainquez vos voisins de réduire la pollution. Donnez trois raisons et répondez à l'objection du coût.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8449,9 +8449,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle raison donner pour s’intéresser à la pollution ?",
-      "Quelle objection à la pollution faut-il réfuter ?",
-      "Quel conseil pratique donnez-vous sur la pollution ?"
+      "Quelles trois raisons donnez-vous ?",
+      "Quelle objection traitez-vous ?",
+      "Quel appel final faites-vous ?"
     ]
   },
   {
@@ -8548,7 +8548,7 @@
   },
   {
     "id": "fr:writing:b1g45",
-    "prompt": "Écrivez un message à un ami au sujet du temps libre. Expliquez votre opinion et invitez-le à répondre.",
+    "prompt": "Écrivez à un ami sur le temps libre. Expliquez ce que vous avez changé dans vos habitudes et demandez-lui son avis.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8564,9 +8564,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle est votre opinion sur le temps libre ?",
-      "Que faites-vous de votre temps libre ?",
-      "Quelle question posez-vous sur le temps libre ?"
+      "Quelle position défendez-vous ?",
+      "Qu'est-ce que vous reconnaissez chez votre ami ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -8594,7 +8594,7 @@
   },
   {
     "id": "fr:writing:b1g47",
-    "prompt": "Écrivez une courte scène où deux personnes discutent du stress sans se mettre d'accord.",
+    "prompt": "Écrivez une scène où deux personnes parlent du stress sans arriver à se comprendre.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8610,9 +8610,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel sujet sur le stress oppose les deux personnes ?",
-      "Quel argument sur le stress défend la première personne ?",
-      "Comment se termine la discussion sur le stress ?"
+      "Quel est le vrai conflit ?",
+      "Quel détail le révèle ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
@@ -8689,7 +8689,7 @@
   },
   {
     "id": "fr:writing:b2e4",
-    "prompt": "Rédigez un rapport sur le gaspillage alimentaire dans votre région. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur le gaspillage alimentaire dans votre région. Décrivez un cas concret, analysez ses causes et proposez trois mesures.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8706,9 +8706,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle situation alimentaire décrivez-vous ?",
+      "Quelle situation décrivez-vous ?",
       "Quelles causes identifiez-vous ?",
-      "Quelles trois recommandations formulez-vous ?"
+      "Quelles recommandations proposez-vous ?"
     ]
   },
   {
@@ -8737,7 +8737,7 @@
   },
   {
     "id": "fr:writing:b2e6",
-    "prompt": "Rédigez un essai argumentatif sur les voyages à bas coût. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "Les voyages à bas coût sont-ils une chance ou une illusion ? Défendez une thèse, examinez l'antithèse et proposez une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8754,9 +8754,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle thèse défendez-vous sur les voyages ?",
-      "Quelle antithèse sur les voyages présentez-vous ?",
-      "Quelle synthèse personnelle sur les voyages proposez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle antithèse examinez-vous ?",
+      "Quelle synthèse proposez-vous ?"
     ]
   },
   {
@@ -8785,7 +8785,7 @@
   },
   {
     "id": "fr:writing:b2e8",
-    "prompt": "Rédigez un rapport sur la qualité de l'environnement dans votre ville. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur la qualité de l'environnement dans votre ville. Appuyez-vous sur deux constats et proposez trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -8802,9 +8802,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle situation environnementale décrivez-vous ?",
-      "Quelles causes environnementales identifiez-vous ?",
-      "Quelles trois recommandations environnementales formulez-vous ?"
+      "Quelle situation décrivez-vous ?",
+      "Quelles causes identifiez-vous ?",
+      "Quelles recommandations proposez-vous ?"
     ]
   },
   {
@@ -9025,7 +9025,7 @@
   },
   {
     "id": "fr:writing:b2e18",
-    "prompt": "Rédigez un essai argumentatif sur l'avenir de la lecture. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "La lecture a-t-elle encore un avenir face aux écrans ? Confrontez deux thèses et proposez une synthèse personnelle.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9042,9 +9042,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle thèse défendez-vous sur la lecture ?",
-      "Quelle antithèse sur la lecture présentez-vous ?",
-      "Quelle synthèse personnelle sur la lecture proposez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle antithèse examinez-vous ?",
+      "Quelle synthèse proposez-vous ?"
     ]
   },
   {
@@ -9073,7 +9073,7 @@
   },
   {
     "id": "fr:writing:b2e20",
-    "prompt": "Rédigez un rapport sur le bénévolat dans votre région. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur le bénévolat dans votre région. Décrivez les besoins, les obstacles et trois recommandations.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9090,9 +9090,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle situation du bénévolat décrivez-vous ?",
-      "Quelles causes du bénévolat identifiez-vous ?",
-      "Quelles trois recommandations sur le bénévolat formulez-vous ?"
+      "Quelle situation décrivez-vous ?",
+      "Quelles causes identifiez-vous ?",
+      "Quelles recommandations proposez-vous ?"
     ]
   },
   {
@@ -9169,7 +9169,7 @@
   },
   {
     "id": "fr:writing:b2e24",
-    "prompt": "Rédigez un rapport sur la crise du logement dans votre ville. Décrivez la situation, identifiez les causes et formulez trois recommandations.",
+    "prompt": "Rédigez un rapport sur la crise du logement dans votre ville. Distinguez les causes structurelles des causes conjoncturelles et proposez trois mesures.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9186,9 +9186,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle situation du logement décrivez-vous ?",
-      "Quelles causes du logement identifiez-vous ?",
-      "Quelles trois recommandations sur le logement formulez-vous ?"
+      "Quelle situation décrivez-vous ?",
+      "Quelles causes identifiez-vous ?",
+      "Quelles recommandations proposez-vous ?"
     ]
   },
   {
@@ -9217,7 +9217,7 @@
   },
   {
     "id": "fr:writing:b2e26",
-    "prompt": "Rédigez un essai argumentatif sur la vie à la campagne. Présentez une thèse, une antithèse et une synthèse personnelle.",
+    "prompt": "La vie à la campagne est-elle un refuge ou un isolement ? Défendez une thèse, examinez l'antithèse et proposez une synthèse.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -9234,9 +9234,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle thèse défendez-vous sur la campagne ?",
-      "Quelle antithèse sur la campagne présentez-vous ?",
-      "Quelle synthèse personnelle sur la campagne proposez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle antithèse examinez-vous ?",
+      "Quelle synthèse proposez-vous ?"
     ]
   },
   {
@@ -9385,7 +9385,7 @@
   },
   {
     "id": "fr:writing:b2g1",
-    "prompt": "Analysez les tensions que révèlent les transformations de la vie professionnelle. Quels acteurs gagnent et quels acteurs perdent ?",
+    "prompt": "Quels acteurs ont gagné et quels acteurs ont perdu avec les transformations de la vie professionnelle ? Analysez les tensions.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9401,14 +9401,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quels acteurs gagnent ?",
-      "Quels acteurs perdent ?",
-      "Quelle tension est la plus révélatrice ?"
+      "Qu'est-ce qui a changé ?",
+      "Qui gagne et qui perd ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:writing:b2g2",
-    "prompt": "Reconstituez un épisode où votre jugement sur les études supérieures s'est inversé. Quel argument ou quelle expérience a été décisif ?",
+    "prompt": "Racontez le moment où votre jugement sur les études supérieures a changé. Quel argument ou quelle expérience a été décisif ?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9425,13 +9425,13 @@
     ],
     "follow_ups": [
       "Quel épisode racontez-vous ?",
-      "Quel argument a été décisif ?",
-      "Qu'est-ce qui a changé dans votre jugement ?"
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'avez-vous appris ?"
     ]
   },
   {
     "id": "fr:writing:b2g3",
-    "prompt": "Rédigez une note d'information sur les habitudes de santé qui distingue les faits établis, les incertitudes et les controverses.",
+    "prompt": "Rédigez une note d'information sur les habitudes de santé. Séparez les faits établis, les incertitudes et les controverses.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9447,9 +9447,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait est établi ?",
-      "Quelle incertitude demeure ?",
-      "Quelle controverse faut-il signaler ?"
+      "Quels faits sont établis ?",
+      "Quelles incertitudes demeurent ?",
+      "Quelles controverses existent ?"
     ]
   },
   {
@@ -9477,7 +9477,7 @@
   },
   {
     "id": "fr:writing:b2g5",
-    "prompt": "Analysez les mécanismes par lesquels le sport produit ses effets. Montrez où l'explication courante se trompe.",
+    "prompt": "Pourquoi le sport produit-il des effets inattendus ? Analysez un mécanisme et montrez où l'explication courante se trompe.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9523,7 +9523,7 @@
   },
   {
     "id": "fr:writing:b2g7",
-    "prompt": "Synthétisez le débat sur le tourisme de masse en distinguant les désaccords de faits et les désaccords de valeurs.",
+    "prompt": "Synthétisez le débat sur le tourisme de masse. Distinguez les désaccords de faits des désaccords de valeurs.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9539,8 +9539,8 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel désaccord de faits relevez-vous ?",
-      "Quel désaccord de valeurs relevez-vous ?",
+      "Quels désaccords de faits existent ?",
+      "Quels désaccords de valeurs existent ?",
       "Quelle question reste ouverte ?"
     ]
   },
@@ -9569,7 +9569,7 @@
   },
   {
     "id": "fr:writing:b2g9",
-    "prompt": "Écrivez un message à un ami qui défend une position opposée sur le recyclage. Reconnaissez ce qui est juste dans son point de vue avant de maintenir le vôtre.",
+    "prompt": "Écrivez à un ami qui ne recycle pas. Commencez par ce qui est juste dans son scepticisme, puis expliquez votre position.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9585,9 +9585,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu'est-ce qui est juste dans l'autre point de vue ?",
-      "Où ne pouvez-vous pas le suivre ?",
-      "Quelle question laissez-vous ouverte ?"
+      "Quelle position défendez-vous ?",
+      "Qu'est-ce que vous reconnaissez chez votre ami ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -9615,7 +9615,7 @@
   },
   {
     "id": "fr:writing:b2g11",
-    "prompt": "Écrivez une scène où deux personnages semblent parler de la technologie, mais où le vrai conflit porte sur ce qui compte comme preuve.",
+    "prompt": "Écrivez une scène où deux personnages parlent de technologie, mais où le vrai désaccord porte sur ce qui compte comme preuve. Ne tranchez pas.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9631,14 +9631,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "De quoi les personnages semblent-ils parler ?",
-      "Sur quoi porte le vrai conflit ?",
-      "Quel détail révèle le déplacement ?"
+      "Quel est le vrai conflit ?",
+      "Quel détail le révèle ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:b2g12",
-    "prompt": "Tenez la page de journal où vous revenez sur le moment où votre jugement sur les réseaux sociaux a cessé d'être évident. Ne concluez pas.",
+    "prompt": "Votre journal du jour où vous avez cessé de trouver évident votre usage des réseaux sociaux. Ne concluez pas.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9654,14 +9654,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quand votre jugement a-t-il cessé d'être évident ?",
-      "Qu'est-ce qui l'a fragilisé ?",
+      "Quelle certitude a changé ?",
+      "Qu'avez-vous compris de vous-même ?",
       "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:b2g13",
-    "prompt": "Analysez les tensions que révèlent les transformations de la vie en ligne. Quels acteurs gagnent et quels acteurs perdent ?",
+    "prompt": "La vie en ligne a redistribué les avantages et les coûts. Montrez qui en profite et qui en paie le prix.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9677,14 +9677,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quels acteurs gagnent ?",
-      "Quels acteurs perdent ?",
-      "Quelle tension est la plus révélatrice ?"
+      "Qu'est-ce qui a changé ?",
+      "Qui gagne et qui perd ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:writing:b2g14",
-    "prompt": "Reconstituez un épisode où votre jugement sur les médias s'est inversé. Quel argument ou quelle expérience a été décisif ?",
+    "prompt": "Racontez l'événement qui vous a fait douter de la neutralité des médias. Qu'est-ce qui a été décisif ?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9701,8 +9701,8 @@
     ],
     "follow_ups": [
       "Quel épisode racontez-vous ?",
-      "Quel argument a été décisif ?",
-      "Qu'est-ce qui a changé dans votre jugement ?"
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'avez-vous appris ?"
     ]
   },
   {
@@ -9753,7 +9753,7 @@
   },
   {
     "id": "fr:writing:b2g17",
-    "prompt": "Analysez les mécanismes par lesquels le cinéma en salle produit ses effets. Montrez où l'explication courante se trompe.",
+    "prompt": "Qu'est-ce que la salle de cinéma apporte que le streaming ne peut pas reproduire ? Appuyez-vous sur une expérience précise.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9845,7 +9845,7 @@
   },
   {
     "id": "fr:writing:b2g21",
-    "prompt": "Écrivez un message à un ami qui défend une position opposée sur la vie associative. Reconnaissez ce qui est juste dans son point de vue avant de maintenir le vôtre.",
+    "prompt": "Écrivez à un ami qui doute de l'utilité des associations. Reconnaissez ses arguments, puis racontez ce que vous avez vu sur le terrain.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9861,9 +9861,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu'est-ce qui est juste dans l'autre point de vue ?",
-      "Où ne pouvez-vous pas le suivre ?",
-      "Quelle question laissez-vous ouverte ?"
+      "Quelle position défendez-vous ?",
+      "Qu'est-ce que vous reconnaissez chez votre ami ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -9891,7 +9891,7 @@
   },
   {
     "id": "fr:writing:b2g23",
-    "prompt": "Écrivez une scène où deux personnages semblent parler de l'amitié, mais où le vrai conflit porte sur ce qui compte comme preuve.",
+    "prompt": "Deux amis discutent d'un souvenir commun. Ce qu'ils croient être un désaccord sur l'amitié est en réalité un conflit sur ce qui prouve la loyauté.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9907,14 +9907,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "De quoi les personnages semblent-ils parler ?",
-      "Sur quoi porte le vrai conflit ?",
-      "Quel détail révèle le déplacement ?"
+      "Quel est le vrai conflit ?",
+      "Quel détail le révèle ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:b2g24",
-    "prompt": "Tenez la page de journal où vous revenez sur le moment où votre jugement sur le logement a cessé d'être évident. Ne concluez pas.",
+    "prompt": "Votre journal du jour où une certitude sur le logement s'est fissurée. Racontez sans conclure.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9930,14 +9930,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quand votre jugement a-t-il cessé d'être évident ?",
-      "Qu'est-ce qui l'a fragilisé ?",
+      "Quelle certitude a changé ?",
+      "Qu'avez-vous compris de vous-même ?",
       "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:b2g25",
-    "prompt": "Analysez les tensions que révèlent les transformations de la ville. Quels acteurs gagnent et quels acteurs perdent ?",
+    "prompt": "Quelles tensions les transformations de la ville révèlent-elles entre habitants, investisseurs et pouvoirs publics ?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9953,14 +9953,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quels acteurs gagnent ?",
-      "Quels acteurs perdent ?",
-      "Quelle tension est la plus révélatrice ?"
+      "Qu'est-ce qui a changé ?",
+      "Qui gagne et qui perd ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:writing:b2g26",
-    "prompt": "Reconstituez un épisode où votre jugement sur la campagne s'est inversé. Quel argument ou quelle expérience a été décisif ?",
+    "prompt": "Quel séjour ou quelle rencontre a changé votre idée de la campagne ? Racontez ce qui a été décisif.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -9977,8 +9977,8 @@
     ],
     "follow_ups": [
       "Quel épisode racontez-vous ?",
-      "Quel argument a été décisif ?",
-      "Qu'est-ce qui a changé dans votre jugement ?"
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'avez-vous appris ?"
     ]
   },
   {
@@ -10029,7 +10029,7 @@
   },
   {
     "id": "fr:writing:b2g29",
-    "prompt": "Analysez les mécanismes par lesquels le chômage des jeunes produit ses effets. Montrez où l'explication courante se trompe.",
+    "prompt": "Pourquoi le chômage des jeunes résiste-t-il aux remèdes simples ? Analysez un mécanisme et montrez où l'explication courante se trompe.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10075,7 +10075,7 @@
   },
   {
     "id": "fr:writing:b2g31",
-    "prompt": "Synthétisez le débat sur les devoirs à la maison en distinguant les désaccords de faits et les désaccords de valeurs.",
+    "prompt": "Synthétisez le débat sur les devoirs à la maison. Distinguez les désaccords de faits des désaccords de valeurs.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10091,8 +10091,8 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel désaccord de faits relevez-vous ?",
-      "Quel désaccord de valeurs relevez-vous ?",
+      "Quels désaccords de faits existent ?",
+      "Quels désaccords de valeurs existent ?",
       "Quelle question reste ouverte ?"
     ]
   },
@@ -10121,7 +10121,7 @@
   },
   {
     "id": "fr:writing:b2g33",
-    "prompt": "Écrivez un message à un ami qui défend une position opposée sur l'immigration. Reconnaissez ce qui est juste dans son point de vue avant de maintenir le vôtre.",
+    "prompt": "Écrivez à un ami qui a une position opposée sur l'immigration. Accordez-lui un point précis avant d'expliquer votre désaccord.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10137,9 +10137,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu'est-ce qui est juste dans l'autre point de vue ?",
-      "Où ne pouvez-vous pas le suivre ?",
-      "Quelle question laissez-vous ouverte ?"
+      "Quelle position défendez-vous ?",
+      "Qu'est-ce que vous reconnaissez chez votre ami ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -10167,7 +10167,7 @@
   },
   {
     "id": "fr:writing:b2g35",
-    "prompt": "Écrivez une scène où deux personnages semblent parler des traditions, mais où le vrai conflit porte sur ce qui compte comme preuve.",
+    "prompt": "Deux personnes parlent d'une fête traditionnelle. Leur désaccord apparent sur les traditions cache un conflit sur ce qui fait autorité.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10183,14 +10183,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "De quoi les personnages semblent-ils parler ?",
-      "Sur quoi porte le vrai conflit ?",
-      "Quel détail révèle le déplacement ?"
+      "Quel est le vrai conflit ?",
+      "Quel détail le révèle ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:b2g36",
-    "prompt": "Tenez la page de journal où vous revenez sur le moment où votre jugement sur les fêtes a cessé d'être évident. Ne concluez pas.",
+    "prompt": "Votre journal du jour où une fête vous a fait douter de ce qui rassemble vraiment. Ne concluez pas.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10206,14 +10206,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quand votre jugement a-t-il cessé d'être évident ?",
-      "Qu'est-ce qui l'a fragilisé ?",
+      "Quelle certitude a changé ?",
+      "Qu'avez-vous compris de vous-même ?",
       "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:b2g37",
-    "prompt": "Analysez les tensions que révèlent les transformations de la gastronomie. Quels acteurs gagnent et quels acteurs perdent ?",
+    "prompt": "La gastronomie change : quels métiers gagnent en visibilité, et lesquels disparaissent ? Analysez les tensions.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10229,14 +10229,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quels acteurs gagnent ?",
-      "Quels acteurs perdent ?",
-      "Quelle tension est la plus révélatrice ?"
+      "Qu'est-ce qui a changé ?",
+      "Qui gagne et qui perd ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:writing:b2g38",
-    "prompt": "Reconstituez un épisode où votre jugement sur le climat s'est inversé. Quel argument ou quelle expérience a été décisif ?",
+    "prompt": "Quelle expérience vous a fait passer d'une inquiétude vague à une conviction sur le climat ? Racontez.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10253,13 +10253,13 @@
     ],
     "follow_ups": [
       "Quel épisode racontez-vous ?",
-      "Quel argument a été décisif ?",
-      "Qu'est-ce qui a changé dans votre jugement ?"
+      "Qu'est-ce qui a été décisif ?",
+      "Qu'avez-vous appris ?"
     ]
   },
   {
     "id": "fr:writing:b2g39",
-    "prompt": "Rédigez une note d'information sur les économies d'énergie qui distingue les faits établis, les incertitudes et les controverses.",
+    "prompt": "Rédigez une note d'information sur les économies d'énergie. Séparez les faits établis, les incertitudes et les controverses.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10275,9 +10275,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait est établi ?",
-      "Quelle incertitude demeure ?",
-      "Quelle controverse faut-il signaler ?"
+      "Quels faits sont établis ?",
+      "Quelles incertitudes demeurent ?",
+      "Quelles controverses existent ?"
     ]
   },
   {
@@ -10305,7 +10305,7 @@
   },
   {
     "id": "fr:writing:b2g41",
-    "prompt": "Analysez les mécanismes par lesquels la mobilité en ville produit ses effets. Montrez où l'explication courante se trompe.",
+    "prompt": "Pourquoi la mobilité en ville produit-elle des effets contraires à ses promesses ? Analysez un mécanisme précis.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10397,7 +10397,7 @@
   },
   {
     "id": "fr:writing:b2g45",
-    "prompt": "Écrivez un message à un ami qui défend une position opposée sur le temps libre. Reconnaissez ce qui est juste dans son point de vue avant de maintenir le vôtre.",
+    "prompt": "Écrivez à un ami qui pense que le temps libre doit être productif. Reconnaissez ce qu'il recherche, puis défendez votre idée du repos.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10413,9 +10413,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Qu'est-ce qui est juste dans l'autre point de vue ?",
-      "Où ne pouvez-vous pas le suivre ?",
-      "Quelle question laissez-vous ouverte ?"
+      "Quelle position défendez-vous ?",
+      "Qu'est-ce que vous reconnaissez chez votre ami ?",
+      "Quelle question posez-vous ?"
     ]
   },
   {
@@ -10443,7 +10443,7 @@
   },
   {
     "id": "fr:writing:b2g47",
-    "prompt": "Écrivez une scène où deux personnages semblent parler du stress, mais où le vrai conflit porte sur ce qui compte comme preuve.",
+    "prompt": "Deux collègues parlent de stress. Ce qu'ils prennent pour un désaccord sur le travail est un conflit sur ce qui compte comme preuve de souffrance.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10459,14 +10459,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "De quoi les personnages semblent-ils parler ?",
-      "Sur quoi porte le vrai conflit ?",
-      "Quel détail révèle le déplacement ?"
+      "Quel est le vrai conflit ?",
+      "Quel détail le révèle ?",
+      "Pourquoi ne pas trancher ?"
     ]
   },
   {
     "id": "fr:writing:b2g48",
-    "prompt": "Tenez la page de journal où vous revenez sur le moment où votre jugement sur la solidarité a cessé d'être évident. Ne concluez pas.",
+    "prompt": "Votre journal du jour où vous avez compris que la solidarité n'allait pas de soi. Racontez sans conclure.",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -10482,8 +10482,8 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quand votre jugement a-t-il cessé d'être évident ?",
-      "Qu'est-ce qui l'a fragilisé ?",
+      "Quelle certitude a changé ?",
+      "Qu'avez-vous compris de vous-même ?",
       "Quelle question reste ouverte ?"
     ]
   },
@@ -10921,7 +10921,7 @@
   },
   {
     "id": "fr:writing:c1e19",
-    "prompt": "Rédigez un article de fond sur la marchandisation du temps libre. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la marchandisation du temps libre. Montrez comment les frontières entre loisir et travail se déplacent.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11161,7 +11161,7 @@
   },
   {
     "id": "fr:writing:c1e29",
-    "prompt": "Rédigez un essai sur la fin du plein emploi. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "La fin du plein emploi est-elle une menace ou une chance ? Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -12266,7 +12266,7 @@
   },
   {
     "id": "fr:writing:c1g48",
-    "prompt": "Dans votre journal, revenez sur le jour où votre conception de la justice a changé. Quelle idée avez-vous abandonnée ?",
+    "prompt": "Dans votre journal, racontez le jour où une injustice vous a fait réviser votre idée de la justice. Qu'avez-vous abandonné ?",
     "level": "C1",
     "curated": true,
     "track": "general",
