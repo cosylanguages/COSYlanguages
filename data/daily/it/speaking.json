@@ -3084,7 +3084,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi alle vacanze?",
-      "Che cosa cambieresti?",
+      "Cosa cambieresti in questa situazione?",
       "Quale ricordo hai legato alle vacanze?"
     ]
   },
@@ -3103,7 +3103,7 @@
     "follow_ups": [
       "Che cosa pensi?",
       "Quale esempio fai?",
-      "Che cosa cambieresti?"
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3157,7 +3157,7 @@
     "follow_ups": [
       "Che cosa fai per primo con un posto da visitare?",
       "Un posto da visitare?",
-      "Che cosa cambieresti?"
+      "Cosa cambieresti in questa situazione?"
     ]
   },
   {
@@ -3174,7 +3174,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi al quartiere?",
-      "Che cosa cambieresti?",
+      "Cosa cambieresti in questa situazione?",
       "Quale ricordo hai legato al quartiere?"
     ]
   },
@@ -3192,8 +3192,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa pensi?",
-      "Quale esempio fai?",
-      "Che cosa cambieresti?"
+      "Puoi fare un esempio concreto?",
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3247,7 +3247,7 @@
     "follow_ups": [
       "Che cosa fai per primo con la spesa?",
       "La spesa?",
-      "Che cosa cambieresti?"
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3264,7 +3264,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi al tempo?",
-      "Che cosa cambieresti?",
+      "Cosa cambieresti in questa situazione?",
       "Quale ricordo hai legato al tempo?"
     ]
   },
@@ -3282,8 +3282,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa pensi?",
-      "Quale esempio fai?",
-      "Che cosa cambieresti?"
+      "Quale caso illustra meglio questo punto?",
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3337,7 +3337,7 @@
     "follow_ups": [
       "Che cosa fai per primo con il volontariato?",
       "Il volontariato?",
-      "Che cosa cambieresti?"
+      "Cosa cambieresti in questa situazione?"
     ]
   },
   {
@@ -3354,7 +3354,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi ai mezzi pubblici?",
-      "Che cosa cambieresti?",
+      "Cosa cambieresti in questa situazione?",
       "Quale ricordo hai legato ai mezzi pubblici?"
     ]
   },
@@ -3372,8 +3372,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa pensi?",
-      "Quale esempio fai?",
-      "Che cosa cambieresti?"
+      "Puoi fare un esempio concreto?",
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3427,7 +3427,7 @@
     "follow_ups": [
       "Che cosa fai per primo con i soldi per le piccole spese?",
       "I soldi per le piccole spese?",
-      "Che cosa cambieresti?"
+      "Cosa cambieresti in questa situazione?"
     ]
   },
   {
@@ -3444,7 +3444,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi alla casa?",
-      "Che cosa cambieresti?",
+      "Cosa cambieresti in questa situazione?",
       "Quale ricordo hai legato alla casa?"
     ]
   },
@@ -3462,8 +3462,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa pensi?",
-      "Quale esempio fai?",
-      "Che cosa cambieresti?"
+      "Puoi fare un esempio concreto?",
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3517,7 +3517,7 @@
     "follow_ups": [
       "Che cosa fai per primo con le regole al lavoro o in formazione?",
       "Le regole al lavoro o in formazione?",
-      "Che cosa cambieresti?"
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3534,7 +3534,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi alla celebrazione?",
-      "Che cosa cambieresti?",
+      "Cosa cambieresti in questa situazione?",
       "Quale ricordo hai legato alla celebrazione?"
     ]
   },
@@ -3552,8 +3552,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa pensi?",
-      "Quale esempio fai?",
-      "Che cosa cambieresti?"
+      "Quale caso illustra meglio questo punto?",
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3607,7 +3607,7 @@
     "follow_ups": [
       "Che cosa fai per primo con aiutare gli altri?",
       "Aiutare gli altri?",
-      "Che cosa cambieresti?"
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -3624,7 +3624,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa ti piace quando pensi alla scelta difficile?",
-      "Che cosa cambieresti?",
+      "Cosa cambieresti in questa situazione?",
       "Quale ricordo hai legato alla scelta difficile?"
     ]
   },
@@ -3642,8 +3642,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Che cosa pensi?",
-      "Quale esempio fai?",
-      "Che cosa cambieresti?"
+      "Quale caso illustra meglio questo punto?",
+      "Quale aspetto modificheresti per primo?"
     ]
   },
   {
@@ -4358,7 +4358,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai?",
+      "Puoi fare un esempio concreto?",
       "Perché questo esempio sostiene la tua opinione?",
       "Quale obiezione consideri?"
     ]
@@ -4448,9 +4448,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai?",
+      "Quale caso illustra meglio questo punto?",
       "Perché questo esempio sostiene la tua opinione?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -4538,9 +4538,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai?",
+      "Puoi fare un esempio concreto?",
       "Perché questo esempio sostiene la tua opinione?",
-      "Quale obiezione consideri?"
+      "Quale critica ritieni più importante?"
     ]
   },
   {
@@ -4628,9 +4628,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai?",
+      "Puoi fare un esempio concreto?",
       "Perché questo esempio sostiene la tua opinione?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -4718,9 +4718,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai?",
+      "Quale caso illustra meglio questo punto?",
       "Perché questo esempio sostiene la tua opinione?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -4808,9 +4808,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai?",
+      "Puoi fare un esempio concreto?",
       "Perché questo esempio sostiene la tua opinione?",
-      "Quale obiezione consideri?"
+      "Quale critica ritieni più importante?"
     ]
   },
   {
@@ -4898,9 +4898,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai?",
+      "Puoi fare un esempio concreto?",
       "Perché questo esempio sostiene la tua opinione?",
-      "Quale obiezione consideri?"
+      "Quale critica ritieni più importante?"
     ]
   },
   {
@@ -4988,9 +4988,9 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale esempio fai?",
+      "Quale caso illustra meglio questo punto?",
       "Perché questo esempio sostiene la tua opinione?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -5313,7 +5313,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa è successo nella tua esperienza con la lettura?",
-      "Che cosa hai imparato?",
+      "Cosa ti ha insegnato questa esperienza?",
       "Cosa diresti a chi vive un’esperienza simile con la lettura?"
     ]
   },
@@ -5416,7 +5416,7 @@
     "follow_ups": [
       "Quale problema scegli per primo?",
       "Perché è il più importante?",
-      "Quale soluzione proponi?"
+      "Che soluzione proponi?"
     ]
   },
   {
@@ -5517,7 +5517,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa è successo nella tua esperienza con la formazione?",
-      "Che cosa hai imparato?",
+      "Quale lezione ne ricavi?",
       "Cosa diresti a chi vive un’esperienza simile con la formazione?"
     ]
   },
@@ -5620,7 +5620,7 @@
     "follow_ups": [
       "Quale problema scegli per primo?",
       "Perché è il più importante?",
-      "Quale soluzione proponi?"
+      "Quale rimedio suggerisci?"
     ]
   },
   {
@@ -5721,7 +5721,7 @@
     "speak_seconds": 90,
     "follow_ups": [
       "Cosa è successo nella tua esperienza con il digitale?",
-      "Che cosa hai imparato?",
+      "Cosa ti ha insegnato questa esperienza?",
       "Cosa diresti a chi vive un’esperienza simile con il digitale?"
     ]
   },
@@ -5809,7 +5809,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale critica ritieni più importante?"
     ]
   },
   {
@@ -5899,7 +5899,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -5989,7 +5989,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -6079,7 +6079,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale critica ritieni più importante?"
     ]
   },
   {
@@ -6169,7 +6169,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -6259,7 +6259,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -6349,7 +6349,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale critica ritieni più importante?"
     ]
   },
   {
@@ -6439,7 +6439,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale critica ritieni più importante?"
     ]
   },
   {
@@ -6529,7 +6529,7 @@
     "follow_ups": [
       "Quale posizione prendi?",
       "Come la giustifichi?",
-      "Quale obiezione consideri?"
+      "Quale obiezione prendi in considerazione?"
     ]
   },
   {
@@ -6936,7 +6936,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tesi presenti?",
+      "Quale tesi sostieni?",
       "Come la sfumi?",
       "Quale argomento regge meglio?"
     ]
@@ -7140,7 +7140,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "Quale tesi presenti?",
+      "Qual è la tua tesi principale?",
       "Come la sfumi?",
       "Quale argomento regge meglio?"
     ]

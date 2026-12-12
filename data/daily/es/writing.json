@@ -1002,8 +1002,8 @@
     ],
     "follow_ups": [
       "¿Qué le parece la salud?",
-      "¿Qué es importante para usted?",
-      "¿Qué hace?"
+      "¿Qué es lo más importante para usted?",
+      "¿Qué está haciendo?"
     ]
   },
   {
@@ -1024,9 +1024,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "¿Quién está en su historia?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Quién aparece en su historia?",
+      "¿Qué están haciendo las personas?",
+      "¿Cómo acaba la historia?"
     ]
   },
   {
@@ -1048,7 +1048,7 @@
     ],
     "follow_ups": [
       "¿Qué información da?",
-      "¿Por qué es importante?",
+      "¿Por qué te importa?",
       "¿Para quién es?"
     ]
   },
@@ -1071,8 +1071,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre la familia?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Qué te hace pensar eso?",
+      "¿Qué es lo que no le gusta?"
     ]
   },
   {
@@ -1095,7 +1095,7 @@
     "follow_ups": [
       "¿Qué le parece los amigos?",
       "Dé un ejemplo.",
-      "¿Por qué es importante?"
+      "¿Qué hace que sea importante?"
     ]
   },
   {
@@ -1163,8 +1163,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre la formación?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué lo dices?",
+      "¿Qué le disgusta?"
     ]
   },
   {
@@ -1232,8 +1232,8 @@
     ],
     "follow_ups": [
       "¿Quién está en la escena?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿A qué se dedican las personas?",
+      "¿Qué pasa al final?"
     ]
   },
   {
@@ -1278,8 +1278,8 @@
     ],
     "follow_ups": [
       "¿Qué le parece el pueblo?",
-      "¿Qué es importante para usted?",
-      "¿Qué hace?"
+      "¿Qué valora usted más?",
+      "¿A qué se dedica?"
     ]
   },
   {
@@ -1300,9 +1300,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "¿Quién está en su historia?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Qué personajes hay en su historia?",
+      "¿Qué están haciendo las personas?",
+      "¿Cómo acaba la historia?"
     ]
   },
   {
@@ -1324,7 +1324,7 @@
     ],
     "follow_ups": [
       "¿Qué información da?",
-      "¿Por qué es importante?",
+      "¿Por qué es importante para ti?",
       "¿Para quién es?"
     ]
   },
@@ -1347,8 +1347,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre el clima?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué te importa?",
+      "¿Qué es lo que no le gusta?"
     ]
   },
   {
@@ -1371,7 +1371,7 @@
     "follow_ups": [
       "¿Qué le parece los viajes?",
       "Dé un ejemplo.",
-      "¿Por qué es importante?"
+      "¿Qué valor tiene para ti?"
     ]
   },
   {
@@ -1439,8 +1439,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre el transporte?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Qué te hace pensar eso?",
+      "¿Qué es lo que no le gusta?"
     ]
   },
   {
@@ -1508,8 +1508,8 @@
     ],
     "follow_ups": [
       "¿Quién está en la escena?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Qué están haciendo las personas?",
+      "¿Cómo acaba la historia?"
     ]
   },
   {
@@ -1554,8 +1554,8 @@
     ],
     "follow_ups": [
       "¿Qué le parece la música?",
-      "¿Qué es importante para usted?",
-      "¿Qué hace?"
+      "¿Qué valora usted más?",
+      "¿Qué está haciendo?"
     ]
   },
   {
@@ -1576,9 +1576,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "¿Quién está en su historia?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Quién aparece en su historia?",
+      "¿A qué se dedican las personas?",
+      "¿Qué pasa al final?"
     ]
   },
   {
@@ -1600,7 +1600,7 @@
     ],
     "follow_ups": [
       "¿Qué información da?",
-      "¿Por qué es importante?",
+      "¿Qué hace que sea importante?",
       "¿Para quién es?"
     ]
   },
@@ -1623,8 +1623,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre la lectura?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué lo dices?",
+      "¿Qué le disgusta?"
     ]
   },
   {
@@ -1647,7 +1647,7 @@
     "follow_ups": [
       "¿Qué le parece la cultura?",
       "Dé un ejemplo.",
-      "¿Por qué es importante?"
+      "¿Por qué es importante para ti?"
     ]
   },
   {
@@ -1715,8 +1715,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre la cocina?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué te importa?",
+      "¿Qué es lo que no le gusta?"
     ]
   },
   {
@@ -1784,8 +1784,8 @@
     ],
     "follow_ups": [
       "¿Quién está en la escena?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Qué están haciendo las personas?",
+      "¿Cómo acaba la historia?"
     ]
   },
   {
@@ -1830,8 +1830,8 @@
     ],
     "follow_ups": [
       "¿Qué le parece el sueño?",
-      "¿Qué es importante para usted?",
-      "¿Qué hace?"
+      "¿Qué es lo más importante para usted?",
+      "¿Qué está haciendo?"
     ]
   },
   {
@@ -1852,9 +1852,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "¿Quién está en su historia?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Quién aparece en su historia?",
+      "¿Qué están haciendo las personas?",
+      "¿Cómo acaba la historia?"
     ]
   },
   {
@@ -1876,7 +1876,7 @@
     ],
     "follow_ups": [
       "¿Qué información da?",
-      "¿Por qué es importante?",
+      "¿Qué valor tiene para ti?",
       "¿Para quién es?"
     ]
   },
@@ -1899,8 +1899,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre el barrio?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Qué te hace pensar eso?",
+      "¿Qué es lo que no le gusta?"
     ]
   },
   {
@@ -1923,7 +1923,7 @@
     "follow_ups": [
       "¿Qué le parece el voluntariado?",
       "Dé un ejemplo.",
-      "¿Por qué es importante?"
+      "¿Qué hace que sea importante?"
     ]
   },
   {
@@ -1991,8 +1991,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre la lengua?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué lo dices?",
+      "¿Qué le disgusta?"
     ]
   },
   {
@@ -2060,8 +2060,8 @@
     ],
     "follow_ups": [
       "¿Quién está en la escena?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿A qué se dedican las personas?",
+      "¿Qué pasa al final?"
     ]
   },
   {
@@ -2106,8 +2106,8 @@
     ],
     "follow_ups": [
       "¿Qué le parece el futuro?",
-      "¿Qué es importante para usted?",
-      "¿Qué hace?"
+      "¿Qué valora usted más?",
+      "¿A qué se dedica?"
     ]
   },
   {
@@ -2128,9 +2128,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "¿Quién está en su historia?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Qué personajes hay en su historia?",
+      "¿A qué se dedican las personas?",
+      "¿Qué pasa al final?"
     ]
   },
   {
@@ -2152,7 +2152,7 @@
     ],
     "follow_ups": [
       "¿Qué información da?",
-      "¿Por qué es importante?",
+      "¿Qué hace que sea importante?",
       "¿Para quién es?"
     ]
   },
@@ -2175,8 +2175,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre la alimentación?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Qué valor tiene para ti?",
+      "¿Qué le disgusta?"
     ]
   },
   {
@@ -2199,7 +2199,7 @@
     "follow_ups": [
       "¿Qué le parece el deporte?",
       "Dé un ejemplo.",
-      "¿Por qué es importante?"
+      "¿Por qué te importa?"
     ]
   },
   {
@@ -2268,7 +2268,7 @@
     "follow_ups": [
       "¿Qué piensa sobre el trabajo?",
       "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Qué es lo que no le gusta?"
     ]
   },
   {
@@ -2336,8 +2336,8 @@
     ],
     "follow_ups": [
       "¿Quién está en la escena?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Qué están haciendo las personas?",
+      "¿Cómo acaba la historia?"
     ]
   },
   {
@@ -2382,8 +2382,8 @@
     ],
     "follow_ups": [
       "¿Qué le parece la vivienda?",
-      "¿Qué es importante para usted?",
-      "¿Qué hace?"
+      "¿Qué valora usted más?",
+      "¿Qué está haciendo?"
     ]
   },
   {
@@ -2404,9 +2404,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "¿Quién está en su historia?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Quién aparece en su historia?",
+      "¿A qué se dedican las personas?",
+      "¿Qué pasa al final?"
     ]
   },
   {
@@ -2428,7 +2428,7 @@
     ],
     "follow_ups": [
       "¿Qué información da?",
-      "¿Por qué es importante?",
+      "¿Qué hace que sea importante?",
       "¿Para quién es?"
     ]
   },
@@ -2451,8 +2451,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre el medio ambiente?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué lo dices?",
+      "¿Qué le disgusta?"
     ]
   },
   {
@@ -2475,7 +2475,7 @@
     "follow_ups": [
       "¿Qué le parece el tiempo?",
       "Dé un ejemplo.",
-      "¿Por qué es importante?"
+      "¿Qué hace que sea importante?"
     ]
   },
   {
@@ -2543,8 +2543,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre las vacaciones?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué te importa?",
+      "¿Qué le disgusta?"
     ]
   },
   {
@@ -2612,8 +2612,8 @@
     ],
     "follow_ups": [
       "¿Quién está en la escena?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿A qué se dedican las personas?",
+      "¿Qué pasa al final?"
     ]
   },
   {
@@ -2658,8 +2658,8 @@
     ],
     "follow_ups": [
       "¿Qué le parece las redes sociales?",
-      "¿Qué es importante para usted?",
-      "¿Qué hace?"
+      "¿Qué es lo más importante para usted?",
+      "¿Qué está haciendo?"
     ]
   },
   {
@@ -2680,9 +2680,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "¿Quién está en su historia?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Quién aparece en su historia?",
+      "¿Qué están haciendo las personas?",
+      "¿Cómo acaba la historia?"
     ]
   },
   {
@@ -2704,7 +2704,7 @@
     ],
     "follow_ups": [
       "¿Qué información da?",
-      "¿Por qué es importante?",
+      "¿Qué valor tiene para ti?",
       "¿Para quién es?"
     ]
   },
@@ -2727,8 +2727,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre el cine?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Qué te hace pensar eso?",
+      "¿Qué es lo que no le gusta?"
     ]
   },
   {
@@ -2751,7 +2751,7 @@
     "follow_ups": [
       "¿Qué le parece la televisión?",
       "Dé un ejemplo.",
-      "¿Por qué es importante?"
+      "¿Qué hace que sea importante?"
     ]
   },
   {
@@ -2819,8 +2819,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre las fiestas?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué lo dices?",
+      "¿Qué le disgusta?"
     ]
   },
   {
@@ -2888,8 +2888,8 @@
     ],
     "follow_ups": [
       "¿Quién está en la escena?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿A qué se dedican las personas?",
+      "¿Qué pasa al final?"
     ]
   },
   {
@@ -2934,8 +2934,8 @@
     ],
     "follow_ups": [
       "¿Qué le parece el tiempo libre?",
-      "¿Qué es importante para usted?",
-      "¿Qué hace?"
+      "¿Qué valora usted más?",
+      "¿A qué se dedica?"
     ]
   },
   {
@@ -2956,9 +2956,9 @@
       "Ha usado conectores como sin embargo, por eso y además."
     ],
     "follow_ups": [
-      "¿Quién está en su historia?",
-      "¿Qué hacen las personas?",
-      "¿Cómo termina?"
+      "¿Qué personajes hay en su historia?",
+      "¿Qué están haciendo las personas?",
+      "¿Cómo acaba la historia?"
     ]
   },
   {
@@ -2980,7 +2980,7 @@
     ],
     "follow_ups": [
       "¿Qué información da?",
-      "¿Por qué es importante?",
+      "¿Por qué es importante para ti?",
       "¿Para quién es?"
     ]
   },
@@ -3003,8 +3003,8 @@
     ],
     "follow_ups": [
       "¿Qué piensa sobre el estrés?",
-      "¿Por qué?",
-      "¿Qué no le gusta?"
+      "¿Por qué te importa?",
+      "¿Qué es lo que no le gusta?"
     ]
   },
   {
@@ -3027,7 +3027,7 @@
     "follow_ups": [
       "¿Qué le parece la amistad?",
       "Dé un ejemplo.",
-      "¿Por qué es importante?"
+      "¿Qué valor tiene para ti?"
     ]
   },
   {
@@ -4359,7 +4359,7 @@
     "follow_ups": [
       "¿Quiénes discuten?",
       "¿Por qué no están de acuerdo?",
-      "¿Cómo termina?"
+      "¿Cómo acaba la historia?"
     ]
   },
   {

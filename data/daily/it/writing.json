@@ -184,9 +184,9 @@
       "Registro e tono restano coerenti."
     ],
     "follow_ups": [
-      "Quali lingue sono più a rischio?",
-      "Cosa possono fare le scuole?",
-      "Quale esempio letterario rafforzerebbe la tua tesi sulla narrazione?"
+      "Quale ruolo ha la narrazione nel modo in cui interpretiamo il presente?",
+      "Quale esempio letterario rafforzerebbe la tua tesi?",
+      "Quale obiezione potresti ricevere e come risponderesti?"
     ]
   },
   {
@@ -4204,7 +4204,7 @@
     ],
     "follow_ups": [
       "Che cosa significa il film per te?",
-      "Quale esempio fai?",
+      "Quale caso illustra meglio questo punto?",
       "Come spieghi il film a un amico?"
     ]
   },
@@ -4249,7 +4249,7 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa hai imparato?",
+      "Cosa ti ha insegnato questa esperienza?",
       "Quale idea riassumi per prima?",
       "Quale idea vuoi lasciare al lettore?"
     ]
@@ -4480,7 +4480,7 @@
     ],
     "follow_ups": [
       "Che cosa significa i mezzi pubblici per te?",
-      "Quale esempio fai?",
+      "Puoi fare un esempio concreto?",
       "Come spieghi i mezzi pubblici a un amico?"
     ]
   },
@@ -4525,7 +4525,7 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa hai imparato?",
+      "Quale lezione ne ricavi?",
       "Quale idea riassumi per prima?",
       "Quale insegnamento vuoi trasmettere?"
     ]
@@ -4572,7 +4572,7 @@
     ],
     "follow_ups": [
       "Quale domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?",
+      "Qual è la tua seconda domanda?",
       "Cosa chiedi all’amico alla fine?"
     ]
   },
@@ -4756,7 +4756,7 @@
     ],
     "follow_ups": [
       "Che cosa significa l’esercizio fisico per te?",
-      "Quale esempio fai?",
+      "Quale caso illustra meglio questo punto?",
       "Come spieghi l’esercizio fisico a un amico?"
     ]
   },
@@ -4801,7 +4801,7 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa hai imparato?",
+      "Quale lezione ne ricavi?",
       "Quale idea riassumi per prima?",
       "Quale idea vuoi condividere alla fine?"
     ]
@@ -4848,7 +4848,7 @@
     ],
     "follow_ups": [
       "Quale domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?",
+      "Che altra domanda vorresti fare?",
       "Con quale domanda chiudi la conversazione?"
     ]
   },
@@ -5032,7 +5032,7 @@
     ],
     "follow_ups": [
       "Che cosa significa il tempo libero per te?",
-      "Quale esempio fai?",
+      "Quale caso illustra meglio questo punto?",
       "Come spieghi il tempo libero a un amico?"
     ]
   },
@@ -5077,7 +5077,7 @@
       "Hai iniziato e concluso il messaggio con cortesia."
     ],
     "follow_ups": [
-      "Che cosa hai imparato?",
+      "Cosa ti ha insegnato questa esperienza?",
       "Quale idea riassumi per prima?",
       "Quale scoperta vuoi condividere alla fine?"
     ]
@@ -5124,7 +5124,7 @@
     ],
     "follow_ups": [
       "Quale domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?",
+      "Qual è la tua seconda domanda?",
       "Quale episodio del passato racconti alla fine?"
     ]
   },
@@ -5196,7 +5196,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Qual è la tua seconda domanda?"
     ]
   },
   {
@@ -5219,7 +5219,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Che soluzione proponi?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -5315,7 +5315,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Che soluzione proponi?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -5388,7 +5388,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Che altra domanda vorresti fare?"
     ]
   },
   {
@@ -5411,7 +5411,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Quale rimedio suggerisci?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -5484,7 +5484,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Che altra domanda vorresti fare?"
     ]
   },
   {
@@ -5507,7 +5507,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Quale rimedio suggerisci?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -5603,7 +5603,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Che soluzione proponi?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -5676,7 +5676,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Qual è la tua seconda domanda?"
     ]
   },
   {
@@ -5699,7 +5699,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Quale rimedio suggerisci?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -5772,7 +5772,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Che altra domanda vorresti fare?"
     ]
   },
   {
@@ -5795,7 +5795,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Che soluzione proponi?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -5868,7 +5868,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Qual è la tua seconda domanda?"
     ]
   },
   {
@@ -5891,7 +5891,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Che soluzione proponi?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -5964,7 +5964,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Qual è la tua seconda domanda?"
     ]
   },
   {
@@ -5987,7 +5987,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Quale rimedio suggerisci?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -6060,7 +6060,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Che altra domanda vorresti fare?"
     ]
   },
   {
@@ -6083,7 +6083,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Che soluzione proponi?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -6156,7 +6156,7 @@
     "follow_ups": [
       "Quale aspetto del tuo punto di vista spieghi all’amico?",
       "Quale prima domanda fai all’amico?",
-      "Quale seconda domanda aggiungi?"
+      "Qual è la tua seconda domanda?"
     ]
   },
   {
@@ -6179,7 +6179,7 @@
     ],
     "follow_ups": [
       "Quale problema descrivi per primo?",
-      "Quale soluzione proponi?",
+      "Che soluzione proponi?",
       "Quale esempio concreto aggiungi?"
     ]
   },
@@ -6249,7 +6249,7 @@
     ],
     "follow_ups": [
       "Cosa è successo nella tua esperienza con gli studi universitari?",
-      "Che cosa hai imparato?",
+      "Quale lezione ne ricavi?",
       "Quale dettaglio racconti per primo?"
     ]
   },
@@ -6319,7 +6319,7 @@
     "follow_ups": [
       "Qual è la causa principale?",
       "Quale conseguenza spieghi?",
-      "Quale esempio fai?"
+      "Puoi fare un esempio concreto?"
     ]
   },
   {
@@ -6525,7 +6525,7 @@
     ],
     "follow_ups": [
       "Cosa è successo nella tua esperienza con i media?",
-      "Che cosa hai imparato?",
+      "Cosa ti ha insegnato questa esperienza?",
       "Quale dettaglio racconti per primo?"
     ]
   },
@@ -6595,7 +6595,7 @@
     "follow_ups": [
       "Qual è la causa principale?",
       "Quale conseguenza spieghi?",
-      "Quale esempio fai?"
+      "Quale caso illustra meglio questo punto?"
     ]
   },
   {
@@ -6801,7 +6801,7 @@
     ],
     "follow_ups": [
       "Cosa è successo nella tua esperienza con la campagna?",
-      "Che cosa hai imparato?",
+      "Cosa ti ha insegnato questa esperienza?",
       "Quale dettaglio racconti per primo?"
     ]
   },
@@ -6871,7 +6871,7 @@
     "follow_ups": [
       "Qual è la causa principale?",
       "Quale conseguenza spieghi?",
-      "Quale esempio fai?"
+      "Puoi fare un esempio concreto?"
     ]
   },
   {
@@ -7077,7 +7077,7 @@
     ],
     "follow_ups": [
       "Cosa è successo nella tua esperienza con il clima?",
-      "Che cosa hai imparato?",
+      "Quale lezione ne ricavi?",
       "Quale dettaglio racconti per primo?"
     ]
   },
@@ -7147,7 +7147,7 @@
     "follow_ups": [
       "Qual è la causa principale?",
       "Quale conseguenza spieghi?",
-      "Quale esempio fai?"
+      "Puoi fare un esempio concreto?"
     ]
   },
   {
@@ -7307,7 +7307,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
+      "Quale tesi sostieni?",
       "Quale antitesi consideri?",
       "Quale sintesi personale proponi?"
     ]
@@ -7403,9 +7403,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Quale tesi sostieni?",
+      "Quale antitesi prendi in esame?",
+      "Qual è la tua sintesi personale?"
     ]
   },
   {
@@ -7427,7 +7427,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale problema segnali all’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -7499,9 +7499,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Qual è la tua tesi principale?",
+      "Quale posizione contraria valuti?",
+      "Come sintetizzi la tua posizione?"
     ]
   },
   {
@@ -7523,7 +7523,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale difficoltà porti all’attenzione dell’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -7595,9 +7595,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Qual è la tua tesi principale?",
+      "Quale antitesi prendi in esame?",
+      "Qual è la tua sintesi personale?"
     ]
   },
   {
@@ -7619,7 +7619,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale problema segnali all’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -7691,9 +7691,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Quale tesi sostieni?",
+      "Quale antitesi prendi in esame?",
+      "Qual è la tua sintesi personale?"
     ]
   },
   {
@@ -7715,7 +7715,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale problema segnali all’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -7787,9 +7787,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Qual è la tua tesi principale?",
+      "Quale posizione contraria valuti?",
+      "Come sintetizzi la tua posizione?"
     ]
   },
   {
@@ -7811,7 +7811,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale difficoltà porti all’attenzione dell’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -7883,9 +7883,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Quale tesi sostieni?",
+      "Quale posizione contraria valuti?",
+      "Come sintetizzi la tua posizione?"
     ]
   },
   {
@@ -7907,7 +7907,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale difficoltà porti all’attenzione dell’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -7979,9 +7979,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Quale tesi sostieni?",
+      "Quale antitesi prendi in esame?",
+      "Qual è la tua sintesi personale?"
     ]
   },
   {
@@ -8003,7 +8003,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale problema segnali all’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -8075,9 +8075,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Qual è la tua tesi principale?",
+      "Quale posizione contraria valuti?",
+      "Come sintetizzi la tua posizione?"
     ]
   },
   {
@@ -8099,7 +8099,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale difficoltà porti all’attenzione dell’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -8171,9 +8171,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Quale tesi sostieni?",
+      "Quale antitesi prendi in esame?",
+      "Qual è la tua sintesi personale?"
     ]
   },
   {
@@ -8195,7 +8195,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale problema segnali all’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -8267,9 +8267,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Quale tesi sostieni?",
+      "Quale antitesi prendi in esame?",
+      "Qual è la tua sintesi personale?"
     ]
   },
   {
@@ -8291,7 +8291,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale problema segnali all’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]
@@ -8363,9 +8363,9 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale tesi presenti?",
-      "Quale antitesi consideri?",
-      "Quale sintesi personale proponi?"
+      "Qual è la tua tesi principale?",
+      "Quale posizione contraria valuti?",
+      "Come sintetizzi la tua posizione?"
     ]
   },
   {
@@ -8387,7 +8387,7 @@
       "Hai usato connettivi come tuttavia, quindi e inoltre."
     ],
     "follow_ups": [
-      "Quale problema presenti all’amministratore?",
+      "Quale difficoltà porti all’attenzione dell’amministratore?",
       "Quale misura proponi?",
       "Come giustifichi la misura?"
     ]

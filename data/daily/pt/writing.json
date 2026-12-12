@@ -398,7 +398,7 @@
     "follow_ups": [
       "Que detalhes vai incluir?",
       "Que detalhe vai incluir?",
-      "Porque é importante?"
+      "Porque é importante para si?"
     ]
   },
   {
@@ -1002,8 +1002,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a saúde?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que é mais importante para si?",
+      "A que se dedica?"
     ]
   },
   {
@@ -1025,8 +1025,8 @@
     ],
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -1048,7 +1048,7 @@
     ],
     "follow_ups": [
       "Que informação dá?",
-      "Porque é importante?",
+      "Que importância tem para si?",
       "Para quem é?"
     ]
   },
@@ -1071,8 +1071,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a família?",
-      "Porquê?",
-      "O que não gosta?"
+      "O que o leva a pensar isso?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -1095,7 +1095,7 @@
     "follow_ups": [
       "O que pensa sobre os amigos?",
       "Dê um exemplo.",
-      "Porque é importante?"
+      "O que a torna importante?"
     ]
   },
   {
@@ -1118,7 +1118,7 @@
     "follow_ups": [
       "O que faz primeiro?",
       "O que faz depois?",
-      "O que precisa?"
+      "O que lhe faz falta?"
     ]
   },
   {
@@ -1163,8 +1163,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a formação?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque é que diz isso?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -1232,8 +1232,8 @@
     ],
     "follow_ups": [
       "Quem está na cena?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -1278,8 +1278,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a aldeia?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que valoriza mais?",
+      "O que está a fazer?"
     ]
   },
   {
@@ -1301,8 +1301,8 @@
     ],
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -1324,7 +1324,7 @@
     ],
     "follow_ups": [
       "Que informação dá?",
-      "Porque é importante?",
+      "O que a torna importante?",
       "Para quem é?"
     ]
   },
@@ -1347,8 +1347,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre o clima?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque lhe importa?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -1371,7 +1371,7 @@
     "follow_ups": [
       "O que pensa sobre as viagens?",
       "Dê um exemplo.",
-      "Porque é importante?"
+      "Que importância tem para si?"
     ]
   },
   {
@@ -1394,7 +1394,7 @@
     "follow_ups": [
       "O que faz primeiro?",
       "O que faz depois?",
-      "O que precisa?"
+      "De que precisa?"
     ]
   },
   {
@@ -1439,8 +1439,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre os transportes?",
-      "Porquê?",
-      "O que não gosta?"
+      "O que o leva a pensar isso?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -1508,8 +1508,8 @@
     ],
     "follow_ups": [
       "Quem está na cena?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -1554,8 +1554,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a música?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que valoriza mais?",
+      "O que está a fazer?"
     ]
   },
   {
@@ -1577,8 +1577,8 @@
     ],
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -1600,7 +1600,7 @@
     ],
     "follow_ups": [
       "Que informação dá?",
-      "Porque é importante?",
+      "O que a torna importante?",
       "Para quem é?"
     ]
   },
@@ -1623,8 +1623,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a leitura?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque é que diz isso?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -1647,7 +1647,7 @@
     "follow_ups": [
       "O que pensa sobre a cultura?",
       "Dê um exemplo.",
-      "Porque é importante?"
+      "O que a torna importante?"
     ]
   },
   {
@@ -1670,7 +1670,7 @@
     "follow_ups": [
       "O que faz primeiro?",
       "O que faz depois?",
-      "O que precisa?"
+      "De que precisa?"
     ]
   },
   {
@@ -1715,8 +1715,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a cozinha?",
-      "Porquê?",
-      "O que não gosta?"
+      "Que importância tem para si?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -1784,8 +1784,8 @@
     ],
     "follow_ups": [
       "Quem está na cena?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -1830,8 +1830,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre o sono?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que é mais importante para si?",
+      "A que se dedica?"
     ]
   },
   {
@@ -1853,8 +1853,8 @@
     ],
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -1876,7 +1876,7 @@
     ],
     "follow_ups": [
       "Que informação dá?",
-      "Porque é importante?",
+      "Porque lhe importa?",
       "Para quem é?"
     ]
   },
@@ -1899,8 +1899,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre o bairro?",
-      "Porquê?",
-      "O que não gosta?"
+      "O que o leva a pensar isso?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -1923,7 +1923,7 @@
     "follow_ups": [
       "O que pensa sobre o voluntariado?",
       "Dê um exemplo.",
-      "Porque é importante?"
+      "O que a torna importante?"
     ]
   },
   {
@@ -1946,7 +1946,7 @@
     "follow_ups": [
       "O que faz primeiro?",
       "O que faz depois?",
-      "O que precisa?"
+      "O que lhe faz falta?"
     ]
   },
   {
@@ -1991,8 +1991,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a língua?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque é que diz isso?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -2060,8 +2060,8 @@
     ],
     "follow_ups": [
       "Quem está na cena?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -2106,8 +2106,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre o futuro?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que valoriza mais?",
+      "O que está a fazer?"
     ]
   },
   {
@@ -2129,8 +2129,8 @@
     ],
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -2152,7 +2152,7 @@
     ],
     "follow_ups": [
       "Que informação dá?",
-      "Porque é importante?",
+      "Porque lhe importa?",
       "Para quem é?"
     ]
   },
@@ -2175,8 +2175,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a alimentação?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque é importante para si?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -2199,7 +2199,7 @@
     "follow_ups": [
       "O que pensa sobre o desporto?",
       "Dê um exemplo.",
-      "Porque é importante?"
+      "Que importância tem para si?"
     ]
   },
   {
@@ -2222,7 +2222,7 @@
     "follow_ups": [
       "O que faz primeiro?",
       "O que faz depois?",
-      "O que precisa?"
+      "De que precisa?"
     ]
   },
   {
@@ -2268,7 +2268,7 @@
     "follow_ups": [
       "O que pensa sobre o trabalho?",
       "Porquê?",
-      "O que não gosta?"
+      "O que é que não gosta?"
     ]
   },
   {
@@ -2336,8 +2336,8 @@
     ],
     "follow_ups": [
       "Quem está na cena?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -2382,8 +2382,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre a habitação?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que valoriza mais?",
+      "O que está a fazer?"
     ]
   },
   {
@@ -2405,8 +2405,8 @@
     ],
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -2428,7 +2428,7 @@
     ],
     "follow_ups": [
       "Que informação dá?",
-      "Porque é importante?",
+      "O que a torna importante?",
       "Para quem é?"
     ]
   },
@@ -2451,8 +2451,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre o ambiente?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque é que diz isso?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -2475,7 +2475,7 @@
     "follow_ups": [
       "O que pensa sobre o tempo?",
       "Dê um exemplo.",
-      "Porque é importante?"
+      "O que a torna importante?"
     ]
   },
   {
@@ -2498,7 +2498,7 @@
     "follow_ups": [
       "O que faz primeiro?",
       "O que faz depois?",
-      "O que precisa?"
+      "De que precisa?"
     ]
   },
   {
@@ -2543,8 +2543,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre as férias?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque lhe importa?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -2612,8 +2612,8 @@
     ],
     "follow_ups": [
       "Quem está na cena?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -2658,8 +2658,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre as redes sociais?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que é mais importante para si?",
+      "A que se dedica?"
     ]
   },
   {
@@ -2681,8 +2681,8 @@
     ],
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -2704,7 +2704,7 @@
     ],
     "follow_ups": [
       "Que informação dá?",
-      "Porque é importante?",
+      "Que importância tem para si?",
       "Para quem é?"
     ]
   },
@@ -2727,8 +2727,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre o cinema?",
-      "Porquê?",
-      "O que não gosta?"
+      "O que o leva a pensar isso?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -2751,7 +2751,7 @@
     "follow_ups": [
       "O que pensa sobre a televisão?",
       "Dê um exemplo.",
-      "Porque é importante?"
+      "O que a torna importante?"
     ]
   },
   {
@@ -2774,7 +2774,7 @@
     "follow_ups": [
       "O que faz primeiro?",
       "O que faz depois?",
-      "O que precisa?"
+      "O que lhe faz falta?"
     ]
   },
   {
@@ -2819,8 +2819,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre as festas?",
-      "Porquê?",
-      "O que não gosta?"
+      "Porque é que diz isso?",
+      "O que a incomoda?"
     ]
   },
   {
@@ -2888,8 +2888,8 @@
     ],
     "follow_ups": [
       "Quem está na cena?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "A que se dedicam as pessoas?",
+      "O que acontece no fim?"
     ]
   },
   {
@@ -2934,8 +2934,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre o tempo livre?",
-      "O que é importante para si?",
-      "O que faz?"
+      "O que valoriza mais?",
+      "A que se dedica?"
     ]
   },
   {
@@ -2957,8 +2957,8 @@
     ],
     "follow_ups": [
       "Quem está na sua história?",
-      "O que fazem as pessoas?",
-      "Como termina?"
+      "O que estão a fazer as pessoas?",
+      "Como acaba a história?"
     ]
   },
   {
@@ -3003,8 +3003,8 @@
     ],
     "follow_ups": [
       "O que pensa sobre o stress?",
-      "Porquê?",
-      "O que não gosta?"
+      "Que importância tem para si?",
+      "O que é que não gosta?"
     ]
   },
   {
@@ -3027,7 +3027,7 @@
     "follow_ups": [
       "O que pensa sobre a amizade?",
       "Dê um exemplo.",
-      "Porque é importante?"
+      "Porque lhe importa?"
     ]
   },
   {
@@ -3050,7 +3050,7 @@
     "follow_ups": [
       "O que faz primeiro?",
       "O que faz depois?",
-      "O que precisa?"
+      "O que lhe faz falta?"
     ]
   },
   {
@@ -3434,7 +3434,7 @@
     "follow_ups": [
       "Por onde vai começar a descrição?",
       "Que detalhe vai incluir?",
-      "Porque é importante?"
+      "O que a torna importante?"
     ]
   },
   {
