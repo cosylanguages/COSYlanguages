@@ -6696,7 +6696,7 @@
   },
   {
     "id": "fr:writing:b1e1",
-    "prompt": "Rédigez un essai sur la vie professionnelle. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "Rédigez un essai sur l'équilibre entre vie professionnelle et vie personnelle. Présentez deux points de vue et donnez votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6720,7 +6720,7 @@
   },
   {
     "id": "fr:writing:b1e2",
-    "prompt": "Écrivez un courriel à un ami au sujet des études supérieures. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami qui hésite à faire des études supérieures. Donnez votre point de vue et posez-lui deux questions.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6744,7 +6744,7 @@
   },
   {
     "id": "fr:writing:b1e3",
-    "prompt": "Écrivez un article sur la santé au quotidien. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur les habitudes simples qui améliorent la santé au quotidien. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6785,14 +6785,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel documentaire ou roman sur l’alimentation analysez-vous ?",
-      "Quel message ce film sur l’alimentation défend-il ?",
-      "Comment ce film présente-t-il l’alimentation ?"
+      "Quel livre, film ou émission sur l'alimentation analysez-vous ?",
+      "Quel message ce document défend-il ?",
+      "Comment ce document présente-t-il l'alimentation ?"
     ]
   },
   {
     "id": "fr:writing:b1e5",
-    "prompt": "Rédigez un essai sur le sport et la santé. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "Rédigez un essai sur la place du sport dans la vie quotidienne. Présentez deux points de vue et donnez votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6816,7 +6816,7 @@
   },
   {
     "id": "fr:writing:b1e6",
-    "prompt": "Écrivez un courriel à un ami au sujet des voyages. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour lui parler d'un voyage qui vous a marqué. Expliquez votre point de vue et posez deux questions.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6840,7 +6840,7 @@
   },
   {
     "id": "fr:writing:b1e7",
-    "prompt": "Écrivez un article sur le tourisme. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur le tourisme dans votre région. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6912,7 +6912,7 @@
   },
   {
     "id": "fr:writing:b1e10",
-    "prompt": "Écrivez un courriel à un ami au sujet des transports. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami au sujet des transports en commun. Expliquez votre point de vue et posez deux questions.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6936,7 +6936,7 @@
   },
   {
     "id": "fr:writing:b1e11",
-    "prompt": "Écrivez un article sur la technologie. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur l'usage du téléphone portable au quotidien. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7032,7 +7032,7 @@
   },
   {
     "id": "fr:writing:b1e15",
-    "prompt": "Écrivez un article sur la culture. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur l'accès à la culture dans votre ville. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7080,7 +7080,7 @@
   },
   {
     "id": "fr:writing:b1e17",
-    "prompt": "Rédigez un essai sur le cinéma. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "Rédigez un essai sur l'avenir du cinéma. Présentez deux points de vue et donnez votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7104,7 +7104,7 @@
   },
   {
     "id": "fr:writing:b1e18",
-    "prompt": "Écrivez un courriel à un ami au sujet de la lecture. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami pour lui recommander un livre. Expliquez votre point de vue et posez deux questions.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7128,7 +7128,7 @@
   },
   {
     "id": "fr:writing:b1e19",
-    "prompt": "Écrivez un article sur les loisirs. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur l'importance des loisirs. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7200,7 +7200,7 @@
   },
   {
     "id": "fr:writing:b1e22",
-    "prompt": "Écrivez un courriel à un ami au sujet de la famille. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami au sujet de votre famille. Expliquez votre point de vue et posez deux questions.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7224,7 +7224,7 @@
   },
   {
     "id": "fr:writing:b1e23",
-    "prompt": "Écrivez un article sur les amis. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur l'amitié. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7241,9 +7241,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel enjeu de l’amitié décrivez-vous ?",
-      "Quelle solution proposez-vous pour l’amitié ?",
-      "Qui devrait appliquer cette solution amicale ?"
+      "Quel enjeu de l'amitié décrivez-vous ?",
+      "Quelle solution proposez-vous pour l'amitié ?",
+      "Quel exemple illustre cette solution ?"
     ]
   },
   {
@@ -7272,7 +7272,7 @@
   },
   {
     "id": "fr:writing:b1e25",
-    "prompt": "Rédigez un essai sur la ville. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "Rédigez un essai sur la vie en ville. Présentez deux points de vue et donnez votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7296,7 +7296,7 @@
   },
   {
     "id": "fr:writing:b1e26",
-    "prompt": "Écrivez un courriel à un ami au sujet de la campagne. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami au sujet de la vie à la campagne. Expliquez votre point de vue et posez deux questions.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7320,7 +7320,7 @@
   },
   {
     "id": "fr:writing:b1e27",
-    "prompt": "Écrivez un article sur l'argent. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur la gestion de l'argent au quotidien. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7368,7 +7368,7 @@
   },
   {
     "id": "fr:writing:b1e29",
-    "prompt": "Rédigez un essai sur le chômage. Présentez deux points de vue et donnez votre opinion.",
+    "prompt": "Rédigez un essai sur le chômage des jeunes. Présentez deux points de vue et donnez votre opinion.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7392,7 +7392,7 @@
   },
   {
     "id": "fr:writing:b1e30",
-    "prompt": "Écrivez un courriel à un ami au sujet de la formation. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami au sujet de la formation continue. Expliquez votre point de vue et posez deux questions.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7416,7 +7416,7 @@
   },
   {
     "id": "fr:writing:b1e31",
-    "prompt": "Écrivez un article sur l'école. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur les changements souhaitables à l'école. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7488,7 +7488,7 @@
   },
   {
     "id": "fr:writing:b1e34",
-    "prompt": "Écrivez un courriel à un ami au sujet de la diversité. Expliquez votre point de vue et posez deux questions.",
+    "prompt": "Écrivez un courriel à un ami au sujet de la diversité culturelle. Expliquez votre point de vue et posez deux questions.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7505,14 +7505,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est votre point de vue sur la diversité ?",
-      "Quelle question posez-vous sur l’école ?",
-      "Quelle question posez-vous sur le quartier ?"
+      "Quel est votre point de vue sur la diversité culturelle ?",
+      "Quelle question posez-vous sur les traditions ?",
+      "Quelle question posez-vous sur la vie de quartier ?"
     ]
   },
   {
     "id": "fr:writing:b1e35",
-    "prompt": "Écrivez un article sur les traditions. Expliquez les enjeux et proposez une solution.",
+    "prompt": "Écrivez un article sur les traditions de votre région. Expliquez les enjeux et proposez une solution.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -7582,7 +7582,7 @@
   },
   {
     "id": "fr:writing:b1g3",
-    "prompt": "Rédigez un texte informatif sur la santé au quotidien pour les habitants de votre quartier. Donnez les informations essentielles.",
+    "prompt": "Rédigez un texte informatif sur les gestes simples qui améliorent la santé au quotidien. Donnez les informations essentielles.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7605,7 +7605,7 @@
   },
   {
     "id": "fr:writing:b1g4",
-    "prompt": "Écrivez un texte pour convaincre vos voisins de s'intéresser à l'alimentation. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Écrivez un texte pour convaincre vos voisins de mieux manger. Donnez trois raisons et répondez à une objection.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7628,7 +7628,7 @@
   },
   {
     "id": "fr:writing:b1g5",
-    "prompt": "Expliquez les causes et les conséquences du sport et la santé. Donnez un exemple.",
+    "prompt": "Expliquez les effets du sport sur la santé. Donnez un exemple.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7651,7 +7651,7 @@
   },
   {
     "id": "fr:writing:b1g6",
-    "prompt": "Rédigez un guide pratique pour mieux gérer les voyages. Utilisez des étapes claires.",
+    "prompt": "Rédigez un guide pratique pour préparer un voyage. Utilisez des étapes claires.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7674,7 +7674,7 @@
   },
   {
     "id": "fr:writing:b1g7",
-    "prompt": "Résumez en quelques phrases les arguments pour et contre le tourisme.",
+    "prompt": "Résumez les arguments pour et contre le tourisme dans votre région.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7697,7 +7697,7 @@
   },
   {
     "id": "fr:writing:b1g8",
-    "prompt": "Rédigez une critique sur l'environnement. Évaluez ses points forts et ses limites.",
+    "prompt": "Rédigez une critique d'un livre ou d'un film sur l'environnement. Évaluez ses points forts et ses limites.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7743,7 +7743,7 @@
   },
   {
     "id": "fr:writing:b1g10",
-    "prompt": "Écrivez un message formel au sujet des transports. Présentez votre demande et justifiez-la.",
+    "prompt": "Écrivez un message formel à la mairie pour demander une amélioration des transports. Présentez votre demande et justifiez-la.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7761,7 +7761,7 @@
     "follow_ups": [
       "Quelle demande faites-vous sur les transports ?",
       "Pourquoi cette demande est-elle nécessaire ?",
-      "Quand attendez-vous une réponse sur les transports ?"
+      "Quand attendez-vous une réponse de la mairie ?"
     ]
   },
   {
@@ -7858,7 +7858,7 @@
   },
   {
     "id": "fr:writing:b1g15",
-    "prompt": "Rédigez un texte informatif sur la culture pour les habitants de votre quartier. Donnez les informations essentielles.",
+    "prompt": "Rédigez un texte informatif sur les lieux culturels de votre quartier. Donnez les informations essentielles.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7881,7 +7881,7 @@
   },
   {
     "id": "fr:writing:b1g16",
-    "prompt": "Écrivez un texte pour convaincre vos voisins de s'intéresser à la musique. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Écrivez un texte pour convaincre vos voisins de découvrir un genre musical. Donnez trois raisons et répondez à une objection.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7904,7 +7904,7 @@
   },
   {
     "id": "fr:writing:b1g17",
-    "prompt": "Expliquez les causes et les conséquences du cinéma. Donnez un exemple.",
+    "prompt": "Expliquez pourquoi le cinéma attire encore autant de spectateurs. Donnez un exemple.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7927,7 +7927,7 @@
   },
   {
     "id": "fr:writing:b1g18",
-    "prompt": "Rédigez un guide pratique pour mieux gérer la lecture. Utilisez des étapes claires.",
+    "prompt": "Rédigez un guide pratique pour prendre l'habitude de lire. Utilisez des étapes claires.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7950,7 +7950,7 @@
   },
   {
     "id": "fr:writing:b1g19",
-    "prompt": "Résumez en quelques phrases les arguments pour et contre les loisirs.",
+    "prompt": "Résumez les arguments pour et contre les activités de loisir organisées.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7973,7 +7973,7 @@
   },
   {
     "id": "fr:writing:b1g20",
-    "prompt": "Rédigez une critique sur le bénévolat. Évaluez ses points forts et ses limites.",
+    "prompt": "Rédigez une critique d'un projet bénévole. Évaluez ses points forts et ses limites.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8019,7 +8019,7 @@
   },
   {
     "id": "fr:writing:b1g22",
-    "prompt": "Écrivez un message formel au sujet de la famille. Présentez votre demande et justifiez-la.",
+    "prompt": "Écrivez un message formel à un centre social pour proposer une activité familiale. Présentez votre demande et justifiez-la.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8035,14 +8035,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle demande faites-vous au sujet de la famille ?",
-      "Pourquoi cette demande familiale est-elle nécessaire ?",
-      "Quand attendez-vous une réponse sur la famille ?"
+      "Quelle demande faites-vous au centre social ?",
+      "Pourquoi cette activité familiale est-elle nécessaire ?",
+      "Quand attendez-vous une réponse du centre ?"
     ]
   },
   {
     "id": "fr:writing:b1g23",
-    "prompt": "Écrivez une courte scène où deux personnes discutent des amis sans se mettre d'accord.",
+    "prompt": "Écrivez une courte scène où deux amis discutent sans se mettre d'accord.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8088,7 +8088,7 @@
   },
   {
     "id": "fr:writing:b1g25",
-    "prompt": "Décrivez l'évolution de la ville dans votre pays. Qu'est-ce qui a changé, et pourquoi ?",
+    "prompt": "Décrivez l'évolution de votre ville. Qu'est-ce qui a changé, et pourquoi ?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8134,7 +8134,7 @@
   },
   {
     "id": "fr:writing:b1g27",
-    "prompt": "Rédigez un texte informatif sur l'argent pour les habitants de votre quartier. Donnez les informations essentielles.",
+    "prompt": "Rédigez un texte informatif sur la gestion de l'argent pour les jeunes. Donnez les informations essentielles.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8157,7 +8157,7 @@
   },
   {
     "id": "fr:writing:b1g28",
-    "prompt": "Écrivez un texte pour convaincre vos voisins de s'intéresser au travail. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Écrivez un texte pour convaincre vos voisins de découvrir un métier. Donnez trois raisons et répondez à une objection.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8180,7 +8180,7 @@
   },
   {
     "id": "fr:writing:b1g29",
-    "prompt": "Expliquez les causes et les conséquences du chômage. Donnez un exemple.",
+    "prompt": "Expliquez les causes et les conséquences du chômage des jeunes. Donnez un exemple.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8203,7 +8203,7 @@
   },
   {
     "id": "fr:writing:b1g30",
-    "prompt": "Rédigez un guide pratique pour mieux gérer la formation. Utilisez des étapes claires.",
+    "prompt": "Rédigez un guide pratique pour choisir une formation. Utilisez des étapes claires.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8226,7 +8226,7 @@
   },
   {
     "id": "fr:writing:b1g31",
-    "prompt": "Résumez en quelques phrases les arguments pour et contre l'école.",
+    "prompt": "Résumez les arguments pour et contre les devoirs à la maison.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8242,14 +8242,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel est le principal argument pour l’école ?",
-      "Quel est le principal argument contre l’école ?",
-      "Quelle conclusion tirez-vous sur l’école ?"
+      "Quel est le principal argument pour les devoirs ?",
+      "Quel est le principal argument contre les devoirs ?",
+      "Quelle conclusion tirez-vous sur les devoirs ?"
     ]
   },
   {
     "id": "fr:writing:b1g32",
-    "prompt": "Rédigez une critique sur les langues. Évaluez ses points forts et ses limites.",
+    "prompt": "Rédigez une critique d'une méthode d'apprentissage des langues. Évaluez ses points forts et ses limites.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8295,7 +8295,7 @@
   },
   {
     "id": "fr:writing:b1g34",
-    "prompt": "Écrivez un message formel au sujet de la diversité. Présentez votre demande et justifiez-la.",
+    "prompt": "Écrivez un message formel à la mairie pour proposer une action en faveur de la diversité. Présentez votre demande et justifiez-la.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8313,7 +8313,7 @@
     "follow_ups": [
       "Quelle demande faites-vous au sujet de la diversité ?",
       "Pourquoi cette demande sur la diversité est-elle nécessaire ?",
-      "Quand attendez-vous une réponse sur la diversité ?"
+      "Quand attendez-vous une réponse de la mairie ?"
     ]
   },
   {
@@ -8364,7 +8364,7 @@
   },
   {
     "id": "fr:writing:b1g37",
-    "prompt": "Décrivez l'évolution de la gastronomie dans votre pays. Qu'est-ce qui a changé, et pourquoi ?",
+    "prompt": "Décrivez l'évolution de la gastronomie dans votre région. Qu'est-ce qui a changé, et pourquoi ?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8410,7 +8410,7 @@
   },
   {
     "id": "fr:writing:b1g39",
-    "prompt": "Rédigez un texte informatif sur l'énergie pour les habitants de votre quartier. Donnez les informations essentielles.",
+    "prompt": "Rédigez un texte informatif sur les économies d'énergie à la maison. Donnez les informations essentielles.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8433,7 +8433,7 @@
   },
   {
     "id": "fr:writing:b1g40",
-    "prompt": "Écrivez un texte pour convaincre vos voisins de s'intéresser à la pollution. Donnez trois raisons et répondez à une objection.",
+    "prompt": "Écrivez un texte pour convaincre vos voisins de réduire la pollution. Donnez trois raisons et répondez à une objection.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8456,7 +8456,7 @@
   },
   {
     "id": "fr:writing:b1g41",
-    "prompt": "Expliquez les causes et les conséquences de la mobilité. Donnez un exemple.",
+    "prompt": "Expliquez les causes et les conséquences de la mobilité en ville. Donnez un exemple.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8479,7 +8479,7 @@
   },
   {
     "id": "fr:writing:b1g42",
-    "prompt": "Rédigez un guide pratique pour mieux gérer le numérique. Utilisez des étapes claires.",
+    "prompt": "Rédigez un guide pratique pour mieux gérer le temps passé devant les écrans. Utilisez des étapes claires.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8502,7 +8502,7 @@
   },
   {
     "id": "fr:writing:b1g43",
-    "prompt": "Résumez en quelques phrases les arguments pour et contre la publicité.",
+    "prompt": "Résumez les arguments pour et contre la publicité.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8525,7 +8525,7 @@
   },
   {
     "id": "fr:writing:b1g44",
-    "prompt": "Rédigez une critique sur la consommation. Évaluez ses points forts et ses limites.",
+    "prompt": "Rédigez une critique sur la consommation responsable. Évaluez ses points forts et ses limites.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8571,7 +8571,7 @@
   },
   {
     "id": "fr:writing:b1g46",
-    "prompt": "Écrivez un message formel au sujet du sommeil. Présentez votre demande et justifiez-la.",
+    "prompt": "Écrivez un message formel à un centre de santé pour proposer une campagne sur le sommeil. Présentez votre demande et justifiez-la.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -8587,9 +8587,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle demande faites-vous au sujet du sommeil ?",
-      "Pourquoi cette demande sur le sommeil est-elle nécessaire ?",
-      "Quand attendez-vous une réponse sur le sommeil ?"
+      "Quelle demande faites-vous au centre de santé ?",
+      "Pourquoi cette campagne sur le sommeil est-elle nécessaire ?",
+      "Quand attendez-vous une réponse du centre ?"
     ]
   },
   {
