@@ -2030,7 +2030,7 @@
   },
   {
     "id": "it:speaking:s15",
-    "prompt": "Parla del tuo migliore amico. Come si chiama, quanti anni ha e cosa fate insieme?",
+    "prompt": "Racconta di una persona con cui passi molto tempo. Come vi siete conosciuti e cosa vi piace fare insieme?",
     "level": "A1",
     "curated": true,
     "track": "general",
