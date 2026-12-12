@@ -910,7 +910,7 @@
   },
   {
     "id": "fr:speaking:g12",
-    "prompt": "Présentez un petit projet qui améliorerait votre quartier. Qu'est-ce que c'est ? À qui cela sert-il ? Combien cela coûte-t-il ?",
+    "prompt": "Présentez une innovation sociale qui pourrait transformer les rapports de voisinage. Quels effets pervers faut-il anticiper ?",
     "topic": "Présenter une proposition",
     "level": "C1",
     "curated": true,
@@ -920,9 +920,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Comment convaincriez-vous un voisin sceptique ?",
-      "Quelle hypothèse sur le quartier façonne votre projet ?",
-      "Que remarquerait un habitant qui n’aime pas ce projet ?"
+      "Quelle innovation présentez-vous ?",
+      "Quel effet pervers faut-il anticiper ?",
+      "Comment mesurer son effet ?"
     ]
   },
   {
@@ -8030,7 +8030,7 @@
   },
   {
     "id": "fr:speaking:c1e1",
-    "prompt": "Dans quelle mesure les transformations de la vie professionnelle révèlent-elles les tensions de nos sociétés ? Appuyez-vous sur des exemples précis.",
+    "prompt": "La notion de progrès est-elle encore utile pour penser nos sociétés ? Analysez ses usages et ses limites.",
     "topic": "la vie professionnelle",
     "level": "C1",
     "curated": true,
@@ -8041,14 +8041,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelle tension sociale la vie professionnelle révèle-t-elle ?",
-      "Quel exemple illustre cette tension autour de la vie professionnelle ?",
-      "Comment cette tension sur la vie professionnelle pourrait-elle être apaisée ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e2",
-    "prompt": "Évaluez les arguments pour et contre la sélection à l'entrée des études supérieures, puis défendez une position personnelle.",
+    "prompt": "Faut-il distinguer l'innovation technique du progrès social ? Défendez une position nuancée.",
     "topic": "les études supérieures",
     "level": "C1",
     "curated": true,
@@ -8059,14 +8059,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quel argument pour les études supérieures retenez-vous ?",
-      "Quel argument contre les études supérieures retenez-vous ?",
-      "Quelle position personnelle défendez-vous sur les études supérieures ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e3",
-    "prompt": "Quelles contradictions internes traverse notre rapport quotidien à la santé ? Analysez-les à partir d'exemples concrets.",
+    "prompt": "L'égalité formelle suffit-elle à produire la justice sociale ? Appuyez-vous sur des exemples.",
     "topic": "la santé au quotidien",
     "level": "C1",
     "curated": true,
@@ -8077,14 +8077,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelle contradiction interne la santé au quotidien révèle-t-elle ?",
-      "Qui est le plus touché par cette contradiction dans la santé au quotidien ?",
-      "Comment résoudre cette contradiction de la santé au quotidien sans simplifier ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e4",
-    "prompt": "Comment articuleriez-vous les dimensions individuelles et collectives de l'alimentation dans les politiques publiques ?",
+    "prompt": "La liberté d'expression doit-elle avoir des limites ? Discutez les critères possibles.",
     "topic": "l'alimentation",
     "level": "C1",
     "curated": true,
@@ -8095,14 +8095,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle dimension individuelle de l’alimentation décrivez-vous ?",
-      "Quelle dimension collective de l’alimentation décrivez-vous ?",
-      "Comment articuler ces deux dimensions de l’alimentation ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e5",
-    "prompt": "À quelles conditions le sport pourrait-il devenir un véritable levier de santé publique ?",
+    "prompt": "Le mérite est-il une notion juste ou une fiction nécessaire ?",
     "topic": "le sport et la santé",
     "level": "C1",
     "curated": true,
@@ -8113,14 +8113,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelles conditions feraient du sport une priorité de santé publique ?",
-      "Qui devrait porter ce changement ?",
-      "Quel obstacle faudrait-il surmonter ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e6",
-    "prompt": "Dans quelle mesure nos façons de voyager révèlent-elles les tensions de nos sociétés ?",
+    "prompt": "La souveraineté nationale a-t-elle encore un sens à l'ère numérique ?",
     "topic": "les voyages",
     "level": "C1",
     "curated": true,
@@ -8131,14 +8131,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle tension sociale les voyages révèle-t-elle ?",
-      "Quel exemple illustre cette tension autour des voyages ?",
-      "Comment cette tension sur les voyages pourrait-elle être apaisée ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e7",
-    "prompt": "Évaluez les arguments pour et contre le tourisme de masse, puis défendez une position personnelle.",
+    "prompt": "Le travail est-il encore un vecteur d'identité dans nos sociétés ?",
     "topic": "le tourisme",
     "level": "C1",
     "curated": true,
@@ -8149,14 +8149,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quel argument pour le tourisme retenez-vous ?",
-      "Quel argument contre le tourisme retenez-vous ?",
-      "Quelle position personnelle défendez-vous sur le tourisme ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e8",
-    "prompt": "Quelles contradictions internes traverse la politique environnementale de votre pays ?",
+    "prompt": "La démocratie représentative est-elle adaptée aux enjeux climatiques ?",
     "topic": "l'environnement",
     "level": "C1",
     "curated": true,
@@ -8167,14 +8167,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle contradiction interne l’environnement révèle-t-elle ?",
-      "Qui est le plus touché par cette contradiction dans l’environnement ?",
-      "Comment résoudre cette contradiction de l’environnement sans simplifier ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e9",
-    "prompt": "Comment articuleriez-vous les responsabilités individuelles et collectives dans le recyclage ?",
+    "prompt": "La mémoire collective doit-elle être protégée par la loi ?",
     "topic": "le recyclage",
     "level": "C1",
     "curated": true,
@@ -8185,14 +8185,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelle dimension individuelle du recyclage décrivez-vous ?",
-      "Quelle dimension collective du recyclage décrivez-vous ?",
-      "Comment articuler ces deux dimensions du recyclage ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e10",
-    "prompt": "À quelles conditions les transports en commun pourraient-ils devenir un levier de changement écologique ?",
+    "prompt": "Le droit à la paresse est-il défendable ?",
     "topic": "les transports",
     "level": "C1",
     "curated": true,
@@ -8203,14 +8203,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle condition rendrait les transports un levier de changement ?",
-      "Qui devrait porter ce changement dans les transports ?",
-      "Quel obstacle faudrait-il surmonter pour les transports ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e11",
-    "prompt": "Dans quelle mesure la technologie révèle-t-elle les tensions de nos sociétés ?",
+    "prompt": "L'anonymat en ligne est-il compatible avec la vie démocratique ?",
     "topic": "la technologie",
     "level": "C1",
     "curated": true,
@@ -8221,14 +8221,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelle tension sociale la technologie révèle-t-elle ?",
-      "Quel exemple illustre cette tension autour de la technologie ?",
-      "Comment cette tension sur la technologie pourrait-elle être apaisée ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e12",
-    "prompt": "Évaluez les arguments pour et contre la régulation des réseaux sociaux, puis défendez une position personnelle.",
+    "prompt": "La science peut-elle être neutre ?",
     "topic": "les réseaux sociaux",
     "level": "C1",
     "curated": true,
@@ -8239,14 +8239,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quel argument pour les réseaux sociaux retenez-vous ?",
-      "Quel argument contre les réseaux sociaux retenez-vous ?",
-      "Quelle position personnelle défendez-vous sur les réseaux sociaux ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e13",
-    "prompt": "Quelles contradictions internes traverse notre vie en ligne ?",
+    "prompt": "L'art a-t-il une responsabilité politique ?",
     "topic": "la vie en ligne",
     "level": "C1",
     "curated": true,
@@ -8257,14 +8257,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelle contradiction interne la vie en ligne révèle-t-elle ?",
-      "Qui est le plus touché par cette contradiction dans la vie en ligne ?",
-      "Comment résoudre cette contradiction de la vie en ligne sans simplifier ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e14",
-    "prompt": "Comment articuleriez-vous la liberté de la presse et la lutte contre la désinformation ?",
+    "prompt": "La langue est-elle un instrument de pouvoir ?",
     "topic": "les médias",
     "level": "C1",
     "curated": true,
@@ -8275,14 +8275,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle dimension individuelle des médias décrivez-vous ?",
-      "Quelle dimension collective des médias décrivez-vous ?",
-      "Comment articuler ces deux dimensions des médias ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e15",
-    "prompt": "À quelles conditions la culture pourrait-elle devenir un levier de cohésion sociale ?",
+    "prompt": "Le patrimoine culturel doit-il être restitué ?",
     "topic": "la culture",
     "level": "C1",
     "curated": true,
@@ -8293,14 +8293,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelle condition rendrait la culture un levier de changement ?",
-      "Qui devrait porter ce changement dans la culture ?",
-      "Quel obstacle faudrait-il surmonter pour la culture ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e16",
-    "prompt": "Dans quelle mesure la musique révèle-t-elle les tensions de nos sociétés ?",
+    "prompt": "La ville est-elle un espace de liberté ou de contrôle ?",
     "topic": "la musique",
     "level": "C1",
     "curated": true,
@@ -8311,14 +8311,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle tension sociale la musique révèle-t-elle ?",
-      "Quel exemple illustre cette tension autour de la musique ?",
-      "Comment cette tension sur la musique pourrait-elle être apaisée ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e17",
-    "prompt": "Évaluez les arguments pour et contre le financement public du cinéma, puis défendez une position personnelle.",
+    "prompt": "L'urgence climatique justifie-t-elle des restrictions de libertés ?",
     "topic": "le cinéma",
     "level": "C1",
     "curated": true,
@@ -8329,14 +8329,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quel argument pour le cinéma retenez-vous ?",
-      "Quel argument contre le cinéma retenez-vous ?",
-      "Quelle position personnelle défendez-vous sur le cinéma ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e18",
-    "prompt": "Quelles contradictions internes traverse la place de la lecture dans une société de l'image ?",
+    "prompt": "Le revenu universel est-il une utopie réalisable ?",
     "topic": "la lecture",
     "level": "C1",
     "curated": true,
@@ -8347,14 +8347,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle contradiction interne la lecture révèle-t-elle ?",
-      "Qui est le plus touché par cette contradiction dans la lecture ?",
-      "Comment résoudre cette contradiction de la lecture sans simplifier ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e19",
-    "prompt": "Comment articuleriez-vous le droit au loisir et les contraintes économiques ?",
+    "prompt": "La technologie médicale doit-elle repousser les limites du corps ?",
     "topic": "les loisirs",
     "level": "C1",
     "curated": true,
@@ -8365,14 +8365,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelle dimension individuelle des loisirs décrivez-vous ?",
-      "Quelle dimension collective des loisirs décrivez-vous ?",
-      "Comment articuler ces deux dimensions des loisirs ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e20",
-    "prompt": "À quelles conditions le bénévolat pourrait-il devenir un levier de changement social ?",
+    "prompt": "La mondialisation culturelle menace-t-elle la diversité ?",
     "topic": "le bénévolat",
     "level": "C1",
     "curated": true,
@@ -8383,14 +8383,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quelle condition rendrait le bénévolat un levier de changement ?",
-      "Qui devrait porter ce changement dans le bénévolat ?",
-      "Quel obstacle faudrait-il surmonter pour le bénévolat ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1e21",
-    "prompt": "Dans quelle mesure la vie associative révèle-t-elle les tensions de nos sociétés ?",
+    "prompt": "La frontière est-elle une institution morale ?",
     "topic": "la vie associative",
     "level": "C1",
     "curated": true,
@@ -8401,14 +8401,14 @@
     "prep_seconds": 3600,
     "speak_seconds": 540,
     "follow_ups": [
-      "Quelle tension sociale la vie associative révèle-t-elle ?",
-      "Quel exemple illustre cette tension autour de la vie associative ?",
-      "Comment cette tension sur la vie associative pourrait-elle être apaisée ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection est la plus forte ?",
+      "Quel exemple concret pourriez-vous donner ?"
     ]
   },
   {
     "id": "fr:speaking:c1e22",
-    "prompt": "Évaluez les arguments pour et contre la diversité des modèles familiaux, puis défendez une position personnelle.",
+    "prompt": "L'école doit-elle former des citoyens ou des travailleurs ?",
     "topic": "la famille",
     "level": "C1",
     "curated": true,
@@ -8419,14 +8419,14 @@
     "prep_seconds": 120,
     "speak_seconds": 240,
     "follow_ups": [
-      "Quel argument pour la famille retenez-vous ?",
-      "Quel argument contre la famille retenez-vous ?",
-      "Quelle position personnelle défendez-vous sur la famille ?"
+      "Quelle position défendez-vous ?",
+      "Quel argument adverse devez-vous concéder ?",
+      "Comment y répondez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g1",
-    "prompt": "Formulez cinq hypothèses sur l'avenir du travail. Laquelle vous semble la plus plausible, et pourquoi ?",
+    "prompt": "Formulez cinq hypothèses sur l'avenir du travail. Discutez les présupposés de chacune.",
     "topic": "la vie professionnelle",
     "level": "C1",
     "curated": true,
@@ -8436,14 +8436,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle hypothèse sur la vie professionnelle vous semble la plus solide ?",
-      "Quel angle mort votre raisonnement sur la vie professionnelle laisse-t-il ?",
-      "Quelles valeurs sous-tendent votre position sur la vie professionnelle ?"
+      "Quelles hypothèses formulez-vous ?",
+      "Laquelle est la plus plausible ?",
+      "Quel présupposé faut-il discuter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g2",
-    "prompt": "Déconstruisez les présupposés de la sélection à l'université. Lesquels résistent à l'examen critique ?",
+    "prompt": "Déconstruisez la notion de mérite dans le débat sur l'accès aux études supérieures.",
     "topic": "les études supérieures",
     "level": "C1",
     "curated": true,
@@ -8453,14 +8453,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel présupposé sur les études supérieures résiste le mieux à l’examen ?",
-      "Comment distingueriez-vous une cause d’une corrélation dans les études supérieures ?",
-      "Quel compromis sur les études supérieures serait juste et réaliste ?"
+      "Quel présupposé déconstruisez-vous ?",
+      "Lequel résiste à l'examen critique ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g3",
-    "prompt": "Décrivez les continuités et les ruptures dans les habitudes de santé de votre pays. Qu'est-ce qui relève du discours et qu'est-ce qui relève du réel ?",
+    "prompt": "Décrivez les continuités et les ruptures dans le rapport à la santé, en distinguant les discours des pratiques.",
     "topic": "la santé au quotidien",
     "level": "C1",
     "curated": true,
@@ -8470,14 +8470,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle continuité de la santé au quotidien vous semble la plus réelle ?",
-      "Quelle rupture de la santé au quotidien relève surtout du discours ?",
-      "Comment votre analyse de la santé au quotidien changerait-elle ailleurs ?"
+      "Quelle continuité décrivez-vous ?",
+      "Quelle rupture relevez-vous ?",
+      "Qu'est-ce qui relève du discours et du réel ?"
     ]
   },
   {
     "id": "fr:speaking:c1g4",
-    "prompt": "Comparez deux conceptions de l'alimentation : le plaisir et la santé. Quelles valeurs les opposent ?",
+    "prompt": "Comparez deux conceptions de la justice alimentaire : l'accès pour tous et la qualité pour tous.",
     "topic": "l'alimentation",
     "level": "C1",
     "curated": true,
@@ -8487,14 +8487,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle valeur oppose les deux conceptions de l’alimentation ?",
-      "Quelle objection à votre comparaison de l’alimentation est la plus difficile à réfuter ?",
-      "Quel exemple affaiblit votre thèse sur l’alimentation ?"
+      "Quelle première conception présentez-vous ?",
+      "Quelle seconde conception opposez-vous ?",
+      "Quelles valeurs les distinguent ?"
     ]
   },
   {
     "id": "fr:speaking:c1g5",
-    "prompt": "Le sport est-il un progrès ou une régression pour la santé publique ? Construisez une réponse qui dépasse l'opposition.",
+    "prompt": "Le sport est-il un instrument d'émancipation ou de normalisation des corps ?",
     "topic": "le sport et la santé",
     "level": "C1",
     "curated": true,
@@ -8504,14 +8504,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Comment dépassez-vous l'opposition entre sport et santé ?",
-      "Quel angle mort votre réponse laisse-t-il ?",
-      "Que faudrait-il démontrer pour vous faire changer d'avis ?"
+      "Quelle position défendez-vous ?",
+      "Comment dépassez-vous l'opposition ?",
+      "Quel angle mort reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g6",
-    "prompt": "Racontez un voyage qui a transformé votre compréhension d'une culture. Quelle distinction avez-vous découverte ?",
+    "prompt": "Racontez un épisode où vous avez dû renoncer à une évidence culturelle. Quelle distinction avez-vous découverte ?",
     "topic": "les voyages",
     "level": "C1",
     "curated": true,
@@ -8521,14 +8521,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle distinction avez-vous découverte dans cet épisode des voyages ?",
-      "Quel angle mort votre récit sur les voyages laisse-t-il ?",
-      "Quels effets non prévus des voyages faudrait-il surveiller ?"
+      "Quel épisode racontez-vous ?",
+      "Quelle évidence culturelle avez-vous dû abandonner ?",
+      "Quelle distinction avez-vous découverte ?"
     ]
   },
   {
     "id": "fr:speaking:c1g7",
-    "prompt": "Vous devez négocier un projet touristique avec des habitants et des élus aux intérêts opposés. Quelle concession serait acceptable, et à quel prix ?",
+    "prompt": "Vous devez arbitrer entre rentabilité touristique et droit des habitants à la ville. Quelle concession serait acceptable, et à quel prix ?",
     "topic": "le tourisme",
     "level": "C1",
     "curated": true,
@@ -8538,14 +8538,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle concession sur le tourisme serait acceptable, et à quel prix ?",
-      "Quelles valeurs sous-tendent votre position sur le tourisme ?",
-      "Quels effets non prévus du tourisme faudrait-il surveiller ?"
+      "Quelle concession proposez-vous ?",
+      "Quel est son prix ?",
+      "Comment répondez-vous à l'objection ?"
     ]
   },
   {
     "id": "fr:speaking:c1g8",
-    "prompt": "Concevez une politique publique pour réduire les déchets. Quels effets pervers faut-il prévenir ?",
+    "prompt": "Analysez les conditions de possibilité d'une politique de sobriété. Quels effets pervers faut-il prévenir ?",
     "topic": "l'environnement",
     "level": "C1",
     "curated": true,
@@ -8555,14 +8555,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel effet pervers de votre politique sur l’environnement faut-il prévenir ?",
-      "Quel compromis sur l’environnement serait juste et réaliste ?",
-      "Comment rendre votre conclusion sur l’environnement plus prudente ?"
+      "Quelle solution proposez-vous ?",
+      "Quel effet pervers faut-il prévenir ?",
+      "Comment mesurer le résultat ?"
     ]
   },
   {
     "id": "fr:speaking:c1g9",
-    "prompt": "Formulez trois questions de recherche sur le recyclage. Quelle méthode permettrait d'y répondre ?",
+    "prompt": "Concevez un protocole de recherche sur les pratiques de recyclage. Quelles hypothèses faut-il tester ?",
     "topic": "le recyclage",
     "level": "C1",
     "curated": true,
@@ -8572,14 +8572,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle méthode répondrait à vos questions sur le recyclage ?",
-      "Quel angle mort votre recherche sur le recyclage laisse-t-elle ?",
-      "Quelles valeurs sous-tendent vos questions sur le recyclage ?"
+      "Quelles hypothèses testez-vous ?",
+      "Quelle méthode retenez-vous ?",
+      "Quel biais faut-il éviter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g10",
-    "prompt": "Élaborez une stratégie pour réduire la dépendance à la voiture. Quels compromis seraient inévitables ?",
+    "prompt": "Analysez les obstacles institutionnels à une mobilité bas carbone. Quels compromis seraient inévitables ?",
     "topic": "les transports",
     "level": "C1",
     "curated": true,
@@ -8589,14 +8589,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel compromis sur les transports serait inévitable ?",
-      "Quelles valeurs sous-tendent votre stratégie pour les transports ?",
-      "Comment votre plan sur les transports changerait-il ailleurs ?"
+      "Quelle étape est prioritaire ?",
+      "Quel compromis est inévitable ?",
+      "Quel résultat attendez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g11",
-    "prompt": "Présentez une analyse critique des effets de la technologie sur le travail. Quelles conclusions sont solides, et lesquelles restent spéculatives ?",
+    "prompt": "Analysez la notion d'autonomie au travail à l'ère des algorithmes. Quelles contradictions internes porte-t-elle ?",
     "topic": "la technologie",
     "level": "C1",
     "curated": true,
@@ -8606,14 +8606,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle conclusion sur la technologie est solide ?",
-      "Quelle conclusion sur la technologie reste spéculative ?",
-      "Quelle objection à votre analyse de la technologie est la plus difficile à réfuter ?"
+      "Quelle définition de l'autonomie retenez-vous ?",
+      "Quelle contradiction relevez-vous ?",
+      "Comment la dépasser ?"
     ]
   },
   {
     "id": "fr:speaking:c1g12",
-    "prompt": "Identifiez trois paradoxes des réseaux sociaux. Comment les expliquer sans les réduire ?",
+    "prompt": "Analysez la notion de visibilité sur les réseaux sociaux. Quels effets pervers produit-elle ?",
     "topic": "les réseaux sociaux",
     "level": "C1",
     "curated": true,
@@ -8623,14 +8623,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel paradoxe des réseaux sociaux est le plus difficile à expliquer ?",
-      "Quel angle mort votre analyse des réseaux sociaux laisse-t-il ?",
-      "Quel exemple affaiblit votre thèse sur les réseaux sociaux ?"
+      "Quelle définition de la visibilité retenez-vous ?",
+      "Quel effet pervers en découle ?",
+      "Comment y remédier ?"
     ]
   },
   {
     "id": "fr:speaking:c1g13",
-    "prompt": "Formulez cinq hypothèses sur l'avenir de la vie en ligne. Laquelle est la plus plausible, et pourquoi ?",
+    "prompt": "Formulez cinq hypothèses sur l'avenir de la vie en ligne. Discutez leurs présupposés.",
     "topic": "la vie en ligne",
     "level": "C1",
     "curated": true,
@@ -8640,14 +8640,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle hypothèse sur la vie en ligne vous semble la plus solide ?",
-      "Quel angle mort votre raisonnement sur la vie en ligne laisse-t-il ?",
-      "Quelles valeurs sous-tendent votre position sur la vie en ligne ?"
+      "Quelles hypothèses formulez-vous ?",
+      "Laquelle est la plus plausible ?",
+      "Quel présupposé faut-il discuter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g14",
-    "prompt": "Déconstruisez les présupposés de la confiance dans les médias. Lesquels résistent à l'examen critique ?",
+    "prompt": "Déconstruisez la notion de confiance dans les médias. Quels présupposés résistent à l'examen critique ?",
     "topic": "les médias",
     "level": "C1",
     "curated": true,
@@ -8657,14 +8657,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel présupposé sur les médias résiste le mieux à l’examen ?",
-      "Comment distingueriez-vous une cause d’une corrélation dans les médias ?",
-      "Quel compromis sur les médias serait juste et réaliste ?"
+      "Quel présupposé déconstruisez-vous ?",
+      "Lequel résiste à l'examen critique ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g15",
-    "prompt": "Décrivez les continuités et les ruptures de la vie culturelle dans votre pays. Qu'est-ce qui relève du discours et qu'est-ce qui relève du réel ?",
+    "prompt": "Décrivez les continuités et les ruptures de la vie culturelle, en distinguant discours et pratiques.",
     "topic": "la culture",
     "level": "C1",
     "curated": true,
@@ -8674,9 +8674,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle continuité de la culture vous semble la plus réelle ?",
-      "Quelle rupture de la culture relève surtout du discours ?",
-      "Comment votre analyse de la culture changerait-elle ailleurs ?"
+      "Quelle continuité décrivez-vous ?",
+      "Quelle rupture relevez-vous ?",
+      "Qu'est-ce qui relève du discours et du réel ?"
     ]
   },
   {
@@ -8691,14 +8691,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle valeur oppose les deux conceptions de la musique ?",
-      "Quelle objection à votre comparaison de la musique est la plus difficile à réfuter ?",
-      "Quel exemple affaiblit votre thèse sur la musique ?"
+      "Quelle première conception présentez-vous ?",
+      "Quelle seconde conception opposez-vous ?",
+      "Quelles valeurs les distinguent ?"
     ]
   },
   {
     "id": "fr:speaking:c1g17",
-    "prompt": "Le cinéma en salle est-il un progrès ou une régression ? Construisez une réponse qui dépasse l'opposition.",
+    "prompt": "Le cinéma en salle est-il un espace de résistance ou un produit culturel comme les autres ?",
     "topic": "le cinéma",
     "level": "C1",
     "curated": true,
@@ -8708,9 +8708,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Comment dépassez-vous l’opposition sur le cinéma ?",
-      "Quel angle mort votre réponse sur le cinéma laisse-t-il ?",
-      "Que faudrait-il démontrer pour vous faire changer d’avis sur le cinéma ?"
+      "Quelle position défendez-vous ?",
+      "Comment dépassez-vous l'opposition ?",
+      "Quel angle mort reconnaissez-vous ?"
     ]
   },
   {
@@ -8725,14 +8725,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle distinction avez-vous découverte dans cet épisode de la lecture ?",
-      "Quel angle mort votre récit sur la lecture laisse-t-il ?",
-      "Quels effets non prévus de la lecture faudrait-il surveiller ?"
+      "Quel épisode racontez-vous ?",
+      "Quelle distinction avez-vous découverte ?",
+      "Qu'est-ce que cela change dans votre compréhension ?"
     ]
   },
   {
     "id": "fr:speaking:c1g19",
-    "prompt": "Vous devez négocier le temps libre avec un employeur et des salariés aux intérêts opposés. Quelle concession serait acceptable, et à quel prix ?",
+    "prompt": "Vous devez arbitrer entre droit à la déconnexion et impératifs de production. Quelle concession serait acceptable, et à quel prix ?",
     "topic": "les loisirs",
     "level": "C1",
     "curated": true,
@@ -8742,14 +8742,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle concession sur les loisirs serait acceptable, et à quel prix ?",
-      "Quelles valeurs sous-tendent votre position sur les loisirs ?",
-      "Quels effets non prévus des loisirs faudrait-il surveiller ?"
+      "Quelle concession proposez-vous ?",
+      "Quel est son prix ?",
+      "Comment répondez-vous à l'objection ?"
     ]
   },
   {
     "id": "fr:speaking:c1g20",
-    "prompt": "Concevez une politique publique pour soutenir le bénévolat. Quels effets pervers faut-il prévenir ?",
+    "prompt": "Analysez les conditions dans lesquelles le bénévolat peut compléter l'action publique sans la remplacer.",
     "topic": "le bénévolat",
     "level": "C1",
     "curated": true,
@@ -8759,14 +8759,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel effet pervers de votre politique sur le bénévolat faut-il prévenir ?",
-      "Quel compromis sur le bénévolat serait juste et réaliste ?",
-      "Comment rendre votre conclusion sur le bénévolat plus prudente ?"
+      "Quelle solution proposez-vous ?",
+      "Quel effet pervers faut-il prévenir ?",
+      "Comment mesurer le résultat ?"
     ]
   },
   {
     "id": "fr:speaking:c1g21",
-    "prompt": "Formulez trois questions de recherche sur l'engagement associatif. Quelle méthode permettrait d'y répondre ?",
+    "prompt": "Concevez un protocole de recherche sur l'engagement associatif. Quelles hypothèses faut-il tester ?",
     "topic": "la vie associative",
     "level": "C1",
     "curated": true,
@@ -8776,14 +8776,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle méthode répondrait à vos questions sur la vie associative ?",
-      "Quel angle mort votre recherche sur la vie associative laisse-t-elle ?",
-      "Quelles valeurs sous-tendent vos questions sur la vie associative ?"
+      "Quelles hypothèses testez-vous ?",
+      "Quelle méthode retenez-vous ?",
+      "Quel biais faut-il éviter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g22",
-    "prompt": "Élaborez une stratégie pour mieux concilier vie familiale et vie professionnelle. Quels compromis seraient inévitables ?",
+    "prompt": "Planifiez une réforme de l'organisation du travail qui remette en cause l'idéal d'équilibre. Quels compromis seraient inévitables ?",
     "topic": "la famille",
     "level": "C1",
     "curated": true,
@@ -8793,9 +8793,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel compromis serait inévitable ?",
-      "Quelles valeurs sous-tendent votre stratégie ?",
-      "Comment cette stratégie s'appliquerait-elle ailleurs ?"
+      "Quelle étape est prioritaire ?",
+      "Quel compromis est inévitable ?",
+      "Quel résultat attendez-vous ?"
     ]
   },
   {
@@ -8810,14 +8810,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle conclusion sur les amis est solide ?",
-      "Quelle conclusion sur les amis reste spéculative ?",
-      "Quelle objection à votre analyse des amis est la plus difficile à réfuter ?"
+      "Quelle conclusion est solide ?",
+      "Laquelle reste spéculative ?",
+      "Quelle objection est la plus difficile à réfuter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g24",
-    "prompt": "Identifiez trois paradoxes du marché du logement. Comment les expliquer sans les réduire ?",
+    "prompt": "Analysez la notion de droit au logement. Quels présupposés économiques et moraux porte-t-elle ?",
     "topic": "le logement",
     "level": "C1",
     "curated": true,
@@ -8827,14 +8827,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel paradoxe du logement est le plus difficile à expliquer ?",
-      "Quel angle mort votre analyse du logement laisse-t-il ?",
-      "Quel exemple affaiblit votre thèse sur le logement ?"
+      "Quel présupposé économique identifiez-vous ?",
+      "Quel présupposé moral le contredit ?",
+      "Quelle conséquence politique en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g25",
-    "prompt": "Formulez cinq hypothèses sur l'avenir de la ville. Laquelle est la plus plausible, et pourquoi ?",
+    "prompt": "Formulez cinq hypothèses sur l'avenir de la ville. Discutez leurs présupposés.",
     "topic": "la ville",
     "level": "C1",
     "curated": true,
@@ -8844,14 +8844,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle hypothèse sur la ville vous semble la plus solide ?",
-      "Quel angle mort votre raisonnement sur la ville laisse-t-il ?",
-      "Quelles valeurs sous-tendent votre position sur la ville ?"
+      "Quelles hypothèses formulez-vous ?",
+      "Laquelle est la plus plausible ?",
+      "Quel présupposé faut-il discuter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g26",
-    "prompt": "Déconstruisez les présupposés de l'exode urbain vers la campagne. Lesquels résistent à l'examen critique ?",
+    "prompt": "Déconstruisez la notion d'exode urbain. Quels présupposés résistent à l'examen critique ?",
     "topic": "la campagne",
     "level": "C1",
     "curated": true,
@@ -8861,14 +8861,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel présupposé sur la campagne résiste le mieux à l’examen ?",
-      "Comment distingueriez-vous une cause d’une corrélation dans la campagne ?",
-      "Quel compromis sur la campagne serait juste et réaliste ?"
+      "Quel présupposé déconstruisez-vous ?",
+      "Lequel résiste à l'examen critique ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g27",
-    "prompt": "Décrivez les continuités et les ruptures dans les habitudes financières de votre pays. Qu'est-ce qui relève du discours et qu'est-ce qui relève du réel ?",
+    "prompt": "Décrivez les continuités et les ruptures dans les habitudes financières, en distinguant discours et pratiques.",
     "topic": "l'argent",
     "level": "C1",
     "curated": true,
@@ -8878,9 +8878,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle continuité de l’argent vous semble la plus réelle ?",
-      "Quelle rupture de l’argent relève surtout du discours ?",
-      "Comment votre analyse de l’argent changerait-elle ailleurs ?"
+      "Quelle continuité décrivez-vous ?",
+      "Quelle rupture relevez-vous ?",
+      "Qu'est-ce qui relève du discours et du réel ?"
     ]
   },
   {
@@ -8895,14 +8895,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle valeur oppose les deux conceptions du travail ?",
-      "Quelle objection à votre comparaison du travail est la plus difficile à réfuter ?",
-      "Quel exemple affaiblit votre thèse sur le travail ?"
+      "Quelle première conception présentez-vous ?",
+      "Quelle seconde conception opposez-vous ?",
+      "Quelles valeurs les distinguent ?"
     ]
   },
   {
     "id": "fr:speaking:c1g29",
-    "prompt": "Le chômage est-il un progrès ou une régression sociale ? Construisez une réponse qui dépasse l'opposition.",
+    "prompt": "Le chômage de masse est-il compatible avec l'idéologie du mérite ?",
     "topic": "le chômage",
     "level": "C1",
     "curated": true,
@@ -8912,14 +8912,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Comment dépassez-vous l’opposition sur le chômage ?",
-      "Quel angle mort votre réponse sur le chômage laisse-t-il ?",
-      "Que faudrait-il démontrer pour vous faire changer d’avis sur le chômage ?"
+      "Quelle contradiction relevez-vous ?",
+      "Comment la résoudre ?",
+      "Quel exemple l'illustre ?"
     ]
   },
   {
     "id": "fr:speaking:c1g30",
-    "prompt": "Racontez une formation qui a transformé votre compréhension d'un métier. Quelle distinction avez-vous découverte ?",
+    "prompt": "Racontez un épisode où une lecture a déplacé votre rapport à l'autorité. Quelle distinction avez-vous découverte ?",
     "topic": "la formation",
     "level": "C1",
     "curated": true,
@@ -8929,14 +8929,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle distinction avez-vous découverte dans cet épisode de la formation ?",
-      "Quel angle mort votre récit sur la formation laisse-t-il ?",
-      "Quels effets non prévus de la formation faudrait-il surveiller ?"
+      "Quelle lecture racontez-vous ?",
+      "Quel rapport à l'autorité a changé ?",
+      "Quelle distinction avez-vous découverte ?"
     ]
   },
   {
     "id": "fr:speaking:c1g31",
-    "prompt": "Vous devez négocier une réforme de l'école avec des parents et des enseignants aux intérêts opposés. Quelle concession serait acceptable, et à quel prix ?",
+    "prompt": "Vous devez arbitrer entre égalité et excellence dans une réforme scolaire. Quelle concession serait acceptable, et à quel prix ?",
     "topic": "l'école",
     "level": "C1",
     "curated": true,
@@ -8946,14 +8946,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle concession sur l’école serait acceptable, et à quel prix ?",
-      "Quelles valeurs sous-tendent votre position sur l’école ?",
-      "Quels effets non prévus de l’école faudrait-il surveiller ?"
+      "Quelle concession proposez-vous ?",
+      "Quel est son prix ?",
+      "Comment répondez-vous à l'objection ?"
     ]
   },
   {
     "id": "fr:speaking:c1g32",
-    "prompt": "Concevez une politique publique pour favoriser l'apprentissage des langues. Quels effets pervers faut-il prévenir ?",
+    "prompt": "Analysez les conditions d'une politique linguistique efficace. Quels effets pervers faut-il prévenir ?",
     "topic": "les langues",
     "level": "C1",
     "curated": true,
@@ -8963,14 +8963,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel effet pervers de votre politique sur les langues faut-il prévenir ?",
-      "Quel compromis sur les langues serait juste et réaliste ?",
-      "Comment rendre votre conclusion sur les langues plus prudente ?"
+      "Quelle solution proposez-vous ?",
+      "Quel effet pervers faut-il prévenir ?",
+      "Comment mesurer le résultat ?"
     ]
   },
   {
     "id": "fr:speaking:c1g33",
-    "prompt": "Formulez trois questions de recherche sur l'immigration. Quelle méthode permettrait d'y répondre ?",
+    "prompt": "Concevez un protocole de recherche sur les parcours migratoires. Quelles hypothèses faut-il tester ?",
     "topic": "l'immigration",
     "level": "C1",
     "curated": true,
@@ -8980,14 +8980,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle méthode répondrait à vos questions sur l’immigration ?",
-      "Quel angle mort votre recherche sur l’immigration laisse-t-elle ?",
-      "Quelles valeurs sous-tendent vos questions sur l’immigration ?"
+      "Quelles hypothèses testez-vous ?",
+      "Quelle méthode retenez-vous ?",
+      "Quel biais faut-il éviter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g34",
-    "prompt": "Élaborez une stratégie pour favoriser la diversité dans une entreprise. Quels compromis seraient inévitables ?",
+    "prompt": "Planifiez une politique de diversité qui ne se limite pas à des objectifs chiffrés. Quels compromis seraient inévitables ?",
     "topic": "la diversité",
     "level": "C1",
     "curated": true,
@@ -8997,14 +8997,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel compromis sur la diversité serait inévitable ?",
-      "Quelles valeurs sous-tendent votre stratégie pour la diversité ?",
-      "Comment votre plan sur la diversité changerait-il ailleurs ?"
+      "Quelle étape est prioritaire ?",
+      "Quel compromis est inévitable ?",
+      "Quel résultat attendez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g35",
-    "prompt": "Présentez une analyse critique de la place des traditions aujourd'hui. Quelles conclusions sont solides, et lesquelles restent spéculatives ?",
+    "prompt": "Analysez la fonction sociale des traditions : conservatisme ou ressource de sens ?",
     "topic": "les traditions",
     "level": "C1",
     "curated": true,
@@ -9014,14 +9014,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle conclusion sur les traditions est solide ?",
-      "Quelle conclusion sur les traditions reste spéculative ?",
-      "Quelle objection à votre analyse des traditions est la plus difficile à réfuter ?"
+      "Quelle conclusion est solide ?",
+      "Laquelle reste spéculative ?",
+      "Quelle objection est la plus difficile à réfuter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g36",
-    "prompt": "Identifiez trois paradoxes des fêtes publiques. Comment les expliquer sans les réduire ?",
+    "prompt": "Analysez les paradoxes de la fête publique : rassemblement et exclusion, mémoire et marché.",
     "topic": "les fêtes",
     "level": "C1",
     "curated": true,
@@ -9031,14 +9031,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel paradoxe des fêtes est le plus difficile à expliquer ?",
-      "Quel angle mort votre analyse des fêtes laisse-t-il ?",
-      "Quel exemple affaiblit votre thèse sur les fêtes ?"
+      "Quel paradoxe identifiez-vous ?",
+      "Comment l'expliquez-vous ?",
+      "Comment l'expliquer sans le réduire ?"
     ]
   },
   {
     "id": "fr:speaking:c1g37",
-    "prompt": "Formulez cinq hypothèses sur l'avenir de la gastronomie. Laquelle est la plus plausible, et pourquoi ?",
+    "prompt": "Formulez cinq hypothèses sur l'avenir de la gastronomie. Discutez leurs présupposés.",
     "topic": "la gastronomie",
     "level": "C1",
     "curated": true,
@@ -9048,14 +9048,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle hypothèse sur la gastronomie vous semble la plus solide ?",
-      "Quel angle mort votre raisonnement sur la gastronomie laisse-t-il ?",
-      "Quelles valeurs sous-tendent votre position sur la gastronomie ?"
+      "Quelles hypothèses formulez-vous ?",
+      "Laquelle est la plus plausible ?",
+      "Quel présupposé faut-il discuter ?"
     ]
   },
   {
     "id": "fr:speaking:c1g38",
-    "prompt": "Déconstruisez les présupposés de l'inaction climatique. Lesquels résistent à l'examen critique ?",
+    "prompt": "Déconstruisez la notion d'inaction climatique. Quels présupposés résistent à l'examen critique ?",
     "topic": "le climat",
     "level": "C1",
     "curated": true,
@@ -9065,14 +9065,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel présupposé sur le climat résiste le mieux à l’examen ?",
-      "Comment distingueriez-vous une cause d’une corrélation dans le climat ?",
-      "Quel compromis sur le climat serait juste et réaliste ?"
+      "Quel présupposé déconstruisez-vous ?",
+      "Lequel résiste à l'examen critique ?",
+      "Quelle conséquence en tirez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g39",
-    "prompt": "Décrivez les continuités et les ruptures dans la consommation d'énergie de votre pays. Qu'est-ce qui relève du discours et qu'est-ce qui relève du réel ?",
+    "prompt": "Décrivez les continuités et les ruptures dans la consommation d'énergie, en distinguant discours et pratiques.",
     "topic": "l'énergie",
     "level": "C1",
     "curated": true,
@@ -9082,14 +9082,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle continuité de l’énergie vous semble la plus réelle ?",
-      "Quelle rupture de l’énergie relève surtout du discours ?",
-      "Comment votre analyse de l’énergie changerait-elle ailleurs ?"
+      "Quelle continuité décrivez-vous ?",
+      "Quelle rupture relevez-vous ?",
+      "Qu'est-ce qui relève du discours et du réel ?"
     ]
   },
   {
     "id": "fr:speaking:c1g40",
-    "prompt": "Comparez deux conceptions de la lutte contre la pollution : taxer et interdire. Quelles valeurs les opposent ?",
+    "prompt": "Comparez deux conceptions de la justice environnementale : pollueur-payeur et droit à un environnement sain.",
     "topic": "la pollution",
     "level": "C1",
     "curated": true,
@@ -9099,14 +9099,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle valeur oppose les deux conceptions de la pollution ?",
-      "Quelle objection à votre comparaison de la pollution est la plus difficile à réfuter ?",
-      "Quel exemple affaiblit votre thèse sur la pollution ?"
+      "Quelle première conception présentez-vous ?",
+      "Quelle seconde conception opposez-vous ?",
+      "Quelles valeurs les distinguent ?"
     ]
   },
   {
     "id": "fr:speaking:c1g41",
-    "prompt": "La mobilité individuelle est-elle un progrès ou une régression ? Construisez une réponse qui dépasse l'opposition.",
+    "prompt": "La mobilité individuelle est-elle un droit ou un privilège ?",
     "topic": "la mobilité",
     "level": "C1",
     "curated": true,
@@ -9116,14 +9116,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Comment dépassez-vous l’opposition sur la mobilité ?",
-      "Quel angle mort votre réponse sur la mobilité laisse-t-il ?",
-      "Que faudrait-il démontrer pour vous faire changer d’avis sur la mobilité ?"
+      "Quelle position défendez-vous ?",
+      "Comment dépassez-vous l'opposition ?",
+      "Quel angle mort reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:c1g42",
-    "prompt": "Racontez un épisode lié au numérique qui a transformé votre compréhension du travail. Quelle distinction avez-vous découverte ?",
+    "prompt": "Racontez un épisode où un algorithme a orienté une décision vous concernant. Quelle distinction avez-vous découverte ?",
     "topic": "le numérique",
     "level": "C1",
     "curated": true,
@@ -9133,14 +9133,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle distinction avez-vous découverte dans cet épisode du numérique ?",
-      "Quel angle mort votre récit sur le numérique laisse-t-il ?",
-      "Quels effets non prévus du numérique faudrait-il surveiller ?"
+      "Quel algorithme était en cause ?",
+      "Quelle distinction avez-vous découverte ?",
+      "Qu'est-ce que cela change dans votre compréhension ?"
     ]
   },
   {
     "id": "fr:speaking:c1g43",
-    "prompt": "Vous devez négocier une régulation de la publicité avec des professionnels et des associations aux intérêts opposés. Quelle concession serait acceptable, et à quel prix ?",
+    "prompt": "Vous devez arbitrer entre liberté commerciale et protection des publics. Quelle concession serait acceptable, et à quel prix ?",
     "topic": "la publicité",
     "level": "C1",
     "curated": true,
@@ -9150,14 +9150,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle concession sur la publicité serait acceptable, et à quel prix ?",
-      "Quelles valeurs sous-tendent votre position sur la publicité ?",
-      "Quels effets non prévus de la publicité faudrait-il surveiller ?"
+      "Quelle concession proposez-vous ?",
+      "Quel est son prix ?",
+      "Comment répondez-vous à l'objection ?"
     ]
   },
   {
     "id": "fr:speaking:c1g44",
-    "prompt": "Concevez une politique publique pour réduire la surconsommation. Quels effets pervers faut-il prévenir ?",
+    "prompt": "Analysez les ressorts culturels de la surconsommation. Quels leviers seraient réellement efficaces ?",
     "topic": "la consommation",
     "level": "C1",
     "curated": true,
@@ -9167,14 +9167,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quel effet pervers de votre politique sur la consommation faut-il prévenir ?",
-      "Quel compromis sur la consommation serait juste et réaliste ?",
-      "Comment rendre votre conclusion sur la consommation plus prudente ?"
+      "Quelle solution proposez-vous ?",
+      "Quel effet pervers faut-il prévenir ?",
+      "Comment mesurer le résultat ?"
     ]
   },
   {
     "id": "fr:speaking:c1g45",
-    "prompt": "Formulez trois questions de recherche sur la place du temps libre. Quelle méthode permettrait d'y répondre ?",
+    "prompt": "Concevez un protocole de recherche sur les usages du temps libre. Quelles hypothèses faut-il tester ?",
     "topic": "le temps libre",
     "level": "C1",
     "curated": true,
@@ -9184,9 +9184,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Quelle méthode répondrait à vos questions sur le temps libre ?",
-      "Quel angle mort votre recherche sur le temps libre laisse-t-elle ?",
-      "Quelles valeurs sous-tendent vos questions sur le temps libre ?"
+      "Quelles hypothèses testez-vous ?",
+      "Quelle méthode retenez-vous ?",
+      "Quel biais faut-il éviter ?"
     ]
   },
   {

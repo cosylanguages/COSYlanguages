@@ -10489,7 +10489,7 @@
   },
   {
     "id": "fr:writing:c1e1",
-    "prompt": "Rédigez un essai sur l'équilibre entre vie professionnelle et vie personnelle. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur la tension entre liberté et sécurité dans les sociétés numériques. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10506,14 +10506,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle perspective sur la vie professionnelle présentez-vous d’abord ?",
-      "Quelle perspective opposée sur la vie professionnelle confrontez-vous ?",
-      "Quelle problématique personnelle sur la vie professionnelle construisez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle perspective opposez-vous ?",
+      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e2",
-    "prompt": "Rédigez une lettre formelle argumentée à un ministère au sujet de l'accès aux études supérieures. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un ministère au sujet de la réforme de l'accès aux études supérieures. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10530,14 +10530,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle objection prévisible sur les études supérieures anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur les études supérieures ?",
-      "Quel argument central soutient votre lettre sur les études supérieures ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument principal développez-vous ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e3",
-    "prompt": "Rédigez un article de fond sur les inégalités de santé au quotidien. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la construction médiatique de la confiance. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10554,14 +10554,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait sur la santé au quotidien distinguez-vous ?",
-      "Quelle interprétation de la santé au quotidien discutez-vous ?",
-      "Quelle prise de position sur la santé au quotidien assumez-vous ?"
+      "Quel fait principal distinguez-vous ?",
+      "Quelle interprétation proposez-vous ?",
+      "Quelle prise de position assumez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e4",
-    "prompt": "Rédigez un rapport analytique sur la précarité alimentaire dans votre région. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur les inégalités structurelles de santé. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10578,14 +10578,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic de l’alimentation formulez-vous ?",
-      "Quel scénario pour l’alimentation envisagez-vous ?",
-      "Quelle recommandation prioritaire sur l’alimentation proposez-vous ?"
+      "Quel diagnostic posez-vous ?",
+      "Quel scénario privilégiez-vous ?",
+      "Quelle recommandation est prioritaire ?"
     ]
   },
   {
     "id": "fr:writing:c1e5",
-    "prompt": "Rédigez un essai sur la place du sport dans les politiques de santé publique. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur la notion de mérite dans les politiques éducatives. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10602,14 +10602,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle perspective sur le sport et la santé présentez-vous d’abord ?",
-      "Quelle perspective opposée sur le sport et la santé confrontez-vous ?",
-      "Quelle problématique personnelle sur le sport et la santé construisez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle perspective opposez-vous ?",
+      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e6",
-    "prompt": "Rédigez une lettre formelle argumentée à un office de tourisme au sujet des voyages responsables. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un office de tourisme au sujet de la patrimonialisation des centres historiques. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10626,14 +10626,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle objection prévisible sur les voyages anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur les voyages ?",
-      "Quel argument central soutient votre lettre sur les voyages ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument principal développez-vous ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e7",
-    "prompt": "Rédigez un article de fond sur les effets du tourisme de masse sur les centres historiques. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la marchandisation de l'attention. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10650,14 +10650,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait sur le tourisme distinguez-vous ?",
-      "Quelle interprétation du tourisme discutez-vous ?",
-      "Quelle prise de position sur le tourisme assumez-vous ?"
+      "Quel fait principal distinguez-vous ?",
+      "Quelle interprétation proposez-vous ?",
+      "Quelle prise de position assumez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e8",
-    "prompt": "Rédigez un rapport analytique sur la politique environnementale de votre ville. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la transition écologique de votre territoire. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10674,14 +10674,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic de l’environnement formulez-vous ?",
-      "Quel scénario pour l’environnement envisagez-vous ?",
-      "Quelle recommandation prioritaire sur l’environnement proposez-vous ?"
+      "Quel diagnostic posez-vous ?",
+      "Quel scénario privilégiez-vous ?",
+      "Quelle recommandation est prioritaire ?"
     ]
   },
   {
     "id": "fr:writing:c1e9",
-    "prompt": "Rédigez un essai sur les limites du recyclage comme réponse à la crise des déchets. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur les limites de l'économie circulaire. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10698,14 +10698,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle perspective sur le recyclage présentez-vous d’abord ?",
-      "Quelle perspective opposée sur le recyclage confrontez-vous ?",
-      "Quelle problématique personnelle sur le recyclage construisez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle perspective opposez-vous ?",
+      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e10",
-    "prompt": "Rédigez une lettre formelle argumentée à un élu au sujet de la gratuité des transports en commun. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un élu au sujet de la reconnaissance du travail invisible. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10722,14 +10722,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle objection prévisible sur les transports anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur les transports ?",
-      "Quel argument central soutient votre lettre sur les transports ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument principal développez-vous ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e11",
-    "prompt": "Rédigez un article de fond sur les effets de l'intelligence artificielle sur le travail. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la gouvernance algorithmique. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10746,14 +10746,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait sur la technologie distinguez-vous ?",
-      "Quelle interprétation de la technologie discutez-vous ?",
-      "Quelle prise de position sur la technologie assumez-vous ?"
+      "Quel fait principal distinguez-vous ?",
+      "Quelle interprétation proposez-vous ?",
+      "Quelle prise de position assumez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e12",
-    "prompt": "Rédigez un rapport analytique sur l'impact des réseaux sociaux sur la vie démocratique. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur les fractures numériques. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10770,14 +10770,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic des réseaux sociaux formulez-vous ?",
-      "Quel scénario pour les réseaux sociaux envisagez-vous ?",
-      "Quelle recommandation prioritaire sur les réseaux sociaux proposez-vous ?"
+      "Quel diagnostic posez-vous ?",
+      "Quel scénario privilégiez-vous ?",
+      "Quelle recommandation est prioritaire ?"
     ]
   },
   {
     "id": "fr:writing:c1e13",
-    "prompt": "Rédigez un essai sur la frontière entre vie privée et vie publique à l'ère numérique. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur la propriété de soi à l'ère des données. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10794,14 +10794,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle perspective sur la vie en ligne présentez-vous d’abord ?",
-      "Quelle perspective opposée sur la vie en ligne confrontez-vous ?",
-      "Quelle problématique personnelle sur la vie en ligne construisez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle perspective opposez-vous ?",
+      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e14",
-    "prompt": "Rédigez une lettre formelle argumentée à une rédaction au sujet de la confiance dans la presse. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à une rédaction au sujet de la concentration des médias. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10818,14 +10818,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle objection prévisible sur les médias anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur les médias ?",
-      "Quel argument central soutient votre lettre sur les médias ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument principal développez-vous ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e15",
-    "prompt": "Rédigez un article de fond sur l'accès à la culture dans les territoires ruraux. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la démocratisation culturelle. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10842,14 +10842,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait sur la culture distinguez-vous ?",
-      "Quelle interprétation de la culture discutez-vous ?",
-      "Quelle prise de position sur la culture assumez-vous ?"
+      "Quel fait principal distinguez-vous ?",
+      "Quelle interprétation proposez-vous ?",
+      "Quelle prise de position assumez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e16",
-    "prompt": "Rédigez un rapport analytique sur la place de la musique dans l'éducation. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la place de l'éducation artistique. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10866,14 +10866,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic de la musique formulez-vous ?",
-      "Quel scénario pour la musique envisagez-vous ?",
-      "Quelle recommandation prioritaire sur la musique proposez-vous ?"
+      "Quel diagnostic posez-vous ?",
+      "Quel scénario privilégiez-vous ?",
+      "Quelle recommandation est prioritaire ?"
     ]
   },
   {
     "id": "fr:writing:c1e17",
-    "prompt": "Rédigez un essai sur l'avenir du cinéma indépendant face aux plateformes. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur la valeur de l'art à l'ère de la reproduction numérique. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10890,14 +10890,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle perspective sur le cinéma présentez-vous d’abord ?",
-      "Quelle perspective opposée sur le cinéma confrontez-vous ?",
-      "Quelle problématique personnelle sur le cinéma construisez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle perspective opposez-vous ?",
+      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e18",
-    "prompt": "Rédigez une lettre formelle argumentée à une bibliothèque au sujet de l'accès à la lecture. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à une bibliothèque au sujet de la censure des livres. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10914,14 +10914,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle objection prévisible sur la lecture anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur la lecture ?",
-      "Quel argument central soutient votre lettre sur la lecture ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument principal développez-vous ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e19",
-    "prompt": "Rédigez un article de fond sur les inégalités d'accès aux loisirs. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la marchandisation du temps libre. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10938,14 +10938,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait sur les loisirs distinguez-vous ?",
-      "Quelle interprétation des loisirs discutez-vous ?",
-      "Quelle prise de position sur les loisirs assumez-vous ?"
+      "Quel fait principal distinguez-vous ?",
+      "Quelle interprétation proposez-vous ?",
+      "Quelle prise de position assumez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e20",
-    "prompt": "Rédigez un rapport analytique sur l'évolution du bénévolat dans votre région. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur les conditions de l'engagement citoyen. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10962,14 +10962,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic du bénévolat formulez-vous ?",
-      "Quel scénario pour le bénévolat envisagez-vous ?",
-      "Quelle recommandation prioritaire sur le bénévolat proposez-vous ?"
+      "Quel diagnostic posez-vous ?",
+      "Quel scénario privilégiez-vous ?",
+      "Quelle recommandation est prioritaire ?"
     ]
   },
   {
     "id": "fr:writing:c1e21",
-    "prompt": "Rédigez un essai sur le rôle des associations dans la cohésion sociale. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur la notion de bien commun. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -10986,14 +10986,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle perspective sur la vie associative présentez-vous d’abord ?",
-      "Quelle perspective opposée sur la vie associative confrontez-vous ?",
-      "Quelle problématique personnelle sur la vie associative construisez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle perspective opposez-vous ?",
+      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e22",
-    "prompt": "Rédigez une lettre formelle argumentée à un conseil départemental au sujet du soutien aux familles. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un conseil départemental au sujet de la protection de l'enfance. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11010,14 +11010,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle objection prévisible sur la famille anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur la famille ?",
-      "Quel argument central soutient votre lettre sur la famille ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument principal développez-vous ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e23",
-    "prompt": "Rédigez un article de fond sur la place de l'amitié à l'âge adulte. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la solitude contemporaine. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11034,14 +11034,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait sur les amis distinguez-vous ?",
-      "Quelle interprétation des amis discutez-vous ?",
-      "Quelle prise de position sur les amis assumez-vous ?"
+      "Quel fait principal distinguez-vous ?",
+      "Quelle interprétation proposez-vous ?",
+      "Quelle prise de position assumez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e24",
-    "prompt": "Rédigez un rapport analytique sur la crise du logement dans votre ville. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la ségrégation spatiale. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11058,14 +11058,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic du logement formulez-vous ?",
-      "Quel scénario pour le logement envisagez-vous ?",
-      "Quelle recommandation prioritaire sur le logement proposez-vous ?"
+      "Quel diagnostic posez-vous ?",
+      "Quel scénario privilégiez-vous ?",
+      "Quelle recommandation est prioritaire ?"
     ]
   },
   {
     "id": "fr:writing:c1e25",
-    "prompt": "Rédigez un essai sur l'avenir des centres-villes. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur le droit à la ville. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11082,14 +11082,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle perspective sur la ville présentez-vous d’abord ?",
-      "Quelle perspective opposée sur la ville confrontez-vous ?",
-      "Quelle problématique personnelle sur la ville construisez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle perspective opposez-vous ?",
+      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e26",
-    "prompt": "Rédigez une lettre formelle argumentée à un élu au sujet des services publics en milieu rural. Adressez une objection prévisible et répondez-y.",
+    "prompt": "Rédigez une lettre formelle argumentée à un élu au sujet de la désertification des services publics. Adressez une objection prévisible et répondez-y.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11106,14 +11106,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle objection prévisible sur la campagne anticipez-vous ?",
-      "Comment répondez-vous à cette objection sur la campagne ?",
-      "Quel argument central soutient votre lettre sur la campagne ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument principal développez-vous ?",
+      "Quelle objection anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e27",
-    "prompt": "Rédigez un article de fond sur l'éducation financière des jeunes. Distinguez les faits, les interprétations et les prises de position.",
+    "prompt": "Rédigez un article de fond sur la dette publique comme choix politique. Distinguez les faits, les interprétations et les prises de position.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11130,14 +11130,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel fait sur l’argent distinguez-vous ?",
-      "Quelle interprétation de l’argent discutez-vous ?",
-      "Quelle prise de position sur l’argent assumez-vous ?"
+      "Quel fait principal distinguez-vous ?",
+      "Quelle interprétation proposez-vous ?",
+      "Quelle prise de position assumez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1e28",
-    "prompt": "Rédigez un rapport analytique sur la qualité de vie au travail dans votre entreprise. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
+    "prompt": "Rédigez un rapport analytique sur la reconnaissance du travail invisible. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11154,14 +11154,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel diagnostic du travail formulez-vous ?",
-      "Quel scénario pour le travail envisagez-vous ?",
-      "Quelle recommandation prioritaire sur le travail proposez-vous ?"
+      "Quel diagnostic posez-vous ?",
+      "Quel scénario privilégiez-vous ?",
+      "Quelle recommandation est prioritaire ?"
     ]
   },
   {
     "id": "fr:writing:c1e29",
-    "prompt": "Rédigez un essai sur les causes structurelles du chômage des jeunes. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
+    "prompt": "Rédigez un essai sur la fin du plein emploi. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -11178,14 +11178,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle perspective sur le chômage présentez-vous d’abord ?",
-      "Quelle perspective opposée sur le chômage confrontez-vous ?",
-      "Quelle problématique personnelle sur le chômage construisez-vous ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle perspective opposez-vous ?",
+      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g1",
-    "prompt": "Décrivez l'évolution de la vie professionnelle dans votre région en distinguant les tendances profondes des phénomènes de surface.",
+    "prompt": "Décrivez les transformations du rapport au travail en distinguant les tendances structurelles des effets de mode.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11201,14 +11201,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle tendance profonde de la vie professionnelle décrivez-vous ?",
-      "Quel phénomène de surface masque cette tendance à propos de la vie professionnelle ?",
-      "Quel exemple illustre l’évolution de la vie professionnelle ?"
+      "Quelle tendance structurelle décrivez-vous ?",
+      "Quel effet de mode relevez-vous ?",
+      "Quel exemple illustre votre analyse ?"
     ]
   },
   {
     "id": "fr:writing:c1g2",
-    "prompt": "Racontez un épisode lié aux études supérieures qui a modifié vos certitudes. Quelle nuance en avez-vous tirée ?",
+    "prompt": "Racontez un épisode qui a ébranlé votre conception du mérite scolaire. Quelle nuance en avez-vous tirée ?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11224,14 +11224,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle certitude sur les études supérieures cet épisode a-t-il modifiée ?",
-      "Quelle nuance sur les études en avez-vous tirée ?",
-      "Quel détail rend ce récit sur les études supérieures crédible ?"
+      "Quel épisode racontez-vous ?",
+      "Quelle nuance en avez-vous tirée ?",
+      "Qu'est-ce que cela change dans votre compréhension ?"
     ]
   },
   {
     "id": "fr:writing:c1g3",
-    "prompt": "Rédigez une note d'analyse sur les inégalités de santé au quotidien. Présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Éclairez la décision publique sur les inégalités sociales de santé : présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11247,14 +11247,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel enjeu de la santé au quotidien présentez-vous ?",
-      "Quelle incertitude sur la santé au quotidien devez-vous signaler ?",
-      "Quel point de désaccord sur la santé au quotidien exposez-vous ?"
+      "Quel enjeu présentez-vous ?",
+      "Quelle incertitude signalez-vous ?",
+      "Quel point de désaccord exposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g4",
-    "prompt": "Rédigez un plaidoyer nuancé pour une alimentation plus durable. Renforcez votre thèse en intégrant la meilleure objection.",
+    "prompt": "Prenez la défense d'une politique alimentaire fondée sur la justice sociale, en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11270,14 +11270,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle thèse défendez-vous sur l’alimentation ?",
-      "Quelle meilleure objection à l’alimentation intégrez-vous ?",
-      "Quel cas concret rend votre thèse sur l’alimentation plus crédible ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection intégrez-vous ?",
+      "Quel exemple renforce votre propos ?"
     ]
   },
   {
     "id": "fr:writing:c1g5",
-    "prompt": "Expliquez les effets du sport sur la santé publique et leurs limites. Montrez les limites de l'explication.",
+    "prompt": "Expliquez la construction sociale de la performance sportive et ses effets systémiques. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11300,7 +11300,7 @@
   },
   {
     "id": "fr:writing:c1g6",
-    "prompt": "Rédigez un protocole d'évaluation pour un projet de voyage responsable. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Concevez un cadre d'évaluation de l'impact social d'un projet touristique. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11316,14 +11316,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation des voyages retenez-vous ?",
-      "Quel indicateur mesurerait les voyages ?",
-      "Quel risque de votre protocole sur les voyages faut-il prévenir ?"
+      "Quel critère retenez-vous ?",
+      "Quel indicateur mesurez-vous ?",
+      "Quel risque prévenez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g7",
-    "prompt": "Synthétisez un débat sur le tourisme de masse en restituant les désaccords sans les caricaturer.",
+    "prompt": "Confrontez deux positions sur la patrimonialisation des centres historiques, sans caricaturer leurs désaccords.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11339,14 +11339,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel désaccord sur le tourisme restituez-vous ?",
-      "Quelle position sur le tourisme risquez-vous de caricaturer ?",
-      "Quel équilibre proposez-vous entre tourisme et vie locale ?"
+      "Quelle première position restituez-vous ?",
+      "Quel point faible signalez-vous ?",
+      "Quelle seconde position présentez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g8",
-    "prompt": "Rédigez une critique de fond d'une politique environnementale. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Évaluez la portée et les limites de la notion de croissance verte. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11362,14 +11362,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position existante sur l’environnement situez-vous ?",
-      "Quel critère fonde votre jugement sur l’environnement ?",
-      "Quelle limite de votre critique de l’environnement reconnaissez-vous ?"
+      "Quel objet critiquez-vous ?",
+      "Quel critère de jugement utilisez-vous ?",
+      "Quelle limite reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g9",
-    "prompt": "Écrivez un message à un ami au sujet du recyclage. Complexifiez une opinion que vous partagiez.",
+    "prompt": "Écrivez un message à un ami pour discuter de la différence entre écologie individuelle et écologie politique. Complexifiez une opinion que vous partagiez.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11385,14 +11385,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle opinion sur le recyclage avez-vous complexifiée ?",
-      "Qu’est-ce qui a changé dans votre point de vue sur le recyclage ?",
-      "Quelle question posez-vous à votre ami sur le recyclage ?"
+      "Quelle opinion complexifiez-vous ?",
+      "Qu'est-ce qui a changé dans votre point de vue ?",
+      "Quelle question posez-vous à votre ami ?"
     ]
   },
   {
     "id": "fr:writing:c1g10",
-    "prompt": "Rédigez un message formel à la mairie au sujet des transports. Justifiez une demande en anticipant les réserves.",
+    "prompt": "Adressez une requête formelle à la mairie : demandez une évaluation indépendante de la politique de stationnement. Justifiez votre demande en anticipant les réserves.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11408,14 +11408,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle demande formulez-vous sur les transports ?",
-      "Quelle réserve sur les transports anticipez-vous ?",
-      "Quel résultat attendez-vous pour les transports ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument développez-vous ?",
+      "Quelle réserve anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g11",
-    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur la technologie repose sur un malentendu. Montrez le déplacement.",
+    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur la technologie repose sur une confusion entre outil et usage. Montrez le déplacement.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11431,14 +11431,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel malentendu sur la technologie sépare les deux personnages ?",
-      "Comment le déplacement de leur désaccord sur la technologie se manifeste-t-il ?",
-      "Quelle phrase révèle le malentendu sur la technologie ?"
+      "Quel malentendu sépare les personnages ?",
+      "Comment le déplacement se manifeste-t-il ?",
+      "Quelle phrase révèle le malentendu ?"
     ]
   },
   {
     "id": "fr:writing:c1g12",
-    "prompt": "Écrivez une page de journal sur l'évolution de votre pensée au sujet des réseaux sociaux. Quelle idée avez-vous abandonnée ?",
+    "prompt": "Dans votre journal, revenez sur le jour où votre conception de l'anonymat a changé. Quelle idée avez-vous abandonnée ?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11454,14 +11454,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle idée sur les réseaux sociaux avez-vous abandonnée ?",
-      "Qu’est-ce qui a provoqué ce changement dans votre pensée sur les réseaux sociaux ?",
-      "Quelle question reste ouverte sur les réseaux sociaux ?"
+      "Quelle idée avez-vous abandonnée ?",
+      "Qu'est-ce qui a provoqué ce changement ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c1g13",
-    "prompt": "Décrivez l'évolution de la vie en ligne en distinguant les tendances profondes des phénomènes de surface.",
+    "prompt": "Décrivez les transformations de la sociabilité en ligne en distinguant les tendances structurelles des effets de mode.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11477,14 +11477,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle tendance profonde de la vie en ligne décrivez-vous ?",
-      "Quel phénomène de surface masque cette tendance à propos de la vie en ligne ?",
-      "Quel exemple illustre l’évolution de la vie en ligne ?"
+      "Quelle tendance structurelle décrivez-vous ?",
+      "Quel effet de mode relevez-vous ?",
+      "Quel exemple illustre votre analyse ?"
     ]
   },
   {
     "id": "fr:writing:c1g14",
-    "prompt": "Racontez un épisode lié aux médias qui a modifié vos certitudes. Quelle nuance en avez-vous tirée ?",
+    "prompt": "Racontez un épisode qui a ébranlé votre confiance dans une source d'information. Quelle nuance en avez-vous tirée ?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11500,14 +11500,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle certitude sur les médias cet épisode a-t-il modifiée ?",
-      "Quelle nuance sur les médias en avez-vous tirée ?",
-      "Quel détail rend ce récit sur les médias crédible ?"
+      "Quel épisode racontez-vous ?",
+      "Quelle nuance en avez-vous tirée ?",
+      "Qu'est-ce que cela change dans votre compréhension ?"
     ]
   },
   {
     "id": "fr:writing:c1g15",
-    "prompt": "Rédigez une note d'analyse sur l'accès à la culture dans votre région. Présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Éclairez la décision publique sur la démocratisation culturelle : présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11523,14 +11523,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel enjeu de la culture présentez-vous ?",
-      "Quelle incertitude sur la culture devez-vous signaler ?",
-      "Quel point de désaccord sur la culture exposez-vous ?"
+      "Quel enjeu présentez-vous ?",
+      "Quelle incertitude signalez-vous ?",
+      "Quel point de désaccord exposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g16",
-    "prompt": "Rédigez un plaidoyer nuancé pour la place de la musique à l'école. Renforcez votre thèse en intégrant la meilleure objection.",
+    "prompt": "Prenez la défense d'une éducation artistique obligatoire, en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11546,14 +11546,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle thèse défendez-vous sur la musique ?",
-      "Quelle meilleure objection à la musique intégrez-vous ?",
-      "Quel cas concret rend votre thèse sur la musique plus crédible ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection intégrez-vous ?",
+      "Quel exemple renforce votre propos ?"
     ]
   },
   {
     "id": "fr:writing:c1g17",
-    "prompt": "Expliquez les mécanismes du succès du cinéma en salle et leurs limites. Montrez les limites de l'explication.",
+    "prompt": "Expliquez la construction de la valeur culturelle au cinéma et ses effets systémiques. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11569,14 +11569,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme du cinéma expliquez-vous d’abord ?",
-      "Quel effet systémique du cinéma montrez-vous ?",
-      "Quelle limite de votre explication du cinéma reconnaissez-vous ?"
+      "Quel mécanisme expliquez-vous d'abord ?",
+      "Quel effet systémique montrez-vous ?",
+      "Quelle limite de votre explication reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g18",
-    "prompt": "Rédigez un protocole d'évaluation pour un programme de lecture. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Concevez un cadre d'évaluation des politiques de lecture publique. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11592,14 +11592,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation de la lecture retenez-vous ?",
-      "Quel indicateur mesurerait la lecture ?",
-      "Quel risque de votre protocole sur la lecture faut-il prévenir ?"
+      "Quel critère retenez-vous ?",
+      "Quel indicateur mesurez-vous ?",
+      "Quel risque prévenez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g19",
-    "prompt": "Synthétisez un débat sur l'accès aux loisirs en restituant les désaccords sans les caricaturer.",
+    "prompt": "Confrontez deux positions sur la marchandisation du temps libre, sans caricaturer leurs désaccords.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11615,14 +11615,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel désaccord sur les loisirs restituez-vous ?",
-      "Quelle position sur les loisirs risquez-vous de caricaturer ?",
-      "Quel équilibre proposez-vous entre loisirs et contraintes ?"
+      "Quelle première position restituez-vous ?",
+      "Quel point faible signalez-vous ?",
+      "Quelle seconde position présentez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g20",
-    "prompt": "Rédigez une critique de fond d'un projet bénévole. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Évaluez la portée et les limites de l'économie sociale et solidaire. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11638,14 +11638,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position existante sur le bénévolat situez-vous ?",
-      "Quel critère fonde votre jugement sur le bénévolat ?",
-      "Quelle limite de votre critique du bénévolat reconnaissez-vous ?"
+      "Quel objet critiquez-vous ?",
+      "Quel critère de jugement utilisez-vous ?",
+      "Quelle limite reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g21",
-    "prompt": "Écrivez un message à un ami au sujet de la vie associative. Complexifiez une opinion que vous partagiez.",
+    "prompt": "Écrivez un message à un ami pour discuter de la distinction entre engagement associatif et militantisme. Complexifiez une opinion que vous partagiez.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11661,14 +11661,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle opinion sur la vie associative avez-vous complexifiée ?",
-      "Qu’est-ce qui a changé dans votre point de vue sur la vie associative ?",
-      "Quelle question posez-vous à votre ami sur la vie associative ?"
+      "Quelle opinion complexifiez-vous ?",
+      "Qu'est-ce qui a changé dans votre point de vue ?",
+      "Quelle question posez-vous à votre ami ?"
     ]
   },
   {
     "id": "fr:writing:c1g22",
-    "prompt": "Rédigez un message formel à un centre social au sujet du soutien aux familles. Justifiez une demande en anticipant les réserves.",
+    "prompt": "Adressez une requête formelle à un centre social : proposez une réflexion sur la solidarité intergénérationnelle. Justifiez votre demande en anticipant les réserves.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11684,14 +11684,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle demande formulez-vous sur la famille ?",
-      "Quelle réserve sur la famille anticipez-vous ?",
-      "Quel résultat attendez-vous pour la famille ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument développez-vous ?",
+      "Quelle réserve anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g23",
-    "prompt": "Écrivez une scène où deux amis découvrent que leur désaccord sur l'amitié repose sur un malentendu. Montrez le déplacement.",
+    "prompt": "Écrivez une scène où deux amis découvrent que leur désaccord sur l'amitié repose sur une confusion entre proximité et loyauté. Montrez le déplacement.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11707,14 +11707,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel malentendu sur les amis sépare les deux personnages ?",
-      "Comment le déplacement de leur désaccord sur les amis se manifeste-t-il ?",
-      "Quelle phrase révèle le malentendu sur les amis ?"
+      "Quel malentendu sépare les personnages ?",
+      "Comment le déplacement se manifeste-t-il ?",
+      "Quelle phrase révèle le malentendu ?"
     ]
   },
   {
     "id": "fr:writing:c1g24",
-    "prompt": "Écrivez une page de journal sur l'évolution de votre pensée au sujet du logement. Quelle idée avez-vous abandonnée ?",
+    "prompt": "Dans votre journal, revenez sur ce que le fait d'habiter un lieu a changé dans votre vision de la propriété. Quelle idée avez-vous abandonnée ?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11730,14 +11730,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle idée sur le logement avez-vous abandonnée ?",
-      "Qu’est-ce qui a provoqué ce changement dans votre pensée sur le logement ?",
-      "Quelle question reste ouverte sur le logement ?"
+      "Quelle idée avez-vous abandonnée ?",
+      "Qu'est-ce qui a provoqué ce changement ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c1g25",
-    "prompt": "Décrivez l'évolution de votre ville en distinguant les tendances profondes des phénomènes de surface.",
+    "prompt": "Décrivez les transformations de l'espace urbain en distinguant les tendances structurelles des effets de mode.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11753,14 +11753,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle tendance profonde de la ville décrivez-vous ?",
-      "Quel phénomène de surface masque cette tendance à propos de la ville ?",
-      "Quel exemple illustre l’évolution de la ville ?"
+      "Quelle tendance structurelle décrivez-vous ?",
+      "Quel effet de mode relevez-vous ?",
+      "Quel exemple illustre votre analyse ?"
     ]
   },
   {
     "id": "fr:writing:c1g26",
-    "prompt": "Racontez un épisode lié à la campagne qui a modifié vos certitudes. Quelle nuance en avez-vous tirée ?",
+    "prompt": "Racontez un épisode qui a ébranlé votre représentation de la ruralité. Quelle nuance en avez-vous tirée ?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11776,14 +11776,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle certitude sur la campagne cet épisode a-t-il modifiée ?",
-      "Quelle nuance sur la campagne en avez-vous tirée ?",
-      "Quel détail rend ce récit sur la campagne crédible ?"
+      "Quel épisode racontez-vous ?",
+      "Quelle nuance en avez-vous tirée ?",
+      "Qu'est-ce que cela change dans votre compréhension ?"
     ]
   },
   {
     "id": "fr:writing:c1g27",
-    "prompt": "Rédigez une note d'analyse sur l'éducation financière des jeunes. Présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Éclairez la décision publique sur la financiarisation de l'économie : présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11799,14 +11799,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel enjeu de l’argent présentez-vous ?",
-      "Quelle incertitude sur l’argent devez-vous signaler ?",
-      "Quel point de désaccord sur l’argent exposez-vous ?"
+      "Quel enjeu présentez-vous ?",
+      "Quelle incertitude signalez-vous ?",
+      "Quel point de désaccord exposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g28",
-    "prompt": "Rédigez un plaidoyer nuancé pour la qualité de vie au travail. Renforcez votre thèse en intégrant la meilleure objection.",
+    "prompt": "Prenez la défense d'une réduction collective du temps de travail, en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11822,14 +11822,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle thèse défendez-vous sur le travail ?",
-      "Quelle meilleure objection au travail intégrez-vous ?",
-      "Quel cas concret rend votre thèse sur le travail plus crédible ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection intégrez-vous ?",
+      "Quel exemple renforce votre propos ?"
     ]
   },
   {
     "id": "fr:writing:c1g29",
-    "prompt": "Expliquez les mécanismes du chômage des jeunes et leurs effets systémiques. Montrez les limites de l'explication.",
+    "prompt": "Expliquez les mécanismes institutionnels du chômage des jeunes et leurs effets systémiques. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11845,14 +11845,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme du chômage expliquez-vous d’abord ?",
-      "Quel effet systémique du chômage montrez-vous ?",
-      "Quelle limite de votre explication du chômage reconnaissez-vous ?"
+      "Quel mécanisme expliquez-vous d'abord ?",
+      "Quel effet systémique montrez-vous ?",
+      "Quelle limite de votre explication reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g30",
-    "prompt": "Rédigez un protocole d'évaluation pour un programme de formation. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Concevez un cadre d'évaluation d'un dispositif de formation professionnelle. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11868,14 +11868,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation de la formation retenez-vous ?",
-      "Quel indicateur mesurerait la formation ?",
-      "Quel risque de votre protocole sur la formation faut-il prévenir ?"
+      "Quel critère retenez-vous ?",
+      "Quel indicateur mesurez-vous ?",
+      "Quel risque prévenez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g31",
-    "prompt": "Synthétisez un débat sur les devoirs à la maison en restituant les désaccords sans les caricaturer.",
+    "prompt": "Confrontez deux positions sur la notation à l'école, sans caricaturer leurs désaccords.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11891,14 +11891,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel désaccord sur les devoirs restituez-vous ?",
-      "Quelle position sur les devoirs risquez-vous de caricaturer ?",
-      "Quel équilibre proposez-vous pour les devoirs ?"
+      "Quelle première position restituez-vous ?",
+      "Quel point faible signalez-vous ?",
+      "Quelle seconde position présentez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g32",
-    "prompt": "Rédigez une critique de fond d'une méthode d'apprentissage des langues. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Évaluez la portée et les limites de l'évaluation des langues par niveaux. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11914,14 +11914,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position existante sur les langues situez-vous ?",
-      "Quel critère fonde votre jugement sur les langues ?",
-      "Quelle limite de votre critique des langues reconnaissez-vous ?"
+      "Quel objet critiquez-vous ?",
+      "Quel critère de jugement utilisez-vous ?",
+      "Quelle limite reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g33",
-    "prompt": "Écrivez un message à un ami au sujet de l'immigration. Complexifiez une opinion que vous partagiez.",
+    "prompt": "Écrivez un message à un ami pour discuter de la différence entre accueil et intégration. Complexifiez une opinion que vous partagiez.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11937,14 +11937,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle opinion sur l’immigration avez-vous complexifiée ?",
-      "Qu’est-ce qui a changé dans votre point de vue sur l’immigration ?",
-      "Quelle question posez-vous à votre ami sur l’immigration ?"
+      "Quelle opinion complexifiez-vous ?",
+      "Qu'est-ce qui a changé dans votre point de vue ?",
+      "Quelle question posez-vous à votre ami ?"
     ]
   },
   {
     "id": "fr:writing:c1g34",
-    "prompt": "Rédigez un message formel à une entreprise au sujet de la diversité. Justifiez une demande en anticipant les réserves.",
+    "prompt": "Adressez une requête formelle à une entreprise : proposez une politique de diversité qui ne se limite pas à des objectifs chiffrés. Justifiez votre demande en anticipant les réserves.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11960,14 +11960,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle demande formulez-vous sur la diversité ?",
-      "Quelle réserve sur la diversité anticipez-vous ?",
-      "Quel résultat attendez-vous pour la diversité ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument développez-vous ?",
+      "Quelle réserve anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g35",
-    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur les traditions repose sur un malentendu. Montrez le déplacement.",
+    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur les traditions repose sur une confusion entre mémoire et identité. Montrez le déplacement.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11983,14 +11983,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel malentendu sur les traditions sépare les deux personnages ?",
-      "Comment le déplacement de leur désaccord sur les traditions se manifeste-t-il ?",
-      "Quelle phrase révèle le malentendu sur les traditions ?"
+      "Quel malentendu sépare les personnages ?",
+      "Comment le déplacement se manifeste-t-il ?",
+      "Quelle phrase révèle le malentendu ?"
     ]
   },
   {
     "id": "fr:writing:c1g36",
-    "prompt": "Écrivez une page de journal sur l'évolution de votre pensée au sujet des fêtes. Quelle idée avez-vous abandonnée ?",
+    "prompt": "Dans votre journal, revenez sur le moment où votre conception de la mémoire collective a changé. Quelle idée avez-vous abandonnée ?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12006,14 +12006,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle idée sur les fêtes avez-vous abandonnée ?",
-      "Qu’est-ce qui a provoqué ce changement dans votre pensée sur les fêtes ?",
-      "Quelle question reste ouverte sur les fêtes ?"
+      "Quelle idée avez-vous abandonnée ?",
+      "Qu'est-ce qui a provoqué ce changement ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
     "id": "fr:writing:c1g37",
-    "prompt": "Décrivez l'évolution de la gastronomie dans votre région en distinguant les tendances profondes des phénomènes de surface.",
+    "prompt": "Décrivez les transformations des pratiques alimentaires en distinguant les tendances structurelles des effets de mode.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12029,14 +12029,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle tendance profonde de la gastronomie décrivez-vous ?",
-      "Quel phénomène de surface masque cette tendance à propos de la gastronomie ?",
-      "Quel exemple illustre l’évolution de la gastronomie ?"
+      "Quelle tendance structurelle décrivez-vous ?",
+      "Quel effet de mode relevez-vous ?",
+      "Quel exemple illustre votre analyse ?"
     ]
   },
   {
     "id": "fr:writing:c1g38",
-    "prompt": "Racontez un épisode lié au climat qui a modifié vos certitudes. Quelle nuance en avez-vous tirée ?",
+    "prompt": "Racontez un épisode qui a ébranlé votre compréhension de l'action climatique. Quelle nuance en avez-vous tirée ?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12052,14 +12052,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle certitude sur le climat cet épisode a-t-il modifiée ?",
-      "Quelle nuance sur le climat en avez-vous tirée ?",
-      "Quel détail rend ce récit sur le climat crédible ?"
+      "Quel épisode racontez-vous ?",
+      "Quelle nuance en avez-vous tirée ?",
+      "Qu'est-ce que cela change dans votre compréhension ?"
     ]
   },
   {
     "id": "fr:writing:c1g39",
-    "prompt": "Rédigez une note d'analyse sur les économies d'énergie. Présentez les enjeux, les incertitudes et les points de désaccord.",
+    "prompt": "Éclairez la décision publique sur la transition énergétique : présentez les enjeux, les incertitudes et les points de désaccord.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12075,14 +12075,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel enjeu de l’énergie présentez-vous ?",
-      "Quelle incertitude sur l’énergie devez-vous signaler ?",
-      "Quel point de désaccord sur l’énergie exposez-vous ?"
+      "Quel enjeu présentez-vous ?",
+      "Quelle incertitude signalez-vous ?",
+      "Quel point de désaccord exposez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g40",
-    "prompt": "Rédigez un plaidoyer nuancé pour réduire la pollution. Renforcez votre thèse en intégrant la meilleure objection.",
+    "prompt": "Prenez la défense d'une justice environnementale, en intégrant la meilleure objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12098,14 +12098,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle thèse défendez-vous sur la pollution ?",
-      "Quelle meilleure objection à la pollution intégrez-vous ?",
-      "Quel cas concret rend votre thèse sur la pollution plus crédible ?"
+      "Quelle thèse défendez-vous ?",
+      "Quelle objection intégrez-vous ?",
+      "Quel exemple renforce votre propos ?"
     ]
   },
   {
     "id": "fr:writing:c1g41",
-    "prompt": "Expliquez les mécanismes de la mobilité en ville et leurs effets systémiques. Montrez les limites de l'explication.",
+    "prompt": "Expliquez les logiques sociales de la mobilité et leurs effets systémiques. Montrez les limites de l'explication.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12121,14 +12121,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel mécanisme de la mobilité expliquez-vous d’abord ?",
-      "Quel effet systémique de la mobilité montrez-vous ?",
-      "Quelle limite de votre explication de la mobilité reconnaissez-vous ?"
+      "Quel mécanisme expliquez-vous d'abord ?",
+      "Quel effet systémique montrez-vous ?",
+      "Quelle limite de votre explication reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g42",
-    "prompt": "Rédigez un protocole d'évaluation pour un usage raisonné du numérique. Définissez les critères, les indicateurs et les risques.",
+    "prompt": "Concevez un cadre d'évaluation des usages numériques en entreprise. Définissez les critères, les indicateurs et les risques.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12144,14 +12144,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel critère d’évaluation du numérique retenez-vous ?",
-      "Quel indicateur mesurerait le numérique ?",
-      "Quel risque de votre protocole sur le numérique faut-il prévenir ?"
+      "Quel critère retenez-vous ?",
+      "Quel indicateur mesurez-vous ?",
+      "Quel risque prévenez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g43",
-    "prompt": "Synthétisez un débat sur la publicité en restituant les désaccords sans les caricaturer.",
+    "prompt": "Confrontez deux positions sur la régulation de la publicité, sans caricaturer leurs désaccords.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12167,14 +12167,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel désaccord sur la publicité restituez-vous ?",
-      "Quelle position sur la publicité risquez-vous de caricaturer ?",
-      "Quel équilibre proposez-vous face à la publicité ?"
+      "Quelle première position restituez-vous ?",
+      "Quel point faible signalez-vous ?",
+      "Quelle seconde position présentez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g44",
-    "prompt": "Rédigez une critique de fond sur la consommation responsable. Situez votre jugement par rapport aux positions existantes.",
+    "prompt": "Évaluez la portée et les limites de la notion de consommateur responsable. Situez votre jugement par rapport aux positions existantes.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12190,14 +12190,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle position existante sur la consommation situez-vous ?",
-      "Quel critère fonde votre jugement sur la consommation ?",
-      "Quelle limite de votre critique de la consommation reconnaissez-vous ?"
+      "Quel objet critiquez-vous ?",
+      "Quel critère de jugement utilisez-vous ?",
+      "Quelle limite reconnaissez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g45",
-    "prompt": "Écrivez un message à un ami au sujet du temps libre. Complexifiez une opinion que vous partagiez.",
+    "prompt": "Écrivez un message à un ami pour discuter de la différence entre loisir et temps libre. Complexifiez une opinion que vous partagiez.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12213,14 +12213,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle opinion sur le temps libre avez-vous complexifiée ?",
-      "Qu’est-ce qui a changé dans votre point de vue sur le temps libre ?",
-      "Quelle question posez-vous à votre ami sur le temps libre ?"
+      "Quelle opinion complexifiez-vous ?",
+      "Qu'est-ce qui a changé dans votre point de vue ?",
+      "Quelle question posez-vous à votre ami ?"
     ]
   },
   {
     "id": "fr:writing:c1g46",
-    "prompt": "Rédigez un message formel à un centre de santé au sujet du sommeil. Justifiez une demande en anticipant les réserves.",
+    "prompt": "Adressez une requête formelle à un centre de santé : proposez une réflexion sur la médicalisation du sommeil. Justifiez votre demande en anticipant les réserves.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12236,14 +12236,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle demande formulez-vous sur le sommeil ?",
-      "Quelle réserve sur le sommeil anticipez-vous ?",
-      "Quel résultat attendez-vous pour le sommeil ?"
+      "Quelle demande formulez-vous ?",
+      "Quel argument développez-vous ?",
+      "Quelle réserve anticipez-vous ?"
     ]
   },
   {
     "id": "fr:writing:c1g47",
-    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur le stress repose sur un malentendu. Montrez le déplacement.",
+    "prompt": "Écrivez une scène où deux personnages découvrent que leur désaccord sur le stress repose sur une confusion entre fatigue et souffrance. Montrez le déplacement.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12259,14 +12259,14 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quel malentendu sur le stress sépare les deux personnages ?",
-      "Comment le déplacement de leur désaccord sur le stress se manifeste-t-il ?",
-      "Quelle phrase révèle le malentendu sur le stress ?"
+      "Quel malentendu sépare les personnages ?",
+      "Comment le déplacement se manifeste-t-il ?",
+      "Quelle phrase révèle le malentendu ?"
     ]
   },
   {
     "id": "fr:writing:c1g48",
-    "prompt": "Écrivez une page de journal sur l'évolution de votre pensée au sujet de la solidarité. Quelle idée avez-vous abandonnée ?",
+    "prompt": "Dans votre journal, revenez sur le jour où votre conception de la justice a changé. Quelle idée avez-vous abandonnée ?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -12282,9 +12282,9 @@
       "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
     ],
     "follow_ups": [
-      "Quelle idée sur la solidarité avez-vous abandonnée ?",
-      "Qu’est-ce qui a provoqué ce changement dans votre pensée sur la solidarité ?",
-      "Quelle question reste ouverte sur la solidarité ?"
+      "Quelle idée avez-vous abandonnée ?",
+      "Qu'est-ce qui a provoqué ce changement ?",
+      "Quelle question reste ouverte ?"
     ]
   },
   {
