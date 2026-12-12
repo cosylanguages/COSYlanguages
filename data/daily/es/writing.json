@@ -3055,7 +3055,7 @@
   },
   {
     "id": "es:writing:a2e1",
-    "prompt": "Escriba un correo a un amigo sobre la salud. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba un mensaje breve a un amigo: qué hace para estar sano.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3079,7 +3079,7 @@
   },
   {
     "id": "es:writing:a2e2",
-    "prompt": "Escriba un mensaje sobre la alimentación para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve para el barrio: hay un taller de comida.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3103,7 +3103,7 @@
   },
   {
     "id": "es:writing:a2e3",
-    "prompt": "Escriba una nota sobre el deporte para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba una lista de tres deportes que le gustan.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3127,7 +3127,7 @@
   },
   {
     "id": "es:writing:a2e4",
-    "prompt": "Describa una situación de su vida diaria sobre la familia. ¿Qué pasó?",
+    "prompt": "Escriba una tarjeta: un domingo con su familia.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3151,7 +3151,7 @@
   },
   {
     "id": "es:writing:a2e5",
-    "prompt": "Escriba un correo a un amigo sobre los amigos. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba un mensaje breve: el día que conoció a Ana.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3175,7 +3175,7 @@
   },
   {
     "id": "es:writing:a2e6",
-    "prompt": "Escriba un mensaje sobre el trabajo para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve: busca un trabajo de verano.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3199,7 +3199,7 @@
   },
   {
     "id": "es:writing:a2e7",
-    "prompt": "Escriba una nota sobre la escuela para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba una lista: tres asignaturas que le gustan.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3223,7 +3223,7 @@
   },
   {
     "id": "es:writing:a2e8",
-    "prompt": "Describa una situación de su vida diaria sobre la formación. ¿Qué pasó?",
+    "prompt": "Escriba un mensaje breve: un problema en su curso.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3247,7 +3247,7 @@
   },
   {
     "id": "es:writing:a2e9",
-    "prompt": "Escriba un correo a un amigo sobre los estudios. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba una nota breve: qué estudia y dónde.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3271,7 +3271,7 @@
   },
   {
     "id": "es:writing:a2e10",
-    "prompt": "Escriba un mensaje sobre el dinero para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una invitación: una feria para ahorrar.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3295,7 +3295,7 @@
   },
   {
     "id": "es:writing:a2e11",
-    "prompt": "Escriba una nota sobre la vivienda para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba una lista: tres cosas de su casa.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3319,7 +3319,7 @@
   },
   {
     "id": "es:writing:a2e12",
-    "prompt": "Describa una situación de su vida diaria sobre la ciudad. ¿Qué pasó?",
+    "prompt": "Escriba una nota breve: un paseo por su ciudad.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3343,7 +3343,7 @@
   },
   {
     "id": "es:writing:a2e13",
-    "prompt": "Escriba un correo a un amigo sobre el pueblo. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba un mensaje breve: cómo es su pueblo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3367,7 +3367,7 @@
   },
   {
     "id": "es:writing:a2e14",
-    "prompt": "Escriba un mensaje sobre el medio ambiente para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve: una limpieza del barrio.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3391,7 +3391,7 @@
   },
   {
     "id": "es:writing:a2e15",
-    "prompt": "Escriba una nota sobre el tiempo para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba un mensaje breve: el tiempo de hoy.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3415,7 +3415,7 @@
   },
   {
     "id": "es:writing:a2e16",
-    "prompt": "Describa una situación de su vida diaria sobre el clima. ¿Qué pasó?",
+    "prompt": "Escriba una tarjeta: un día de lluvia.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3439,7 +3439,7 @@
   },
   {
     "id": "es:writing:a2e17",
-    "prompt": "Escriba un correo a un amigo sobre los viajes. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba un mensaje breve: recomiende un viaje.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3463,7 +3463,7 @@
   },
   {
     "id": "es:writing:a2e18",
-    "prompt": "Escriba un mensaje sobre las vacaciones para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una invitación: una excursión.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3487,7 +3487,7 @@
   },
   {
     "id": "es:writing:a2e19",
-    "prompt": "Escriba una nota sobre el hotel para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba una nota breve: un hotel donde estuvo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3511,7 +3511,7 @@
   },
   {
     "id": "es:writing:a2e20",
-    "prompt": "Describa una situación de su vida diaria sobre el transporte. ¿Qué pasó?",
+    "prompt": "Escriba un mensaje breve: el autobús llega tarde.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3535,7 +3535,7 @@
   },
   {
     "id": "es:writing:a2e21",
-    "prompt": "Escriba un correo a un amigo sobre la tecnología. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba una lista: tres aparatos que usa.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3559,7 +3559,7 @@
   },
   {
     "id": "es:writing:a2e22",
-    "prompt": "Escriba un mensaje sobre internet para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve: un curso de internet.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3583,7 +3583,7 @@
   },
   {
     "id": "es:writing:a2e23",
-    "prompt": "Escriba una nota sobre las redes sociales para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba un mensaje breve: las redes sociales.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3607,7 +3607,7 @@
   },
   {
     "id": "es:writing:a2e24",
-    "prompt": "Describa una situación de su vida diaria sobre el móvil. ¿Qué pasó?",
+    "prompt": "Escriba una lista: tres usos del móvil.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3631,7 +3631,7 @@
   },
   {
     "id": "es:writing:a2e25",
-    "prompt": "Escriba un correo a un amigo sobre la música. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba un mensaje breve: música para estudiar.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3655,7 +3655,7 @@
   },
   {
     "id": "es:writing:a2e26",
-    "prompt": "Escriba un mensaje sobre el cine para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una invitación: una noche de cine.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3679,7 +3679,7 @@
   },
   {
     "id": "es:writing:a2e27",
-    "prompt": "Escriba una nota sobre la televisión para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba una nota breve: su programa favorito.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3703,7 +3703,7 @@
   },
   {
     "id": "es:writing:a2e28",
-    "prompt": "Describa una situación de su vida diaria sobre la lectura. ¿Qué pasó?",
+    "prompt": "Escriba un mensaje breve: el libro que está leyendo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3727,7 +3727,7 @@
   },
   {
     "id": "es:writing:a2e29",
-    "prompt": "Escriba un correo a un amigo sobre la cultura. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba una invitación: una actividad cultural.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3751,7 +3751,7 @@
   },
   {
     "id": "es:writing:a2e30",
-    "prompt": "Escriba un mensaje sobre las fiestas para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una invitación: cumpleaños de un amigo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3775,7 +3775,7 @@
   },
   {
     "id": "es:writing:a2e31",
-    "prompt": "Escriba una nota sobre la comida para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba una nota breve: la comida del comedor.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3799,7 +3799,7 @@
   },
   {
     "id": "es:writing:a2e32",
-    "prompt": "Describa una situación de su vida diaria sobre la cocina. ¿Qué pasó?",
+    "prompt": "Escriba una lista: los pasos de su receta.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3823,7 +3823,7 @@
   },
   {
     "id": "es:writing:a2e33",
-    "prompt": "Escriba un correo a un amigo sobre la ropa. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba un mensaje breve: la ropa que compró.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3847,7 +3847,7 @@
   },
   {
     "id": "es:writing:a2e34",
-    "prompt": "Escriba un mensaje sobre las compras para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve: una tienda nueva.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3871,7 +3871,7 @@
   },
   {
     "id": "es:writing:a2e35",
-    "prompt": "Escriba una nota sobre el tiempo libre para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba una lista: tres actividades de tiempo libre.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3895,7 +3895,7 @@
   },
   {
     "id": "es:writing:a2e36",
-    "prompt": "Describa una situación de su vida diaria sobre el ejercicio. ¿Qué pasó?",
+    "prompt": "Escriba una lista: su rutina de ejercicio.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3919,7 +3919,7 @@
   },
   {
     "id": "es:writing:a2e37",
-    "prompt": "Escriba un correo a un amigo sobre el sueño. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba un mensaje breve: qué hace antes de dormir.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3943,7 +3943,7 @@
   },
   {
     "id": "es:writing:a2e38",
-    "prompt": "Escriba un mensaje sobre el estrés para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve: una charla contra el estrés.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3967,7 +3967,7 @@
   },
   {
     "id": "es:writing:a2e39",
-    "prompt": "Escriba una nota sobre la amistad para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba un mensaje breve: por qué admira a su amigo.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -3991,7 +3991,7 @@
   },
   {
     "id": "es:writing:a2e40",
-    "prompt": "Describa una situación de su vida diaria sobre el barrio. ¿Qué pasó?",
+    "prompt": "Escriba una nota breve: qué hay cerca de su casa.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4015,7 +4015,7 @@
   },
   {
     "id": "es:writing:a2e41",
-    "prompt": "Escriba un correo a un amigo sobre el voluntariado. Cuente su experiencia y haga dos preguntas.",
+    "prompt": "Escriba un mensaje breve: ayudó en una asociación.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4039,7 +4039,7 @@
   },
   {
     "id": "es:writing:a2e42",
-    "prompt": "Escriba un mensaje sobre la política para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve: un debate político.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4063,7 +4063,7 @@
   },
   {
     "id": "es:writing:a2e43",
-    "prompt": "Escriba una nota sobre la educación para el periódico del colegio. Diga su opinión.",
+    "prompt": "Escriba una lista: tres normas de su escuela.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4087,7 +4087,7 @@
   },
   {
     "id": "es:writing:a2e44",
-    "prompt": "Describa una situación de su vida diaria sobre la lengua. ¿Qué pasó?",
+    "prompt": "Escriba una lista: tres formas de practicar idiomas.",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4111,7 +4111,7 @@
   },
   {
     "id": "es:writing:a2g1",
-    "prompt": "Describa cómo ha cambiado el tema de la salud en su vida. ¿Qué es diferente ahora?",
+    "prompt": "Escriba una lista: tres hábitos sanos.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4134,7 +4134,7 @@
   },
   {
     "id": "es:writing:a2g2",
-    "prompt": "Cuente una historia sobre la alimentación. ¿Qué pasó y qué aprendió?",
+    "prompt": "Escriba un mensaje breve: una comida especial.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4157,7 +4157,7 @@
   },
   {
     "id": "es:writing:a2g3",
-    "prompt": "Escriba un texto sobre el deporte para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve: un partido en el barrio.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4180,7 +4180,7 @@
   },
   {
     "id": "es:writing:a2g4",
-    "prompt": "Escriba un texto para convencer a sus amigos sobre la familia. Dé dos razones.",
+    "prompt": "Escriba un mensaje breve: invite a hacer deporte.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4203,7 +4203,7 @@
   },
   {
     "id": "es:writing:a2g5",
-    "prompt": "Explique el tema de los amigos con un ejemplo. ¿Por qué es importante?",
+    "prompt": "Escriba una lista: tres cosas de un buen amigo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4226,7 +4226,7 @@
   },
   {
     "id": "es:writing:a2g6",
-    "prompt": "Escriba una guía corta sobre el trabajo. Indique los pasos principales.",
+    "prompt": "Escriba una lista: pasos para buscar trabajo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4272,7 +4272,7 @@
   },
   {
     "id": "es:writing:a2g8",
-    "prompt": "Escriba una valoración corta sobre la formación. ¿Qué está bien y qué no?",
+    "prompt": "Escriba una nota breve: un curso de formación.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4295,7 +4295,7 @@
   },
   {
     "id": "es:writing:a2g9",
-    "prompt": "Escriba un mensaje a un amigo sobre los estudios. Diga su opinión y pregunte la suya.",
+    "prompt": "Escriba un mensaje breve: qué quiere estudiar.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4318,7 +4318,7 @@
   },
   {
     "id": "es:writing:a2g10",
-    "prompt": "Escriba un correo formal sobre el dinero. Pida información.",
+    "prompt": "Escriba una nota breve a su banco: pida información.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4364,7 +4364,7 @@
   },
   {
     "id": "es:writing:a2g12",
-    "prompt": "Escriba una entrada de diario sobre la ciudad. ¿Qué le ha preocupado hoy?",
+    "prompt": "Escriba una nota breve: un problema de su ciudad.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4387,7 +4387,7 @@
   },
   {
     "id": "es:writing:a2g13",
-    "prompt": "Describa cómo ha cambiado el tema del pueblo en su vida. ¿Qué es diferente ahora?",
+    "prompt": "Escriba una lista: tres tiendas de su pueblo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4410,7 +4410,7 @@
   },
   {
     "id": "es:writing:a2g14",
-    "prompt": "Cuente una historia sobre el medio ambiente. ¿Qué pasó y qué aprendió?",
+    "prompt": "Escriba una lista: tres cosas para reciclar.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4433,7 +4433,7 @@
   },
   {
     "id": "es:writing:a2g15",
-    "prompt": "Escriba un texto sobre el tiempo para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una nota breve: el tiempo en su región.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4456,7 +4456,7 @@
   },
   {
     "id": "es:writing:a2g16",
-    "prompt": "Escriba un texto para convencer a sus amigos sobre el clima. Dé dos razones.",
+    "prompt": "Escriba una lista: tres formas de ahorrar agua.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4479,7 +4479,7 @@
   },
   {
     "id": "es:writing:a2g17",
-    "prompt": "Explique el tema de los viajes con un ejemplo. ¿Por qué es importante?",
+    "prompt": "Escriba un mensaje breve: por qué le gusta viajar.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4502,7 +4502,7 @@
   },
   {
     "id": "es:writing:a2g18",
-    "prompt": "Escriba una guía corta sobre las vacaciones. Indique los pasos principales.",
+    "prompt": "Escriba una lista: pasos para una excursión.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4571,7 +4571,7 @@
   },
   {
     "id": "es:writing:a2g21",
-    "prompt": "Escriba un mensaje a un amigo sobre la tecnología. Diga su opinión y pregunte la suya.",
+    "prompt": "Escriba un mensaje breve: un aparato nuevo.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4594,7 +4594,7 @@
   },
   {
     "id": "es:writing:a2g22",
-    "prompt": "Escriba un correo formal sobre internet. Pida información.",
+    "prompt": "Escriba una nota breve: pida ayuda con internet.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4640,7 +4640,7 @@
   },
   {
     "id": "es:writing:a2g24",
-    "prompt": "Escriba una entrada de diario sobre el móvil. ¿Qué le ha preocupado hoy?",
+    "prompt": "Escriba una nota breve: un problema del móvil.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4663,7 +4663,7 @@
   },
   {
     "id": "es:writing:a2g25",
-    "prompt": "Describa cómo ha cambiado el tema de la música en su vida. ¿Qué es diferente ahora?",
+    "prompt": "Escriba una lista: tres canciones que le gustan.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4686,7 +4686,7 @@
   },
   {
     "id": "es:writing:a2g26",
-    "prompt": "Cuente una historia sobre el cine. ¿Qué pasó y qué aprendió?",
+    "prompt": "Escriba un mensaje breve: una película.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4709,7 +4709,7 @@
   },
   {
     "id": "es:writing:a2g27",
-    "prompt": "Escriba un texto sobre la televisión para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una lista: tres programas de televisión.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4732,7 +4732,7 @@
   },
   {
     "id": "es:writing:a2g28",
-    "prompt": "Escriba un texto para convencer a sus amigos sobre la lectura. Dé dos razones.",
+    "prompt": "Escriba un mensaje breve: invite a leer.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4755,7 +4755,7 @@
   },
   {
     "id": "es:writing:a2g29",
-    "prompt": "Explique el tema de la cultura con un ejemplo. ¿Por qué es importante?",
+    "prompt": "Escriba una nota breve: una actividad cultural.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4778,7 +4778,7 @@
   },
   {
     "id": "es:writing:a2g30",
-    "prompt": "Escriba una guía corta sobre las fiestas. Indique los pasos principales.",
+    "prompt": "Escriba una lista: pasos para una fiesta.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4824,7 +4824,7 @@
   },
   {
     "id": "es:writing:a2g32",
-    "prompt": "Escriba una valoración corta sobre la cocina. ¿Qué está bien y qué no?",
+    "prompt": "Escriba una nota breve: un restaurante.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4847,7 +4847,7 @@
   },
   {
     "id": "es:writing:a2g33",
-    "prompt": "Escriba un mensaje a un amigo sobre la ropa. Diga su opinión y pregunte la suya.",
+    "prompt": "Escriba un mensaje breve: una camiseta nueva.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4916,7 +4916,7 @@
   },
   {
     "id": "es:writing:a2g36",
-    "prompt": "Escriba una entrada de diario sobre el ejercicio. ¿Qué le ha preocupado hoy?",
+    "prompt": "Escriba una nota breve: el ejercicio.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4939,7 +4939,7 @@
   },
   {
     "id": "es:writing:a2g37",
-    "prompt": "Describa cómo ha cambiado el tema del sueño en su vida. ¿Qué es diferente ahora?",
+    "prompt": "Escriba una lista: tres cosas para dormir mejor.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4962,7 +4962,7 @@
   },
   {
     "id": "es:writing:a2g38",
-    "prompt": "Cuente una historia sobre el estrés. ¿Qué pasó y qué aprendió?",
+    "prompt": "Escriba un mensaje breve: el estrés.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -4985,7 +4985,7 @@
   },
   {
     "id": "es:writing:a2g39",
-    "prompt": "Escriba un texto sobre la amistad para sus vecinos. Dé la información más importante.",
+    "prompt": "Escriba una lista: tres formas de hacer amigos.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5008,7 +5008,7 @@
   },
   {
     "id": "es:writing:a2g40",
-    "prompt": "Escriba un texto para convencer a sus amigos sobre el barrio. Dé dos razones.",
+    "prompt": "Escriba una nota breve: una tienda de su barrio.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5054,7 +5054,7 @@
   },
   {
     "id": "es:writing:a2g42",
-    "prompt": "Escriba una guía corta sobre la política. Indique los pasos principales.",
+    "prompt": "Escriba una lista: pasos para informarse.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5100,7 +5100,7 @@
   },
   {
     "id": "es:writing:a2g44",
-    "prompt": "Escriba una valoración corta sobre la lengua. ¿Qué está bien y qué no?",
+    "prompt": "Escriba una nota breve: una aplicación de idiomas.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5123,7 +5123,7 @@
   },
   {
     "id": "es:writing:a2g45",
-    "prompt": "Escriba un mensaje a un amigo sobre la migración. Diga su opinión y pregunte la suya.",
+    "prompt": "Escriba un mensaje breve: la migración.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5146,7 +5146,7 @@
   },
   {
     "id": "es:writing:a2g46",
-    "prompt": "Escriba un correo formal sobre la diversidad. Pida información.",
+    "prompt": "Escriba una nota breve: pida información sobre diversidad.",
     "level": "A2",
     "curated": true,
     "track": "general",
@@ -5169,7 +5169,7 @@
   },
   {
     "id": "es:writing:b1e1",
-    "prompt": "Escriba una carta sobre la salud. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta a una amiga: cuente cómo cuida su salud y pregunte por la suya.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5193,7 +5193,7 @@
   },
   {
     "id": "es:writing:b1e2",
-    "prompt": "Escriba un correo formal sobre la alimentación. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal al ayuntamiento: solicite información sobre un curso de alimentación.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5217,7 +5217,7 @@
   },
   {
     "id": "es:writing:b1e3",
-    "prompt": "Escriba un artículo sobre el deporte. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo para una revista local: dé su opinión sobre el deporte y responda a una objeción.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5241,7 +5241,7 @@
   },
   {
     "id": "es:writing:b1e4",
-    "prompt": "Escriba un informe breve sobre la familia. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe breve: explique por qué las familias pasan menos tiempo juntas y proponga una solución.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5265,7 +5265,7 @@
   },
   {
     "id": "es:writing:b1e5",
-    "prompt": "Escriba una carta sobre los amigos. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta a un amigo: cuente cómo conoció a su mejor amigo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5289,7 +5289,7 @@
   },
   {
     "id": "es:writing:b1e6",
-    "prompt": "Escriba un correo formal sobre el trabajo. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal a una empresa: pida información sobre el teletrabajo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5313,7 +5313,7 @@
   },
   {
     "id": "es:writing:b1e7",
-    "prompt": "Escriba un artículo sobre la escuela. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿qué debería cambiar en la escuela? Dé dos razones.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5337,7 +5337,7 @@
   },
   {
     "id": "es:writing:b1e8",
-    "prompt": "Escriba un informe breve sobre la formación. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: describa un problema de formación en su barrio y proponga una medida.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5361,7 +5361,7 @@
   },
   {
     "id": "es:writing:b1e9",
-    "prompt": "Escriba una carta sobre los estudios. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: cuente su experiencia en los estudios y pida consejo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5385,7 +5385,7 @@
   },
   {
     "id": "es:writing:b1e10",
-    "prompt": "Escriba un correo formal sobre el dinero. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal al banco: explique su solicitud de un préstamo pequeño.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5409,7 +5409,7 @@
   },
   {
     "id": "es:writing:b1e11",
-    "prompt": "Escriba un artículo sobre la vivienda. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ventajas y desventajas de vivir de alquiler.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5433,7 +5433,7 @@
   },
   {
     "id": "es:writing:b1e12",
-    "prompt": "Escriba un informe breve sobre la ciudad. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: describa el problema del transporte en su ciudad y una solución.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5457,7 +5457,7 @@
   },
   {
     "id": "es:writing:b1e13",
-    "prompt": "Escriba una carta sobre el pueblo. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: cuente cómo es la vida en su pueblo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5481,7 +5481,7 @@
   },
   {
     "id": "es:writing:b1e14",
-    "prompt": "Escriba un correo formal sobre el medio ambiente. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal: solicite una subvención para un proyecto de reciclaje.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5505,7 +5505,7 @@
   },
   {
     "id": "es:writing:b1e15",
-    "prompt": "Escriba un artículo sobre el tiempo. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿cómo afecta el tiempo a nuestro estado de ánimo?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5529,7 +5529,7 @@
   },
   {
     "id": "es:writing:b1e16",
-    "prompt": "Escriba un informe breve sobre el clima. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: explique dos efectos del clima en su región.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5553,7 +5553,7 @@
   },
   {
     "id": "es:writing:b1e17",
-    "prompt": "Escriba una carta sobre los viajes. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: recomiende un viaje a un amigo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5577,7 +5577,7 @@
   },
   {
     "id": "es:writing:b1e18",
-    "prompt": "Escriba un correo formal sobre las vacaciones. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal a un hotel: pida información sobre una reserva.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5601,7 +5601,7 @@
   },
   {
     "id": "es:writing:b1e19",
-    "prompt": "Escriba un artículo sobre el hotel. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿qué hace que un hotel sea bueno?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5625,7 +5625,7 @@
   },
   {
     "id": "es:writing:b1e20",
-    "prompt": "Escriba un informe breve sobre el transporte. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: proponga mejoras para el transporte público.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5649,7 +5649,7 @@
   },
   {
     "id": "es:writing:b1e21",
-    "prompt": "Escriba una carta sobre la tecnología. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: cuente cómo usa la tecnología en su día a día.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5673,7 +5673,7 @@
   },
   {
     "id": "es:writing:b1e22",
-    "prompt": "Escriba un correo formal sobre internet. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal: pida ayuda para resolver un problema de internet.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5697,7 +5697,7 @@
   },
   {
     "id": "es:writing:b1e23",
-    "prompt": "Escriba un artículo sobre las redes sociales. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿son buenas las redes sociales para los jóvenes?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5721,7 +5721,7 @@
   },
   {
     "id": "es:writing:b1e24",
-    "prompt": "Escriba un informe breve sobre el móvil. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: ventajas y desventajas del móvil en la escuela.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5745,7 +5745,7 @@
   },
   {
     "id": "es:writing:b1e25",
-    "prompt": "Escriba una carta sobre la música. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: hable de la música que le gusta y por qué.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5769,7 +5769,7 @@
   },
   {
     "id": "es:writing:b1e26",
-    "prompt": "Escriba un correo formal sobre el cine. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal a un cine: pregunte por una actividad escolar.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5793,7 +5793,7 @@
   },
   {
     "id": "es:writing:b1e27",
-    "prompt": "Escriba un artículo sobre la televisión. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿la televisión informa o entretiene?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5817,7 +5817,7 @@
   },
   {
     "id": "es:writing:b1e28",
-    "prompt": "Escriba un informe breve sobre la lectura. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: proponga ideas para fomentar la lectura.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5841,7 +5841,7 @@
   },
   {
     "id": "es:writing:b1e29",
-    "prompt": "Escriba una carta sobre la cultura. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: recomiende una actividad cultural en su ciudad.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5865,7 +5865,7 @@
   },
   {
     "id": "es:writing:b1e30",
-    "prompt": "Escriba un correo formal sobre las fiestas. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal: solicite permiso para organizar una fiesta.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5889,7 +5889,7 @@
   },
   {
     "id": "es:writing:b1e31",
-    "prompt": "Escriba un artículo sobre la comida. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿qué comida representa su cultura?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5913,7 +5913,7 @@
   },
   {
     "id": "es:writing:b1e32",
-    "prompt": "Escriba un informe breve sobre la cocina. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: proponga un taller de cocina para jóvenes.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5937,7 +5937,7 @@
   },
   {
     "id": "es:writing:b1e33",
-    "prompt": "Escriba una carta sobre la ropa. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: cuente una compra de ropa que le gustó.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5961,7 +5961,7 @@
   },
   {
     "id": "es:writing:b1e34",
-    "prompt": "Escriba un correo formal sobre las compras. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal: reclame un producto defectuoso.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5985,7 +5985,7 @@
   },
   {
     "id": "es:writing:b1e35",
-    "prompt": "Escriba un artículo sobre el tiempo libre. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿cómo ha cambiado el tiempo libre?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6009,7 +6009,7 @@
   },
   {
     "id": "es:writing:b1e36",
-    "prompt": "Escriba un informe breve sobre el ejercicio. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: proponga un plan de ejercicio para la oficina.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6033,7 +6033,7 @@
   },
   {
     "id": "es:writing:b1e37",
-    "prompt": "Escriba una carta sobre el sueño. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: cuente cómo duerme y qué le ayuda.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6057,7 +6057,7 @@
   },
   {
     "id": "es:writing:b1e38",
-    "prompt": "Escriba un correo formal sobre el estrés. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal: pida una reunión sobre el estrés en el trabajo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6081,7 +6081,7 @@
   },
   {
     "id": "es:writing:b1e39",
-    "prompt": "Escriba un artículo sobre la amistad. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿qué hace que una amistad dure?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6105,7 +6105,7 @@
   },
   {
     "id": "es:writing:b1e40",
-    "prompt": "Escriba un informe breve sobre el barrio. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: describa su barrio y proponga una mejora.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6129,7 +6129,7 @@
   },
   {
     "id": "es:writing:b1e41",
-    "prompt": "Escriba una carta sobre el voluntariado. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: cuente su experiencia como voluntario.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6153,7 +6153,7 @@
   },
   {
     "id": "es:writing:b1e42",
-    "prompt": "Escriba un correo formal sobre la política. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal: pida información sobre un debate político.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6177,7 +6177,7 @@
   },
   {
     "id": "es:writing:b1e43",
-    "prompt": "Escriba un artículo sobre la educación. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿qué es una buena educación?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6201,7 +6201,7 @@
   },
   {
     "id": "es:writing:b1e44",
-    "prompt": "Escriba un informe breve sobre la lengua. Describa la situación, las causas y una posible solución.",
+    "prompt": "Informe: proponga ideas para practicar idiomas.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6225,7 +6225,7 @@
   },
   {
     "id": "es:writing:b1e45",
-    "prompt": "Escriba una carta sobre la migración. Cuente su experiencia y pregunte por la opinión de la otra persona.",
+    "prompt": "Carta: cuente la experiencia de un amigo migrante.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6249,7 +6249,7 @@
   },
   {
     "id": "es:writing:b1e46",
-    "prompt": "Escriba un correo formal sobre la diversidad. Explique su solicitud y pida una respuesta.",
+    "prompt": "Correo formal: solicite apoyo para un proyecto de diversidad.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6273,7 +6273,7 @@
   },
   {
     "id": "es:writing:b1e47",
-    "prompt": "Escriba un artículo sobre la tradición. Dé su opinión y responda a un posible argumento contrario.",
+    "prompt": "Artículo: ¿qué tradición le gustaría conservar?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6321,7 +6321,7 @@
   },
   {
     "id": "es:writing:b1g1",
-    "prompt": "Describa cómo ha evolucionado el tema de la salud en su entorno. Dé un ejemplo.",
+    "prompt": "Describa cómo ha cambiado su salud en los últimos años.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6344,7 +6344,7 @@
   },
   {
     "id": "es:writing:b1g2",
-    "prompt": "Cuente una historia sobre la alimentación. ¿Cuál fue la decisión más importante?",
+    "prompt": "Cuente una historia sobre una comida que le enseñó algo.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6367,7 +6367,7 @@
   },
   {
     "id": "es:writing:b1g3",
-    "prompt": "Escriba un texto informativo sobre el deporte para una revista local. Dé los datos principales.",
+    "prompt": "Escriba un texto informativo sobre deporte para una revista local.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6390,7 +6390,7 @@
   },
   {
     "id": "es:writing:b1g4",
-    "prompt": "Escriba un texto para convencer a los lectores sobre la familia. Dé dos argumentos y un ejemplo.",
+    "prompt": "Convenza a los lectores de pasar más tiempo con la familia.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6413,7 +6413,7 @@
   },
   {
     "id": "es:writing:b1g5",
-    "prompt": "Explique el tema de los amigos y sus consecuencias. ¿Por qué es importante?",
+    "prompt": "Explique por qué los amigos son importantes.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6436,7 +6436,7 @@
   },
   {
     "id": "es:writing:b1g6",
-    "prompt": "Escriba una guía sobre el trabajo. Indique los pasos principales y un consejo.",
+    "prompt": "Escriba una guía para el primer día de trabajo.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6459,7 +6459,7 @@
   },
   {
     "id": "es:writing:b1g7",
-    "prompt": "Resuma dos posiciones sobre la escuela y señale la diferencia principal.",
+    "prompt": "Explique dos diferencias entre la escuela de antes y la de ahora.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6482,7 +6482,7 @@
   },
   {
     "id": "es:writing:b1g8",
-    "prompt": "Escriba una valoración sobre la formación. ¿Qué ha funcionado y qué podría mejorar?",
+    "prompt": "Valore un curso de formación que conoce.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6505,7 +6505,7 @@
   },
   {
     "id": "es:writing:b1g9",
-    "prompt": "Escriba un mensaje a un amigo sobre los estudios. Cuente su opinión y pregunte la suya.",
+    "prompt": "Mensaje a un amigo: cuente su opinión sobre los estudios.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6528,7 +6528,7 @@
   },
   {
     "id": "es:writing:b1g10",
-    "prompt": "Escriba un mensaje formal sobre el dinero. Pida información y justifique su solicitud.",
+    "prompt": "Mensaje formal: pida información sobre una beca.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6551,7 +6551,7 @@
   },
   {
     "id": "es:writing:b1g11",
-    "prompt": "Escriba una escena sobre la vivienda. Dos personas discuten amistosamente sus opiniones.",
+    "prompt": "Escena: dos vecinos discuten sobre una reforma en el edificio.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6574,7 +6574,7 @@
   },
   {
     "id": "es:writing:b1g12",
-    "prompt": "Escriba una entrada de diario sobre la ciudad. ¿Qué ha cambiado en su forma de pensar?",
+    "prompt": "Diario: cómo ha cambiado su opinión sobre la ciudad.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6597,7 +6597,7 @@
   },
   {
     "id": "es:writing:b1g13",
-    "prompt": "Describa cómo ha evolucionado el tema del pueblo en su entorno. Dé un ejemplo.",
+    "prompt": "Describa cómo ha cambiado su pueblo en diez años.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6620,7 +6620,7 @@
   },
   {
     "id": "es:writing:b1g14",
-    "prompt": "Cuente una historia sobre el medio ambiente. ¿Cuál fue la decisión más importante?",
+    "prompt": "Cuente una historia sobre un problema ambiental.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6643,7 +6643,7 @@
   },
   {
     "id": "es:writing:b1g15",
-    "prompt": "Escriba un texto informativo sobre el tiempo para una revista local. Dé los datos principales.",
+    "prompt": "Texto informativo: cómo afecta el tiempo a su región.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6666,7 +6666,7 @@
   },
   {
     "id": "es:writing:b1g16",
-    "prompt": "Escriba un texto para convencer a los lectores sobre el clima. Dé dos argumentos y un ejemplo.",
+    "prompt": "Convenza a los lectores de ahorrar agua.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6689,7 +6689,7 @@
   },
   {
     "id": "es:writing:b1g17",
-    "prompt": "Explique el tema de los viajes y sus consecuencias. ¿Por qué es importante?",
+    "prompt": "Explique por qué viajar cambia a las personas.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6712,7 +6712,7 @@
   },
   {
     "id": "es:writing:b1g18",
-    "prompt": "Escriba una guía sobre las vacaciones. Indique los pasos principales y un consejo.",
+    "prompt": "Guía para preparar unas vacaciones económicas.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6735,7 +6735,7 @@
   },
   {
     "id": "es:writing:b1g19",
-    "prompt": "Resuma dos posiciones sobre el hotel y señale la diferencia principal.",
+    "prompt": "Describa cómo ha cambiado el turismo en su región.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6758,7 +6758,7 @@
   },
   {
     "id": "es:writing:b1g20",
-    "prompt": "Escriba una valoración sobre el transporte. ¿Qué ha funcionado y qué podría mejorar?",
+    "prompt": "Valore el transporte público de su ciudad.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6781,7 +6781,7 @@
   },
   {
     "id": "es:writing:b1g21",
-    "prompt": "Escriba un mensaje a un amigo sobre la tecnología. Cuente su opinión y pregunte la suya.",
+    "prompt": "Mensaje a un amigo: cuente cómo usa la tecnología.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6804,7 +6804,7 @@
   },
   {
     "id": "es:writing:b1g22",
-    "prompt": "Escriba un mensaje formal sobre internet. Pida información y justifique su solicitud.",
+    "prompt": "Mensaje formal: pida ayuda con un problema de internet.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6827,7 +6827,7 @@
   },
   {
     "id": "es:writing:b1g23",
-    "prompt": "Escriba una escena sobre las redes sociales. Dos personas discuten amistosamente sus opiniones.",
+    "prompt": "Escena: dos amigos discuten sobre el uso del móvil.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6850,7 +6850,7 @@
   },
   {
     "id": "es:writing:b1g24",
-    "prompt": "Escriba una entrada de diario sobre el móvil. ¿Qué ha cambiado en su forma de pensar?",
+    "prompt": "Diario: qué ha cambiado en su relación con el móvil.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6873,7 +6873,7 @@
   },
   {
     "id": "es:writing:b1g25",
-    "prompt": "Describa cómo ha evolucionado el tema de la música en su entorno. Dé un ejemplo.",
+    "prompt": "Describa cómo ha cambiado la música que escucha.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6896,7 +6896,7 @@
   },
   {
     "id": "es:writing:b1g26",
-    "prompt": "Cuente una historia sobre el cine. ¿Cuál fue la decisión más importante?",
+    "prompt": "Recomiende una película y explique qué le sorprendió.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6919,7 +6919,7 @@
   },
   {
     "id": "es:writing:b1g27",
-    "prompt": "Escriba un texto informativo sobre la televisión para una revista local. Dé los datos principales.",
+    "prompt": "Texto informativo: cómo ha cambiado la televisión.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6942,7 +6942,7 @@
   },
   {
     "id": "es:writing:b1g28",
-    "prompt": "Escriba un texto para convencer a los lectores sobre la lectura. Dé dos argumentos y un ejemplo.",
+    "prompt": "Convenza a los lectores de leer más.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6965,7 +6965,7 @@
   },
   {
     "id": "es:writing:b1g29",
-    "prompt": "Explique el tema de la cultura y sus consecuencias. ¿Por qué es importante?",
+    "prompt": "Explique por qué la cultura es importante.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -6988,7 +6988,7 @@
   },
   {
     "id": "es:writing:b1g30",
-    "prompt": "Escriba una guía sobre las fiestas. Indique los pasos principales y un consejo.",
+    "prompt": "Guía para organizar una fiesta.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7011,7 +7011,7 @@
   },
   {
     "id": "es:writing:b1g31",
-    "prompt": "Resuma dos posiciones sobre la comida y señale la diferencia principal.",
+    "prompt": "Explique por qué la comida rápida es tan popular.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7034,7 +7034,7 @@
   },
   {
     "id": "es:writing:b1g32",
-    "prompt": "Escriba una valoración sobre la cocina. ¿Qué ha funcionado y qué podría mejorar?",
+    "prompt": "Valore un curso de cocina.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7057,7 +7057,7 @@
   },
   {
     "id": "es:writing:b1g33",
-    "prompt": "Escriba un mensaje a un amigo sobre la ropa. Cuente su opinión y pregunte la suya.",
+    "prompt": "Mensaje a un amigo: cuente dónde compra ropa.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7080,7 +7080,7 @@
   },
   {
     "id": "es:writing:b1g34",
-    "prompt": "Escriba un mensaje formal sobre las compras. Pida información y justifique su solicitud.",
+    "prompt": "Mensaje formal: reclame una compra online.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7103,7 +7103,7 @@
   },
   {
     "id": "es:writing:b1g35",
-    "prompt": "Escriba una escena sobre el tiempo libre. Dos personas discuten amistosamente sus opiniones.",
+    "prompt": "Escena: dos amigos discuten sobre el tiempo libre.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7126,7 +7126,7 @@
   },
   {
     "id": "es:writing:b1g36",
-    "prompt": "Escriba una entrada de diario sobre el ejercicio. ¿Qué ha cambiado en su forma de pensar?",
+    "prompt": "Diario: qué ha cambiado en su forma de hacer ejercicio.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7149,7 +7149,7 @@
   },
   {
     "id": "es:writing:b1g37",
-    "prompt": "Describa cómo ha evolucionado el tema del sueño en su entorno. Dé un ejemplo.",
+    "prompt": "Describa cómo ha cambiado su sueño.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7172,7 +7172,7 @@
   },
   {
     "id": "es:writing:b1g38",
-    "prompt": "Cuente una historia sobre el estrés. ¿Cuál fue la decisión más importante?",
+    "prompt": "Cuente una historia sobre un momento de estrés.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7195,7 +7195,7 @@
   },
   {
     "id": "es:writing:b1g39",
-    "prompt": "Escriba un texto informativo sobre la amistad para una revista local. Dé los datos principales.",
+    "prompt": "Texto informativo: cómo mantener una amistad.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7218,7 +7218,7 @@
   },
   {
     "id": "es:writing:b1g40",
-    "prompt": "Escriba un texto para convencer a los lectores sobre el barrio. Dé dos argumentos y un ejemplo.",
+    "prompt": "Convenza a los lectores de conocer a sus vecinos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7241,7 +7241,7 @@
   },
   {
     "id": "es:writing:b1g41",
-    "prompt": "Explique el tema del voluntariado y sus consecuencias. ¿Por qué es importante?",
+    "prompt": "Explique por qué el voluntariado ayuda.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7264,7 +7264,7 @@
   },
   {
     "id": "es:writing:b1g42",
-    "prompt": "Escriba una guía sobre la política. Indique los pasos principales y un consejo.",
+    "prompt": "Guía para informarse sobre política.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7287,7 +7287,7 @@
   },
   {
     "id": "es:writing:b1g43",
-    "prompt": "Resuma dos posiciones sobre la educación y señale la diferencia principal.",
+    "prompt": "Compare la educación online y la presencial.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7310,7 +7310,7 @@
   },
   {
     "id": "es:writing:b1g44",
-    "prompt": "Escriba una valoración sobre la lengua. ¿Qué ha funcionado y qué podría mejorar?",
+    "prompt": "Valore una aplicación para aprender idiomas.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7333,7 +7333,7 @@
   },
   {
     "id": "es:writing:b1g45",
-    "prompt": "Escriba un mensaje a un amigo sobre la migración. Cuente su opinión y pregunte la suya.",
+    "prompt": "Mensaje a un amigo: cuente una experiencia con la migración.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7356,7 +7356,7 @@
   },
   {
     "id": "es:writing:b1g46",
-    "prompt": "Escriba un mensaje formal sobre la diversidad. Pida información y justifique su solicitud.",
+    "prompt": "Mensaje formal: proponga una actividad de diversidad.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -7379,7 +7379,7 @@
   },
   {
     "id": "es:writing:b1g47",
-    "prompt": "Escriba una escena sobre la tradición. Dos personas discuten amistosamente sus opiniones.",
+    "prompt": "Escena: dos personas discuten sobre una tradición.",
     "level": "B1",
     "curated": true,
     "track": "general",

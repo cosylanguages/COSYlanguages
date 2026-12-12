@@ -4048,7 +4048,7 @@
   },
   {
     "id": "es:speaking:b1e1",
-    "prompt": "Presente el tema de la salud. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Hable de su salud: cuente una experiencia y explique dos razones de su opinión.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4065,7 +4065,7 @@
   },
   {
     "id": "es:speaking:b1e2",
-    "prompt": "Describa cómo planificaría una actividad sobre la alimentación. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad sobre alimentación para su barrio. ¿Qué pasos propone?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4082,7 +4082,7 @@
   },
   {
     "id": "es:speaking:b1e3",
-    "prompt": "Debata sobre el deporte. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre el deporte: dé un argumento a favor y otro en contra.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4099,7 +4099,7 @@
   },
   {
     "id": "es:speaking:b1e4",
-    "prompt": "Presente el tema de la familia. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente cómo es su familia y qué valora de ella.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4116,7 +4116,7 @@
   },
   {
     "id": "es:speaking:b1e5",
-    "prompt": "Describa cómo planificaría una actividad sobre los amigos. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad sobre amistad para jóvenes. ¿Qué es importante?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4133,7 +4133,7 @@
   },
   {
     "id": "es:speaking:b1e6",
-    "prompt": "Debata sobre el trabajo. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre el trabajo: ventajas y desventajas de trabajar desde casa.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4150,7 +4150,7 @@
   },
   {
     "id": "es:speaking:b1e7",
-    "prompt": "Presente el tema de la escuela. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente una experiencia en la escuela que recuerde bien.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4167,7 +4167,7 @@
   },
   {
     "id": "es:speaking:b1e8",
-    "prompt": "Describa cómo planificaría una actividad sobre la formación. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique un curso de formación para adultos. ¿Qué pasos propone?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4184,7 +4184,7 @@
   },
   {
     "id": "es:speaking:b1e9",
-    "prompt": "Debata sobre los estudios. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre los estudios: ¿universidad o formación profesional?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4201,7 +4201,7 @@
   },
   {
     "id": "es:speaking:b1e10",
-    "prompt": "Presente el tema del dinero. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente cómo aprendió a gestionar su dinero.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4218,7 +4218,7 @@
   },
   {
     "id": "es:speaking:b1e11",
-    "prompt": "Describa cómo planificaría una actividad sobre la vivienda. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una charla sobre alquiler y vivienda para vecinos.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4235,7 +4235,7 @@
   },
   {
     "id": "es:speaking:b1e12",
-    "prompt": "Debata sobre la ciudad. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre la ciudad: ¿es mejor vivir en el centro o en las afueras?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4252,7 +4252,7 @@
   },
   {
     "id": "es:speaking:b1e13",
-    "prompt": "Presente el tema del pueblo. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente cómo es la vida en su pueblo o ciudad.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4269,7 +4269,7 @@
   },
   {
     "id": "es:speaking:b1e14",
-    "prompt": "Describa cómo planificaría una actividad sobre el medio ambiente. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad sobre medio ambiente para su escuela.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4286,7 +4286,7 @@
   },
   {
     "id": "es:speaking:b1e15",
-    "prompt": "Debata sobre el tiempo. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre el tiempo: ¿prefiere planificar o improvisar?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4303,7 +4303,7 @@
   },
   {
     "id": "es:speaking:b1e16",
-    "prompt": "Presente el tema del clima. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente cómo el clima afecta su vida diaria.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4320,7 +4320,7 @@
   },
   {
     "id": "es:speaking:b1e17",
-    "prompt": "Describa cómo planificaría una actividad sobre los viajes. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique un viaje de bajo coste. ¿Qué pasos sigue?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4337,7 +4337,7 @@
   },
   {
     "id": "es:speaking:b1e18",
-    "prompt": "Debata sobre las vacaciones. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre las vacaciones: ¿descansar o conocer lugares?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4354,7 +4354,7 @@
   },
   {
     "id": "es:speaking:b1e19",
-    "prompt": "Presente el tema del hotel. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente una experiencia en un hotel.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4371,7 +4371,7 @@
   },
   {
     "id": "es:speaking:b1e20",
-    "prompt": "Describa cómo planificaría una actividad sobre el transporte. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad sobre transporte para su ciudad.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4388,7 +4388,7 @@
   },
   {
     "id": "es:speaking:b1e21",
-    "prompt": "Debata sobre la tecnología. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre la tecnología: ¿nos hace la vida más fácil?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4405,7 +4405,7 @@
   },
   {
     "id": "es:speaking:b1e22",
-    "prompt": "Presente internet. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente cómo usa internet en su trabajo o estudios.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4422,7 +4422,7 @@
   },
   {
     "id": "es:speaking:b1e23",
-    "prompt": "Describa cómo planificaría una actividad sobre las redes sociales. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una campaña sobre redes sociales para jóvenes.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4439,7 +4439,7 @@
   },
   {
     "id": "es:speaking:b1e24",
-    "prompt": "Debata sobre el móvil. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre el móvil en clase: ventajas y desventajas.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4456,7 +4456,7 @@
   },
   {
     "id": "es:speaking:b1e25",
-    "prompt": "Presente el tema de la música. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente qué música le acompaña en momentos importantes.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4473,7 +4473,7 @@
   },
   {
     "id": "es:speaking:b1e26",
-    "prompt": "Describa cómo planificaría una actividad sobre el cine. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Organice una noche de cine en su barrio. ¿Qué necesita?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4490,7 +4490,7 @@
   },
   {
     "id": "es:speaking:b1e27",
-    "prompt": "Debata sobre la televisión. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre la televisión: ¿informa o entretiene?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4507,7 +4507,7 @@
   },
   {
     "id": "es:speaking:b1e28",
-    "prompt": "Presente el tema de la lectura. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Recomiende un libro y explique qué le enseñó.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4524,7 +4524,7 @@
   },
   {
     "id": "es:speaking:b1e29",
-    "prompt": "Describa cómo planificaría una actividad sobre la cultura. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad cultural para su ciudad.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4541,7 +4541,7 @@
   },
   {
     "id": "es:speaking:b1e30",
-    "prompt": "Debata sobre las fiestas. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre las fiestas: tradición o negocio?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4558,7 +4558,7 @@
   },
   {
     "id": "es:speaking:b1e31",
-    "prompt": "Presente el tema de la comida. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente una comida que recuerde de su infancia.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4575,7 +4575,7 @@
   },
   {
     "id": "es:speaking:b1e32",
-    "prompt": "Describa cómo planificaría una actividad sobre la cocina. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique un taller de cocina para principiantes.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4592,7 +4592,7 @@
   },
   {
     "id": "es:speaking:b1e33",
-    "prompt": "Debata sobre la ropa. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre la ropa: ¿importa la apariencia?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4609,7 +4609,7 @@
   },
   {
     "id": "es:speaking:b1e34",
-    "prompt": "Presente el tema de las compras. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente una compra que no salió como esperaba y qué hizo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4626,7 +4626,7 @@
   },
   {
     "id": "es:speaking:b1e35",
-    "prompt": "Describa cómo planificaría una actividad sobre el tiempo libre. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad de tiempo libre para su familia.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4643,7 +4643,7 @@
   },
   {
     "id": "es:speaking:b1e36",
-    "prompt": "Debata sobre el ejercicio. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre el ejercicio: ¿esfuerzo o disfrute?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4660,7 +4660,7 @@
   },
   {
     "id": "es:speaking:b1e37",
-    "prompt": "Presente el tema del sueño. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente cómo organiza su sueño.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4677,7 +4677,7 @@
   },
   {
     "id": "es:speaking:b1e38",
-    "prompt": "Describa cómo planificaría una actividad sobre el estrés. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad contra el estrés en el trabajo.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4694,7 +4694,7 @@
   },
   {
     "id": "es:speaking:b1e39",
-    "prompt": "Debata sobre la amistad. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre la amistad: ¿pocos y buenos o muchos?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4711,7 +4711,7 @@
   },
   {
     "id": "es:speaking:b1e40",
-    "prompt": "Presente el tema del barrio. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente cómo es su barrio y qué cambiaría.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4728,7 +4728,7 @@
   },
   {
     "id": "es:speaking:b1e41",
-    "prompt": "Describa cómo planificaría una actividad sobre el voluntariado. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad de voluntariado para su barrio.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4745,7 +4745,7 @@
   },
   {
     "id": "es:speaking:b1e42",
-    "prompt": "Debata sobre la política. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre la política: ¿se puede hablar en familia?",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4762,7 +4762,7 @@
   },
   {
     "id": "es:speaking:b1e43",
-    "prompt": "Presente el tema de la educación. Cuente su experiencia y dé dos razones para su opinión.",
+    "prompt": "Cuente una experiencia educativa que le ayudó.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4779,7 +4779,7 @@
   },
   {
     "id": "es:speaking:b1e44",
-    "prompt": "Describa cómo planificaría una actividad sobre la lengua. ¿Qué es importante y qué pasos propone?",
+    "prompt": "Planifique una actividad para practicar idiomas.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4796,7 +4796,7 @@
   },
   {
     "id": "es:speaking:b1e45",
-    "prompt": "Debata sobre la migración. Dé un argumento a favor y otro en contra, y explique su posición.",
+    "prompt": "Debata sobre la migración: oportunidades y retos.",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -4813,7 +4813,7 @@
   },
   {
     "id": "es:speaking:b1g1",
-    "prompt": "Reúna cinco ideas sobre la salud. ¿Cuál es la más importante para usted y por qué?",
+    "prompt": "Proponga cinco hábitos saludables. ¿Cuál le costaría más?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4829,7 +4829,7 @@
   },
   {
     "id": "es:speaking:b1g2",
-    "prompt": "Analice dos razones sobre la alimentación. ¿Cuál le convence más?",
+    "prompt": "Explique por qué come distinto en casa y fuera de casa.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4845,7 +4845,7 @@
   },
   {
     "id": "es:speaking:b1g3",
-    "prompt": "Describa una experiencia sobre el deporte. ¿Qué era diferente antes y qué ha cambiado?",
+    "prompt": "Cuente cómo era su deporte favorito antes y ahora.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4861,7 +4861,7 @@
   },
   {
     "id": "es:speaking:b1g4",
-    "prompt": "Compare dos opiniones sobre la familia. ¿En qué coinciden y en qué no?",
+    "prompt": "Compare la familia de antes y la de ahora. ¿Qué cambió?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4877,7 +4877,7 @@
   },
   {
     "id": "es:speaking:b1g5",
-    "prompt": "Debata sobre los amigos. Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
+    "prompt": "¿Es mejor tener pocos amigos o muchos? Dé dos razones.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4909,7 +4909,7 @@
   },
   {
     "id": "es:speaking:b1g7",
-    "prompt": "Quiere convencer a alguien sobre la escuela. ¿Cómo empieza la conversación y qué dice?",
+    "prompt": "Convenza a alguien de apuntarse a un curso de escuela.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4925,7 +4925,7 @@
   },
   {
     "id": "es:speaking:b1g8",
-    "prompt": "Tiene un problema sobre la formación. ¿Qué solución propone y por qué?",
+    "prompt": "¿Qué haría si su curso de formación no le gustara?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4941,7 +4941,7 @@
   },
   {
     "id": "es:speaking:b1g9",
-    "prompt": "Formule tres preguntas sobre los estudios. ¿Cuál sería la más difícil de responder?",
+    "prompt": "Formule tres preguntas sobre los estudios. ¿Cuál es la más difícil?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4957,7 +4957,7 @@
   },
   {
     "id": "es:speaking:b1g10",
-    "prompt": "Planifique un proyecto sobre el dinero. ¿Qué pasos y recursos necesita?",
+    "prompt": "Planifique un proyecto para ahorrar dinero.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4973,7 +4973,7 @@
   },
   {
     "id": "es:speaking:b1g11",
-    "prompt": "Presente su posición sobre la vivienda. Dé dos argumentos y un ejemplo. ¿Cuál es su punto principal?",
+    "prompt": "Presente su posición sobre la vivienda con dos argumentos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -4989,7 +4989,7 @@
   },
   {
     "id": "es:speaking:b1g12",
-    "prompt": "Diga tres retos sobre la ciudad. ¿Cuál debería resolverse primero y por qué?",
+    "prompt": "Diga tres retos de la ciudad. ¿Cuál resolvería primero?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5005,7 +5005,7 @@
   },
   {
     "id": "es:speaking:b1g13",
-    "prompt": "Reúna cinco ideas sobre el pueblo. ¿Cuál es la más importante para usted y por qué?",
+    "prompt": "Proponga tres mejoras para su pueblo y explique una.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5021,7 +5021,7 @@
   },
   {
     "id": "es:speaking:b1g14",
-    "prompt": "Analice dos razones sobre el medio ambiente. ¿Cuál le convence más?",
+    "prompt": "Analice dos razones para proteger el medio ambiente.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5037,7 +5037,7 @@
   },
   {
     "id": "es:speaking:b1g15",
-    "prompt": "Describa una experiencia sobre el tiempo. ¿Qué era diferente antes y qué ha cambiado?",
+    "prompt": "Cuente cómo era el tiempo cuando era niño.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5053,7 +5053,7 @@
   },
   {
     "id": "es:speaking:b1g16",
-    "prompt": "Compare dos opiniones sobre el clima. ¿En qué coinciden y en qué no?",
+    "prompt": "Compare el clima de dos ciudades que conoce.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5069,7 +5069,7 @@
   },
   {
     "id": "es:speaking:b1g17",
-    "prompt": "Debata sobre los viajes. Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
+    "prompt": "Debata sobre los viajes: un argumento a favor y otro en contra.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5101,7 +5101,7 @@
   },
   {
     "id": "es:speaking:b1g19",
-    "prompt": "Quiere convencer a alguien sobre el hotel. ¿Cómo empieza la conversación y qué dice?",
+    "prompt": "Explique qué hotel elegiría para su familia y por qué.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5117,7 +5117,7 @@
   },
   {
     "id": "es:speaking:b1g20",
-    "prompt": "Tiene un problema sobre el transporte. ¿Qué solución propone y por qué?",
+    "prompt": "Proponga una solución para el tráfico de su ciudad.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5133,7 +5133,7 @@
   },
   {
     "id": "es:speaking:b1g21",
-    "prompt": "Formule tres preguntas sobre la tecnología. ¿Cuál sería la más difícil de responder?",
+    "prompt": "Pregunte a un experto cómo proteger sus datos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5149,7 +5149,7 @@
   },
   {
     "id": "es:speaking:b1g22",
-    "prompt": "Planifique un proyecto sobre internet. ¿Qué pasos y recursos necesita?",
+    "prompt": "Planifique un proyecto para usar menos internet.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5165,7 +5165,7 @@
   },
   {
     "id": "es:speaking:b1g23",
-    "prompt": "Presente su posición sobre las redes sociales. Dé dos argumentos y un ejemplo. ¿Cuál es su punto principal?",
+    "prompt": "Presente su posición sobre las redes sociales con dos argumentos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5181,7 +5181,7 @@
   },
   {
     "id": "es:speaking:b1g24",
-    "prompt": "Diga tres retos sobre el móvil. ¿Cuál debería resolverse primero y por qué?",
+    "prompt": "Explique dos ventajas y dos desventajas del móvil.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5197,7 +5197,7 @@
   },
   {
     "id": "es:speaking:b1g25",
-    "prompt": "Reúna cinco ideas sobre la música. ¿Cuál es la más importante para usted y por qué?",
+    "prompt": "Recomiende tres canciones para un viaje.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5213,7 +5213,7 @@
   },
   {
     "id": "es:speaking:b1g26",
-    "prompt": "Analice dos razones sobre el cine. ¿Cuál le convence más?",
+    "prompt": "Explique qué película recomendaría y por qué.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5229,7 +5229,7 @@
   },
   {
     "id": "es:speaking:b1g27",
-    "prompt": "Describa una experiencia sobre la televisión. ¿Qué era diferente antes y qué ha cambiado?",
+    "prompt": "Describa cómo ha cambiado la televisión en su casa.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5245,7 +5245,7 @@
   },
   {
     "id": "es:speaking:b1g28",
-    "prompt": "Compare dos opiniones sobre la lectura. ¿En qué coinciden y en qué no?",
+    "prompt": "¿Es mejor leer en papel o en pantalla? Dé dos razones.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5261,7 +5261,7 @@
   },
   {
     "id": "es:speaking:b1g29",
-    "prompt": "Debata sobre la cultura. Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
+    "prompt": "¿Qué actividad cultural recomendaría a un turista?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5277,7 +5277,7 @@
   },
   {
     "id": "es:speaking:b1g30",
-    "prompt": "Cuente una historia sobre las fiestas. ¿Cuál fue el punto de giro?",
+    "prompt": "Cuente cómo organizó una fiesta inolvidable.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5293,7 +5293,7 @@
   },
   {
     "id": "es:speaking:b1g31",
-    "prompt": "Quiere convencer a alguien sobre la comida. ¿Cómo empieza la conversación y qué dice?",
+    "prompt": "Explique una receta que sabe hacer bien.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5309,7 +5309,7 @@
   },
   {
     "id": "es:speaking:b1g32",
-    "prompt": "Tiene un problema sobre la cocina. ¿Qué solución propone y por qué?",
+    "prompt": "Explique cómo prepara su plato favorito paso a paso.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5325,7 +5325,7 @@
   },
   {
     "id": "es:speaking:b1g33",
-    "prompt": "Formule tres preguntas sobre la ropa. ¿Cuál sería la más difícil de responder?",
+    "prompt": "Explique qué ropa llevar en tres situaciones.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5341,7 +5341,7 @@
   },
   {
     "id": "es:speaking:b1g34",
-    "prompt": "Planifique un proyecto sobre las compras. ¿Qué pasos y recursos necesita?",
+    "prompt": "Planifique un proyecto para comprar algo importante.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5357,7 +5357,7 @@
   },
   {
     "id": "es:speaking:b1g35",
-    "prompt": "Presente su posición sobre el tiempo libre. Dé dos argumentos y un ejemplo. ¿Cuál es su punto principal?",
+    "prompt": "Presente su posición sobre el tiempo libre con dos argumentos.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5373,7 +5373,7 @@
   },
   {
     "id": "es:speaking:b1g36",
-    "prompt": "Diga tres retos sobre el ejercicio. ¿Cuál debería resolverse primero y por qué?",
+    "prompt": "Recomiende ejercicio para alguien que trabaja sentado.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5389,7 +5389,7 @@
   },
   {
     "id": "es:speaking:b1g37",
-    "prompt": "Reúna cinco ideas sobre el sueño. ¿Cuál es la más importante para usted y por qué?",
+    "prompt": "Explique qué hace cuando no puede dormir.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5405,7 +5405,7 @@
   },
   {
     "id": "es:speaking:b1g38",
-    "prompt": "Analice dos razones sobre el estrés. ¿Cuál le convence más?",
+    "prompt": "Cuente qué le ayuda a reducir el estrés.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5421,7 +5421,7 @@
   },
   {
     "id": "es:speaking:b1g39",
-    "prompt": "Describa una experiencia sobre la amistad. ¿Qué era diferente antes y qué ha cambiado?",
+    "prompt": "Describa cómo ha cambiado una amistad importante.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5437,7 +5437,7 @@
   },
   {
     "id": "es:speaking:b1g40",
-    "prompt": "Compare dos opiniones sobre el barrio. ¿En qué coinciden y en qué no?",
+    "prompt": "Explique qué barrio elegiría para una familia.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5453,7 +5453,7 @@
   },
   {
     "id": "es:speaking:b1g41",
-    "prompt": "Debata sobre el voluntariado. Dé un argumento a favor y otro en contra. ¿Cuál le convence más?",
+    "prompt": "Debata sobre el voluntariado: un argumento a favor y otro en contra.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5469,7 +5469,7 @@
   },
   {
     "id": "es:speaking:b1g42",
-    "prompt": "Cuente una historia sobre la política. ¿Cuál fue el punto de giro?",
+    "prompt": "Cuente una conversación política que recuerde.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5485,7 +5485,7 @@
   },
   {
     "id": "es:speaking:b1g43",
-    "prompt": "Quiere convencer a alguien sobre la educación. ¿Cómo empieza la conversación y qué dice?",
+    "prompt": "Explique por qué aprender otra lengua cambia la vida.",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5501,7 +5501,7 @@
   },
   {
     "id": "es:speaking:b1g44",
-    "prompt": "Tiene un problema sobre la lengua. ¿Qué solución propone y por qué?",
+    "prompt": "Tiene un problema con una lengua. ¿Qué solución propone?",
     "level": "B1",
     "curated": true,
     "track": "general",
@@ -5517,7 +5517,7 @@
   },
   {
     "id": "es:speaking:b1g45",
-    "prompt": "Formule tres preguntas sobre la migración. ¿Cuál sería la más difícil de responder?",
+    "prompt": "Pregunte a un recién llegado cómo fue su primera semana.",
     "level": "B1",
     "curated": true,
     "track": "general",
