@@ -30,6 +30,9 @@ const A1_JOURNAL_OVERRIDES = {
 const ROOT = path.join(__dirname, '..');
 const DAILY = path.join(ROOT, 'data', 'daily');
 const LANGS = ['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
+// Languages whose journal.json is written by hand. The generator never rebuilds or
+// overwrites these: edit data/daily/<lang>/journal.json directly and let the tests check it.
+const HAND_WRITTEN = new Set(['en']);
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const TARGET = 50;
 const WRITING_TARGET = 30;
@@ -247,6 +250,13 @@ function buildLanguage(lang) {
 
 let failed = false;
 for (const lang of LANGS) {
+    if (HAND_WRITTEN.has(lang)) {
+        const file = path.join(DAILY, lang, 'journal.json');
+        const kept = JSON.parse(fs.readFileSync(file, 'utf8'));
+        const perKept = LEVELS.map((level) => kept.filter((card) => card.level === level).length);
+        console.log(`${lang}: ${kept.length} journaling cards (${perKept.join('/')} by level) - hand-written, not regenerated`);
+        continue;
+    }
     const { cards, errors } = buildLanguage(lang);
     if (errors.length) {
         failed = true;
