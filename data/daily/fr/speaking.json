@@ -33,73 +33,71 @@
   },
   {
     "id": "fr:speaking:c3",
-    "prompt": "Décrivez votre endroit préféré pour passer les vacances : où se trouve-t-il, que peut-on y faire et pourquoi le préférez-vous à d'autres endroits ?",
+    "prompt": "Présentez-vous : votre nom, où vous habitez, ce que vous faites et ce que vous aimez.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Y allez-vous en famille ou entre amis ?",
-      "Quelle saison préférez-vous pour y aller ?",
-      "Qu’est-ce que vous y faites en famille ?"
+      "Depuis quand habitez-vous là ?",
+      "Qu’est-ce que vous aimez dans votre activité ?",
+      "Que faites-vous le soir ?"
     ]
   },
   {
     "id": "fr:speaking:c4",
-    "prompt": "Comment préférez-vous passer un dimanche pluvieux en hiver ?",
+    "prompt": "Comment utilisez-vous votre téléphone chaque jour ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Que faites-vous d'habitude le dimanche ?",
-      "Préférez-vous rester chez vous ou sortir ?",
-      "Qu’est-ce que vous faites pour vous détendre ?"
+      "Quelle application est la plus utile ?",
+      "Quand le rangez-vous ?",
+      "Pourriez-vous passer un jour sans lui ?"
     ]
   },
   {
     "id": "fr:speaking:c5",
-    "prompt": "Quel rôle joue la musique ou l'art dans votre quotidien et votre inspiration ?",
+    "prompt": "Présentez-vous : parlez de votre activité principale, de ce que vous aimez faire et d’un projet pour cette année.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Écoutez-vous de la musique en travaillant ?",
-      "Quel art vous touche le plus, et pourquoi ?",
-      "Quel exemple musical illustre votre propos ?"
-    ],
-    "theme": "b1-loisirs-culture"
+      "Qu’est-ce qui vous plaît dans votre activité ?",
+      "Depuis quand avez-vous ce loisir ?",
+      "Comment allez-vous réaliser ce projet ?"
+    ]
   },
   {
     "id": "fr:speaking:c6",
-    "prompt": "Quels sont selon vous les plus grands avantages d'apprendre une langue étrangère à l'âge adulte ?",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises utilisent des logiciels pour trier les candidatures avant qu’un recruteur ne les lise. Elles y gagnent du temps et affirment être plus objectives. Des candidats dénoncent une sélection opaque, qui écarte les parcours atypiques sans la moindre explication. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Avis et justification",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Qu'est-ce qui est plus difficile à l'âge adulte ?",
-      "Que conseilleriez-vous à un débutant ?",
-      "Quels adultes bénéficient le plus de cet apprentissage ?"
-    ],
-    "theme": "b1-apprentissage-francais"
+      "Un recruteur fatigué est-il vraiment plus juste qu’un logiciel ?",
+      "Faut-il interdire ces outils ou seulement les contrôler ?",
+      "Que devrait pouvoir exiger un candidat refusé ?"
+    ]
   },
   {
     "id": "fr:speaking:c7",
@@ -275,299 +273,275 @@
   },
   {
     "id": "fr:speaking:c17",
-    "prompt": "Décrivez votre quartier : qu'y a-t-il près de chez vous et qu'aimez-vous dans cet endroit ?",
-    "topic": "quartier",
+    "prompt": "Vous voulez vous inscrire dans une salle de sport. Demandez les prix et les horaires, puis choisissez. L’examinateur joue l’employé.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Décrire un lieu",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Qu'est-ce que vous changeriez dans votre quartier ?",
-      "Est-il facile d'y rencontrer des gens ?",
-      "Quel commerce est le plus proche ?"
+      "Voulez-vous venir le matin ou le soir ?",
+      "L’abonnement est d’un an. Ça vous va ?",
+      "Comment voulez-vous payer ?"
     ]
   },
   {
     "id": "fr:speaking:c18",
-    "prompt": "Qu'avez-vous fait le week-end dernier ? Dites où vous êtes allé, avec qui et ce qui vous a plu.",
-    "topic": "week-end passé",
+    "prompt": "Racontez votre dernier week-end.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Récit au passé",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Était-ce un week-end habituel ?",
-      "Que ferez-vous le week-end prochain ?",
-      "Qu’est-ce que vous avez préféré ?"
+      "Avec qui étiez-vous ?",
+      "Qu’avez-vous préféré ?",
+      "Qu’est-ce que vous n’avez pas eu le temps de faire ?"
     ]
   },
   {
     "id": "fr:speaking:c19",
-    "prompt": "Décrivez une journée mémorable de vos dernières vacances : qui était là, où c'était et ce qui se passait.",
-    "topic": "photo de vacances",
+    "prompt": "Vous invitez un ami à sortir samedi. Il n’est pas libre à votre heure. Trouvez ensemble un moment et une activité. L’examinateur joue votre ami.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Décrire une image",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Pourquoi avez-vous choisi cet endroit ?",
-      "Quel moment était le plus agréable ?",
-      "Qui aimeriez-vous inviter la prochaine fois ?"
+      "Samedi soir, je travaille. Une autre idée ?",
+      "Le cinéma, c’est cher, non ?",
+      "On se retrouve où ?"
     ]
   },
   {
     "id": "fr:speaking:c20",
-    "prompt": "Vous voulez rendre une chemise trop petite. Expliquez le problème, demandez un remboursement et proposez une solution si le remboursement est refusé.",
-    "topic": "retour au magasin",
+    "prompt": "Parlez de votre famille ou des personnes proches de vous.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Actes de parole : réclamation",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Quel est le problème ?",
-      "Que demandez-vous ?",
-      "Quelle solution proposez-vous ?"
+      "Qui voyez-vous le plus souvent ?",
+      "Que faites-vous ensemble ?",
+      "Où habitent-ils ?"
     ]
   },
   {
     "id": "fr:speaking:c21",
-    "prompt": "Préférez-vous cuisiner à la maison ou aller au restaurant ? Donnez deux raisons.",
-    "topic": "cuisine ou restaurant",
+    "prompt": "Décrivez un ami ou une amie.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "À quelle fréquence allez-vous au restaurant ?",
-      "Quel plat savez-vous bien préparer ?",
-      "Quel plat commandez-vous au restaurant ?"
+      "Comment vous êtes-vous rencontrés ?",
+      "Qu’aimez-vous faire ensemble ?",
+      "Quand allez-vous vous revoir ?"
     ]
   },
   {
     "id": "fr:speaking:c22",
-    "prompt": "Quels sont vos projets pour l'été prochain ? Dites ce que vous ferez et pourquoi.",
-    "topic": "projets d'été",
+    "prompt": "Vous achetez un cadeau pour une collègue. Demandez conseil et choisissez. L’examinateur joue le vendeur.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "TCF",
-    "part": "Tâche 1 · Entretien dirigé",
-    "task": "Parler de ses projets",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Avec qui passerez-vous l'été ?",
-      "Avez-vous prévu le budget ?",
-      "Qui partira avec vous ?"
+      "Qu’est-ce qu’elle aime ?",
+      "Quel est votre budget ?",
+      "Je vous fais un paquet cadeau ?"
     ]
   },
   {
     "id": "fr:speaking:c23",
-    "prompt": "Comment allez-vous au travail ou à vos études ? Décrivez le trajet et sa durée.",
-    "topic": "trajets",
+    "prompt": "Comment faites-vous vos courses : au marché, au magasin ou en ligne ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Habitudes quotidiennes",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Les transports en commun sont-ils bons chez vous ?",
-      "Qu'est-ce qui faciliterait votre trajet ?",
-      "Quel transport préférez-vous ?"
+      "Qu’achetez-vous souvent ?",
+      "Qu’est-ce qui est cher ?",
+      "Préférez-vous y aller seul(e) ou accompagné(e) ?"
     ]
   },
   {
     "id": "fr:speaking:c24",
-    "prompt": "Racontez votre dernière sortie entre amis : où êtes-vous allés et qu'avez-vous fait ?",
-    "topic": "une sortie",
+    "prompt": "Vous cherchez une chambre en colocation. Posez des questions sur le loyer, la chambre et les règles. L’examinateur joue le colocataire.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Récit et appréciation",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Préférez-vous sortir le soir ou le jour ?",
-      "Combien avez-vous dépensé ?",
-      "Qu’est-ce que vous avez mangé ?"
+      "Vous fumez ?",
+      "Que faites-vous dans la vie ?",
+      "Quand voulez-vous arriver ?"
     ]
   },
   {
     "id": "fr:speaking:c25",
-    "prompt": "Décrivez une compétence que vous avez apprise et qui a changé votre quotidien : laquelle, comment et pourquoi ?",
-    "topic": "une compétence",
+    "prompt": "Votre colocataire organise souvent des soirées en semaine et vous dormez mal. Vous lui en parlez et vous cherchez un accord. L’examinateur joue votre colocataire.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Monologue suivi",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "A-t-elle été difficile à acquérir ?",
-      "La recommanderiez-vous à quelqu'un de votre âge ?",
-      "Quelle difficulté avez-vous rencontrée en apprenant cette compétence ?"
-    ],
-    "theme": "b1-vie-professionnelle"
+      "Mais tu viens aussi à ces soirées, parfois, non ?",
+      "Je ne peux pas inviter mes amis ailleurs. Que proposes-tu ?",
+      "Et si je ne change rien ?"
+    ]
   },
   {
     "id": "fr:speaking:c26",
-    "prompt": "Certains affirment que l'examen est le meilleur moyen d'évaluer les compétences. Qu'en pensez-vous ?",
-    "topic": "les examens",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans certains pays, des salariés ont obtenu un « droit à la déconnexion ». Sur le terrain, beaucoup continuent de répondre le soir, par peur de paraître moins engagés que leurs collègues. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Par quoi remplaceriez-vous les examens ?",
-      "Quel effet ont-ils sur la façon d'apprendre ?",
-      "Quel exemple d’évaluation alternative citez-vous ?"
-    ],
-    "theme": "b2-etudes"
+      "N’est-ce pas à chacun d’éteindre son téléphone ?",
+      "Une entreprise internationale peut-elle vraiment appliquer ce droit ?",
+      "Quel exemple les responsables devraient-ils donner ?"
+    ]
   },
   {
     "id": "fr:speaking:c27",
-    "prompt": "Êtes-vous d'accord : vaut-il mieux travailler en équipe que seul ? Justifiez avec des exemples.",
-    "topic": "travail d'équipe",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La location touristique de courte durée permet à des propriétaires d’arrondir leurs revenus. Dans les quartiers recherchés, les logements pour les habitants se raréfient et les commerces de proximité changent de visage. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumenter",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 480,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Qu'est-ce qui fait échouer une équipe ?",
-      "Avez-vous déjà dirigé un groupe ?",
-      "Quels groupes travaillent mieux en équipe ?"
-    ],
-    "theme": "b2-travail"
+      "Un propriétaire ne fait-il pas ce qu’il veut de son bien ?",
+      "Interdire ces locations ferait-il vraiment baisser les loyers ?",
+      "Que deviendraient les emplois liés au tourisme ?"
+    ]
   },
   {
     "id": "fr:speaking:c28",
-    "prompt": "Votre ville veut réduire la circulation automobile. Proposez deux mesures et expliquez leurs effets.",
-    "topic": "circulation",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « De plus en plus d’entreprises testent la semaine de quatre jours. Les salariés disent mieux se reposer, mais certaines journées deviennent très longues. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Exercice en interaction",
-    "task": "Problème et solution",
-    "prep_seconds": 600,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Qui pourrait s'y opposer, et pourquoi ?",
-      "Qu'a déjà tenté votre ville ?",
-      "Quelle mesure serait la plus difficile à appliquer ?"
-    ],
-    "theme": "b1-transports"
-  },
-  {
-    "id": "fr:speaking:c29",
-    "prompt": "Racontez une décision que vous regrettez et expliquez ce que vous feriez autrement aujourd'hui.",
-    "topic": "un regret",
-    "level": "B2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Récit et réflexion",
-    "prep_seconds": 1800,
-    "speak_seconds": 420,
-    "follow_ups": [
-      "Qu'en avez-vous appris ?",
-      "Apprend-on plus de ses erreurs que de ses réussites ?",
-      "Quelle décision prendriez-vous aujourd’hui ?"
-    ],
-    "theme": "c1-vie-societe"
-  },
-  {
-    "id": "fr:speaking:c30",
-    "prompt": "Comparez l'apprentissage d'une langue à l'école et par l'immersion à l'étranger.",
-    "topic": "école ou immersion",
-    "level": "B1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Comparer",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Que choisiriez-vous avec un budget limité ?",
-      "Quel est le principal avantage de chaque méthode ?",
-      "Quelle méthode vous a le plus aidé ?"
-    ],
-    "theme": "b1-apprentissage-francais"
+      "La semaine de quatre jours serait-elle possible dans votre métier ?",
+      "Que feriez-vous de ce jour libre ?",
+      "Qui pourrait être désavantagé ?"
+    ]
+  },
+  {
+    "id": "fr:speaking:c29",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines personnes confient leurs soucis à un assistant conversationnel, disponible à toute heure et qui ne juge pas. Des psychologues rappellent qu’une écoute toujours approbatrice n’aide pas forcément à avancer. »",
+    "level": "B2",
+    "curated": true,
+    "track": "exam",
+    "exam": "DELF B2",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
+    "follow_ups": [
+      "N’est-ce pas mieux que de rester seul ?",
+      "Qui est responsable en cas de mauvais conseil ?",
+      "Cela peut-il rendre les relations humaines plus difficiles ?"
+    ]
+  },
+  {
+    "id": "fr:speaking:c30",
+    "prompt": "Vous avez réservé un appartement de vacances. À votre arrivée, il est sale et le wifi ne marche pas. Vous appelez le propriétaire. L’examinateur joue le propriétaire.",
+    "level": "B1",
+    "curated": true,
+    "track": "exam",
+    "exam": "DELF B1",
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
+    "follow_ups": [
+      "Le ménage a été fait ce matin, vous êtes sûr de vous ?",
+      "Je ne peux passer que demain. Ça vous convient ?",
+      "Qu’attendez-vous exactement de moi ?"
+    ]
   },
   {
     "id": "fr:speaking:c31",
-    "prompt": "Comment le télétravail a-t-il changé les attentes des salariés ? Appuyez-vous sur des exemples.",
-    "topic": "télétravail",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Choisir de ne pas avoir d’enfant est de plus en plus assumé publiquement. Pourtant, des adultes racontent devoir se justifier sans cesse, en famille comme au travail. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Analyser une évolution",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Convient-il à tous les métiers ?",
-      "Que perdent les employeurs ?",
-      "Quelle attente des salariés a le plus changé ?"
-    ],
-    "theme": "b2-travail"
+      "Ce choix n’est-il pas une affaire strictement privée ?",
+      "La société doit-elle encourager les naissances ?",
+      "Les parents ne sont-ils pas eux aussi jugés ?"
+    ]
   },
   {
     "id": "fr:speaking:c32",
-    "prompt": "Une commune doit-elle restaurer un bâtiment ancien ou construire un gymnase ? Défendez une option.",
-    "topic": "patrimoine local",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des villes ouvrent leurs cours d’école au public en dehors des heures de classe. Ces espaces verts profitent à tout le quartier, mais posent des questions de bruit, d’entretien et de sécurité. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Plaidoyer",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 480,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Comment convaincre ceux qui ne sont pas d'accord ?",
-      "Que gagne la commune dans chaque cas ?",
-      "Quel argument pèse le plus dans votre choix ?"
-    ],
-    "theme": "b2-loisirs-culture"
+      "Qui doit payer l’entretien ?",
+      "Les voisins n’ont-ils pas droit au calme ?",
+      "Quels autres lieux pourraient être partagés ?"
+    ]
   },
   {
     "id": "fr:speaking:c33",
@@ -963,57 +937,53 @@
   },
   {
     "id": "fr:speaking:p1",
-    "prompt": "Bonjour, asseyez-vous. Parlez-moi de vous : votre nom, votre ville, votre travail ou vos études, et ce que vous aimez faire le soir.",
-    "topic": "se présenter et parler de soi",
+    "prompt": "Parlez de votre logement et de votre quartier.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 1 · Entretien dirigé",
-    "task": "Se présenter et parler de soi",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Depuis quand habitez-vous ici ?",
-      "Quelle langue parlez-vous à la maison ?",
-      "Qu’est-ce que vous faites le week-end ?"
+      "Quelle est votre pièce préférée ?",
+      "Qu’est-ce qu’il y a près de chez vous ?",
+      "Aimez-vous vos voisins ?"
     ]
   },
   {
     "id": "fr:speaking:p2",
-    "prompt": "Parlez-moi de votre parcours : ce que vous avez étudié, comment vous avez choisi votre métier ou vos études, et ce que vous aimeriez faire ensuite.",
-    "topic": "entretien dirigé",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Beaucoup de gens demandent désormais à une intelligence artificielle d’écrire leurs messages. C’est rapide, mais tous les messages commencent à se ressembler. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 1 · Entretien dirigé",
-    "task": "Entretien dirigé",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
-    "speak_seconds": 180,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Qu'est-ce qui a été le plus difficile dans ce choix ?",
-      "Referiez-vous le même parcours ?",
-      "Quel conseil donneriez-vous à un jeune qui hésite ?"
-    ],
-    "theme": "b1-vie-professionnelle"
+      "Utilisez-vous ce type d’outil ?",
+      "Seriez-vous vexé de recevoir un tel message ?",
+      "Dans quels cas est-ce acceptable ?"
+    ]
   },
   {
     "id": "fr:speaking:p3",
-    "prompt": "Vous voulez vous inscrire à un cours du soir. Posez les questions que vous poseriez au secrétariat sur les horaires, le prix et le niveau requis, puis décidez.",
-    "topic": "interaction avec le candidat",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le bénévolat d’entreprise permet aux salariés de consacrer quelques journées payées à une association. Certains y voient un engagement sincère, d’autres une opération d’image. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TCF",
-    "part": "Tâche 2 · Exercice en interaction",
-    "task": "Interaction avec le candidat",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel niveau faut-il pour commencer ?",
-      "Que se passe-t-il si je manque un cours ?",
-      "Quelle question est la plus importante pour vous ?"
+      "L’intention compte-t-elle si l’association en profite ?",
+      "Les associations ont-elles besoin de bénévoles de passage ?",
+      "Ne vaudrait-il pas mieux donner de l’argent ?"
     ]
   },
   {
@@ -1238,108 +1208,105 @@
   },
   {
     "id": "fr:speaking:c44",
-    "prompt": "Racontez vos dernières vacances. Qu'avez-vous aimé, et qu'est-ce que vous feriez autrement ?",
+    "prompt": "Comment allez-vous au travail ou en ville ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Où êtes-vous allé ?",
-      "Qu'avez-vous aimé ?",
-      "Qu'est-ce que vous feriez autrement ?"
+      "Combien de temps mettez-vous ?",
+      "Quel est le problème de ce trajet ?",
+      "Que faites-vous pendant le voyage ?"
     ]
   },
   {
     "id": "fr:speaking:c45",
-    "prompt": "Vous voulez organiser une sortie avec un ami samedi. Proposez deux activités, demandez son avis et choisissez ensemble.",
+    "prompt": "Vous voulez un billet de train pour ce week-end. Demandez les horaires et le prix. L’examinateur joue l’employé.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Exercice en interaction",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle activité choisissez-vous pour samedi ?",
-      "Qui paie les billets ?",
-      "Que ferez-vous s’il pleut ?"
+      "Aller simple ou aller-retour ?",
+      "Le train de 9 heures est complet. Et celui de 11 heures ?",
+      "Avez-vous une carte de réduction ?"
     ]
   },
   {
     "id": "fr:speaking:c46",
-    "prompt": "Vous êtes dans un restaurant. Le plat que vous avez reçu n'est pas ce que vous avez commandé. Expliquez le problème au serveur et proposez une solution.",
+    "prompt": "Parlez d’un repas que vous avez aimé.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "TCF",
-    "part": "Tâche 2 · Exercice en interaction",
-    "task": "Exercice en interaction",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Qu'est-ce que vous dites d'abord ?",
-      "Que faites-vous si le serveur refuse ?",
-      "Que proposez-vous au serveur ?"
+      "C’était où ?",
+      "Qui était là ?",
+      "Qu’avez-vous mangé ?"
     ]
   },
   {
     "id": "fr:speaking:c47",
-    "prompt": "Certains pensent que les enfants devraient apprendre une deuxième langue très tôt. Qu'en pensez-vous ? Donnez des exemples.",
+    "prompt": "Parlez de l’endroit où vous habitez : depuis quand, pourquoi là, et ce que vous voudriez y changer.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Quel âge est le meilleur pour commencer ?",
-      "Comment l'école peut-elle aider les familles ?",
-      "Quel avantage les enfants en retirent-ils ?"
-    ],
-    "theme": "b1-vie-scolaire"
+      "Comment sont vos voisins ?",
+      "Où habitiez-vous avant ?",
+      "Aimeriez-vous déménager un jour ?"
+    ]
   },
   {
     "id": "fr:speaking:c48",
-    "prompt": "Vous voulez convaincre votre voisin de participer à un projet de jardin partagé. Présentez le projet, répondez à ses doutes et trouvez un accord.",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salles de concert interdisent les téléphones et les enferment dans des pochettes. Le public se dit plus présent, mais certains spectateurs refusent qu’on leur retire leur appareil. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Exercice en interaction",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 480,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Qui s'occupe de l'entretien ?",
-      "Comment partagez-vous les récoltes ?",
-      "Quels voisins participeraient le plus ?"
-    ],
-    "theme": "b2-environnement"
+      "Ayant payé sa place, n’est-on pas libre de filmer ?",
+      "Comment faire en cas d’urgence ?",
+      "Les artistes ont-ils le droit de l’imposer ?"
+    ]
   },
   {
     "id": "fr:speaking:c49",
-    "prompt": "Le télétravail est-il une chance pour tous les salariés ? Développez une réponse nuancée avec des exemples concrets.",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La seconde main séduit de plus en plus. Présentée comme un geste écologique, elle alimente aussi des achats impulsifs et une revente rapide de vêtements à peine portés. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TCF",
-    "part": "Tâche 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quels métiers ne peuvent pas le faire ?",
-      "Comment garder le lien avec l'équipe ?",
-      "Quels salariés profitent le plus du télétravail ?"
-    ],
-    "theme": "b2-travail"
+      "Acheter d’occasion n’est-il pas toujours préférable au neuf ?",
+      "Qui doit agir : les consommateurs ou les fabricants ?",
+      "Faut-il taxer les vêtements très bon marché ?"
+    ]
   },
   {
     "id": "fr:speaking:c50",
@@ -1598,56 +1565,54 @@
   },
   {
     "id": "fr:speaking:c56",
-    "prompt": "Parlez-moi du dernier film que vous avez vu. De quoi parlait-il et est-ce que vous avez aimé ?",
+    "prompt": "Vous avez acheté une veste trop petite. Vous retournez au magasin pour l’échanger. L’examinateur joue le vendeur.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Raconter une expérience",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Avec qui l'avez-vous regardé ?",
-      "Le regarderiez-vous encore ?",
-      "Quel acteur avez-vous préféré ?"
-    ],
-    "theme": "b2-loisirs-culture"
+      "Avez-vous le ticket ?",
+      "Je n’ai pas cette couleur. Que voulez-vous ?",
+      "La grande taille coûte plus cher. D’accord ?"
+    ]
   },
   {
     "id": "fr:speaking:c57",
-    "prompt": "Vous organisez une sortie avec un ami. Parlez de deux endroits possibles, puis choisissez-en un et expliquez pourquoi.",
+    "prompt": "Parlez de votre journée habituelle.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Faire un choix",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Comment allez-vous y aller ?",
-      "Qu'est-ce que vous emportez ?",
-      "Quel endroit choisissez-vous finalement ?"
+      "À quelle heure commencez-vous ?",
+      "Où déjeunez-vous ?",
+      "Que faites-vous avant de dormir ?"
     ]
   },
   {
     "id": "fr:speaking:c58",
-    "prompt": "Décrivez un lieu de votre ville que les touristes devraient voir. Qu'est-ce que c'est, où est-ce et pourquoi est-ce intéressant ?",
+    "prompt": "Que faites-vous pour être en bonne santé ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Décrire un lieu",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Vous y allez souvent ?",
-      "Quelle est la meilleure période pour visiter ?",
-      "Quand faut-il y aller ?"
-    ],
-    "theme": "b1-voyages"
+      "Faites-vous du sport ?",
+      "Dormez-vous bien ?",
+      "Que voulez-vous changer ?"
+    ]
   },
   {
     "id": "fr:speaking:g21",
@@ -1668,57 +1633,54 @@
   },
   {
     "id": "fr:speaking:c59",
-    "prompt": "Décrivez un lieu que vous connaissez bien pendant environ une minute : ce que vous voyez, ce que font les personnes et ce qu'elles peuvent ressentir.",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certains employeurs proposent des congés illimités. La formule paraît généreuse, mais des salariés disent en prendre moins qu’avant, faute de repères sur ce qui est acceptable. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Décrire et interpréter une image",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Aimeriez-vous être dans cette situation ?",
-      "Que s'est-il passé juste avant la photo ?",
-      "Quel détail du lieu remarquez-vous d’abord ?"
-    ],
-    "theme": "b2-loisirs-culture"
+      "La confiance n’est-elle pas préférable aux règles ?",
+      "Comment garantir l’équité entre collègues ?",
+      "Accepteriez-vous ce système ?"
+    ]
   },
   {
     "id": "fr:speaking:c60",
-    "prompt": "Certains pensent que tous les élèves devraient apprendre un métier manuel à l'école. Dans quelle mesure êtes-vous d'accord ?",
+    "prompt": "Votre responsable vous demande de travailler samedi, mais vous avez un engagement important. Vous expliquez la situation et vous proposez une solution. L’examinateur joue votre responsable.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Défendre une opinion",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quels métiers seraient les plus utiles ?",
-      "Cela laisserait-il moins de temps aux autres matières ?",
-      "Quel métier manuel choisiriez-vous ?"
-    ],
-    "theme": "b1-vie-scolaire"
+      "Vos collègues ont déjà dit non. Que fait-on ?",
+      "Cet engagement ne peut vraiment pas être déplacé ?",
+      "Qu’est-ce que vous pouvez faire avant vendredi ?"
+    ]
   },
   {
     "id": "fr:speaking:c61",
-    "prompt": "Pourquoi certaines personnes préfèrent-elles acheter en ligne plutôt qu'en magasin, et quel effet cela a-t-il sur les centres-villes ?",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le dépistage génétique vendu sur internet promet de révéler ses origines ou ses risques de santé. Les résultats peuvent aussi bouleverser des familles entières et la confidentialité des données inquiète. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Expliquer causes et conséquences",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Les villes devraient-elles protéger leurs commerces ?",
-      "Achetez-vous en ligne plus qu'avant ?",
-      "Comment les commerces du centre-ville s’adaptent-ils ?"
-    ],
-    "theme": "b2-consommation"
+      "N’a-t-on pas le droit de tout savoir sur soi ?",
+      "Vos proches ont-ils leur mot à dire ?",
+      "Quel encadrement proposeriez-vous ?"
+    ]
   },
   {
     "id": "fr:speaking:g22",
@@ -1846,477 +1808,427 @@
   },
   {
     "id": "fr:speaking:x1",
-    "prompt": "Vous suivez des cours de français dans un centre de langue. Présentez votre centre, expliquez pourquoi vous l'avez choisi et dites ce que vous aimeriez améliorer.",
-    "topic": "L'apprentissage du français",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « La colocation n’est plus réservée aux étudiants. À trente, quarante ou soixante ans, certains la choisissent pour payer moins cher ou pour se sentir moins seuls. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "theme": "b1-apprentissage-francais",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Préférez-vous apprendre en classe ou sur Internet ?",
-      "Quel conseil donneriez-vous à un débutant ?",
-      "Qu’est-ce qui vous plaît le plus dans votre centre ?"
+      "Pourriez-vous vivre en colocation ?",
+      "Quelles règles seraient indispensables ?",
+      "Qu’est-ce qui serait le plus difficile ?"
     ]
   },
   {
     "id": "fr:speaking:x2",
-    "prompt": "Vous voulez créer une association de quartier pour organiser des fêtes entre voisins. Expliquez votre projet à un ami et répondez à ses questions.",
-    "topic": "La vie sociale",
+    "prompt": "Une amie veut vous emprunter une grosse somme pour lancer son activité. Vous hésitez. Discutez-en avec elle. L’examinateur joue votre amie.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Exercice en interaction",
-    "task": "Exercice en interaction",
-    "theme": "b1-vie-sociale",
-    "prep_seconds": 600,
-    "speak_seconds": 300,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Qui pourrait participer ?",
-      "Comment trouver un local ?",
-      "Quelle fête voulez-vous organiser en premier ?"
+      "Tu ne me fais pas confiance ?",
+      "Je te rembourse dans un an, ce n’est pas assez clair ?",
+      "Alors comment peux-tu m’aider autrement ?"
     ]
   },
   {
     "id": "fr:speaking:x3",
-    "prompt": "Le télétravail est de plus en plus courant. Selon vous, quels sont ses avantages et ses inconvénients pour les employés ?",
-    "topic": "La vie professionnelle",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Changer de métier à quarante ans n’a plus rien d’exceptionnel. Pourtant, il faut souvent accepter de redevenir débutant et de gagner moins pendant un temps. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "theme": "b1-vie-professionnelle",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Voudriez-vous travailler à distance ?",
-      "Comment garder le contact avec ses collègues ?",
-      "Quel inconvénient du télétravail vous semble le plus sérieux ?"
+      "Connaissez-vous quelqu’un qui l’a fait ?",
+      "Qu’est-ce qui vous ferait changer de métier ?",
+      "Quel est le plus grand risque ?"
     ]
   },
   {
     "id": "fr:speaking:x4",
-    "prompt": "Un lycée veut interdire le téléphone portable pendant les cours. Êtes-vous d'accord ? Donnez votre avis et des exemples.",
-    "topic": "La vie scolaire et étudiante",
+    "prompt": "Racontez une journée de travail ou d’activité habituelle, puis une journée qui sortait de l’ordinaire.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "theme": "b1-vie-scolaire",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Quelle règle serait facile à appliquer ?",
-      "Que font les élèves pendant les pauses ?",
-      "Comment faire respecter cette interdiction ?"
+      "Quel moment de la journée préférez-vous ?",
+      "Comment vous détendez-vous ensuite ?",
+      "Que changeriez-vous dans votre emploi du temps ?"
     ]
   },
   {
     "id": "fr:speaking:x5",
-    "prompt": "Comment partager les tâches ménagères dans une famille ? Expliquez comment cela se passe chez vous et proposez une organisation plus juste.",
-    "topic": "La vie familiale",
+    "prompt": "Vous avez acheté en ligne un téléphone reconditionné. La batterie tient à peine deux heures. Au magasin, vous demandez une solution. L’examinateur joue le vendeur.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "theme": "b1-vie-familiale",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Qui fait quoi chez vous ?",
-      "Faut-il payer les enfants pour certaines tâches ?",
-      "Quelle tâche est la plus difficile à partager ?"
+      "Vous l’avez peut-être mal chargé ?",
+      "Je peux seulement le réparer, en trois semaines. D’accord ?",
+      "Avez-vous la preuve d’achat ?"
     ]
   },
   {
     "id": "fr:speaking:x6",
-    "prompt": "Racontez une sortie culturelle qui vous a fait changer d'avis sur un art ou une tradition. Qu'est-ce qui a été décisif ?",
-    "topic": "Les loisirs et les pratiques culturelles",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des restaurants demandent à leurs clients de ranger leur téléphone pendant le repas. Certains apprécient ce calme, d’autres trouvent que cela ne regarde personne. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 1 · Entretien dirigé",
-    "task": "Parler de soi",
-    "theme": "b1-loisirs-culture",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
-    "speak_seconds": 180,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Quelle sortie racontez-vous ?",
-      "Sur quel art ou quelle tradition avez-vous changé d'avis ?",
-      "Qu'est-ce qui a été décisif ?"
+      "Que faites-vous de votre téléphone à table ?",
+      "Un restaurant a-t-il le droit d’imposer cela ?",
+      "Où d’autre faudrait-il des zones sans téléphone ?"
     ]
   },
   {
     "id": "fr:speaking:x7",
-    "prompt": "Vous avez acheté un vêtement en ligne et il ne correspond pas à la description. Expliquez le problème au vendeur, demandez une solution et précisez ce que vous attendez.",
-    "topic": "La consommation",
+    "prompt": "Votre voisin gare régulièrement sa voiture devant votre entrée. Vous allez le voir pour régler le problème sans vous fâcher. L’examinateur joue votre voisin.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Exercice en interaction",
-    "task": "Exercice en interaction",
-    "theme": "b1-consommation",
-    "prep_seconds": 600,
-    "speak_seconds": 300,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel est le problème ?",
-      "Quelle solution demandez-vous ?",
-      "Qu'attendez-vous précisément ?"
+      "Je ne reste que dix minutes, où est le problème ?",
+      "Il n’y a aucune autre place. Que voulez-vous que je fasse ?",
+      "Pourquoi ne pas me l’avoir dit plus tôt ?"
     ]
   },
   {
     "id": "fr:speaking:x8",
-    "prompt": "Vous revenez d'un séjour linguistique à l'étranger. Racontez votre expérience à un ami : le logement, les cours et les rencontres.",
-    "topic": "Les voyages",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Au lieu d’acheter neuf, beaucoup de personnes s’habillent d’occasion. Elles dépensent moins, mais achètent parfois plus souvent qu’avant. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 1 · Entretien dirigé",
-    "task": "Parler de soi",
-    "theme": "b1-voyages",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
-    "speak_seconds": 180,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Qu'est-ce qui vous a le plus surpris ?",
-      "Partiriez-vous une deuxième fois ?",
-      "Quel conseil donneriez-vous avant un séjour linguistique ?"
+      "Achetez-vous des vêtements d’occasion ?",
+      "Est-ce vraiment meilleur pour l’environnement ?",
+      "Qu’est-ce que vous refusez d’acheter d’occasion ?"
     ]
   },
   {
     "id": "fr:speaking:x9",
-    "prompt": "Les adolescents dorment de moins en moins. Quelles en sont les causes et que faudrait-il faire ?",
-    "topic": "La santé",
+    "prompt": "Parlez de vos dernières vacances ou d’un week-end récent, puis de ce que vous aimeriez faire la prochaine fois.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "theme": "b1-sante",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Combien d'heures dormez-vous ?",
-      "Que changeriez-vous dans votre routine ?",
-      "Que faudrait-il changer dans les habitudes des adolescents ?"
+      "Avec qui étiez-vous ?",
+      "Qu’est-ce qui vous a surpris ?",
+      "Préférez-vous organiser ou improviser ?"
     ]
   },
   {
     "id": "fr:speaking:x10",
-    "prompt": "Votre ville veut réduire les déchets plastiques. Proposez deux mesures et expliquez comment convaincre les habitants.",
-    "topic": "L'environnement",
+    "prompt": "Vous partez en week-end avec un ami. Il veut un programme très chargé, vous voulez vous reposer. Trouvez un compromis. L’examinateur joue votre ami.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "theme": "b1-environnement",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle mesure serait la plus facile à accepter ?",
-      "Que faites-vous déjà pour réduire vos déchets ?",
-      "Quelle mesure serait la plus efficace ?"
+      "On ne part pas pour dormir, quand même !",
+      "Et si on se séparait une journée ?",
+      "Qu’est-ce que tu veux absolument faire ?"
     ]
   },
   {
     "id": "fr:speaking:x11",
-    "prompt": "Faut-il rendre les transports en commun gratuits dans les grandes villes ? Donnez votre point de vue et des exemples.",
-    "topic": "Les transports",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certains employeurs interdisent d’envoyer des courriels professionnels le soir. D’autres pensent que chacun doit organiser son temps comme il le veut. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Expression d'un point de vue",
-    "theme": "b1-transports",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Comment financer cette gratuité ?",
-      "Quels problèmes cela pourrait-il créer ?",
-      "Quel avantage la gratuité apporterait-elle ?"
+      "Regardez-vous vos messages après le travail ?",
+      "Une règle est-elle nécessaire ?",
+      "Comment réagiriez-vous à un message à 22 heures ?"
     ]
   },
   {
     "id": "fr:speaking:x12",
-    "prompt": "Les étudiants sont de plus en plus nombreux à suivre des MOOC. Quels avantages et quels risques présente cette forme d'apprentissage ?",
-    "topic": "Les études",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans plusieurs entreprises, les réunions sont interdites un jour par semaine pour permettre de travailler sans interruption. Certains respirent, d’autres voient les autres jours déborder. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-etudes",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Un diplôme en ligne a-t-il la même valeur qu'un diplôme en présentiel ?",
-      "Comment rester motivé sans professeur ?",
-      "Quels étudiants profitent le plus des MOOC ?"
+      "Le problème vient-il des réunions ou de leur organisation ?",
+      "Comment gérer les urgences ?",
+      "Tous les métiers peuvent-ils suivre cette règle ?"
     ]
   },
   {
     "id": "fr:speaking:x13",
-    "prompt": "La semaine de quatre jours est expérimentée dans plusieurs entreprises. Analysez ses effets possibles sur la productivité et la qualité de vie.",
-    "topic": "Le monde du travail",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des applications notent les restaurants, les médecins, les chauffeurs et même les locataires. Ces avis guident nos choix, mais une mauvaise note injuste peut coûter très cher. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-travail",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Tous les métiers peuvent-ils l'appliquer ?",
-      "Quels sont les risques pour les petites entreprises ?",
-      "Quel effet sur la productivité vous semble le plus probable ?"
+      "Sans avis, comment choisir ?",
+      "Les commentaires anonymes doivent-ils disparaître ?",
+      "Noter des personnes est-il acceptable ?"
     ]
   },
   {
     "id": "fr:speaking:x14",
-    "prompt": "Faut-il interdire la cigarette électronique dans les lieux publics ? Défendez votre position en tenant compte des arguments contraires.",
-    "topic": "La santé",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La cohabitation entre générations se développe : une personne âgée loue une chambre à prix réduit à un jeune actif en échange d’une présence. L’idée est séduisante, la vie quotidienne parfois délicate. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Exercice en interaction",
-    "theme": "b2-sante",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 480,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Faut-il traiter le vapotage comme le tabac ?",
-      "Quelle mesure protégerait le mieux les jeunes ?",
-      "Quel exemple de lieu public illustre votre position ?"
+      "N’est-ce pas une façon de compenser le manque de logements ?",
+      "Où s’arrête la présence attendue ?",
+      "Quelles règles faudrait-il écrire ?"
     ]
   },
   {
     "id": "fr:speaking:x15",
-    "prompt": "Les prix littéraires influencent-ils vraiment nos lectures ? Discutez à partir d'exemples.",
-    "topic": "Les loisirs et la culture",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des médias proposent des résumés d’actualité de quelques secondes. Ils touchent un large public, mais laissent peu de place au contexte et aux nuances. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-loisirs-culture",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Achetez-vous un livre parce qu'il a reçu un prix ?",
-      "Quel rôle jouent les librairies indépendantes ?",
-      "Quel prix littéraire vous a fait lire un livre ?"
+      "Une information courte vaut-elle mieux qu’aucune information ?",
+      "Le public veut-il vraiment des analyses longues ?",
+      "Qui doit apprendre à vérifier les sources ?"
     ]
   },
   {
     "id": "fr:speaking:x16",
-    "prompt": "Le marché de l'occasion séduit de plus en plus de jeunes. Expliquez ce phénomène et ses conséquences.",
-    "topic": "Les habitudes de consommation",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Plusieurs villes réfléchissent à la gratuité des transports publics. Elle aiderait les ménages modestes, mais priverait le réseau de recettes nécessaires à son amélioration. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-consommation",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Est-ce une mode ou un vrai changement de mentalité ?",
-      "Quels risques pour les acheteurs ?",
-      "Quel objet d’occasion achetez-vous le plus ?"
+      "Des bus gratuits mais rares servent-ils à quelque chose ?",
+      "Les automobilistes changeraient-ils vraiment ?",
+      "Qui devrait financer la mesure ?"
     ]
   },
   {
     "id": "fr:speaking:x17",
-    "prompt": "Certaines écoles servent des repas végétariens plusieurs fois par semaine. Qu'en pensez-vous ?",
-    "topic": "Les comportements alimentaires",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salariés cumulent un emploi principal et une petite activité le soir. Pour les uns, c’est une liberté et un tremplin ; pour d’autres, la preuve que les salaires ne suffisent plus. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Exercice en interaction",
-    "theme": "b2-alimentation",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 480,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Faut-il imposer ces repas ou laisser le choix ?",
-      "Comment éviter le gaspillage à la cantine ?",
-      "Quel repas végétarien convaincrait les élèves ?"
+      "N’est-ce pas un choix personnel ?",
+      "L’employeur a-t-il le droit de s’y opposer ?",
+      "Quel est le prix pour la santé ?"
     ]
   },
   {
     "id": "fr:speaking:x18",
-    "prompt": "La colocation entre jeunes et personnes âgées peut-elle réduire la solitude ? Présentez les avantages et les limites.",
-    "topic": "Les relations sociales",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le marché du « bien-être » propose des applications de méditation, des retraites et des compléments. Certains y trouvent un réel soutien, d’autres paient cher pour supporter des conditions de vie qui mériteraient d’être changées. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-relations-sociales",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelles règles faudrait-il fixer ?",
-      "Le feriez-vous vous-même ?",
-      "Quels jeunes bénéficient le plus de la colocation ?"
+      "Quel mal y a-t-il à chercher à aller mieux ?",
+      "L’entreprise qui offre du yoga fait-elle son devoir ?",
+      "Comment distinguer le sérieux du commerce ?"
     ]
   },
   {
     "id": "fr:speaking:x19",
-    "prompt": "Les inégalités salariales entre femmes et hommes persistent. Proposez des solutions et discutez leur efficacité.",
-    "topic": "L'égalité homme/femme",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des musées proposent des visites virtuelles de grande qualité. Elles rendent la culture accessible à distance, mais certains craignent qu’elles ne découragent les visites réelles. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-egalite",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Faut-il rendre les salaires publics ?",
-      "Quel rôle pour les entreprises ?",
-      "Quelle solution salariale vous semble la plus efficace ?"
+      "Voir une œuvre sur écran, est-ce vraiment la voir ?",
+      "Les musées doivent-ils faire payer ces visites ?",
+      "Qui ces outils aident-ils le plus ?"
     ]
   },
   {
     "id": "fr:speaking:x20",
-    "prompt": "La surveillance des adolescents sur Internet par leurs parents est-elle nécessaire ou excessive ?",
-    "topic": "Les relations familiales",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La nourriture à base d’insectes ou de viande cultivée est présentée comme une solution d’avenir. Elle suscite autant de curiosité que de méfiance, notamment chez les éleveurs. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Exercice en interaction",
-    "theme": "b2-relations-familiales",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 480,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Où se situe la frontière entre protection et contrôle ?",
-      "Que pensent les adolescents eux-mêmes ?",
-      "Quelle règle parentale vous semble raisonnable ?"
+      "Les traditions culinaires ne comptent-elles pas ?",
+      "Faut-il imposer une information claire sur les étiquettes ?",
+      "Changeriez-vous vos habitudes ?"
     ]
   },
   {
     "id": "fr:speaking:x21",
-    "prompt": "Le lundi sans viande dans les cantines : mesure symbolique ou véritable levier écologique ?",
-    "topic": "L'environnement",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des couples choisissent de vivre chacun chez soi tout en formant une famille ou un couple stable. Ils défendent leur indépendance ; leur entourage doute parfois de leur engagement. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-environnement",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Faut-il aussi changer les menus des restaurants ?",
-      "Comment convaincre les familles ?",
-      "Quel effet le lundi sans viande a-t-il sur les élèves ?"
+      "Peut-on construire un projet commun ainsi ?",
+      "N’est-ce pas un luxe réservé à certains ?",
+      "Pourquoi ce modèle dérange-t-il ?"
     ]
   },
   {
     "id": "fr:speaking:x22",
-    "prompt": "Les jeunes s'informent surtout sur les réseaux sociaux. Quels risques cela représente-t-il pour leur compréhension du monde ?",
-    "topic": "Les médias & Internet",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les influenceurs recommandent des produits à des milliers de personnes. La frontière entre avis sincère et publicité payée reste parfois floue, malgré les obligations de transparence. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-medias-internet",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Comment vérifier une information ?",
-      "Quel rôle l’école peut-elle jouer face aux réseaux ?",
-      "Quel risque pour la compréhension du monde vous inquiète ?"
+      "Les abonnés ne sont-ils pas assez grands pour juger ?",
+      "Les marques sont-elles aussi responsables ?",
+      "Quelles sanctions seraient efficaces ?"
     ]
   },
   {
     "id": "fr:speaking:x23",
-    "prompt": "Les villes doivent-elles interdire les voitures dans leur centre ? Défendez une position nuancée.",
-    "topic": "Les transports",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines communes éteignent l’éclairage public au milieu de la nuit pour économiser l’énergie et protéger la faune. Des habitants, surtout ceux qui rentrent tard, se sentent moins en sécurité. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Exercice en interaction",
-    "theme": "b2-transports",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 480,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelles alternatives proposer aux habitants ?",
-      "Qui serait le plus pénalisé ?",
-      "Quelle preuve d’efficacité attendez-vous ?"
+      "La sécurité ne passe-t-elle pas avant tout ?",
+      "Les économies justifient-elles la gêne ?",
+      "Quel compromis proposez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:x24",
-    "prompt": "La féminisation des noms de métiers est-elle une évolution nécessaire ? Discutez.",
-    "topic": "Le français et la francophonie",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises installent des logiciels qui mesurent l’activité des salariés à distance. Elles invoquent la productivité, les employés parlent de surveillance. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-francophonie",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quels mots posent problème ?",
-      "Faut-il imposer une forme unique ?",
-      "Quel métier pose le plus de difficulté ?"
+      "Un responsable peut-il faire confiance sans contrôler ?",
+      "Le bureau n’est-il pas déjà un lieu de surveillance ?",
+      "Que devrait interdire la loi ?"
     ]
   },
   {
     "id": "fr:speaking:x25",
-    "prompt": "Le tourisme de masse détruit-il les lieux qu'il fait vivre ? Analysez et proposez des solutions.",
-    "topic": "Le tourisme",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les jeux vidéo ne sont plus réservés aux adolescents : beaucoup d’adultes y jouent pour se détendre ou retrouver des amis. Certains proches y voient toujours une perte de temps. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Monologue suivi",
-    "theme": "b2-tourisme",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Faut-il limiter le nombre de visiteurs ?",
-      "Quel tourisme voudriez-vous pour votre région ?",
-      "Quelle solution pour un tourisme plus durable ?"
+      "Est-ce différent de regarder une série ?",
+      "Où commence l’excès ?",
+      "Un jeu peut-il être une œuvre culturelle ?"
     ]
   },
   {
@@ -4217,596 +4129,563 @@
   },
   {
     "id": "fr:speaking:a2e1",
-    "prompt": "Parlez de votre routine du matin. À quelle heure vous levez-vous, que mangez-vous et qu'est-ce qui est important pour vous ?",
-    "topic": "la routine du matin",
+    "prompt": "Vous prenez un rendez-vous chez le coiffeur. Choisissez le jour et demandez le prix. L’examinateur joue le coiffeur.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "À quelle heure sonne votre réveil ?",
-      "Que faites-vous en premier ?",
-      "Qu’est-ce qui rend votre matin agréable ?"
+      "Jeudi, c’est impossible. Vendredi ?",
+      "Qu’est-ce que vous voulez faire ?",
+      "C’est à quel nom ?"
     ]
   },
   {
     "id": "fr:speaking:a2e2",
-    "prompt": "Décrivez vos vacances idéales. Où allez-vous, avec qui, et qu'est-ce que vous voulez absolument essayer ?",
-    "topic": "les vacances",
+    "prompt": "Parlez d’un film ou d’une série que vous aimez.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Où allez-vous ?",
-      "Avec qui ?",
-      "Qu'est-ce que vous voulez essayer ?"
+      "Qui est votre personnage préféré ?",
+      "Avec qui le regardez-vous ?",
+      "Pourquoi le conseillez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:a2e3",
-    "prompt": "Que pensez-vous de votre ville ? Dites ce que vous aimez et ce que vous n'aimez pas.",
-    "topic": "la ville",
+    "prompt": "Vous organisez un dîner avec une amie. Décidez du menu et des courses. L’examinateur joue votre amie.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Qu’est-ce que vous aimez dans votre ville ?",
-      "Quel endroit évitez-vous, et pourquoi ?",
-      "Comment votre ville pourrait-elle être meilleure ?"
+      "Qui prépare le dessert ?",
+      "Paul ne mange pas de viande. Que fait-on ?",
+      "On invite combien de personnes ?"
     ]
   },
   {
     "id": "fr:speaking:a2e4",
-    "prompt": "Racontez un repas avec votre plat préféré. Où étiez-vous, avec qui et comment était-ce ?",
-    "topic": "le plat préféré",
+    "prompt": "Parlez de vos loisirs.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Quel est votre plat préféré ?",
-      "Quand en mangez-vous ?",
-      "Qui le prépare le mieux ?"
+      "Quel loisir préférez-vous ?",
+      "Avec qui le pratiquez-vous ?",
+      "Qu’avez-vous essayé récemment ?"
     ]
   },
   {
     "id": "fr:speaking:a2e5",
-    "prompt": "Quels conseils donneriez-vous à une personne qui veut voir un bon film ?",
-    "topic": "un film",
+    "prompt": "Décrivez le logement que vous voudriez avoir.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel film conseillez-vous ?",
-      "Pourquoi ce film plaît-il ?",
-      "À quel âge faut-il le voir ?"
+      "Dans quelle ville serait-il ?",
+      "Qui habiterait avec vous ?",
+      "Qu’est-ce qui est indispensable ?"
     ]
   },
   {
     "id": "fr:speaking:a2e6",
-    "prompt": "Parlez d'un lieu à visiter dans votre région. Où est-il et pourquoi est-ce intéressant ?",
-    "topic": "un lieu à visiter",
+    "prompt": "Vous louez un vélo pour la journée. Posez vos questions et choisissez un vélo. L’examinateur joue le loueur.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel lieu conseillez-vous ?",
-      "Qu’est-ce qu’on peut y faire ?",
-      "Quelle saison est la meilleure pour y aller ?"
+      "Un vélo électrique ou normal ?",
+      "Voulez-vous un casque ?",
+      "À quelle heure le rapportez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:a2e7",
-    "prompt": "Décrivez votre quartier. Qu'est-ce qu'il y a près de chez vous et qu'est-ce que vous changeriez ?",
-    "topic": "le quartier",
+    "prompt": "Racontez un voyage.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel endroit de votre quartier préférez-vous ?",
-      "Quel commerce aimeriez-vous avoir dans votre quartier ?",
-      "Comment votre quartier a-t-il changé ?"
+      "Comment avez-vous voyagé ?",
+      "Qu’avez-vous visité ?",
+      "Quel souvenir gardez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:a2e8",
-    "prompt": "Que pensez-vous d'une journée typique pour vous ? Décrivez le matin, l'après-midi et le soir.",
-    "topic": "une journée typique",
+    "prompt": "Vous voulez suivre un cours de cuisine. Renseignez-vous sur le jour, le prix et le programme. L’examinateur joue la personne de l’accueil.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "À quoi ressemble votre journée typique ?",
-      "Quel moment préférez-vous ?",
-      "Qu’est-ce que vous changeriez dans cette journée ?"
+      "Avez-vous déjà cuisiné ?",
+      "Le cours du mardi est complet. Le samedi vous convient ?",
+      "Avez-vous une allergie ?"
     ]
   },
   {
     "id": "fr:speaking:a2e9",
-    "prompt": "Racontez une journée passée avec vos amis. Qu'avez-vous fait et comment vous êtes-vous senti ?",
-    "topic": "les amis",
+    "prompt": "Parlez de vos repas et de la cuisine.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Comment avez-vous rencontré vos amis ?",
-      "Que faites-vous ensemble ?",
-      "Qu’est-ce qui est important dans une amitié ?"
+      "Que mangez-vous le matin ?",
+      "Qui cuisine chez vous ?",
+      "Quel plat aimez-vous préparer ?"
     ]
   },
   {
     "id": "fr:speaking:a2e10",
-    "prompt": "Quels conseils donneriez-vous à une personne qui va à une fête de famille pour la première fois ?",
-    "topic": "une fête de famille",
+    "prompt": "Quelle est votre saison préférée ? Expliquez pourquoi.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quels conseils donneriez-vous pour arriver à l'heure ?",
-      "Que faut-il apporter à une fête de famille ?",
-      "Comment parler aux personnes que l'on ne connaît pas ?"
+      "Que faites-vous pendant cette saison ?",
+      "Que portez-vous ?",
+      "Quelle saison aimez-vous moins ?"
     ]
   },
   {
     "id": "fr:speaking:a2e11",
-    "prompt": "Parlez de vos courses. Où allez-vous, qu'est-ce que vous achetez et qu'est-ce qui est important pour vous ?",
-    "topic": "les courses",
+    "prompt": "Vous réservez une table pour un groupe d’amis. Expliquez ce que vous voulez. L’examinateur joue le serveur.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Où faites-vous vos courses ?",
-      "Qu’est-ce que vous achetez toujours ?",
-      "Comment dépensez-vous moins ?"
+      "Pour combien de personnes ?",
+      "La terrasse est fermée. Une table à l’intérieur ?",
+      "Avez-vous des demandes pour le repas ?"
     ]
   },
   {
     "id": "fr:speaking:a2e12",
-    "prompt": "Décrivez le temps dans votre région. Qu'aimez-vous et qu'est-ce que vous n'aimez pas ?",
-    "topic": "le temps",
+    "prompt": "Parlez d’un objet important pour vous.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel temps vous met de bonne humeur ?",
-      "Que faites-vous quand il pleut ?",
-      "Comment le temps change-t-il votre humeur ?"
+      "Depuis quand l’avez-vous ?",
+      "Qui vous l’a donné ?",
+      "Quand l’utilisez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:a2e13",
-    "prompt": "Que pensez-vous du sport ? Donnez un exemple de sport que vous aimez ou n'aimez pas.",
-    "topic": "le sport",
+    "prompt": "Vous demandez à votre voisin de s’occuper de votre chat pendant vos vacances. Expliquez ce qu’il faut faire. L’examinateur joue votre voisin.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel sport regardez-vous à la télévision ?",
-      "Quand en faites-vous ?",
-      "Quel sport conseillez-vous aux enfants ?"
+      "Il mange combien de fois par jour ?",
+      "Je travaille tard. Ce n’est pas un problème ?",
+      "Vous revenez quand ?"
     ]
   },
   {
     "id": "fr:speaking:a2e14",
-    "prompt": "Racontez un concert ou un moment musical. Où étiez-vous, qu'avez-vous écouté et comment était-ce ?",
-    "topic": "la musique",
+    "prompt": "Parlez de vos vacances.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Quelle musique écoutez-vous ?",
-      "Quand l’écoutez-vous ?",
-      "Quel concert avez-vous aimé ?"
+      "Où êtes-vous allé(e) la dernière fois ?",
+      "Préférez-vous la mer ou la montagne ?",
+      "Où voulez-vous aller ?"
     ]
   },
   {
     "id": "fr:speaking:a2e15",
-    "prompt": "Quels conseils donneriez-vous à une personne qui veut commencer à lire en français ?",
-    "topic": "la lecture",
+    "prompt": "Comment fêtez-vous votre anniversaire ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel type de livre conseilleriez-vous pour commencer ?",
-      "Combien de temps faut-il lire chaque jour ?",
-      "Que faire quand un mot est difficile ?"
+      "Qui invitez-vous ?",
+      "Quel cadeau aimez-vous ?",
+      "Comment était le dernier ?"
     ]
   },
   {
     "id": "fr:speaking:a2e16",
-    "prompt": "Parlez du bénévolat. Qu'est-ce qui est important pour vous et pourquoi ?",
-    "topic": "le bénévolat",
+    "prompt": "Vous êtes à la pharmacie parce que vous avez un rhume. Expliquez et posez des questions. L’examinateur joue le pharmacien.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel bénévolat avez-vous fait ?",
-      "Pourquoi est-ce utile ?",
-      "Qui peut participer ?"
+      "Depuis quand êtes-vous malade ?",
+      "Prenez-vous un autre médicament ?",
+      "Préférez-vous un sirop ou des comprimés ?"
     ]
   },
   {
     "id": "fr:speaking:a2e17",
-    "prompt": "Décrivez les transports en commun dans votre ville. Qu'aimez-vous et qu'est-ce que vous changeriez ?",
-    "topic": "les transports en commun",
+    "prompt": "Parlez de votre premier travail ou d’un travail que vous connaissez.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel transport prenez-vous ?",
-      "Qu’est-ce qui est pratique ?",
-      "Qu’est-ce que vous changeriez ?"
+      "Quels étaient les horaires ?",
+      "Qu’avez-vous appris ?",
+      "Était-ce agréable ?"
     ]
   },
   {
     "id": "fr:speaking:a2e18",
-    "prompt": "Que pensez-vous des habitudes saines ? Donnez un exemple.",
-    "topic": "les habitudes saines",
+    "prompt": "Vous voulez changer votre forfait de téléphone, qui est trop cher. L’examinateur joue le conseiller.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle habitude saine pratiquez-vous chaque jour ?",
-      "Comment l’avez-vous commencée ?",
-      "Quel conseil donneriez-vous ?"
+      "Combien payez-vous maintenant ?",
+      "Utilisez-vous beaucoup internet ?",
+      "Le nouveau forfait dure un an. D’accord ?"
     ]
   },
   {
     "id": "fr:speaking:a2e19",
-    "prompt": "Racontez comment vous recyclez à la maison. Que faites-vous et qu'est-ce qui est difficile ?",
-    "topic": "le recyclage",
+    "prompt": "Parlez de votre travail ou de vos études.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Que recyclez-vous ?",
-      "Que faites-vous des vieux papiers ?",
-      "Pourquoi le recyclage compte-t-il pour vous ?"
+      "Comment allez-vous là-bas ?",
+      "Qu’est-ce qui est difficile ?",
+      "Que voulez-vous faire plus tard ?"
     ]
   },
   {
     "id": "fr:speaking:a2e20",
-    "prompt": "Quels conseils donneriez-vous à une personne qui commence à utiliser internet ?",
-    "topic": "internet",
+    "prompt": "Comment organisez-vous le ménage chez vous ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel site utilisez-vous le plus ?",
-      "Qu’est-ce qui est utile sur internet ?",
-      "Comment rester prudent en ligne ?"
+      "Que détestez-vous faire ?",
+      "Quand faites-vous le ménage ?",
+      "Qui vous aide ?"
     ]
   },
   {
     "id": "fr:speaking:a2e21",
-    "prompt": "Parlez de l'argent de poche. Qu'est-ce que vous achetez et qu'est-ce qui est important pour vous ?",
-    "topic": "l'argent de poche",
+    "prompt": "Vous achetez un meuble d’occasion à un particulier. Posez des questions et discutez le prix. L’examinateur joue la personne qui vend.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Receviez-vous de l’argent de poche ?",
-      "À quoi servait-il ?",
-      "Que feriez-vous avec cet argent aujourd’hui ?"
+      "Je le vends quarante euros. Ça vous va ?",
+      "Pouvez-vous venir le chercher ?",
+      "Quand êtes-vous libre ?"
     ]
   },
   {
     "id": "fr:speaking:a2e22",
-    "prompt": "Décrivez votre logement. Qu'aimez-vous et qu'est-ce que vous changeriez ?",
-    "topic": "le logement",
+    "prompt": "Décrivez un endroit où vous aimez vous reposer.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Dans quel type de logement habitez-vous ?",
-      "Qu’est-ce que vous aimez dans votre logement ?",
-      "Qu’est-ce que vous changeriez dans votre logement ?"
+      "Où est-il ?",
+      "Quand y allez-vous ?",
+      "Qu’y faites-vous ?"
     ]
   },
   {
     "id": "fr:speaking:a2e23",
-    "prompt": "Que pensez-vous de vos voisins ? Donnez un exemple.",
-    "topic": "les voisins",
+    "prompt": "Vous avez perdu votre sac dans le bus. Décrivez-le au bureau des objets trouvés. L’examinateur joue l’employé.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Qui sont vos voisins ?",
-      "Quelle aide échangez-vous avec vos voisins ?",
-      "Comment être un bon voisin ?"
+      "De quelle couleur est-il ?",
+      "Qu’y a-t-il à l’intérieur ?",
+      "Comment peut-on vous contacter ?"
     ]
   },
   {
     "id": "fr:speaking:a2e24",
-    "prompt": "Racontez un souvenir d'enfance. Où étiez-vous, qui était là et comment vous êtes-vous senti ?",
-    "topic": "un souvenir d'enfance",
+    "prompt": "Parlez de vos week-ends.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Quel souvenir d’enfance aimez-vous ?",
-      "Qui était avec vous ?",
-      "Qu’est-ce que ce souvenir vous a appris ?"
+      "Qu’avez-vous fait samedi dernier ?",
+      "Aimez-vous sortir ?",
+      "Que ferez-vous dimanche ?"
     ]
   },
   {
     "id": "fr:speaking:a2e25",
-    "prompt": "Quels conseils donneriez-vous à une personne qui prépare un projet d'avenir ?",
-    "topic": "les projets d'avenir",
+    "prompt": "Quelle musique écoutez-vous ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel conseil donneriez-vous pour choisir un projet ?",
-      "Comment préparer un projet étape par étape ?",
-      "Qui peut aider une personne à réaliser son projet ?"
+      "Quand l’écoutez-vous ?",
+      "Allez-vous à des concerts ?",
+      "Quelle chanson vous rappelle un souvenir ?"
     ]
   },
   {
     "id": "fr:speaking:a2e26",
-    "prompt": "Parlez des règles au travail ou en formation. Lesquelles sont importantes pour vous et pourquoi ?",
-    "topic": "les règles au travail ou en formation",
+    "prompt": "Vous proposez à un collègue de partager la voiture pour aller au travail. Organisez les trajets et les frais. L’examinateur joue votre collègue.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle règle trouviez-vous utile ?",
-      "Quelle règle de l’école vous semblait inutile ?",
-      "Quelle règle ajouteriez-vous ?"
+      "Je finis tard le lundi. Et vous ?",
+      "Qui conduit ?",
+      "Combien je dois payer ?"
     ]
   },
   {
     "id": "fr:speaking:a2e27",
-    "prompt": "Décrivez une célébration dans votre pays. Qu'aimez-vous et qu'est-ce que vous changeriez ?",
-    "topic": "une célébration",
+    "prompt": "Parlez d’un animal que vous avez ou que vous connaissez.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quelle célébration préférez-vous ?",
-      "Qui participe ?",
-      "Qu’est-ce que vous préparez ?"
+      "Comment est-il ?",
+      "Qui s’occupe de lui ?",
+      "Voudriez-vous un animal ?"
     ]
   },
   {
     "id": "fr:speaking:a2e28",
-    "prompt": "Que pensez-vous de la cuisine ? Donnez un exemple de plat que vous aimez.",
-    "topic": "la cuisine",
+    "prompt": "Vous réservez une chambre d’hôtel. Demandez le prix et les services. L’examinateur joue le réceptionniste.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel est votre plat du quotidien ?",
-      "Quel plat préparez-vous ?",
-      "Qu’est-ce que vous aimeriez apprendre ?"
+      "Pour combien de nuits ?",
+      "Le petit-déjeuner est en plus. Vous le prenez ?",
+      "Arriverez-vous tard ?"
     ]
   },
   {
     "id": "fr:speaking:a2e29",
-    "prompt": "Racontez une séance de sport. Qu'avez-vous fait et comment vous êtes-vous senti ?",
-    "topic": "l'exercice physique",
+    "prompt": "Expliquez pourquoi vous apprenez le français.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 90,
     "follow_ups": [
-      "Quel exercice faites-vous ?",
-      "Où le pratiquez-vous ?",
-      "Qu’est-ce que cela vous apporte ?"
+      "Depuis quand apprenez-vous ?",
+      "Comment travaillez-vous ?",
+      "Quelles autres langues parlez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:a2e30",
-    "prompt": "Quels conseils donneriez-vous à une personne qui cherche un nouveau passe-temps ?",
-    "topic": "un passe-temps",
+    "prompt": "Que ferez-vous pendant vos prochaines vacances ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel passe-temps conseilleriez-vous à une personne stressée ?",
-      "Comment commencer un nouveau passe-temps sans dépenser beaucoup ?",
-      "Pourquoi est-il utile d'essayer plusieurs activités ?"
+      "Quand partirez-vous ?",
+      "Avec qui ?",
+      "Combien voulez-vous dépenser ?"
     ]
   },
   {
     "id": "fr:speaking:a2e31",
-    "prompt": "Parlez d'aider les autres. Qu'est-ce qui est important pour vous et pourquoi ?",
-    "topic": "aider les autres",
+    "prompt": "Votre colis n’est pas arrivé. Vous allez à la poste pour avoir des informations. L’examinateur joue l’employé.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle aide apportez-vous à vos proches ?",
-      "Quelle personne avez-vous aidée cette semaine ?",
-      "Pourquoi aider les autres vous semble-t-il utile ?"
+      "Avez-vous le numéro du colis ?",
+      "Quand l’avez-vous commandé ?",
+      "Pouvez-vous revenir demain ?"
     ]
   },
   {
     "id": "fr:speaking:a2e32",
-    "prompt": "Décrivez un choix difficile que vous avez fait. Qu'avez-vous choisi et qu'est-ce que vous changeriez ?",
-    "topic": "un choix difficile",
+    "prompt": "Qu’est-ce que vous faisiez quand vous aviez dix-huit ans ?",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 3 · Exercice en interaction",
-    "task": "Donner son avis",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 2 · Monologue suivi",
+    "task": "Présenter un sujet familier",
+    "prep_seconds": 600,
+    "speak_seconds": 120,
     "follow_ups": [
-      "Quel choix difficile vous a marqué ?",
-      "Qui vous a aidé à choisir ?",
-      "Comment avez-vous décidé ?"
+      "Où habitiez-vous ?",
+      "Qu’aimiez-vous faire ?",
+      "Qu’est-ce qui a changé ?"
     ]
   },
   {
     "id": "fr:speaking:a2e33",
-    "prompt": "Que pensez-vous de la technologie ? Donnez un exemple.",
-    "topic": "la technologie",
+    "prompt": "Vous voulez faire une randonnée avec un guide. Demandez la durée, la difficulté et ce qu’il faut apporter. L’examinateur joue le guide.",
     "level": "A2",
     "curated": true,
     "track": "exam",
     "exam": "DELF A2",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Exprimer ses goûts",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Partie 3 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 600,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle technologie utilisez-vous ?",
-      "Qu’est-ce qui est difficile avec elle ?",
-      "Comment a-t-elle changé votre vie ?"
+      "Marchez-vous souvent ?",
+      "La sortie dure cinq heures. Ce n’est pas trop ?",
+      "Quel jour voulez-vous venir ?"
     ]
   },
   {
@@ -5474,578 +5353,546 @@
   },
   {
     "id": "fr:speaking:b1e1",
-    "prompt": "Présentez deux évolutions marquantes de votre vie professionnelle ou de vos études. Laquelle change le plus votre quotidien, et pourquoi ?",
-    "topic": "la vie professionnelle",
+    "prompt": "Votre collègue présente vos idées comme les siennes en réunion. Vous décidez de lui en parler. L’examinateur joue votre collègue.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelles deux évolutions présentez-vous ?",
-      "Laquelle change le plus votre quotidien ?",
-      "Pourquoi ?"
+      "On travaille en équipe, les idées sont à tout le monde, non ?",
+      "Tu exagères, tu ne crois pas ?",
+      "Comment veux-tu qu’on fasse la prochaine fois ?"
     ]
   },
   {
     "id": "fr:speaking:b1e2",
-    "prompt": "Qu'est-ce que vos études supérieures vous ont appris sur votre façon d'apprendre ? Donnez un exemple précis.",
-    "topic": "les études supérieures",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Se faire des amis à l’âge adulte demande de l’organisation. Des applications et des clubs proposent maintenant des rencontres uniquement amicales. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Comment avez-vous rencontré vos amis récents ?",
+      "Essaieriez-vous une telle application ?",
+      "Pourquoi est-ce plus difficile qu’à vingt ans ?"
     ]
   },
   {
     "id": "fr:speaking:b1e3",
-    "prompt": "Expliquez ce que vos habitudes de santé ont changé dans votre façon de vivre. Qu'est-ce qui vous semble le plus important ?",
-    "topic": "la santé au quotidien",
+    "prompt": "Expliquez pourquoi vous apprenez le français et comment vous vous servirez de cette langue à l’avenir.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Qu'est-ce que cela a changé ?",
-      "Qu'est-ce qui compte le plus ?",
-      "Quel exemple l'illustre ?"
+      "Quand avez-vous commencé ?",
+      "Qu’est-ce qui vous paraît le plus difficile ?",
+      "Comment travaillez-vous entre les cours ?"
     ]
   },
   {
     "id": "fr:speaking:b1e4",
-    "prompt": "L'alimentation est-elle devenue un sujet de débat public ? Donnez votre avis et un exemple.",
-    "topic": "l'alimentation",
+    "prompt": "Vous voulez résilier votre abonnement à une salle de sport parce que vous déménagez. On vous demande de payer jusqu’à la fin de l’année. L’examinateur joue le responsable de la salle.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Le contrat est signé, vous l’avez lu ?",
+      "Avez-vous un justificatif de votre déménagement ?",
+      "Voulez-vous céder l’abonnement à quelqu’un ?"
     ]
   },
   {
     "id": "fr:speaking:b1e5",
-    "prompt": "Comment aider quelqu'un qui hésite à commencer le sport ? Proposez deux conseils concrets et expliquez lequel est le plus utile.",
-    "topic": "le sport et la santé",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Dans plusieurs villes, le centre est fermé aux voitures certains jours. Les promeneurs sont ravis, mais des commerçants craignent de perdre des clients. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
+    "prep_seconds": 600,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Comment vous déplacez-vous en ville ?",
+      "Qui est gêné par cette mesure ?",
+      "Quelle solution contenterait les deux côtés ?"
     ]
   },
   {
     "id": "fr:speaking:b1e6",
-    "prompt": "Prenez position : « Voyager change vraiment notre façon de voir le monde. » Quelle objection devez-vous reconnaître ?",
-    "topic": "les voyages",
+    "prompt": "Vous ne mangez plus de viande. Votre famille prépare un grand repas traditionnel et se vexe. Expliquez-vous et proposez une solution. L’examinateur joue un membre de votre famille.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quelle objection reconnaissez-vous ?",
-      "Comment y répondez-vous ?"
+      "Une fois dans l’année, tu peux bien faire un effort ?",
+      "Qui va préparer un plat spécial pour toi ?",
+      "Tu veux nous faire changer aussi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e7",
-    "prompt": "Quel séjour touristique a changé votre regard sur une région ? Racontez ce qui a été décisif.",
-    "topic": "le tourisme",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Les plats livrés à domicile font gagner du temps. Ils coûtent cependant plus cher, produisent des déchets et reposent sur des livreurs souvent mal payés. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
+    "prep_seconds": 600,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "À quelle occasion commandez-vous un repas ?",
+      "Le client a-t-il une responsabilité envers le livreur ?",
+      "Que pourriez-vous faire à la place ?"
     ]
   },
   {
     "id": "fr:speaking:b1e8",
-    "prompt": "Quelle idée reçue sur l'environnement dans votre région faut-il selon vous corriger ? Appuyez-vous sur un exemple.",
-    "topic": "l'environnement",
+    "prompt": "Parlez d’une personne importante dans votre vie et de ce que vous faites ensemble.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Quelle idée reçue corrigez-vous ?",
-      "Quel exemple l'illustre ?",
-      "Quelle conséquence en tirez-vous ?"
+      "Comment vous êtes-vous rencontrés ?",
+      "Quelle qualité appréciez-vous chez elle ?",
+      "Quand l’avez-vous vue pour la dernière fois ?"
     ]
   },
   {
     "id": "fr:speaking:b1e9",
-    "prompt": "Le recyclage est-il une priorité ou une habitude parmi d'autres ? Argumentez avec un exemple.",
-    "topic": "le recyclage",
+    "prompt": "Au restaurant, l’addition contient des plats que votre table n’a pas commandés et le service a été très long. L’examinateur joue le serveur.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "C’est pourtant noté ici, vous êtes certain ?",
+      "Je peux vous offrir un café, ça ira ?",
+      "Voulez-vous parler au responsable ?"
     ]
   },
   {
     "id": "fr:speaking:b1e10",
-    "prompt": "Que conseilleriez-vous à une personne qui hésite à utiliser les transports en commun ? Donnez deux conseils et expliquez lequel est le plus utile.",
-    "topic": "les transports",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Prendre soin de ses parents âgés tout en travaillant est le quotidien de nombreux adultes. Tous ne reçoivent pas d’aide de leur entreprise. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quels deux conseils donnez-vous ?",
-      "Lequel est le plus utile ?",
-      "Pourquoi ?"
+      "Qui devrait aider ces personnes ?",
+      "Une entreprise doit-elle offrir des horaires adaptés ?",
+      "Comment les familles s’organisent-elles chez vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e11",
-    "prompt": "Quelle technologie a le plus changé votre quotidien ces dernières années ? Expliquez pourquoi.",
-    "topic": "la technologie",
+    "prompt": "Votre meilleur ami regarde son téléphone sans arrêt quand vous vous voyez. Vous lui dites ce que vous ressentez. L’examinateur joue votre ami.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "J’attends un message important, ce n’est pas grave, si ?",
+      "Toi aussi tu le fais, tu as oublié ?",
+      "Qu’est-ce que tu proposes, concrètement ?"
     ]
   },
   {
     "id": "fr:speaking:b1e12",
-    "prompt": "Quelle expérience sur les réseaux sociaux vous a fait changer d'avis ? Qu'avez-vous compris ?",
-    "topic": "les réseaux sociaux",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certaines personnes partent travailler quelques mois à l’étranger avec leur ordinateur. Elles découvrent un pays, mais font parfois monter les loyers. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Aimeriez-vous vivre ainsi ?",
+      "Que pensent les habitants, à votre avis ?",
+      "Qu’est-ce qui vous manquerait ?"
     ]
   },
   {
     "id": "fr:speaking:b1e13",
-    "prompt": "Quelle idée reçue sur la vie en ligne faut-il corriger ? Donnez un exemple.",
-    "topic": "la vie en ligne",
+    "prompt": "Parlez de votre rapport au téléphone et à internet : vos habitudes, ce que vous aimez et ce qui vous fatigue.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Quelle application vous est vraiment utile ?",
+      "Que faites-vous pour vous déconnecter ?",
+      "Comment faisiez-vous il y a dix ans ?"
     ]
   },
   {
     "id": "fr:speaking:b1e14",
-    "prompt": "Les médias occupent-ils trop de place dans le débat public ? Donnez votre avis et un exemple.",
-    "topic": "les médias",
+    "prompt": "Vous avez adopté un chien avec votre partenaire, mais c’est toujours vous qui le sortez. Discutez d’une nouvelle organisation. L’examinateur joue votre partenaire.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Je rentre plus tard que toi, comment veux-tu que je fasse ?",
+      "Je m’occupe déjà des courses, ça ne compte pas ?",
+      "Quels jours veux-tu que je prenne ?"
     ]
   },
   {
     "id": "fr:speaking:b1e15",
-    "prompt": "Que conseilleriez-vous à une personne qui hésite à découvrir la culture de votre région ? Donnez deux conseils et expliquez lequel est le plus utile.",
-    "topic": "la culture",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Le sport est de plus en plus souvent mesuré par une montre connectée : pas, sommeil, rythme du cœur. Pour certains, c’est motivant ; pour d’autres, c’est une pression. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
+    "prep_seconds": 600,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Quels deux conseils donnez-vous ?",
-      "Lequel est le plus utile ?",
-      "Pourquoi ?"
+      "Mesurez-vous vos activités ?",
+      "Ces chiffres peuvent-ils inquiéter ?",
+      "Qu’est-ce qui vous motive à bouger ?"
     ]
   },
   {
     "id": "fr:speaking:b1e16",
-    "prompt": "Prenez position : « La musique joue un rôle essentiel dans nos vies. » Quelle objection devez-vous reconnaître ?",
-    "topic": "la musique",
+    "prompt": "Votre train est annulé et vous avez un entretien d’embauche dans trois heures. Au guichet, vous cherchez une solution. L’examinateur joue l’agent.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quelle objection reconnaissez-vous ?",
-      "Comment y répondez-vous ?"
+      "Le prochain train arrive trop tard. Avez-vous pensé au car ?",
+      "Le taxi n’est remboursé que sous conditions. Que faites-vous ?",
+      "Pouvez-vous prévenir l’entreprise ?"
     ]
   },
   {
     "id": "fr:speaking:b1e17",
-    "prompt": "Quel film vous a fait voir une question autrement ? Racontez ce qui a été décisif.",
-    "topic": "le cinéma",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des salariés choisissent de gagner moins pour avoir plus de temps libre. Leurs proches ne comprennent pas toujours ce choix. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
+    "prep_seconds": 600,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Feriez-vous ce choix ?",
+      "De quoi auriez-vous besoin pour le faire ?",
+      "Comment l’expliqueriez-vous à votre famille ?"
     ]
   },
   {
     "id": "fr:speaking:b1e18",
-    "prompt": "Quelle idée reçue sur la lecture faut-il corriger ? Appuyez-vous sur un exemple.",
-    "topic": "la lecture",
+    "prompt": "Décrivez vos habitudes pour les repas et racontez un bon moment passé à table.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Aimez-vous cuisiner ?",
+      "Mangez-vous souvent dehors ?",
+      "Quel plat voudriez-vous apprendre à préparer ?"
     ]
   },
   {
     "id": "fr:speaking:b1e19",
-    "prompt": "Les loisirs sont-ils devenus une consommation comme une autre ? Argumentez.",
-    "topic": "les loisirs",
+    "prompt": "Vous souhaitez travailler à distance deux jours par semaine. Vous en parlez à votre responsable, qui n’est pas convaincu. L’examinateur joue votre responsable.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Comment saurai-je que vous travaillez vraiment ?",
+      "Et l’esprit d’équipe, qu’en faites-vous ?",
+      "Acceptez-vous un essai d’un mois ?"
     ]
   },
   {
     "id": "fr:speaking:b1e20",
-    "prompt": "Comment convaincre quelqu'un d'essayer le bénévolat ? Proposez deux arguments et répondez à une réticence.",
-    "topic": "le bénévolat",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Les séries se regardent souvent seul, chacun sur son écran. Il y a quelques années, toute une famille suivait le même programme au même moment. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Avec qui regardez-vous des séries ?",
+      "Est-ce une perte, selon vous ?",
+      "De quoi parlez-vous avec vos collègues le matin ?"
     ]
   },
   {
     "id": "fr:speaking:b1e21",
-    "prompt": "Quelle évolution de la vie associative avez-vous observée ? Qu'est-ce qui a changé, et pourquoi ?",
-    "topic": "la vie associative",
+    "prompt": "Vous avez prêté votre vélo à un ami et il le rend abîmé sans rien dire. Parlez-en avec lui. L’examinateur joue votre ami.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Il était déjà vieux, tu ne penses pas ?",
+      "Je n’ai pas d’argent ce mois-ci. On fait comment ?",
+      "Tu es vraiment fâché pour un vélo ?"
     ]
   },
   {
     "id": "fr:speaking:b1e22",
-    "prompt": "Quelle expérience familiale a modifié votre point de vue ? Qu'est-ce qui a été décisif ?",
-    "topic": "la famille",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Dans certaines entreprises, les bureaux attribués ont disparu : on s’installe chaque jour à une place différente. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Aimeriez-vous travailler ainsi ?",
+      "Qu’est-ce qui compte dans un lieu de travail ?",
+      "Pourquoi les entreprises font-elles ce choix ?"
     ]
   },
   {
     "id": "fr:speaking:b1e23",
-    "prompt": "Quelle idée reçue sur l'amitié faut-il corriger ? Donnez un exemple.",
-    "topic": "les amis",
+    "prompt": "Parlez de votre parcours : vos études ou votre premier emploi, et ce que vous faites aujourd’hui.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Qu’avez-vous appris pendant cette période ?",
+      "Referiez-vous le même choix ?",
+      "Comment voyez-vous votre avenir ?"
     ]
   },
   {
     "id": "fr:speaking:b1e24",
-    "prompt": "Le logement est-il un sujet de débat public ou une affaire privée ? Argumentez.",
-    "topic": "le logement",
+    "prompt": "Votre sœur ou votre frère veut que vous accueilliez vos parents pour les fêtes, comme chaque année. Cette fois, vous ne pouvez pas. L’examinateur joue votre sœur ou votre frère.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "C’est toujours plus simple chez toi, non ?",
+      "Et les parents, qu’est-ce qu’ils vont penser ?",
+      "Comment peux-tu aider autrement ?"
     ]
   },
   {
     "id": "fr:speaking:b1e25",
-    "prompt": "Que conseilleriez-vous à une personne qui hésite à mieux profiter de sa ville ? Donnez deux conseils et expliquez lequel est le plus utile.",
-    "topic": "la ville",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des bibliothèques d’objets permettent d’emprunter une perceuse, une tente ou un appareil à raclette au lieu de les acheter. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
+    "prep_seconds": 600,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Quels deux conseils donnez-vous ?",
-      "Lequel est le plus utile ?",
-      "Pourquoi ?"
+      "Quels objets utilisez-vous très rarement ?",
+      "Prêtez-vous facilement vos affaires ?",
+      "Qu’est-ce qui pourrait mal se passer ?"
     ]
   },
   {
     "id": "fr:speaking:b1e26",
-    "prompt": "Prenez position : « La vie à la campagne est plus saine qu'en ville. » Quelle objection devez-vous reconnaître ?",
-    "topic": "la campagne",
+    "prompt": "Vous suivez un cours du soir, mais le niveau est trop facile. Vous demandez à changer de groupe. L’examinateur joue le responsable de l’école.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quelle objection reconnaissez-vous ?",
-      "Comment y répondez-vous ?"
+      "L’autre groupe est complet. Que proposez-vous ?",
+      "Vous avez fait le test d’entrée, pourquoi ce résultat ?",
+      "L’autre horaire vous conviendrait-il ?"
     ]
   },
   {
     "id": "fr:speaking:b1e27",
-    "prompt": "Quelle expérience avec l'argent a changé votre façon de voir les priorités ? Racontez.",
-    "topic": "l'argent",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Beaucoup d’adultes apprennent une langue avec une application, quelques minutes par jour. C’est pratique, mais parler avec quelqu’un reste une autre affaire. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
+    "prep_seconds": 600,
+    "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Quelles applications avez-vous essayées ?",
+      "Peut-on apprendre à parler seul ?",
+      "Quelle méthode marche le mieux pour vous ?"
     ]
   },
   {
     "id": "fr:speaking:b1e28",
-    "prompt": "Quelle idée reçue sur le travail faut-il corriger ? Donnez un exemple précis et expliquez ce qu'il change.",
-    "topic": "le travail",
+    "prompt": "Parlez de ce que vous faites pour rester en forme, physiquement et moralement.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
-    "prep_seconds": 600,
-    "speak_seconds": 360,
+    "part": "Partie 1 · Entretien dirigé",
+    "task": "Parler de soi",
+    "prep_seconds": 0,
+    "speak_seconds": 150,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Depuis quand avez-vous cette habitude ?",
+      "Qu’est-ce qui vous empêche parfois de la suivre ?",
+      "Qu’aimeriez-vous essayer ?"
     ]
   },
   {
     "id": "fr:speaking:b1e29",
-    "prompt": "Le chômage est-il une fatalité ou un problème politique ? Donnez votre avis et un exemple.",
-    "topic": "le chômage",
+    "prompt": "Vous organisez un cadeau commun pour un collègue. Un autre collègue trouve la participation trop chère. Discutez-en. L’examinateur joue ce collègue.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Je le connais à peine, pourquoi donner autant ?",
+      "Chacun ne peut pas donner ce qu’il veut ?",
+      "Quelle autre idée as-tu ?"
     ]
   },
   {
     "id": "fr:speaking:b1e30",
-    "prompt": "Que conseilleriez-vous à une personne qui hésite à se former tout au long de sa vie ? Donnez deux conseils et expliquez lequel est le plus utile.",
-    "topic": "la formation",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certaines personnes publient chaque moment de leur vie en ligne, y compris des photos de leurs proches, sans toujours leur demander leur avis. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quels deux conseils donnez-vous ?",
-      "Lequel est le plus utile ?",
-      "Pourquoi ?"
+      "Que publiez-vous ?",
+      "Faut-il demander avant de publier une photo ?",
+      "Comment réagiriez-vous si on publiait la vôtre ?"
     ]
   },
   {
     "id": "fr:speaking:b1e31",
-    "prompt": "Quelle évolution de l'école avez-vous observée ? Qu'est-ce qui a changé, et pourquoi ?",
-    "topic": "l'école",
+    "prompt": "Un colis important a été déclaré livré, mais vous ne l’avez jamais reçu. Vous contactez le service client. L’examinateur joue le conseiller.",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 2 · Monologue suivi",
-    "task": "Monologue suivi",
-    "prep_seconds": 60,
-    "speak_seconds": 120,
+    "part": "Partie 2 · Exercice en interaction",
+    "task": "Jeu de rôle",
+    "prep_seconds": 0,
+    "speak_seconds": 210,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Un voisin l’a peut-être pris, avez-vous demandé ?",
+      "L’enquête dure dix jours, pouvez-vous attendre ?",
+      "Préférez-vous un remboursement ou un nouvel envoi ?"
     ]
   },
   {
     "id": "fr:speaking:b1e32",
-    "prompt": "Quelle expérience d'apprentissage des langues a changé votre méthode ? Qu'avez-vous compris ?",
-    "topic": "les langues",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Adopter un animal quand on travaille toute la journée est une question délicate. Il tient compagnie, mais il demande du temps et de l’argent. »",
     "level": "B1",
     "curated": true,
     "track": "exam",
     "exam": "DELF B1",
-    "part": "Part 3 · Expression d'un point de vue",
-    "task": "Avis et justification",
+    "part": "Partie 3 · Expression d'un point de vue",
+    "task": "Point de vue à partir d’un texte",
     "prep_seconds": 600,
     "speak_seconds": 360,
     "follow_ups": [
-      "Quel exemple donnez-vous ?",
-      "Qu'est-ce qui a été décisif ?",
-      "Quelle conclusion en tirez-vous ?"
+      "Avez-vous un animal ?",
+      "Quelles questions faut-il se poser avant ?",
+      "Les animaux devraient-ils être admis au bureau ?"
     ]
   },
   {
@@ -6815,452 +6662,427 @@
   },
   {
     "id": "fr:speaking:b2e1",
-    "prompt": "Analysez les principaux enjeux de la vie professionnelle aujourd'hui. Quels changements vous semblent les plus importants, et pourquoi ?",
-    "topic": "la vie professionnelle",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des restaurants suppriment les menus papier et les commandes à table au profit d’un code à scanner. Le service est plus rapide, mais une partie de la clientèle se sent exclue. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel enjeu de la vie professionnelle est le plus important aujourd’hui ?",
-      "Pourquoi cet enjeu professionnel est-il urgent ?",
-      "Quels salariés sont les plus concernés par cet enjeu ?"
+      "N’est-ce pas simplement le progrès ?",
+      "Faut-il obliger à proposer une alternative ?",
+      "Que devient le métier de serveur ?"
     ]
   },
   {
     "id": "fr:speaking:b2e2",
-    "prompt": "Prenez position sur la question des études supérieures : faut-il les rendre plus accessibles ou plus sélectives ? Justifiez votre point de vue et répondez à une objection.",
-    "topic": "les études supérieures",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le travail de nuit et du week-end reste indispensable dans les hôpitaux, les transports ou la restauration. Ceux qui l’assurent disent manquer de reconnaissance. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle est votre position sur les études supérieures ?",
-      "Quel argument soutient votre position sur les études ?",
-      "Quelle objection aux études supérieures devez-vous réfuter ?"
+      "Un meilleur salaire suffit-il ?",
+      "Les commerces doivent-ils ouvrir la nuit ?",
+      "Que pouvons-nous faire en tant que clients ?"
     ]
   },
   {
     "id": "fr:speaking:b2e3",
-    "prompt": "Analysez l'impact des habitudes de santé quotidiennes sur la société. Quels effets sont les plus visibles ?",
-    "topic": "la santé au quotidien",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des associations proposent de réparer ensemble les appareils en panne. Ces ateliers créent du lien, mais de nombreux objets sont conçus pour être presque impossibles à ouvrir. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel impact de la santé quotidienne est le plus visible ?",
-      "Quels patients ressentent cet impact le plus fortement ?",
-      "Quelle politique de santé proposeriez-vous ?"
+      "La réparation est-elle vraiment à la portée de tous ?",
+      "Faut-il obliger les fabricants à fournir des pièces ?",
+      "N’est-il pas plus simple de remplacer ?"
     ]
   },
   {
     "id": "fr:speaking:b2e4",
-    "prompt": "Comparez deux approches de l'alimentation : manger local ou réduire la viande. Laquelle vous semble la plus efficace, et pourquoi ?",
-    "topic": "l'alimentation",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La chirurgie et les retouches esthétiques se banalisent, portées par les filtres et les images en ligne. Pour certains, chacun dispose de son corps ; pour d’autres, la pression est immense. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle approche de l’alimentation préférez-vous ?",
-      "Pourquoi cette approche alimentaire est-elle plus efficace ?",
-      "Quelle limite de cette approche alimentaire faut-il reconnaître ?"
+      "Est-ce différent de se teindre les cheveux ?",
+      "La publicité devrait-elle être interdite ?",
+      "Les images retouchées doivent-elles être signalées ?"
     ]
   },
   {
     "id": "fr:speaking:b2e5",
-    "prompt": "À quelles conditions le sport pourrait-il devenir une véritable priorité de santé publique ?",
-    "topic": "le sport et la santé",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines personnes quittent les réseaux sociaux et disent retrouver du temps et de la tranquillité. D’autres ne peuvent pas s’en passer, pour leur travail ou pour garder le contact. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelles conditions faut-il réunir pour faire du sport une priorité ?",
-      "Qui devrait financer cette priorité ?",
-      "Quel résultat mesurerait le succès ?"
+      "Partir, n’est-ce pas s’isoler ?",
+      "La modération n’est-elle pas plus réaliste ?",
+      "Qui doit protéger les utilisateurs ?"
     ]
   },
   {
     "id": "fr:speaking:b2e6",
-    "prompt": "Analysez les enjeux des voyages aujourd'hui. Quels bénéfices et quels problèmes faut-il prendre en compte ?",
-    "topic": "les voyages",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salaires affichés dans les offres d’emploi permettraient de négocier plus équitablement. Des employeurs craignent des tensions entre collègues et la concurrence. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel enjeu des voyages est le plus important aujourd’hui ?",
-      "Pourquoi cet enjeu des voyages est-il urgent ?",
-      "Quels voyageurs sont les plus concernés par cet enjeu ?"
+      "La discrétion ne protège-t-elle pas les salariés ?",
+      "Que ferait-on des écarts déjà existants ?",
+      "Est-ce efficace contre les inégalités entre femmes et hommes ?"
     ]
   },
   {
     "id": "fr:speaking:b2e7",
-    "prompt": "Prenez position sur le tourisme de masse. Justifiez votre point de vue et répondez à une objection.",
-    "topic": "le tourisme",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Voyager en train plutôt qu’en avion est souvent présenté comme un choix responsable. Le trajet est pourtant parfois plus long et nettement plus cher. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle est votre position sur le tourisme ?",
-      "Quel argument soutient votre position sur le tourisme ?",
-      "Quelle objection au tourisme devez-vous réfuter ?"
+      "Peut-on demander cet effort à ceux qui ont peu de vacances ?",
+      "Faut-il supprimer certains vols courts ?",
+      "Le voyageur individuel change-t-il quelque chose ?"
     ]
   },
   {
     "id": "fr:speaking:b2e8",
-    "prompt": "Analysez l'impact des politiques environnementales sur la société. Quels effets sont les plus visibles ?",
-    "topic": "l'environnement",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les bibliothèques deviennent des lieux de vie : on y travaille, on y apprend à utiliser un ordinateur, on y vient au chaud. Certains regrettent le silence d’autrefois. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel impact de l’environnement est le plus visible ?",
-      "Quels habitants ressentent cet impact le plus fortement ?",
-      "Quelle politique environnementale proposeriez-vous ?"
+      "Est-ce encore le rôle d’une bibliothèque ?",
+      "Comment concilier ces publics ?",
+      "Est-ce une bonne dépense à l’ère du numérique ?"
     ]
   },
   {
     "id": "fr:speaking:b2e9",
-    "prompt": "Comparez deux approches du recyclage : améliorer le tri ou réduire les emballages. Laquelle vous semble la plus efficace, et pourquoi ?",
-    "topic": "le recyclage",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des proches aidants consacrent des heures à un parent malade ou dépendant, souvent en plus de leur emploi. Leur fatigue reste peu visible et leurs droits mal connus. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle approche du recyclage préférez-vous ?",
-      "Pourquoi cette approche du recyclage est-elle plus efficace ?",
-      "Quelle limite du recyclage faut-il reconnaître ?"
+      "N’est-ce pas le devoir naturel d’une famille ?",
+      "L’employeur doit-il s’en mêler ?",
+      "Quelle aide serait prioritaire ?"
     ]
   },
   {
     "id": "fr:speaking:b2e10",
-    "prompt": "À quelles conditions les transports en commun pourraient-ils devenir une priorité publique ?",
-    "topic": "les transports",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La végétalisation des toits et des façades rafraîchit les villes. Elle coûte cher à installer et à entretenir, et profite parfois surtout aux immeubles aisés. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "À quelle condition les transports deviendraient-ils une priorité publique ?",
-      "Qui devrait financer cette priorité de transport ?",
-      "Quel résultat mesurerait le succès des transports ?"
+      "N’y a-t-il pas des urgences plus importantes ?",
+      "Faut-il l’imposer aux nouveaux bâtiments ?",
+      "Comment en faire profiter tous les quartiers ?"
     ]
   },
   {
     "id": "fr:speaking:b2e11",
-    "prompt": "Analysez les enjeux de la technologie dans la vie quotidienne. Pourquoi sont-ils particulièrement importants aujourd'hui ?",
-    "topic": "la technologie",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des plateformes proposent de se faire livrer des courses en quelques minutes. Le confort est réel, les conditions de travail et le bruit dans les quartiers font débat. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel enjeu de la technologie est le plus important aujourd’hui ?",
-      "Pourquoi cet enjeu technologique est-il urgent ?",
-      "Quels utilisateurs sont les plus concernés par cet enjeu ?"
+      "Si des clients commandent, où est le problème ?",
+      "Ces emplois ne sont-ils pas utiles ?",
+      "Quelle règle imposeriez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b2e12",
-    "prompt": "Prenez position sur l'usage des réseaux sociaux par les jeunes. Justifiez votre point de vue et répondez à une objection.",
-    "topic": "les réseaux sociaux",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Apprendre une langue semble moins nécessaire à certains depuis que la traduction automatique s’améliore. D’autres soutiennent qu’aucune machine ne remplace une relation directe. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle est votre position sur les réseaux sociaux ?",
-      "Quel argument soutient votre position sur les réseaux ?",
-      "Quelle objection aux réseaux sociaux devez-vous réfuter ?"
+      "Pourquoi fournir tant d’efforts aujourd’hui ?",
+      "Dans quels métiers la traduction suffit-elle ?",
+      "Que perd-on en déléguant une conversation ?"
     ]
   },
   {
     "id": "fr:speaking:b2e13",
-    "prompt": "Quels effets la vie en ligne produit-elle sur les relations sociales ? Distinguez les effets visibles des effets moins visibles.",
-    "topic": "la vie en ligne",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises autorisent quelques mois de pause sans salaire, avec retour garanti. Les bénéficiaires reviennent souvent reposés, mais les équipes doivent absorber leur absence. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel impact de la vie en ligne est le plus visible ?",
-      "Quels internautes ressentent cet impact le plus fortement ?",
-      "Quelle politique du numérique proposeriez-vous ?"
+      "Qui peut réellement se le permettre ?",
+      "Est-ce juste pour ceux qui restent ?",
+      "Une petite entreprise peut-elle le proposer ?"
     ]
   },
   {
     "id": "fr:speaking:b2e14",
-    "prompt": "Comparez deux approches de l'information : les médias traditionnels et les réseaux sociaux. Laquelle vous semble la plus fiable, et pourquoi ?",
-    "topic": "les médias",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les caméras à reconnaissance faciale pourraient aider à retrouver des personnes recherchées. Elles permettraient aussi de suivre les déplacements de n’importe qui. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle approche des médias préférez-vous ?",
-      "Pourquoi cette approche médiatique est-elle plus efficace ?",
-      "Quelle limite des médias faut-il reconnaître ?"
+      "Qui n’a rien à se reprocher a-t-il quelque chose à craindre ?",
+      "Une utilisation limitée est-elle possible ?",
+      "Qui devrait contrôler ces systèmes ?"
     ]
   },
   {
     "id": "fr:speaking:b2e15",
-    "prompt": "À quelles conditions la culture pourrait-elle devenir une priorité publique ?",
-    "topic": "la culture",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des médecins consultent à distance par écran. La formule facilite l’accès dans les zones isolées, mais l’examen physique manque et tout le monde n’est pas à l’aise avec ces outils. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "À quelle condition la culture deviendrait-elle une priorité publique ?",
-      "Qui devrait financer cette priorité culturelle ?",
-      "Quel résultat mesurerait le succès de la culture à l’école ?"
+      "Est-ce une médecine au rabais ?",
+      "Cela ne risque-t-il pas de fermer des cabinets ?",
+      "Pour quelles consultations l’accepteriez-vous ?"
     ]
   },
   {
     "id": "fr:speaking:b2e16",
-    "prompt": "Analysez les enjeux de la musique aujourd'hui. Quels effets a-t-elle sur la société ?",
-    "topic": "la musique",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La propriété de son logement reste un rêve répandu. Certains y renoncent pour rester mobiles, d’autres parce que les prix la rendent inaccessible. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel enjeu de la musique est le plus important aujourd’hui ?",
-      "Pourquoi cet enjeu musical est-il urgent ?",
-      "Quels musiciens sont les plus concernés par cet enjeu ?"
+      "Louer, n’est-ce pas perdre son argent ?",
+      "L’État doit-il aider les acheteurs ?",
+      "Ce rêve est-il dépassé ?"
     ]
   },
   {
     "id": "fr:speaking:b2e17",
-    "prompt": "Prenez position sur l'avenir du cinéma en salle. Justifiez votre point de vue et répondez à une objection.",
-    "topic": "le cinéma",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des écoles de cuisine, des cours de poterie ou de danse remplissent leurs soirées d’adultes en quête d’une activité manuelle ou collective. Les tarifs en écartent beaucoup. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle est votre position sur le cinéma ?",
-      "Quel argument soutient votre position sur le cinéma ?",
-      "Quelle objection au cinéma devez-vous réfuter ?"
+      "Les loisirs doivent-ils être financés par la collectivité ?",
+      "Ne peut-on pas apprendre gratuitement en ligne ?",
+      "Qu’apporte le groupe ?"
     ]
   },
   {
     "id": "fr:speaking:b2e18",
-    "prompt": "La lecture joue-t-elle encore un rôle social ? Analysez deux effets concrets.",
-    "topic": "la lecture",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des sportifs amateurs se lancent dans des défis extrêmes, partagés ensuite en ligne. On admire leur dépassement, on s’inquiète aussi des blessures et de la recherche de reconnaissance. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel impact de la lecture est le plus visible ?",
-      "Quels lecteurs ressentent cet impact le plus fortement ?",
-      "Quelle politique de lecture proposeriez-vous ?"
+      "Chacun n’est-il pas libre de prendre des risques ?",
+      "Les organisateurs sont-ils responsables ?",
+      "Les réseaux encouragent-ils l’excès ?"
     ]
   },
   {
     "id": "fr:speaking:b2e19",
-    "prompt": "Comparez deux approches des loisirs : activités gratuites ou activités payantes. Laquelle vous semble la plus accessible, et pourquoi ?",
-    "topic": "les loisirs",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans certaines villes, des heures calmes sont proposées dans les magasins : lumière douce, pas de musique. Elles aident des clients sensibles au bruit et plaisent à beaucoup d’autres. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle approche des loisirs préférez-vous ?",
-      "Pourquoi cette approche des loisirs est-elle plus efficace ?",
-      "Quelle limite des loisirs faut-il reconnaître ?"
+      "Pourquoi ne pas l’appliquer toute la journée ?",
+      "Les commerçants y perdront-ils ?",
+      "Quelles autres adaptations seraient utiles ?"
     ]
   },
   {
     "id": "fr:speaking:b2e20",
-    "prompt": "À quelles conditions le bénévolat pourrait-il devenir une priorité publique ?",
-    "topic": "le bénévolat",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les successions et les maisons de famille réveillent souvent des conflits. Certains proposent de tout régler du vivant des parents, un sujet que beaucoup préfèrent éviter. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "À quelle condition le bénévolat deviendrait-il une priorité publique ?",
-      "Qui devrait financer cette priorité du bénévolat ?",
-      "Quel résultat mesurerait le succès du bénévolat ?"
+      "Parler d’héritage n’est-il pas déplacé ?",
+      "L’égalité stricte est-elle toujours juste ?",
+      "Qui devrait ouvrir la discussion ?"
     ]
   },
   {
     "id": "fr:speaking:b2e21",
-    "prompt": "Analysez les enjeux de la vie associative. Pourquoi sont-ils importants pour la société ?",
-    "topic": "la vie associative",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des autrices, des illustrateurs et des musiciens protestent contre l’utilisation de leurs œuvres pour entraîner des intelligences artificielles sans leur accord. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel enjeu de la vie associative est le plus important aujourd’hui ?",
-      "Pourquoi cet enjeu associatif est-il urgent ?",
-      "Quelles associations sont les plus concernées par cet enjeu ?"
+      "S’inspirer des autres, n’est-ce pas le propre de la création ?",
+      "Une rémunération est-elle réalisable ?",
+      "Le public se soucie-t-il de l’origine d’une œuvre ?"
     ]
   },
   {
     "id": "fr:speaking:b2e22",
-    "prompt": "Prenez position sur l'équilibre entre vie familiale et vie professionnelle. Justifiez votre point de vue et répondez à une objection.",
-    "topic": "la famille",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines entreprises abandonnent les bureaux pour fonctionner entièrement à distance. Elles recrutent partout, mais les nouveaux arrivants peinent parfois à apprendre et à s’intégrer. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle est votre position sur la famille ?",
-      "Quel argument soutient votre position sur la famille ?",
-      "Quelle objection à la famille devez-vous réfuter ?"
+      "Des rencontres deux fois par an suffisent-elles ?",
+      "Qui y gagne le plus ?",
+      "Que deviennent les centres-villes ?"
     ]
   },
   {
     "id": "fr:speaking:b2e23",
-    "prompt": "Quel rôle l'amitié joue-t-elle dans la vie sociale ? Donnez deux exemples concrets.",
-    "topic": "les amis",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les cagnottes en ligne permettent de financer des soins, des projets ou des urgences. Les histoires les plus émouvantes ou les plus partagées récoltent souvent davantage. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quel impact des amis est le plus visible ?",
-      "Quels jeunes ressentent cet impact le plus fortement ?",
-      "Comment l’école peut-elle encourager les amitiés ?"
+      "N’est-ce pas une belle forme de solidarité ?",
+      "La collectivité ne devrait-elle pas couvrir ces besoins ?",
+      "Comment éviter les abus ?"
     ]
   },
   {
     "id": "fr:speaking:b2e24",
-    "prompt": "Comparez deux approches du logement : construire plus ou encadrer les loyers. Laquelle vous semble la plus efficace, et pourquoi ?",
-    "topic": "le logement",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La ponctualité, le tutoiement ou la tenue au travail évoluent. Certains saluent plus de liberté, d’autres regrettent la disparition de repères communs. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 2 · Débat",
-    "task": "Argumentation",
-    "prep_seconds": 60,
-    "speak_seconds": 180,
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
+    "prep_seconds": 1800,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "Quelle approche du logement préférez-vous ?",
-      "Pourquoi cette approche du logement est-elle plus efficace ?",
-      "Quelle limite du logement faut-il reconnaître ?"
+      "Les codes ne sont-ils pas une forme de respect ?",
+      "Qui décide de ce qui est acceptable ?",
+      "Ces changements réduisent-ils la hiérarchie ?"
     ]
   },
   {
     "id": "fr:speaking:b2e25",
-    "prompt": "À quelles conditions la ville pourrait-elle devenir plus agréable à vivre ?",
-    "topic": "la ville",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des applications de budget analysent automatiquement les dépenses et donnent des conseils. Elles aident à s’organiser, mais demandent l’accès à des données bancaires très personnelles. »",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "DELF B2",
-    "part": "Part 1 · Monologue suivi",
-    "task": "Prise de position",
+    "part": "Monologue suivi et débat",
+    "task": "Exposé et exercice en interaction",
     "prep_seconds": 1800,
-    "speak_seconds": 420,
+    "speak_seconds": 1200,
     "follow_ups": [
-      "À quelle condition la ville deviendrait-elle une priorité publique ?",
-      "Qui devrait financer cette priorité urbaine ?",
-      "Quel résultat mesurerait le succès de la ville ?"
+      "Un carnet ne suffit-il pas ?",
+      "Qu’est-ce qui justifierait de partager ces données ?",
+      "Des conseils automatiques peuvent-ils être neutres ?"
     ]
   },
   {

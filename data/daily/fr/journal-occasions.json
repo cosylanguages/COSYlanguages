@@ -4,14 +4,14 @@
     "occasion": "monday",
     "occasionLabel": "lundi",
     "level": "all",
-    "prompt": "Cher journal, c'est lundi. Qu'est-ce que je veux de cette semaine ?",
+    "prompt": "Cher journal, c'est lundi. Dans quel état est-ce que je commence la semaine ?",
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+      "Qu'est-ce qui m'attend ?",
+      "Qu'est-ce qui pourrait rendre ce lundi plus agréable ?",
+      "Si ma semaine réussit, qu'est-ce qui se sera passé ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -19,9 +19,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -29,14 +29,14 @@
     "occasion": "monday",
     "occasionLabel": "lundi",
     "level": "all",
-    "prompt": "Cher journal, c'est lundi. Qu'est-ce que je veux de cette semaine ? Qu’est-ce que je dirais à un ami ?",
+    "prompt": "Cher journal, c'est lundi. Quelle est la seule chose que je voudrais vraiment réussir cette semaine ?",
     "follow_ups": [
-      "Qu'est-ce que je dirais à un ami à ce sujet ?",
-      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
-      "Qu'est-ce qui m'a surpris ?"
+      "Pourquoi celle-là ?",
+      "Quel est le premier petit pas ?",
+      "Qu'est-ce que je peux laisser de côté ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -44,9 +44,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -54,14 +54,14 @@
     "occasion": "monday",
     "occasionLabel": "lundi",
     "level": "all",
-    "prompt": "Cher journal, c'est lundi. Qu'est-ce que je veux de cette semaine ? Qu’est-ce que je veux emporter avec moi demain ?",
+    "prompt": "Cher journal, c'est lundi. Qu'est-ce que je redoute cette semaine, et qu'est-ce que j'attends avec plaisir ?",
     "follow_ups": [
-      "Qu'est-ce qui m'a surpris ?",
-      "Qu'est-ce que je veux essayer ensuite ?",
-      "À qui pourrais-je en parler ?"
+      "Est-ce que ma peur est réaliste ?",
+      "Qui peut m'aider ?",
+      "Quel moment est-ce que je me réserve ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -69,9 +69,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -79,14 +79,14 @@
     "occasion": "friday",
     "occasionLabel": "vendredi",
     "level": "all",
-    "prompt": "Cher journal, c'est vendredi. Qu'est-ce qui s'est bien passé cette semaine, et qu'est-ce que je veux laisser derrière moi ?",
+    "prompt": "Cher journal, c'est vendredi. La semaine se termine : qu'est-ce que j'ai réussi ?",
     "follow_ups": [
-      "Qu'est-ce que je veux essayer ensuite ?",
-      "À qui pourrais-je en parler ?",
-      "Qu'est-ce que je veux changer la prochaine fois ?"
+      "Qu'est-ce qui a été difficile ?",
+      "Qui a rendu ma semaine meilleure ?",
+      "Comment est-ce que je vais fêter la fin de la semaine ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -94,9 +94,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -104,14 +104,14 @@
     "occasion": "friday",
     "occasionLabel": "vendredi",
     "level": "all",
-    "prompt": "Cher journal, c'est vendredi. Qu'est-ce qui s'est bien passé cette semaine, et qu'est-ce que je veux laisser derrière moi ? Qu'est-ce que je veux changer la prochaine fois ?",
+    "prompt": "Cher journal, c'est vendredi. Qu'est-ce que je ne veux pas emporter dans mon week-end ?",
     "follow_ups": [
-      "Qu'est-ce que je veux changer la prochaine fois ?",
-      "Quelle est la partie la plus importante pour moi ?",
-      "Qu'est-ce que je veux garder de tout cela ?"
+      "Pourquoi est-ce que cela me reste en tête ?",
+      "Est-ce que je peux le régler aujourd'hui ?",
+      "Qu'est-ce qui m'aide à penser à autre chose ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -119,9 +119,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -129,14 +129,14 @@
     "occasion": "friday",
     "occasionLabel": "vendredi",
     "level": "all",
-    "prompt": "Cher journal, c'est vendredi. Qu'est-ce qui s'est bien passé cette semaine, et qu'est-ce que je veux laisser derrière moi ? Quelle est la partie la plus importante pour moi ?",
+    "prompt": "Cher journal, c'est vendredi soir, ou presque. De quoi est-ce que j'ai vraiment envie ?",
     "follow_ups": [
-      "Qu'est-ce que je veux garder de tout cela ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Sortir ou rester à la maison ?",
+      "Avec qui ?",
+      "Qu'est-ce que j'ai prévu, et est-ce que cela me plaît ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -144,9 +144,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -154,14 +154,14 @@
     "occasion": "saturday",
     "occasionLabel": "samedi",
     "level": "all",
-    "prompt": "Cher journal, c'est samedi. Qu'est-ce que j'ai fait aujourd'hui, et comment je me sens ?",
+    "prompt": "Cher journal, c'est samedi. À quoi ressemble ma matinée ?",
     "follow_ups": [
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?"
+      "Qu'est-ce que je fais plus lentement qu'en semaine ?",
+      "Qu'est-ce que je dois faire ?",
+      "Qu'est-ce que je choisis de faire ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -169,9 +169,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -179,14 +179,14 @@
     "occasion": "saturday",
     "occasionLabel": "samedi",
     "level": "all",
-    "prompt": "Cher journal, c'est samedi. Qu'est-ce que j'ai fait aujourd'hui, et comment je me sens ? Quel détail je veux retenir ?",
+    "prompt": "Cher journal, c'est samedi. Qu'est-ce que je fais aujourd'hui juste pour le plaisir ?",
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu'est-ce que je ferais autrement ?",
-      "Quel détail je veux retenir ?"
+      "Depuis quand est-ce que j'aime cela ?",
+      "Avec qui est-ce que je le partage ?",
+      "Est-ce que je prends assez de temps pour moi ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -194,9 +194,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -204,14 +204,14 @@
     "occasion": "saturday",
     "occasionLabel": "samedi",
     "level": "all",
-    "prompt": "Cher journal, c'est samedi. Qu'est-ce que j'ai fait aujourd'hui, et comment je me sens ? Comment cela se relie-t-il à ma semaine ?",
+    "prompt": "Cher journal, c'est samedi. Courses, ménage, sorties : comment se passe ma journée ?",
     "follow_ups": [
-      "Quel détail je veux retenir ?",
-      "Comment cela se relie-t-il à ma semaine ?",
-      "Qu'est-ce que je veux lâcher ?"
+      "Qu'est-ce qui me plaît dans cette journée ?",
+      "Qu'est-ce qui m'ennuie ?",
+      "Qu'est-ce que je voudrais faire un autre samedi ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -219,9 +219,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -229,14 +229,14 @@
     "occasion": "sunday",
     "occasionLabel": "dimanche",
     "level": "all",
-    "prompt": "Cher journal, c'est dimanche. Qu'est-ce que j'attends avec impatience la semaine prochaine ?",
+    "prompt": "Cher journal, c'est dimanche. Est-ce une journée calme, joyeuse ou un peu triste pour moi ?",
     "follow_ups": [
-      "Comment cela se relie-t-il à ma semaine ?",
-      "Qu'est-ce que je veux lâcher ?",
-      "Qu'est-ce qui m'a fait sourire ?"
+      "Qu'est-ce que je mange aujourd'hui ?",
+      "Qu'est-ce qui me repose ?",
+      "Comment est-ce que je vis le dimanche soir ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -244,9 +244,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -254,14 +254,14 @@
     "occasion": "sunday",
     "occasionLabel": "dimanche",
     "level": "all",
-    "prompt": "Cher journal, c'est dimanche. Qu'est-ce que j'attends avec impatience la semaine prochaine ? Qu'est-ce que j'apprends sur moi-même ?",
+    "prompt": "Cher journal, c'est dimanche. Qu'est-ce que je voudrais préparer pour me faciliter la semaine ?",
     "follow_ups": [
-      "Qu'est-ce qui m'a fait sourire ?",
-      "Que dirais-je à quelqu'un qui ressent la même chose ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qu'est-ce qui me stresse le matin ?",
+      "Qu'est-ce que je peux faire en quinze minutes ?",
+      "Qu'est-ce que je refuse de préparer un dimanche ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -269,9 +269,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -279,14 +279,14 @@
     "occasion": "sunday",
     "occasionLabel": "dimanche",
     "level": "all",
-    "prompt": "Cher journal, c'est dimanche. Qu'est-ce que j'attends avec impatience la semaine prochaine ? Qu’est-ce que je veux retenir de cela ?",
+    "prompt": "Cher journal, c'est dimanche. Quel moment de la semaine est-ce que je veux garder en mémoire ?",
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Qu'est-ce que je veux mieux comprendre ?",
-      "Qu'est-ce que j'apprends sur moi-même ?"
+      "Qui était là ?",
+      "Pourquoi ce moment ?",
+      "Qu'est-ce que j'espère vivre la semaine prochaine ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -294,9 +294,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -304,14 +304,14 @@
     "occasion": "month_start",
     "occasionLabel": "début du mois",
     "level": "all",
-    "prompt": "Cher journal, un nouveau mois commence. Qu'est-ce que je veux faire ce mois-ci ?",
+    "prompt": "Cher journal, un nouveau mois commence. Quelle chose nouvelle est-ce que j'ai envie d'essayer ?",
     "follow_ups": [
-      "Qu'est-ce que je veux mieux comprendre ?",
-      "Qu'est-ce que j'apprends sur moi-même ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Qu'est-ce qui me donne cette envie ?",
+      "Quand est-ce que je peux le faire ?",
+      "Qu'est-ce que je voudrais continuer comme avant ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -319,9 +319,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -329,14 +329,14 @@
     "occasion": "month_end",
     "occasionLabel": "fin du mois",
     "level": "all",
-    "prompt": "Cher journal, le mois se termine. Qu'est-ce que j'ai appris, et qu'est-ce que je veux finir ?",
+    "prompt": "Cher journal, le mois se termine. Je note une réussite, une dépense et une surprise.",
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu'est-ce que je dirais à un ami à ce sujet ?",
-      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
+      "De quoi suis-je content ou contente ?",
+      "Qu'est-ce que je ferais autrement ?",
+      "Qu'est-ce que je dois terminer ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -344,9 +344,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -354,14 +354,14 @@
     "occasion": "year_start",
     "occasionLabel": "début de l'année",
     "level": "all",
-    "prompt": "Cher journal, une nouvelle année commence. Qu'est-ce que j'espère pour cette année ?",
+    "prompt": "Cher journal, une nouvelle année commence. Qu'est-ce que je me souhaite, sans me mettre la pression ?",
     "follow_ups": [
-      "À qui pourrais-je en parler ?",
-      "Qu'est-ce que je veux changer la prochaine fois ?",
-      "Quelle est la partie la plus importante pour moi ?"
+      "Qu'est-ce que je veux garder de l'année dernière ?",
+      "Quelle résolution est réaliste ?",
+      "Qui est-ce que je veux voir plus souvent ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -369,9 +369,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -379,14 +379,14 @@
     "occasion": "year_end",
     "occasionLabel": "fin de l'année",
     "level": "all",
-    "prompt": "Cher journal, l'année se termine. Qu'est-ce que je veux retenir, et qu'est-ce que je veux laisser derrière moi ?",
+    "prompt": "Cher journal, l'année se termine. Quels sont les trois moments que je retiens ?",
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu'est-ce que je ferais autrement ?"
+      "Qu'est-ce qui a changé dans ma vie ?",
+      "Qu'est-ce que j'ai traversé de difficile ?",
+      "De quoi est-ce que je peux me féliciter ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -394,9 +394,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -404,14 +404,14 @@
     "occasion": "spring_start",
     "occasionLabel": "début du printemps",
     "level": "all",
-    "prompt": "Cher journal, le printemps commence. Qu'est-ce qui me semble nouveau dans ma vie ?",
+    "prompt": "Cher journal, le printemps arrive. Qu'est-ce que je remarque dehors et en moi ?",
     "follow_ups": [
-      "Qu'est-ce que je veux lâcher ?",
-      "Qu'est-ce qui m'a fait sourire ?",
-      "Que dirais-je à quelqu'un qui ressent la même chose ?"
+      "Est-ce que mon humeur change ?",
+      "Qu'est-ce que j'ai envie de faire dehors ?",
+      "Qu'est-ce qui me manquait cet hiver ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -419,9 +419,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -429,14 +429,14 @@
     "occasion": "spring_start",
     "occasionLabel": "début du printemps",
     "level": "all",
-    "prompt": "Cher journal, le printemps commence. Qu'est-ce qui me semble nouveau dans ma vie ? Quelle est la partie la plus importante pour moi ?",
+    "prompt": "Cher journal, c'est le début du printemps. Qu'est-ce que je voudrais trier, ranger ou donner ?",
     "follow_ups": [
-      "Que dirais-je à quelqu'un qui ressent la même chose ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Qu'est-ce que je veux mieux comprendre ?"
+      "Qu'est-ce que je garde depuis trop longtemps ?",
+      "Qu'est-ce qui est difficile à jeter ?",
+      "Que vais-je faire de la place libre ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -444,9 +444,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -454,14 +454,14 @@
     "occasion": "spring_start",
     "occasionLabel": "début du printemps",
     "level": "all",
-    "prompt": "Cher journal, le printemps commence. Qu'est-ce qui me semble nouveau dans ma vie ? Qu'est-ce que je veux garder de tout cela ?",
+    "prompt": "Cher journal, les jours rallongent. Quel projet est-ce que j'ai envie de commencer ?",
     "follow_ups": [
-      "Qu'est-ce que je veux mieux comprendre ?",
-      "Qu'est-ce que j'apprends sur moi-même ?",
-      "Qu’est-ce que je veux retenir de cela ?"
+      "Pourquoi maintenant ?",
+      "De quoi est-ce que j'ai besoin ?",
+      "Qui pourrait le faire avec moi ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -469,9 +469,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -479,14 +479,14 @@
     "occasion": "spring_end",
     "occasionLabel": "fin du printemps",
     "level": "all",
-    "prompt": "Cher journal, le printemps se termine. Qu'est-ce que j'ai aimé, et qu'est-ce que je veux emporter en été ?",
+    "prompt": "Cher journal, le printemps se termine. Quelles bonnes choses m'a-t-il apportées ?",
     "follow_ups": [
-      "Qu'est-ce que j'apprends sur moi-même ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Quel endroit est-ce que j'ai apprécié ?",
+      "Qu'est-ce que je n'ai pas eu le temps de faire ?",
+      "Qu'est-ce que je voudrais pour l'été ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -494,9 +494,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -504,14 +504,14 @@
     "occasion": "spring_end",
     "occasionLabel": "fin du printemps",
     "level": "all",
-    "prompt": "Cher journal, le printemps se termine. Qu'est-ce que j'ai aimé, et qu'est-ce que je veux emporter en été ? Comment cela se relie-t-il à ma semaine ?",
+    "prompt": "Cher journal, l'été approche. Est-ce que mes projets de vacances me font envie ?",
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Est-ce que je pars ou est-ce que je reste ?",
+      "Quel est mon budget ?",
+      "De quel repos est-ce que j'ai besoin ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -519,9 +519,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -529,14 +529,14 @@
     "occasion": "spring_end",
     "occasionLabel": "fin du printemps",
     "level": "all",
-    "prompt": "Cher journal, le printemps se termine. Qu'est-ce que j'ai aimé, et qu'est-ce que je veux emporter en été ? Qu'est-ce que je veux lâcher ?",
+    "prompt": "Cher journal, le printemps finit. Comment est-ce que je me sens dans mon corps et dans ma tête ?",
     "follow_ups": [
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu'est-ce que je dirais à un ami à ce sujet ?",
-      "Qu'est-ce qui a changé dans ma façon de voir les choses ?"
+      "Qu'est-ce qui me donne de l'énergie ?",
+      "Qu'est-ce qui me fatigue ?",
+      "Qu'est-ce que je vais changer cet été ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -544,9 +544,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -554,14 +554,14 @@
     "occasion": "summer_start",
     "occasionLabel": "début de l'été",
     "level": "all",
-    "prompt": "Cher journal, l'été commence. Qu'est-ce que je veux faire pendant les jours chauds ?",
+    "prompt": "Cher journal, l'été commence. À quoi ressemblerait un bel été pour moi, ici ou ailleurs ?",
     "follow_ups": [
-      "Qu'est-ce que je dirais à un ami à ce sujet ?",
-      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
-      "Qu'est-ce qui m'a surpris ?"
+      "Qu'est-ce que je veux faire au moins une fois ?",
+      "Qui est-ce que je voudrais voir ?",
+      "Qu'est-ce que je veux éviter ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -569,9 +569,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -579,14 +579,14 @@
     "occasion": "summer_start",
     "occasionLabel": "début de l'été",
     "level": "all",
-    "prompt": "Cher journal, l'été commence. Qu'est-ce que je veux faire pendant les jours chauds ? Qu’est-ce que je veux retenir de cela ?",
+    "prompt": "Cher journal, c'est le début de l'été. Quel été de mon passé est-ce que je me rappelle ?",
     "follow_ups": [
-      "Qu'est-ce qui m'a surpris ?",
-      "Qu'est-ce que je veux essayer ensuite ?",
-      "À qui pourrais-je en parler ?"
+      "Où est-ce que j'étais ?",
+      "Qu'est-ce que je faisais de mes journées ?",
+      "Qu'est-ce que je voudrais retrouver ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -594,9 +594,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -604,14 +604,14 @@
     "occasion": "summer_start",
     "occasionLabel": "début de l'été",
     "level": "all",
-    "prompt": "Cher journal, l'été commence. Qu'est-ce que je veux faire pendant les jours chauds ? Qu’est-ce que cela m’a fait ressentir ?",
+    "prompt": "Cher journal, il commence à faire chaud. Comment est-ce que je vis la chaleur ?",
     "follow_ups": [
-      "À qui pourrais-je en parler ?",
-      "Qu'est-ce que je veux changer la prochaine fois ?",
-      "Quelle est la partie la plus importante pour moi ?"
+      "Est-ce que je dors bien ?",
+      "Où est-ce que je cherche de la fraîcheur ?",
+      "Est-ce que le climat m'inquiète ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -619,9 +619,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -629,14 +629,14 @@
     "occasion": "summer_end",
     "occasionLabel": "fin de l'été",
     "level": "all",
-    "prompt": "Cher journal, l'été se termine. Quel a été le meilleur moment, et qu'est-ce que je veux garder ?",
+    "prompt": "Cher journal, l'été se termine. Quelle image est-ce que je garde ?",
     "follow_ups": [
-      "Qu'est-ce que je veux changer la prochaine fois ?",
-      "Quelle est la partie la plus importante pour moi ?",
-      "Qu'est-ce que je veux garder de tout cela ?"
+      "Où était-ce ?",
+      "Est-ce que je me suis reposé ou reposée ?",
+      "Qu'est-ce que je ferai différemment l'été prochain ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -644,9 +644,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -654,14 +654,14 @@
     "occasion": "summer_end",
     "occasionLabel": "fin de l'été",
     "level": "all",
-    "prompt": "Cher journal, l'été se termine. Quel a été le meilleur moment, et qu'est-ce que je veux garder ? Qu'est-ce que je veux essayer ensuite ?",
+    "prompt": "Cher journal, c'est bientôt la rentrée. Est-ce un nouveau départ pour moi ?",
     "follow_ups": [
-      "Qu'est-ce que je veux garder de tout cela ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce qui recommence ?",
+      "Qu'est-ce que je voudrais changer dans ma routine ?",
+      "Quelle activité est-ce que j'aimerais commencer ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -669,9 +669,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -679,14 +679,14 @@
     "occasion": "summer_end",
     "occasionLabel": "fin de l'été",
     "level": "all",
-    "prompt": "Cher journal, l'été se termine. Quel a été le meilleur moment, et qu'est-ce que je veux garder ? À qui pourrais-je en parler ?",
+    "prompt": "Cher journal, l'été finit. Quelle habitude de l'été est-ce que je voudrais conserver ?",
     "follow_ups": [
-      "Pour quoi suis-je reconnaissant aujourd’hui ?",
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu'est-ce que je ferais autrement ?"
+      "Qu'est-ce qui la rend agréable ?",
+      "Qu'est-ce qui risque de la faire disparaître ?",
+      "Comment la protéger ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -694,9 +694,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -704,14 +704,14 @@
     "occasion": "autumn_start",
     "occasionLabel": "début de l'automne",
     "level": "all",
-    "prompt": "Cher journal, l'automne commence. Qu'est-ce qui change autour de moi ?",
+    "prompt": "Cher journal, l'automne commence. Qu'est-ce que j'aime et qu'est-ce que je n'aime pas dans cette saison ?",
     "follow_ups": [
-      "Qu’est-ce que j’ai appris sur moi-même ?",
-      "Qu'est-ce que je ferais autrement ?",
-      "Quel détail je veux retenir ?"
+      "Qu'est-ce que je porte ?",
+      "Qu'est-ce que je cuisine ?",
+      "Qu'est-ce qui rend mes soirées agréables ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -719,9 +719,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -729,14 +729,14 @@
     "occasion": "autumn_start",
     "occasionLabel": "début de l'automne",
     "level": "all",
-    "prompt": "Cher journal, l'automne commence. Qu'est-ce qui change autour de moi ? Qu’est-ce que j’ai appris sur moi-même ?",
+    "prompt": "Cher journal, c'est le début de l'automne. Qu'est-ce que j'ai envie d'apprendre ces prochains mois ?",
     "follow_ups": [
-      "Quel détail je veux retenir ?",
-      "Comment cela se relie-t-il à ma semaine ?",
-      "Qu'est-ce que je veux lâcher ?"
+      "Pourquoi ce sujet ?",
+      "Combien de temps est-ce que j'ai ?",
+      "Comment est-ce que je saurai que je progresse ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -744,9 +744,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -754,14 +754,14 @@
     "occasion": "autumn_start",
     "occasionLabel": "début de l'automne",
     "level": "all",
-    "prompt": "Cher journal, l'automne commence. Qu'est-ce qui change autour de moi ? Qu'est-ce que je ferais autrement ?",
+    "prompt": "Cher journal, les feuilles tombent. Qu'est-ce que je suis en train de quitter ou de terminer ?",
     "follow_ups": [
-      "Qu'est-ce que je veux lâcher ?",
-      "Qu'est-ce qui m'a fait sourire ?",
-      "Que dirais-je à quelqu'un qui ressent la même chose ?"
+      "Est-ce un choix ?",
+      "Qu'est-ce que je ressens ?",
+      "Qu'est-ce qui commence à la place ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -769,9 +769,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -779,14 +779,14 @@
     "occasion": "autumn_end",
     "occasionLabel": "fin de l'automne",
     "level": "all",
-    "prompt": "Cher journal, l'automne se termine. Pour quoi suis-je reconnaissant avant l'hiver ?",
+    "prompt": "Cher journal, l'automne se termine. Qu'est-ce qui m'a fait du bien ces derniers mois ?",
     "follow_ups": [
-      "Qu'est-ce qui m'a fait sourire ?",
-      "Que dirais-je à quelqu'un qui ressent la même chose ?",
-      "Quel petit détail je ne veux pas oublier ?"
+      "Qui était près de moi ?",
+      "Quel petit plaisir est-ce que j'ai découvert ?",
+      "Qui est-ce que je voudrais remercier ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -794,9 +794,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -804,14 +804,14 @@
     "occasion": "autumn_end",
     "occasionLabel": "fin de l'automne",
     "level": "all",
-    "prompt": "Cher journal, l'automne se termine. Pour quoi suis-je reconnaissant avant l'hiver ? Quel petit détail je ne veux pas oublier ?",
+    "prompt": "Cher journal, les jours sont courts. Comment va mon moral ?",
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Qu'est-ce que je veux mieux comprendre ?",
-      "Qu'est-ce que j'apprends sur moi-même ?"
+      "Qu'est-ce qui me pèse ?",
+      "Qu'est-ce qui m'apporte de la lumière ?",
+      "À qui est-ce que je peux proposer de se voir ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -819,9 +819,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -829,14 +829,14 @@
     "occasion": "autumn_end",
     "occasionLabel": "fin de l'automne",
     "level": "all",
-    "prompt": "Cher journal, l'automne se termine. Pour quoi suis-je reconnaissant avant l'hiver ? Qu'est-ce que je veux mieux comprendre ?",
+    "prompt": "Cher journal, avant l'hiver, de quoi est-ce que j'ai besoin pour me sentir bien ?",
     "follow_ups": [
-      "Qu'est-ce que j'apprends sur moi-même ?",
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?"
+      "Qu'est-ce qui manque chez moi ?",
+      "Quel rendez-vous est-ce que je dois prendre ?",
+      "Qu'est-ce que je peux faire simplement ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -844,9 +844,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -854,14 +854,14 @@
     "occasion": "winter_start",
     "occasionLabel": "début de l'hiver",
     "level": "all",
-    "prompt": "Cher journal, l'hiver commence. Qu'est-ce que je veux faire pendant les mois calmes ?",
+    "prompt": "Cher journal, l'hiver commence. Est-ce que j'ai envie de ralentir ou de sortir ?",
     "follow_ups": [
-      "Qu’est-ce que je veux retenir de cela ?",
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?"
+      "Qu'est-ce que je fais de mes soirées ?",
+      "Qu'est-ce qui me réchauffe ?",
+      "Qu'est-ce que je voudrais refuser ce mois-ci ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -869,9 +869,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -879,14 +879,14 @@
     "occasion": "winter_start",
     "occasionLabel": "début de l'hiver",
     "level": "all",
-    "prompt": "Cher journal, l'hiver commence. Qu'est-ce que je veux faire pendant les mois calmes ? Qu'est-ce que je dirais à un ami à ce sujet ?",
+    "prompt": "Cher journal, c'est le début de l'hiver. Comment est-ce que je vois la période des fêtes ?",
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+      "Qu'est-ce que j'attends ?",
+      "Qu'est-ce qui me stresse ?",
+      "Quelle limite est-ce que je voudrais poser ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -894,9 +894,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -904,14 +904,14 @@
     "occasion": "winter_start",
     "occasionLabel": "début de l'hiver",
     "level": "all",
-    "prompt": "Cher journal, l'hiver commence. Qu'est-ce que je veux faire pendant les mois calmes ? Qu'est-ce qui a changé dans ma façon de voir les choses ?",
+    "prompt": "Cher journal, il fait froid et la nuit tombe tôt. À quoi ressemble ma soirée idéale ?",
     "follow_ups": [
-      "Qu'est-ce que je dirais à un ami à ce sujet ?",
-      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
-      "Qu'est-ce qui m'a surpris ?"
+      "Seul ou seule, ou avec d'autres ?",
+      "Qu'est-ce que je mange ?",
+      "Qu'est-ce que je laisse pour demain ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -919,9 +919,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -929,14 +929,14 @@
     "occasion": "winter_end",
     "occasionLabel": "fin de l'hiver",
     "level": "all",
-    "prompt": "Cher journal, l'hiver se termine. Qu'est-ce que je suis prêt à laisser derrière moi ?",
+    "prompt": "Cher journal, l'hiver se termine. Comment est-ce que je l'ai traversé ?",
     "follow_ups": [
-      "Qu'est-ce qui a changé dans ma façon de voir les choses ?",
-      "Qu'est-ce qui m'a surpris ?",
-      "Qu'est-ce que je veux essayer ensuite ?"
+      "Quel moment a été le plus dur ?",
+      "Qu'est-ce qui m'a aidé à tenir ?",
+      "Qu'est-ce que j'attends du printemps ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -944,9 +944,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -954,14 +954,14 @@
     "occasion": "winter_end",
     "occasionLabel": "fin de l'hiver",
     "level": "all",
-    "prompt": "Cher journal, l'hiver se termine. Qu'est-ce que je suis prêt à laisser derrière moi ? Qu'est-ce que je veux garder de tout cela ?",
+    "prompt": "Cher journal, la fin de l'hiver approche. Quel projet est resté endormi ?",
     "follow_ups": [
-      "Qu'est-ce que je veux essayer ensuite ?",
-      "À qui pourrais-je en parler ?",
-      "Qu'est-ce que je veux changer la prochaine fois ?"
+      "Est-ce qu'il m'intéresse encore ?",
+      "Qu'est-ce qui l'a arrêté ?",
+      "Que puis-je faire cette semaine ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -969,9 +969,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -979,14 +979,14 @@
     "occasion": "winter_end",
     "occasionLabel": "fin de l'hiver",
     "level": "all",
-    "prompt": "Cher journal, l'hiver se termine. Qu'est-ce que je suis prêt à laisser derrière moi ? Que ferais-je autrement la prochaine fois ?",
+    "prompt": "Cher journal, bientôt le printemps. Qu'est-ce que j'ai envie de changer chez moi ou dans mes habitudes ?",
     "follow_ups": [
-      "Qu'est-ce que je veux changer la prochaine fois ?",
-      "Quelle est la partie la plus importante pour moi ?",
-      "Qu'est-ce que je veux garder de tout cela ?"
+      "Qu'est-ce qui ne me convient plus ?",
+      "Qu'est-ce qui me convient très bien ?",
+      "Par quoi est-ce que je commence ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -994,9 +994,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -1004,14 +1004,14 @@
     "occasion": "halloween",
     "occasionLabel": "Halloween",
     "level": "all",
-    "prompt": "Cher journal, c'est Halloween. Quelle peur je veux affronter, ou quel souvenir me fait sourire ?",
+    "prompt": "Cher journal, c'est Halloween. Qu'est-ce qui me fait peur, pour de vrai ou pour rire ?",
     "follow_ups": [
-      "Quelle est la partie la plus importante pour moi ?",
-      "Qu'est-ce que je veux garder de tout cela ?",
-      "Que ferais-je autrement la prochaine fois ?"
+      "Est-ce que j'aime les films d'horreur ?",
+      "Est-ce que je fête ce soir-là ?",
+      "Quelle peur est-ce que j'ai dépassée ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1019,9 +1019,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -1029,14 +1029,14 @@
     "occasion": "christmas",
     "occasionLabel": "Noël",
     "level": "all",
-    "prompt": "Cher journal, c'est Noël. Qui je veux remercier, et qu'est-ce qui rend ce jour spécial ?",
+    "prompt": "Cher journal, c'est Noël. Comment est-ce que je passe cette journée, que je la fête ou non ?",
     "follow_ups": [
-      "Qu'est-ce que je ferais autrement ?",
-      "Quel détail je veux retenir ?",
-      "Comment cela se relie-t-il à ma semaine ?"
+      "Avec qui est-ce que je suis, ou qui me manque ?",
+      "Qu'est-ce qui me fait plaisir ?",
+      "Quelle tradition est-ce que je voudrais garder ou changer ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1044,9 +1044,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -1054,14 +1054,14 @@
     "occasion": "valentines",
     "occasionLabel": "Saint-Valentin",
     "level": "all",
-    "prompt": "Cher journal, c'est la Saint-Valentin. Qui ou qu'est-ce que j'aime, et comment je le montre ?",
+    "prompt": "Cher journal, c'est la Saint-Valentin. En couple ou célibataire, qu'est-ce que ce jour me fait ?",
     "follow_ups": [
-      "Que dirais-je à quelqu'un qui ressent la même chose ?",
-      "Quel petit détail je ne veux pas oublier ?",
-      "Qu'est-ce que je veux mieux comprendre ?"
+      "Comment est-ce que je montre mon affection ?",
+      "Qu'est-ce que j'attends d'une relation ?",
+      "Qu'est-ce que je peux faire de gentil pour moi ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1069,9 +1069,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -1079,14 +1079,14 @@
     "occasion": "new_years_eve",
     "occasionLabel": "Saint-Sylvestre",
     "level": "all",
-    "prompt": "Cher journal, c'est la Saint-Sylvestre. Qu'est-ce que je veux retenir de cette année, et qu'est-ce que j'espère pour l'année prochaine ?",
+    "prompt": "Cher journal, c'est la Saint-Sylvestre. Qu'est-ce que je voudrais dire à cette année avant de la quitter ?",
     "follow_ups": [
-      "Qu’est-ce que cela m’a fait ressentir ?",
-      "Qu’est-ce que je dirais à un ami ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?"
+      "Où est-ce que je passe la soirée ?",
+      "Quel souvenir me fait sourire ?",
+      "Qu'est-ce que j'espère pour demain ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1094,9 +1094,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -1104,14 +1104,14 @@
     "occasion": "easter",
     "occasionLabel": "Pâques",
     "level": "all",
-    "prompt": "Cher journal, c'est Pâques. Qu'est-ce que ce jour signifie pour moi, et qu'est-ce que je veux célébrer ?",
+    "prompt": "Cher journal, c'est Pâques, un long week-end pour beaucoup de gens. Qu'est-ce que j'en fais ?",
     "follow_ups": [
-      "Qu'est-ce qui m'a surpris ?",
-      "Qu'est-ce que je veux essayer ensuite ?",
-      "À qui pourrais-je en parler ?"
+      "Est-ce que ce jour a un sens particulier pour moi ?",
+      "Qu'est-ce que je mange ?",
+      "Avec qui est-ce que je passe du temps ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1119,9 +1119,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -1129,14 +1129,14 @@
     "occasion": "mothers_day",
     "occasionLabel": "fête des mères",
     "level": "all",
-    "prompt": "Cher journal, c'est la fête des mères. Pour quoi je veux remercier ma mère, ou qu'est-ce que la maternité signifie pour moi ?",
+    "prompt": "Cher journal, c'est la fête des mères. À quoi ou à qui est-ce que ce jour me fait penser ?",
     "follow_ups": [
-      "Qu'est-ce que je veux garder de tout cela ?",
-      "Que ferais-je autrement la prochaine fois ?",
-      "Pour quoi suis-je reconnaissant aujourd’hui ?"
+      "Qu'est-ce que je voudrais dire à cette personne ?",
+      "Est-ce une journée joyeuse ou difficile ?",
+      "De quoi est-ce que j'ai besoin aujourd'hui ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1144,9 +1144,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -1154,14 +1154,14 @@
     "occasion": "fathers_day",
     "occasionLabel": "fête des pères",
     "level": "all",
-    "prompt": "Cher journal, c'est la fête des pères. Pour quoi je veux remercier mon père, ou qu'est-ce que la paternité signifie pour moi ?",
+    "prompt": "Cher journal, c'est la fête des pères. Quel souvenir ou quelle pensée me vient ?",
     "follow_ups": [
-      "Quel détail je veux retenir ?",
-      "Comment cela se relie-t-il à ma semaine ?",
-      "Qu'est-ce que je veux lâcher ?"
+      "Qui a joué un rôle paternel dans ma vie ?",
+      "Qu'est-ce que je n'ai jamais dit ?",
+      "Qu'est-ce que je choisis de transmettre ou non ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1169,9 +1169,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
@@ -1179,14 +1179,14 @@
     "occasion": "earth_day",
     "occasionLabel": "Jour de la Terre",
     "level": "all",
-    "prompt": "Cher journal, c'est le Jour de la Terre. Qu'est-ce que je veux faire pour la planète, et qu'est-ce que j'apprécie dans la nature ?",
+    "prompt": "Cher journal, c'est le Jour de la Terre. Quel lieu naturel est-ce que je ne voudrais pas perdre ?",
     "follow_ups": [
-      "Quel petit détail je ne veux pas oublier ?",
-      "Qu'est-ce que je veux mieux comprendre ?",
-      "Qu'est-ce que j'apprends sur moi-même ?"
+      "Qu'est-ce que je fais déjà pour l'environnement ?",
+      "Qu'est-ce qui me paraît difficile ?",
+      "Qu'est-ce qui me donne de l'espoir ou m'inquiète ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1194,24 +1194,24 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   },
   {
     "id": "fr:journal:occasion:womens_day:1",
     "occasion": "womens_day",
-    "occasionLabel": "Journée internationale des femmes",
+    "occasionLabel": "Journée internationale des droits des femmes",
     "level": "all",
-    "prompt": "Cher journal, c'est la Journée internationale des femmes. Quelles femmes ont marqué ma vie, et qu'est-ce que je veux célébrer ?",
+    "prompt": "Cher journal, c'est la Journée internationale des droits des femmes. Qu'est-ce que cette date représente pour moi ?",
     "follow_ups": [
-      "Qu’est-ce que je dirais à un ami ?",
-      "Qu’est-ce que je veux emporter avec moi demain ?",
-      "Qu'est-ce que je dirais à un ami à ce sujet ?"
+      "Quelle femme m'a inspiré ou inspirée ?",
+      "Qu'est-ce qui a changé depuis la génération précédente ?",
+      "Qu'est-ce qui reste à changer autour de moi ?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1219,9 +1219,9 @@
     "task": "Entrée de journal",
     "genre": "Journal",
     "checklist": [
-      "J’ai écrit à la première personne.",
-      "J’ai raconté ce qui s’est passé et ce que j’ai ressenti.",
-      "J’ai vérifié les temps du passé et du présent."
+      "J’ai répondu avec mes propres mots.",
+      "J’ai donné un détail concret.",
+      "J’ai relu mon texte une fois."
     ]
   }
 ]
