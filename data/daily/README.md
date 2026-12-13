@@ -31,6 +31,11 @@ prompts.
 
 The complete local library now holds about 18,000 exact-level cards across 14 languages.
 
+French C1 is the exception to the 50 exam cards: it follows the DALF dossier format, with
+10 speaking cards and 20 writing cards (10 dossiers, each with a synthesis and an essay).
+Those cards carry `documents: [{ "title": "…", "text": "…" }]`, with paragraphs separated by
+a blank line. The strip shows them in a collapsed, scrollable block.
+
 ## Card shapes
 
 A speaking or writing card carries one exact `level`, `track` (`general` or `exam`) and

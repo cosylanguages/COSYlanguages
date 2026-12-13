@@ -795,6 +795,10 @@
             activity: item.activity || '',
             occasion: item.occasion || '',
             occasionLabel: item.occasionLabel || '',
+            documents: Array.isArray(item.documents)
+                ? item.documents.filter(doc => doc && typeof doc.text === 'string' && doc.text.trim())
+                    .map(doc => ({ title: String(doc.title || ''), text: doc.text }))
+                : [],
             followUps: Array.isArray(item.follow_ups) ? item.follow_ups.filter(q => typeof q === 'string' && q.trim()) : [],
             prepSeconds: Number.isFinite(Number(item.prep_seconds)) && Number(item.prep_seconds) > 0 ? Number(item.prep_seconds) : 0,
             speakSeconds: Number.isFinite(Number(item.speak_seconds)) && Number(item.speak_seconds) > 0 ? Number(item.speak_seconds) : 0,
@@ -1294,6 +1298,17 @@
                     </div>
                 ` : '';
 
+                // Dossier exams (DALF) come with source documents, folded away until the learner opens them.
+                const documents = (isSpeaking || isWriting) && item.documents ? item.documents : [];
+                const documentsHTML = documents.length ? `
+                    <details class="daily-strip-documents">
+                        <summary>${this.escapeHTML(t('strip_documents', 'Documents'))} (${documents.length})</summary>
+                        <div class="daily-strip-documents-body" tabindex="0">
+                            ${documents.map(doc => `<section><h3>${this.escapeHTML(doc.title)}</h3>${doc.text.split(/\n{2,}/).map(para => `<p>${this.escapeHTML(para)}</p>`).join('')}</section>`).join('')}
+                        </div>
+                    </details>
+                ` : '';
+
                 const isVocab = Boolean(tab.calendar);
                 const answerId = `${this.uniqueId}_answer_${tab.id}`;
                 const translationButtonHTML = hasTranslation ? `
@@ -1326,6 +1341,7 @@
                         ${isJournal ? `<p class="daily-strip-journal-date">${this.escapeHTML(this.journalDate())}</p>` : ''}
                         ${isJournal && item.occasionLabel ? `<p class="daily-strip-journal-occasion">${this.escapeHTML(item.occasionLabel)}</p>` : ''}
                         <p class="daily-strip-prompt">${this.escapeHTML(item.text)}</p>
+                        ${documentsHTML}
                         ${revealHTML}
                         ${answerBlockHTML}
                         ${followUpsHTML}

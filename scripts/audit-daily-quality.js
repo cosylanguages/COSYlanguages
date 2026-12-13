@@ -13,6 +13,7 @@ const ROOT = path.join(__dirname, '..');
 const DAILY = path.join(ROOT, 'data', 'daily');
 const LANGUAGES = ['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
 const EXAM_LANGUAGES = new Set(['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt']);
+const DOSSIER_EXAMS = { 'fr:C1': { speaking: 10, writing: 20 } };
 const GENERAL_ONLY = new Set(['hy', 'ka', 'tt', 'ba', 'cv', 'br']);
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
@@ -78,7 +79,8 @@ for (const lang of LANGUAGES) {
                 if (exam.length) errors.push(`${lang}/${slot}/A1: exam cards are not served at A1`);
             } else if (EXAM_LANGUAGES.has(lang)) {
                 if (general.length !== 50) errors.push(`${lang}/${slot}/${level}: ${general.length} general cards, expected 50`);
-                if (exam.length !== 50) errors.push(`${lang}/${slot}/${level}: ${exam.length} exam cards, expected 50`);
+                const expected = DOSSIER_EXAMS[`${lang}:${level}`]?.[slot] ?? 50;
+                if (exam.length !== expected) errors.push(`${lang}/${slot}/${level}: ${exam.length} exam cards, expected ${expected}`);
             } else if (GENERAL_ONLY.has(lang)) {
                 if (general.length !== 50) errors.push(`${lang}/${slot}/${level}: ${general.length} general cards, expected 50`);
                 if (exam.length) errors.push(`${lang}/${slot}/${level}: this language has no exam track`);

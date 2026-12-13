@@ -143,28 +143,37 @@
   },
   {
     "id": "fr:writing:c7",
-    "prompt": "Rédigez un essai argumentatif analysant les répercussions du travail à distance sur la cohésion sociale.",
+    "prompt": "« Apprendre un métier à l’heure de l’intelligence artificielle » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "part": "Production écrite · Synthèse",
+    "task": "Synthèse de documents",
+    "genre": "Synthèse",
+    "word_min": 220,
+    "word_max": 240,
+    "write_minutes": 90,
     "checklist": [
-      "Votre position est claire dans l'introduction et la conclusion.",
-      "Vous avez traité un argument contraire.",
-      "Le registre et le ton restent constants."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Comment le télétravail affecte-t-il la cohésion sociale ?",
-      "Quels métiers souffrent le plus du télétravail ?",
-      "Quel exemple renforce votre analyse du télétravail ?"
+      "Quelle idée les deux documents partagent-ils ?",
+      "Sur quoi divergent-ils ?",
+      "Quel plan permet de les confronter sans les résumer l’un après l’autre ?"
     ],
-    "theme": "c1-travail"
+    "documents": [
+      {
+        "title": "Document 1 · Qui formera les experts de demain ?",
+        "text": "Dans bien des métiers, on a longtemps appris en commençant par le bas. Le jeune juriste relisait des contrats pendant des mois, l’apprentie journaliste reformulait des dépêches, le développeur débutant corrigeait de petites erreurs que personne d’autre ne voulait traiter. Ces tâches n’avaient rien de glorieux. Elles étaient pourtant une école : à force de répétition, on apprenait à repérer l’anomalie, à sentir qu’une phrase sonnait faux ou qu’un chiffre ne pouvait pas être juste.\n\nOr ce sont précisément ces travaux que les outils d’intelligence artificielle exécutent désormais en quelques secondes. L’entreprise y voit un gain évident. Pourquoi confier à une personne inexpérimentée, qu’il faut encadrer, ce qu’un logiciel produit immédiatement ? Certaines équipes recrutent ainsi moins de débutants, ou exigent d’eux, dès le premier jour, un jugement qui ne s’acquérait autrefois qu’après plusieurs années.\n\nLe raisonnement a une faille. Pour vérifier le travail d’une machine, il faut savoir le faire soi-même, ou du moins l’avoir fait assez souvent pour en connaître les pièges. Un texte généré est fluide même lorsqu’il est faux ; un calcul présenté avec assurance inspire confiance. L’œil qui n’a jamais cherché longuement une erreur risque de ne pas la voir. En supprimant les premiers échelons, on économise aujourd’hui ce qui nous manquera demain : des professionnels capables de contredire l’outil.\n\nIl ne s’agit pas de réclamer le retour de la corvée pour la corvée. Beaucoup de tâches répétitives n’enseignaient rien après la dixième fois, et certaines servaient surtout à rappeler aux nouveaux venus leur place. Mais supprimer un mauvais apprentissage oblige à en concevoir un meilleur. Cela suppose du temps réservé à l’entraînement sans assistance, des seniors disponibles pour expliquer leurs choix, et l’acceptation qu’un débutant coûte plus qu’il ne rapporte pendant quelque temps. Peu d’organisations semblent prêtes à inscrire cette dépense à leur budget. Chacune espère recruter plus tard des experts formés ailleurs. Si toutes font le même calcul, il n’y aura bientôt plus d’ailleurs.\n\nLa question dépasse la gestion des ressources humaines. Une profession est aussi une communauté qui transmet des manières de douter, des scrupules, une mémoire des erreurs passées. Rien de cela ne figure dans une consigne adressée à un logiciel. Si les anciens dialoguent avec la machine plutôt qu’avec les nouveaux, cette transmission s’interrompt sans bruit, et l’on ne s’en apercevra que lorsque les anciens seront partis.\n\nDes solutions existent pourtant, à condition de les nommer. Un débutant peut traiter lui-même une partie des dossiers avant de consulter l’outil, puis justifier les différences devant un collègue. Il peut aussi être chargé de chercher les erreurs dans ce que la machine propose, exercice exigeant qui transforme le contrôle en leçon. Ces pratiques n’ont rien de spectaculaire. Elles demandent seulement que l’on cesse de considérer la formation comme un supplément, que l’on supprime dès que le calendrier se resserre."
+      },
+      {
+        "title": "Document 2 · Une chance d’apprendre autrement",
+        "text": "On idéalise volontiers l’apprentissage d’hier. Qui a passé ses premiers mois à recopier des tableaux ou à classer des dossiers sait que l’on y apprenait surtout la patience. Le savoir véritable restait souvent derrière une porte fermée : celle des réunions où les décisions se prenaient, des rendez-vous avec les clients, des conversations entre collègues expérimentés.\n\nL’intelligence artificielle peut ouvrir cette porte. Lorsqu’un assistant prépare un premier brouillon, la personne débutante peut consacrer son énergie à ce qui compte : comprendre la demande, discuter les options, défendre un choix. Elle dispose en outre d’un interlocuteur que les questions naïves ne fatiguent pas. À toute heure, elle peut demander pourquoi une clause est rédigée ainsi, réclamer un autre exemple, soumettre son propre raisonnement et le voir critiqué. Combien de jeunes salariés n’ont jamais osé déranger un supérieur pour la troisième fois ?\n\nEncore faut-il que l’outil soit employé pour apprendre, et non seulement pour livrer. La différence tient moins à la technique qu’à l’organisation du travail. Une équipe qui juge ses recrues à la vitesse de production les pousse à accepter la première réponse venue. Une équipe qui leur demande d’expliquer ce qu’elles ont vérifié, écarté, modifié, les oblige au contraire à réfléchir. Dans certains services, on commence par rédiger sans aide avant de comparer avec la proposition de la machine ; les écarts deviennent alors la matière d’une discussion avec un tuteur.\n\nLes inquiétudes sur la disparition des experts méritent donc d’être entendues, sans être transformées en fatalité. Chaque outil puissant a déplacé les compétences. La calculatrice n’a pas supprimé les mathématiciens, même si elle a modifié ce qu’il fallait savoir faire de tête. De nouveaux savoir-faire apparaissent déjà : formuler un problème avec précision, contrôler une source, reconnaître les limites d’une réponse trop bien tournée. Ils ne remplacent pas la connaissance du métier, ils la supposent, et c’est pourquoi la formation doit rester exigeante.\n\nLe véritable danger est social. Les débutants bien accompagnés progresseront plus vite que leurs aînés ; les autres, livrés à un écran, risquent de produire beaucoup sans comprendre grand-chose. Entre ces deux destins, ce n’est pas le logiciel qui choisira. Ce sont les employeurs, les écoles et les organismes de formation, selon la place qu’ils accorderont à l’accompagnement humain. La technologie libère du temps : toute la question est de savoir à qui ce temps sera rendu, et pour quoi faire.\n\nIl serait d’ailleurs injuste de demander aux débutants de porter seuls cette transformation. Apprendre avec un assistant exige de savoir ce que l’on ignore, et personne ne le découvre sans retour extérieur. Le tuteur ne disparaît donc pas : son rôle change. Il corrige moins les fautes de détail et interroge davantage les raisonnements, les priorités, les conséquences d’une décision. C’est un travail plus intéressant pour lui, pourvu qu’on lui en laisse le temps et qu’on le reconnaisse."
+      }
+    ]
   },
   {
     "id": "fr:writing:c8",
@@ -619,7 +628,41 @@
   },
   {
     "id": "fr:writing:wx19",
-    "prompt": "Rédigez une synthèse de deux positions opposées sur l'usage des écrans chez les enfants, sans prendre position.",
+    "prompt": "« Apprendre un métier à l’heure de l’intelligence artificielle » Vous écrivez pour la lettre interne de votre organisation. La direction envisage de ne plus recruter de débutants pour les tâches que l’intelligence artificielle sait exécuter. Prenez position et proposez des mesures concrètes. (250 mots minimum)",
+    "level": "C1",
+    "curated": true,
+    "track": "exam",
+    "exam": "DALF C1",
+    "part": "Production écrite · Essai argumenté",
+    "task": "Essai argumenté",
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
+    "checklist": [
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
+    ],
+    "follow_ups": [
+      "Quelle thèse défendez-vous ?",
+      "Quel argument de la direction devez-vous prendre au sérieux ?",
+      "Quelles mesures sont réalisables ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Qui formera les experts de demain ?",
+        "text": "Dans bien des métiers, on a longtemps appris en commençant par le bas. Le jeune juriste relisait des contrats pendant des mois, l’apprentie journaliste reformulait des dépêches, le développeur débutant corrigeait de petites erreurs que personne d’autre ne voulait traiter. Ces tâches n’avaient rien de glorieux. Elles étaient pourtant une école : à force de répétition, on apprenait à repérer l’anomalie, à sentir qu’une phrase sonnait faux ou qu’un chiffre ne pouvait pas être juste.\n\nOr ce sont précisément ces travaux que les outils d’intelligence artificielle exécutent désormais en quelques secondes. L’entreprise y voit un gain évident. Pourquoi confier à une personne inexpérimentée, qu’il faut encadrer, ce qu’un logiciel produit immédiatement ? Certaines équipes recrutent ainsi moins de débutants, ou exigent d’eux, dès le premier jour, un jugement qui ne s’acquérait autrefois qu’après plusieurs années.\n\nLe raisonnement a une faille. Pour vérifier le travail d’une machine, il faut savoir le faire soi-même, ou du moins l’avoir fait assez souvent pour en connaître les pièges. Un texte généré est fluide même lorsqu’il est faux ; un calcul présenté avec assurance inspire confiance. L’œil qui n’a jamais cherché longuement une erreur risque de ne pas la voir. En supprimant les premiers échelons, on économise aujourd’hui ce qui nous manquera demain : des professionnels capables de contredire l’outil.\n\nIl ne s’agit pas de réclamer le retour de la corvée pour la corvée. Beaucoup de tâches répétitives n’enseignaient rien après la dixième fois, et certaines servaient surtout à rappeler aux nouveaux venus leur place. Mais supprimer un mauvais apprentissage oblige à en concevoir un meilleur. Cela suppose du temps réservé à l’entraînement sans assistance, des seniors disponibles pour expliquer leurs choix, et l’acceptation qu’un débutant coûte plus qu’il ne rapporte pendant quelque temps. Peu d’organisations semblent prêtes à inscrire cette dépense à leur budget. Chacune espère recruter plus tard des experts formés ailleurs. Si toutes font le même calcul, il n’y aura bientôt plus d’ailleurs.\n\nLa question dépasse la gestion des ressources humaines. Une profession est aussi une communauté qui transmet des manières de douter, des scrupules, une mémoire des erreurs passées. Rien de cela ne figure dans une consigne adressée à un logiciel. Si les anciens dialoguent avec la machine plutôt qu’avec les nouveaux, cette transmission s’interrompt sans bruit, et l’on ne s’en apercevra que lorsque les anciens seront partis.\n\nDes solutions existent pourtant, à condition de les nommer. Un débutant peut traiter lui-même une partie des dossiers avant de consulter l’outil, puis justifier les différences devant un collègue. Il peut aussi être chargé de chercher les erreurs dans ce que la machine propose, exercice exigeant qui transforme le contrôle en leçon. Ces pratiques n’ont rien de spectaculaire. Elles demandent seulement que l’on cesse de considérer la formation comme un supplément, que l’on supprime dès que le calendrier se resserre."
+      },
+      {
+        "title": "Document 2 · Une chance d’apprendre autrement",
+        "text": "On idéalise volontiers l’apprentissage d’hier. Qui a passé ses premiers mois à recopier des tableaux ou à classer des dossiers sait que l’on y apprenait surtout la patience. Le savoir véritable restait souvent derrière une porte fermée : celle des réunions où les décisions se prenaient, des rendez-vous avec les clients, des conversations entre collègues expérimentés.\n\nL’intelligence artificielle peut ouvrir cette porte. Lorsqu’un assistant prépare un premier brouillon, la personne débutante peut consacrer son énergie à ce qui compte : comprendre la demande, discuter les options, défendre un choix. Elle dispose en outre d’un interlocuteur que les questions naïves ne fatiguent pas. À toute heure, elle peut demander pourquoi une clause est rédigée ainsi, réclamer un autre exemple, soumettre son propre raisonnement et le voir critiqué. Combien de jeunes salariés n’ont jamais osé déranger un supérieur pour la troisième fois ?\n\nEncore faut-il que l’outil soit employé pour apprendre, et non seulement pour livrer. La différence tient moins à la technique qu’à l’organisation du travail. Une équipe qui juge ses recrues à la vitesse de production les pousse à accepter la première réponse venue. Une équipe qui leur demande d’expliquer ce qu’elles ont vérifié, écarté, modifié, les oblige au contraire à réfléchir. Dans certains services, on commence par rédiger sans aide avant de comparer avec la proposition de la machine ; les écarts deviennent alors la matière d’une discussion avec un tuteur.\n\nLes inquiétudes sur la disparition des experts méritent donc d’être entendues, sans être transformées en fatalité. Chaque outil puissant a déplacé les compétences. La calculatrice n’a pas supprimé les mathématiciens, même si elle a modifié ce qu’il fallait savoir faire de tête. De nouveaux savoir-faire apparaissent déjà : formuler un problème avec précision, contrôler une source, reconnaître les limites d’une réponse trop bien tournée. Ils ne remplacent pas la connaissance du métier, ils la supposent, et c’est pourquoi la formation doit rester exigeante.\n\nLe véritable danger est social. Les débutants bien accompagnés progresseront plus vite que leurs aînés ; les autres, livrés à un écran, risquent de produire beaucoup sans comprendre grand-chose. Entre ces deux destins, ce n’est pas le logiciel qui choisira. Ce sont les employeurs, les écoles et les organismes de formation, selon la place qu’ils accorderont à l’accompagnement humain. La technologie libère du temps : toute la question est de savoir à qui ce temps sera rendu, et pour quoi faire.\n\nIl serait d’ailleurs injuste de demander aux débutants de porter seuls cette transformation. Apprendre avec un assistant exige de savoir ce que l’on ignore, et personne ne le découvre sans retour extérieur. Le tuteur ne disparaît donc pas : son rôle change. Il corrige moins les fautes de détail et interroge davantage les raisonnements, les priorités, les conséquences d’une décision. C’est un travail plus intéressant pour lui, pourvu qu’on lui en laisse le temps et qu’on le reconnaisse."
+      }
+    ]
+  },
+  {
+    "id": "fr:writing:wx20",
+    "prompt": "« Habiter à plusieurs quand on n’est plus étudiant » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -627,45 +670,29 @@
     "part": "Production écrite · Synthèse",
     "task": "Synthèse de documents",
     "genre": "Synthèse",
-    "word_min": 200,
+    "word_min": 220,
     "word_max": 240,
-    "write_minutes": 75,
+    "write_minutes": 90,
     "checklist": [
-      "Votre position est claire dans l'introduction et la conclusion.",
-      "Vous avez traité un argument contraire.",
-      "Le registre et le ton restent constants."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quelle position défend les écrans pour les enfants ?",
-      "Quelle position les critique ?",
-      "Quel point commun rapproche les deux positions ?"
+      "Comment les deux documents définissent-ils le choix ?",
+      "Quelles protections ou règles évoquent-ils ?",
+      "Où se rejoignent-ils malgré leurs tons opposés ?"
     ],
-    "theme": "c1-numerique"
-  },
-  {
-    "id": "fr:writing:wx20",
-    "prompt": "Rédigez un essai argumenté sur le rôle de l'école dans l'éducation au numérique.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai argumenté",
-    "task": "Essai argumenté",
-    "genre": "Essai",
-    "word_min": 240,
-    "word_max": 280,
-    "write_minutes": 75,
-    "checklist": [
-      "Votre position est claire dans l'introduction et la conclusion.",
-      "Vous avez traité un argument contraire.",
-      "Le registre et le ton restent constants."
-    ],
-    "follow_ups": [
-      "Quel rôle l’école joue-t-elle dans l’éducation au numérique ?",
-      "Quelle limite faut-il fixer à l’école numérique ?",
-      "Quel exemple d’école numérique renforce votre essai ?"
-    ],
-    "theme": "c1-ecole"
+    "documents": [
+      {
+        "title": "Document 1 · La colocation, nouvel âge",
+        "text": "Il y a une image tenace : la colocation serait une parenthèse de jeunesse, faite de vaisselle en retard et de soirées improvisées, que l’on referme avec soulagement dès que le salaire le permet. Cette image ne correspond plus à ce que vivent de nombreux adultes. Des salariés installés, des parents séparés, des personnes retraitées partagent désormais un logement, parfois depuis des années.\n\nLa première raison est évidente. Dans les grandes villes, les loyers ont progressé plus vite que les revenus, et un emploi stable ne garantit plus un appartement convenable. Partager permet de gagner une pièce, un quartier, un balcon, bref de retrouver un peu de ce que le marché retire. Présenter cela comme un mode de vie choisi arrange beaucoup de monde : les propriétaires, qui louent à la chambre plus cher qu’à la famille, et les responsables politiques, qui peuvent différer la construction de logements accessibles.\n\nCar la liberté de partir manque souvent. On supporte un colocataire envahissant parce que chercher ailleurs serait trop coûteux. On remet à plus tard l’arrivée d’un enfant, l’installation d’un compagnon, le simple fait de recevoir sans prévenir. Les annonces exigent des candidats souriants, disponibles, « sociables mais discrets », comme s’il fallait passer un entretien pour avoir le droit de dormir quelque part. Ceux qui travaillent la nuit, qui sont malades ou simplement réservés partent avec un handicap.\n\nIl serait absurde de nier que certaines cohabitations sont heureuses. Mais on ne juge pas une situation à ses meilleures réussites. La question est de savoir si ceux qui partagent pourraient faire autrement. Pour beaucoup, la réponse est non, et le vocabulaire chaleureux de la « communauté » recouvre alors une perte d’autonomie. Un adulte devrait pouvoir choisir la compagnie comme il choisit la solitude. Tant que la seconde reste hors de prix, la première n’est qu’à moitié un choix.\n\nUne politique du logement digne de ce nom ne se contenterait donc pas d’encadrer les chambres louées séparément. Elle chercherait à produire de petits logements abordables, là où se trouvent les emplois, et protégerait mieux les occupants d’un bail partagé lorsque l’un d’eux s’en va.\n\nIl faudrait aussi regarder ce que l’habitude fait aux ambitions. Lorsque toute une génération apprend à vivre dans une chambre, meublée de ce qui tient dans deux valises, l’exception devient la norme et l’on cesse de protester. Les annonces vantent la flexibilité, les promoteurs imaginent des immeubles où la cuisine, le salon et même la machine à laver sont « mutualisés », moyennant un forfait mensuel élevé. Le partage, qui naissait de l’entraide, se transforme en service facturé. On paie alors pour avoir moins d’espace à soi et davantage de règles rédigées par d’autres. La différence entre une solidarité et une prestation n’est pourtant pas mince : dans la première, les habitants décident ; dans la seconde, ils acceptent un règlement et peuvent être remplacés par le locataire suivant."
+      },
+      {
+        "title": "Document 2 · Ce que l’on gagne à partager",
+        "text": "Lorsqu’on parle d’adultes en colocation, le ton est volontiers compatissant. On imagine des vies en attente, des carrières qui n’ont pas tenu leurs promesses. Ceux qui ont fait ce choix racontent pourtant autre chose, et il serait temps de les écouter.\n\nVivre seul offre une tranquillité précieuse, mais aussi des soirées silencieuses, des dépenses impossibles à diviser et, en cas de coup dur, personne pour s’en apercevoir. Dans une maison partagée, quelqu’un remarque que vous n’êtes pas sorti de votre chambre. Quelqu’un garde le chat, prête une voiture, goûte la sauce. Ces services minuscules finissent par former un filet que ni l’argent ni les applications ne remplacent tout à fait.\n\nLes formules se sont d’ailleurs diversifiées. Certaines personnes âgées accueillent un jeune actif ; des parents seuls s’associent pour mettre en commun un jardin et des gardes d’enfants ; des amis achètent ensemble un immeuble où chacun dispose de son entrée. Rien à voir avec la promiscuité subie : les règles sont discutées, les espaces privés respectés, les départs prévus à l’avance.\n\nCes expériences se heurtent à un droit pensé pour le couple et la famille. Le bail, les aides, les assurances peinent à reconnaître des adultes liés sans être parents. Quand l’un s’en va, les autres se retrouvent parfois menacés. Acheter à plusieurs expose à des complications qui découragent les plus prudents.\n\nBien sûr, partager ne convient pas à tout le monde, et personne ne devrait y être contraint par les prix. Mais la contrainte des uns ne doit pas faire mépriser le choix des autres. En soutenant ces habitats par des statuts clairs, des immeubles conçus avec de vraies pièces communes et des règles de sortie équitables, on ne renoncerait pas à loger chacun : on élargirait la gamme des vies possibles. La solitude n’est pas le seul visage de l’indépendance. On peut avoir sa clé, sa porte et son mot à dire, tout en sachant qu’à côté une lumière est allumée.\n\nLes difficultés existent, et les passer sous silence desservirait la cause. Il faut savoir dire que le bruit dérange, discuter de l’argent sans rougir, accepter qu’un nouveau venu bouscule les habitudes. Ces conversations fatiguent. Elles apprennent pourtant quelque chose que la vie isolée dispense d’apprendre : on peut être en désaccord avec quelqu’un le matin et dîner avec lui le soir. Des collectifs se donnent des réunions régulières, une caisse commune, parfois une personne extérieure qui aide à dénouer les conflits. Ces outils ne garantissent pas l’harmonie ; ils évitent que chaque désaccord devienne une raison de partir. Ce savoir-faire ne figure sur aucun bail, et c’est peut-être ce que les habitants disent avoir gagné de plus durable."
+      }
+    ]
   },
   {
     "id": "fr:writing:wx21",
@@ -719,28 +746,37 @@
   },
   {
     "id": "fr:writing:wx23",
-    "prompt": "Écrivez un article de fond sur la protection de la diversité linguistique à l'ère numérique, en confrontant deux points de vue.",
+    "prompt": "« Habiter à plusieurs quand on n’est plus étudiant » Vous participez à la consultation de votre ville sur le logement. Rédigez une contribution : la mairie doit-elle encourager l’habitat partagé chez les adultes ? (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Production écrite · Article de fond",
-    "task": "Article de fond",
-    "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
-    "write_minutes": 75,
+    "part": "Production écrite · Essai argumenté",
+    "task": "Essai argumenté",
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "Votre position est claire dans l'introduction et la conclusion.",
-      "Vous avez traité un argument contraire.",
-      "Le registre et le ton restent constants."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quel point de vue défendez-vous sur la diversité linguistique ?",
-      "Quels risques le numérique fait-il peser sur les langues minoritaires ?",
-      "Quel exemple de langue minoritaire renforce votre article ?"
+      "Encourager, encadrer ou les deux ?",
+      "Quel public est le plus exposé ?",
+      "Quelle mesure municipale est concrète ?"
     ],
-    "theme": "c1-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document 1 · La colocation, nouvel âge",
+        "text": "Il y a une image tenace : la colocation serait une parenthèse de jeunesse, faite de vaisselle en retard et de soirées improvisées, que l’on referme avec soulagement dès que le salaire le permet. Cette image ne correspond plus à ce que vivent de nombreux adultes. Des salariés installés, des parents séparés, des personnes retraitées partagent désormais un logement, parfois depuis des années.\n\nLa première raison est évidente. Dans les grandes villes, les loyers ont progressé plus vite que les revenus, et un emploi stable ne garantit plus un appartement convenable. Partager permet de gagner une pièce, un quartier, un balcon, bref de retrouver un peu de ce que le marché retire. Présenter cela comme un mode de vie choisi arrange beaucoup de monde : les propriétaires, qui louent à la chambre plus cher qu’à la famille, et les responsables politiques, qui peuvent différer la construction de logements accessibles.\n\nCar la liberté de partir manque souvent. On supporte un colocataire envahissant parce que chercher ailleurs serait trop coûteux. On remet à plus tard l’arrivée d’un enfant, l’installation d’un compagnon, le simple fait de recevoir sans prévenir. Les annonces exigent des candidats souriants, disponibles, « sociables mais discrets », comme s’il fallait passer un entretien pour avoir le droit de dormir quelque part. Ceux qui travaillent la nuit, qui sont malades ou simplement réservés partent avec un handicap.\n\nIl serait absurde de nier que certaines cohabitations sont heureuses. Mais on ne juge pas une situation à ses meilleures réussites. La question est de savoir si ceux qui partagent pourraient faire autrement. Pour beaucoup, la réponse est non, et le vocabulaire chaleureux de la « communauté » recouvre alors une perte d’autonomie. Un adulte devrait pouvoir choisir la compagnie comme il choisit la solitude. Tant que la seconde reste hors de prix, la première n’est qu’à moitié un choix.\n\nUne politique du logement digne de ce nom ne se contenterait donc pas d’encadrer les chambres louées séparément. Elle chercherait à produire de petits logements abordables, là où se trouvent les emplois, et protégerait mieux les occupants d’un bail partagé lorsque l’un d’eux s’en va.\n\nIl faudrait aussi regarder ce que l’habitude fait aux ambitions. Lorsque toute une génération apprend à vivre dans une chambre, meublée de ce qui tient dans deux valises, l’exception devient la norme et l’on cesse de protester. Les annonces vantent la flexibilité, les promoteurs imaginent des immeubles où la cuisine, le salon et même la machine à laver sont « mutualisés », moyennant un forfait mensuel élevé. Le partage, qui naissait de l’entraide, se transforme en service facturé. On paie alors pour avoir moins d’espace à soi et davantage de règles rédigées par d’autres. La différence entre une solidarité et une prestation n’est pourtant pas mince : dans la première, les habitants décident ; dans la seconde, ils acceptent un règlement et peuvent être remplacés par le locataire suivant."
+      },
+      {
+        "title": "Document 2 · Ce que l’on gagne à partager",
+        "text": "Lorsqu’on parle d’adultes en colocation, le ton est volontiers compatissant. On imagine des vies en attente, des carrières qui n’ont pas tenu leurs promesses. Ceux qui ont fait ce choix racontent pourtant autre chose, et il serait temps de les écouter.\n\nVivre seul offre une tranquillité précieuse, mais aussi des soirées silencieuses, des dépenses impossibles à diviser et, en cas de coup dur, personne pour s’en apercevoir. Dans une maison partagée, quelqu’un remarque que vous n’êtes pas sorti de votre chambre. Quelqu’un garde le chat, prête une voiture, goûte la sauce. Ces services minuscules finissent par former un filet que ni l’argent ni les applications ne remplacent tout à fait.\n\nLes formules se sont d’ailleurs diversifiées. Certaines personnes âgées accueillent un jeune actif ; des parents seuls s’associent pour mettre en commun un jardin et des gardes d’enfants ; des amis achètent ensemble un immeuble où chacun dispose de son entrée. Rien à voir avec la promiscuité subie : les règles sont discutées, les espaces privés respectés, les départs prévus à l’avance.\n\nCes expériences se heurtent à un droit pensé pour le couple et la famille. Le bail, les aides, les assurances peinent à reconnaître des adultes liés sans être parents. Quand l’un s’en va, les autres se retrouvent parfois menacés. Acheter à plusieurs expose à des complications qui découragent les plus prudents.\n\nBien sûr, partager ne convient pas à tout le monde, et personne ne devrait y être contraint par les prix. Mais la contrainte des uns ne doit pas faire mépriser le choix des autres. En soutenant ces habitats par des statuts clairs, des immeubles conçus avec de vraies pièces communes et des règles de sortie équitables, on ne renoncerait pas à loger chacun : on élargirait la gamme des vies possibles. La solitude n’est pas le seul visage de l’indépendance. On peut avoir sa clé, sa porte et son mot à dire, tout en sachant qu’à côté une lumière est allumée.\n\nLes difficultés existent, et les passer sous silence desservirait la cause. Il faut savoir dire que le bruit dérange, discuter de l’argent sans rougir, accepter qu’un nouveau venu bouscule les habitudes. Ces conversations fatiguent. Elles apprennent pourtant quelque chose que la vie isolée dispense d’apprendre : on peut être en désaccord avec quelqu’un le matin et dîner avec lui le soir. Des collectifs se donnent des réunions régulières, une caisse commune, parfois une personne extérieure qui aide à dénouer les conflits. Ces outils ne garantissent pas l’harmonie ; ils évitent que chaque désaccord devienne une raison de partir. Ce savoir-faire ne figure sur aucun bail, et c’est peut-être ce que les habitants disent avoir gagné de plus durable."
+      }
+    ]
   },
   {
     "id": "fr:writing:wx24",
@@ -1768,444 +1804,546 @@
   },
   {
     "id": "fr:writing:x26",
-    "prompt": "Rédigez une synthèse de deux positions opposées sur les pères au foyer et l'évolution des rôles parentaux, en 220 mots.",
-    "topic": "La famille",
+    "prompt": "« Réparer plutôt que remplacer » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Synthèse",
-    "task": "Synthèse",
+    "task": "Synthèse de documents",
     "genre": "Synthèse",
-    "theme": "c1-famille",
-    "word_min": 200,
+    "word_min": 220,
     "word_max": 240,
-    "write_minutes": 75,
+    "write_minutes": 90,
     "checklist": [
-      "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
-      "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
-      "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quelle position défend les pères au foyer ?",
-      "Quelle position critique ce modèle ?",
-      "Quel point commun rapproche les positions sur les pères au foyer ?"
+      "Quel objectif les deux auteurs ont-ils en commun ?",
+      "Quels obstacles à la réparation chacun identifie-t-il ?",
+      "Quelles solutions se complètent ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Le droit de garder ses objets",
+        "text": "Une bouilloire qui ne chauffe plus, un téléphone dont la batterie faiblit, une fermeture éclair bloquée : la réponse est devenue presque automatique. On jette, on commande, on reçoit. Ce réflexe n’est pas né d’un caprice des consommateurs. Il a été soigneusement rendu plus simple que son contraire.\n\nEssayez d’ouvrir certains appareils : les pièces sont collées, les vis d’un modèle inconnu, le mode d’emploi muet. Lorsque la pièce existe, elle coûte parfois presque aussi cher que le produit neuf, sans compter le déplacement et l’attente. Le client qui renonce ne fait alors qu’un calcul raisonnable. On lui reproche ensuite son goût du gaspillage.\n\nOr réparer n’est pas seulement épargner des matières premières et de l’énergie. C’est aussi maintenir des métiers ancrés dans les quartiers, difficiles à déplacer à l’autre bout du monde. C’est permettre à des ménages modestes de conserver plus longtemps un équipement fiable. C’est enfin retrouver une prise sur les choses : celui qui sait pourquoi sa machine est en panne dépend un peu moins de la publicité qui l’invite à en changer.\n\nLes encouragements individuels ne suffiront pas. Tant que la conception du produit condamne la réparation, la bonne volonté se heurte à un mur. Les pouvoirs publics peuvent exiger des pièces disponibles pendant une durée suffisante, des assemblages démontables et une information claire avant l’achat. Ils peuvent aussi alléger le coût du travail des réparateurs, qui affrontent la concurrence d’objets fabriqués à très bas prix.\n\nOn objectera que ces obligations renchériront les produits et freineront l’innovation. L’argument mérite examen, mais il oublie que le prix affiché n’est pas tout : un appareil bon marché racheté trois fois n’est pas une bonne affaire. Quant à l’innovation, concevoir un objet performant qui dure et se soigne est un défi d’ingénieur autrement intéressant que celui de le rendre irréparable.\n\nIl ne s’agit pas de transformer chacun en bricoleur du dimanche. Il s’agit de rétablir une liberté simple : pouvoir garder ce que l’on possède déjà, et confier à quelqu’un de compétent le soin de le faire durer.\n\nLa réparation collective montre d’ailleurs que le désir existe. Dans les ateliers ouverts par des associations, des gens qui se croyaient incapables démontent un grille-pain sous l’œil d’un bénévole. Ils n’en ressortent pas toujours avec un appareil en état de marche, mais souvent avec une idée plus claire de ce qu’ils achètent. Ces lieux révèlent aussi les limites de l’initiative citoyenne : faute de pièces, de plans ou d’accès à certains logiciels, les volontaires les plus habiles abandonnent. Confier la durabilité à la générosité de quelques retraités bricoleurs serait commode pour les fabricants. L’enthousiasme des habitants doit ouvrir la voie à la règle, non la remplacer. Ce que des amateurs ne peuvent obtenir en demandant poliment, la loi peut l’exiger pour tout le monde, au bénéfice aussi des réparateurs professionnels."
+      },
+      {
+        "title": "Document 2 · La réparation, fausse évidence ?",
+        "text": "Il est difficile de se dire contre la réparation. Elle évoque l’atelier chaleureux, le geste patient, la victoire sur le gaspillage. Cette belle image mérite pourtant qu’on la regarde de près, faute de quoi l’on risque de bâtir des règles généreuses et peu efficaces.\n\nTous les objets ne gagnent pas à être prolongés. Certains appareils anciens consomment beaucoup plus que leurs successeurs, et les maintenir en service peut coûter cher à l’usage. Des réparations échouent ou ne tiennent que quelques semaines. Le client a alors payé deux fois, perdu du temps, parfois accumulé des trajets en voiture. La prudence commande de comparer, au cas par cas, au lieu de sacraliser la seconde vie.\n\nIl faut aussi se demander qui peut attendre. Une famille nombreuse privée de lave-linge ne patientera pas trois semaines qu’une pièce arrive. Un travailleur indépendant ne peut pas se passer de son ordinateur. Le discours de la sobriété devient vite pesant lorsqu’il est tenu par ceux qui disposent d’un appareil de rechange et d’un réparateur au coin de la rue. Dans bien des campagnes, il n’y en a plus.\n\nDes exigences de conception trop détaillées peuvent enfin figer les techniques. Imposer que tout soit démontable risque d’alourdir des produits dont les utilisateurs apprécient la finesse ou l’étanchéité. Les petites entreprises supportent mal des obligations de stockage que les grands groupes absorbent sans peine.\n\nFaut-il pour autant laisser faire ? Certainement pas. Une information honnête sur la durée de vie probable permettrait de choisir en connaissance de cause. Des garanties plus longues inciteraient les fabricants à soigner la qualité, en leur laissant trouver les moyens. La formation de techniciens et le prêt d’appareils pendant les travaux lèveraient des obstacles bien réels. L’objectif n’est pas de réparer le plus possible, mais de gaspiller le moins possible. Les deux se recoupent souvent ; les confondre toujours serait une erreur.\n\nLa responsabilité du consommateur ne disparaît pas non plus derrière celle de l’industrie. Combien d’appareils fonctionnent encore lorsqu’on les remplace, parce qu’une couleur a changé ou qu’un modèle plus récent promet quelques secondes de gagnées ? Aucune norme de démontage n’atteint ce renouvellement par envie. Agir sur la publicité, sur les offres qui incitent à changer de téléphone à date fixe, sur le marché de l’occasion pourrait produire davantage d’effets que certaines obligations techniques. Encore faut-il mesurer ces effets plutôt que les supposer. Une politique sérieuse accepterait d’être évaluée, produit par produit, et d’abandonner les mesures qui rassurent sans rien changer. Entre l’indifférence et la règle uniforme, il existe une place pour le discernement, qui est moins spectaculaire mais plus honnête."
+      }
     ]
   },
   {
     "id": "fr:writing:x27",
-    "prompt": "Rédigez un essai argumenté sur la place de l'animal dans la société contemporaine, en confrontant les droits des animaux et les pratiques culturelles.",
-    "topic": "La vie en société",
+    "prompt": "« Réparer plutôt que remplacer » Vous écrivez pour le magazine d’une association de consommateurs. Faut-il obliger les fabricants à rendre leurs produits réparables ? Défendez votre position. (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Essai argumenté",
     "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-vie-societe",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quel droit des animaux défendez-vous ?",
-      "Quelle pratique culturelle conteste ce droit ?",
-      "Quel exemple éclaire ce conflit ?"
+      "Quelle obligation précise envisagez-vous ?",
+      "Quelle objection économique traiter ?",
+      "Quel exemple vécu ou plausible utiliser ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Le droit de garder ses objets",
+        "text": "Une bouilloire qui ne chauffe plus, un téléphone dont la batterie faiblit, une fermeture éclair bloquée : la réponse est devenue presque automatique. On jette, on commande, on reçoit. Ce réflexe n’est pas né d’un caprice des consommateurs. Il a été soigneusement rendu plus simple que son contraire.\n\nEssayez d’ouvrir certains appareils : les pièces sont collées, les vis d’un modèle inconnu, le mode d’emploi muet. Lorsque la pièce existe, elle coûte parfois presque aussi cher que le produit neuf, sans compter le déplacement et l’attente. Le client qui renonce ne fait alors qu’un calcul raisonnable. On lui reproche ensuite son goût du gaspillage.\n\nOr réparer n’est pas seulement épargner des matières premières et de l’énergie. C’est aussi maintenir des métiers ancrés dans les quartiers, difficiles à déplacer à l’autre bout du monde. C’est permettre à des ménages modestes de conserver plus longtemps un équipement fiable. C’est enfin retrouver une prise sur les choses : celui qui sait pourquoi sa machine est en panne dépend un peu moins de la publicité qui l’invite à en changer.\n\nLes encouragements individuels ne suffiront pas. Tant que la conception du produit condamne la réparation, la bonne volonté se heurte à un mur. Les pouvoirs publics peuvent exiger des pièces disponibles pendant une durée suffisante, des assemblages démontables et une information claire avant l’achat. Ils peuvent aussi alléger le coût du travail des réparateurs, qui affrontent la concurrence d’objets fabriqués à très bas prix.\n\nOn objectera que ces obligations renchériront les produits et freineront l’innovation. L’argument mérite examen, mais il oublie que le prix affiché n’est pas tout : un appareil bon marché racheté trois fois n’est pas une bonne affaire. Quant à l’innovation, concevoir un objet performant qui dure et se soigne est un défi d’ingénieur autrement intéressant que celui de le rendre irréparable.\n\nIl ne s’agit pas de transformer chacun en bricoleur du dimanche. Il s’agit de rétablir une liberté simple : pouvoir garder ce que l’on possède déjà, et confier à quelqu’un de compétent le soin de le faire durer.\n\nLa réparation collective montre d’ailleurs que le désir existe. Dans les ateliers ouverts par des associations, des gens qui se croyaient incapables démontent un grille-pain sous l’œil d’un bénévole. Ils n’en ressortent pas toujours avec un appareil en état de marche, mais souvent avec une idée plus claire de ce qu’ils achètent. Ces lieux révèlent aussi les limites de l’initiative citoyenne : faute de pièces, de plans ou d’accès à certains logiciels, les volontaires les plus habiles abandonnent. Confier la durabilité à la générosité de quelques retraités bricoleurs serait commode pour les fabricants. L’enthousiasme des habitants doit ouvrir la voie à la règle, non la remplacer. Ce que des amateurs ne peuvent obtenir en demandant poliment, la loi peut l’exiger pour tout le monde, au bénéfice aussi des réparateurs professionnels."
+      },
+      {
+        "title": "Document 2 · La réparation, fausse évidence ?",
+        "text": "Il est difficile de se dire contre la réparation. Elle évoque l’atelier chaleureux, le geste patient, la victoire sur le gaspillage. Cette belle image mérite pourtant qu’on la regarde de près, faute de quoi l’on risque de bâtir des règles généreuses et peu efficaces.\n\nTous les objets ne gagnent pas à être prolongés. Certains appareils anciens consomment beaucoup plus que leurs successeurs, et les maintenir en service peut coûter cher à l’usage. Des réparations échouent ou ne tiennent que quelques semaines. Le client a alors payé deux fois, perdu du temps, parfois accumulé des trajets en voiture. La prudence commande de comparer, au cas par cas, au lieu de sacraliser la seconde vie.\n\nIl faut aussi se demander qui peut attendre. Une famille nombreuse privée de lave-linge ne patientera pas trois semaines qu’une pièce arrive. Un travailleur indépendant ne peut pas se passer de son ordinateur. Le discours de la sobriété devient vite pesant lorsqu’il est tenu par ceux qui disposent d’un appareil de rechange et d’un réparateur au coin de la rue. Dans bien des campagnes, il n’y en a plus.\n\nDes exigences de conception trop détaillées peuvent enfin figer les techniques. Imposer que tout soit démontable risque d’alourdir des produits dont les utilisateurs apprécient la finesse ou l’étanchéité. Les petites entreprises supportent mal des obligations de stockage que les grands groupes absorbent sans peine.\n\nFaut-il pour autant laisser faire ? Certainement pas. Une information honnête sur la durée de vie probable permettrait de choisir en connaissance de cause. Des garanties plus longues inciteraient les fabricants à soigner la qualité, en leur laissant trouver les moyens. La formation de techniciens et le prêt d’appareils pendant les travaux lèveraient des obstacles bien réels. L’objectif n’est pas de réparer le plus possible, mais de gaspiller le moins possible. Les deux se recoupent souvent ; les confondre toujours serait une erreur.\n\nLa responsabilité du consommateur ne disparaît pas non plus derrière celle de l’industrie. Combien d’appareils fonctionnent encore lorsqu’on les remplace, parce qu’une couleur a changé ou qu’un modèle plus récent promet quelques secondes de gagnées ? Aucune norme de démontage n’atteint ce renouvellement par envie. Agir sur la publicité, sur les offres qui incitent à changer de téléphone à date fixe, sur le marché de l’occasion pourrait produire davantage d’effets que certaines obligations techniques. Encore faut-il mesurer ces effets plutôt que les supposer. Une politique sérieuse accepterait d’être évaluée, produit par produit, et d’abandonner les mesures qui rassurent sans rien changer. Entre l’indifférence et la règle uniforme, il existe une place pour le discernement, qui est moins spectaculaire mais plus honnête."
+      }
     ]
   },
   {
     "id": "fr:writing:x28",
-    "prompt": "La suppression des notes à l'école primaire fait débat. Rédigez un essai argumenté qui pèse les bénéfices et les risques.",
-    "topic": "L'école",
+    "prompt": "« Travailler à distance, habiter ailleurs » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Production écrite · Essai argumenté",
-    "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-ecole",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "part": "Production écrite · Synthèse",
+    "task": "Synthèse de documents",
+    "genre": "Synthèse",
+    "word_min": 220,
+    "word_max": 240,
+    "write_minutes": 90,
     "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quel bénéfice la suppression des notes apporte-t-elle ?",
-      "Quel risque la suppression des notes fait-elle courir ?",
-      "Quel critère permettrait de juger cette réforme ?"
+      "Quels bénéfices et quels risques apparaissent ?",
+      "Quelles conditions les deux documents posent-ils ?",
+      "Quelles actions des communes sont citées ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · La revanche des villes moyennes ?",
+        "text": "Pendant des décennies, le trajet de beaucoup de carrières a été le même : grandir dans une ville de taille modeste, partir étudier, puis rester dans une métropole parce que les emplois s’y trouvaient. Le travail à distance a fissuré cette évidence. Des salariés qui ne se rendent au bureau qu’une partie de la semaine s’installent à une heure ou deux de train, là où le mètre carré permet d’avoir un bureau et parfois un jardin.\n\nPour les communes d’accueil, l’occasion est réelle. Une classe menacée de fermeture retrouve des élèves, un café reste ouvert en journée, une maison vide se rénove. Les nouveaux venus apportent des revenus, mais aussi des compétences et des envies : ils créent une association, réclament une bibliothèque mieux ouverte, s’intéressent au conseil municipal. Des territoires que l’on décrivait comme condamnés découvrent qu’ils peuvent attirer.\n\nCe mouvement soulage également les métropoles. Moins de déplacements aux heures de pointe, moins de pression sur certains logements, une vie professionnelle qui ne dévore plus entièrement la géographie intime. On peut suivre son métier sans s’éloigner d’un parent âgé, ou rejoindre son conjoint sans démissionner.\n\nRien de tout cela n’est automatique. Une connexion fiable, des trains réguliers, un médecin disponible et des places en crèche conditionnent l’installation durable. Une ville qui se contente d’une campagne publicitaire verra repartir ceux qu’elle a séduits dès le premier hiver. Il lui faut aussi des lieux de travail partagés, afin que la maison ne devienne pas une cellule.\n\nLa chance à saisir est néanmoins considérable. Pour la première fois depuis longtemps, habiter loin d’un grand centre ne signifie plus nécessairement renoncer à certaines professions. Il appartient aux élus de transformer des arrivées dispersées en vie commune, en investissant dans des services qui profiteront à tous, et pas seulement à ceux qui viennent d’ailleurs avec leur ordinateur.\n\nL’expérience montre enfin que l’arrivée réussie se prépare avec ceux qui sont déjà là. Certaines communes proposent aux nouveaux habitants de rencontrer des parrains locaux, ouvrent les tiers-lieux aux artisans et aux demandeurs d’emploi, organisent des formations au numérique accessibles à tous. Le télétravail cesse alors d’être le privilège d’un petit groupe pour devenir l’occasion de renouveler les équipements. Des employeurs locaux peuvent aussi y trouver des savoir-faire qui leur manquaient, et le conjoint d’un salarié à distance chercher un poste sur place. Personne ne prétend que ces dispositifs suppriment les tensions. Ils permettent du moins qu’elles se discutent entre voisins plutôt qu’entre étrangers, et qu’une population de passage devienne peu à peu une population engagée, qui vote, inscrit ses enfants à l’école et reste."
+      },
+      {
+        "title": "Document 2 · Les nouveaux voisins et les anciens",
+        "text": "On célèbre volontiers le cadre qui quitte la grande ville pour retrouver le sens des saisons. Son récit est agréable à lire. Celui de l’aide-soignante qui cherchait depuis des mois un logement dans la même commune l’est moins, et il est rarement publié.\n\nLe travail à distance n’est offert qu’à une partie de la population active. Ceux qui soignent, livrent, nettoient, enseignent ou fabriquent doivent être sur place. Lorsque des ménages disposant de salaires calculés pour la métropole arrivent sur un marché local étroit, les prix suivent. Les jeunes du pays découvrent que la maison qu’ils espéraient acheter leur échappe, et s’éloignent à leur tour. La ville moyenne rajeunit sur les photographies tout en repoussant une partie de ses enfants.\n\nL’apport économique lui-même doit être nuancé. Une personne qui travaille chez elle pour une entreprise lointaine, commande ses courses en ligne et retourne au siège chaque semaine peut vivre quelque part sans vraiment y participer. Certains quartiers deviennent des dortoirs d’un genre nouveau, animés quelques jours et silencieux les autres. Quant aux trains pris d’assaut, ils rappellent que la distance choisie par les uns encombre aussi le quotidien des autres.\n\nFaut-il souhaiter que chacun reste à sa place ? Évidemment non. Les migrations ont toujours transformé les villes, souvent pour le meilleur. Mais l’attractivité n’est pas une politique sociale. Si elle n’est accompagnée d’aucune protection, elle déplace les inégalités au lieu de les réduire.\n\nLes municipalités disposent de leviers : réserver une part des constructions à des loyers abordables, rénover les logements vacants, surveiller la transformation des habitations en locations de passage, financer des services utiles à tous les horaires. Elles peuvent surtout cesser de s’adresser aux nouveaux arrivants comme à des sauveurs. Une commune ne renaît pas parce qu’on l’a choisie ; elle tient lorsque ceux qui y vivaient déjà peuvent encore s’y projeter.\n\nLes employeurs, curieusement absents du débat, portent aussi une part de responsabilité. Ils peuvent autoriser le travail à distance puis le reprendre au gré d’un changement de direction. La famille qui a vendu son appartement et acheté loin se retrouve alors prise entre un emprunt et une obligation de présence. La commune qui avait ouvert une classe en comptant sur ces arrivées n’est pas mieux protégée. Bâtir un projet territorial sur une pratique aussi réversible exige de la prudence. Des engagements écrits, des délais de prévenance et une concertation avec les collectivités les plus concernées limiteraient les mauvaises surprises. Ce serait reconnaître qu’une décision prise au siège d’une entreprise peut avoir des conséquences sur la boulangerie d’un bourg qu’aucun de ses dirigeants n’a jamais visité."
+      }
     ]
   },
   {
     "id": "fr:writing:x29",
-    "prompt": "Le bien-être au travail est devenu un argument de recrutement. Analysez cette évolution et ses limites dans un essai argumenté.",
-    "topic": "Le monde du travail",
+    "prompt": "« Travailler à distance, habiter ailleurs » Vous êtes membre d’un comité local. Écrivez au maire d’une ville moyenne qui veut lancer une campagne pour attirer des télétravailleurs. (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Essai argumenté",
     "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-travail",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quel exemple de bien-être au travail analysez-vous ?",
-      "Quelle limite du bien-être comme argument de recrutement voyez-vous ?",
-      "Quel contraste avec une autre époque éclaire cette évolution ?"
+      "Soutenez-vous la campagne, et à quelles conditions ?",
+      "Comment protéger les habitants actuels ?",
+      "Quel registre convient à une lettre au maire ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · La revanche des villes moyennes ?",
+        "text": "Pendant des décennies, le trajet de beaucoup de carrières a été le même : grandir dans une ville de taille modeste, partir étudier, puis rester dans une métropole parce que les emplois s’y trouvaient. Le travail à distance a fissuré cette évidence. Des salariés qui ne se rendent au bureau qu’une partie de la semaine s’installent à une heure ou deux de train, là où le mètre carré permet d’avoir un bureau et parfois un jardin.\n\nPour les communes d’accueil, l’occasion est réelle. Une classe menacée de fermeture retrouve des élèves, un café reste ouvert en journée, une maison vide se rénove. Les nouveaux venus apportent des revenus, mais aussi des compétences et des envies : ils créent une association, réclament une bibliothèque mieux ouverte, s’intéressent au conseil municipal. Des territoires que l’on décrivait comme condamnés découvrent qu’ils peuvent attirer.\n\nCe mouvement soulage également les métropoles. Moins de déplacements aux heures de pointe, moins de pression sur certains logements, une vie professionnelle qui ne dévore plus entièrement la géographie intime. On peut suivre son métier sans s’éloigner d’un parent âgé, ou rejoindre son conjoint sans démissionner.\n\nRien de tout cela n’est automatique. Une connexion fiable, des trains réguliers, un médecin disponible et des places en crèche conditionnent l’installation durable. Une ville qui se contente d’une campagne publicitaire verra repartir ceux qu’elle a séduits dès le premier hiver. Il lui faut aussi des lieux de travail partagés, afin que la maison ne devienne pas une cellule.\n\nLa chance à saisir est néanmoins considérable. Pour la première fois depuis longtemps, habiter loin d’un grand centre ne signifie plus nécessairement renoncer à certaines professions. Il appartient aux élus de transformer des arrivées dispersées en vie commune, en investissant dans des services qui profiteront à tous, et pas seulement à ceux qui viennent d’ailleurs avec leur ordinateur.\n\nL’expérience montre enfin que l’arrivée réussie se prépare avec ceux qui sont déjà là. Certaines communes proposent aux nouveaux habitants de rencontrer des parrains locaux, ouvrent les tiers-lieux aux artisans et aux demandeurs d’emploi, organisent des formations au numérique accessibles à tous. Le télétravail cesse alors d’être le privilège d’un petit groupe pour devenir l’occasion de renouveler les équipements. Des employeurs locaux peuvent aussi y trouver des savoir-faire qui leur manquaient, et le conjoint d’un salarié à distance chercher un poste sur place. Personne ne prétend que ces dispositifs suppriment les tensions. Ils permettent du moins qu’elles se discutent entre voisins plutôt qu’entre étrangers, et qu’une population de passage devienne peu à peu une population engagée, qui vote, inscrit ses enfants à l’école et reste."
+      },
+      {
+        "title": "Document 2 · Les nouveaux voisins et les anciens",
+        "text": "On célèbre volontiers le cadre qui quitte la grande ville pour retrouver le sens des saisons. Son récit est agréable à lire. Celui de l’aide-soignante qui cherchait depuis des mois un logement dans la même commune l’est moins, et il est rarement publié.\n\nLe travail à distance n’est offert qu’à une partie de la population active. Ceux qui soignent, livrent, nettoient, enseignent ou fabriquent doivent être sur place. Lorsque des ménages disposant de salaires calculés pour la métropole arrivent sur un marché local étroit, les prix suivent. Les jeunes du pays découvrent que la maison qu’ils espéraient acheter leur échappe, et s’éloignent à leur tour. La ville moyenne rajeunit sur les photographies tout en repoussant une partie de ses enfants.\n\nL’apport économique lui-même doit être nuancé. Une personne qui travaille chez elle pour une entreprise lointaine, commande ses courses en ligne et retourne au siège chaque semaine peut vivre quelque part sans vraiment y participer. Certains quartiers deviennent des dortoirs d’un genre nouveau, animés quelques jours et silencieux les autres. Quant aux trains pris d’assaut, ils rappellent que la distance choisie par les uns encombre aussi le quotidien des autres.\n\nFaut-il souhaiter que chacun reste à sa place ? Évidemment non. Les migrations ont toujours transformé les villes, souvent pour le meilleur. Mais l’attractivité n’est pas une politique sociale. Si elle n’est accompagnée d’aucune protection, elle déplace les inégalités au lieu de les réduire.\n\nLes municipalités disposent de leviers : réserver une part des constructions à des loyers abordables, rénover les logements vacants, surveiller la transformation des habitations en locations de passage, financer des services utiles à tous les horaires. Elles peuvent surtout cesser de s’adresser aux nouveaux arrivants comme à des sauveurs. Une commune ne renaît pas parce qu’on l’a choisie ; elle tient lorsque ceux qui y vivaient déjà peuvent encore s’y projeter.\n\nLes employeurs, curieusement absents du débat, portent aussi une part de responsabilité. Ils peuvent autoriser le travail à distance puis le reprendre au gré d’un changement de direction. La famille qui a vendu son appartement et acheté loin se retrouve alors prise entre un emprunt et une obligation de présence. La commune qui avait ouvert une classe en comptant sur ces arrivées n’est pas mieux protégée. Bâtir un projet territorial sur une pratique aussi réversible exige de la prudence. Des engagements écrits, des délais de prévenance et une concertation avec les collectivités les plus concernées limiteraient les mauvaises surprises. Ce serait reconnaître qu’une décision prise au siège d’une entreprise peut avoir des conséquences sur la boulangerie d’un bourg qu’aucun de ses dirigeants n’a jamais visité."
+      }
     ]
   },
   {
     "id": "fr:writing:x30",
-    "prompt": "Les caméras de surveillance se multiplient dans les villes. Rédigez une synthèse des arguments pour et contre au nom de la sécurité et des libertés.",
-    "topic": "L'urbanisme",
+    "prompt": "« La santé mentale est-elle l’affaire de l’employeur ? » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Synthèse",
-    "task": "Synthèse",
+    "task": "Synthèse de documents",
     "genre": "Synthèse",
-    "theme": "c1-urbanisme",
-    "word_min": 200,
+    "word_min": 220,
     "word_max": 240,
-    "write_minutes": 75,
+    "write_minutes": 90,
     "checklist": [
-      "J'ai présenté les arguments des deux côtés.",
-      "Je les ai comparés au lieu de les résumer l'un après l'autre.",
-      "J'ai reformulé avec mes propres termes et respecté le nombre de mots."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quel argument pour les caméras de surveillance retenez-vous ?",
-      "Quel argument contre retenez-vous ?",
-      "Quel critère permettrait d’arbitrer entre sécurité et libertés ?"
+      "Quels constats les documents partagent-ils sur les causes ?",
+      "Comment traitent-ils la confidentialité ?",
+      "Quelle critique le second adresse-t-il aux programmes individuels ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Parler ne suffit pas, mais se taire coûte",
+        "text": "Il y a peu, avouer au travail que l’on traversait une période d’anxiété revenait à compromettre sa réputation. La parole s’est déliée, et l’on aurait tort de sous-estimer ce progrès. Des entreprises forment leurs responsables à repérer les signes d’épuisement, proposent des consultations confidentielles, acceptent des aménagements temporaires. Des personnes qui auraient disparu dans un long arrêt parviennent ainsi à rester en lien avec leur équipe.\n\nCertains jugent que l’employeur n’a pas à se mêler de l’intimité. La frontière existe et doit être défendue : nul n’est tenu de livrer un diagnostic à son supérieur. Mais le travail n’est pas un décor neutre devant lequel chacun apporterait des difficultés venues d’ailleurs. L’intensité des tâches, l’imprévisibilité des horaires, l’absence de reconnaissance ou les humiliations répétées abîment. Une organisation qui produit une partie du mal ne peut prétendre qu’il relève uniquement de la vie privée.\n\nAgir suppose d’aller au-delà des affiches. Un responsable doit savoir écouter sans jouer au psychologue, puis orienter vers les bonnes personnes. Il faut garantir que la demande d’aide ne figurera dans aucune évaluation. Surtout, les signaux individuels doivent conduire à interroger le collectif : pourquoi plusieurs membres d’un même service dorment-ils mal ? Quels objectifs sont intenables ? Qui remplace les absents ?\n\nL’intérêt de l’entreprise rejoint ici celui des salariés, puisque l’épuisement entraîne erreurs, départs et conflits. Il serait toutefois dangereux de ne défendre la santé qu’au nom de la performance. Une personne ne mérite pas d’être protégée parce qu’elle redeviendra plus productive. Elle le mérite parce que personne ne devrait perdre la santé en gagnant sa vie.\n\nLa démarche demande de la constance. Elle expose la direction à entendre que certaines décisions, prises en son nom, sont en cause. C’est précisément à ce moment que l’on distingue l’engagement de la communication.\n\nLes petites structures objecteront qu’elles n’ont ni service spécialisé ni budget. Elles disposent pourtant d’atouts : la proximité permet de remarquer un changement, d’ajuster un horaire, de redistribuer un dossier sans procédure interminable. Encore faut-il que le dirigeant, souvent épuisé lui-même, soit accompagné. Des services mutualisés entre plusieurs entreprises et la médecine du travail peuvent offrir un appui. La prévention ne se réduit pas à une dépense réservée aux grands groupes. Elle commence par des habitudes modestes : demander après un projet ce qui a été trop lourd, respecter les congés, ne pas féliciter publiquement celui qui répond à minuit. Ces gestes ne soignent pas une dépression, et il serait dangereux de le croire. Ils peuvent toutefois éviter qu’une fatigue passagère s’installe parce que tout le monde la trouvait normale."
+      },
+      {
+        "title": "Document 2 · Le bien-être, ou l’art de déplacer le problème",
+        "text": "La salle de sieste, l’atelier de respiration, l’application de méditation offerte à tous : rarement le monde du travail aura tant parlé de sérénité. Comment s’en plaindre ? Ces initiatives soulagent quelques personnes et ne font, en apparence, de mal à personne. Leur succès a pourtant de quoi inquiéter.\n\nEn proposant à chacun d’apprendre à gérer son stress, on suggère que la difficulté tient à la manière de le gérer. Le salarié surchargé est invité à mieux respirer plutôt qu’à contester la charge. S’il continue d’aller mal, n’est-ce pas qu’il a négligé les outils mis à sa disposition ? La sollicitude devient ainsi une façon élégante de renvoyer la responsabilité vers l’individu.\n\nL’intérêt nouveau pour la vie intérieure comporte un autre risque : celui d’une surveillance bienveillante. Questionnaires sur l’humeur, entretiens où l’on est prié de se confier, encouragements à montrer sa vulnérabilité : tous n’ont pas envie de partager leurs fragilités avec ceux qui décideront de leur avancement. Le droit de dire « cela ne vous regarde pas » fait aussi partie de la santé.\n\nIl ne s’ensuit pas que l’employeur doive détourner les yeux. Son devoir est au contraire plus exigeant que ce qu’offrent les programmes à la mode. Des effectifs suffisants, des horaires que l’on peut anticiper, des objectifs négociés, une marge de décision sur la façon de travailler, des recours contre les comportements abusifs : voilà ce qui protège. C’est moins photogénique qu’un cours de yoga et beaucoup plus coûteux, car cela touche à l’organisation et au pouvoir.\n\nLes soins doivent rester accessibles, de préférence auprès de professionnels indépendants. Mais aucune consultation ne corrigera un planning impossible. Avant de demander aux salariés d’être plus résistants, on pourrait se demander à quoi on les oblige à résister. Une entreprise sérieuse commence par là, quitte à renoncer à l’affiche qui proclame combien elle prend soin d’eux.\n\nOn reconnaît les démarches sincères à ce qu’elles acceptent de mesurer. Combien de postes restent vacants ? Combien de réunions débordent sur la pause, combien de messages partent le dimanche, combien de personnes quittent le même service ? Ces chiffres-là dérangent davantage qu’un sondage de satisfaction, parce qu’ils désignent des décisions. Ils devraient être discutés avec les représentants du personnel et suivis d’actes datés. À défaut, chaque nouvelle enquête nourrit la lassitude : on a répondu, rien n’a changé, on ne répondra plus. La parole que l’on prétendait libérer se referme alors, avec le sentiment supplémentaire d’avoir été utilisée. Écouter n’a de valeur que si celui qui écoute est prêt à modifier quelque chose, y compris ce qui contribuait jusque-là à ses propres résultats."
+      }
     ]
   },
   {
     "id": "fr:writing:x31",
-    "prompt": "La crise de l'eau est souvent présentée comme un problème de demain. Rédigez un essai argumenté sur les responsabilités actuelles.",
-    "topic": "L'environnement",
+    "prompt": "« La santé mentale est-elle l’affaire de l’employeur ? » En tant que représentant ou représentante du personnel, rédigez une note à la direction, qui propose d’offrir à tous une application de méditation. (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Essai argumenté",
     "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-environnement",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quelle responsabilité actuelle face à l’eau décrivez-vous ?",
-      "Quelle objection affaiblit votre position sur l’eau ?",
-      "Quel exemple actuel rend votre argument plus concret ?"
+      "Acceptez-vous l’application, seule ou avec des conditions ?",
+      "Quelles causes d’organisation viser ?",
+      "Comment rester ferme et constructif ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Parler ne suffit pas, mais se taire coûte",
+        "text": "Il y a peu, avouer au travail que l’on traversait une période d’anxiété revenait à compromettre sa réputation. La parole s’est déliée, et l’on aurait tort de sous-estimer ce progrès. Des entreprises forment leurs responsables à repérer les signes d’épuisement, proposent des consultations confidentielles, acceptent des aménagements temporaires. Des personnes qui auraient disparu dans un long arrêt parviennent ainsi à rester en lien avec leur équipe.\n\nCertains jugent que l’employeur n’a pas à se mêler de l’intimité. La frontière existe et doit être défendue : nul n’est tenu de livrer un diagnostic à son supérieur. Mais le travail n’est pas un décor neutre devant lequel chacun apporterait des difficultés venues d’ailleurs. L’intensité des tâches, l’imprévisibilité des horaires, l’absence de reconnaissance ou les humiliations répétées abîment. Une organisation qui produit une partie du mal ne peut prétendre qu’il relève uniquement de la vie privée.\n\nAgir suppose d’aller au-delà des affiches. Un responsable doit savoir écouter sans jouer au psychologue, puis orienter vers les bonnes personnes. Il faut garantir que la demande d’aide ne figurera dans aucune évaluation. Surtout, les signaux individuels doivent conduire à interroger le collectif : pourquoi plusieurs membres d’un même service dorment-ils mal ? Quels objectifs sont intenables ? Qui remplace les absents ?\n\nL’intérêt de l’entreprise rejoint ici celui des salariés, puisque l’épuisement entraîne erreurs, départs et conflits. Il serait toutefois dangereux de ne défendre la santé qu’au nom de la performance. Une personne ne mérite pas d’être protégée parce qu’elle redeviendra plus productive. Elle le mérite parce que personne ne devrait perdre la santé en gagnant sa vie.\n\nLa démarche demande de la constance. Elle expose la direction à entendre que certaines décisions, prises en son nom, sont en cause. C’est précisément à ce moment que l’on distingue l’engagement de la communication.\n\nLes petites structures objecteront qu’elles n’ont ni service spécialisé ni budget. Elles disposent pourtant d’atouts : la proximité permet de remarquer un changement, d’ajuster un horaire, de redistribuer un dossier sans procédure interminable. Encore faut-il que le dirigeant, souvent épuisé lui-même, soit accompagné. Des services mutualisés entre plusieurs entreprises et la médecine du travail peuvent offrir un appui. La prévention ne se réduit pas à une dépense réservée aux grands groupes. Elle commence par des habitudes modestes : demander après un projet ce qui a été trop lourd, respecter les congés, ne pas féliciter publiquement celui qui répond à minuit. Ces gestes ne soignent pas une dépression, et il serait dangereux de le croire. Ils peuvent toutefois éviter qu’une fatigue passagère s’installe parce que tout le monde la trouvait normale."
+      },
+      {
+        "title": "Document 2 · Le bien-être, ou l’art de déplacer le problème",
+        "text": "La salle de sieste, l’atelier de respiration, l’application de méditation offerte à tous : rarement le monde du travail aura tant parlé de sérénité. Comment s’en plaindre ? Ces initiatives soulagent quelques personnes et ne font, en apparence, de mal à personne. Leur succès a pourtant de quoi inquiéter.\n\nEn proposant à chacun d’apprendre à gérer son stress, on suggère que la difficulté tient à la manière de le gérer. Le salarié surchargé est invité à mieux respirer plutôt qu’à contester la charge. S’il continue d’aller mal, n’est-ce pas qu’il a négligé les outils mis à sa disposition ? La sollicitude devient ainsi une façon élégante de renvoyer la responsabilité vers l’individu.\n\nL’intérêt nouveau pour la vie intérieure comporte un autre risque : celui d’une surveillance bienveillante. Questionnaires sur l’humeur, entretiens où l’on est prié de se confier, encouragements à montrer sa vulnérabilité : tous n’ont pas envie de partager leurs fragilités avec ceux qui décideront de leur avancement. Le droit de dire « cela ne vous regarde pas » fait aussi partie de la santé.\n\nIl ne s’ensuit pas que l’employeur doive détourner les yeux. Son devoir est au contraire plus exigeant que ce qu’offrent les programmes à la mode. Des effectifs suffisants, des horaires que l’on peut anticiper, des objectifs négociés, une marge de décision sur la façon de travailler, des recours contre les comportements abusifs : voilà ce qui protège. C’est moins photogénique qu’un cours de yoga et beaucoup plus coûteux, car cela touche à l’organisation et au pouvoir.\n\nLes soins doivent rester accessibles, de préférence auprès de professionnels indépendants. Mais aucune consultation ne corrigera un planning impossible. Avant de demander aux salariés d’être plus résistants, on pourrait se demander à quoi on les oblige à résister. Une entreprise sérieuse commence par là, quitte à renoncer à l’affiche qui proclame combien elle prend soin d’eux.\n\nOn reconnaît les démarches sincères à ce qu’elles acceptent de mesurer. Combien de postes restent vacants ? Combien de réunions débordent sur la pause, combien de messages partent le dimanche, combien de personnes quittent le même service ? Ces chiffres-là dérangent davantage qu’un sondage de satisfaction, parce qu’ils désignent des décisions. Ils devraient être discutés avec les représentants du personnel et suivis d’actes datés. À défaut, chaque nouvelle enquête nourrit la lassitude : on a répondu, rien n’a changé, on ne répondra plus. La parole que l’on prétendait libérer se referme alors, avec le sentiment supplémentaire d’avoir été utilisée. Écouter n’a de valeur que si celui qui écoute est prêt à modifier quelque chose, y compris ce qui contribuait jusque-là à ses propres résultats."
+      }
     ]
   },
   {
     "id": "fr:writing:x32",
-    "prompt": "Rédigez une synthèse de deux positions opposées sur la protection des données personnelles à l'ère du métavers.",
-    "topic": "Le numérique",
+    "prompt": "« Le tourisme et la vie des habitants » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Synthèse",
-    "task": "Synthèse",
+    "task": "Synthèse de documents",
     "genre": "Synthèse",
-    "theme": "c1-numerique",
-    "word_min": 200,
+    "word_min": 220,
     "word_max": 240,
-    "write_minutes": 75,
+    "write_minutes": 90,
     "checklist": [
-      "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
-      "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
-      "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quelle position défend la protection des données dans le métavers ?",
-      "Quelle position la critique ?",
-      "Quel critère permettrait de juger ces positions ?"
+      "À qui le tourisme profite-t-il selon chaque auteur ?",
+      "Quelles solutions se rejoignent, lesquelles s’opposent ?",
+      "Comment présenter la question de l’accès des plus modestes ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Des visiteurs, pas des envahisseurs",
+        "text": "Chaque été, le même récit revient : des ruelles saturées, des valises qui claquent à l’aube, des habitants excédés. Le touriste est devenu le personnage qu’il est permis de détester, surtout lorsqu’il s’agit d’un autre. Car nous le sommes presque tous à un moment de l’année. Avant de dresser des barrières, il serait utile de se souvenir de ce que le voyage apporte.\n\nDans bien des régions, l’accueil des visiteurs fait vivre des familles entières : hôteliers, guides, artisans, maraîchers, chauffeurs. Des monuments sont restaurés parce que des billets sont vendus. Des festivals existent parce qu’un public vient de loin les remplir. Une petite ligne de train, une liaison en bateau, un restaurant ouvert hors saison profitent aussi à ceux qui habitent sur place. La culture locale n’est pas nécessairement abîmée par le regard extérieur ; elle y puise parfois la fierté et les moyens de se transmettre.\n\nIl est vrai que la concentration pose problème. Quelques sites reçoivent en quelques semaines une foule qu’ils ne peuvent absorber, tandis que des territoires voisins attendent. La réponse ne consiste pas à décourager le voyage, mais à mieux le répartir : étaler les vacances, soigner les transports vers l’arrière-pays, réserver les accès aux lieux fragiles, raconter d’autres histoires que celles des dix mêmes photographies.\n\nLes restrictions brutales ont un défaut souvent ignoré : elles trient. Une taxe élevée ou une réservation compliquée n’arrête guère les voyageurs aisés. Elle renvoie chez eux les étudiants, les familles modestes, ceux qui économisent toute l’année pour voir la mer. Préserver un lieu en le réservant à ceux qui peuvent payer n’a rien d’un progrès.\n\nUne destination a évidemment le droit de poser des règles, et le visiteur le devoir de les respecter. On ne traverse pas un village comme un parc d’attractions. Mais l’hospitalité est une relation, pas une nuisance à réduire. Elle demande des investissements, de la discipline et un partage équitable des recettes. Lorsque les habitants voient ce que la saison finance chez eux, l’école, la voirie, la salle commune, la rencontre redevient possible.\n\nEncore faut-il associer les résidents aux décisions avant que l’exaspération ne s’installe. Une commission où siègent commerçants, locataires, associations et responsables des sites peut suivre la fréquentation, signaler les points de tension et proposer des essais limités dans le temps. On découvre souvent qu’un sens de visite, des toilettes publiques, un arrêt de car déplacé ou des livraisons mieux organisées résolvent des conflits que les grands discours entretenaient. Rien de cela ne suppose de désigner un ennemi. Le visiteur informé de ce qui se vit derrière les façades se conduit généralement mieux que celui à qui l’on signifie seulement qu’il dérange."
+      },
+      {
+        "title": "Document 2 · Quand la ville cesse d’être habitée",
+        "text": "On nous dit que le tourisme fait vivre. Encore faudrait-il préciser qui. Dans certains centres anciens, la boulangerie a cédé la place au marchand de souvenirs, l’appartement familial à la location de trois nuits, le banc public à la terrasse payante. Les chiffres de fréquentation montent, et ceux qui donnaient au quartier son caractère s’en vont.\n\nLes bénéfices sont réels mais mal distribués. Le propriétaire de plusieurs logements, la chaîne hôtelière ou la plateforme en tirent souvent davantage que la serveuse saisonnière, qui ne trouve plus où dormir près de son travail. La collectivité, elle, ramasse les déchets, entretient les réseaux, renforce la sécurité pour une population multipliée pendant quelques mois. Quant aux emplois créés, beaucoup sont précaires, concentrés sur une courte période, et détournent parfois des jeunes de métiers plus durables.\n\nLa répartition des flux, présentée comme le remède, mérite la méfiance. Envoyer des visiteurs vers des lieux encore tranquilles, c’est quelquefois exporter le problème. Les campagnes publicitaires qui vantent un « trésor caché » savent le détruire avec une efficacité remarquable. Une nature fragile ne gagne rien à être découverte par tous.\n\nJe ne propose pas d’interdire le voyage, bien que je doute qu’un week-end lointain en avion soit un droit intouchable. Je propose de renverser la priorité. Une ville est d’abord un lieu où l’on habite. Les capacités d’accueil devraient être fixées à partir de ce que l’eau, le logement, les transports et les habitants peuvent supporter, puis débattues publiquement. Les locations de courte durée peuvent être plafonnées, les arrivées des grands navires limitées, les recettes affectées à des logements permanents.\n\nL’argument selon lequel ces mesures pénaliseraient les plus modestes est sérieux. Il invite à choisir des quotas et des réservations gratuites plutôt que la seule sélection par le prix. Il n’autorise pas à sacrifier les résidents modestes au nom des visiteurs modestes. Le droit de découvrir un lieu ne peut aller jusqu’à empêcher d’y vivre. Sans habitants, il ne restera bientôt à visiter qu’un décor bien entretenu.\n\nLes opposants à toute limite invoquent volontiers la liberté du commerce. Mais cette liberté s’exerce dans des rues, sur des réseaux et auprès de services financés par tous. Lorsqu’une activité transforme à ce point les conditions de vie, la collectivité est fondée à intervenir. Elle le fait déjà pour le bruit, les terrasses ou les constructions. Attendre que le marché se corrige de lui-même revient à attendre le départ des derniers habitants : il y aura alors moins de plaintes, en effet, et plus personne à protéger."
+      }
     ]
   },
   {
     "id": "fr:writing:x33",
-    "prompt": "La sobriété numérique est-elle une contrainte ou une opportunité pour les entreprises ? Rédigez un essai argumenté.",
-    "topic": "La consommation",
+    "prompt": "« Le tourisme et la vie des habitants » Vous habitez une commune très touristique. Rédigez une tribune pour le journal local : faut-il limiter le nombre de visiteurs ? (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Essai argumenté",
     "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-consommation",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quel exemple de sobriété numérique renforce votre thèse ?",
-      "Quelle objection affaiblit votre position sur la sobriété ?",
-      "Quelle conséquence de la sobriété faut-il nuancer ?"
+      "Quelle limite proposez-vous, ou refusez-vous ?",
+      "Comment concilier emploi et logement ?",
+      "Quelle formule frappante conviendrait à une tribune ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Des visiteurs, pas des envahisseurs",
+        "text": "Chaque été, le même récit revient : des ruelles saturées, des valises qui claquent à l’aube, des habitants excédés. Le touriste est devenu le personnage qu’il est permis de détester, surtout lorsqu’il s’agit d’un autre. Car nous le sommes presque tous à un moment de l’année. Avant de dresser des barrières, il serait utile de se souvenir de ce que le voyage apporte.\n\nDans bien des régions, l’accueil des visiteurs fait vivre des familles entières : hôteliers, guides, artisans, maraîchers, chauffeurs. Des monuments sont restaurés parce que des billets sont vendus. Des festivals existent parce qu’un public vient de loin les remplir. Une petite ligne de train, une liaison en bateau, un restaurant ouvert hors saison profitent aussi à ceux qui habitent sur place. La culture locale n’est pas nécessairement abîmée par le regard extérieur ; elle y puise parfois la fierté et les moyens de se transmettre.\n\nIl est vrai que la concentration pose problème. Quelques sites reçoivent en quelques semaines une foule qu’ils ne peuvent absorber, tandis que des territoires voisins attendent. La réponse ne consiste pas à décourager le voyage, mais à mieux le répartir : étaler les vacances, soigner les transports vers l’arrière-pays, réserver les accès aux lieux fragiles, raconter d’autres histoires que celles des dix mêmes photographies.\n\nLes restrictions brutales ont un défaut souvent ignoré : elles trient. Une taxe élevée ou une réservation compliquée n’arrête guère les voyageurs aisés. Elle renvoie chez eux les étudiants, les familles modestes, ceux qui économisent toute l’année pour voir la mer. Préserver un lieu en le réservant à ceux qui peuvent payer n’a rien d’un progrès.\n\nUne destination a évidemment le droit de poser des règles, et le visiteur le devoir de les respecter. On ne traverse pas un village comme un parc d’attractions. Mais l’hospitalité est une relation, pas une nuisance à réduire. Elle demande des investissements, de la discipline et un partage équitable des recettes. Lorsque les habitants voient ce que la saison finance chez eux, l’école, la voirie, la salle commune, la rencontre redevient possible.\n\nEncore faut-il associer les résidents aux décisions avant que l’exaspération ne s’installe. Une commission où siègent commerçants, locataires, associations et responsables des sites peut suivre la fréquentation, signaler les points de tension et proposer des essais limités dans le temps. On découvre souvent qu’un sens de visite, des toilettes publiques, un arrêt de car déplacé ou des livraisons mieux organisées résolvent des conflits que les grands discours entretenaient. Rien de cela ne suppose de désigner un ennemi. Le visiteur informé de ce qui se vit derrière les façades se conduit généralement mieux que celui à qui l’on signifie seulement qu’il dérange."
+      },
+      {
+        "title": "Document 2 · Quand la ville cesse d’être habitée",
+        "text": "On nous dit que le tourisme fait vivre. Encore faudrait-il préciser qui. Dans certains centres anciens, la boulangerie a cédé la place au marchand de souvenirs, l’appartement familial à la location de trois nuits, le banc public à la terrasse payante. Les chiffres de fréquentation montent, et ceux qui donnaient au quartier son caractère s’en vont.\n\nLes bénéfices sont réels mais mal distribués. Le propriétaire de plusieurs logements, la chaîne hôtelière ou la plateforme en tirent souvent davantage que la serveuse saisonnière, qui ne trouve plus où dormir près de son travail. La collectivité, elle, ramasse les déchets, entretient les réseaux, renforce la sécurité pour une population multipliée pendant quelques mois. Quant aux emplois créés, beaucoup sont précaires, concentrés sur une courte période, et détournent parfois des jeunes de métiers plus durables.\n\nLa répartition des flux, présentée comme le remède, mérite la méfiance. Envoyer des visiteurs vers des lieux encore tranquilles, c’est quelquefois exporter le problème. Les campagnes publicitaires qui vantent un « trésor caché » savent le détruire avec une efficacité remarquable. Une nature fragile ne gagne rien à être découverte par tous.\n\nJe ne propose pas d’interdire le voyage, bien que je doute qu’un week-end lointain en avion soit un droit intouchable. Je propose de renverser la priorité. Une ville est d’abord un lieu où l’on habite. Les capacités d’accueil devraient être fixées à partir de ce que l’eau, le logement, les transports et les habitants peuvent supporter, puis débattues publiquement. Les locations de courte durée peuvent être plafonnées, les arrivées des grands navires limitées, les recettes affectées à des logements permanents.\n\nL’argument selon lequel ces mesures pénaliseraient les plus modestes est sérieux. Il invite à choisir des quotas et des réservations gratuites plutôt que la seule sélection par le prix. Il n’autorise pas à sacrifier les résidents modestes au nom des visiteurs modestes. Le droit de découvrir un lieu ne peut aller jusqu’à empêcher d’y vivre. Sans habitants, il ne restera bientôt à visiter qu’un décor bien entretenu.\n\nLes opposants à toute limite invoquent volontiers la liberté du commerce. Mais cette liberté s’exerce dans des rues, sur des réseaux et auprès de services financés par tous. Lorsqu’une activité transforme à ce point les conditions de vie, la collectivité est fondée à intervenir. Elle le fait déjà pour le bruit, les terrasses ou les constructions. Attendre que le marché se corrige de lui-même revient à attendre le départ des derniers habitants : il y aura alors moins de plaintes, en effet, et plus personne à protéger."
+      }
     ]
   },
   {
     "id": "fr:writing:x34",
-    "prompt": "La sécurité alimentaire mondiale face aux nouvelles tendances de consommation : rédigez une synthèse des arguments pour et contre.",
-    "topic": "L'alimentation",
+    "prompt": "« Lisons-nous encore vraiment ? » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Synthèse",
-    "task": "Synthèse",
+    "task": "Synthèse de documents",
     "genre": "Synthèse",
-    "theme": "c1-alimentation",
-    "word_min": 200,
+    "word_min": 220,
     "word_max": 240,
-    "write_minutes": 75,
+    "write_minutes": 90,
     "checklist": [
-      "J'ai présenté les arguments des deux côtés.",
-      "Je les ai comparés au lieu de les résumer l'un après l'autre.",
-      "J'ai reformulé avec mes propres termes et respecté le nombre de mots."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quel argument pour les nouvelles tendances alimentaires retenez-vous ?",
-      "Quel argument contre ces tendances alimentaires retenez-vous ?",
-      "Quelle conséquence pour la sécurité alimentaire faut-il nuancer ?"
+      "Que désigne « lire » dans chaque document ?",
+      "Quelles causes et quels remèdes apparaissent ?",
+      "Sur quoi les auteurs s’accordent-ils malgré leur désaccord ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · L’attention en morceaux",
+        "text": "Ouvrir un roman, lire trois pages, vérifier son téléphone, revenir au début du paragraphe : beaucoup d’adultes reconnaissent la scène. Ils ne manquent ni d’instruction ni de goût pour les livres. Ils ont le sentiment, plus troublant, d’avoir perdu une capacité qu’ils croyaient acquise.\n\nIl serait trop facile d’accuser la faiblesse de chacun. Les services qui occupent nos écrans sont conçus pour retenir l’attention et la relancer : défilement sans fin, alertes, récompenses imprévisibles. Face à des équipes entières chargées de nous faire rester, la résolution prise un dimanche soir pèse peu. Le travail lui-même, avec ses messageries toujours ouvertes, nous entraîne à l’interruption.\n\nLa lecture prolongée n’est pas une simple distraction parmi d’autres. Elle oblige à garder en mémoire un raisonnement, à supporter qu’une idée tarde à se préciser, à se représenter un point de vue étranger sans pouvoir le faire taire d’un geste. Ces aptitudes servent bien au-delà des bibliothèques : pour comprendre un contrat, juger un programme, soutenir une discussion difficile. Une société qui ne lit plus que des fragments risque de réclamer des réponses aussi brèves que les questions sont compliquées.\n\nOn peut résister. Des lecteurs laissent leur téléphone dans une autre pièce, rejoignent des cercles, retrouvent le papier. Ces stratégies sont utiles, à condition de ne pas transformer la concentration en privilège. Celui qui dispose d’une pièce calme, d’horaires réguliers et d’un métier sans astreinte n’affronte pas les mêmes obstacles que celui qui répond à son employeur depuis le bus.\n\nC’est pourquoi la question est aussi politique. Limiter les procédés les plus captateurs, reconnaître un droit réel à ne pas être joint, ouvrir les bibliothèques à des heures où les actifs peuvent s’y rendre : voilà des actions plus efficaces que les leçons de morale. L’attention est l’une de nos ressources les plus personnelles. Il n’est pas raisonnable de la laisser entièrement à la disposition de ceux qui la vendent, puis de reprocher aux gens de ne plus savoir s’en servir.\n\nIl faut aussi oser parler du plaisir. On ne revient pas à un livre par devoir civique. On y revient parce qu’une heure sans interruption procure un apaisement et une intensité que le défilement n’offre pas. Encore faut-il l’avoir éprouvé récemment pour s’en souvenir.\n\nLes parents, les enseignants et les responsables d’équipe transmettent aussi un exemple. Comment demander à un enfant de poser son écran si l’on consulte le sien à chaque phrase ? Comment attendre d’un collègue une analyse approfondie si on lui reproche de ne pas répondre dans le quart d’heure ? Protéger l’attention suppose des règles communes, modestes et explicites : des plages sans messages, des réunions précédées d’un document lu en silence, des urgences réellement définies. La volonté individuelle retrouve alors une chance, parce qu’elle n’a plus à lutter seule contre les habitudes de tout un groupe."
+      },
+      {
+        "title": "Document 2 · Le faux déclin",
+        "text": "À chaque nouveau support, on a annoncé la fin de la pensée. Le roman lui-même fut jadis accusé de tourner les têtes et de détourner des occupations sérieuses. La prudence s’impose donc avant de proclamer que nous ne savons plus lire.\n\nJamais autant de textes n’ont circulé entre nous. Nous lisons des messages, des modes d’emploi, des articles, des débats, des sous-titres. Des communautés en ligne commentent des sagas de plusieurs volumes avec une précision que bien des professeurs envieraient. Des livres audio accompagnent des trajets et des tâches ménagères, rendant la littérature à des personnes fatiguées ou gênées par la page. Faut-il leur dire que cela ne compte pas ?\n\nLe regret d’un âge d’or suppose que les adultes passaient autrefois leurs soirées plongés dans les classiques. Beaucoup n’avaient ni le temps, ni les moyens, ni l’envie de le faire. La grande lecture a souvent été une marque de distinction, et la plainte sur sa disparition conserve parfois un parfum de mépris pour les loisirs des autres.\n\nCela ne signifie pas que rien ne change. Lire en sautant d’un lien à l’autre n’est pas lire de la première à la dernière ligne. Chaque manière a ses usages. On survole un horaire, on étudie un bail, on savoure une nouvelle. La compétence à cultiver consiste à choisir la bonne vitesse et à pouvoir, quand il le faut, ralentir. Cette souplesse s’apprend à tout âge.\n\nAu lieu d’opposer écran et papier, multiplions les occasions d’échanger sur ce que l’on a lu ou écouté : clubs sur le lieu de travail, lectures à voix haute, conseils de libraires et de bibliothécaires. Une personne qui peine à finir un livre n’a pas besoin qu’on lui annonce le naufrage de sa génération. Elle a besoin d’un texte qui lui donne envie, d’un moment possible, et peut-être de la permission d’abandonner celui qui l’ennuie.\n\nL’inquiétude a son mérite : elle nous rappelle que la concentration se protège. Mais une alarme permanente finit par ressembler à ce qu’elle dénonce. Elle attire l’attention un instant, sans laisser le temps de comprendre.\n\nIl serait enfin utile d’écouter ceux que l’ancienne hiérarchie des lectures laissait de côté. Pour une personne dyslexique, un texte que l’ordinateur peut lire à voix haute n’est pas une facilité coupable. Pour un nouveau venu dans la langue, un article accompagné d’images et de définitions peut ouvrir la voie à des ouvrages plus longs. Les outils qui dispersent peuvent aussi donner accès. Leur valeur dépend de ce qu’ils permettent réellement de comprendre, de discuter et de poursuivre, non de la ressemblance avec les habitudes d’hier."
+      }
     ]
   },
   {
     "id": "fr:writing:x35",
-    "prompt": "L'avenir de la presse payante à l'heure de l'information gratuite : rédigez une synthèse des arguments pour et contre.",
-    "topic": "Les médias",
+    "prompt": "« Lisons-nous encore vraiment ? » Vous animez un club culturel. Écrivez un article pour sa lettre : la baisse de notre concentration doit-elle vraiment nous inquiéter ? (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Production écrite · Synthèse",
-    "task": "Synthèse",
-    "genre": "Synthèse",
-    "theme": "c1-medias",
-    "word_min": 200,
-    "word_max": 240,
-    "write_minutes": 75,
+    "part": "Production écrite · Essai argumenté",
+    "task": "Essai argumenté",
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "J'ai présenté les arguments des deux côtés.",
-      "Je les ai comparés au lieu de les résumer l'un après l'autre.",
-      "J'ai reformulé avec mes propres termes et respecté le nombre de mots."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quel argument pour la presse payante retenez-vous ?",
-      "Quel argument contre la presse payante retenez-vous ?",
-      "Quel contraste avec un autre pays éclaire ce débat ?"
+      "Partagez-vous l’inquiétude, et jusqu’où ?",
+      "Quelle expérience d’adulte illustre votre position ?",
+      "Que proposez-vous à vos lecteurs ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · L’attention en morceaux",
+        "text": "Ouvrir un roman, lire trois pages, vérifier son téléphone, revenir au début du paragraphe : beaucoup d’adultes reconnaissent la scène. Ils ne manquent ni d’instruction ni de goût pour les livres. Ils ont le sentiment, plus troublant, d’avoir perdu une capacité qu’ils croyaient acquise.\n\nIl serait trop facile d’accuser la faiblesse de chacun. Les services qui occupent nos écrans sont conçus pour retenir l’attention et la relancer : défilement sans fin, alertes, récompenses imprévisibles. Face à des équipes entières chargées de nous faire rester, la résolution prise un dimanche soir pèse peu. Le travail lui-même, avec ses messageries toujours ouvertes, nous entraîne à l’interruption.\n\nLa lecture prolongée n’est pas une simple distraction parmi d’autres. Elle oblige à garder en mémoire un raisonnement, à supporter qu’une idée tarde à se préciser, à se représenter un point de vue étranger sans pouvoir le faire taire d’un geste. Ces aptitudes servent bien au-delà des bibliothèques : pour comprendre un contrat, juger un programme, soutenir une discussion difficile. Une société qui ne lit plus que des fragments risque de réclamer des réponses aussi brèves que les questions sont compliquées.\n\nOn peut résister. Des lecteurs laissent leur téléphone dans une autre pièce, rejoignent des cercles, retrouvent le papier. Ces stratégies sont utiles, à condition de ne pas transformer la concentration en privilège. Celui qui dispose d’une pièce calme, d’horaires réguliers et d’un métier sans astreinte n’affronte pas les mêmes obstacles que celui qui répond à son employeur depuis le bus.\n\nC’est pourquoi la question est aussi politique. Limiter les procédés les plus captateurs, reconnaître un droit réel à ne pas être joint, ouvrir les bibliothèques à des heures où les actifs peuvent s’y rendre : voilà des actions plus efficaces que les leçons de morale. L’attention est l’une de nos ressources les plus personnelles. Il n’est pas raisonnable de la laisser entièrement à la disposition de ceux qui la vendent, puis de reprocher aux gens de ne plus savoir s’en servir.\n\nIl faut aussi oser parler du plaisir. On ne revient pas à un livre par devoir civique. On y revient parce qu’une heure sans interruption procure un apaisement et une intensité que le défilement n’offre pas. Encore faut-il l’avoir éprouvé récemment pour s’en souvenir.\n\nLes parents, les enseignants et les responsables d’équipe transmettent aussi un exemple. Comment demander à un enfant de poser son écran si l’on consulte le sien à chaque phrase ? Comment attendre d’un collègue une analyse approfondie si on lui reproche de ne pas répondre dans le quart d’heure ? Protéger l’attention suppose des règles communes, modestes et explicites : des plages sans messages, des réunions précédées d’un document lu en silence, des urgences réellement définies. La volonté individuelle retrouve alors une chance, parce qu’elle n’a plus à lutter seule contre les habitudes de tout un groupe."
+      },
+      {
+        "title": "Document 2 · Le faux déclin",
+        "text": "À chaque nouveau support, on a annoncé la fin de la pensée. Le roman lui-même fut jadis accusé de tourner les têtes et de détourner des occupations sérieuses. La prudence s’impose donc avant de proclamer que nous ne savons plus lire.\n\nJamais autant de textes n’ont circulé entre nous. Nous lisons des messages, des modes d’emploi, des articles, des débats, des sous-titres. Des communautés en ligne commentent des sagas de plusieurs volumes avec une précision que bien des professeurs envieraient. Des livres audio accompagnent des trajets et des tâches ménagères, rendant la littérature à des personnes fatiguées ou gênées par la page. Faut-il leur dire que cela ne compte pas ?\n\nLe regret d’un âge d’or suppose que les adultes passaient autrefois leurs soirées plongés dans les classiques. Beaucoup n’avaient ni le temps, ni les moyens, ni l’envie de le faire. La grande lecture a souvent été une marque de distinction, et la plainte sur sa disparition conserve parfois un parfum de mépris pour les loisirs des autres.\n\nCela ne signifie pas que rien ne change. Lire en sautant d’un lien à l’autre n’est pas lire de la première à la dernière ligne. Chaque manière a ses usages. On survole un horaire, on étudie un bail, on savoure une nouvelle. La compétence à cultiver consiste à choisir la bonne vitesse et à pouvoir, quand il le faut, ralentir. Cette souplesse s’apprend à tout âge.\n\nAu lieu d’opposer écran et papier, multiplions les occasions d’échanger sur ce que l’on a lu ou écouté : clubs sur le lieu de travail, lectures à voix haute, conseils de libraires et de bibliothécaires. Une personne qui peine à finir un livre n’a pas besoin qu’on lui annonce le naufrage de sa génération. Elle a besoin d’un texte qui lui donne envie, d’un moment possible, et peut-être de la permission d’abandonner celui qui l’ennuie.\n\nL’inquiétude a son mérite : elle nous rappelle que la concentration se protège. Mais une alarme permanente finit par ressembler à ce qu’elle dénonce. Elle attire l’attention un instant, sans laisser le temps de comprendre.\n\nIl serait enfin utile d’écouter ceux que l’ancienne hiérarchie des lectures laissait de côté. Pour une personne dyslexique, un texte que l’ordinateur peut lire à voix haute n’est pas une facilité coupable. Pour un nouveau venu dans la langue, un article accompagné d’images et de définitions peut ouvrir la voie à des ouvrages plus longs. Les outils qui dispersent peuvent aussi donner accès. Leur valeur dépend de ce qu’ils permettent réellement de comprendre, de discuter et de poursuivre, non de la ressemblance avec les habitudes d’hier."
+      }
     ]
   },
   {
     "id": "fr:writing:x36",
-    "prompt": "Les adaptations d'ouvrages au cinéma servent-elles la littérature ou la trahissent-elles ? Rédigez un essai argumenté.",
-    "topic": "Les loisirs et la culture",
+    "prompt": "« Vieillir chez soi » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Production écrite · Essai argumenté",
-    "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-loisirs-culture",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "part": "Production écrite · Synthèse",
+    "task": "Synthèse de documents",
+    "genre": "Synthèse",
+    "word_min": 220,
+    "word_max": 240,
+    "write_minutes": 90,
     "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quelle objection affaiblit la thèse des adaptations ?",
-      "Quel contraste entre littérature et cinéma éclaire le débat ?",
-      "Quel critère permet de juger une adaptation ?"
+      "Quels enjeux d’autonomie les deux textes posent-ils ?",
+      "Qui porte la charge du maintien à domicile ?",
+      "Quelles alternatives sont mentionnées ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · La maison, jusqu’au bout ?",
+        "text": "Interrogées sur leurs vieux jours, beaucoup de personnes répondent qu’elles veulent rester chez elles. Le souhait se comprend. Un logement n’est pas un abri interchangeable : on y connaît le bruit de l’escalier, le voisin qui sort à sept heures, la lumière de la cuisine. Quitter ces repères, c’est parfois perdre une part de l’autonomie que l’on prétendait protéger.\n\nLes moyens d’y parvenir existent davantage qu’autrefois. On adapte une salle de bains, on installe des rampes, on porte un bouton d’alerte, on fait livrer les repas. Des aides à domicile accompagnent le lever, des infirmiers passent, un capteur signale une chute. Bien organisées, ces solutions permettent de retarder, voire d’éviter, l’entrée en établissement.\n\nEncore faut-il que le maintien à domicile soit autre chose qu’un maintien à distance. Une porte fermée peut cacher de longues journées sans conversation. Une succession d’intervenants pressés ne constitue pas une présence. Les technologies rassurent les familles, mais un capteur ne remarque ni l’ennui ni la peur, et il introduit dans l’intimité une surveillance que l’on n’aurait pas acceptée à cinquante ans.\n\nLa réussite dépend d’un entourage et d’un quartier. Des commerces proches, des bancs, des transports accessibles, des associations qui viennent chercher ceux qui n’osent plus sortir prolongent l’autonomie au moins autant que les équipements. La commune, les soignants et les voisins doivent pouvoir se coordonner.\n\nIl faut enfin respecter un droit au risque. Une personne âgée lucide peut préférer son escalier à la sécurité d’un lieu inconnu. Ses enfants s’inquiètent, ce qui est légitime ; leur inquiétude ne leur donne pas tous les pouvoirs. La discussion doit avoir lieu tôt, lorsque les choix sont encore ouverts, et non dans l’urgence d’une hospitalisation. Rester chez soi est un beau projet s’il demeure un choix révisable, soutenu par des professionnels reconnus et correctement rémunérés. Sinon, il devient une économie déguisée en liberté.\n\nDire cela oblige aussi à penser le logement avant la vieillesse. Des portes assez larges, un ascenseur, une douche accessible servent aux parents avec une poussette comme aux personnes blessées. Construire ainsi évite de transformer chaque fragilité en déménagement.\n\nCe projet demande aussi de l’écoute au fil du temps. Une solution qui convient après une chute peut devenir insuffisante un an plus tard, ou au contraire trop envahissante lorsque la mobilité revient. Des rendez-vous réguliers avec la personne, seule d’abord si elle le souhaite, permettraient d’ajuster l’aide sans attendre la crise. Demander « Qu’est-ce qui compte encore dans vos journées ? » est aussi important que vérifier la présence d’une barre d’appui. L’objectif ne devrait pas être uniquement de durer chez soi, mais d’y mener une vie que l’on reconnaît comme la sienne."
+      },
+      {
+        "title": "Document 2 · Ceux que l’on ne voit pas derrière la porte",
+        "text": "Le maintien à domicile est souvent célébré comme la victoire de la volonté personnelle. On mentionne moins la fille qui passe avant le travail, le fils qui remplit les formulaires à minuit, le conjoint de quatre-vingts ans qui soulève celui qu’il aime au risque de tomber avec lui. Sans ces proches, bien des projets ne tiendraient pas une semaine.\n\nLeur engagement est souvent volontaire, et il peut avoir un sens profond. Mais l’amour ne fournit ni compétences médicales ni nuits complètes. L’aide répétée use. Elle réduit les heures travaillées, complique les carrières, tend les relations entre frères et sœurs. Les femmes en assument fréquemment une grande part, sans que la répartition ait jamais été décidée. Quand personne n’en parle, la disponibilité de l’une devient l’excuse de tous les autres.\n\nLes professionnels ne sont pas mieux protégés. On leur demande de la douceur et de la vigilance avec des trajets non maîtrisés, des visites chronométrées, des salaires modestes. Comment s’étonner que les équipes changent sans cesse ? Pour la personne aidée, chaque nouveau visage impose de tout réexpliquer, jusque dans les gestes les plus intimes.\n\nIl n’est pas question d’imposer l’établissement. Il est question d’offrir de vraies alternatives : accueil de jour, hébergements temporaires, petites maisons partagées, appartements avec services. Le choix ne devrait pas se réduire à la solitude chez soi ou à une chambre loin de tout. Un proche doit pouvoir prendre des vacances sans culpabiliser et cesser d’aider lorsqu’il n’y parvient plus.\n\nLa première mesure serait de compter cette aide pour ce qu’elle est : un travail nécessaire, même lorsqu’il est accompli avec affection. Des congés financés, un interlocuteur unique, des relais disponibles rapidement et une meilleure rémunération des intervenants coûteraient cher. Le système actuel a lui aussi un coût. Il est simplement payé à voix basse, par la santé et le revenu de personnes qui n’ont pas toujours le temps de le faire entendre. Tant qu’il restera invisible, nous pourrons continuer à croire que les gens vieillissent chez eux tout seuls.\n\nLes familles ont elles-mêmes besoin d’une parole moins culpabilisante. Accepter un relais n’est pas abandonner. Refuser d’effectuer un soin intime n’est pas cesser d’aimer. Parfois, c’est ce qui permet de rester une fille, un fils ou un compagnon plutôt que de devenir exclusivement un gestionnaire de médicaments et de rendez-vous. Des professionnels pourraient ouvrir cette discussion dès les premières demandes, avant que les habitudes ne rendent le partage impossible. Il faudrait aussi prévoir le cas de ceux qui n’ont aucun proche, au lieu d’organiser les services comme s’il y avait toujours quelqu’un derrière le téléphone."
+      }
     ]
   },
   {
     "id": "fr:writing:x37",
-    "prompt": "Rédigez une synthèse de deux positions opposées sur le tourisme durable : progrès réel ou argument marketing ?",
-    "topic": "Le tourisme",
+    "prompt": "« Vieillir chez soi » Vous adressez une lettre ouverte aux élus : votre territoire doit choisir entre développer l’aide à domicile et créer des habitats partagés pour personnes âgées. (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Production écrite · Synthèse",
-    "task": "Synthèse",
-    "genre": "Synthèse",
-    "theme": "c1-tourisme",
-    "word_min": 200,
-    "word_max": 240,
-    "write_minutes": 75,
+    "part": "Production écrite · Essai argumenté",
+    "task": "Essai argumenté",
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
-      "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
-      "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quelle objection affaiblit la thèse du tourisme durable ?",
-      "Quel lien entre tourisme durable et enjeu de société faites-vous ?",
-      "Quel critère permet de juger le tourisme durable ?"
+      "Faut-il vraiment choisir entre les deux ?",
+      "Comment parler de la charge des proches sans pathos ?",
+      "Quelle priorité budgétaire défendre ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · La maison, jusqu’au bout ?",
+        "text": "Interrogées sur leurs vieux jours, beaucoup de personnes répondent qu’elles veulent rester chez elles. Le souhait se comprend. Un logement n’est pas un abri interchangeable : on y connaît le bruit de l’escalier, le voisin qui sort à sept heures, la lumière de la cuisine. Quitter ces repères, c’est parfois perdre une part de l’autonomie que l’on prétendait protéger.\n\nLes moyens d’y parvenir existent davantage qu’autrefois. On adapte une salle de bains, on installe des rampes, on porte un bouton d’alerte, on fait livrer les repas. Des aides à domicile accompagnent le lever, des infirmiers passent, un capteur signale une chute. Bien organisées, ces solutions permettent de retarder, voire d’éviter, l’entrée en établissement.\n\nEncore faut-il que le maintien à domicile soit autre chose qu’un maintien à distance. Une porte fermée peut cacher de longues journées sans conversation. Une succession d’intervenants pressés ne constitue pas une présence. Les technologies rassurent les familles, mais un capteur ne remarque ni l’ennui ni la peur, et il introduit dans l’intimité une surveillance que l’on n’aurait pas acceptée à cinquante ans.\n\nLa réussite dépend d’un entourage et d’un quartier. Des commerces proches, des bancs, des transports accessibles, des associations qui viennent chercher ceux qui n’osent plus sortir prolongent l’autonomie au moins autant que les équipements. La commune, les soignants et les voisins doivent pouvoir se coordonner.\n\nIl faut enfin respecter un droit au risque. Une personne âgée lucide peut préférer son escalier à la sécurité d’un lieu inconnu. Ses enfants s’inquiètent, ce qui est légitime ; leur inquiétude ne leur donne pas tous les pouvoirs. La discussion doit avoir lieu tôt, lorsque les choix sont encore ouverts, et non dans l’urgence d’une hospitalisation. Rester chez soi est un beau projet s’il demeure un choix révisable, soutenu par des professionnels reconnus et correctement rémunérés. Sinon, il devient une économie déguisée en liberté.\n\nDire cela oblige aussi à penser le logement avant la vieillesse. Des portes assez larges, un ascenseur, une douche accessible servent aux parents avec une poussette comme aux personnes blessées. Construire ainsi évite de transformer chaque fragilité en déménagement.\n\nCe projet demande aussi de l’écoute au fil du temps. Une solution qui convient après une chute peut devenir insuffisante un an plus tard, ou au contraire trop envahissante lorsque la mobilité revient. Des rendez-vous réguliers avec la personne, seule d’abord si elle le souhaite, permettraient d’ajuster l’aide sans attendre la crise. Demander « Qu’est-ce qui compte encore dans vos journées ? » est aussi important que vérifier la présence d’une barre d’appui. L’objectif ne devrait pas être uniquement de durer chez soi, mais d’y mener une vie que l’on reconnaît comme la sienne."
+      },
+      {
+        "title": "Document 2 · Ceux que l’on ne voit pas derrière la porte",
+        "text": "Le maintien à domicile est souvent célébré comme la victoire de la volonté personnelle. On mentionne moins la fille qui passe avant le travail, le fils qui remplit les formulaires à minuit, le conjoint de quatre-vingts ans qui soulève celui qu’il aime au risque de tomber avec lui. Sans ces proches, bien des projets ne tiendraient pas une semaine.\n\nLeur engagement est souvent volontaire, et il peut avoir un sens profond. Mais l’amour ne fournit ni compétences médicales ni nuits complètes. L’aide répétée use. Elle réduit les heures travaillées, complique les carrières, tend les relations entre frères et sœurs. Les femmes en assument fréquemment une grande part, sans que la répartition ait jamais été décidée. Quand personne n’en parle, la disponibilité de l’une devient l’excuse de tous les autres.\n\nLes professionnels ne sont pas mieux protégés. On leur demande de la douceur et de la vigilance avec des trajets non maîtrisés, des visites chronométrées, des salaires modestes. Comment s’étonner que les équipes changent sans cesse ? Pour la personne aidée, chaque nouveau visage impose de tout réexpliquer, jusque dans les gestes les plus intimes.\n\nIl n’est pas question d’imposer l’établissement. Il est question d’offrir de vraies alternatives : accueil de jour, hébergements temporaires, petites maisons partagées, appartements avec services. Le choix ne devrait pas se réduire à la solitude chez soi ou à une chambre loin de tout. Un proche doit pouvoir prendre des vacances sans culpabiliser et cesser d’aider lorsqu’il n’y parvient plus.\n\nLa première mesure serait de compter cette aide pour ce qu’elle est : un travail nécessaire, même lorsqu’il est accompli avec affection. Des congés financés, un interlocuteur unique, des relais disponibles rapidement et une meilleure rémunération des intervenants coûteraient cher. Le système actuel a lui aussi un coût. Il est simplement payé à voix basse, par la santé et le revenu de personnes qui n’ont pas toujours le temps de le faire entendre. Tant qu’il restera invisible, nous pourrons continuer à croire que les gens vieillissent chez eux tout seuls.\n\nLes familles ont elles-mêmes besoin d’une parole moins culpabilisante. Accepter un relais n’est pas abandonner. Refuser d’effectuer un soin intime n’est pas cesser d’aimer. Parfois, c’est ce qui permet de rester une fille, un fils ou un compagnon plutôt que de devenir exclusivement un gestionnaire de médicaments et de rendez-vous. Des professionnels pourraient ouvrir cette discussion dès les premières demandes, avant que les habitudes ne rendent le partage impossible. Il faudrait aussi prévoir le cas de ceux qui n’ont aucun proche, au lieu d’organiser les services comme s’il y avait toujours quelqu’un derrière le téléphone."
+      }
     ]
   },
   {
     "id": "fr:writing:x38",
-    "prompt": "La domination des GAFAM sur l'économie numérique : rédigez une synthèse des arguments pour et contre.",
-    "topic": "L'économie",
+    "prompt": "« Changer de métier à mi-vie » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Synthèse",
-    "task": "Synthèse",
+    "task": "Synthèse de documents",
     "genre": "Synthèse",
-    "theme": "c1-economie",
-    "word_min": 200,
+    "word_min": 220,
     "word_max": 240,
-    "write_minutes": 75,
+    "write_minutes": 90,
     "checklist": [
-      "J'ai présenté les arguments des deux côtés.",
-      "Je les ai comparés au lieu de les résumer l'un après l'autre.",
-      "J'ai reformulé avec mes propres termes et respecté le nombre de mots."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quel cas concret de domination numérique utilisez-vous ?",
-      "Quelle objection affaiblit la critique des GAFAM ?",
-      "Quel contraste avec un autre modèle numérique éclaire le débat ?"
+      "Quels freins les deux documents reconnaissent-ils ?",
+      "Comment leur ton et leur accent diffèrent-ils ?",
+      "Quelles solutions progressives proposent-ils ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Le courage ne paie pas le loyer",
+        "text": "Les histoires de reconversion ont leurs héros : la juriste devenue boulangère, l’informaticien parti élever des chèvres, le commercial qui enseigne enfin ce qu’il aime. Elles séduisent parce qu’elles promettent qu’il n’est jamais trop tard. La promesse n’est pas fausse, mais elle est incomplète.\n\nChanger de métier exige du temps, de l’argent et une marge d’erreur. Une formation peut suspendre un revenu pendant des mois. Un emploi de débutant paie moins que le poste quitté. Un commerce nouveau immobilise des économies et parfois celles de la famille. Celui qui dispose d’un conjoint bien rémunéré, d’un logement payé ou d’un réseau peut essayer. Celui qui vit seul avec des enfants ne prend pas le même risque en démissionnant.\n\nEn présentant la reconversion comme une aventure intérieure, on oublie ces conditions et l’on culpabilise ceux qui restent. Pourquoi vous plaindre, semble-t-on leur dire, si vous pouvez tout recommencer ? L’insatisfaction devient une preuve de timidité, alors que les défauts d’un secteur entier restent intacts. Des soignants ou des enseignants quittent leur profession non parce qu’ils ont découvert une passion nouvelle, mais parce que les conditions d’exercice les ont épuisés. Les applaudir ne répare pas les services qu’ils abandonnent.\n\nLa liberté professionnelle reste précieuse. Pour la rendre réelle, il faut des bilans accessibles, des informations fiables sur les débouchés, des formations compatibles avec un emploi, un revenu pendant la transition et la reconnaissance des compétences déjà acquises. Les entreprises pourraient permettre des essais, des changements internes, des congés suffisamment sûrs. Les organismes devraient rendre publics les résultats de leurs parcours au lieu de vendre seulement des témoignages enthousiastes.\n\nIl faut aussi autoriser une ambition moins spectaculaire. On peut garder son métier et modifier ses horaires, apprendre une activité à côté, changer d’équipe. Tout malaise n’appelle pas une rupture, et tout travail n’a pas à devenir une vocation. Une société qui souhaite la mobilité doit protéger ceux qui tentent, sans mépriser ceux qui ne le peuvent pas ou ne le veulent pas. Sinon, la seconde carrière restera la récompense de ceux qui avaient déjà une première sécurité.\n\nLe calendrier compte autant que le financement. Une inscription manquée peut reporter un projet d’une année ; des cours annoncés tardivement rendent l’organisation familiale impossible. Les services d’orientation devraient aider à construire un parcours complet, avec ses délais, ses coûts cachés et une solution de retour. Il ne suffit pas d’ouvrir une formation à tous si seuls ceux qui ont du temps peuvent en comprendre les démarches. L’information claire est une protection modeste, mais décisive, contre les promesses qui commencent avec enthousiasme et s’achèvent dans les dettes."
+      },
+      {
+        "title": "Document 2 · Recommencer n’est pas repartir de zéro",
+        "text": "Nous continuons souvent à parler du métier comme d’un choix fait vers vingt ans, auquel il faudrait rester fidèle. Or les personnes changent, les secteurs aussi. À quarante ou cinquante ans, réorienter sa vie n’a rien d’un aveu d’échec. C’est parfois la façon la plus sérieuse de tirer les leçons de ce que l’on a vécu.\n\nL’adulte qui se forme apporte avec lui davantage qu’on ne croit : savoir calmer un conflit, tenir des délais, expliquer, repérer l’essentiel. Une ancienne vendeuse devenue conseillère n’oublie pas l’écoute des clients ; un technicien qui enseigne connaît les erreurs que son métier permet. Ces expériences compensent une partie de ce qui reste à apprendre et enrichissent les équipes.\n\nLa peur d’être trop âgé est entretenue par des recruteurs qui confondent nouveauté et jeunesse. Elle l’est aussi par les candidats, qui s’excusent de leur détour au lieu de le raconter. Certes, personne ne devient compétent parce qu’il en rêve. Il faut vérifier la réalité quotidienne, rencontrer des praticiens, accepter la critique. Un essai modeste vaut souvent mieux qu’une démission héroïque.\n\nLes obstacles financiers sont sérieux, et les dispositifs publics ou les accords d’entreprise doivent les réduire. Mais attendre des conditions parfaites conduit parfois à laisser passer les années. La recherche d’une sécurité absolue a elle aussi un prix : l’ennui, l’amertume, l’impression d’occuper une vie choisie par une autre version de soi. Il existe des chemins progressifs, le soir, à temps partiel, par la validation de l’expérience.\n\nLa reconversion ne sauvera ni les métiers mal organisés ni les travailleurs sans choix. Elle ne doit pas être présentée comme une obligation de se réinventer. Elle doit rester une possibilité honorable, préparée et réversible. Revenir à son ancienne activité après avoir essayé n’est pas ridicule : on revient avec des réponses. Ce qui est regrettable, ce n’est pas d’avoir changé d’avis, c’est d’avoir organisé la société pour que presque personne ne puisse le vérifier.\n\nLes proches peuvent accompagner sans applaudir aveuglément. Ils aident à tester les hypothèses, à calculer un budget et à repérer ce que la fatigue présente comme une solution miracle. Les anciens collègues gardent aussi leur importance : on ne quitte pas nécessairement un réseau en quittant une fonction. Certaines transitions réussissent précisément parce qu’elles relient deux mondes au lieu d’effacer le premier. Une infirmière qui conçoit des outils pour les soignants, par exemple, ne renie pas son expérience. Elle lui donne une nouvelle adresse."
+      }
     ]
   },
   {
     "id": "fr:writing:x39",
-    "prompt": "Les médecines alternatives doivent-elles être encadrées par l'État ? Rédigez un essai argumenté.",
-    "topic": "La santé",
+    "prompt": "« Changer de métier à mi-vie » Un magazine professionnel prépare un dossier sur les secondes carrières. Écrivez un article : la société aide-t-elle réellement les adultes à changer de métier ? (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Essai argumenté",
     "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-sante",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quel lien entre médecines alternatives et enjeu de société faites-vous ?",
-      "Quelle nuance sur les médecines alternatives ajouteriez-vous ?",
-      "Quel critère permet de juger l’encadrement des médecines alternatives ?"
+      "Quelle réponse nuancée donnez-vous ?",
+      "Quel dispositif amélioreriez-vous en priorité ?",
+      "Comment éviter le récit du héros ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Le courage ne paie pas le loyer",
+        "text": "Les histoires de reconversion ont leurs héros : la juriste devenue boulangère, l’informaticien parti élever des chèvres, le commercial qui enseigne enfin ce qu’il aime. Elles séduisent parce qu’elles promettent qu’il n’est jamais trop tard. La promesse n’est pas fausse, mais elle est incomplète.\n\nChanger de métier exige du temps, de l’argent et une marge d’erreur. Une formation peut suspendre un revenu pendant des mois. Un emploi de débutant paie moins que le poste quitté. Un commerce nouveau immobilise des économies et parfois celles de la famille. Celui qui dispose d’un conjoint bien rémunéré, d’un logement payé ou d’un réseau peut essayer. Celui qui vit seul avec des enfants ne prend pas le même risque en démissionnant.\n\nEn présentant la reconversion comme une aventure intérieure, on oublie ces conditions et l’on culpabilise ceux qui restent. Pourquoi vous plaindre, semble-t-on leur dire, si vous pouvez tout recommencer ? L’insatisfaction devient une preuve de timidité, alors que les défauts d’un secteur entier restent intacts. Des soignants ou des enseignants quittent leur profession non parce qu’ils ont découvert une passion nouvelle, mais parce que les conditions d’exercice les ont épuisés. Les applaudir ne répare pas les services qu’ils abandonnent.\n\nLa liberté professionnelle reste précieuse. Pour la rendre réelle, il faut des bilans accessibles, des informations fiables sur les débouchés, des formations compatibles avec un emploi, un revenu pendant la transition et la reconnaissance des compétences déjà acquises. Les entreprises pourraient permettre des essais, des changements internes, des congés suffisamment sûrs. Les organismes devraient rendre publics les résultats de leurs parcours au lieu de vendre seulement des témoignages enthousiastes.\n\nIl faut aussi autoriser une ambition moins spectaculaire. On peut garder son métier et modifier ses horaires, apprendre une activité à côté, changer d’équipe. Tout malaise n’appelle pas une rupture, et tout travail n’a pas à devenir une vocation. Une société qui souhaite la mobilité doit protéger ceux qui tentent, sans mépriser ceux qui ne le peuvent pas ou ne le veulent pas. Sinon, la seconde carrière restera la récompense de ceux qui avaient déjà une première sécurité.\n\nLe calendrier compte autant que le financement. Une inscription manquée peut reporter un projet d’une année ; des cours annoncés tardivement rendent l’organisation familiale impossible. Les services d’orientation devraient aider à construire un parcours complet, avec ses délais, ses coûts cachés et une solution de retour. Il ne suffit pas d’ouvrir une formation à tous si seuls ceux qui ont du temps peuvent en comprendre les démarches. L’information claire est une protection modeste, mais décisive, contre les promesses qui commencent avec enthousiasme et s’achèvent dans les dettes."
+      },
+      {
+        "title": "Document 2 · Recommencer n’est pas repartir de zéro",
+        "text": "Nous continuons souvent à parler du métier comme d’un choix fait vers vingt ans, auquel il faudrait rester fidèle. Or les personnes changent, les secteurs aussi. À quarante ou cinquante ans, réorienter sa vie n’a rien d’un aveu d’échec. C’est parfois la façon la plus sérieuse de tirer les leçons de ce que l’on a vécu.\n\nL’adulte qui se forme apporte avec lui davantage qu’on ne croit : savoir calmer un conflit, tenir des délais, expliquer, repérer l’essentiel. Une ancienne vendeuse devenue conseillère n’oublie pas l’écoute des clients ; un technicien qui enseigne connaît les erreurs que son métier permet. Ces expériences compensent une partie de ce qui reste à apprendre et enrichissent les équipes.\n\nLa peur d’être trop âgé est entretenue par des recruteurs qui confondent nouveauté et jeunesse. Elle l’est aussi par les candidats, qui s’excusent de leur détour au lieu de le raconter. Certes, personne ne devient compétent parce qu’il en rêve. Il faut vérifier la réalité quotidienne, rencontrer des praticiens, accepter la critique. Un essai modeste vaut souvent mieux qu’une démission héroïque.\n\nLes obstacles financiers sont sérieux, et les dispositifs publics ou les accords d’entreprise doivent les réduire. Mais attendre des conditions parfaites conduit parfois à laisser passer les années. La recherche d’une sécurité absolue a elle aussi un prix : l’ennui, l’amertume, l’impression d’occuper une vie choisie par une autre version de soi. Il existe des chemins progressifs, le soir, à temps partiel, par la validation de l’expérience.\n\nLa reconversion ne sauvera ni les métiers mal organisés ni les travailleurs sans choix. Elle ne doit pas être présentée comme une obligation de se réinventer. Elle doit rester une possibilité honorable, préparée et réversible. Revenir à son ancienne activité après avoir essayé n’est pas ridicule : on revient avec des réponses. Ce qui est regrettable, ce n’est pas d’avoir changé d’avis, c’est d’avoir organisé la société pour que presque personne ne puisse le vérifier.\n\nLes proches peuvent accompagner sans applaudir aveuglément. Ils aident à tester les hypothèses, à calculer un budget et à repérer ce que la fatigue présente comme une solution miracle. Les anciens collègues gardent aussi leur importance : on ne quitte pas nécessairement un réseau en quittant une fonction. Certaines transitions réussissent précisément parce qu’elles relient deux mondes au lieu d’effacer le premier. Une infirmière qui conçoit des outils pour les soignants, par exemple, ne renie pas son expérience. Elle lui donne une nouvelle adresse."
+      }
     ]
   },
   {
     "id": "fr:writing:x40",
-    "prompt": "Le tourisme spatial et la colonisation de Mars : rêve scientifique ou fuite en avant ? Rédigez un essai argumenté.",
-    "topic": "La recherche spatiale",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai argumenté",
-    "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-recherche-spatiale",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
-    "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
-    ],
-    "follow_ups": [
-      "Quel critère permet de juger le tourisme spatial ?",
-      "Quel exemple historique ou actuel rend votre argument plus concret ?",
-      "Quelle conséquence du tourisme spatial faut-il nuancer ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x41",
-    "prompt": "Rédigez une synthèse de deux positions opposées sur les neurosciences et le libre arbitre, en examinant leurs implications éthiques.",
-    "topic": "Les progrès & dangers de la science",
+    "prompt": "« La culture doit-elle être gratuite ? » Faites la synthèse des deux documents en 200 à 240 mots (visez au moins 220), avec vos propres mots et sans donner votre opinion.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Synthèse",
-    "task": "Synthèse",
+    "task": "Synthèse de documents",
     "genre": "Synthèse",
-    "theme": "c1-science",
-    "word_min": 200,
+    "word_min": 220,
     "word_max": 240,
-    "write_minutes": 75,
+    "write_minutes": 90,
     "checklist": [
-      "Je n'ai pas ajouté d'opinion personnelle ni d'exemple extérieur aux documents.",
-      "J'ai confronté les documents au lieu de les résumer l'un après l'autre.",
-      "J'ai respecté le nombre de mots et reformulé avec mes propres termes."
+      "Ma synthèse compte entre 200 et 240 mots.",
+      "J’ai organisé les idées des deux documents sans donner mon avis.",
+      "J’ai reformulé au lieu de recopier."
     ],
     "follow_ups": [
-      "Quel lien entre neurosciences et libre arbitre faites-vous ?",
-      "Quel contraste avec une autre époque éclaire ce débat ?",
-      "Quel exemple de recherche sur le cerveau rend votre argument concret ?"
+      "Quels obstacles à la culture les deux textes recensent-ils ?",
+      "Comment abordent-ils le financement ?",
+      "Quelles mesures d’accompagnement ont-ils en commun ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Ouvrir la porte",
+        "text": "Un prix d’entrée ne ferme pas seulement une caisse sur un billet. Il pose une question à celui qui hésite : êtes-vous certain que cela en vaut la peine ? L’habitué répond sans réfléchir. La personne qui n’a jamais franchi le seuil d’un musée, qui doit payer aussi le transport et peut-être les places de ses enfants, renonce plus facilement.\n\nLa gratuité change le geste. On peut passer vingt minutes devant trois tableaux sans avoir le sentiment de perdre son argent. On peut revenir, se tromper, partir. La visite cesse d’être une sortie exceptionnelle que l’on doit rentabiliser et devient un usage possible de la ville, comme traverser un parc. Les collections publiques ont été constituées et sont entretenues en grande partie par la collectivité. Est-il absurde que celle-ci puisse les voir librement ?\n\nLe coût ne disparaît évidemment pas. Il est reporté sur les budgets publics, donc sur les contribuables. C’est un choix, qui doit être discuté comme celui d’entretenir des bibliothèques ou des terrains de sport. Il serait toutefois malhonnête de supprimer la billetterie en réduisant ensuite les horaires, les expositions ou les postes. Une porte ouverte sur des salles fermées n’élargit aucun accès.\n\nOn reproche à la mesure de profiter surtout à ceux qui visitaient déjà. L’effet est plausible lorsqu’elle reste isolée. Un jour gratuit annoncé sur un site spécialisé sera d’abord repéré par les initiés. La suppression du prix doit s’accompagner d’horaires en soirée, de signalétique claire, de médiateurs, de partenariats avec les centres sociaux et les lieux de travail. Elle n’est pas la solution entière ; elle retire une barrière et un signal d’exclusion.\n\nFaut-il étendre ce principe à tous les spectacles ? Pas nécessairement. Une représentation nécessite la présence répétée d’artistes et de techniciens, qui doivent être payés. Des tarifs choisis ou très bas peuvent convenir. Pour les collections permanentes et les espaces de rencontre, la gratuité exprime en revanche une idée forte : la culture commune n’est pas une récompense réservée à ceux qui savent déjà qu’ils l’aimeront. Elle laisse à chacun le temps de le découvrir, sans devoir justifier sa curiosité par une dépense.\n\nUn essai sérieux permettrait de le vérifier sur plusieurs années, en observant non seulement la fréquentation mais la provenance des visiteurs, les retours et les activités auxquelles ils participent. Les agents d’accueil devraient être associés à cette évaluation : ils voient les hésitations, entendent les questions et savent quelles familles repartent faute d’avoir compris le parcours. Si l’affluence augmente, il faudra accepter de financer les salles, la surveillance et la médiation nécessaires. La réussite ne consiste pas à remplir davantage des espaces inchangés, mais à donner à de nouveaux publics des raisons de considérer ce lieu comme le leur."
+      },
+      {
+        "title": "Document 2 · Ce que coûte le gratuit",
+        "text": "La gratuité est une proposition généreuse et un mot commode. Elle permet à un élu d’annoncer une démocratisation immédiate, photographies de files à l’appui. Mais compter davantage d’entrées ne dit pas qui entre, ni ce que les visiteurs emportent avec eux. Les habitués peuvent venir plus souvent et les touristes profiter d’une économie dont ils n’avaient pas besoin.\n\nPendant ce temps, la recette manquante doit être remplacée. Lorsque les finances se tendent, rien ne garantit qu’elle le sera durablement. On ajourne une restauration, on recrute moins de médiateurs, on multiplie les locations privées. L’établissement devient dépendant d’une décision qui peut changer après les élections. Demander à un visiteur aisé de contribuer n’a rien de scandaleux, si ceux qui en ont besoin sont réellement exonérés.\n\nLe prix n’est d’ailleurs qu’un obstacle parmi d’autres. Certaines personnes redoutent de ne pas comprendre, de parler trop fort, de ne pas avoir les codes. D’autres habitent loin, travaillent pendant les heures d’ouverture ou ne trouvent aucune œuvre qui semble leur parler. Une entrée libre ne traduit pas un cartel obscur, n’organise pas un bus, ne garde pas un enfant.\n\nUne politique ciblée peut employer l’argent plus efficacement : billets suspendus sans justification humiliante, tarifs selon les revenus, soirées conçues avec des associations, expositions itinérantes. La gratuité de certains moments permet la découverte sans abandonner toute recette. Il faut ensuite demander aux habitants ce qui les retient et mesurer le changement, au lieu de conclure à la réussite parce que la foule augmente.\n\nLa culture mérite un financement public solide. Cette conviction n’oblige pas à tout rendre gratuit. Les artistes ne vivent pas d’enthousiasme, et les bâtiments ne se chauffent pas avec des principes. La vraie ambition n’est pas d’obtenir une file plus longue, mais un public plus divers, qui se sente autorisé à critiquer, revenir et proposer. Cela demande du temps et des personnes, précisément les dépenses que l’on sacrifie le plus discrètement lorsque le prix affiché tombe à zéro.\n\nLe débat oublie parfois les petites structures. Une association qui gère une collection locale ne dispose pas des ressources d’un grand établissement. Quelques recettes financent l’impression d’un livret, l’accueil d’un atelier ou une réparation urgente. Imposer la gratuité sans compensation durable reviendrait à faire une promesse avec l’argent des autres. À l’inverse, la collectivité peut convenir avec elle de créneaux ouverts, de tarifs solidaires et de moyens pour aller vers les quartiers. Une règle adaptée au lieu vaut mieux qu’un symbole identique appliqué à des réalités très différentes."
+      }
     ]
   },
   {
-    "id": "fr:writing:x42",
-    "prompt": "Le langage épicène et le pronom « iel » : rédigez un essai argumenté sur les usages et les résistances.",
-    "topic": "Les langues et la francophonie",
+    "id": "fr:writing:x41",
+    "prompt": "« La culture doit-elle être gratuite ? » Votre ville envisage la gratuité permanente de son musée. Écrivez une contribution argumentée pour la consultation publique. (250 mots minimum)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
     "part": "Production écrite · Essai argumenté",
     "task": "Essai argumenté",
-    "genre": "Essai",
-    "theme": "c1-langues-francophonie",
-    "word_min": 240,
-    "word_max": 260,
-    "write_minutes": 75,
+    "genre": "Essai argumenté",
+    "word_min": 250,
+    "word_max": 300,
+    "write_minutes": 60,
     "checklist": [
-      "Ma problématique est explicite et ma démonstration progresse logiquement.",
-      "J'ai reformulé les documents sans les paraphraser et cité les idées avec précision.",
-      "J'ai nuancé ma position et soigné le registre soutenu."
+      "J’ai écrit au moins 250 mots.",
+      "J’ai défendu une position et discuté une objection.",
+      "J’ai respecté la situation, le destinataire et le registre."
     ],
     "follow_ups": [
-      "Quelle objection affaiblit votre position sur le langage épicène ?",
-      "Quel contraste avec un autre pays éclaire le débat sur « iel » ?",
-      "Quel exemple d’usage du pronom « iel » rend votre argument concret ?"
+      "Quelle formule tarifaire défendez-vous ?",
+      "Quelle objection devez-vous réfuter ou concéder ?",
+      "Comment mesurer la réussite ?"
+    ],
+    "documents": [
+      {
+        "title": "Document 1 · Ouvrir la porte",
+        "text": "Un prix d’entrée ne ferme pas seulement une caisse sur un billet. Il pose une question à celui qui hésite : êtes-vous certain que cela en vaut la peine ? L’habitué répond sans réfléchir. La personne qui n’a jamais franchi le seuil d’un musée, qui doit payer aussi le transport et peut-être les places de ses enfants, renonce plus facilement.\n\nLa gratuité change le geste. On peut passer vingt minutes devant trois tableaux sans avoir le sentiment de perdre son argent. On peut revenir, se tromper, partir. La visite cesse d’être une sortie exceptionnelle que l’on doit rentabiliser et devient un usage possible de la ville, comme traverser un parc. Les collections publiques ont été constituées et sont entretenues en grande partie par la collectivité. Est-il absurde que celle-ci puisse les voir librement ?\n\nLe coût ne disparaît évidemment pas. Il est reporté sur les budgets publics, donc sur les contribuables. C’est un choix, qui doit être discuté comme celui d’entretenir des bibliothèques ou des terrains de sport. Il serait toutefois malhonnête de supprimer la billetterie en réduisant ensuite les horaires, les expositions ou les postes. Une porte ouverte sur des salles fermées n’élargit aucun accès.\n\nOn reproche à la mesure de profiter surtout à ceux qui visitaient déjà. L’effet est plausible lorsqu’elle reste isolée. Un jour gratuit annoncé sur un site spécialisé sera d’abord repéré par les initiés. La suppression du prix doit s’accompagner d’horaires en soirée, de signalétique claire, de médiateurs, de partenariats avec les centres sociaux et les lieux de travail. Elle n’est pas la solution entière ; elle retire une barrière et un signal d’exclusion.\n\nFaut-il étendre ce principe à tous les spectacles ? Pas nécessairement. Une représentation nécessite la présence répétée d’artistes et de techniciens, qui doivent être payés. Des tarifs choisis ou très bas peuvent convenir. Pour les collections permanentes et les espaces de rencontre, la gratuité exprime en revanche une idée forte : la culture commune n’est pas une récompense réservée à ceux qui savent déjà qu’ils l’aimeront. Elle laisse à chacun le temps de le découvrir, sans devoir justifier sa curiosité par une dépense.\n\nUn essai sérieux permettrait de le vérifier sur plusieurs années, en observant non seulement la fréquentation mais la provenance des visiteurs, les retours et les activités auxquelles ils participent. Les agents d’accueil devraient être associés à cette évaluation : ils voient les hésitations, entendent les questions et savent quelles familles repartent faute d’avoir compris le parcours. Si l’affluence augmente, il faudra accepter de financer les salles, la surveillance et la médiation nécessaires. La réussite ne consiste pas à remplir davantage des espaces inchangés, mais à donner à de nouveaux publics des raisons de considérer ce lieu comme le leur."
+      },
+      {
+        "title": "Document 2 · Ce que coûte le gratuit",
+        "text": "La gratuité est une proposition généreuse et un mot commode. Elle permet à un élu d’annoncer une démocratisation immédiate, photographies de files à l’appui. Mais compter davantage d’entrées ne dit pas qui entre, ni ce que les visiteurs emportent avec eux. Les habitués peuvent venir plus souvent et les touristes profiter d’une économie dont ils n’avaient pas besoin.\n\nPendant ce temps, la recette manquante doit être remplacée. Lorsque les finances se tendent, rien ne garantit qu’elle le sera durablement. On ajourne une restauration, on recrute moins de médiateurs, on multiplie les locations privées. L’établissement devient dépendant d’une décision qui peut changer après les élections. Demander à un visiteur aisé de contribuer n’a rien de scandaleux, si ceux qui en ont besoin sont réellement exonérés.\n\nLe prix n’est d’ailleurs qu’un obstacle parmi d’autres. Certaines personnes redoutent de ne pas comprendre, de parler trop fort, de ne pas avoir les codes. D’autres habitent loin, travaillent pendant les heures d’ouverture ou ne trouvent aucune œuvre qui semble leur parler. Une entrée libre ne traduit pas un cartel obscur, n’organise pas un bus, ne garde pas un enfant.\n\nUne politique ciblée peut employer l’argent plus efficacement : billets suspendus sans justification humiliante, tarifs selon les revenus, soirées conçues avec des associations, expositions itinérantes. La gratuité de certains moments permet la découverte sans abandonner toute recette. Il faut ensuite demander aux habitants ce qui les retient et mesurer le changement, au lieu de conclure à la réussite parce que la foule augmente.\n\nLa culture mérite un financement public solide. Cette conviction n’oblige pas à tout rendre gratuit. Les artistes ne vivent pas d’enthousiasme, et les bâtiments ne se chauffent pas avec des principes. La vraie ambition n’est pas d’obtenir une file plus longue, mais un public plus divers, qui se sente autorisé à critiquer, revenir et proposer. Cela demande du temps et des personnes, précisément les dépenses que l’on sacrifie le plus discrètement lorsque le prix affiché tombe à zéro.\n\nLe débat oublie parfois les petites structures. Une association qui gère une collection locale ne dispose pas des ressources d’un grand établissement. Quelques recettes financent l’impression d’un livret, l’accueil d’un atelier ou une réparation urgente. Imposer la gratuité sans compensation durable reviendrait à faire une promesse avec l’argent des autres. À l’inverse, la collectivité peut convenir avec elle de créneaux ouverts, de tarifs solidaires et de moyens pour aller vers les quartiers. Une règle adaptée au lieu vaut mieux qu’un symbole identique appliqué à des réalités très différentes."
+      }
     ]
   },
   {
@@ -10427,702 +10565,6 @@
       "Quelle certitude a changé ?",
       "Qu'avez-vous compris de vous-même ?",
       "Quelle question reste ouverte ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e1",
-    "prompt": "Rédigez un essai sur la tension entre liberté et sécurité dans les sociétés numériques. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle perspective opposez-vous ?",
-      "Quelle problématique personnelle construisez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e2",
-    "prompt": "Rédigez une lettre formelle argumentée à un ministère au sujet de la réforme de l'accès aux études supérieures. Adressez une objection prévisible et répondez-y.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Lettre formelle",
-    "task": "Lettre formelle",
-    "genre": "Lettre formelle",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle demande formulez-vous ?",
-      "Quel argument principal développez-vous ?",
-      "Quelle objection anticipez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e3",
-    "prompt": "Rédigez un article de fond sur la construction médiatique de la confiance. Distinguez les faits, les interprétations et les prises de position.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Article",
-    "task": "Article",
-    "genre": "Article",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel fait principal distinguez-vous ?",
-      "Quelle interprétation proposez-vous ?",
-      "Quelle prise de position assumez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e4",
-    "prompt": "Rédigez un rapport analytique sur les inégalités structurelles de santé. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Rapport",
-    "task": "Rapport",
-    "genre": "Rapport",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel diagnostic posez-vous ?",
-      "Quel scénario privilégiez-vous ?",
-      "Quelle recommandation est prioritaire ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e5",
-    "prompt": "Rédigez un essai sur la notion de mérite dans les politiques éducatives. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle perspective opposez-vous ?",
-      "Quelle problématique personnelle construisez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e6",
-    "prompt": "Rédigez une lettre formelle argumentée à un office de tourisme au sujet de la patrimonialisation des centres historiques. Adressez une objection prévisible et répondez-y.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Lettre formelle",
-    "task": "Lettre formelle",
-    "genre": "Lettre formelle",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle demande formulez-vous ?",
-      "Quel argument principal développez-vous ?",
-      "Quelle objection anticipez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e7",
-    "prompt": "Rédigez un article de fond sur la marchandisation de l'attention. Distinguez les faits, les interprétations et les prises de position.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Article",
-    "task": "Article",
-    "genre": "Article",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel fait principal distinguez-vous ?",
-      "Quelle interprétation proposez-vous ?",
-      "Quelle prise de position assumez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e8",
-    "prompt": "Rédigez un rapport analytique sur la transition écologique de votre territoire. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Rapport",
-    "task": "Rapport",
-    "genre": "Rapport",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel diagnostic posez-vous ?",
-      "Quel scénario privilégiez-vous ?",
-      "Quelle recommandation est prioritaire ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e9",
-    "prompt": "Rédigez un essai sur les limites de l'économie circulaire. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle perspective opposez-vous ?",
-      "Quelle problématique personnelle construisez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e10",
-    "prompt": "Rédigez une lettre formelle argumentée à un élu au sujet de la reconnaissance du travail invisible. Adressez une objection prévisible et répondez-y.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Lettre formelle",
-    "task": "Lettre formelle",
-    "genre": "Lettre formelle",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle demande formulez-vous ?",
-      "Quel argument principal développez-vous ?",
-      "Quelle objection anticipez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e11",
-    "prompt": "Rédigez un article de fond sur la gouvernance algorithmique. Distinguez les faits, les interprétations et les prises de position.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Article",
-    "task": "Article",
-    "genre": "Article",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel fait principal distinguez-vous ?",
-      "Quelle interprétation proposez-vous ?",
-      "Quelle prise de position assumez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e12",
-    "prompt": "Rédigez un rapport analytique sur les fractures numériques. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Rapport",
-    "task": "Rapport",
-    "genre": "Rapport",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel diagnostic posez-vous ?",
-      "Quel scénario privilégiez-vous ?",
-      "Quelle recommandation est prioritaire ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e13",
-    "prompt": "Rédigez un essai sur la propriété de soi à l'ère des données. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle perspective opposez-vous ?",
-      "Quelle problématique personnelle construisez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e14",
-    "prompt": "Rédigez une lettre formelle argumentée à une rédaction au sujet de la concentration des médias. Adressez une objection prévisible et répondez-y.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Lettre formelle",
-    "task": "Lettre formelle",
-    "genre": "Lettre formelle",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle demande formulez-vous ?",
-      "Quel argument principal développez-vous ?",
-      "Quelle objection anticipez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e15",
-    "prompt": "Rédigez un article de fond sur la démocratisation culturelle. Distinguez les faits, les interprétations et les prises de position.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Article",
-    "task": "Article",
-    "genre": "Article",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel fait principal distinguez-vous ?",
-      "Quelle interprétation proposez-vous ?",
-      "Quelle prise de position assumez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e16",
-    "prompt": "Rédigez un rapport analytique sur la place de l'éducation artistique. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Rapport",
-    "task": "Rapport",
-    "genre": "Rapport",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel diagnostic posez-vous ?",
-      "Quel scénario privilégiez-vous ?",
-      "Quelle recommandation est prioritaire ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e17",
-    "prompt": "Rédigez un essai sur la valeur de l'art à l'ère de la reproduction numérique. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle perspective opposez-vous ?",
-      "Quelle problématique personnelle construisez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e18",
-    "prompt": "Rédigez une lettre formelle argumentée à une bibliothèque au sujet de la censure des livres. Adressez une objection prévisible et répondez-y.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Lettre formelle",
-    "task": "Lettre formelle",
-    "genre": "Lettre formelle",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle demande formulez-vous ?",
-      "Quel argument principal développez-vous ?",
-      "Quelle objection anticipez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e19",
-    "prompt": "Rédigez un article de fond sur la marchandisation du temps libre. Montrez comment les frontières entre loisir et travail se déplacent.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Article",
-    "task": "Article",
-    "genre": "Article",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel fait principal distinguez-vous ?",
-      "Quelle interprétation proposez-vous ?",
-      "Quelle prise de position assumez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e20",
-    "prompt": "Rédigez un rapport analytique sur les conditions de l'engagement citoyen. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Rapport",
-    "task": "Rapport",
-    "genre": "Rapport",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel diagnostic posez-vous ?",
-      "Quel scénario privilégiez-vous ?",
-      "Quelle recommandation est prioritaire ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e21",
-    "prompt": "Rédigez un essai sur la notion de bien commun. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle perspective opposez-vous ?",
-      "Quelle problématique personnelle construisez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e22",
-    "prompt": "Rédigez une lettre formelle argumentée à un conseil départemental au sujet de la protection de l'enfance. Adressez une objection prévisible et répondez-y.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Lettre formelle",
-    "task": "Lettre formelle",
-    "genre": "Lettre formelle",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle demande formulez-vous ?",
-      "Quel argument principal développez-vous ?",
-      "Quelle objection anticipez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e23",
-    "prompt": "Rédigez un article de fond sur la solitude contemporaine. Distinguez les faits, les interprétations et les prises de position.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Article",
-    "task": "Article",
-    "genre": "Article",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel fait principal distinguez-vous ?",
-      "Quelle interprétation proposez-vous ?",
-      "Quelle prise de position assumez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e24",
-    "prompt": "Rédigez un rapport analytique sur la ségrégation spatiale. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Rapport",
-    "task": "Rapport",
-    "genre": "Rapport",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel diagnostic posez-vous ?",
-      "Quel scénario privilégiez-vous ?",
-      "Quelle recommandation est prioritaire ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e25",
-    "prompt": "Rédigez un essai sur le droit à la ville. Confrontez plusieurs perspectives et construisez une problématique personnelle.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle perspective opposez-vous ?",
-      "Quelle problématique personnelle construisez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e26",
-    "prompt": "Rédigez une lettre formelle argumentée à un élu au sujet de la désertification des services publics. Adressez une objection prévisible et répondez-y.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Lettre formelle",
-    "task": "Lettre formelle",
-    "genre": "Lettre formelle",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle demande formulez-vous ?",
-      "Quel argument principal développez-vous ?",
-      "Quelle objection anticipez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e27",
-    "prompt": "Rédigez un article de fond sur la dette publique comme choix politique. Distinguez les faits, les interprétations et les prises de position.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Article",
-    "task": "Article",
-    "genre": "Article",
-    "word_min": 260,
-    "word_max": 300,
-    "write_minutes": 80,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel fait principal distinguez-vous ?",
-      "Quelle interprétation proposez-vous ?",
-      "Quelle prise de position assumez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e28",
-    "prompt": "Rédigez un rapport analytique sur la reconnaissance du travail invisible. Formulez un diagnostic, des scénarios et des recommandations hiérarchisées.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Rapport",
-    "task": "Rapport",
-    "genre": "Rapport",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel diagnostic posez-vous ?",
-      "Quel scénario privilégiez-vous ?",
-      "Quelle recommandation est prioritaire ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c1e29",
-    "prompt": "La fin du plein emploi est-elle une menace ou une chance ? Confrontez plusieurs perspectives et construisez une problématique personnelle.",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Production écrite · Essai",
-    "task": "Essai",
-    "genre": "Essai",
-    "word_min": 280,
-    "word_max": 320,
-    "write_minutes": 90,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle perspective opposez-vous ?",
-      "Quelle problématique personnelle construisez-vous ?"
     ]
   },
   {

@@ -15,6 +15,8 @@ const ROOT = path.join(__dirname, '..');
 const LANGUAGES = ['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const EXAM_LANGUAGES = new Set(['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt']);
+// Dossier-based exams carry long source documents, so they hold fewer, fuller cards.
+const DOSSIER_EXAMS = { 'fr:C1': { speaking: 10, writing: 20 } };
 const LEVEL_SET = new Set(LEVELS);
 
 function readDaily(lang, slot) {
@@ -49,7 +51,12 @@ test('the gateway ships its own speaking, writing and fun-fact data', () => {
                     assert.equal(exam.length, 0, `${lang} ${slot}: A1 is general-only`);
                 } else if (EXAM_LANGUAGES.has(lang)) {
                     assert.equal(general.length, 50, `${lang} ${slot} ${level}: expected 50 general cards`);
-                    assert.equal(exam.length, 50, `${lang} ${slot} ${level}: expected 50 exam cards`);
+                    const dossier = DOSSIER_EXAMS[`${lang}:${level}`];
+                    const expected = dossier ? dossier[slot] : 50;
+                    assert.equal(exam.length, expected, `${lang} ${slot} ${level}: expected ${expected} exam cards`);
+                    if (dossier) {
+                        assert.ok(exam.every((card) => card.documents?.length >= 2 && card.documents.every((doc) => doc.title && doc.text)), `${lang} ${slot} ${level}: dossier cards need documents`);
+                    }
                     assert.ok(exam.every((card) => card.exam && card.part), `${lang} ${slot} ${level}: exam cards need exam/part labels`);
                 } else {
                     assert.equal(general.length, 50, `${lang} ${slot} ${level}: expected 50 general cards`);

@@ -1327,3 +1327,24 @@ body.cosy-dark-disabled .daily-strip-panel {
     flex: 0 1 auto;
   }
 }
+
+/* Exam source documents: collapsed by default, scrollable when open. */
+.daily-strip-documents summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--cosy-color-sage-dark, #375742);
+}
+
+.daily-strip-documents-body {
+    max-height: 22rem;
+    overflow-y: auto;
+    padding: 0 0.85rem;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--cosy-color-ink, #1C1917);
+}
+
+.daily-strip-documents-body h3 {
+    font-size: 1rem;
+    margin: 0.9rem 0 0.4rem;
+}

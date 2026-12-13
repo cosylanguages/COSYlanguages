@@ -50,7 +50,7 @@
   },
   {
     "id": "fr:speaking:c4",
-    "prompt": "Comment utilisez-vous votre téléphone chaque jour ?",
+    "prompt": "Comment utilisez-vous votre téléphone chaque jour ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -84,7 +84,7 @@
   },
   {
     "id": "fr:speaking:c6",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises utilisent des logiciels pour trier les candidatures avant qu’un recruteur ne les lise. Elles y gagnent du temps et affirment être plus objectives. Des candidats dénoncent une sélection opaque, qui écarte les parcours atypiques sans la moindre explication. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises utilisent des logiciels pour trier les candidatures avant qu’un recruteur ne les lise. Elles y gagnent du temps et affirment être plus objectives. Des candidats dénoncent une sélection opaque, qui écarte les parcours atypiques sans la moindre explication. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -101,39 +101,65 @@
   },
   {
     "id": "fr:speaking:c7",
-    "prompt": "Dans quelle mesure l'essor des nouvelles technologies redéfinit-il les relations humaines contemporaines ?",
+    "prompt": "« Faut-il organiser le lien social ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Les outils numériques rapprochent-ils vraiment les gens ?",
-      "Qu'avez-vous perdu avec ces changements ?",
-      "Quel contre-argument aux relations numériques est le plus fort ?"
+      "La vie affective des adultes est-elle vraiment l’affaire d’une commune ?",
+      "Ne confondez-vous pas la solitude et le manque de temps ?",
+      "Une amitié née d’un service payant a-t-elle moins de valeur ?"
     ],
-    "theme": "c1-numerique"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "Après trente ans, les amitiés ne se forment plus toutes seules. Les horaires se remplissent, les déménagements dispersent les proches, les lieux où l’on se croisait sans rendez-vous se raréfient. Des communes financent donc des cafés associatifs, des tables partagées, des ateliers. Leur pari : on ne peut pas décréter une amitié, mais on peut multiplier les occasions qu’elle naisse."
+      },
+      {
+        "title": "Document B",
+        "text": "Applications de rencontres amicales, soirées à thème, abonnements pour dîner avec des inconnus : la solitude est devenue un marché. Ces services répondent à un besoin réel. Ils entretiennent aussi l’idée qu’une relation se choisit sur catalogue et se remplace si elle déçoit, alors qu’un lien solide suppose de revenir, y compris les soirs où l’on n’en a pas envie."
+      },
+      {
+        "title": "Document C",
+        "text": "« Je n’ai pas envie qu’on s’occupe de ma vie sociale », confie une infirmière. « Ce qui me manque, ce n’est pas un programme d’activités, c’est du temps. Avec des horaires stables, je retrouverais mes amis sans l’aide de personne. »"
+      }
+    ]
   },
   {
     "id": "fr:speaking:c8",
-    "prompt": "Analysez l'impact des expressions idiomatiques sur la transmission de l'identité culturelle.",
+    "prompt": "« Peut-on encore se déconnecter du travail ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Une expression peut-elle mal vieillir ?",
-      "Faut-il enseigner les idiomes aux débutants ?",
-      "Quelle preuve sur les idiomes vous ferait changer d’avis ?"
+      "Une loi peut-elle changer une culture d’entreprise ?",
+      "La flexibilité ne suppose-t-elle pas des horaires différents ?",
+      "Quelle responsabilité attribuez-vous aux salariés eux-mêmes ?"
     ],
-    "theme": "c1-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "Les outils numériques ont offert une liberté appréciable : terminer un dossier chez soi, partir plus tôt, répondre quand cela nous arrange. Mais cette souplesse a effacé les bords de la journée. Le message du soir n’exige rien, dit-on. Il occupe pourtant l’esprit de celui qui le lit, surtout lorsqu’il vient de la personne qui l’évaluera."
+      },
+      {
+        "title": "Document B",
+        "text": "Plusieurs organisations coupent l’envoi des courriels à certaines heures. La mesure protège le repos, mais gêne ceux qui travaillent avec d’autres fuseaux ou préfèrent interrompre leur journée pour s’occuper d’un proche. Une règle unique peut devenir une nouvelle contrainte."
+      },
+      {
+        "title": "Document C",
+        "text": "« Personne ne m’oblige à répondre », explique un chef de projet. « Mais ceux qui répondent vite reçoivent les missions intéressantes. Alors je garde mon téléphone près de moi. Le vrai message n’est pas écrit dans le règlement : il se lit dans les promotions. »"
+      }
+    ]
   },
   {
     "id": "fr:speaking:c9",
@@ -273,7 +299,7 @@
   },
   {
     "id": "fr:speaking:c17",
-    "prompt": "Vous voulez vous inscrire dans une salle de sport. Demandez les prix et les horaires, puis choisissez. L’examinateur joue l’employé.",
+    "prompt": "Vous voulez vous inscrire dans une salle de sport. Demandez les prix et les horaires, puis choisissez. L’examinateur joue l’employé. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -290,7 +316,7 @@
   },
   {
     "id": "fr:speaking:c18",
-    "prompt": "Racontez votre dernier week-end.",
+    "prompt": "Racontez votre dernier week-end. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -307,7 +333,7 @@
   },
   {
     "id": "fr:speaking:c19",
-    "prompt": "Vous invitez un ami à sortir samedi. Il n’est pas libre à votre heure. Trouvez ensemble un moment et une activité. L’examinateur joue votre ami.",
+    "prompt": "Vous invitez un ami à sortir samedi. Il n’est pas libre à votre heure. Trouvez ensemble un moment et une activité. L’examinateur joue votre ami. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -341,7 +367,7 @@
   },
   {
     "id": "fr:speaking:c21",
-    "prompt": "Décrivez un ami ou une amie.",
+    "prompt": "Décrivez un ami ou une amie. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -358,7 +384,7 @@
   },
   {
     "id": "fr:speaking:c22",
-    "prompt": "Vous achetez un cadeau pour une collègue. Demandez conseil et choisissez. L’examinateur joue le vendeur.",
+    "prompt": "Vous achetez un cadeau pour une collègue. Demandez conseil et choisissez. L’examinateur joue le vendeur. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -375,7 +401,7 @@
   },
   {
     "id": "fr:speaking:c23",
-    "prompt": "Comment faites-vous vos courses : au marché, au magasin ou en ligne ?",
+    "prompt": "Comment faites-vous vos courses : au marché, au magasin ou en ligne ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -392,7 +418,7 @@
   },
   {
     "id": "fr:speaking:c24",
-    "prompt": "Vous cherchez une chambre en colocation. Posez des questions sur le loyer, la chambre et les règles. L’examinateur joue le colocataire.",
+    "prompt": "Vous cherchez une chambre en colocation. Posez des questions sur le loyer, la chambre et les règles. L’examinateur joue le colocataire. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -426,7 +452,7 @@
   },
   {
     "id": "fr:speaking:c26",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans certains pays, des salariés ont obtenu un « droit à la déconnexion ». Sur le terrain, beaucoup continuent de répondre le soir, par peur de paraître moins engagés que leurs collègues. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans certains pays, des salariés ont obtenu un « droit à la déconnexion ». Sur le terrain, beaucoup continuent de répondre le soir, par peur de paraître moins engagés que leurs collègues. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -443,7 +469,7 @@
   },
   {
     "id": "fr:speaking:c27",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La location touristique de courte durée permet à des propriétaires d’arrondir leurs revenus. Dans les quartiers recherchés, les logements pour les habitants se raréfient et les commerces de proximité changent de visage. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La location touristique de courte durée permet à des propriétaires d’arrondir leurs revenus. Dans les quartiers recherchés, les logements pour les habitants se raréfient et les commerces de proximité changent de visage. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -460,7 +486,7 @@
   },
   {
     "id": "fr:speaking:c28",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « De plus en plus d’entreprises testent la semaine de quatre jours. Les salariés disent mieux se reposer, mais certaines journées deviennent très longues. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « De plus en plus d’entreprises testent la semaine de quatre jours. Les salariés disent mieux se reposer, mais certaines journées deviennent très longues. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -477,7 +503,7 @@
   },
   {
     "id": "fr:speaking:c29",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines personnes confient leurs soucis à un assistant conversationnel, disponible à toute heure et qui ne juge pas. Des psychologues rappellent qu’une écoute toujours approbatrice n’aide pas forcément à avancer. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines personnes confient leurs soucis à un assistant conversationnel, disponible à toute heure et qui ne juge pas. Des psychologues rappellent qu’une écoute toujours approbatrice n’aide pas forcément à avancer. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -511,7 +537,7 @@
   },
   {
     "id": "fr:speaking:c31",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Choisir de ne pas avoir d’enfant est de plus en plus assumé publiquement. Pourtant, des adultes racontent devoir se justifier sans cesse, en famille comme au travail. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Choisir de ne pas avoir d’enfant est de plus en plus assumé publiquement. Pourtant, des adultes racontent devoir se justifier sans cesse, en famille comme au travail. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -528,7 +554,7 @@
   },
   {
     "id": "fr:speaking:c32",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des villes ouvrent leurs cours d’école au public en dehors des heures de classe. Ces espaces verts profitent à tout le quartier, mais posent des questions de bruit, d’entretien et de sécurité. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des villes ouvrent leurs cours d’école au public en dehors des heures de classe. Ces espaces verts profitent à tout le quartier, mais posent des questions de bruit, d’entretien et de sécurité. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -545,22 +571,34 @@
   },
   {
     "id": "fr:speaking:c33",
-    "prompt": "La mondialisation menace-t-elle davantage les langues qu'elle ne relie leurs locuteurs ? Discutez.",
-    "topic": "langues et mondialisation",
+    "prompt": "« Les animaux ont-ils leur place partout ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Quelles langues sont les plus menacées par la mondialisation ?",
-      "Quel rôle l’école peut-elle jouer pour les langues ?",
-      "Quelles implications la mondialisation a-t-elle pour les locuteurs ?"
+      "Interdire les animaux n’est-il pas plus simple ?",
+      "Le droit d’une personne allergique doit-il toujours l’emporter ?",
+      "Ne projetons-nous pas nos émotions sur les animaux ?"
     ],
-    "theme": "c1-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "Pour de nombreux adultes, un chien ou un chat fait partie du foyer. Ils demandent à voyager avec lui, à l’emmener au travail, à ne plus choisir entre leur logement et leur compagnon. Ces demandes disent l’importance d’un attachement longtemps jugé secondaire."
+      },
+      {
+        "title": "Document B",
+        "text": "Dans un bureau, un animal peut faciliter les conversations et détendre l’atmosphère. Il peut aussi déclencher des allergies, une peur profonde ou des difficultés de concentration. L’accord de la majorité ne suffit pas lorsque la gêne d’un seul devient quotidienne."
+      },
+      {
+        "title": "Document C",
+        "text": "Une vétérinaire rappelle que la présence permanente près de son propriétaire n’est pas toujours un bienfait pour l’animal. Le bruit, les trajets et les caresses répétées le fatiguent. Vouloir l’inclure partout revient parfois à penser à notre confort avant ses besoins."
+      }
+    ]
   },
   {
     "id": "fr:speaking:c34",
@@ -583,22 +621,34 @@
   },
   {
     "id": "fr:speaking:c35",
-    "prompt": "Vous ouvrez un débat sur la restitution des œuvres d'art contestées. Prononcez une déclaration liminaire de trois minutes.",
-    "topic": "artefacts et musées",
+    "prompt": "« Faut-il tout noter et tout mesurer ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Discours argumenté",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Comment répondez-vous à l'argument de la dispersion des collections ?",
-      "Qu'est-ce qu'une propriété légitime ?",
-      "Quelle preuve sur la restitution vous ferait changer d’avis ?"
+      "Mesurer n’est-il pas nécessaire pour progresser ?",
+      "Les données volontaires posent-elles vraiment un problème ?",
+      "Que perdrions-nous sans ces outils ?"
     ],
-    "theme": "c1-loisirs-culture"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "Une montre compte les pas, une application le sommeil, un tableau les tâches terminées. Ces repères rendent visibles des habitudes que la mémoire embellit volontiers. Ils peuvent encourager une personne à reprendre une activité ou à parler d’un problème."
+      },
+      {
+        "title": "Document B",
+        "text": "Le chiffre semble neutre, mais il choisit ce qui compte. Une promenade où l’on s’arrête pour discuter devient moins performante. Une nuit paisible peut inquiéter parce que l’écran lui attribue une mauvaise note. Nous finissons parfois par croire l’appareil contre notre propre expérience."
+      },
+      {
+        "title": "Document C",
+        "text": "Des employeurs ou des assureurs proposent des avantages à ceux qui partagent leurs données. La participation serait volontaire. Mais que vaut le choix lorsque le refus coûte plus cher, ou donne l’impression d’avoir quelque chose à cacher ?"
+      }
+    ]
   },
   {
     "id": "fr:speaking:c36",
@@ -621,22 +671,34 @@
   },
   {
     "id": "fr:speaking:c37",
-    "prompt": "Une université veut remplacer ses cours magistraux par des vidéos en ligne. Présentez une position argumentée.",
-    "topic": "cours en ligne",
+    "prompt": "« La ville appartient-elle aussi à la nuit ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Débat académique",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Quel effet sur l'évaluation des étudiants ?",
-      "Que perd-on sans l'amphithéâtre ?",
-      "Quel contre-argument aux vidéos en ligne est le plus fort ?"
+      "Celui qui s’installe en centre-ville n’accepte-t-il pas le bruit ?",
+      "Pourquoi financer des transports la nuit pour peu de personnes ?",
+      "Qui doit trancher lorsque la concertation échoue ?"
     ],
-    "theme": "c1-ecole"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "La vie nocturne fait travailler des cuisiniers, des musiciens et des agents de transport. Elle offre des rencontres à ceux dont les journées sont occupées. Une ville qui ferme tout tôt peut devenir inaccessible ou inquiétante pour une partie de ses habitants."
+      },
+      {
+        "title": "Document B",
+        "text": "Au-dessus des terrasses, d’autres tentent de dormir. Le bruit répété n’est pas un détail de confort. Il touche la santé, et ceux qui subissent le plus les nuisances n’ont pas toujours les moyens de déménager ou d’isoler leur logement."
+      },
+      {
+        "title": "Document C",
+        "text": "Certaines communes désignent une personne chargée de la nuit, qui réunit riverains, commerçants et services publics. La concertation permet d’adapter les horaires ou les transports. Encore faut-il qu’elle aboutisse à des décisions, au lieu de déplacer les conflits d’une réunion à l’autre."
+      }
+    ]
   },
   {
     "id": "fr:speaking:c38",
@@ -659,22 +721,34 @@
   },
   {
     "id": "fr:speaking:c39",
-    "prompt": "Le tourisme fait vivre les centres historiques mais les vide de leurs habitants. Pesez les deux aspects et proposez une politique.",
-    "topic": "tourisme de masse",
+    "prompt": "« Peut-on choisir librement son apparence au travail ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation nuancée",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Qui doit financer l'entretien de ces centres ?",
-      "Existe-t-il un nombre de visiteurs soutenable ?",
-      "Quelles implications le tourisme de masse a-t-il pour les centres historiques ?"
+      "Un employeur paie : n’a-t-il pas le droit d’imposer son image ?",
+      "Toute règle sur l’apparence est-elle discriminatoire ?",
+      "La diversité peut-elle réellement coexister avec l’uniforme ?"
     ],
-    "theme": "c1-tourisme"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "Les costumes reculent, les tatouages sont moins cachés, le tutoiement gagne du terrain. Beaucoup y voient la possibilité de travailler sans jouer un personnage. Les anciennes règles favorisaient souvent ceux dont le corps et les habitudes correspondaient déjà à la norme."
+      },
+      {
+        "title": "Document B",
+        "text": "Un code commun peut pourtant réduire les différences de revenus et rendre certaines fonctions immédiatement reconnaissables. Sans indication, chacun doit deviner ce qui sera jugé « correct ». La liberté affichée peut laisser les nouveaux venus plus vulnérables aux remarques informelles."
+      },
+      {
+        "title": "Document C",
+        "text": "« On me dit d’être moi-même », raconte une salariée, « puis on commente mes cheveux avant un rendez-vous important. » Une entreprise peut invoquer ses clients. Mais satisfaire leurs préférences justifie-t-il n’importe quelle exigence ?"
+      }
+    ]
   },
   {
     "id": "fr:speaking:c40",
@@ -954,7 +1028,7 @@
   },
   {
     "id": "fr:speaking:p2",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Beaucoup de gens demandent désormais à une intelligence artificielle d’écrire leurs messages. C’est rapide, mais tous les messages commencent à se ressembler. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Beaucoup de gens demandent désormais à une intelligence artificielle d’écrire leurs messages. C’est rapide, mais tous les messages commencent à se ressembler. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -971,7 +1045,7 @@
   },
   {
     "id": "fr:speaking:p3",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le bénévolat d’entreprise permet aux salariés de consacrer quelques journées payées à une association. Certains y voient un engagement sincère, d’autres une opération d’image. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le bénévolat d’entreprise permet aux salariés de consacrer quelques journées payées à une association. Certains y voient un engagement sincère, d’autres une opération d’image. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -988,22 +1062,34 @@
   },
   {
     "id": "fr:speaking:p4",
-    "prompt": "« Le travail à distance rend les équipes plus efficaces mais moins solidaires. » Exposez votre point de vue et répondez aux objections.",
-    "topic": "argumenter sur un sujet abstrait",
+    "prompt": "« Faut-il dire toute la vérité à ses proches ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TCF",
-    "part": "Tâche 3 · Expression d'un point de vue",
-    "task": "Argumenter sur un sujet abstrait",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
+    "prep_seconds": 3600,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Comment mesurer la solidarité d'une équipe ?",
-      "Que perd-on vraiment à distance ?",
-      "Quelle preuve sur le travail à distance vous ferait changer d’avis ?"
+      "Un mensonge par gentillesse n’est-il pas préférable ?",
+      "Qui décide que l’autre ne peut pas entendre la vérité ?",
+      "La transparence détruit-elle toute intimité ?"
     ],
-    "theme": "b2-travail"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "La franchise est souvent présentée comme une preuve de confiance. Elle permet de prendre des décisions à partir de faits, et non de suppositions. Un silence destiné à protéger peut être vécu, plus tard, comme une exclusion."
+      },
+      {
+        "title": "Document B",
+        "text": "Dire tout ce que l’on pense n’est pourtant pas la même chose que répondre honnêtement. Le moment, les mots et la demande de l’autre comptent. Il existe des avis que personne n’a sollicités, et des vérités qui servent surtout à soulager celui qui les prononce."
+      },
+      {
+        "title": "Document C",
+        "text": "Les tests génétiques, les messages conservés et les traces numériques rendent certains secrets plus difficiles à maintenir. Avons-nous pour autant le droit de découvrir tout ce qui concerne un proche, ou de révéler une information qui en engage plusieurs ?"
+      }
+    ]
   },
   {
     "id": "fr:speaking:gx1",
@@ -1208,7 +1294,7 @@
   },
   {
     "id": "fr:speaking:c44",
-    "prompt": "Comment allez-vous au travail ou en ville ?",
+    "prompt": "Comment allez-vous au travail ou en ville ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -1225,7 +1311,7 @@
   },
   {
     "id": "fr:speaking:c45",
-    "prompt": "Vous voulez un billet de train pour ce week-end. Demandez les horaires et le prix. L’examinateur joue l’employé.",
+    "prompt": "Vous voulez un billet de train pour ce week-end. Demandez les horaires et le prix. L’examinateur joue l’employé. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -1242,7 +1328,7 @@
   },
   {
     "id": "fr:speaking:c46",
-    "prompt": "Parlez d’un repas que vous avez aimé.",
+    "prompt": "Parlez d’un repas que vous avez aimé. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -1276,7 +1362,7 @@
   },
   {
     "id": "fr:speaking:c48",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salles de concert interdisent les téléphones et les enferment dans des pochettes. Le public se dit plus présent, mais certains spectateurs refusent qu’on leur retire leur appareil. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salles de concert interdisent les téléphones et les enferment dans des pochettes. Le public se dit plus présent, mais certains spectateurs refusent qu’on leur retire leur appareil. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -1293,7 +1379,7 @@
   },
   {
     "id": "fr:speaking:c49",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La seconde main séduit de plus en plus. Présentée comme un geste écologique, elle alimente aussi des achats impulsifs et une revente rapide de vêtements à peine portés. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La seconde main séduit de plus en plus. Présentée comme un geste écologique, elle alimente aussi des achats impulsifs et une revente rapide de vêtements à peine portés. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -1310,21 +1396,34 @@
   },
   {
     "id": "fr:speaking:c50",
-    "prompt": "Présentez une réflexion sur la place de la lecture dans une société dominée par l'image. Appuyez-vous sur des exemples précis.",
+    "prompt": "« Le temps libre doit-il être utile ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "La lecture est-elle un luxe ?",
-      "Quel rôle la famille peut-elle jouer dans la lecture ?",
-      "Que remarquerait un lecteur qui préfère l’image ?"
+      "Chercher à progresser rend-il forcément le loisir stressant ?",
+      "L’oisiveté est-elle un luxe ?",
+      "La société peut-elle protéger le temps libre sans dire comment l’utiliser ?"
     ],
-    "theme": "c1-loisirs-culture"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "Cours du soir, activités secondaires, objectifs sportifs : les loisirs ressemblent parfois à un second emploi. Ils procurent le plaisir d’apprendre et permettent de construire une identité hors du travail. Se fixer un défi n’est pas nécessairement céder à une obsession de performance."
+      },
+      {
+        "title": "Document B",
+        "text": "Mais l’on demande bientôt à la peinture de devenir une source de revenus, à la course de produire un record, aux vacances de fournir des images. Le moment sans résultat paraît gaspillé. Certaines personnes se sentent coupables lorsqu’elles se contentent de ne rien faire."
+      },
+      {
+        "title": "Document C",
+        "text": "Le repos véritable ne dépend pas seulement de la volonté. Des horaires irréguliers, des enfants, un parent à aider ou un second emploi découpent le temps. Célébrer le droit de flâner sans demander qui peut réellement l’exercer reste insuffisant."
+      }
+    ]
   },
   {
     "id": "fr:speaking:c51",
@@ -1346,21 +1445,34 @@
   },
   {
     "id": "fr:speaking:c52",
-    "prompt": "Une ville peut-elle être à la fois ouverte au tourisme et agréable pour ses habitants ? Analysez cette tension et prenez position.",
+    "prompt": "« Acheter local suffit-il ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Entretien",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Qui doit fixer les limites du tourisme urbain ?",
-      "Quel exemple vous convainc ?",
-      "Quelle hypothèse sur la ville ouverte façonne votre analyse ?"
+      "Le consommateur a-t-il réellement du pouvoir ?",
+      "Faut-il soutenir une production locale même plus chère ?",
+      "Les importations ne font-elles pas vivre aussi des travailleurs ?"
     ],
-    "theme": "c1-tourisme"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "Acheter près de chez soi soutient des métiers et rend les producteurs plus visibles. Le consommateur peut poser des questions, connaître les saisons et comprendre le coût du travail. Cette proximité crée une relation qu’une étiquette remplace difficilement."
+      },
+      {
+        "title": "Document B",
+        "text": "La distance ne résume pas l’effet d’un produit sur l’environnement. La manière de le cultiver, de le chauffer et de le conserver compte également. Acheter local par principe peut conduire à préférer une méthode peu efficace à une production lointaine mieux adaptée."
+      },
+      {
+        "title": "Document C",
+        "text": "Pour les ménages serrés, le choix n’est pas toujours possible. Les marchés ont des horaires limités et certains produits coûtent davantage. Faire de chaque achat un test moral laisse de côté les salaires, les règles agricoles et l’organisation de la distribution."
+      }
+    ]
   },
   {
     "id": "fr:speaking:gx5",
@@ -1565,7 +1677,7 @@
   },
   {
     "id": "fr:speaking:c56",
-    "prompt": "Vous avez acheté une veste trop petite. Vous retournez au magasin pour l’échanger. L’examinateur joue le vendeur.",
+    "prompt": "Vous avez acheté une veste trop petite. Vous retournez au magasin pour l’échanger. L’examinateur joue le vendeur. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -1599,7 +1711,7 @@
   },
   {
     "id": "fr:speaking:c58",
-    "prompt": "Que faites-vous pour être en bonne santé ?",
+    "prompt": "Que faites-vous pour être en bonne santé ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -1633,7 +1745,7 @@
   },
   {
     "id": "fr:speaking:c59",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certains employeurs proposent des congés illimités. La formule paraît généreuse, mais des salariés disent en prendre moins qu’avant, faute de repères sur ce qui est acceptable. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certains employeurs proposent des congés illimités. La formule paraît généreuse, mais des salariés disent en prendre moins qu’avant, faute de repères sur ce qui est acceptable. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -1667,7 +1779,7 @@
   },
   {
     "id": "fr:speaking:c61",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le dépistage génétique vendu sur internet promet de révéler ses origines ou ses risques de santé. Les résultats peuvent aussi bouleverser des familles entières et la confidentialité des données inquiète. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le dépistage génétique vendu sur internet promet de révéler ses origines ou ses risques de santé. Les résultats peuvent aussi bouleverser des familles entières et la confidentialité des données inquiète. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -1718,21 +1830,34 @@
   },
   {
     "id": "fr:speaking:c62",
-    "prompt": "Comment les villes peuvent-elles rendre les transports publics assez attractifs pour que les gens laissent leur voiture ? Pensez au prix, à la fiabilité et au confort.",
+    "prompt": "« Faut-il encore vouloir devenir propriétaire ? » Présentez une réflexion ordonnée à partir des documents (environ 10 minutes), puis débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé argumenté",
+    "part": "Exposé et entretien",
+    "task": "Exposé à partir d’un dossier",
     "prep_seconds": 3600,
-    "speak_seconds": 540,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Lequel de ces trois aspects compte le plus ?",
-      "Une taxe sur la congestion serait-elle juste ?",
-      "Quelle preuve sur les transports publics vous ferait changer d’avis ?"
+      "La propriété n’est-elle pas la meilleure protection pour la retraite ?",
+      "Encourager l’achat augmente-t-il la liberté de tous ?",
+      "Que faudrait-il changer pour que louer soit un choix serein ?"
     ],
-    "theme": "c1-urbanisme"
+    "documents": [
+      {
+        "title": "Document A",
+        "text": "Posséder son logement protège contre un départ imposé et permet d’aménager sa vie sans demander d’autorisation. Pour beaucoup, rembourser un emprunt ressemble aussi à une épargne, rassurante à l’approche de la retraite."
+      },
+      {
+        "title": "Document B",
+        "text": "L’achat immobilise pourtant des sommes importantes et attache à un lieu. Travaux, charges, séparation ou mutation peuvent transformer la sécurité attendue en piège. Un locataire bien protégé n’est pas nécessairement quelqu’un qui a moins bien réussi."
+      },
+      {
+        "title": "Document C",
+        "text": "« Mes amis me demandent quand je vais acheter », raconte un quadragénaire. « J’aimerais surtout savoir que je pourrai rester. Si le bail était sûr et le loyer prévisible, je n’aurais pas besoin de posséder les murs pour me sentir chez moi. »"
+      }
+    ]
   },
   {
     "id": "fr:speaking:c63",
@@ -1751,24 +1876,6 @@
       "Qu’est-ce qui est laissé de côté dans l’analyse de l’IA au travail ?"
     ],
     "theme": "c1-travail"
-  },
-  {
-    "id": "fr:speaking:c64",
-    "prompt": "Dans quelle mesure les États devraient-ils encadrer les contenus que les réseaux sociaux recommandent à leurs utilisateurs ?",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Entretien",
-    "task": "Argumenter et nuancer",
-    "prep_seconds": 3600,
-    "speak_seconds": 900,
-    "follow_ups": [
-      "Où se situe la frontière entre régulation et censure ?",
-      "Les utilisateurs peuvent-ils se protéger seuls ?",
-      "Quel contre-argument à la régulation des réseaux est le plus fort ?"
-    ],
-    "theme": "c1-numerique"
   },
   {
     "id": "fr:speaking:g24",
@@ -1808,7 +1915,7 @@
   },
   {
     "id": "fr:speaking:x1",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « La colocation n’est plus réservée aux étudiants. À trente, quarante ou soixante ans, certains la choisissent pour payer moins cher ou pour se sentir moins seuls. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « La colocation n’est plus réservée aux étudiants. À trente, quarante ou soixante ans, certains la choisissent pour payer moins cher ou pour se sentir moins seuls. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -1842,7 +1949,7 @@
   },
   {
     "id": "fr:speaking:x3",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Changer de métier à quarante ans n’a plus rien d’exceptionnel. Pourtant, il faut souvent accepter de redevenir débutant et de gagner moins pendant un temps. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Changer de métier à quarante ans n’a plus rien d’exceptionnel. Pourtant, il faut souvent accepter de redevenir débutant et de gagner moins pendant un temps. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -1893,7 +2000,7 @@
   },
   {
     "id": "fr:speaking:x6",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des restaurants demandent à leurs clients de ranger leur téléphone pendant le repas. Certains apprécient ce calme, d’autres trouvent que cela ne regarde personne. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des restaurants demandent à leurs clients de ranger leur téléphone pendant le repas. Certains apprécient ce calme, d’autres trouvent que cela ne regarde personne. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -1927,7 +2034,7 @@
   },
   {
     "id": "fr:speaking:x8",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Au lieu d’acheter neuf, beaucoup de personnes s’habillent d’occasion. Elles dépensent moins, mais achètent parfois plus souvent qu’avant. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Au lieu d’acheter neuf, beaucoup de personnes s’habillent d’occasion. Elles dépensent moins, mais achètent parfois plus souvent qu’avant. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -1978,7 +2085,7 @@
   },
   {
     "id": "fr:speaking:x11",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certains employeurs interdisent d’envoyer des courriels professionnels le soir. D’autres pensent que chacun doit organiser son temps comme il le veut. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certains employeurs interdisent d’envoyer des courriels professionnels le soir. D’autres pensent que chacun doit organiser son temps comme il le veut. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -1995,7 +2102,7 @@
   },
   {
     "id": "fr:speaking:x12",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans plusieurs entreprises, les réunions sont interdites un jour par semaine pour permettre de travailler sans interruption. Certains respirent, d’autres voient les autres jours déborder. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans plusieurs entreprises, les réunions sont interdites un jour par semaine pour permettre de travailler sans interruption. Certains respirent, d’autres voient les autres jours déborder. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2012,7 +2119,7 @@
   },
   {
     "id": "fr:speaking:x13",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des applications notent les restaurants, les médecins, les chauffeurs et même les locataires. Ces avis guident nos choix, mais une mauvaise note injuste peut coûter très cher. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des applications notent les restaurants, les médecins, les chauffeurs et même les locataires. Ces avis guident nos choix, mais une mauvaise note injuste peut coûter très cher. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2029,7 +2136,7 @@
   },
   {
     "id": "fr:speaking:x14",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La cohabitation entre générations se développe : une personne âgée loue une chambre à prix réduit à un jeune actif en échange d’une présence. L’idée est séduisante, la vie quotidienne parfois délicate. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La cohabitation entre générations se développe : une personne âgée loue une chambre à prix réduit à un jeune actif en échange d’une présence. L’idée est séduisante, la vie quotidienne parfois délicate. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2046,7 +2153,7 @@
   },
   {
     "id": "fr:speaking:x15",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des médias proposent des résumés d’actualité de quelques secondes. Ils touchent un large public, mais laissent peu de place au contexte et aux nuances. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des médias proposent des résumés d’actualité de quelques secondes. Ils touchent un large public, mais laissent peu de place au contexte et aux nuances. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2063,7 +2170,7 @@
   },
   {
     "id": "fr:speaking:x16",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Plusieurs villes réfléchissent à la gratuité des transports publics. Elle aiderait les ménages modestes, mais priverait le réseau de recettes nécessaires à son amélioration. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Plusieurs villes réfléchissent à la gratuité des transports publics. Elle aiderait les ménages modestes, mais priverait le réseau de recettes nécessaires à son amélioration. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2080,7 +2187,7 @@
   },
   {
     "id": "fr:speaking:x17",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salariés cumulent un emploi principal et une petite activité le soir. Pour les uns, c’est une liberté et un tremplin ; pour d’autres, la preuve que les salaires ne suffisent plus. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salariés cumulent un emploi principal et une petite activité le soir. Pour les uns, c’est une liberté et un tremplin ; pour d’autres, la preuve que les salaires ne suffisent plus. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2097,7 +2204,7 @@
   },
   {
     "id": "fr:speaking:x18",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le marché du « bien-être » propose des applications de méditation, des retraites et des compléments. Certains y trouvent un réel soutien, d’autres paient cher pour supporter des conditions de vie qui mériteraient d’être changées. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le marché du « bien-être » propose des applications de méditation, des retraites et des compléments. Certains y trouvent un réel soutien, d’autres paient cher pour supporter des conditions de vie qui mériteraient d’être changées. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2114,7 +2221,7 @@
   },
   {
     "id": "fr:speaking:x19",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des musées proposent des visites virtuelles de grande qualité. Elles rendent la culture accessible à distance, mais certains craignent qu’elles ne découragent les visites réelles. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des musées proposent des visites virtuelles de grande qualité. Elles rendent la culture accessible à distance, mais certains craignent qu’elles ne découragent les visites réelles. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2131,7 +2238,7 @@
   },
   {
     "id": "fr:speaking:x20",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La nourriture à base d’insectes ou de viande cultivée est présentée comme une solution d’avenir. Elle suscite autant de curiosité que de méfiance, notamment chez les éleveurs. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La nourriture à base d’insectes ou de viande cultivée est présentée comme une solution d’avenir. Elle suscite autant de curiosité que de méfiance, notamment chez les éleveurs. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2148,7 +2255,7 @@
   },
   {
     "id": "fr:speaking:x21",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des couples choisissent de vivre chacun chez soi tout en formant une famille ou un couple stable. Ils défendent leur indépendance ; leur entourage doute parfois de leur engagement. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des couples choisissent de vivre chacun chez soi tout en formant une famille ou un couple stable. Ils défendent leur indépendance ; leur entourage doute parfois de leur engagement. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2165,7 +2272,7 @@
   },
   {
     "id": "fr:speaking:x22",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les influenceurs recommandent des produits à des milliers de personnes. La frontière entre avis sincère et publicité payée reste parfois floue, malgré les obligations de transparence. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les influenceurs recommandent des produits à des milliers de personnes. La frontière entre avis sincère et publicité payée reste parfois floue, malgré les obligations de transparence. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2182,7 +2289,7 @@
   },
   {
     "id": "fr:speaking:x23",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines communes éteignent l’éclairage public au milieu de la nuit pour économiser l’énergie et protéger la faune. Des habitants, surtout ceux qui rentrent tard, se sentent moins en sécurité. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines communes éteignent l’éclairage public au milieu de la nuit pour économiser l’énergie et protéger la faune. Des habitants, surtout ceux qui rentrent tard, se sentent moins en sécurité. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2199,7 +2306,7 @@
   },
   {
     "id": "fr:speaking:x24",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises installent des logiciels qui mesurent l’activité des salariés à distance. Elles invoquent la productivité, les employés parlent de surveillance. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises installent des logiciels qui mesurent l’activité des salariés à distance. Elles invoquent la productivité, les employés parlent de surveillance. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2216,7 +2323,7 @@
   },
   {
     "id": "fr:speaking:x25",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les jeux vidéo ne sont plus réservés aux adolescents : beaucoup d’adultes y jouent pour se détendre ou retrouver des amis. Certains proches y voient toujours une perte de temps. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les jeux vidéo ne sont plus réservés aux adolescents : beaucoup d’adultes y jouent pour se détendre ou retrouver des amis. Certains proches y voient toujours une perte de temps. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -2229,329 +2336,6 @@
       "Est-ce différent de regarder une série ?",
       "Où commence l’excès ?",
       "Un jeu peut-il être une œuvre culturelle ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x26",
-    "prompt": "La génération « boomerang » — ces jeunes adultes qui retournent vivre chez leurs parents — est-elle un symptôme de crise ou une nouvelle solidarité familiale ?",
-    "topic": "La famille",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-famille",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelles conséquences pour l'autonomie des jeunes ?",
-      "Faut-il encourager ou décourager ce retour ?",
-      "Que remarquerait un jeune qui refuse de revenir chez ses parents ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x27",
-    "prompt": "Le vote des jeunes est en baisse dans de nombreuses démocraties. Analysez les causes et proposez des remèdes.",
-    "topic": "La vie en société",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-vie-societe",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Faut-il rendre le vote obligatoire ?",
-      "Comment intéresser les jeunes à la vie publique ?",
-      "Qu’est-ce qui est laissé de côté dans l’analyse du vote des jeunes ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x28",
-    "prompt": "La classe inversée et l'école numérique transforment le métier d'enseignant. Dans quelle mesure ces innovations changent-elles son rôle ?",
-    "topic": "L'école",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-ecole",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Le professeur risque-t-il de devenir un simple accompagnateur ?",
-      "Quelles inégalités ces méthodes peuvent-elles créer ?",
-      "Quel contre-argument à l’école numérique est le plus fort ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x29",
-    "prompt": "Le droit à la déconnexion est-il compatible avec les nouvelles attentes de disponibilité des entreprises ?",
-    "topic": "Le monde du travail",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Entretien",
-    "task": "Entretien",
-    "theme": "c1-travail",
-    "prep_seconds": 3600,
-    "speak_seconds": 900,
-    "follow_ups": [
-      "Faut-il légiférer ou laisser les entreprises négocier ?",
-      "Comment protéger les salariés les plus vulnérables ?",
-      "Que remarquerait un salarié qui tient à rester joignable ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x30",
-    "prompt": "La ville intelligente promet plus d'efficacité mais collecte toujours plus de données. Faut-il y voir un progrès ou une menace ?",
-    "topic": "L'urbanisme",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-urbanisme",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Qui doit contrôler les données urbaines ?",
-      "La technologie peut-elle remplacer la concertation citoyenne ?",
-      "Quelles implications la ville intelligente a-t-elle pour les libertés ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x31",
-    "prompt": "La décroissance est-elle une réponse réaliste à la crise écologique ou un renoncement au développement ?",
-    "topic": "L'environnement",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-environnement",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Comment financer la transition sans croissance ?",
-      "Les pays les plus pauvres peuvent-ils suivre ce modèle ?",
-      "Quelle hypothèse sur la décroissance façonne votre analyse ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x32",
-    "prompt": "La pollution numérique est souvent invisible. Comment sensibiliser les usagers à l'empreinte de leurs usages ?",
-    "topic": "Le numérique",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Entretien",
-    "task": "Entretien",
-    "theme": "c1-numerique",
-    "prep_seconds": 3600,
-    "speak_seconds": 900,
-    "follow_ups": [
-      "Faut-il taxer les services les plus gourmands ?",
-      "Les entreprises sont-elles plus responsables que les particuliers ?",
-      "Que remarquerait un usager qui se croit économe ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x33",
-    "prompt": "Les faux avis sur les plateformes de vente minent la confiance. Quelles régulations seraient efficaces ?",
-    "topic": "La consommation",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-consommation",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Les plateformes peuvent-elles s'autoréguler ?",
-      "Comment protéger les petits commerçants ?",
-      "Quelles implications les faux avis ont-ils pour la confiance ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x34",
-    "prompt": "Manger local suffit-il à rendre notre alimentation durable ? Analysez les limites de cette promesse.",
-    "topic": "L'alimentation",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Entretien",
-    "task": "Entretien",
-    "theme": "c1-alimentation",
-    "prep_seconds": 3600,
-    "speak_seconds": 900,
-    "follow_ups": [
-      "Le local est-il toujours plus écologique ?",
-      "Quel rôle pour les circuits courts dans les villes ?",
-      "Quels compromis le manger local implique-t-il ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x35",
-    "prompt": "La méfiance à l'égard des médias traditionnels profite aux sources alternatives. Comment rétablir la confiance ?",
-    "topic": "Les médias",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-medias",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "L'éducation aux médias doit-elle commencer à l'école primaire ?",
-      "Les plateformes doivent-elles être responsables des contenus ?",
-      "Que remarquerait un journaliste qui défend les médias traditionnels ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x36",
-    "prompt": "L'e-sport est-il un sport comme les autres ? Discutez sa reconnaissance institutionnelle.",
-    "topic": "Les loisirs et la culture",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Entretien",
-    "task": "Entretien",
-    "theme": "c1-loisirs-culture",
-    "prep_seconds": 3600,
-    "speak_seconds": 900,
-    "follow_ups": [
-      "Faut-il l'inscrire aux Jeux olympiques ?",
-      "Quels risques pour la santé des joueurs ?",
-      "Quelles implications la reconnaissance de l’e-sport a-t-elle ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x37",
-    "prompt": "Le surtourisme vide les centres historiques de leurs habitants. Faut-il limiter le nombre de visiteurs ?",
-    "topic": "Le tourisme",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-tourisme",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Qui doit fixer les limites du surtourisme ?",
-      "Comment concilier économie touristique et vie locale ?",
-      "Quel contre-argument à la limitation des visiteurs est le plus fort ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x38",
-    "prompt": "Le revenu universel est-il une protection nécessaire face à la précarité ou un frein au travail ?",
-    "topic": "L'économie",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-economie",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Comment le financer ?",
-      "Faut-il le réserver aux plus modestes ?",
-      "Que remarquerait un économiste qui craint le revenu universel ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x39",
-    "prompt": "La médecine prédictive pose des questions éthiques. Jusqu'où faut-il anticiper les maladies ?",
-    "topic": "La santé",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-sante",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Faut-il informer les patients de tous les risques ?",
-      "Quel rôle pour les assurances ?",
-      "Quelles implications la médecine prédictive a-t-elle pour les assurances ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x40",
-    "prompt": "Le tourisme spatial peut-il être justifié alors que la Terre fait face à une crise climatique ?",
-    "topic": "La recherche spatiale",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Entretien",
-    "task": "Entretien",
-    "theme": "c1-recherche-spatiale",
-    "prep_seconds": 3600,
-    "speak_seconds": 900,
-    "follow_ups": [
-      "La recherche spatiale détourne-t-elle des ressources utiles ?",
-      "Quel avenir pour les vols habités ?",
-      "Quelle hypothèse sur le tourisme spatial façonne votre analyse ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x41",
-    "prompt": "L'homme augmenté repousse les limites du corps humain. Où s'arrête le soin et où commence l'inégalité ?",
-    "topic": "Les progrès & dangers de la science",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-science",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Faut-il autoriser les implants à des fins non médicales ?",
-      "Qui pourra accéder à ces technologies ?",
-      "Que remarquerait une personne en situation de handicap ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x42",
-    "prompt": "L'invasion de l'anglais dans l'espace public menace-t-elle la place du français ? Analysez et nuancez.",
-    "topic": "Les langues et la francophonie",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Exposé",
-    "theme": "c1-langues-francophonie",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Faut-il protéger la langue par la loi ?",
-      "Le français peut-il rester une langue de création ?",
-      "Qu’est-ce qui est laissé de côté dans le débat sur l’anglais ?"
     ]
   },
   {
@@ -4129,7 +3913,7 @@
   },
   {
     "id": "fr:speaking:a2e1",
-    "prompt": "Vous prenez un rendez-vous chez le coiffeur. Choisissez le jour et demandez le prix. L’examinateur joue le coiffeur.",
+    "prompt": "Vous prenez un rendez-vous chez le coiffeur. Choisissez le jour et demandez le prix. L’examinateur joue le coiffeur. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4146,7 +3930,7 @@
   },
   {
     "id": "fr:speaking:a2e2",
-    "prompt": "Parlez d’un film ou d’une série que vous aimez.",
+    "prompt": "Parlez d’un film ou d’une série que vous aimez. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4163,7 +3947,7 @@
   },
   {
     "id": "fr:speaking:a2e3",
-    "prompt": "Vous organisez un dîner avec une amie. Décidez du menu et des courses. L’examinateur joue votre amie.",
+    "prompt": "Vous organisez un dîner avec une amie. Décidez du menu et des courses. L’examinateur joue votre amie. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4197,7 +3981,7 @@
   },
   {
     "id": "fr:speaking:a2e5",
-    "prompt": "Décrivez le logement que vous voudriez avoir.",
+    "prompt": "Décrivez le logement que vous voudriez avoir. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4214,7 +3998,7 @@
   },
   {
     "id": "fr:speaking:a2e6",
-    "prompt": "Vous louez un vélo pour la journée. Posez vos questions et choisissez un vélo. L’examinateur joue le loueur.",
+    "prompt": "Vous louez un vélo pour la journée. Posez vos questions et choisissez un vélo. L’examinateur joue le loueur. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4231,7 +4015,7 @@
   },
   {
     "id": "fr:speaking:a2e7",
-    "prompt": "Racontez un voyage.",
+    "prompt": "Racontez un voyage. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4248,7 +4032,7 @@
   },
   {
     "id": "fr:speaking:a2e8",
-    "prompt": "Vous voulez suivre un cours de cuisine. Renseignez-vous sur le jour, le prix et le programme. L’examinateur joue la personne de l’accueil.",
+    "prompt": "Vous voulez suivre un cours de cuisine. Renseignez-vous sur le jour, le prix et le programme. L’examinateur joue la personne de l’accueil. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4282,7 +4066,7 @@
   },
   {
     "id": "fr:speaking:a2e10",
-    "prompt": "Quelle est votre saison préférée ? Expliquez pourquoi.",
+    "prompt": "Quelle est votre saison préférée ? Expliquez pourquoi. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4299,7 +4083,7 @@
   },
   {
     "id": "fr:speaking:a2e11",
-    "prompt": "Vous réservez une table pour un groupe d’amis. Expliquez ce que vous voulez. L’examinateur joue le serveur.",
+    "prompt": "Vous réservez une table pour un groupe d’amis. Expliquez ce que vous voulez. L’examinateur joue le serveur. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4316,7 +4100,7 @@
   },
   {
     "id": "fr:speaking:a2e12",
-    "prompt": "Parlez d’un objet important pour vous.",
+    "prompt": "Parlez d’un objet important pour vous. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4333,7 +4117,7 @@
   },
   {
     "id": "fr:speaking:a2e13",
-    "prompt": "Vous demandez à votre voisin de s’occuper de votre chat pendant vos vacances. Expliquez ce qu’il faut faire. L’examinateur joue votre voisin.",
+    "prompt": "Vous demandez à votre voisin de s’occuper de votre chat pendant vos vacances. Expliquez ce qu’il faut faire. L’examinateur joue votre voisin. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4367,7 +4151,7 @@
   },
   {
     "id": "fr:speaking:a2e15",
-    "prompt": "Comment fêtez-vous votre anniversaire ?",
+    "prompt": "Comment fêtez-vous votre anniversaire ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4384,7 +4168,7 @@
   },
   {
     "id": "fr:speaking:a2e16",
-    "prompt": "Vous êtes à la pharmacie parce que vous avez un rhume. Expliquez et posez des questions. L’examinateur joue le pharmacien.",
+    "prompt": "Vous êtes à la pharmacie parce que vous avez un rhume. Expliquez et posez des questions. L’examinateur joue le pharmacien. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4401,7 +4185,7 @@
   },
   {
     "id": "fr:speaking:a2e17",
-    "prompt": "Parlez de votre premier travail ou d’un travail que vous connaissez.",
+    "prompt": "Parlez de votre premier travail ou d’un travail que vous connaissez. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4418,7 +4202,7 @@
   },
   {
     "id": "fr:speaking:a2e18",
-    "prompt": "Vous voulez changer votre forfait de téléphone, qui est trop cher. L’examinateur joue le conseiller.",
+    "prompt": "Vous voulez changer votre forfait de téléphone, qui est trop cher. L’examinateur joue le conseiller. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4452,7 +4236,7 @@
   },
   {
     "id": "fr:speaking:a2e20",
-    "prompt": "Comment organisez-vous le ménage chez vous ?",
+    "prompt": "Comment organisez-vous le ménage chez vous ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4469,7 +4253,7 @@
   },
   {
     "id": "fr:speaking:a2e21",
-    "prompt": "Vous achetez un meuble d’occasion à un particulier. Posez des questions et discutez le prix. L’examinateur joue la personne qui vend.",
+    "prompt": "Vous achetez un meuble d’occasion à un particulier. Posez des questions et discutez le prix. L’examinateur joue la personne qui vend. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4486,7 +4270,7 @@
   },
   {
     "id": "fr:speaking:a2e22",
-    "prompt": "Décrivez un endroit où vous aimez vous reposer.",
+    "prompt": "Décrivez un endroit où vous aimez vous reposer. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4503,7 +4287,7 @@
   },
   {
     "id": "fr:speaking:a2e23",
-    "prompt": "Vous avez perdu votre sac dans le bus. Décrivez-le au bureau des objets trouvés. L’examinateur joue l’employé.",
+    "prompt": "Vous avez perdu votre sac dans le bus. Décrivez-le au bureau des objets trouvés. L’examinateur joue l’employé. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4537,7 +4321,7 @@
   },
   {
     "id": "fr:speaking:a2e25",
-    "prompt": "Quelle musique écoutez-vous ?",
+    "prompt": "Quelle musique écoutez-vous ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4554,7 +4338,7 @@
   },
   {
     "id": "fr:speaking:a2e26",
-    "prompt": "Vous proposez à un collègue de partager la voiture pour aller au travail. Organisez les trajets et les frais. L’examinateur joue votre collègue.",
+    "prompt": "Vous proposez à un collègue de partager la voiture pour aller au travail. Organisez les trajets et les frais. L’examinateur joue votre collègue. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4571,7 +4355,7 @@
   },
   {
     "id": "fr:speaking:a2e27",
-    "prompt": "Parlez d’un animal que vous avez ou que vous connaissez.",
+    "prompt": "Parlez d’un animal que vous avez ou que vous connaissez. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4588,7 +4372,7 @@
   },
   {
     "id": "fr:speaking:a2e28",
-    "prompt": "Vous réservez une chambre d’hôtel. Demandez le prix et les services. L’examinateur joue le réceptionniste.",
+    "prompt": "Vous réservez une chambre d’hôtel. Demandez le prix et les services. L’examinateur joue le réceptionniste. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4622,7 +4406,7 @@
   },
   {
     "id": "fr:speaking:a2e30",
-    "prompt": "Que ferez-vous pendant vos prochaines vacances ?",
+    "prompt": "Que ferez-vous pendant vos prochaines vacances ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4639,7 +4423,7 @@
   },
   {
     "id": "fr:speaking:a2e31",
-    "prompt": "Votre colis n’est pas arrivé. Vous allez à la poste pour avoir des informations. L’examinateur joue l’employé.",
+    "prompt": "Votre colis n’est pas arrivé. Vous allez à la poste pour avoir des informations. L’examinateur joue l’employé. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4656,7 +4440,7 @@
   },
   {
     "id": "fr:speaking:a2e32",
-    "prompt": "Qu’est-ce que vous faisiez quand vous aviez dix-huit ans ?",
+    "prompt": "Qu’est-ce que vous faisiez quand vous aviez dix-huit ans ? (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -4673,7 +4457,7 @@
   },
   {
     "id": "fr:speaking:a2e33",
-    "prompt": "Vous voulez faire une randonnée avec un guide. Demandez la durée, la difficulté et ce qu’il faut apporter. L’examinateur joue le guide.",
+    "prompt": "Vous voulez faire une randonnée avec un guide. Demandez la durée, la difficulté et ce qu’il faut apporter. L’examinateur joue le guide. (Préparation : 10 minutes pour les parties 2 et 3 ensemble.)",
     "level": "A2",
     "curated": true,
     "track": "exam",
@@ -5370,7 +5154,7 @@
   },
   {
     "id": "fr:speaking:b1e2",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Se faire des amis à l’âge adulte demande de l’organisation. Des applications et des clubs proposent maintenant des rencontres uniquement amicales. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Se faire des amis à l’âge adulte demande de l’organisation. Des applications et des clubs proposent maintenant des rencontres uniquement amicales. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5421,7 +5205,7 @@
   },
   {
     "id": "fr:speaking:b1e5",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Dans plusieurs villes, le centre est fermé aux voitures certains jours. Les promeneurs sont ravis, mais des commerçants craignent de perdre des clients. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Dans plusieurs villes, le centre est fermé aux voitures certains jours. Les promeneurs sont ravis, mais des commerçants craignent de perdre des clients. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5455,7 +5239,7 @@
   },
   {
     "id": "fr:speaking:b1e7",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Les plats livrés à domicile font gagner du temps. Ils coûtent cependant plus cher, produisent des déchets et reposent sur des livreurs souvent mal payés. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Les plats livrés à domicile font gagner du temps. Ils coûtent cependant plus cher, produisent des déchets et reposent sur des livreurs souvent mal payés. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5506,7 +5290,7 @@
   },
   {
     "id": "fr:speaking:b1e10",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Prendre soin de ses parents âgés tout en travaillant est le quotidien de nombreux adultes. Tous ne reçoivent pas d’aide de leur entreprise. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Prendre soin de ses parents âgés tout en travaillant est le quotidien de nombreux adultes. Tous ne reçoivent pas d’aide de leur entreprise. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5540,7 +5324,7 @@
   },
   {
     "id": "fr:speaking:b1e12",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certaines personnes partent travailler quelques mois à l’étranger avec leur ordinateur. Elles découvrent un pays, mais font parfois monter les loyers. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certaines personnes partent travailler quelques mois à l’étranger avec leur ordinateur. Elles découvrent un pays, mais font parfois monter les loyers. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5591,7 +5375,7 @@
   },
   {
     "id": "fr:speaking:b1e15",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Le sport est de plus en plus souvent mesuré par une montre connectée : pas, sommeil, rythme du cœur. Pour certains, c’est motivant ; pour d’autres, c’est une pression. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Le sport est de plus en plus souvent mesuré par une montre connectée : pas, sommeil, rythme du cœur. Pour certains, c’est motivant ; pour d’autres, c’est une pression. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5625,7 +5409,7 @@
   },
   {
     "id": "fr:speaking:b1e17",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des salariés choisissent de gagner moins pour avoir plus de temps libre. Leurs proches ne comprennent pas toujours ce choix. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des salariés choisissent de gagner moins pour avoir plus de temps libre. Leurs proches ne comprennent pas toujours ce choix. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5676,7 +5460,7 @@
   },
   {
     "id": "fr:speaking:b1e20",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Les séries se regardent souvent seul, chacun sur son écran. Il y a quelques années, toute une famille suivait le même programme au même moment. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Les séries se regardent souvent seul, chacun sur son écran. Il y a quelques années, toute une famille suivait le même programme au même moment. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5710,7 +5494,7 @@
   },
   {
     "id": "fr:speaking:b1e22",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Dans certaines entreprises, les bureaux attribués ont disparu : on s’installe chaque jour à une place différente. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Dans certaines entreprises, les bureaux attribués ont disparu : on s’installe chaque jour à une place différente. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5761,7 +5545,7 @@
   },
   {
     "id": "fr:speaking:b1e25",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des bibliothèques d’objets permettent d’emprunter une perceuse, une tente ou un appareil à raclette au lieu de les acheter. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Des bibliothèques d’objets permettent d’emprunter une perceuse, une tente ou un appareil à raclette au lieu de les acheter. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5795,7 +5579,7 @@
   },
   {
     "id": "fr:speaking:b1e27",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Beaucoup d’adultes apprennent une langue avec une application, quelques minutes par jour. C’est pratique, mais parler avec quelqu’un reste une autre affaire. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Beaucoup d’adultes apprennent une langue avec une application, quelques minutes par jour. C’est pratique, mais parler avec quelqu’un reste une autre affaire. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5846,7 +5630,7 @@
   },
   {
     "id": "fr:speaking:b1e30",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certaines personnes publient chaque moment de leur vie en ligne, y compris des photos de leurs proches, sans toujours leur demander leur avis. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Certaines personnes publient chaque moment de leur vie en ligne, y compris des photos de leurs proches, sans toujours leur demander leur avis. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -5880,7 +5664,7 @@
   },
   {
     "id": "fr:speaking:b1e32",
-    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Adopter un animal quand on travaille toute la journée est une question délicate. Il tient compagnie, mais il demande du temps et de l’argent. »",
+    "prompt": "Dégagez le thème de ce texte, puis donnez votre point de vue avec des exemples : « Adopter un animal quand on travaille toute la journée est une question délicate. Il tient compagnie, mais il demande du temps et de l’argent. » (Préparation : 10 minutes.)",
     "level": "B1",
     "curated": true,
     "track": "exam",
@@ -6662,7 +6446,7 @@
   },
   {
     "id": "fr:speaking:b2e1",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des restaurants suppriment les menus papier et les commandes à table au profit d’un code à scanner. Le service est plus rapide, mais une partie de la clientèle se sent exclue. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des restaurants suppriment les menus papier et les commandes à table au profit d’un code à scanner. Le service est plus rapide, mais une partie de la clientèle se sent exclue. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6679,7 +6463,7 @@
   },
   {
     "id": "fr:speaking:b2e2",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le travail de nuit et du week-end reste indispensable dans les hôpitaux, les transports ou la restauration. Ceux qui l’assurent disent manquer de reconnaissance. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Le travail de nuit et du week-end reste indispensable dans les hôpitaux, les transports ou la restauration. Ceux qui l’assurent disent manquer de reconnaissance. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6696,7 +6480,7 @@
   },
   {
     "id": "fr:speaking:b2e3",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des associations proposent de réparer ensemble les appareils en panne. Ces ateliers créent du lien, mais de nombreux objets sont conçus pour être presque impossibles à ouvrir. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des associations proposent de réparer ensemble les appareils en panne. Ces ateliers créent du lien, mais de nombreux objets sont conçus pour être presque impossibles à ouvrir. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6713,7 +6497,7 @@
   },
   {
     "id": "fr:speaking:b2e4",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La chirurgie et les retouches esthétiques se banalisent, portées par les filtres et les images en ligne. Pour certains, chacun dispose de son corps ; pour d’autres, la pression est immense. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La chirurgie et les retouches esthétiques se banalisent, portées par les filtres et les images en ligne. Pour certains, chacun dispose de son corps ; pour d’autres, la pression est immense. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6730,7 +6514,7 @@
   },
   {
     "id": "fr:speaking:b2e5",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines personnes quittent les réseaux sociaux et disent retrouver du temps et de la tranquillité. D’autres ne peuvent pas s’en passer, pour leur travail ou pour garder le contact. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines personnes quittent les réseaux sociaux et disent retrouver du temps et de la tranquillité. D’autres ne peuvent pas s’en passer, pour leur travail ou pour garder le contact. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6747,7 +6531,7 @@
   },
   {
     "id": "fr:speaking:b2e6",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salaires affichés dans les offres d’emploi permettraient de négocier plus équitablement. Des employeurs craignent des tensions entre collègues et la concurrence. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des salaires affichés dans les offres d’emploi permettraient de négocier plus équitablement. Des employeurs craignent des tensions entre collègues et la concurrence. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6764,7 +6548,7 @@
   },
   {
     "id": "fr:speaking:b2e7",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Voyager en train plutôt qu’en avion est souvent présenté comme un choix responsable. Le trajet est pourtant parfois plus long et nettement plus cher. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Voyager en train plutôt qu’en avion est souvent présenté comme un choix responsable. Le trajet est pourtant parfois plus long et nettement plus cher. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6781,7 +6565,7 @@
   },
   {
     "id": "fr:speaking:b2e8",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les bibliothèques deviennent des lieux de vie : on y travaille, on y apprend à utiliser un ordinateur, on y vient au chaud. Certains regrettent le silence d’autrefois. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les bibliothèques deviennent des lieux de vie : on y travaille, on y apprend à utiliser un ordinateur, on y vient au chaud. Certains regrettent le silence d’autrefois. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6798,7 +6582,7 @@
   },
   {
     "id": "fr:speaking:b2e9",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des proches aidants consacrent des heures à un parent malade ou dépendant, souvent en plus de leur emploi. Leur fatigue reste peu visible et leurs droits mal connus. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des proches aidants consacrent des heures à un parent malade ou dépendant, souvent en plus de leur emploi. Leur fatigue reste peu visible et leurs droits mal connus. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6815,7 +6599,7 @@
   },
   {
     "id": "fr:speaking:b2e10",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La végétalisation des toits et des façades rafraîchit les villes. Elle coûte cher à installer et à entretenir, et profite parfois surtout aux immeubles aisés. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La végétalisation des toits et des façades rafraîchit les villes. Elle coûte cher à installer et à entretenir, et profite parfois surtout aux immeubles aisés. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6832,7 +6616,7 @@
   },
   {
     "id": "fr:speaking:b2e11",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des plateformes proposent de se faire livrer des courses en quelques minutes. Le confort est réel, les conditions de travail et le bruit dans les quartiers font débat. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des plateformes proposent de se faire livrer des courses en quelques minutes. Le confort est réel, les conditions de travail et le bruit dans les quartiers font débat. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6849,7 +6633,7 @@
   },
   {
     "id": "fr:speaking:b2e12",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Apprendre une langue semble moins nécessaire à certains depuis que la traduction automatique s’améliore. D’autres soutiennent qu’aucune machine ne remplace une relation directe. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Apprendre une langue semble moins nécessaire à certains depuis que la traduction automatique s’améliore. D’autres soutiennent qu’aucune machine ne remplace une relation directe. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6866,7 +6650,7 @@
   },
   {
     "id": "fr:speaking:b2e13",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises autorisent quelques mois de pause sans salaire, avec retour garanti. Les bénéficiaires reviennent souvent reposés, mais les équipes doivent absorber leur absence. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des entreprises autorisent quelques mois de pause sans salaire, avec retour garanti. Les bénéficiaires reviennent souvent reposés, mais les équipes doivent absorber leur absence. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6883,7 +6667,7 @@
   },
   {
     "id": "fr:speaking:b2e14",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les caméras à reconnaissance faciale pourraient aider à retrouver des personnes recherchées. Elles permettraient aussi de suivre les déplacements de n’importe qui. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les caméras à reconnaissance faciale pourraient aider à retrouver des personnes recherchées. Elles permettraient aussi de suivre les déplacements de n’importe qui. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6900,7 +6684,7 @@
   },
   {
     "id": "fr:speaking:b2e15",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des médecins consultent à distance par écran. La formule facilite l’accès dans les zones isolées, mais l’examen physique manque et tout le monde n’est pas à l’aise avec ces outils. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des médecins consultent à distance par écran. La formule facilite l’accès dans les zones isolées, mais l’examen physique manque et tout le monde n’est pas à l’aise avec ces outils. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6917,7 +6701,7 @@
   },
   {
     "id": "fr:speaking:b2e16",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La propriété de son logement reste un rêve répandu. Certains y renoncent pour rester mobiles, d’autres parce que les prix la rendent inaccessible. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La propriété de son logement reste un rêve répandu. Certains y renoncent pour rester mobiles, d’autres parce que les prix la rendent inaccessible. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6934,7 +6718,7 @@
   },
   {
     "id": "fr:speaking:b2e17",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des écoles de cuisine, des cours de poterie ou de danse remplissent leurs soirées d’adultes en quête d’une activité manuelle ou collective. Les tarifs en écartent beaucoup. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des écoles de cuisine, des cours de poterie ou de danse remplissent leurs soirées d’adultes en quête d’une activité manuelle ou collective. Les tarifs en écartent beaucoup. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6951,7 +6735,7 @@
   },
   {
     "id": "fr:speaking:b2e18",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des sportifs amateurs se lancent dans des défis extrêmes, partagés ensuite en ligne. On admire leur dépassement, on s’inquiète aussi des blessures et de la recherche de reconnaissance. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des sportifs amateurs se lancent dans des défis extrêmes, partagés ensuite en ligne. On admire leur dépassement, on s’inquiète aussi des blessures et de la recherche de reconnaissance. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6968,7 +6752,7 @@
   },
   {
     "id": "fr:speaking:b2e19",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans certaines villes, des heures calmes sont proposées dans les magasins : lumière douce, pas de musique. Elles aident des clients sensibles au bruit et plaisent à beaucoup d’autres. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Dans certaines villes, des heures calmes sont proposées dans les magasins : lumière douce, pas de musique. Elles aident des clients sensibles au bruit et plaisent à beaucoup d’autres. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -6985,7 +6769,7 @@
   },
   {
     "id": "fr:speaking:b2e20",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les successions et les maisons de famille réveillent souvent des conflits. Certains proposent de tout régler du vivant des parents, un sujet que beaucoup préfèrent éviter. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les successions et les maisons de famille réveillent souvent des conflits. Certains proposent de tout régler du vivant des parents, un sujet que beaucoup préfèrent éviter. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7002,7 +6786,7 @@
   },
   {
     "id": "fr:speaking:b2e21",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des autrices, des illustrateurs et des musiciens protestent contre l’utilisation de leurs œuvres pour entraîner des intelligences artificielles sans leur accord. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des autrices, des illustrateurs et des musiciens protestent contre l’utilisation de leurs œuvres pour entraîner des intelligences artificielles sans leur accord. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7019,7 +6803,7 @@
   },
   {
     "id": "fr:speaking:b2e22",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines entreprises abandonnent les bureaux pour fonctionner entièrement à distance. Elles recrutent partout, mais les nouveaux arrivants peinent parfois à apprendre et à s’intégrer. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Certaines entreprises abandonnent les bureaux pour fonctionner entièrement à distance. Elles recrutent partout, mais les nouveaux arrivants peinent parfois à apprendre et à s’intégrer. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7036,7 +6820,7 @@
   },
   {
     "id": "fr:speaking:b2e23",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les cagnottes en ligne permettent de financer des soins, des projets ou des urgences. Les histoires les plus émouvantes ou les plus partagées récoltent souvent davantage. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Les cagnottes en ligne permettent de financer des soins, des projets ou des urgences. Les histoires les plus émouvantes ou les plus partagées récoltent souvent davantage. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7053,7 +6837,7 @@
   },
   {
     "id": "fr:speaking:b2e24",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La ponctualité, le tutoiement ou la tenue au travail évoluent. Certains saluent plus de liberté, d’autres regrettent la disparition de repères communs. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « La ponctualité, le tutoiement ou la tenue au travail évoluent. Certains saluent plus de liberté, d’autres regrettent la disparition de repères communs. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7070,7 +6854,7 @@
   },
   {
     "id": "fr:speaking:b2e25",
-    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des applications de budget analysent automatiquement les dépenses et donnent des conseils. Elles aident à s’organiser, mais demandent l’accès à des données bancaires très personnelles. »",
+    "prompt": "Dégagez le problème soulevé par ce document, présentez et défendez votre point de vue, puis débattez avec le jury : « Des applications de budget analysent automatiquement les dépenses et donnent des conseils. Elles aident à s’organiser, mais demandent l’accès à des données bancaires très personnelles. » (Préparation : 30 minutes.)",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -7848,402 +7632,6 @@
       "Quelles trois questions critiques posez-vous ?",
       "À laquelle est-il le plus difficile de répondre ?",
       "Pourquoi cette question est-elle difficile ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e1",
-    "prompt": "La notion de progrès est-elle encore utile pour penser nos sociétés ? Analysez ses usages et ses limites.",
-    "topic": "la vie professionnelle",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e2",
-    "prompt": "Faut-il distinguer l'innovation technique du progrès social ? Défendez une position nuancée.",
-    "topic": "les études supérieures",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e3",
-    "prompt": "L'égalité formelle suffit-elle à produire la justice sociale ? Appuyez-vous sur des exemples.",
-    "topic": "la santé au quotidien",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e4",
-    "prompt": "La liberté d'expression doit-elle avoir des limites ? Discutez les critères possibles.",
-    "topic": "l'alimentation",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e5",
-    "prompt": "Le mérite est-il une notion juste ou une fiction nécessaire ?",
-    "topic": "le sport et la santé",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e6",
-    "prompt": "La souveraineté nationale a-t-elle encore un sens à l'ère numérique ?",
-    "topic": "les voyages",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e7",
-    "prompt": "Le travail est-il encore un vecteur d'identité dans nos sociétés ?",
-    "topic": "le tourisme",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e8",
-    "prompt": "La démocratie représentative est-elle adaptée aux enjeux climatiques ?",
-    "topic": "l'environnement",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e9",
-    "prompt": "La mémoire collective doit-elle être protégée par la loi ?",
-    "topic": "le recyclage",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e10",
-    "prompt": "Le droit à la paresse est-il défendable ?",
-    "topic": "les transports",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e11",
-    "prompt": "L'anonymat en ligne est-il compatible avec la vie démocratique ?",
-    "topic": "la technologie",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e12",
-    "prompt": "La science peut-elle être neutre ?",
-    "topic": "les réseaux sociaux",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e13",
-    "prompt": "L'art a-t-il une responsabilité politique ?",
-    "topic": "la vie en ligne",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e14",
-    "prompt": "La langue est-elle un instrument de pouvoir ?",
-    "topic": "les médias",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e15",
-    "prompt": "Le patrimoine culturel doit-il être restitué ?",
-    "topic": "la culture",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e16",
-    "prompt": "La ville est-elle un espace de liberté ou de contrôle ?",
-    "topic": "la musique",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e17",
-    "prompt": "L'urgence climatique justifie-t-elle des restrictions de libertés ?",
-    "topic": "le cinéma",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e18",
-    "prompt": "Le revenu universel est-il une utopie réalisable ?",
-    "topic": "la lecture",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e19",
-    "prompt": "La technologie médicale doit-elle repousser les limites du corps ?",
-    "topic": "les loisirs",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e20",
-    "prompt": "La mondialisation culturelle menace-t-elle la diversité ?",
-    "topic": "le bénévolat",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e21",
-    "prompt": "La frontière est-elle une institution morale ?",
-    "topic": "la vie associative",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 1 · Exposé",
-    "task": "Argumentation structurée",
-    "prep_seconds": 3600,
-    "speak_seconds": 540,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Quel exemple concret pourriez-vous donner ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c1e22",
-    "prompt": "L'école doit-elle former des citoyens ou des travailleurs ?",
-    "topic": "la famille",
-    "level": "C1",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C1",
-    "part": "Part 2 · Débat",
-    "task": "Réponse à une objection",
-    "prep_seconds": 120,
-    "speak_seconds": 240,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse devez-vous concéder ?",
-      "Comment y répondez-vous ?"
     ]
   },
   {
