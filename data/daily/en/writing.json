@@ -167,13 +167,13 @@
   },
   {
     "id": "en:writing:c8",
-    "prompt": "Draft a critical synthesis examining how artificial intelligence could reshape creative disciplines.",
+    "prompt": "Read two short texts about artificial intelligence and creative work. The first says AI will open up creativity to everyone; the second says it will devalue skill and craft. Write an essay summarising and evaluating the key points of both texts, and give your own view on how AI could reshape creative disciplines.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
-    "part": "Writing Part 2 · Critical synthesis",
-    "task": "Critical synthesis",
+    "part": "Writing Part 1 · Essay",
+    "task": "Essay",
     "genre": "Essay",
     "word_min": 240,
     "word_max": 280,
@@ -767,7 +767,7 @@
     "task": "Data report",
     "genre": "Report",
     "word_min": 150,
-    "word_max": 180,
+    "word_max": 190,
     "write_minutes": 20,
     "checklist": [
       "Each paragraph has one main idea.",
@@ -791,7 +791,7 @@
     "task": "Discursive essay",
     "genre": "Essay",
     "word_min": 250,
-    "word_max": 280,
+    "word_max": 290,
     "write_minutes": 40,
     "checklist": [
       "Each paragraph has one main idea.",
@@ -806,31 +806,31 @@
   },
   {
     "id": "en:writing:wx27",
-    "prompt": "Explain two ways remote work can harm productivity and two ways it can help. Then say which case is stronger.",
+    "prompt": "Your university is offering a remote-work internship, and you want to apply. Write an email to the programme coordinator. In your email: (1) say who you are and why you are interested, (2) describe one skill that would make working from home easy for you, and (3) ask a question about how the internship is organised.",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Writing · Integrated task",
-    "task": "Integrated writing",
-    "genre": "Summary essay",
-    "word_min": 150,
-    "word_max": 225,
-    "write_minutes": 20,
+    "part": "Writing · Write an Email",
+    "task": "Email",
+    "genre": "Email",
+    "word_min": 100,
+    "word_max": 150,
+    "write_minutes": 7,
     "checklist": [
-      "Each paragraph has one main idea.",
-      "You gave a reason and an example for your opinion.",
-      "You used linking words such as however, therefore and in addition."
+      "Your email has a greeting and a polite closing.",
+      "You covered all three points in the task.",
+      "Your tone is polite and suits the reader."
     ],
     "follow_ups": [
-      "Which harm to productivity is best supported by a concrete example?",
-      "Which benefit of remote work is strongest, and what limits it?",
-      "How would you decide which case is stronger without ignoring the other side?"
+      "Which skill would you mention first, and what example proves it?",
+      "What is the most useful question you could ask about the internship?",
+      "How would you open the email so the coordinator remembers your name?"
     ]
   },
   {
     "id": "en:writing:wx28",
-    "prompt": "Your manager asks: \"Should companies allow employees to choose their own working hours?\" Write a post that states your view and responds to a common objection.",
+    "prompt": "Your professor is teaching a class on work and society. Professor: \"Should companies let employees choose their own working hours? Post your view and respond to at least one classmate.\" Maya: \"Flexible hours help people work when they are most productive, so they should be a right.\" Ben: \"It makes teamwork too hard, because people are never online at the same time.\" Write a post that adds something new to the discussion.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -842,14 +842,14 @@
     "word_max": 150,
     "write_minutes": 10,
     "checklist": [
-      "Each paragraph has one main idea.",
-      "You gave a reason and an example for your opinion.",
-      "You used linking words such as however, therefore and in addition."
+      "You gave your own opinion and a reason for it.",
+      "You responded to at least one classmate's idea.",
+      "You added a new point or example, not just repeated theirs."
     ],
     "follow_ups": [
-      "Which objection to flexible hours is most common, and how would you answer it?",
-      "What example would show flexible hours working well in a real team?",
-      "Which condition must a company meet before offering flexible hours?"
+      "Which classmate do you agree with more, and why?",
+      "What example would show flexible hours working in a real team?",
+      "What condition would make flexible hours fairer for everyone?"
     ]
   },
   {
@@ -982,8 +982,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "Your position is clear in the introduction and the conclusion.",
@@ -1006,9 +1006,9 @@
     "part": "Writing Task 1 · Report",
     "task": "Data report",
     "genre": "Report",
-    "word_min": 220,
-    "word_max": 260,
-    "write_minutes": 45,
+    "word_min": 150,
+    "word_max": 200,
+    "write_minutes": 20,
     "checklist": [
       "Your position is clear in the introduction and the conclusion.",
       "You addressed a counterargument.",
@@ -1031,7 +1031,7 @@
     "task": "Discursive essay",
     "genre": "Essay",
     "word_min": 250,
-    "word_max": 290,
+    "word_max": 300,
     "write_minutes": 40,
     "checklist": [
       "Your position is clear in the introduction and the conclusion.",
@@ -1046,31 +1046,31 @@
   },
   {
     "id": "en:writing:wx37",
-    "prompt": "Explain two causes of urban decline and say which one you think matters most. Give one example for each.",
+    "prompt": "You rent a flat in a city whose centre is becoming run-down, and the neighbourhood has lost shops and services. Write an email to your local council. In your email: (1) explain how the change has affected daily life, (2) suggest one realistic action the council could take, and (3) ask when residents could be consulted.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Writing · Integrated task",
-    "task": "Integrated writing",
-    "genre": "Summary essay",
-    "word_min": 200,
-    "word_max": 250,
-    "write_minutes": 20,
+    "part": "Writing · Write an Email",
+    "task": "Email",
+    "genre": "Email",
+    "word_min": 120,
+    "word_max": 170,
+    "write_minutes": 7,
     "checklist": [
-      "Your position is clear in the introduction and the conclusion.",
-      "You addressed a counterargument.",
-      "Register and tone stay consistent throughout."
+      "Your email has a clear purpose from the first lines.",
+      "Your suggestion is realistic and specific.",
+      "Register is formal but not stiff."
     ],
     "follow_ups": [
-      "Which cause of urban decline has the clearest example, and why?",
-      "How would you compare the two causes without treating them as equally important?",
-      "What evidence would make you change your mind about which cause matters most?"
+      "Which single change has affected your daily life most?",
+      "How could you phrase the suggestion so it does not sound like a complaint?",
+      "What would convince the council to answer quickly?"
     ]
   },
   {
     "id": "en:writing:wx38",
-    "prompt": "Your manager asks whether governments should fund space exploration instead of ocean research. Write a post that argues a position, engages with the strongest counterargument and evaluates the evidence on both sides.",
+    "prompt": "Your professor is teaching a class on public policy. Professor: \"Governments have limited budgets. Should they fund space exploration or ocean research first? Contribute to the discussion.\" Priya: \"The oceans affect climate and food now, so they should come first.\" Tomas: \"Space research has produced technologies we use every day, and it inspires young scientists.\" Write a post that adds a new perspective and engages with at least one student.",
     "level": "C1",
     "curated": true,
     "track": "exam",
@@ -1078,17 +1078,17 @@
     "part": "Writing · Academic discussion",
     "task": "Discussion post",
     "genre": "Post",
-    "word_min": 220,
-    "word_max": 260,
-    "write_minutes": 45,
+    "word_min": 120,
+    "word_max": 180,
+    "write_minutes": 10,
     "checklist": [
-      "Your position is clear in the introduction and the conclusion.",
-      "You addressed a counterargument.",
-      "Register and tone stay consistent throughout."
+      "Your position is clear and supported by a reason.",
+      "You engaged with a point made by Priya or Tomas.",
+      "You introduced a new perspective, not a repeat of theirs."
     ],
     "follow_ups": [
-      "Which argument for space exploration is strongest, and which for ocean research?",
-      "What evidence would you need before deciding where public money should go?",
+      "Which argument from Priya or Tomas is stronger, and what is its weak point?",
+      "What kind of evidence would you need before deciding where money should go?",
       "How would you answer someone who says both fields are equally urgent?"
     ]
   },
@@ -5826,9 +5826,9 @@
     "part": "Writing Task 1 · Letter",
     "task": "Formal letter",
     "genre": "Letter",
-    "word_min": 140,
+    "word_min": 150,
     "word_max": 190,
-    "write_minutes": 40,
+    "write_minutes": 20,
     "checklist": [
       "You covered every point in the task.",
       "You organised the text into clear paragraphs.",
@@ -5852,7 +5852,7 @@
     "genre": "Report",
     "word_min": 150,
     "word_max": 190,
-    "write_minutes": 30,
+    "write_minutes": 20,
     "checklist": [
       "You covered every point in the task.",
       "You organised the text into clear paragraphs.",
@@ -5874,8 +5874,8 @@
     "part": "Writing Task 2 · Essay",
     "task": "Essay",
     "genre": "Essay",
-    "word_min": 150,
-    "word_max": 190,
+    "word_min": 250,
+    "word_max": 300,
     "write_minutes": 40,
     "checklist": [
       "You covered every point in the task.",
@@ -5890,7 +5890,7 @@
   },
   {
     "id": "en:writing:b2e10",
-    "prompt": "A manager asks whether meetings should be shorter. Write a post giving your view and one example.",
+    "prompt": "Your professor is teaching a class on communication at work. Professor: \"Many managers say meetings should be shorter. What is your view? Post your response and engage with a classmate.\" Lena: \"Short meetings force people to prepare, so they save time.\" Omar: \"Some meetings need to be long, because people must feel heard.\" Write a post that adds something new to the discussion.",
     "level": "B2",
     "curated": true,
     "track": "exam",
@@ -5898,18 +5898,18 @@
     "part": "Writing · Academic discussion",
     "task": "Discussion post",
     "genre": "Post",
-    "word_min": 120,
-    "word_max": 160,
-    "write_minutes": 25,
+    "word_min": 100,
+    "word_max": 150,
+    "write_minutes": 10,
     "checklist": [
-      "You covered every point in the task.",
-      "You organised the text into clear paragraphs.",
-      "You checked grammar, spelling and punctuation."
+      "You gave your own opinion and a reason for it.",
+      "You responded to at least one classmate's idea.",
+      "You added a new point or example, not just repeated theirs."
     ],
     "follow_ups": [
       "Which meeting problem would shorter meetings solve, and which would they not solve?",
-      "What example would show a team benefiting from shorter meetings?",
-      "Which objection from managers is strongest, and how would you answer it?"
+      "What would you say to Omar to keep his point but still change the meeting?",
+      "What example from school or work supports your view?"
     ]
   },
   {
@@ -8217,8 +8217,8 @@
     "part": "Writing Task 2 · Essay",
     "task": "Essay",
     "genre": "Essay",
-    "word_min": 200,
-    "word_max": 250,
+    "word_min": 250,
+    "word_max": 300,
     "write_minutes": 40,
     "checklist": [
       "You discussed both sides of the question.",
@@ -8577,8 +8577,8 @@
     "part": "Writing Task 2 · Essay",
     "task": "Essay",
     "genre": "Essay",
-    "word_min": 200,
-    "word_max": 250,
+    "word_min": 250,
+    "word_max": 300,
     "write_minutes": 40,
     "checklist": [
       "You discussed both sides of the question.",
@@ -10739,7 +10739,7 @@
   },
   {
     "id": "en:writing:c1g1",
-    "prompt": "Write an article on how remote work has changed your community. Balance the gains against the losses.",
+    "prompt": "Write an article for a local site about how working from home has changed life where you live, for example cafes, commuting and neighbours. Balance the gains and the losses.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10750,19 +10750,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening hooks a general reader.",
+      "You support your points with concrete examples.",
+      "Your tone is engaging but controlled."
     ],
     "follow_ups": [
-      "What has changed?",
-      "What has been gained and lost?",
-      "Which example illustrates it?"
+      "Which business near you has been affected most?",
+      "What has quietly improved?",
+      "Who has lost out without anyone noticing?"
     ]
   },
   {
     "id": "en:writing:c1g2",
-    "prompt": "Write a case study of a community or organisation that made a decision about social media. Explain the decision and what it revealed.",
+    "prompt": "Write a case study of a company or community group that changed how it uses social media, for example by quitting a platform or setting new rules. Explain the decision and what it showed.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10773,19 +10773,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You describe the situation, the decision and the outcome.",
+      "You say what the case shows beyond itself.",
+      "Your style is objective and well organised."
     ],
     "follow_ups": [
-      "What decision was made?",
-      "What happened next?",
-      "What did it reveal?"
+      "What problem pushed them to act?",
+      "What did they lose by changing?",
+      "What would you advise a similar group?"
     ]
   },
   {
     "id": "en:writing:c1g3",
-    "prompt": "Write a briefing note for new staff on tourism in your area. What should they understand before they act?",
+    "prompt": "Write a briefing note for new colleagues who will work in a place affected by tourism, such as a hotel, museum or shop. What should they understand about the town before they start?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10796,19 +10796,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your purpose is clear from the first line.",
+      "The most important information comes first.",
+      "Your style is concise and neutral."
     ],
     "follow_ups": [
-      "What are the main issues?",
-      "What should new staff know first?",
-      "What should they avoid?"
+      "Which season is hardest for locals?",
+      "Which complaint comes up most often?",
+      "What should newcomers avoid saying or doing?"
     ]
   },
   {
     "id": "en:writing:c1g4",
-    "prompt": "Write a proposal persuading a local decision-maker to act on urbanisation. Begin with the strongest objection.",
+    "prompt": "Write a proposal asking a city council to make the area where you live easier to live in without a car. Begin with the strongest objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10819,19 +10819,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You state the problem and what you want clearly.",
+      "You answer the strongest objection.",
+      "Your tone is persuasive but professional."
     ],
     "follow_ups": [
-      "What are your aims?",
-      "What practical steps do you propose?",
-      "What benefit do you expect?"
+      "Which group will oppose this most?",
+      "What small pilot could prove the idea?",
+      "How will you measure the result?"
     ]
   },
   {
     "id": "en:writing:c1g5",
-    "prompt": "What are the real trade-offs of automation? Explain them to a general reader using one workplace and one public-service example.",
+    "prompt": "Write an article for general readers on what automation really changes at work. Use one example from an office or factory and one from a public service.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10842,19 +10842,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening hooks a general reader.",
+      "You support your points with concrete examples.",
+      "Your tone is engaging but controlled."
     ],
     "follow_ups": [
-      "What has changed?",
-      "What has been gained and lost?",
-      "Which example illustrates it?"
+      "Which task is easiest to automate?",
+      "What do people still do better than machines?",
+      "Who should explain these changes to workers?"
     ]
   },
   {
     "id": "en:writing:c1g6",
-    "prompt": "Write guidance for an admissions team on how to assess higher education applicants fairly and consistently. Include the principles and two examples.",
+    "prompt": "Write guidance for a university admissions team on how to judge applicants fairly when their backgrounds are very different. Include your principles and two examples.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10865,19 +10865,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your principles are clear and practical.",
+      "You give two examples that show them in use.",
+      "You address the reader directly and consistently."
     ],
     "follow_ups": [
-      "What does fair handling of higher education require?",
-      "Which group is most often treated unfairly?",
-      "Which fairness problem would a manager raise?"
+      "Which principle matters most?",
+      "What bias is easiest to miss?",
+      "How would you check the guidance works?"
     ]
   },
   {
     "id": "en:writing:c1g7",
-    "prompt": "Write a balanced summary of the main arguments for and against a public health policy you know. Keep it to about 220 words.",
+    "prompt": "Write a balanced summary, of about 220 words, of the arguments for and against compulsory vaccination or another public health rule you know about.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10888,19 +10888,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You give both sides fairly.",
+      "You stay close to the word limit.",
+      "You use your own words, not lists of phrases."
     ],
     "follow_ups": [
-      "What is the strongest argument for public health policy?",
-      "What is the strongest argument against public health policy?",
-      "Which conclusion does your comparison leave more defensible?"
+      "Which argument is hardest to answer?",
+      "What evidence do both sides share?",
+      "Which word should you avoid to stay neutral?"
     ]
   },
   {
     "id": "en:writing:c1g8",
-    "prompt": "Review a policy or publication on advertising. What does it try to achieve, and where does it fall short?",
+    "prompt": "Review an advertising campaign or an advertising code you know. What does it try to do, and where does it fall short?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10911,19 +10911,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You say what the work tries to do.",
+      "You judge it with reasons, not just opinion.",
+      "Your tone is fair and informed."
     ],
     "follow_ups": [
-      "What does the work argue?",
-      "What are its strengths and blind spots?",
-      "Who should read or watch it?"
+      "Who is the audience?",
+      "Which technique is most effective?",
+      "What would you rewrite in the campaign?"
     ]
   },
   {
     "id": "en:writing:c1g9",
-    "prompt": "Write to a colleague about your view of mass media. Invite a considered reply.",
+    "prompt": "Write a message to a colleague about how the news you read affects your mood or your work. Invite a thoughtful reply.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10934,19 +10934,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening explains why you are writing.",
+      "Your view is clear and your tone is collegial.",
+      "You invite a reply in a specific way."
     ],
     "follow_ups": [
-      "What is your view?",
-      "What do you ask your colleague to consider?",
-      "What response do you invite?"
+      "What kind of news do you avoid?",
+      "What habit would you ask your colleague to share?",
+      "How will you end so they want to reply?"
     ]
   },
   {
     "id": "en:writing:c1g10",
-    "prompt": "Write a formal message to an organisation about cultural heritage. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message to your local council about a historic building or tradition in danger of being lost. State the issue, the impact and what you want.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10957,19 +10957,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You state the issue, its impact and your request.",
+      "Your register is formal and polite.",
+      "Your closing says what you expect next."
     ],
     "follow_ups": [
-      "What is the issue with cultural heritage?",
-      "What impact does the cultural heritage issue have?",
-      "What exactly do you want them to do about cultural heritage?"
+      "What exactly will be lost?",
+      "Who else cares about it?",
+      "What deadline or action are you asking for?"
     ]
   },
   {
     "id": "en:writing:c1g11",
-    "prompt": "Write a scene where two people disagree about volunteering without naming it. Show the disagreement through their actions.",
+    "prompt": "Write a scene in which two people disagree about whether to spend a Saturday volunteering. Show the disagreement through what they do and say, without naming it directly.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -10980,19 +10980,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "The disagreement is shown through speech and action.",
+      "The subject is never named directly.",
+      "Your dialogue sounds natural and each voice is distinct."
     ],
     "follow_ups": [
-      "What is the disagreement really about?",
-      "Which detail reveals it?",
-      "Why is it not named?"
+      "What small object could carry the tension?",
+      "Who gives way, and how?",
+      "How does the scene end without resolving it?"
     ]
   },
   {
     "id": "en:writing:c1g12",
-    "prompt": "Write a reflective journal entry about how your view on lifelong learning has changed.",
+    "prompt": "Write a reflective journal entry about how your attitude to learning new things as an adult has changed.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11003,19 +11003,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You reflect on how your thinking has changed.",
+      "You include a specific moment or example.",
+      "Your voice is honest, personal and natural."
     ],
     "follow_ups": [
-      "How has your view on lifelong learning changed?",
-      "What experience changed your view on lifelong learning?",
-      "What do you still doubt about lifelong learning?"
+      "Which moment first shifted your view?",
+      "What do you still avoid learning?",
+      "What would you tell yourself ten years ago?"
     ]
   },
   {
     "id": "en:writing:c1g13",
-    "prompt": "How has digital privacy changed in your community? Give one gain and one loss, and explain which matters more.",
+    "prompt": "Write an article on how people in your community think about privacy online. Give one gain and one loss, and say which matters more.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11026,19 +11026,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening hooks a general reader.",
+      "You support your points with concrete examples.",
+      "Your tone is engaging but controlled."
     ],
     "follow_ups": [
-      "What has changed?",
-      "What has been gained and lost?",
-      "Which example illustrates it?"
+      "Which habit would surprise your grandparents?",
+      "What do people give away most easily?",
+      "Who is responsible for protecting it?"
     ]
   },
   {
     "id": "en:writing:c1g14",
-    "prompt": "Write a case study of a community or organisation that made a decision about consumer culture. What happened, and what did it show?",
+    "prompt": "Write a case study of a shop, brand or community that decided to sell less, repair more or slow down consumption. What happened, and what did it show?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11049,19 +11049,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You describe the situation, the decision and the outcome.",
+      "You say what the case shows beyond itself.",
+      "Your style is objective and well organised."
     ],
     "follow_ups": [
-      "What decision was made?",
-      "What happened next?",
-      "What did it reveal?"
+      "Who objected to the change?",
+      "What surprised them?",
+      "Could a bigger company do the same?"
     ]
   },
   {
     "id": "en:writing:c1g15",
-    "prompt": "Write a briefing note for new staff on immigration in your area. What should they know first?",
+    "prompt": "Write a briefing note for new staff at a school, clinic or office in a multilingual area. What should they understand about the community first?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11072,19 +11072,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your purpose is clear from the first line.",
+      "The most important information comes first.",
+      "Your style is concise and neutral."
     ],
     "follow_ups": [
-      "What are the main issues?",
-      "What should new staff know first?",
-      "What should they avoid?"
+      "Which assumption would cause trouble?",
+      "What help do people actually need?",
+      "How should staff handle language gaps?"
     ]
   },
   {
     "id": "en:writing:c1g16",
-    "prompt": "Write a proposal persuading a local decision-maker to act on renewable energy. Address the strongest objection.",
+    "prompt": "Write a proposal persuading a local authority to support community-owned energy, such as solar panels on public buildings. Address the strongest objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11095,19 +11095,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You state the problem and what you want clearly.",
+      "You answer the strongest objection.",
+      "Your tone is persuasive but professional."
     ],
     "follow_ups": [
-      "What energy action are you asking them to take?",
-      "What is the strongest objection to renewable energy?",
-      "How would you answer the objection to renewable energy?"
+      "Who would pay at the start?",
+      "What is a realistic first project?",
+      "How would residents share the benefit?"
     ]
   },
   {
     "id": "en:writing:c1g17",
-    "prompt": "Explain the trade-offs involved in public transport for an intelligent general reader. Use concrete examples.",
+    "prompt": "Explain, for an intelligent general reader, why some cities have excellent public transport and others do not. Use concrete examples.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11118,19 +11118,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening hooks a general reader.",
+      "You support your points with concrete examples.",
+      "Your tone is engaging but controlled."
     ],
     "follow_ups": [
-      "Which trade-off in public transport matters most?",
-      "Who gains and who loses from better transport?",
-      "What would a car user say about your argument?"
+      "Which city do you admire most, and why?",
+      "What role does money play?",
+      "What do passengers value that planners ignore?"
     ]
   },
   {
     "id": "en:writing:c1g18",
-    "prompt": "Write guidance for a teaching team on how to support students who study online. Include the principles and two examples.",
+    "prompt": "Write guidance for tutors who teach adults online. Include your principles and two examples of how they work in practice.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11141,19 +11141,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your principles are clear and practical.",
+      "You give two examples that show them in use.",
+      "You address the reader directly and consistently."
     ],
     "follow_ups": [
-      "What does fair handling of online education require?",
-      "Which student group is most often left out?",
-      "Which fairness problem would a teacher raise?"
+      "How do you keep adults engaged on camera?",
+      "What technology problem needs a backup plan?",
+      "How should tutors give feedback remotely?"
     ]
   },
   {
     "id": "en:writing:c1g19",
-    "prompt": "Write a balanced summary of the main arguments for and against standardised testing. Keep it to about 220 words.",
+    "prompt": "Write a balanced summary, of about 220 words, of the arguments for and against standardised exams as the main way to judge students.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11164,19 +11164,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You give both sides fairly.",
+      "You stay close to the word limit.",
+      "You use your own words, not lists of phrases."
     ],
     "follow_ups": [
-      "What is the strongest argument for standardised testing?",
-      "What is the strongest argument against standardised testing?",
-      "Which conclusion survives the strongest counter-argument?"
+      "Which argument would a parent find strongest?",
+      "Which would a teacher find strongest?",
+      "What alternative is most realistic?"
     ]
   },
   {
     "id": "en:writing:c1g20",
-    "prompt": "Review a policy or service concerned with workplace surveillance. Weigh its stated aims against its effects on workers.",
+    "prompt": "Review a workplace tool or policy that tracks employees' time or activity. Weigh what it aims to do against what it does to workers.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11187,19 +11187,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You say what the work tries to do.",
+      "You judge it with reasons, not just opinion.",
+      "Your tone is fair and informed."
     ],
     "follow_ups": [
-      "What does the work argue?",
-      "What are its strengths and blind spots?",
-      "Who should read or watch it?"
+      "Who benefits most from the tool?",
+      "What is it not able to measure?",
+      "How would you rewrite the policy?"
     ]
   },
   {
     "id": "en:writing:c1g21",
-    "prompt": "Write to a colleague about your view of fast fashion. Invite a considered response.",
+    "prompt": "Write a message to a colleague explaining why you are thinking about buying less clothing. Invite a thoughtful response.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11210,19 +11210,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening explains why you are writing.",
+      "Your view is clear and your tone is collegial.",
+      "You invite a reply in a specific way."
     ],
     "follow_ups": [
-      "What is your view?",
-      "What do you ask your colleague to consider?",
-      "What response do you invite?"
+      "What first made you question your habits?",
+      "What would you not give up?",
+      "What do you want from the reply?"
     ]
   },
   {
     "id": "en:writing:c1g22",
-    "prompt": "Write a formal message about food waste. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message to a supermarket or restaurant about the food it throws away. State the issue, the impact and what you want it to do.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11233,19 +11233,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You state the issue, its impact and your request.",
+      "Your register is formal and polite.",
+      "Your closing says what you expect next."
     ],
     "follow_ups": [
-      "What is the issue?",
-      "What is its impact?",
-      "What do you want done?"
+      "What have you seen that prompted this?",
+      "Which solution do you want them to consider?",
+      "How will you follow up if they ignore you?"
     ]
   },
   {
     "id": "en:writing:c1g23",
-    "prompt": "Write a scene where two people disagree about social housing without naming it. Let their assumptions about home reveal the conflict.",
+    "prompt": "Write a scene in which two people disagree about whether to move out of a cramped flat without naming the real issue. Let their assumptions about home show the conflict.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11256,19 +11256,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "The disagreement is shown through speech and action.",
+      "The subject is never named directly.",
+      "Your dialogue sounds natural and each voice is distinct."
     ],
     "follow_ups": [
-      "What is the disagreement really about?",
-      "Which detail reveals it?",
-      "Why is it not named?"
+      "What object in the room matters most?",
+      "Who is more afraid of change?",
+      "Which line of dialogue reveals the truth?"
     ]
   },
   {
     "id": "en:writing:c1g24",
-    "prompt": "Write a reflective journal entry about how your view on youth unemployment has changed.",
+    "prompt": "Write a reflective journal entry about how your view of work and job security has changed since you were younger.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11279,19 +11279,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You reflect on how your thinking has changed.",
+      "You include a specific moment or example.",
+      "Your voice is honest, personal and natural."
     ],
     "follow_ups": [
-      "How has your view on youth unemployment changed?",
-      "What experience changed your view on youth unemployment?",
-      "What do you still doubt about youth unemployment?"
+      "Which job taught you the most?",
+      "Whose advice did you stop trusting?",
+      "What do you now want from work?"
     ]
   },
   {
     "id": "en:writing:c1g25",
-    "prompt": "Write an article on how ageing populations have changed your community. Balance what has been gained against what has been lost.",
+    "prompt": "Write an article on how an older population has changed daily life in your area, for example in shops, healthcare and public spaces. Balance the gains against the losses.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11302,19 +11302,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening hooks a general reader.",
+      "You support your points with concrete examples.",
+      "Your tone is engaging but controlled."
     ],
     "follow_ups": [
-      "What has changed?",
-      "What has been gained and lost?",
-      "Which example illustrates it?"
+      "Which service has adapted well?",
+      "What is harder for older people now?",
+      "What do the young gain from living near older neighbours?"
     ]
   },
   {
     "id": "en:writing:c1g26",
-    "prompt": "Write a case study of a community or organisation that made a decision about climate policy. What did it reveal?",
+    "prompt": "Write a case study of a city, company or school that set itself a climate target and tried to meet it. What happened, and what did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11325,19 +11325,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You describe the situation, the decision and the outcome.",
+      "You say what the case shows beyond itself.",
+      "Your style is objective and well organised."
     ],
     "follow_ups": [
-      "What decision was made?",
-      "What happened next?",
-      "What did it reveal?"
+      "Which target proved unrealistic?",
+      "Which step helped the target most?",
+      "What would you copy elsewhere?"
     ]
   },
   {
     "id": "en:writing:c1g27",
-    "prompt": "Write a briefing note for new staff explaining the main issues around gene editing. What should they know first?",
+    "prompt": "Write a briefing note for people starting work in healthcare about the main questions that genetic testing raises. What should they know first?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11348,19 +11348,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your purpose is clear from the first line.",
+      "The most important information comes first.",
+      "Your style is concise and neutral."
     ],
     "follow_ups": [
-      "What should readers know first about gene editing?",
-      "Which ethical concern is most often underestimated?",
-      "What evidence would show regulation is working?"
+      "What should patients be told?",
+      "Which question has no clear answer yet?",
+      "How should staff handle family pressure?"
     ]
   },
   {
     "id": "en:writing:c1g28",
-    "prompt": "Write a proposal persuading a local decision-maker to act on artificial intelligence. Address the strongest objection.",
+    "prompt": "Write a proposal persuading a school or employer to set clear rules for using AI tools. Address the strongest objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11371,19 +11371,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You state the problem and what you want clearly.",
+      "You answer the strongest objection.",
+      "Your tone is persuasive but professional."
     ],
     "follow_ups": [
-      "What AI action are you asking them to take?",
-      "What is the strongest objection to AI regulation?",
-      "How would you answer the objection to AI regulation?"
+      "Which rule is most important?",
+      "What would you allow rather than ban?",
+      "How would you check that people follow it?"
     ]
   },
   {
     "id": "en:writing:c1g29",
-    "prompt": "Who gains and who loses from platform economies? Explain the trade-offs with two concrete examples.",
+    "prompt": "Who gains and who loses from delivery and ride-hailing apps? Explain the trade-offs with two concrete examples.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11394,19 +11394,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening hooks a general reader.",
+      "You support your points with concrete examples.",
+      "Your tone is engaging but controlled."
     ],
     "follow_ups": [
-      "What has changed?",
-      "What has been gained and lost?",
-      "Which example illustrates it?"
+      "Which example comes from your own experience?",
+      "Who bears the risk?",
+      "What would make the system fairer?"
     ]
   },
   {
     "id": "en:writing:c1g30",
-    "prompt": "Write guidance for a production team on how to keep public broadcasting politically balanced. Include the principles and two examples.",
+    "prompt": "Write guidance for a news team on how to report on controversial topics fairly without becoming boring. Include your principles and two examples.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11417,19 +11417,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your principles are clear and practical.",
+      "You give two examples that show them in use.",
+      "You address the reader directly and consistently."
     ],
     "follow_ups": [
-      "What does fair handling of public broadcasting require?",
-      "Which audience is most often left out of public broadcasting?",
-      "Which fairness problem would an editor raise?"
+      "What counts as balance, and what does not?",
+      "How should errors be corrected?",
+      "How do you resist pressure from readers?"
     ]
   },
   {
     "id": "en:writing:c1g31",
-    "prompt": "Write a balanced summary of the main arguments for and against local journalism. Keep it to about 220 words.",
+    "prompt": "Write a balanced summary, of about 220 words, of the arguments for and against public funding of local news.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11440,19 +11440,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You give both sides fairly.",
+      "You stay close to the word limit.",
+      "You use your own words, not lists of phrases."
     ],
     "follow_ups": [
-      "What is the strongest argument for local journalism?",
-      "What is the strongest argument against supporting local journalism?",
-      "Which local journalism argument remains strongest?"
+      "Which argument would a taxpayer accept?",
+      "Which would a journalist raise first?",
+      "Where do the two sides actually agree?"
     ]
   },
   {
     "id": "en:writing:c1g32",
-    "prompt": "Assess a policy or publication on sports funding. Which groups does it serve, and which does it overlook?",
+    "prompt": "Review a council policy or report on how sports facilities are shared. Which groups does it serve, and which does it overlook?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11463,19 +11463,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You say what the work tries to do.",
+      "You judge it with reasons, not just opinion.",
+      "Your tone is fair and informed."
     ],
     "follow_ups": [
-      "What does the work argue?",
-      "What are its strengths and blind spots?",
-      "Who should read or watch it?"
+      "Who uses the facilities most?",
+      "Who is missing from the report?",
+      "What number would you add?"
     ]
   },
   {
     "id": "en:writing:c1g33",
-    "prompt": "Write to a colleague about your view of cultural funding. Invite a considered reply.",
+    "prompt": "Write a message to a colleague explaining why a theatre, gallery or library deserves public money. Invite a considered reply.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11486,19 +11486,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening explains why you are writing.",
+      "Your view is clear and your tone is collegial.",
+      "You invite a reply in a specific way."
     ],
     "follow_ups": [
-      "What is your view?",
-      "What do you ask your colleague to consider?",
-      "What response do you invite?"
+      "What have you personally got from such a place?",
+      "What counter-argument will they raise?",
+      "What question will you ask them?"
     ]
   },
   {
     "id": "en:writing:c1g34",
-    "prompt": "Write a formal message about freedom of expression. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message to a platform or workplace about a rule that silences people who express an opinion. State the issue, the impact and what you want.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11509,19 +11509,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You state the issue, its impact and your request.",
+      "Your register is formal and polite.",
+      "Your closing says what you expect next."
     ],
     "follow_ups": [
-      "What is the issue?",
-      "What is its impact?",
-      "What do you want done?"
+      "What exactly was removed or blocked?",
+      "What principle are you appealing to?",
+      "What outcome would you accept?"
     ]
   },
   {
     "id": "en:writing:c1g35",
-    "prompt": "Write a scene where two people disagree about press regulation without naming it. Show the conflict through what they expect from the press.",
+    "prompt": "Write a scene in which two people disagree about what a newspaper owes its readers, without naming the subject directly. Show the conflict through what they expect.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11532,19 +11532,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "The disagreement is shown through speech and action.",
+      "The subject is never named directly.",
+      "Your dialogue sounds natural and each voice is distinct."
     ],
     "follow_ups": [
-      "What is the disagreement really about?",
-      "Which detail reveals it?",
-      "Why is it not named?"
+      "Which headline could they argue about?",
+      "Who feels betrayed?",
+      "How could small gestures show the divide?"
     ]
   },
   {
     "id": "en:writing:c1g36",
-    "prompt": "Write a reflective journal entry about how your view on data harvesting has changed.",
+    "prompt": "Write a reflective journal entry about how you now think about the amount of personal information you share online.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11555,19 +11555,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You reflect on how your thinking has changed.",
+      "You include a specific moment or example.",
+      "Your voice is honest, personal and natural."
     ],
     "follow_ups": [
-      "How has your view on data harvesting changed?",
-      "What experience changed your view on data harvesting?",
-      "What do you still doubt about data harvesting?"
+      "What first made you uneasy?",
+      "What have you stopped sharing?",
+      "What do you still share despite your doubts?"
     ]
   },
   {
     "id": "en:writing:c1g37",
-    "prompt": "What has gig work changed in your community? Set out one benefit and one cost, and say who bears each.",
+    "prompt": "Write an article on what app-based and freelance work has changed in your area. Set out one benefit and one cost, and say who bears each.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11578,19 +11578,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening hooks a general reader.",
+      "You support your points with concrete examples.",
+      "Your tone is engaging but controlled."
     ],
     "follow_ups": [
-      "What has changed?",
-      "What has been gained and lost?",
-      "Which example illustrates it?"
+      "Whose voice is missing from the debate?",
+      "What is the hidden cost?",
+      "How could the benefit be kept without the cost?"
     ]
   },
   {
     "id": "en:writing:c1g38",
-    "prompt": "Write a case study of a community or organisation that made a decision about universal basic income. What happened, and what did it reveal?",
+    "prompt": "Write a case study of a pilot project in which people received money with no conditions, or a similar social experiment. What happened, and what did it reveal?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11601,19 +11601,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You describe the situation, the decision and the outcome.",
+      "You say what the case shows beyond itself.",
+      "Your style is objective and well organised."
     ],
     "follow_ups": [
-      "What decision was made?",
-      "What happened next?",
-      "What did it reveal?"
+      "How did people use the money?",
+      "What did critics get wrong?",
+      "What limits did the experiment have?"
     ]
   },
   {
     "id": "en:writing:c1g39",
-    "prompt": "Write a briefing note for new staff on prison reform. What should they know first?",
+    "prompt": "Write a briefing note for new volunteers at a charity that helps people return to work after a difficult period. What should they know first?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11624,19 +11624,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your purpose is clear from the first line.",
+      "The most important information comes first.",
+      "Your style is concise and neutral."
     ],
     "follow_ups": [
-      "What are the main issues?",
-      "What should new staff know first?",
-      "What should they avoid?"
+      "What should volunteers never assume?",
+      "How should they speak to the people they help?",
+      "What boundaries should they keep?"
     ]
   },
   {
     "id": "en:writing:c1g40",
-    "prompt": "Write a proposal persuading a local decision-maker to act on civic education. Address the strongest objection.",
+    "prompt": "Write a proposal persuading a school to teach students how institutions and elections work in practice. Address the strongest objection.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11647,19 +11647,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You state the problem and what you want clearly.",
+      "You answer the strongest objection.",
+      "Your tone is persuasive but professional."
     ],
     "follow_ups": [
-      "What are your aims?",
-      "What practical steps do you propose?",
-      "What benefit do you expect?"
+      "Who might say it is political?",
+      "What lesson would you start with?",
+      "How would you know it worked?"
     ]
   },
   {
     "id": "en:writing:c1g41",
-    "prompt": "Can heritage tourism pay for preservation without turning a place into a stage? Explain the trade-offs with two examples.",
+    "prompt": "Can famous historic towns earn money from visitors without turning into stage sets? Explain the trade-offs with two examples.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11670,19 +11670,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening hooks a general reader.",
+      "You support your points with concrete examples.",
+      "Your tone is engaging but controlled."
     ],
     "follow_ups": [
-      "What has changed?",
-      "What has been gained and lost?",
-      "Which example illustrates it?"
+      "Which place do you know that has struggled with this?",
+      "Who should set the limits?",
+      "What do visitors usually not realise?"
     ]
   },
   {
     "id": "en:writing:c1g42",
-    "prompt": "Write guidance for a clinical team on how to reduce unnecessary antibiotic prescriptions. Include the principles and two examples.",
+    "prompt": "Write guidance for a clinic team on how to explain to patients why antibiotics are not always the answer. Include your principles and two examples.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11693,19 +11693,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your principles are clear and practical.",
+      "You give two examples that show them in use.",
+      "You address the reader directly and consistently."
     ],
     "follow_ups": [
-      "What does fair handling of antibiotic resistance require?",
-      "Which patient group is overlooked in antibiotic planning?",
-      "Which fairness problem would a doctor raise?"
+      "What is the hardest thing for patients to accept?",
+      "How do you stay respectful when they disagree?",
+      "What do you say when they insist?"
     ]
   },
   {
     "id": "en:writing:c1g43",
-    "prompt": "Write a balanced summary of the main arguments for and against space exploration. Keep it to about 220 words.",
+    "prompt": "Write a balanced summary, of about 220 words, of the arguments for and against spending public money on space exploration.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11716,19 +11716,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You give both sides fairly.",
+      "You stay close to the word limit.",
+      "You use your own words, not lists of phrases."
     ],
     "follow_ups": [
-      "What is the strongest argument for space exploration?",
-      "What is the strongest argument against space exploration?",
-      "Which space exploration argument remains strongest?"
+      "Which argument surprises people most?",
+      "Which is easiest to measure?",
+      "What do both sides forget?"
     ]
   },
   {
     "id": "en:writing:c1g44",
-    "prompt": "Review a policy or publication on intellectual property. Does it protect creators, consumers, or both?",
+    "prompt": "Review a policy or tool that tries to protect creators from AI copying their work. Does it protect creators, users, or both?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11739,19 +11739,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You say what the work tries to do.",
+      "You judge it with reasons, not just opinion.",
+      "Your tone is fair and informed."
     ],
     "follow_ups": [
-      "What does the work argue?",
-      "What are its strengths and blind spots?",
-      "Who should read or watch it?"
+      "Which creators does it help most?",
+      "What does it not cover?",
+      "What would you add to the policy about AI training data?"
     ]
   },
   {
     "id": "en:writing:c1g45",
-    "prompt": "Write a message to a colleague explaining your view on remote healthcare and inviting a considered response.",
+    "prompt": "Write a message to a colleague explaining how video appointments have changed your own experience of healthcare, and inviting a thoughtful response.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11762,19 +11762,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "Your opening explains why you are writing.",
+      "Your view is clear and your tone is collegial.",
+      "You invite a reply in a specific way."
     ],
     "follow_ups": [
-      "What is your view on remote healthcare?",
-      "Which part of your remote healthcare view would a colleague challenge?",
-      "What response do you hope to get about remote healthcare?"
+      "What was better than expected?",
+      "What did you miss from visiting in person?",
+      "How will you close the message?"
     ]
   },
   {
     "id": "en:writing:c1g46",
-    "prompt": "Write a formal message to an organisation about algorithmic curation. State the issue, the impact and what you want.",
+    "prompt": "Write a formal message to a company whose recommendation system keeps showing you content you did not ask for. State the issue, the impact and what you want.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11785,19 +11785,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You state the issue, its impact and your request.",
+      "Your register is formal and polite.",
+      "Your closing says what you expect next."
     ],
     "follow_ups": [
-      "What is the issue with algorithmic curation?",
-      "What impact does algorithmic curation have?",
-      "What exactly do you want them to do about curation?"
+      "What have you noticed over weeks?",
+      "How does it affect your time or mood?",
+      "What setting do you want changed?"
     ]
   },
   {
     "id": "en:writing:c1g47",
-    "prompt": "Write a scene where two people disagree about language policy without naming it. Reveal the conflict through how they correct each other.",
+    "prompt": "Write a scene in which two people disagree about whether a child should learn the family's language or the local one, without naming the subject. Reveal the conflict through how they correct each other.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11808,19 +11808,19 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "The disagreement is shown through speech and action.",
+      "The subject is never named directly.",
+      "Your dialogue sounds natural and each voice is distinct."
     ],
     "follow_ups": [
-      "What is the disagreement really about?",
-      "Which detail reveals it?",
-      "Why is it not named?"
+      "Which word could they argue over?",
+      "Who is more hurt by the correction?",
+      "What does the child do in the scene?"
     ]
   },
   {
     "id": "en:writing:c1g48",
-    "prompt": "Write a reflective journal entry about how your view on reparations has changed.",
+    "prompt": "Write a reflective journal entry about how your opinion on money and saving has changed, and what caused the change.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -11831,14 +11831,14 @@
     "word_max": 260,
     "write_minutes": 45,
     "checklist": [
-      "Your purpose is clear from the opening.",
-      "You developed ideas with specific evidence or examples.",
-      "Register and tone are consistent and appropriate."
+      "You reflect on how your thinking has changed.",
+      "You include a specific moment or example.",
+      "Your voice is honest, personal and natural."
     ],
     "follow_ups": [
-      "How has your view on reparations changed?",
-      "What experience changed your view on reparations?",
-      "What do you still doubt about reparations?"
+      "Which purchase changed how you think?",
+      "What advice did you ignore?",
+      "What do you want your money to do now?"
     ]
   },
   {
@@ -11875,8 +11875,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -11899,8 +11899,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -11923,8 +11923,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -11947,8 +11947,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -11995,8 +11995,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -12019,8 +12019,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -12043,8 +12043,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -12067,8 +12067,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -12115,8 +12115,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -12139,8 +12139,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -12163,8 +12163,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -12187,8 +12187,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -12235,8 +12235,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -12259,8 +12259,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -12283,8 +12283,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -12307,8 +12307,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -12355,8 +12355,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -12379,8 +12379,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -12403,8 +12403,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -12427,8 +12427,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -12475,8 +12475,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -12499,8 +12499,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -12523,8 +12523,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -12547,8 +12547,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -12595,8 +12595,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -12619,8 +12619,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -12643,8 +12643,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -12667,8 +12667,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -12715,8 +12715,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -12739,8 +12739,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -12763,8 +12763,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -12787,8 +12787,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -12835,8 +12835,8 @@
     "part": "Writing Part 2 · Article",
     "task": "Article",
     "genre": "Article",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You framed the issue for a serious readership.",
@@ -12859,8 +12859,8 @@
     "part": "Writing Part 2 · Review",
     "task": "Review",
     "genre": "Review",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You assessed the work's argument and evidence.",
@@ -12883,8 +12883,8 @@
     "part": "Writing Part 2 · Report",
     "task": "Report",
     "genre": "Report",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You defined the scope and criteria.",
@@ -12907,8 +12907,8 @@
     "part": "Writing Part 2 · Letter",
     "task": "Letter",
     "genre": "Letter",
-    "word_min": 240,
-    "word_max": 280,
+    "word_min": 280,
+    "word_max": 320,
     "write_minutes": 45,
     "checklist": [
       "You stated your case precisely.",
@@ -12947,7 +12947,7 @@
   },
   {
     "id": "en:writing:c2g1",
-    "prompt": "What does luck in success mean to different groups? Show how the definition changes what people owe one another.",
+    "prompt": "Write an article on how differently people explain their own success, as talent, effort or luck. Show how each explanation changes what we think people owe one another.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12958,19 +12958,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your argument develops rather than repeats.",
+      "Examples are specific and well chosen.",
+      "Your style is polished, varied and engaging."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which explanation do you give for your own successes?",
+      "Who benefits from the effort-only story?",
+      "What would a fairer story sound like?"
     ]
   },
   {
     "id": "en:writing:c2g2",
-    "prompt": "Reconstruct a decision made by an algorithm that affected real people as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
+    "prompt": "Reconstruct a decision made by an algorithm that affected real people, such as a rejected application or a wrongly closed account, as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -12981,19 +12981,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You reconstruct the actors, constraints and decision clearly.",
+      "You identify where responsibility becomes unclear.",
+      "Your analysis stays precise and balanced."
     ],
     "follow_ups": [
-      "Who acted?",
-      "What constraint shaped the decision?",
-      "Where does accountability become unclear?"
+      "Who designed the system and who deployed it?",
+      "Where could a human have intervened?",
+      "What would you change to make blame traceable?"
     ]
   },
   {
     "id": "en:writing:c2g3",
-    "prompt": "Draft a briefing note on the attention economy. Separate what is settled, what is contested and what cannot yet be known.",
+    "prompt": "Draft a briefing note on the attention economy for a manager worried about staff concentration. Separate what is settled, what is contested and what cannot yet be known.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13004,19 +13004,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You separate what is known from what is disputed.",
+      "The structure lets a busy reader find key points fast.",
+      "Your register is concise and authoritative."
     ],
     "follow_ups": [
-      "What is settled?",
-      "What is contested?",
-      "What is unknowable?"
+      "Which finding is most reliable?",
+      "Which claim is exaggerated in the press?",
+      "What should the manager do now?"
     ]
   },
   {
     "id": "en:writing:c2g4",
-    "prompt": "Propose a reform that treats trust in expert advice as a problem of institutional design. Answer the objection that it only moves the problem elsewhere.",
+    "prompt": "Propose a reform that treats trust in expert advice as a problem of how institutions are designed. Answer the objection that it only moves the problem elsewhere.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13027,19 +13027,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You define the problem and the change precisely.",
+      "You answer the strongest objection fairly.",
+      "Your tone is persuasive without overstating."
     ],
     "follow_ups": [
-      "What institutional design do you propose?",
-      "What objection do you anticipate?",
-      "How do you answer it?"
+      "Which institution would you start with?",
+      "What would make experts accountable?",
+      "How would you measure restored trust?"
     ]
   },
   {
     "id": "en:writing:c2g5",
-    "prompt": "Explain why cultural appropriation cannot be reduced to a simple trade-off. Show what the framing itself obscures.",
+    "prompt": "Explain why arguments about borrowing from other cultures, in food, fashion or music, cannot be settled by weighing harms and benefits alone. Show what that framing hides.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13050,19 +13050,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your argument develops rather than repeats.",
+      "Examples are specific and well chosen.",
+      "Your style is polished, varied and engaging."
     ],
     "follow_ups": [
-      "How do different groups define the issue?",
-      "What is at stake in the definition?",
-      "What does the framing obscure?"
+      "Which example shows the framing failing?",
+      "Whose voice does the framing leave out?",
+      "What question should replace it?"
     ]
   },
   {
     "id": "en:writing:c2g6",
-    "prompt": "A team must decide whether to pursue restorative justice in a case with unwilling victims. Set out a decision procedure, two hard cases and a stopping rule.",
+    "prompt": "A team must decide whether to try a restorative approach, such as mediation, when the person harmed does not want to take part. Set out a decision procedure, two hard cases and a stopping rule.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13073,19 +13073,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your procedure is clear and usable.",
+      "The hard cases test your principles honestly.",
+      "Your stopping rule is explicit and justified."
     ],
     "follow_ups": [
-      "What is the decision procedure?",
-      "Which two hard cases do you use?",
-      "What is the stopping rule?"
+      "Whose consent matters most?",
+      "What makes the second hard case harder?",
+      "When must the team stop?"
     ]
   },
   {
     "id": "en:writing:c2g7",
-    "prompt": "Summarise the debate on intergenerational fairness by distinguishing empirical disagreement from normative disagreement. Keep it to about 240 words.",
+    "prompt": "Summarise, in about 240 words, the debate on fairness between generations, such as pensions, housing and debt. Separate the points that can be settled with evidence from the points about values.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13096,19 +13096,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You represent each side fairly and accurately.",
+      "You distinguish factual from value disagreements.",
+      "You stay close to the word limit."
     ],
     "follow_ups": [
-      "What empirical disagreement remains?",
-      "What normative disagreement remains?",
-      "What is the unresolved question?"
+      "Which claim could data settle?",
+      "Which disagreement is really about values?",
+      "How do you stay neutral in tone?"
     ]
   },
   {
     "id": "en:writing:c2g8",
-    "prompt": "Review a book or report on the right to be forgotten. What does it add to the controversy, and what does it ignore?",
+    "prompt": "Review a book or report about the right to have old information removed from the internet. What does it add to the controversy, and what does it ignore?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13119,19 +13119,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You say what the work claims and how it argues.",
+      "Your judgement is reasoned and fair.",
+      "Your style is critical, not merely descriptive."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Which case does it rely on most?",
+      "Whose interests does it overlook?",
+      "Would you recommend it to a lawyer or a teenager?"
     ]
   },
   {
     "id": "en:writing:c2g9",
-    "prompt": "Write to a colleague who opposes universal basic services. Concede the strongest point in their position, then explain where you cannot follow them.",
+    "prompt": "Write to a colleague who opposes free public services such as transport or childcare. Concede the strongest point in their position, then explain where you cannot follow them.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13142,19 +13142,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You concede a real point before disagreeing.",
+      "Your disagreement is specific and respectful.",
+      "Your tone is warm, direct and natural."
     ],
     "follow_ups": [
-      "What is your colleague's position?",
-      "What do you concede?",
-      "Where can you not follow them?"
+      "Which of their points is truly strong?",
+      "What would you ask them to reconsider?",
+      "How will you keep the tone friendly?"
     ]
   },
   {
     "id": "en:writing:c2g10",
-    "prompt": "Write a formal message to a research body asking one precise question about neurotechnology. Say why the answer matters and how you will use it.",
+    "prompt": "Write a formal message to a research body asking one precise question about apps that track mood or sleep. Say why the answer matters and how you will use it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13165,19 +13165,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your question is precise and answerable.",
+      "You explain why it matters and how you will use the answer.",
+      "Your register is formal and courteous."
     ],
     "follow_ups": [
-      "What precise question do you ask?",
-      "Why does the answer matter?",
-      "What will you do with it?"
+      "What exactly do you want to know?",
+      "Who will rely on your finding?",
+      "How will you share what you learn?"
     ]
   },
   {
     "id": "en:writing:c2g11",
-    "prompt": "Write a scene where two people argue about synthetic media, but the real disagreement is about who has the right to speak. Do not name synthetic media.",
+    "prompt": "Write a scene in which two people argue about a fake video, but the real disagreement is about who has the right to be believed. Do not mention the video directly.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13188,19 +13188,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "The real disagreement lies beneath the spoken one.",
+      "The subject is never named directly.",
+      "Dialogue and detail feel natural and distinct."
     ],
     "follow_ups": [
-      "What is the stated argument?",
-      "What is the real disagreement?",
-      "Which detail reveals it?"
+      "Which object or gesture can carry the real quarrel?",
+      "Who is more afraid of being doubted?",
+      "How does the scene end unresolved?"
     ]
   },
   {
     "id": "en:writing:c2g12",
-    "prompt": "Your journal, the day you stopped being sure about climate reparations. Reconstruct what shook your certainty, without resolving it.",
+    "prompt": "Your journal, the day you stopped being sure what rich countries owe to the countries hit hardest by climate change. Reconstruct what shook your certainty, without resolving it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13211,19 +13211,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You reconstruct the moment with vivid detail.",
+      "You leave the uncertainty unresolved.",
+      "Your voice is honest, subtle and personal."
     ],
     "follow_ups": [
-      "What became unstable?",
-      "What triggered it?",
-      "Why not resolve it?"
+      "What did you read or hear that day?",
+      "Who did you argue with in your head?",
+      "What do you still believe despite doubt?"
     ]
   },
   {
     "id": "en:writing:c2g13",
-    "prompt": "What do platform monopolies mean to different groups? Show how the definition shapes the remedies proposed.",
+    "prompt": "Write an article on what power online platforms hold over small sellers and creators. Show how defining that power differently leads to different remedies.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13234,19 +13234,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your argument develops rather than repeats.",
+      "Examples are specific and well chosen.",
+      "Your style is polished, varied and engaging."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which small seller illustrates it best?",
+      "What would break the dependence?",
+      "Who gets hurt by each remedy?"
     ]
   },
   {
     "id": "en:writing:c2g14",
-    "prompt": "Reconstruct a decision that tested civic virtue in a community. Identify the actors, the constraints and the point where accountability becomes unclear.",
+    "prompt": "Reconstruct a decision in a community, such as a local vote or a neighbourhood dispute, that tested what people mean by being a good citizen. Identify the actors, the constraints and where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13257,19 +13257,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You reconstruct the actors, constraints and decision clearly.",
+      "You identify where responsibility becomes unclear.",
+      "Your analysis stays precise and balanced."
     ],
     "follow_ups": [
-      "Who were the actors?",
-      "What constraints shaped the decision?",
-      "Where does accountability become unclear?"
+      "Who had the most to lose?",
+      "What did people say versus do?",
+      "What would you do in their place?"
     ]
   },
   {
     "id": "en:writing:c2g15",
-    "prompt": "Draft a briefing note on the meaning of work. Mark the boundary between evidence, interpretation and speculation.",
+    "prompt": "Draft a briefing note for a new manager on what work means to different employees. Mark the boundary between evidence, interpretation and speculation.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13280,19 +13280,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You separate what is known from what is disputed.",
+      "The structure lets a busy reader find key points fast.",
+      "Your register is concise and authoritative."
     ],
     "follow_ups": [
-      "What is settled?",
-      "What is contested?",
-      "What is unknowable?"
+      "What do surveys show reliably?",
+      "Which belief is just folklore?",
+      "What should the manager ask directly?"
     ]
   },
   {
     "id": "en:writing:c2g16",
-    "prompt": "Propose a reform that strengthens deliberative democracy through institutional design. Answer the objection that it merely displaces the problem.",
+    "prompt": "Propose a reform that makes democratic decisions more thoughtful by changing how institutions are designed, for example through citizens' assemblies. Answer the objection that it merely moves the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13303,19 +13303,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You define the problem and the change precisely.",
+      "You answer the strongest objection fairly.",
+      "Your tone is persuasive without overstating."
     ],
     "follow_ups": [
-      "What institutional design do you propose?",
-      "What objection do you anticipate?",
-      "How do you answer it?"
+      "Who would choose the participants?",
+      "What would stop politicians from ignoring the result?",
+      "What small trial would you run first?"
     ]
   },
   {
     "id": "en:writing:c2g17",
-    "prompt": "Explain why genetic privacy cannot be reduced to a simple trade-off. Show what the framing itself obscures.",
+    "prompt": "Explain why protecting genetic information cannot be reduced to a trade-off between privacy and convenience. Show what that framing hides.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13326,19 +13326,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your argument develops rather than repeats.",
+      "Examples are specific and well chosen.",
+      "Your style is polished, varied and engaging."
     ],
     "follow_ups": [
-      "How do different groups define the issue?",
-      "What is at stake in the definition?",
-      "What does the framing obscure?"
+      "Whose consent is missing from the picture?",
+      "What do relatives lose when one person shares?",
+      "Which rule would you add first?"
     ]
   },
   {
     "id": "en:writing:c2g18",
-    "prompt": "A team must decide when autonomous weapons may be used. Set out a decision procedure, two hard cases and a stopping rule.",
+    "prompt": "A hospital team must decide when an automated system may make a decision about a patient on its own. Set out a decision procedure, two hard cases and a stopping rule.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13349,19 +13349,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your procedure is clear and usable.",
+      "The hard cases test your principles honestly.",
+      "Your stopping rule is explicit and justified."
     ],
     "follow_ups": [
-      "What is the decision procedure?",
-      "Which two hard cases do you use?",
-      "What is the stopping rule?"
+      "Which decisions must stay human?",
+      "What makes the second hard case ambiguous?",
+      "Who can overrule the system?"
     ]
   },
   {
     "id": "en:writing:c2g19",
-    "prompt": "In about 240 words, summarise the ethics-of-care debate. Mark clearly where the disagreement is about facts and where it is about values.",
+    "prompt": "In about 240 words, summarise the debate over whether policy should be built on care and dependence rather than on independent individuals. Mark clearly which disagreements are about facts and which about values.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13372,19 +13372,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You represent each side fairly and accurately.",
+      "You distinguish factual from value disagreements.",
+      "You stay close to the word limit."
     ],
     "follow_ups": [
-      "What is the empirical disagreement?",
-      "What is the normative disagreement?",
-      "What remains open?"
+      "Where do the two camps agree?",
+      "Which fact would change anyone's mind?",
+      "How do you avoid taking a side?"
     ]
   },
   {
     "id": "en:writing:c2g20",
-    "prompt": "Review a book or report on public reason. Does it clarify the disagreement or merely restate one side?",
+    "prompt": "Review a book or report about how public arguments should be conducted. Does it clarify the disagreement or merely restate one side?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13395,19 +13395,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You say what the work claims and how it argues.",
+      "Your judgement is reasoned and fair.",
+      "Your style is critical, not merely descriptive."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Which argument does it treat most fairly?",
+      "What does it assume about its readers?",
+      "Which chapter would you cut?"
     ]
   },
   {
     "id": "en:writing:c2g21",
-    "prompt": "Write to a colleague who reads historical memory differently. Concede what is valid in their view before explaining your disagreement.",
+    "prompt": "Write to a colleague who remembers a shared event in your town or workplace very differently from you. Concede what is valid in their view before explaining your disagreement.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13418,19 +13418,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You concede a real point before disagreeing.",
+      "Your disagreement is specific and respectful.",
+      "Your tone is warm, direct and natural."
     ],
     "follow_ups": [
-      "What is your colleague's position?",
-      "What do you concede?",
-      "Where can you not follow them?"
+      "Which detail do you both remember?",
+      "What do you think shaped their version?",
+      "How might you invite them to talk?"
     ]
   },
   {
     "id": "en:writing:c2g22",
-    "prompt": "Write a formal message to a language agency asking one precise question about language extinction. Say why the answer matters and how you will use it.",
+    "prompt": "Write a formal message to a language agency asking one precise question about how a minority language could be passed on to children. Say why the answer matters and how you will use it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13441,19 +13441,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your question is precise and answerable.",
+      "You explain why it matters and how you will use the answer.",
+      "Your register is formal and courteous."
     ],
     "follow_ups": [
-      "What precise question do you ask?",
-      "Why does the answer matter?",
-      "What will you do with it?"
+      "Which community do you have in mind?",
+      "What evidence would help most?",
+      "How will you thank the agency for its time?"
     ]
   },
   {
     "id": "en:writing:c2g23",
-    "prompt": "Write a scene where two people argue about aesthetic value, but the real disagreement is about who has the right to judge. Do not name aesthetic value.",
+    "prompt": "Write a scene in which two people argue about whether a film or song is any good, but the real disagreement is about whose taste counts. Do not mention taste directly.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13464,19 +13464,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "The real disagreement lies beneath the spoken one.",
+      "The subject is never named directly.",
+      "Dialogue and detail feel natural and distinct."
     ],
     "follow_ups": [
-      "What is the stated argument?",
-      "What is the real disagreement?",
-      "Which detail reveals it?"
+      "Which small detail reveals their backgrounds?",
+      "Who is quietly hurt?",
+      "What does the last line leave open?"
     ]
   },
   {
     "id": "en:writing:c2g24",
-    "prompt": "Your journal, the day your trust in an institution cracked. Reconstruct the moment without concluding.",
+    "prompt": "Your journal, the day your trust in an institution cracked, such as a bank, a newspaper or an employer. Reconstruct the moment without concluding.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13487,19 +13487,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You reconstruct the moment with vivid detail.",
+      "You leave the uncertainty unresolved.",
+      "Your voice is honest, subtle and personal."
     ],
     "follow_ups": [
-      "What became unstable?",
-      "What triggered it?",
-      "Why not resolve it?"
+      "What was the first sign?",
+      "What did you tell yourself afterwards?",
+      "What did you keep trusting?"
     ]
   },
   {
     "id": "en:writing:c2g25",
-    "prompt": "What do the limits of expertise mean to different groups? Show how the definition changes public trust.",
+    "prompt": "Write an article on what it means that experts have limits, and how different groups, such as patients, voters and scientists, understand that. Show how each view affects public trust.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13510,19 +13510,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your argument develops rather than repeats.",
+      "Examples are specific and well chosen.",
+      "Your style is polished, varied and engaging."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which group tolerates uncertainty best?",
+      "Who punishes mistakes most?",
+      "How could experts speak differently?"
     ]
   },
   {
     "id": "en:writing:c2g26",
-    "prompt": "Reconstruct a free-speech dispute on a campus as a case study in responsibility. Identify the actors, the constraints and the point where accountability becomes unclear.",
+    "prompt": "Reconstruct a dispute over what could be said at a school, workplace or online community as a case study in responsibility. Identify the actors, the constraints and where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13533,19 +13533,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You reconstruct the actors, constraints and decision clearly.",
+      "You identify where responsibility becomes unclear.",
+      "Your analysis stays precise and balanced."
     ],
     "follow_ups": [
-      "Who acted?",
-      "What constraint shaped the decision?",
-      "Where does accountability become unclear?"
+      "Who set the rule?",
+      "Who enforced it?",
+      "What would you handle differently as a moderator?"
     ]
   },
   {
     "id": "en:writing:c2g27",
-    "prompt": "Draft a briefing note on the future of intimacy. Distinguish the known trends from the open questions.",
+    "prompt": "Draft a briefing note on how technology is changing friendship and dating. Distinguish the known trends from the open questions.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13556,19 +13556,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You separate what is known from what is disputed.",
+      "The structure lets a busy reader find key points fast.",
+      "Your register is concise and authoritative."
     ],
     "follow_ups": [
-      "What is settled?",
-      "What is contested?",
-      "What is unknowable?"
+      "Which trend is best documented?",
+      "What is mostly anecdote?",
+      "What should a therapist or teacher know?"
     ]
   },
   {
     "id": "en:writing:c2g28",
-    "prompt": "Propose a reform that makes consumer sovereignty work through institutional design. Answer the objection that it only relocates the problem.",
+    "prompt": "Propose a reform that gives ordinary consumers real power through institutional design, such as clearer labelling or easier switching. Answer the objection that it only relocates the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13579,19 +13579,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You define the problem and the change precisely.",
+      "You answer the strongest objection fairly.",
+      "Your tone is persuasive without overstating."
     ],
     "follow_ups": [
-      "What institutional design do you propose?",
-      "What objection do you anticipate?",
-      "How do you answer it?"
+      "Which market would you start with?",
+      "How would you stop the rules being gamed?",
+      "Who pays the cost?"
     ]
   },
   {
     "id": "en:writing:c2g29",
-    "prompt": "Explain why commons-based governance cannot be reduced to a simple trade-off. Show what the framing itself obscures.",
+    "prompt": "Explain why shared resources, like a shared flat, a village well or an online community, cannot be managed by simple rules of fairness alone. Show what that view hides.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13602,19 +13602,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your argument develops rather than repeats.",
+      "Examples are specific and well chosen.",
+      "Your style is polished, varied and engaging."
     ],
     "follow_ups": [
-      "How do different groups define the issue?",
-      "What is at stake in the definition?",
-      "What does the framing obscure?"
+      "What rule failed in an example you know?",
+      "What unwritten rule kept things going?",
+      "How does trust enter?"
     ]
   },
   {
     "id": "en:writing:c2g30",
-    "prompt": "Write guidance for a team facing a dilemma about identity and citizenship. Give a decision procedure, two hard cases and a rule for when to stop.",
+    "prompt": "Write guidance for a team that has to choose between loyalty to people like themselves and fairness to everyone. Give a decision procedure, two hard cases and a rule for when to stop.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13625,19 +13625,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your procedure is clear and usable.",
+      "The hard cases test your principles honestly.",
+      "Your stopping rule is explicit and justified."
     ],
     "follow_ups": [
-      "What decision procedure do you recommend?",
-      "Which hard case tests it?",
-      "When should the team stop?"
+      "How would you spot favouritism?",
+      "Which hard case is hardest to defend?",
+      "When must the team seek outside advice?"
     ]
   },
   {
     "id": "en:writing:c2g31",
-    "prompt": "Write a 240-word summary of the politics of nostalgia. Show which disagreements could be settled by evidence and which could not.",
+    "prompt": "Write a 240-word summary of the debate about nostalgia in culture and politics. Show which disagreements could be settled by evidence and which could not.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13648,19 +13648,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You represent each side fairly and accurately.",
+      "You distinguish factual from value disagreements.",
+      "You stay close to the word limit."
     ],
     "follow_ups": [
-      "What is the empirical disagreement?",
-      "What is the normative disagreement?",
-      "What remains open?"
+      "Which claim is testable?",
+      "Which is purely a matter of values?",
+      "How do you avoid sounding nostalgic yourself?"
     ]
   },
   {
     "id": "en:writing:c2g32",
-    "prompt": "Review a book or report on the ethics of storytelling. Assess what it adds to the debate and what it cannot settle.",
+    "prompt": "Review a memoir, documentary or book that portrays real people. Assess what it adds to the debate about telling other people's stories and what it cannot settle.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13671,19 +13671,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You say what the work claims and how it argues.",
+      "Your judgement is reasoned and fair.",
+      "Your style is critical, not merely descriptive."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Whose consent matters here?",
+      "What is gained by their honesty?",
+      "What is lost by fictionalising?"
     ]
   },
   {
     "id": "en:writing:c2g33",
-    "prompt": "Write to a colleague who rejects digital sovereignty. Concede the strongest point in their position, then explain where you cannot follow them.",
+    "prompt": "Write to a colleague who thinks it does not matter where our data is stored. Concede the strongest point in their position, then explain where you cannot follow them.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13694,19 +13694,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You concede a real point before disagreeing.",
+      "Your disagreement is specific and respectful.",
+      "Your tone is warm, direct and natural."
     ],
     "follow_ups": [
-      "What is your colleague's position?",
-      "What do you concede?",
-      "Where can you not follow them?"
+      "What do they assume about companies?",
+      "What risk would you not accept?",
+      "What example will persuade them?"
     ]
   },
   {
     "id": "en:writing:c2g34",
-    "prompt": "Write a formal message to a school board asking one precise question about the purpose of education. Say why the answer matters and how you will use it.",
+    "prompt": "Write a formal message to a school board asking one precise question about what the school is for. Say why the answer matters and how you will use it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13717,19 +13717,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your question is precise and answerable.",
+      "You explain why it matters and how you will use the answer.",
+      "Your register is formal and courteous."
     ],
     "follow_ups": [
-      "What precise question do you ask?",
-      "Why does the answer matter?",
-      "What will you do with it?"
+      "What decision rests on the answer?",
+      "Who else will read your question?",
+      "How will you keep it courteous but firm?"
     ]
   },
   {
     "id": "en:writing:c2g35",
-    "prompt": "Write a short scene in which two people argue about the moral status of animals, but the real disagreement is about who has the right to speak. Do not name the moral status of animals.",
+    "prompt": "Write a short scene in which two people argue about how animals should be treated, but the real disagreement is about who has the right to speak. Do not name the subject directly.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13740,19 +13740,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "The real disagreement lies beneath the spoken one.",
+      "The subject is never named directly.",
+      "Dialogue and detail feel natural and distinct."
     ],
     "follow_ups": [
-      "What is the stated argument?",
-      "Who has the right to speak?",
-      "How does the scene show the real disagreement?"
+      "Who is the more experienced of the two?",
+      "Which object anchors the scene?",
+      "How does one of them back down?"
     ]
   },
   {
     "id": "en:writing:c2g36",
-    "prompt": "Your journal, the day you noticed how attention was being distributed around you. Reconstruct what changed, without resolving it.",
+    "prompt": "Your journal, the day you noticed how your attention was being pulled around you. Reconstruct what changed, without resolving it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13763,19 +13763,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You reconstruct the moment with vivid detail.",
+      "You leave the uncertainty unresolved.",
+      "Your voice is honest, subtle and personal."
     ],
     "follow_ups": [
-      "What became unstable?",
-      "What triggered it?",
-      "Why not resolve it?"
+      "Where were you when you noticed?",
+      "What did you try afterwards?",
+      "What did you not manage to change?"
     ]
   },
   {
     "id": "en:writing:c2g37",
-    "prompt": "What does friendship mean to different groups? Show how the definition shapes expectations and obligations.",
+    "prompt": "Write an article on what friendship means to different generations and cultures. Show how each definition shapes expectations and obligations.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13786,19 +13786,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your argument develops rather than repeats.",
+      "Examples are specific and well chosen.",
+      "Your style is polished, varied and engaging."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which expectation do you find strangest?",
+      "How does distance change obligation?",
+      "What would a friend of yours say about this?"
     ]
   },
   {
     "id": "en:writing:c2g38",
-    "prompt": "Reconstruct a decision that tested the authority of science. Identify the actors, the constraints and the point where accountability becomes unclear.",
+    "prompt": "Reconstruct a decision in which scientific advice was followed, or ignored, and tested the authority of science. Identify the actors, the constraints and where accountability becomes unclear.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13809,19 +13809,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You reconstruct the actors, constraints and decision clearly.",
+      "You identify where responsibility becomes unclear.",
+      "Your analysis stays precise and balanced."
     ],
     "follow_ups": [
-      "Who were the actors?",
-      "What constraints shaped the decision?",
-      "Where does accountability become unclear?"
+      "Who made the final call?",
+      "What uncertainty was acknowledged?",
+      "How did the public react?"
     ]
   },
   {
     "id": "en:writing:c2g39",
-    "prompt": "Draft a briefing note on predictive decision-making. Separate the technical consensus from the ethical disputes.",
+    "prompt": "Draft a briefing note on decisions based on predictions, such as risk scores and automated screening. Separate the technical consensus from the ethical disputes.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13832,19 +13832,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You separate what is known from what is disputed.",
+      "The structure lets a busy reader find key points fast.",
+      "Your register is concise and authoritative."
     ],
     "follow_ups": [
-      "What is settled?",
-      "What is contested?",
-      "What is unknowable?"
+      "What do experts agree on?",
+      "Which dispute is truly ethical?",
+      "What one safeguard would you recommend?"
     ]
   },
   {
     "id": "en:writing:c2g40",
-    "prompt": "Propose a reform that treats data ownership as a question of institutional design. Answer the objection that it merely displaces the problem.",
+    "prompt": "Propose a reform that treats ownership of personal data as a question of how institutions are designed. Answer the objection that it merely displaces the problem.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13855,19 +13855,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You define the problem and the change precisely.",
+      "You answer the strongest objection fairly.",
+      "Your tone is persuasive without overstating."
     ],
     "follow_ups": [
-      "What institutional design do you propose?",
-      "What objection do you anticipate?",
-      "How do you answer it?"
+      "Who would manage the data?",
+      "How would individuals be heard?",
+      "What small trial would you run?"
     ]
   },
   {
     "id": "en:writing:c2g41",
-    "prompt": "Explain why the meaning of merit cannot be reduced to a simple trade-off. Show what the framing itself obscures.",
+    "prompt": "Explain why arguments about merit, in school and at work, cannot be reduced to a simple choice between talent and privilege. Show what that framing hides.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13878,19 +13878,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your argument develops rather than repeats.",
+      "Examples are specific and well chosen.",
+      "Your style is polished, varied and engaging."
     ],
     "follow_ups": [
-      "How do different groups define the issue?",
-      "What is at stake in the definition?",
-      "What does the framing obscure?"
+      "Which story of merit do you most distrust?",
+      "What does luck add?",
+      "How could organisations reward effort and circumstance?"
     ]
   },
   {
     "id": "en:writing:c2g42",
-    "prompt": "A team must decide how far empathy should guide a public decision. Set out a decision procedure, two hard cases and a stopping rule.",
+    "prompt": "A team must decide how far empathy should guide a public or workplace decision. Set out a decision procedure, two hard cases and a stopping rule.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13901,19 +13901,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your procedure is clear and usable.",
+      "The hard cases test your principles honestly.",
+      "Your stopping rule is explicit and justified."
     ],
     "follow_ups": [
-      "What is the decision procedure?",
-      "Which two hard cases do you use?",
-      "What is the stopping rule?"
+      "Which case tests empathy hardest?",
+      "Who has the final say?",
+      "When must the team step back?"
     ]
   },
   {
     "id": "en:writing:c2g43",
-    "prompt": "In about 240 words, map the ethics of humour. Separate the questions research can answer from the questions it cannot.",
+    "prompt": "In about 240 words, map the debate about what is acceptable in humour. Separate the questions research can answer from the questions it cannot.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13924,19 +13924,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You represent each side fairly and accurately.",
+      "You distinguish factual from value disagreements.",
+      "You stay close to the word limit."
     ],
     "follow_ups": [
-      "What is the empirical disagreement?",
-      "What is the normative disagreement?",
-      "What remains open?"
+      "What can studies tell us?",
+      "What can they never settle?",
+      "How do you keep your own taste out of it?"
     ]
   },
   {
     "id": "en:writing:c2g44",
-    "prompt": "Review a book or report on public memory projects. Does it show what memory work can and cannot achieve?",
+    "prompt": "Review a book or report on how communities deal with contested monuments and memorials. Does it show what such projects can and cannot achieve?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13947,19 +13947,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You say what the work claims and how it argues.",
+      "Your judgement is reasoned and fair.",
+      "Your style is critical, not merely descriptive."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Which example is most persuasive?",
+      "Which voices does it neglect?",
+      "What would you recommend a council read?"
     ]
   },
   {
     "id": "en:writing:c2g45",
-    "prompt": "Write to a colleague who believes in progress. Concede what is valid in their view before explaining your doubts.",
+    "prompt": "Write to a colleague who believes things are steadily improving. Concede what is valid in their view before explaining your doubts.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13970,19 +13970,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You concede a real point before disagreeing.",
+      "Your disagreement is specific and respectful.",
+      "Your tone is warm, direct and natural."
     ],
     "follow_ups": [
-      "What is your colleague's position?",
-      "What do you concede?",
-      "Where can you not follow them?"
+      "Which improvement can you not deny?",
+      "What do you think they overlook?",
+      "How will you end on shared ground?"
     ]
   },
   {
     "id": "en:writing:c2g46",
-    "prompt": "Write a formal message to a civic organisation asking one precise question about the common good. Say why the answer matters and how you will use it.",
+    "prompt": "Write a formal message to a community organisation asking one precise question about what it believes serves the common good locally. Say why the answer matters and how you will use it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -13993,19 +13993,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "Your question is precise and answerable.",
+      "You explain why it matters and how you will use the answer.",
+      "Your register is formal and courteous."
     ],
     "follow_ups": [
-      "What precise question do you ask?",
-      "Why does the answer matter?",
-      "What will you do with it?"
+      "Which decision prompted this?",
+      "How will the answer shape your action?",
+      "What reply would you consider helpful?"
     ]
   },
   {
     "id": "en:writing:c2g47",
-    "prompt": "Write a short scene in which two people argue about the ethics of risk, but the real disagreement is about who has the right to speak. Do not name the ethics of risk.",
+    "prompt": "Write a short scene in which two people argue about whether a risky plan is worth it, but the real disagreement is about who gets to decide. Do not mention the plan directly.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14016,19 +14016,19 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "The real disagreement lies beneath the spoken one.",
+      "The subject is never named directly.",
+      "Dialogue and detail feel natural and distinct."
     ],
     "follow_ups": [
-      "What is the stated argument?",
-      "Who has the right to speak?",
-      "How does the scene show the real disagreement?"
+      "What detail shows who has more to lose?",
+      "Who speaks less, and why?",
+      "What is left unsaid at the end?"
     ]
   },
   {
     "id": "en:writing:c2g48",
-    "prompt": "Write a reflective journal entry in which you reconstruct the moment your view on the value of uncertainty became unstable. Do not resolve it.",
+    "prompt": "Write a reflective journal entry reconstructing the moment you realised you could live with not knowing something important. Do not resolve it.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -14039,14 +14039,14 @@
     "word_max": 300,
     "write_minutes": 50,
     "checklist": [
-      "Your central claim or purpose is clear and sustained.",
-      "You evaluated evidence and acknowledged complexity.",
-      "Register, tone and structure are controlled throughout."
+      "You reconstruct the moment with vivid detail.",
+      "You leave the uncertainty unresolved.",
+      "Your voice is honest, subtle and personal."
     ],
     "follow_ups": [
-      "What made your view unstable?",
-      "What did you not resolve?",
-      "What question remains?"
+      "What was the question?",
+      "Who tried to give you an answer?",
+      "What changed in the days after?"
     ]
   }
 ]
