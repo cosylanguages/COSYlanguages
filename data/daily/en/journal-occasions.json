@@ -4,11 +4,11 @@
     "occasion": "monday",
     "occasionLabel": "Monday",
     "level": "all",
-    "prompt": "Dear diary, it's Monday. What do I want from this week?",
+    "prompt": "It is Monday. What do you want from this week, and what is one thing you are not looking forward to?",
     "follow_ups": [
-      "What would I tell a friend about this?",
-      "What do I want to carry into tomorrow?",
-      "What has changed in how I see this?"
+      "What will you do first this morning?",
+      "Who will you see this week?",
+      "How do you want to feel on Friday?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -19,9 +19,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -29,11 +29,11 @@
     "occasion": "monday",
     "occasionLabel": "Monday",
     "level": "all",
-    "prompt": "Dear diary, it's Monday. What do I want from this week? What would I tell a friend about this?",
+    "prompt": "It is Monday. How do you feel about starting a new week? Write about your mood and your plans.",
     "follow_ups": [
-      "What has changed in how I see this?",
-      "What do I want to understand better?",
-      "What do I want to try next?"
+      "Did you sleep well last night?",
+      "What is on your list for today?",
+      "What would make this week easier?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -44,9 +44,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -54,11 +54,11 @@
     "occasion": "monday",
     "occasionLabel": "Monday",
     "level": "all",
-    "prompt": "Dear diary, it's Monday. What do I want from this week? What do I want to carry into tomorrow?",
+    "prompt": "Monday is a fresh start. Choose one small habit you want to try this week. Why this one?",
     "follow_ups": [
-      "What do I want to try next?",
-      "Who could I talk to about this?",
-      "What am I learning about myself?"
+      "When will you do it each day?",
+      "What could get in the way of this habit?",
+      "Who can help you keep it?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -69,9 +69,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -79,11 +79,11 @@
     "occasion": "friday",
     "occasionLabel": "Friday",
     "level": "all",
-    "prompt": "Dear diary, it's Friday. What went well this week, and what do I want to leave behind?",
+    "prompt": "It is Friday. What went well this week, and what are you happy to leave behind?",
     "follow_ups": [
-      "Who could I talk to about this?",
-      "What am I learning about myself?",
-      "What is the most important part for me?"
+      "What was your best moment this week?",
+      "What was the hardest part?",
+      "What do you want to do tonight?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -94,9 +94,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -104,11 +104,11 @@
     "occasion": "friday",
     "occasionLabel": "Friday",
     "level": "all",
-    "prompt": "Dear diary, it's Friday. What went well this week, and what do I want to leave behind? What is the most important part for me?",
+    "prompt": "It is Friday evening. How do you feel after this week? Write about what you did and what you need now.",
     "follow_ups": [
-      "What is the most important part for me?",
-      "What do I want to keep from this?",
-      "What am I grateful for today?"
+      "Are you tired tonight, or full of energy?",
+      "Who do you want to see this weekend?",
+      "What do you need to rest?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -119,9 +119,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -129,11 +129,11 @@
     "occasion": "friday",
     "occasionLabel": "Friday",
     "level": "all",
-    "prompt": "Dear diary, it's Friday. What went well this week, and what do I want to leave behind? What do I want to keep from this?",
+    "prompt": "The week is almost over. What is one thing you did this week that you are proud of, even if it was small?",
     "follow_ups": [
-      "What am I grateful for today?",
-      "What did I learn about myself?",
-      "How does this connect to my week?"
+      "Why is this small thing important to you?",
+      "Did anyone notice it?",
+      "How will you celebrate?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -144,9 +144,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -154,11 +154,11 @@
     "occasion": "saturday",
     "occasionLabel": "Saturday",
     "level": "all",
-    "prompt": "Dear diary, it's Saturday. What did I do today, and how do I feel?",
+    "prompt": "It is Saturday. What did you do today, and how do you feel about it?",
     "follow_ups": [
-      "What did I learn about myself?",
-      "How does this connect to my week?",
-      "What surprised me about this?"
+      "Did you plan the day or let it happen?",
+      "What was the best moment?",
+      "What would you change about today?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -169,9 +169,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -179,11 +179,11 @@
     "occasion": "saturday",
     "occasionLabel": "Saturday",
     "level": "all",
-    "prompt": "Dear diary, it's Saturday. What did I do today, and how do I feel? What do I want to change next time?",
+    "prompt": "Saturday is a free day for many people. How do you like to spend it? Describe your ideal Saturday.",
     "follow_ups": [
-      "What surprised me about this?",
-      "What would I say to someone who feels the same?",
-      "What do I want to change next time?"
+      "Who joins you on your ideal Saturday?",
+      "What is on the table on that Saturday?",
+      "Which places do you visit on that day?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -194,9 +194,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -204,11 +204,11 @@
     "occasion": "saturday",
     "occasionLabel": "Saturday",
     "level": "all",
-    "prompt": "Dear diary, it's Saturday. What did I do today, and how do I feel? What small detail do I not want to forget?",
+    "prompt": "It is Saturday. Write about a small detail from today that you do not want to forget.",
     "follow_ups": [
-      "What do I want to change next time?",
-      "What small detail do I not want to forget?",
-      "What would I do differently next time?"
+      "What did you see or hear?",
+      "Who was around when you noticed it?",
+      "Why do you want to remember it?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -219,9 +219,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -229,11 +229,11 @@
     "occasion": "sunday",
     "occasionLabel": "Sunday",
     "level": "all",
-    "prompt": "Dear diary, it's Sunday. What am I looking forward to next week?",
+    "prompt": "It is Sunday. What are you looking forward to next week, and what are you a little worried about?",
     "follow_ups": [
-      "What small detail do I not want to forget?",
-      "What would I do differently next time?",
-      "What would I do differently?"
+      "What do you need to prepare tonight?",
+      "Who will help you?",
+      "What would make Monday easier?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -244,9 +244,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -254,11 +254,11 @@
     "occasion": "sunday",
     "occasionLabel": "Sunday",
     "level": "all",
-    "prompt": "Dear diary, it's Sunday. What am I looking forward to next week? What do I want to remember about this?",
+    "prompt": "It is Sunday evening. Look back at your weekend. What did you enjoy most?",
     "follow_ups": [
-      "What would I do differently?",
-      "What is one detail I want to remember?",
-      "What do I want to let go of?"
+      "What did you cook or order this weekend?",
+      "Did you rest enough?",
+      "What would you do again next weekend?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -269,9 +269,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -279,11 +279,11 @@
     "occasion": "sunday",
     "occasionLabel": "Sunday",
     "level": "all",
-    "prompt": "Dear diary, it's Sunday. What am I looking forward to next week? How did it make me feel?",
+    "prompt": "Sunday is a quiet day for many people. Write about how you slow down, or how you wish you could.",
     "follow_ups": [
-      "What do I want to let go of?",
-      "What made me smile about this?",
-      "What do I want to remember about this?"
+      "What helps you slow down on a Sunday?",
+      "What stops you from resting?",
+      "What is your favourite Sunday habit?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -294,9 +294,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -304,11 +304,11 @@
     "occasion": "month_start",
     "occasionLabel": "Beginning of the month",
     "level": "all",
-    "prompt": "Dear diary, a new month begins. What do I want to do this month?",
+    "prompt": "A new month begins. What do you want to do this month, and what do you want to try differently?",
     "follow_ups": [
-      "What made me smile about this?",
-      "What do I want to remember about this?",
-      "How did it make me feel?"
+      "Which goal is the most important?",
+      "What will you do in the first week?",
+      "What will you stop doing?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -319,9 +319,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -329,11 +329,11 @@
     "occasion": "month_end",
     "occasionLabel": "End of the month",
     "level": "all",
-    "prompt": "Dear diary, the month is ending. What did I learn, and what do I want to finish?",
+    "prompt": "The month is ending. What did you learn, and what do you want to finish before it ends?",
     "follow_ups": [
-      "What has changed in how I see this?",
-      "What do I want to understand better?",
-      "What do I want to try next?"
+      "What are you proud of this month?",
+      "What did not go as planned?",
+      "What will you carry into next month?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -344,9 +344,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -354,11 +354,11 @@
     "occasion": "year_start",
     "occasionLabel": "Beginning of the year",
     "level": "all",
-    "prompt": "Dear diary, a new year begins. What do I hope for this year?",
+    "prompt": "A new year begins. What do you hope for, and what is one realistic thing you can change?",
     "follow_ups": [
-      "What is the most important part for me?",
-      "What do I want to keep from this?",
-      "What am I grateful for today?"
+      "Which hope is the most important?",
+      "What can you start this week?",
+      "Who will you share your plan with?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -369,9 +369,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -379,11 +379,11 @@
     "occasion": "year_end",
     "occasionLabel": "End of the year",
     "level": "all",
-    "prompt": "Dear diary, the year is ending. What do I want to remember, and what do I want to leave behind?",
+    "prompt": "The year is ending. What do you want to remember from it, and what do you want to leave behind?",
     "follow_ups": [
-      "What surprised me about this?",
-      "What would I say to someone who feels the same?",
-      "What do I want to change next time?"
+      "Which moment was the happiest?",
+      "What was the hardest part of the year?",
+      "Who helped you most?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -394,9 +394,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -404,11 +404,11 @@
     "occasion": "spring_start",
     "occasionLabel": "Beginning of spring",
     "level": "all",
-    "prompt": "Dear diary, spring is beginning. What feels new in my life?",
+    "prompt": "Spring is beginning. What feels new in your life, and what would you like to start?",
     "follow_ups": [
-      "What would I do differently?",
-      "What is one detail I want to remember?",
-      "What do I want to let go of?"
+      "What do you notice outside today?",
+      "Which plan feels fresh?",
+      "What are you ready to try?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -419,9 +419,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -429,11 +429,11 @@
     "occasion": "spring_start",
     "occasionLabel": "Beginning of spring",
     "level": "all",
-    "prompt": "Dear diary, spring is beginning. What feels new in my life? What did I learn about myself?",
+    "prompt": "Spring is here. How does the change of season affect your energy and mood?",
     "follow_ups": [
-      "What do I want to let go of?",
-      "What made me smile about this?",
-      "What do I want to remember about this?"
+      "Do you spend more time outside?",
+      "What do you do differently now?",
+      "What do you like most about spring?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -444,9 +444,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -454,11 +454,11 @@
     "occasion": "spring_start",
     "occasionLabel": "Beginning of spring",
     "level": "all",
-    "prompt": "Dear diary, spring is beginning. What feels new in my life? How does this connect to my week?",
+    "prompt": "The days are getting longer. What do you want to do with the extra light?",
     "follow_ups": [
-      "What do I want to remember about this?",
-      "How did it make me feel?",
-      "What would I tell a friend about this?"
+      "Where would you walk or sit?",
+      "Who would you invite?",
+      "What would you do after work or class?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -469,9 +469,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -479,11 +479,11 @@
     "occasion": "spring_end",
     "occasionLabel": "End of spring",
     "level": "all",
-    "prompt": "Dear diary, spring is ending. What did I enjoy, and what do I want to carry into summer?",
+    "prompt": "Spring is ending. What did you enjoy, and what do you want to carry into summer?",
     "follow_ups": [
-      "How did it make me feel?",
-      "What would I tell a friend about this?",
-      "What do I want to carry into tomorrow?"
+      "What was your best spring day?",
+      "What did you finish?",
+      "What do you want to try in summer?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -494,9 +494,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -504,11 +504,11 @@
     "occasion": "spring_end",
     "occasionLabel": "End of spring",
     "level": "all",
-    "prompt": "Dear diary, spring is ending. What did I enjoy, and what do I want to carry into summer? What would I do differently?",
+    "prompt": "Spring is almost over. What changed in your life in the last three months?",
     "follow_ups": [
-      "What do I want to carry into tomorrow?",
-      "What has changed in how I see this?",
-      "What do I want to understand better?"
+      "What are you glad about?",
+      "What surprised you?",
+      "What will you miss about spring?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -519,9 +519,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -529,11 +529,11 @@
     "occasion": "spring_end",
     "occasionLabel": "End of spring",
     "level": "all",
-    "prompt": "Dear diary, spring is ending. What did I enjoy, and what do I want to carry into summer? What is one detail I want to remember?",
+    "prompt": "As spring ends, think about a plan you made. Did you keep it, change it or forget it?",
     "follow_ups": [
-      "What do I want to understand better?",
-      "What do I want to try next?",
-      "Who could I talk to about this?"
+      "Why did it change?",
+      "What helped you most?",
+      "What will you do now?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -544,9 +544,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -554,11 +554,11 @@
     "occasion": "summer_start",
     "occasionLabel": "Beginning of summer",
     "level": "all",
-    "prompt": "Dear diary, summer is beginning. What do I want to do in the warm days?",
+    "prompt": "Summer is beginning. What do you want to do in the warm days?",
     "follow_ups": [
-      "What do I want to try next?",
-      "Who could I talk to about this?",
-      "What am I learning about myself?"
+      "Where do you want to go?",
+      "Who do you want to see?",
+      "What do you want to eat or drink?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -569,9 +569,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -579,11 +579,11 @@
     "occasion": "summer_start",
     "occasionLabel": "Beginning of summer",
     "level": "all",
-    "prompt": "Dear diary, summer is beginning. What do I want to do in the warm days? What do I want to carry into tomorrow?",
+    "prompt": "Summer is here. How does the warm weather change your days, your clothes or your plans?",
     "follow_ups": [
-      "What am I learning about myself?",
-      "What is the most important part for me?",
-      "What do I want to keep from this?"
+      "What do you like about long evenings?",
+      "What is difficult in hot weather?",
+      "What is your favourite summer routine?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -594,9 +594,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -604,11 +604,11 @@
     "occasion": "summer_start",
     "occasionLabel": "Beginning of summer",
     "level": "all",
-    "prompt": "Dear diary, summer is beginning. What do I want to do in the warm days? What has changed in how I see this?",
+    "prompt": "Think about summers you remember. Which one was special, and why?",
     "follow_ups": [
-      "What do I want to keep from this?",
-      "What am I grateful for today?",
-      "What did I learn about myself?"
+      "How old were you that summer?",
+      "Who spent that summer with you?",
+      "What did you do all day?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -619,9 +619,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -629,11 +629,11 @@
     "occasion": "summer_end",
     "occasionLabel": "End of summer",
     "level": "all",
-    "prompt": "Dear diary, summer is ending. What was the best part, and what do I want to keep?",
+    "prompt": "Summer is ending. What was the best part, and what do you want to keep from it?",
     "follow_ups": [
-      "What am I grateful for today?",
-      "What did I learn about myself?",
-      "How does this connect to my week?"
+      "Which day was the happiest?",
+      "What did you not have time to do?",
+      "What habit do you want to keep?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -644,9 +644,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -654,11 +654,11 @@
     "occasion": "summer_end",
     "occasionLabel": "End of summer",
     "level": "all",
-    "prompt": "Dear diary, summer is ending. What was the best part, and what do I want to keep? What do I want to keep from this?",
+    "prompt": "The summer is almost over. How do you feel about going back to a normal routine?",
     "follow_ups": [
-      "How does this connect to my week?",
-      "What surprised me about this?",
-      "What would I say to someone who feels the same?"
+      "What will you miss about the long days?",
+      "What are you ready for?",
+      "What will you change in your routine?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -669,9 +669,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -679,11 +679,11 @@
     "occasion": "summer_end",
     "occasionLabel": "End of summer",
     "level": "all",
-    "prompt": "Dear diary, summer is ending. What was the best part, and what do I want to keep? What am I grateful for today?",
+    "prompt": "Write about a place you visited or a person you met this summer. Why do you remember it?",
     "follow_ups": [
-      "What would I say to someone who feels the same?",
-      "What do I want to change next time?",
-      "What small detail do I not want to forget?"
+      "What did you see?",
+      "What did you say or hear?",
+      "Will you go or call again?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -694,9 +694,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -704,11 +704,11 @@
     "occasion": "autumn_start",
     "occasionLabel": "Beginning of autumn",
     "level": "all",
-    "prompt": "Dear diary, autumn is beginning. What is changing around me?",
+    "prompt": "Autumn is beginning. What is changing around you, and what is changing in you?",
     "follow_ups": [
-      "What do I want to change next time?",
-      "What small detail do I not want to forget?",
-      "What would I do differently next time?"
+      "What do you see outside?",
+      "What do you want to start again?",
+      "What do you wear now?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -719,9 +719,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -729,11 +729,11 @@
     "occasion": "autumn_start",
     "occasionLabel": "Beginning of autumn",
     "level": "all",
-    "prompt": "Dear diary, autumn is beginning. What is changing around me? What small detail do I not want to forget?",
+    "prompt": "Autumn often feels like a second new year, with work and study starting again. What do you want to achieve before winter?",
     "follow_ups": [
-      "What would I do differently next time?",
-      "What would I do differently?",
-      "What is one detail I want to remember?"
+      "Which goal matters most?",
+      "What will you do every week?",
+      "What do you need to learn?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -744,9 +744,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -754,11 +754,11 @@
     "occasion": "autumn_start",
     "occasionLabel": "Beginning of autumn",
     "level": "all",
-    "prompt": "Dear diary, autumn is beginning. What is changing around me? What would I do differently next time?",
+    "prompt": "Think of a smell, a sound or a food you connect with autumn. Why does it matter to you?",
     "follow_ups": [
-      "What is one detail I want to remember?",
-      "What do I want to let go of?",
-      "What made me smile about this?"
+      "When did you first link it with autumn?",
+      "Who is part of the memory?",
+      "How does it make you feel?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -769,9 +769,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -779,11 +779,11 @@
     "occasion": "autumn_end",
     "occasionLabel": "End of autumn",
     "level": "all",
-    "prompt": "Dear diary, autumn is ending. What am I grateful for before winter?",
+    "prompt": "Autumn is ending. What are you grateful for before winter comes?",
     "follow_ups": [
-      "What do I want to let go of?",
-      "What made me smile about this?",
-      "What do I want to remember about this?"
+      "Who helped you this autumn?",
+      "What small thing made you happy?",
+      "What do you want to do indoors?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -794,9 +794,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -804,11 +804,11 @@
     "occasion": "autumn_end",
     "occasionLabel": "End of autumn",
     "level": "all",
-    "prompt": "Dear diary, autumn is ending. What am I grateful for before winter? How did it make me feel?",
+    "prompt": "The days are shorter and darker. How does that change your mood, and what helps you?",
     "follow_ups": [
-      "What do I want to remember about this?",
-      "How did it make me feel?",
-      "What would I tell a friend about this?"
+      "What time do you get home?",
+      "What do you do in the evening?",
+      "What light or warmth do you like?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -819,9 +819,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -829,11 +829,11 @@
     "occasion": "autumn_end",
     "occasionLabel": "End of autumn",
     "level": "all",
-    "prompt": "Dear diary, autumn is ending. What am I grateful for before winter? What would I tell a friend about this?",
+    "prompt": "Autumn is almost over. What did you finish, and what are you still working on?",
     "follow_ups": [
-      "What would I tell a friend about this?",
-      "What do I want to carry into tomorrow?",
-      "What has changed in how I see this?"
+      "What did you learn about yourself this autumn?",
+      "What is still difficult?",
+      "What will you do before the year ends?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -844,9 +844,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -854,11 +854,11 @@
     "occasion": "winter_start",
     "occasionLabel": "Beginning of winter",
     "level": "all",
-    "prompt": "Dear diary, winter is beginning. What do I want to do in the quiet months?",
+    "prompt": "Winter is beginning. What do you want to do in the quiet months?",
     "follow_ups": [
-      "What do I want to carry into tomorrow?",
-      "What has changed in how I see this?",
-      "What do I want to understand better?"
+      "What will you read, watch or cook?",
+      "Who do you want to spend time with?",
+      "What new skill do you want to start this winter?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -869,9 +869,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -879,11 +879,11 @@
     "occasion": "winter_start",
     "occasionLabel": "Beginning of winter",
     "level": "all",
-    "prompt": "Dear diary, winter is beginning. What do I want to do in the quiet months? What am I learning about myself?",
+    "prompt": "Winter is here. How do you look after yourself when it is cold and dark?",
     "follow_ups": [
-      "What do I want to understand better?",
-      "What do I want to try next?",
-      "Who could I talk to about this?"
+      "What do you eat and drink?",
+      "How do you stay active?",
+      "What is your favourite winter comfort?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -894,9 +894,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -904,11 +904,11 @@
     "occasion": "winter_start",
     "occasionLabel": "Beginning of winter",
     "level": "all",
-    "prompt": "Dear diary, winter is beginning. What do I want to do in the quiet months? What is the most important part for me?",
+    "prompt": "Think of a winter memory from your childhood. What do you remember?",
     "follow_ups": [
-      "Who could I talk to about this?",
-      "What am I learning about myself?",
-      "What is the most important part for me?"
+      "Who shared that winter memory with you?",
+      "What did the weather feel like?",
+      "Do you do something similar now?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -919,9 +919,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -929,11 +929,11 @@
     "occasion": "winter_end",
     "occasionLabel": "End of winter",
     "level": "all",
-    "prompt": "Dear diary, winter is ending. What am I ready to leave behind?",
+    "prompt": "Winter is ending. What are you ready to leave behind?",
     "follow_ups": [
-      "What am I learning about myself?",
-      "What is the most important part for me?",
-      "What do I want to keep from this?"
+      "What was hard this winter?",
+      "What helped you through it?",
+      "What are you looking forward to?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -944,9 +944,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -954,11 +954,11 @@
     "occasion": "winter_end",
     "occasionLabel": "End of winter",
     "level": "all",
-    "prompt": "Dear diary, winter is ending. What am I ready to leave behind? What would I say to someone who feels the same?",
+    "prompt": "Winter is almost over. What good things did the cold months give you?",
     "follow_ups": [
-      "What do I want to keep from this?",
-      "What am I grateful for today?",
-      "What did I learn about myself?"
+      "What did you do indoors?",
+      "Which evening do you remember?",
+      "What will you keep doing in spring?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -969,9 +969,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -979,11 +979,11 @@
     "occasion": "winter_end",
     "occasionLabel": "End of winter",
     "level": "all",
-    "prompt": "Dear diary, winter is ending. What am I ready to leave behind? What do I want to change next time?",
+    "prompt": "The light is coming back. How do you feel about the next season?",
     "follow_ups": [
-      "What did I learn about myself?",
-      "How does this connect to my week?",
-      "What surprised me about this?"
+      "What do you want to do outside?",
+      "What do you want to change when the days get longer?",
+      "Who do you want to see again?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -994,9 +994,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1004,11 +1004,11 @@
     "occasion": "halloween",
     "occasionLabel": "Halloween",
     "level": "all",
-    "prompt": "Dear diary, it's Halloween. What is a fear I want to face, or a memory that makes me smile?",
+    "prompt": "It is Halloween. Write about a fear you want to face, or a funny or strange memory that makes you smile.",
     "follow_ups": [
-      "How does this connect to my week?",
-      "What surprised me about this?",
-      "What would I say to someone who feels the same?"
+      "When did you first feel this fear?",
+      "Who was beside you at that moment?",
+      "What would you tell yourself now?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1019,9 +1019,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1029,11 +1029,11 @@
     "occasion": "christmas",
     "occasionLabel": "Christmas",
     "level": "all",
-    "prompt": "Dear diary, it's Christmas. Who do I want to thank, and what makes this day special?",
+    "prompt": "It is Christmas. Whether you celebrate it or not, who do you want to thank, and what makes this day special for you?",
     "follow_ups": [
-      "What would I do differently next time?",
-      "What would I do differently?",
-      "What is one detail I want to remember?"
+      "What did you eat or do today?",
+      "Which person do you miss most at this time of year?",
+      "What small gift would you like to give?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1044,9 +1044,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1054,11 +1054,11 @@
     "occasion": "valentines",
     "occasionLabel": "Valentine's Day",
     "level": "all",
-    "prompt": "Dear diary, it's Valentine's Day. Who or what do I love, and how do I show it?",
+    "prompt": "It is Valentine's Day. Who or what do you love, and how do you show it?",
     "follow_ups": [
-      "What do I want to remember about this?",
-      "How did it make me feel?",
-      "What would I tell a friend about this?"
+      "Who is in your thoughts today?",
+      "What small thing do you do for people you care about?",
+      "How do you take care of yourself?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1069,9 +1069,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1079,11 +1079,11 @@
     "occasion": "new_years_eve",
     "occasionLabel": "New Year's Eve",
     "level": "all",
-    "prompt": "Dear diary, it's New Year's Eve. What do I want to remember from this year, and what do I hope for next year?",
+    "prompt": "It is New Year's Eve. What do you want to remember from this year, and what do you hope for next year?",
     "follow_ups": [
-      "What do I want to understand better?",
-      "What do I want to try next?",
-      "Who could I talk to about this?"
+      "What was the biggest change this year?",
+      "Who do you want to be with tonight?",
+      "What is your wish for next year?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1094,9 +1094,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1104,11 +1104,11 @@
     "occasion": "easter",
     "occasionLabel": "Easter",
     "level": "all",
-    "prompt": "Dear diary, it's Easter. What does this day mean to me, and what do I want to celebrate?",
+    "prompt": "It is Easter. What does this day mean to you, and what do you want to celebrate or remember?",
     "follow_ups": [
-      "What do I want to keep from this?",
-      "What am I grateful for today?",
-      "What did I learn about myself?"
+      "Who do you spend this day with?",
+      "What food or tradition do you like?",
+      "What does spring bring you?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1119,9 +1119,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1129,11 +1129,11 @@
     "occasion": "mothers_day",
     "occasionLabel": "Mother's Day",
     "level": "all",
-    "prompt": "Dear diary, it's Mother's Day. What do I want to thank my mother for, or what does motherhood mean to me?",
+    "prompt": "It is Mother's Day. Think about a mother, or someone who cared for you like one. What do you want to thank them for?",
     "follow_ups": [
-      "What would I say to someone who feels the same?",
-      "What do I want to change next time?",
-      "What small detail do I not want to forget?"
+      "What do you remember from childhood?",
+      "What did you learn from this person?",
+      "What would you like to say to them?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1144,9 +1144,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1154,11 +1154,11 @@
     "occasion": "fathers_day",
     "occasionLabel": "Father's Day",
     "level": "all",
-    "prompt": "Dear diary, it's Father's Day. What do I want to thank my father for, or what does fatherhood mean to me?",
+    "prompt": "It is Father's Day. Think about a father, or someone who looked after you like one. What do you want to thank them for?",
     "follow_ups": [
-      "What is one detail I want to remember?",
-      "What do I want to let go of?",
-      "What made me smile about this?"
+      "What did you and this person do together?",
+      "What advice do you remember?",
+      "What would you like to ask this person?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1169,9 +1169,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1179,11 +1179,11 @@
     "occasion": "earth_day",
     "occasionLabel": "Earth Day",
     "level": "all",
-    "prompt": "Dear diary, it's Earth Day. What do I want to do for the planet, and what do I appreciate in nature?",
+    "prompt": "It is Earth Day. What do you do for the planet, and what do you enjoy about nature?",
     "follow_ups": [
-      "What would I tell a friend about this?",
-      "What do I want to carry into tomorrow?",
-      "What has changed in how I see this?"
+      "What is one habit you could change?",
+      "Where do you feel closest to nature?",
+      "What problem worries you most?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1194,9 +1194,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   },
   {
@@ -1204,11 +1204,11 @@
     "occasion": "womens_day",
     "occasionLabel": "International Women's Day",
     "level": "all",
-    "prompt": "Dear diary, it's International Women's Day. Which women have shaped my life, and what do I want to celebrate?",
+    "prompt": "It is International Women's Day. Which women have shaped your life, and what do you want to say about them?",
     "follow_ups": [
-      "Who could I talk to about this?",
-      "What am I learning about myself?",
-      "What is the most important part for me?"
+      "What did one of them teach you?",
+      "Who would you like to thank?",
+      "What do you admire in a woman you know?"
     ],
     "word_min": 40,
     "word_max": 70,
@@ -1219,9 +1219,9 @@
     "task": "Journal entry",
     "genre": "Journal",
     "checklist": [
-      "I wrote in the first person.",
-      "I included what happened and how I felt.",
-      "I checked the past and present tenses."
+      "You wrote about your own life.",
+      "You said what happened and how you felt.",
+      "You checked your verbs and spelling."
     ]
   }
 ]
