@@ -11843,7 +11843,7 @@
   },
   {
     "id": "en:writing:c2e1",
-    "prompt": "Write an essay examining whether the role of luck in success undermines the idea that people deserve what they achieve. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay on the role of luck in success. Refer to two perspectives, for example that people deserve what they achieve and that success depends largely on circumstances, and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11860,14 +11860,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which example best shows moral luck creating a contradiction in values?",
-      "Which of the two perspectives explains blame more convincingly?",
-      "What would a reader who rejects moral luck say?"
+      "Which perspective explains your own experience better?",
+      "What example shows luck at work?",
+      "How would your conclusion change policy at work or school?"
     ]
   },
   {
     "id": "en:writing:c2e2",
-    "prompt": "Write an article for a serious magazine analysing why algorithmic decision-making provokes such strong public reactions. Use examples and a measured conclusion.",
+    "prompt": "Write an article for a serious magazine on why decisions made by computer systems, such as loans, job applications or exam grades, anger people so much. Use examples and end with a measured conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11884,14 +11884,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Which reaction to algorithmic governance is most justified, and why?",
-      "Which example shows the gap between public fear and actual risk?",
-      "What would a measured conclusion need to concede?"
+      "Which example would open your article best?",
+      "How justified is the public anger?",
+      "What would a fair system change?"
     ]
   },
   {
     "id": "en:writing:c2e3",
-    "prompt": "Review a work on the attention economy. Does it diagnose a live controversy or merely describe it? Judge what it can and cannot settle.",
+    "prompt": "Review a book, documentary or podcast about how phones and apps compete for our attention. Does it add anything new, or only describe a familiar worry?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11908,14 +11908,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "What is its strongest argument?",
+      "Where does it go beyond what readers already know?",
+      "Which kind of reader would enjoy it most?"
     ]
   },
   {
     "id": "en:writing:c2e4",
-    "prompt": "Write a report for a policy institute on the risks and opportunities of declining trust in experts. Recommend one course of action and its main safeguard.",
+    "prompt": "Write a report for a local health service on the risks and opportunities of falling public trust in medical advice. Recommend one course of action and its main safeguard.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11932,14 +11932,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "What are the risks?",
-      "What are the opportunities?",
-      "What action do you recommend?"
+      "Which risk is most serious?",
+      "Which opportunity is realistic?",
+      "What safeguard would prevent harm?"
     ]
   },
   {
     "id": "en:writing:c2e5",
-    "prompt": "Write to a public body arguing that its approach to cultural appropriation is too crude. Propose a principled alternative.",
+    "prompt": "Write a letter to a festival organiser or museum director arguing that its use of another culture's traditions is too careless. Propose a respectful alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11956,14 +11956,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What is inadequate about the current approach?",
-      "What principled alternative do you propose?",
-      "Which objection do you anticipate?"
+      "What exactly was careless?",
+      "Whose voice should be included?",
+      "What would a better version look like?"
     ]
   },
   {
     "id": "en:writing:c2e6",
-    "prompt": "Write an essay examining whether restorative justice offers a coherent alternative to punishment. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay examining whether talking through a conflict, with mediation or dialogue, can be a better response to wrongdoing than punishment. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -11980,14 +11980,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does restorative justice expose?",
-      "Which of the two perspectives on restorative justice is stronger, and why?",
-      "What would a victim who prefers punishment say?"
+      "Which perspective protects the person harmed better?",
+      "When is punishment unavoidable?",
+      "How could your conclusion apply to a school or workplace?"
     ]
   },
   {
     "id": "en:writing:c2e7",
-    "prompt": "Why does intergenerational fairness provoke such strong reactions? Analyse the values beneath the disagreement.",
+    "prompt": "Write an article on why arguments between older and younger generations over housing, pensions and work are so heated. Analyse the values beneath the disagreement.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12004,14 +12004,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which grievance is most justified?",
+      "What do the two sides share?",
+      "How could the debate become more constructive?"
     ]
   },
   {
     "id": "en:writing:c2e8",
-    "prompt": "Review a book, film or exhibition on the right to be forgotten. Which side of the controversy does it make visible, and which does it avoid?",
+    "prompt": "Review a book, film or exhibition about privacy and the internet. Which side of the debate does it make visible, and which does it avoid?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12028,14 +12028,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "What evidence does it use?",
+      "Which voice is missing?",
+      "How does its style affect the message?"
     ]
   },
   {
     "id": "en:writing:c2e9",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of universal basic services. Recommend a course of action.",
+    "prompt": "Write a report for a city council on the costs and benefits of making public transport free. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12052,14 +12052,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk of universal basic services is most serious, and why?",
-      "Which opportunity would improve both security and efficiency?",
-      "What would make your recommendation affordable and fair?"
+      "Who would gain most?",
+      "How would it be paid for?",
+      "What trial could the council run first?"
     ]
   },
   {
     "id": "en:writing:c2e10",
-    "prompt": "Write a letter to a public body arguing that its approach to neurotechnology is inadequate. Propose a principled alternative.",
+    "prompt": "Write a letter to your employer arguing that its plan to monitor staff with wearable devices is inadequate. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12076,14 +12076,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach to neurotechnology is most inadequate?",
-      "What principle should protect mental privacy?",
-      "Which objection from researchers or companies is strongest, and how do you answer it?"
+      "What data would the devices collect?",
+      "Whose consent matters?",
+      "What would you accept instead?"
     ]
   },
   {
     "id": "en:writing:c2e11",
-    "prompt": "Synthetic media is said to threaten truth and creativity at once. Is that a real contradiction in our values, or a useful warning? Argue.",
+    "prompt": "Write an essay on whether AI-generated images and video threaten both truth and creativity, or are simply a useful new tool. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12100,14 +12100,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What contradiction do you examine?",
-      "Which two perspectives do you present?",
-      "What conclusion do you reach?"
+      "Which perspective is easier to defend with evidence?",
+      "What example shows both a risk and a benefit?",
+      "What safeguard would your conclusion recommend?"
     ]
   },
   {
     "id": "en:writing:c2e12",
-    "prompt": "Why are climate reparations so contested? Explain the interests and moral assumptions at stake.",
+    "prompt": "Write an article on why action on climate change is so hard to agree on, even when most people accept that it is real. Explain the interests and values at stake.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12124,14 +12124,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which group has most to lose?",
+      "Which value is hardest to compromise?",
+      "What could break the deadlock?"
     ]
   },
   {
     "id": "en:writing:c2e13",
-    "prompt": "Review a work on platform monopolies. Assess its account of power and the remedies it proposes.",
+    "prompt": "Review a book or documentary about the power of large technology companies. Assess its account of that power and the remedies it proposes.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12148,14 +12148,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Is its main claim convincing?",
+      "Which remedy is the weakest?",
+      "Does it treat the companies fairly?"
     ]
   },
   {
     "id": "en:writing:c2e14",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of promoting civic virtue through public policy. Recommend a course of action.",
+    "prompt": "Write a report for a council on how to encourage residents to take part in community life. Weigh the risks and opportunities and recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12172,14 +12172,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk to civic virtue is most urgent, and why?",
-      "Which opportunity could strengthen civic virtue without coercion?",
-      "What would make your civic-virtue recommendation credible to a policy institute?"
+      "Which group is hardest to reach?",
+      "What would make taking part easy?",
+      "How would the council know the plan was working?"
     ]
   },
   {
     "id": "en:writing:c2e15",
-    "prompt": "Write to a public body arguing that its approach to the meaning of work ignores a key dimension. Offer a principled alternative.",
+    "prompt": "Write a letter to a company arguing that its approach to employees' sense of purpose ignores a key dimension of work. Offer a constructive alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12196,14 +12196,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What is inadequate about the current approach?",
-      "What principled alternative do you propose?",
-      "Which objection do you anticipate?"
+      "Which dimension is missing?",
+      "What evidence from your own experience supports you?",
+      "What small change would you ask for first?"
     ]
   },
   {
     "id": "en:writing:c2e16",
-    "prompt": "Write an essay examining whether deliberative democracy can deliver better decisions than representative politics. Refer to two perspectives and reach a reasoned conclusion.",
+    "prompt": "Write an essay on whether citizens' assemblies, where ordinary people are chosen at random to advise on decisions, could improve public decision-making. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12220,14 +12220,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "Which contradiction in contemporary values does deliberative democracy expose?",
-      "Which of the two perspectives on deliberation is stronger, and why?",
-      "What would a reader who prefers voting say?"
+      "Who might object to assemblies, and why?",
+      "What would make people trust their recommendations?",
+      "Which decision would you give to an assembly first?"
     ]
   },
   {
     "id": "en:writing:c2e17",
-    "prompt": "What makes genetic privacy a flashpoint? Analyse the fears and promises that shape the debate.",
+    "prompt": "Write an article on why people hesitate to share genetic or health data, even when it could save lives. Analyse the fears and the promise.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12244,14 +12244,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which fear is best founded?",
+      "Which benefit is most convincing?",
+      "How could trust be built?"
     ]
   },
   {
     "id": "en:writing:c2e18",
-    "prompt": "Review a work on autonomous weapons. Evaluate how it handles responsibility when no one is clearly accountable.",
+    "prompt": "Review a film, series or book about machines taking decisions out of human hands. How well does it handle the question of who is responsible?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12268,14 +12268,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Which scene or chapter tackles it best?",
+      "Does it oversimplify?",
+      "What does it leave the audience thinking?"
     ]
   },
   {
     "id": "en:writing:c2e19",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of applying an ethics of care to public services. Recommend a course of action.",
+    "prompt": "Write a report for a council assessing the risks and opportunities of better support for people who care for relatives at home. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12292,14 +12292,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk of ignoring care ethics is most serious, and why?",
-      "Which opportunity would make care work more visible and valued?",
-      "What would make your care-ethics recommendation credible to a policy institute?"
+      "Which kind of support helps most?",
+      "What is the main cost?",
+      "Who should deliver the support?"
     ]
   },
   {
     "id": "en:writing:c2e20",
-    "prompt": "Write to a public body arguing that its approach to public reason is too narrow. Propose a principled alternative.",
+    "prompt": "Write a letter to a local newspaper arguing that its comment section makes serious debate harder. Propose a better alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12316,14 +12316,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What is inadequate about the current approach?",
-      "What principled alternative do you propose?",
-      "Which objection do you anticipate?"
+      "Which kind of comment does the most damage?",
+      "What change would improve the discussion?",
+      "How could the paper involve readers more constructively?"
     ]
   },
   {
     "id": "en:writing:c2e21",
-    "prompt": "We ask historical memory to settle debts and to heal wounds. Can it do both? Examine the tension and reach a conclusion.",
+    "prompt": "Write an essay on whether societies should keep difficult reminders of the past, such as monuments, or move them. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12340,14 +12340,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What contradiction do you examine?",
-      "Which two perspectives do you present?",
-      "What conclusion do you reach?"
+      "Which perspective respects the people affected more?",
+      "What alternative to removal would you suggest?",
+      "How might later generations judge the decision?"
     ]
   },
   {
     "id": "en:writing:c2e22",
-    "prompt": "Why does language extinction provoke strong reactions? Explain what is really being defended.",
+    "prompt": "Write an article on why the loss of small languages matters to the people who speak them, and to everyone else.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12364,14 +12364,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which story would show what is lost?",
+      "What can a community do to keep a language alive?",
+      "How would you end on a hopeful note?"
     ]
   },
   {
     "id": "en:writing:c2e23",
-    "prompt": "Review a work on aesthetic value. Does it defend a standard of judgment or only describe competing tastes?",
+    "prompt": "Review an exhibition, concert or film that divided critics. Does it defend a standard of quality, or merely show competing tastes?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12388,14 +12388,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Which critic's view do you share?",
+      "What technique divides opinion?",
+      "How did you react yourself?"
     ]
   },
   {
     "id": "en:writing:c2e24",
-    "prompt": "Write a report for a policy institute on declining institutional trust. Distinguish the risks from the opportunities and recommend a measured response.",
+    "prompt": "Write a report for a company assessing how to rebuild customer trust after a data leak. Distinguish the risks from the opportunities and recommend a measured response.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12412,14 +12412,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "What are the risks?",
-      "What are the opportunities?",
-      "What action do you recommend?"
+      "What should the first message to customers say?",
+      "Which risk grows if the company stays silent?",
+      "What lasting change would convince customers?"
     ]
   },
   {
     "id": "en:writing:c2e25",
-    "prompt": "Write to a public body arguing that its approach to the limits of expertise is inconsistent. Propose a principled alternative.",
+    "prompt": "Write a letter to a government department arguing that its public health messages are inconsistent about uncertainty. Propose a clearer approach.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12436,14 +12436,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What is inadequate about the current approach?",
-      "What principled alternative do you propose?",
-      "Which objection do you anticipate?"
+      "Which message confused people?",
+      "How could uncertainty be explained honestly?",
+      "What would you ask the department to do first?"
     ]
   },
   {
     "id": "en:writing:c2e26",
-    "prompt": "Campus free speech is defended as liberty and limited as harm prevention. Is that a contradiction or a necessary balance?",
+    "prompt": "Write an essay on whether free speech at work and online should be limited to protect people from harm. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12460,14 +12460,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What contradiction do you examine?",
-      "Which two perspectives do you present?",
-      "What conclusion do you reach?"
+      "Which perspective does harm prevention serve better?",
+      "Who should decide where the limit lies?",
+      "What example shows the difficulty?"
     ]
   },
   {
     "id": "en:writing:c2e27",
-    "prompt": "Why is the future of intimacy so charged? Analyse the competing visions of a good life.",
+    "prompt": "Write an article for a magazine on how dating apps and social media are changing the way people form relationships. Weigh the gains and the costs.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12484,14 +12484,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which gain is most underrated?",
+      "Which cost is most overlooked?",
+      "What advice would you give a reader?"
     ]
   },
   {
     "id": "en:writing:c2e28",
-    "prompt": "Review a work on consumer sovereignty. Test its claim that choice can discipline markets.",
+    "prompt": "Review a book or documentary about shopping, advertising or consumer culture. Test its claim that consumers can shape markets through their choices.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12508,14 +12508,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "What example supports the claim?",
+      "What evidence is missing?",
+      "Would it change how you shop?"
     ]
   },
   {
     "id": "en:writing:c2e29",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of commons-based governance. Recommend a course of action.",
+    "prompt": "Write a report for a housing association on how to manage shared spaces such as gardens and laundry rooms so that residents look after them. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12532,14 +12532,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk in the tragedy of the commons is most urgent, and why?",
-      "Which opportunity could improve collective governance?",
-      "What would make your commons-governance recommendation credible to a policy institute?"
+      "Which rule is easiest to enforce?",
+      "How could residents take ownership?",
+      "What would a trial cost?"
     ]
   },
   {
     "id": "en:writing:c2e30",
-    "prompt": "Write a letter to a public body arguing that its approach to identity and citizenship is inadequate. Propose a principled alternative.",
+    "prompt": "Write a letter to a local authority arguing that its services do not work for people who have recently moved to the area. Propose a practical alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12556,14 +12556,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "Which part of the public body's approach to citizenship is most inadequate?",
-      "What principle should guide the recognition of multiple identities?",
-      "Which objection from those who prioritise national cohesion is strongest, and how do you answer it?"
+      "Which service is hardest for newcomers?",
+      "What does a newcomer need most in the first month?",
+      "How could the authority find out what is missing?"
     ]
   },
   {
     "id": "en:writing:c2e31",
-    "prompt": "Nostalgia is accused of falsifying the past and praised for preserving it. Which view is more defensible?",
+    "prompt": "Write an essay on whether nostalgia distorts the past or helps keep it alive. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12580,14 +12580,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What contradiction do you examine?",
-      "Which two perspectives do you present?",
-      "What conclusion do you reach?"
+      "What example shows nostalgia helping?",
+      "What example shows it misleading?",
+      "How should a reader tell the difference?"
     ]
   },
   {
     "id": "en:writing:c2e32",
-    "prompt": "Why does the ethics of storytelling attract such strong reactions? Explain what is at stake for writers and readers.",
+    "prompt": "Write an article on whether writers should be free to tell real people's stories without their consent. Explain what is at stake for writers and for the people described.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12604,14 +12604,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which example shows the conflict clearly?",
+      "What does the person described lose?",
+      "What rule would be fair to both sides?"
     ]
   },
   {
     "id": "en:writing:c2e33",
-    "prompt": "Review a work on digital sovereignty. What does it reveal about who controls data, and what does it leave unresolved?",
+    "prompt": "Review a book or documentary about who controls our personal data. What does it reveal, and what does it leave unresolved?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12628,14 +12628,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Which revelation surprised you?",
+      "Which question stays open?",
+      "Is the tone alarmist or balanced?"
     ]
   },
   {
     "id": "en:writing:c2e34",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of redefining the purpose of education. Recommend a course of action.",
+    "prompt": "Write a report for a school board assessing the risks and opportunities of changing what students are taught and how they are assessed. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12652,14 +12652,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk of a narrow purpose of education is most serious, and why?",
-      "Which opportunity would balance work and citizenship?",
-      "What would make your education recommendation credible to a policy institute?"
+      "Which change would help students most?",
+      "What would teachers need?",
+      "How would you test the change?"
     ]
   },
   {
     "id": "en:writing:c2e35",
-    "prompt": "Write to a public body arguing that its approach to the moral status of animals is inadequate. Propose a principled alternative.",
+    "prompt": "Write a letter to a town council arguing that its policy on stray and wild animals is inadequate. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12676,14 +12676,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What is inadequate about the current approach?",
-      "What principled alternative do you propose?",
-      "Which objection do you anticipate?"
+      "Which problem is most urgent?",
+      "Which value should guide the policy?",
+      "How could residents help?"
     ]
   },
   {
     "id": "en:writing:c2e36",
-    "prompt": "Attention is treated as a resource, a right and a commodity. Do these descriptions contradict each other?",
+    "prompt": "Write an essay on whether phones and social media make it harder to concentrate, or whether the concern is exaggerated. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12700,14 +12700,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What contradiction do you examine?",
-      "Which two perspectives do you present?",
-      "What conclusion do you reach?"
+      "What evidence would you trust most?",
+      "Who is most affected, and why?",
+      "What habit would your conclusion recommend?"
     ]
   },
   {
     "id": "en:writing:c2e37",
-    "prompt": "Why is the future of friendship so contested? Analyse the social changes behind the anxiety.",
+    "prompt": "Write an article on why adult friendships seem harder to keep than they used to be. Analyse the social changes behind it.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12724,14 +12724,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which change matters most: work, family or technology?",
+      "How do friendships survive in practice?",
+      "What would you tell a reader who feels lonely?"
     ]
   },
   {
     "id": "en:writing:c2e38",
-    "prompt": "Review a work on the authority of science. Does it earn public trust, or merely demand it?",
+    "prompt": "Review a book or documentary about science and public trust. Does it earn that trust, or merely demand it?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12748,14 +12748,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "How does it present uncertainty?",
+      "Which case study convinces you most?",
+      "Who is its audience?"
     ]
   },
   {
     "id": "en:writing:c2e39",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of predictive decision-making. Recommend a course of action.",
+    "prompt": "Write a report for a university assessing the risks and opportunities of using algorithms to predict which students need help. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12772,14 +12772,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk in the ethics of prediction is most urgent, and why?",
-      "Which opportunity could make prediction more accountable?",
-      "What would make your prediction-oversight recommendation credible to a policy institute?"
+      "What data would the system use?",
+      "What could go wrong for a student?",
+      "Who should review the predictions?"
     ]
   },
   {
     "id": "en:writing:c2e40",
-    "prompt": "Write to a public body arguing that its approach to the ownership of data is unjust. Propose a principled alternative.",
+    "prompt": "Write a letter to a company arguing that its use of customers' personal data is unjust. Propose a principled alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12796,14 +12796,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What is inadequate about the current approach?",
-      "What principled alternative do you propose?",
-      "Which objection do you anticipate?"
+      "What exactly does the company do with the data?",
+      "What would you ask customers to be able to control?",
+      "What is a fair price for the data?"
     ]
   },
   {
     "id": "en:writing:c2e41",
-    "prompt": "Merit is praised as fair and criticised as a fiction. Can the idea survive its own contradictions?",
+    "prompt": "Write an essay on whether merit-based systems, such as exams and promotion, are fair or merely hide privilege. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12820,14 +12820,14 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What contradiction do you examine?",
-      "Which two perspectives do you present?",
-      "What conclusion do you reach?"
+      "Which system would you test first?",
+      "What would a fairer system look like?",
+      "How does background affect results?"
     ]
   },
   {
     "id": "en:writing:c2e42",
-    "prompt": "Why do the limits of empathy attract such strong reactions? Explain the political stakes.",
+    "prompt": "Write an article on why empathy alone is not always a good guide to public decisions, such as how to share hospital funding. Explain what is at stake.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12844,14 +12844,14 @@
       "You ended with a measured conclusion."
     ],
     "follow_ups": [
-      "Why does the issue provoke strong reactions?",
-      "What values are at stake?",
-      "What is your measured conclusion?"
+      "Which example shows empathy misleading us?",
+      "What should guide a decision instead?",
+      "How would you end without sounding cold?"
     ]
   },
   {
     "id": "en:writing:c2e43",
-    "prompt": "Review a work on the ethics of humour. Does it draw a defensible line, or only catalogue offences?",
+    "prompt": "Review a comedy show, film or book that raises questions about where humour should stop. Does it draw a defensible line, or merely list offences?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12868,14 +12868,14 @@
       "You reached a clear critical judgement."
     ],
     "follow_ups": [
-      "What does the work make visible?",
-      "What does it leave out?",
-      "What can it not settle?"
+      "Which joke or scene tests the limit?",
+      "How does the audience respond?",
+      "Where would you draw the line yourself?"
     ]
   },
   {
     "id": "en:writing:c2e44",
-    "prompt": "Write a report for a policy institute assessing the risks and opportunities of public memory projects. Recommend a course of action.",
+    "prompt": "Write a report for a town council on the risks and opportunities of creating a museum or memorial about a painful episode in local history. Recommend a course of action.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12892,14 +12892,14 @@
       "You recommended a defensible course of action."
     ],
     "follow_ups": [
-      "Which risk in the politics of memory is most urgent, and why?",
-      "Which opportunity could make public memory more inclusive?",
-      "What would make your memory-policy recommendation credible to a policy institute?"
+      "Who should be consulted first?",
+      "What risk worries you most?",
+      "How would you keep it honest and respectful?"
     ]
   },
   {
     "id": "en:writing:c2e45",
-    "prompt": "Write to a public body arguing that its approach to the idea of progress is uncritical. Propose a principled alternative.",
+    "prompt": "Write a letter to a magazine editor arguing that its coverage of technology is uncritical about progress. Propose a balanced alternative.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12916,14 +12916,14 @@
       "You proposed a principled alternative."
     ],
     "follow_ups": [
-      "What is inadequate about the current approach?",
-      "What principled alternative do you propose?",
-      "Which objection do you anticipate?"
+      "Which article was too enthusiastic?",
+      "Whose voice is missing?",
+      "What would a balanced piece include?"
     ]
   },
   {
     "id": "en:writing:c2e46",
-    "prompt": "The common good is invoked by both solidarity and exclusion. Does the idea still have a coherent meaning?",
+    "prompt": "Write an essay on whether people should be asked to give up some personal freedom for the good of their community, for example during a health emergency. Refer to two perspectives and reach a reasoned conclusion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -12940,9 +12940,9 @@
       "You reached a reasoned conclusion."
     ],
     "follow_ups": [
-      "What contradiction do you examine?",
-      "Which two perspectives do you present?",
-      "What conclusion do you reach?"
+      "Which freedom is most reasonable to limit?",
+      "Who should decide when to ask people?",
+      "What made a past example convincing or unconvincing?"
     ]
   },
   {

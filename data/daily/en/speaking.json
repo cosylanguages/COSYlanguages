@@ -8664,24 +8664,24 @@
   },
   {
     "id": "en:speaking:c2e1",
-    "prompt": "To what extent are people responsible for outcomes that depend on luck rather than effort? Use examples to examine where moral judgement should stop.",
+    "prompt": "How far does success at work depend on luck rather than effort? Consider your own experience, how organisations reward people, and what fairness would require.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which example best shows moral judgement depending on luck?",
-      "What would a more accurate account of moral luck change about blame?",
-      "Which tradition would reject the idea most strongly, and why?"
+      "Which success of yours owes most to chance?",
+      "How should a fair employer treat luck?",
+      "Would you say the same about a failure?"
     ]
   },
   {
     "id": "en:speaking:c2e2",
-    "prompt": "What ethical and practical problems arise when algorithms make decisions about people's lives? Which problem is hardest to solve?",
+    "prompt": "How comfortable are you with computers making decisions that affect people, such as who gets a loan or a job interview?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8691,14 +8691,14 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which tension in algorithmic governance is hardest to resolve, and why?",
-      "How should accountability be allocated between designers, operators and users?",
-      "What would meaningful contestability look like for an automated decision?"
+      "Would you trust an automated system to assess you?",
+      "Who should be responsible if it makes a mistake?",
+      "Which decisions should always stay with a person?"
     ]
   },
   {
     "id": "en:speaking:c2e3",
-    "prompt": "Should governments intervene in the attention economy to protect public wellbeing? Defend your view against the strongest objection.",
+    "prompt": "Should governments limit how much of people's time apps and platforms are allowed to take? Defend your view and answer the strongest objection.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8708,14 +8708,14 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Which harm of the attention economy most justifies public policy?",
-      "How could policy protect attention without treating adults as incapable?",
-      "What would the strongest libertarian objection be, and how would you answer it?"
+      "Which feature of apps would you restrict first?",
+      "How can rules protect adults without treating them as children?",
+      "What would a company say in reply?"
     ]
   },
   {
     "id": "en:speaking:c2e4",
-    "prompt": "How is trust in experts and institutions changing, and which consequences matter most? Give examples.",
+    "prompt": "How has people's trust in news and in experts changed in recent years? Why do you think that is?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8725,9 +8725,9 @@
     "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which institution's loss of epistemic trust matters most, and why?",
-      "How has the speed of information changed the way trust is built?",
-      "What would a policy to rebuild epistemic trust need to avoid?"
+      "Which source do you trust most?",
+      "How do people check whether something is true?",
+      "What can be done to rebuild trust?"
     ]
   },
   {
@@ -8750,24 +8750,24 @@
   },
   {
     "id": "en:speaking:c2e6",
-    "prompt": "What does restorative justice ask of offenders, victims and institutions? Are those demands realistic?",
+    "prompt": "Is talking a conflict through a better response to wrongdoing than formal punishment? Consider the person harmed, the person responsible and the wider group.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "What does restorative justice demand of an offender that punishment does not?",
-      "Which demand on institutions is hardest to justify, and why?",
-      "What would a victim who rejects restorative justice say?"
+      "When would punishment still be necessary?",
+      "What does the person harmed need most?",
+      "How could a workplace or school put this into practice?"
     ]
   },
   {
     "id": "en:speaking:c2e7",
-    "prompt": "Is intergenerational fairness mainly a personal responsibility or a collective obligation? Justify your position.",
+    "prompt": "Do you think older and younger generations in your country are treated fairly? Where do you see the biggest gap?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8777,14 +8777,14 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which obligation to future generations is strongest, and why?",
-      "How should personal responsibility and collective obligation be divided?",
-      "What would a critic who prioritises present needs say?"
+      "How does housing affect the two groups?",
+      "What do older people do that young people undervalue?",
+      "Which unfairness would you fix first?"
     ]
   },
   {
     "id": "en:speaking:c2e8",
-    "prompt": "Can the right to be forgotten be made workable through better regulation, or does it require a different approach? Explain.",
+    "prompt": "Should people have the right to have old information about them removed from search results? Explain your view and consider the other side.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8794,14 +8794,14 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Which part of the right to be forgotten cannot be solved by better rules?",
-      "How should the right balance individual privacy with public memory?",
-      "What would a critic who prioritises freedom of information say?"
+      "Does it matter if the person is a public figure?",
+      "Who would be harmed if records disappeared?",
+      "What kind of information deserves removal?"
     ]
   },
   {
     "id": "en:speaking:c2e9",
-    "prompt": "Is universal basic services widely misunderstood? What would a more accurate account of their costs and benefits look like?",
+    "prompt": "What are the advantages and disadvantages of governments providing free services such as public transport or healthcare?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8811,9 +8811,9 @@
     "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which misunderstanding of universal basic services is most common?",
-      "What would a more accurate account include that critics usually omit?",
-      "Which objection to universal basic services is strongest?"
+      "Who benefits most from free services?",
+      "How should they be paid for?",
+      "Do people value things less when they are free?"
     ]
   },
   {
@@ -8836,24 +8836,24 @@
   },
   {
     "id": "en:speaking:c2e11",
-    "prompt": "To what extent should synthetic media be regulated in the public interest? Answer the strongest objection to your view.",
+    "prompt": "How far should fake or AI-generated images and videos be controlled by law? Consider free speech, harm to individuals and who would enforce the rules.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which harm from synthetic media most justifies regulation?",
-      "How could policy protect public trust without banning legitimate creative work?",
-      "What would a critic worried about censorship say?"
+      "Which harm worries you most?",
+      "How could people tell what is real?",
+      "Which rule could be enforced across borders?"
     ]
   },
   {
     "id": "en:speaking:c2e12",
-    "prompt": "How is the debate about climate reparations changing, and which consequences deserve most attention?",
+    "prompt": "How do you think your generation should respond to climate change, as individuals and as citizens?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8863,14 +8863,14 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which consequence of climate reparations deserves most attention, and why?",
-      "How should responsibility be allocated between states, companies and individuals?",
-      "What would a critic who rejects historical responsibility say?"
+      "Which personal choice makes the biggest difference?",
+      "What should governments do that individuals cannot?",
+      "How hopeful are you about the next ten years?"
     ]
   },
   {
     "id": "en:speaking:c2e13",
-    "prompt": "Do platform monopolies reveal a deeper conflict between private power and public accountability? Discuss.",
+    "prompt": "Should the biggest online platforms be broken up or more tightly regulated? Present your view and consider counterarguments.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8880,14 +8880,14 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Which conflict in platform monopolies goes deeper than market share?",
-      "How should competition policy address control over infrastructure and data?",
-      "How would you answer someone who says platforms face strong competition?"
+      "Which would hurt the platforms more?",
+      "What would small businesses gain or lose?",
+      "Which country has done this best?"
     ]
   },
   {
     "id": "en:speaking:c2e14",
-    "prompt": "What does civic virtue require of citizens and institutions today? Are those expectations reasonable?",
+    "prompt": "What can ordinary people do to improve life in their community? Do people do enough today?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8897,9 +8897,9 @@
     "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which civic virtue is most necessary in a democracy, and why?",
-      "How should institutions cultivate civic virtue without indoctrinating citizens?",
-      "What would a critic who prioritises private liberty say?"
+      "Why do some people not take part?",
+      "What could the local government do to help?",
+      "Which activity has the biggest effect?"
     ]
   },
   {
@@ -8922,24 +8922,24 @@
   },
   {
     "id": "en:speaking:c2e16",
-    "prompt": "Can deliberative democracy be strengthened through better rules, or does it need a deeper cultural change? Discuss.",
+    "prompt": "Do ordinary people have enough say in the decisions that affect their town or city? Consider consultation, local votes and the time people can realistically give.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which assumption about deliberative democracy is most vulnerable?",
-      "How could deliberation be protected from manipulation and unequal voice?",
-      "What would a critic who prefers voting to deliberation say?"
+      "Who is usually missing from consultations?",
+      "What would make taking part worthwhile?",
+      "Could randomly chosen citizens do better than elected councils?"
     ]
   },
   {
     "id": "en:speaking:c2e17",
-    "prompt": "Is genetic privacy widely misunderstood? What would a more accurate account of its risks look like?",
+    "prompt": "How much personal information would you be willing to share with a doctor, an employer or an app? Where do you stop?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8949,14 +8949,14 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which misunderstanding of genetic privacy is most consequential?",
-      "How should genetic data be treated differently from other personal data?",
-      "What would a more accurate account mean for family members who share the same genes?"
+      "Would you take a home DNA test?",
+      "Who should never see your health data?",
+      "What would make you trust an app with it?"
     ]
   },
   {
     "id": "en:speaking:c2e18",
-    "prompt": "What ethical and practical tensions do autonomous weapons raise? Which tension is hardest to resolve?",
+    "prompt": "How far should machines be allowed to make life-or-death decisions, for example in cars or hospitals? Explain your view and consider an opposing view.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8966,14 +8966,14 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Which ethical tension in autonomous weapons is hardest to resolve, and why?",
-      "How should responsibility be assigned when a machine selects a target?",
-      "How would you answer someone who says autonomous weapons can be more humane?"
+      "Who should answer for a machine's mistake?",
+      "In which setting would you accept it?",
+      "What would you need to see before trusting it?"
     ]
   },
   {
     "id": "en:speaking:c2e19",
-    "prompt": "To what extent should an ethics of care shape public policy? Defend your position against the strongest objection.",
+    "prompt": "Should governments pay more attention to the needs of people who care for children or older relatives? Why?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -8983,9 +8983,9 @@
     "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part of public policy would change most if care ethics shaped it?",
-      "How should care work be valued when it is unpaid or poorly paid?",
-      "What would a critic who prioritises impartial rules say?"
+      "What kind of support would help most?",
+      "Who usually does this work?",
+      "How should it be paid for?"
     ]
   },
   {
@@ -9008,24 +9008,24 @@
   },
   {
     "id": "en:speaking:c2e21",
-    "prompt": "Does the politics of historical memory reveal a deeper conflict in contemporary society? Discuss with examples.",
+    "prompt": "How far should a town or country keep visible reminders of a difficult past, such as statues or street names? Consider the people affected, history and public feeling.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which conflict over historical memory is deepest in contemporary society?",
-      "How should a society decide which memories to preserve publicly?",
-      "How would you answer someone who says memory should be left to historians?"
+      "Who should decide what stays?",
+      "What could replace a removed monument?",
+      "How might views change in fifty years?"
     ]
   },
   {
     "id": "en:speaking:c2e22",
-    "prompt": "What does language extinction ask of governments, communities and individuals? Are those demands reasonable?",
+    "prompt": "Does it matter if a small language disappears? Have you seen a language fade in your family or region?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9035,14 +9035,14 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "What does language extinction demand of institutions that individual speakers cannot supply?",
-      "Which demand on individuals is reasonable, and which is not?",
-      "What would a critic who sees language loss as unavoidable say?"
+      "Who loses most when a language dies?",
+      "What could a family do to keep one alive?",
+      "How would you feel if your own language were fading?"
     ]
   },
   {
     "id": "en:speaking:c2e23",
-    "prompt": "Is aesthetic value a matter of personal responsibility or collective obligation? Explain your view.",
+    "prompt": "Does public money for the arts, such as theatres, galleries and festivals, give good value? Explain your view and respond to critics.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9052,14 +9052,14 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Which part of aesthetic value is a personal responsibility, and which is collective?",
-      "How should public funding decide what aesthetic value to support?",
-      "How would you answer someone who says beauty is entirely subjective?"
+      "Which art form would you fund first?",
+      "How do you measure the value of art?",
+      "Who benefits most from public funding?"
     ]
   },
   {
     "id": "en:speaking:c2e24",
-    "prompt": "Can institutional trust be rebuilt through better rules, or does it require something more? Discuss.",
+    "prompt": "How can banks, companies or public bodies win back people's trust after a scandal?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9069,9 +9069,9 @@
     "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which assumption about institutional trust is most fragile?",
-      "What can rules do to rebuild trust, and what can they not do?",
-      "How would you answer someone who says trust is earned by performance, not rules?"
+      "What matters more, an apology or a change in behaviour?",
+      "How long does trust take to return?",
+      "Which organisation have you lost faith in?"
     ]
   },
   {
@@ -9094,24 +9094,24 @@
   },
   {
     "id": "en:speaking:c2e26",
-    "prompt": "What ethical and practical tensions surround free speech on campus? Which tension is hardest to resolve?",
+    "prompt": "Should schools, universities and workplaces limit what people can say in order to protect others? Consider freedom, harm and who decides.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which tension between free speech and inclusion is hardest to resolve?",
-      "How should a university distinguish protest from suppression?",
-      "What would a critic who prioritises community safety say?"
+      "Where would you set the limit on what can be said?",
+      "Who should enforce the limit?",
+      "What is the cost of saying nothing?"
     ]
   },
   {
     "id": "en:speaking:c2e27",
-    "prompt": "To what extent should the future of intimacy be a public policy concern? Defend your view against the strongest objection.",
+    "prompt": "How have technology and social media changed the way people meet, date and keep in touch, in your experience?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9121,14 +9121,14 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which change in intimacy most needs public attention, and why?",
-      "How should policy protect vulnerable people without regulating private life?",
-      "How would you answer someone who says intimacy should stay outside policy?"
+      "What is better now than before?",
+      "What have we lost?",
+      "Do you think it changes how honest people are?"
     ]
   },
   {
     "id": "en:speaking:c2e28",
-    "prompt": "How is consumer sovereignty changing, and which consequences deserve most attention? Give examples.",
+    "prompt": "Are consumers really in control of what they buy, or are they steered by advertising and design? Discuss with examples.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9138,14 +9138,14 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Which consequence of changing consumer sovereignty deserves most attention?",
-      "How does consumer choice fail when information and power are unequal?",
-      "What would a critic who trusts markets to correct themselves say?"
+      "When did you buy something you did not need?",
+      "What can shoppers do to protect themselves?",
+      "Should advertising to children be banned?"
     ]
   },
   {
     "id": "en:speaking:c2e29",
-    "prompt": "Does the tragedy of the commons reveal a deeper conflict between individual and collective interests? Discuss.",
+    "prompt": "Why do shared spaces, such as parks or shared flats, sometimes end up neglected? How could this be prevented?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9155,9 +9155,9 @@
     "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which conflict in the tragedy of the commons goes deeper than resource scarcity?",
-      "How should communities govern shared resources without heavy enforcement?",
-      "How would you answer someone who says the tragedy is overstated?"
+      "What rules help shared spaces last?",
+      "Who should take responsibility?",
+      "Have you seen a shared place go wrong?"
     ]
   },
   {
@@ -9180,24 +9180,24 @@
   },
   {
     "id": "en:speaking:c2e31",
-    "prompt": "Is the politics of nostalgia a personal responsibility or a collective obligation? Explain your view.",
+    "prompt": "Is nostalgia a healthy way of keeping the past alive, or a way of avoiding the present? Consider your own memories, the media and politics.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which part of nostalgia is a personal responsibility, and which is collective?",
-      "How should politics use nostalgia without distorting history?",
-      "How would you answer someone who says nostalgia is mostly harmless?"
+      "Which period of your life do you remember most fondly?",
+      "Who profits from nostalgia?",
+      "When does it become harmful?"
     ]
   },
   {
     "id": "en:speaking:c2e32",
-    "prompt": "Can the ethics of storytelling be managed through better rules, or does it require a different approach? Discuss.",
+    "prompt": "Should writers and filmmakers be free to tell stories about real people without their permission? Why, or why not?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9207,14 +9207,14 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which ethical problem in storytelling cannot be solved by better rules?",
-      "How should storytellers balance truth with the need to engage an audience?",
-      "How would you answer someone who says stories should be free of moral limits?"
+      "What if the person is no longer alive?",
+      "How would you feel as the person portrayed?",
+      "Where does fiction stop and invasion of privacy begin?"
     ]
   },
   {
     "id": "en:speaking:c2e33",
-    "prompt": "Is digital sovereignty widely misunderstood? What would a more accurate account look like?",
+    "prompt": "Should personal data collected in your country be stored inside that country by law? Explain your view and consider the other side.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9224,14 +9224,14 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "Which misunderstanding of digital sovereignty is most consequential?",
-      "What would a more accurate account mean for small states and ordinary users?",
-      "What would a critic who favours open borders for data say?"
+      "Who benefits from such a law?",
+      "What would it cost small companies?",
+      "How does it affect your own privacy?"
     ]
   },
   {
     "id": "en:speaking:c2e34",
-    "prompt": "What ethical and practical tensions surround the purpose of education? Which tension is hardest to resolve?",
+    "prompt": "What do you think the main purpose of education should be? Do schools achieve it today?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9241,9 +9241,9 @@
     "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which tension in the purpose of education is hardest to resolve, and why?",
-      "How should schools balance preparation for work with preparation for citizenship?",
-      "What would a critic who prioritises economic productivity say?"
+      "Which subject is undervalued?",
+      "How should success at school be measured?",
+      "What do adults need to keep learning?"
     ]
   },
   {
@@ -9266,24 +9266,24 @@
   },
   {
     "id": "en:speaking:c2e36",
-    "prompt": "How is the distribution of attention changing, and which consequences deserve most attention? Give examples.",
+    "prompt": "How are phones and constant notifications changing the way people pay attention? Consider work, relationships and what individuals can do about it.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which consequence of the changing distribution of attention deserves most attention?",
-      "How should institutions compete for attention without degrading public discourse?",
-      "How would you answer someone who says attention is a private matter?"
+      "Which habit has changed most in your own life?",
+      "Is it the person's fault or the app's design?",
+      "What would you try to change first?"
     ]
   },
   {
     "id": "en:speaking:c2e37",
-    "prompt": "Does the future of friendship reveal a deeper conflict in contemporary society? Discuss.",
+    "prompt": "How do you stay in touch with friends who live far away? Has friendship got easier or harder for adults?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9293,14 +9293,14 @@
     "prep_seconds": 5,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which conflict in the future of friendship goes deeper than technology?",
-      "How has the meaning of friendship changed with digital contact?",
-      "How would you answer someone who says friendship is not a public issue?"
+      "Which friendship has lasted longest?",
+      "What gets in the way of seeing friends?",
+      "What would you do if a friend drifted away?"
     ]
   },
   {
     "id": "en:speaking:c2e38",
-    "prompt": "What does the authority of science require of scientists and institutions? Are those demands reasonable?",
+    "prompt": "Should scientists take a public stand on political questions, or stay neutral? Explain your view and consider opposing views.",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9310,14 +9310,14 @@
     "prep_seconds": 120,
     "speak_seconds": 300,
     "follow_ups": [
-      "What does the authority of science require of institutions that it does not require of individuals?",
-      "How should scientific authority respond to uncertainty and disagreement?",
-      "What would a critic who distrusts scientific institutions say?"
+      "Does speaking out damage trust in science?",
+      "Which issue justifies speaking out?",
+      "What is the difference between evidence and opinion?"
     ]
   },
   {
     "id": "en:speaking:c2e39",
-    "prompt": "Is the ethics of prediction a personal responsibility or a collective obligation? Explain your view.",
+    "prompt": "Do you think computer predictions, for example about exam results or crime, are fair to individuals? Why, or why not?",
     "level": "C2",
     "curated": true,
     "track": "exam",
@@ -9327,9 +9327,9 @@
     "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
-      "Which part of the ethics of prediction is a personal responsibility, and which is collective?",
-      "How should institutions use predictions without treating them as certainties?",
-      "How would you answer someone who says prediction is too unreliable to govern?"
+      "Who should be able to challenge a prediction?",
+      "Can a prediction change someone's future?",
+      "Where would predictions be most useful?"
     ]
   },
   {
@@ -9352,19 +9352,19 @@
   },
   {
     "id": "en:speaking:c2e41",
-    "prompt": "Is the meaning of merit widely misunderstood? What would a more accurate account of merit look like?",
+    "prompt": "Is it fair to give some people extra help, such as scholarships or flexible rules, to make up for a disadvantaged start? Consider fairness, results and public opinion.",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "Cambridge C2 Proficiency",
     "part": "Part 3 · Long turn and follow-up",
-    "task": "Abstract discussion",
+    "task": "Long turn",
     "prep_seconds": 5,
     "speak_seconds": 120,
     "follow_ups": [
-      "Which misunderstanding of merit is most damaging?",
-      "What would a more accurate account of merit mean for education and work?",
-      "How would you answer someone who says merit is mostly luck?"
+      "What kind of help is most effective?",
+      "Who might feel unfairly treated?",
+      "How would you judge whether the help worked?"
     ]
   },
   {
