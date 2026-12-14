@@ -13,7 +13,7 @@ const ROOT = path.join(__dirname, '..');
 const DAILY = path.join(ROOT, 'data', 'daily');
 const LANGUAGES = ['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt', 'hy', 'ka', 'tt', 'ba', 'cv', 'br'];
 const EXAM_LANGUAGES = new Set(['en', 'fr', 'it', 'ru', 'el', 'de', 'es', 'pt']);
-const DOSSIER_EXAMS = { 'fr:C1': { speaking: 10, writing: 20 } };
+const DOSSIER_EXAMS = { 'fr:C1': { speaking: 10, writing: 20 }, 'fr:C2': { speaking: 5, writing: 5 } };
 const GENERAL_ONLY = new Set(['hy', 'ka', 'tt', 'ba', 'cv', 'br']);
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 

@@ -177,28 +177,45 @@
   },
   {
     "id": "fr:writing:c8",
-    "prompt": "Proposez une réflexion critique sur la protection de la diversité linguistique à l'ère numérique.",
+    "prompt": "« Le sommeil est-il une affaire privée ? » En vous appuyant sur le dossier et sur vos connaissances, vous rédigez pour une grande revue de société un article dans lequel vous prenez clairement position : le sommeil des adultes doit-il devenir une question politique ? Vous proposez des réponses concrètes et adoptez un style approprié et convaincant. (700 mots minimum)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Réflexion critique",
-    "genre": "Essai",
+    "part": "Production écrite · Article argumenté",
+    "task": "Prise de position à partir d’un dossier",
+    "genre": "Article",
     "word_min": 700,
-    "word_max": 800,
+    "word_max": 900,
     "write_minutes": 210,
     "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
+      "J’ai écrit au moins 700 mots et pris clairement position.",
+      "J’ai intégré le dossier sans le résumer et ajouté mes connaissances.",
+      "J’ai proposé des réponses concrètes dans un style adapté au lecteur."
     ],
     "follow_ups": [
-      "Quelles langues la protection numérique menace-t-elle ?",
-      "Que peuvent faire les écoles pour la diversité linguistique ?",
-      "Quel point de la diversité linguistique avez-vous laissé inexploré ?"
+      "Quelle tension centrale traverse le dossier ?",
+      "Quel témoignage met en difficulté une thèse générale ?",
+      "Quelle mesure concrète défendrez-vous, et qui pourrait y perdre ?"
     ],
-    "theme": "c1-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document 1 · La dernière terre à conquérir",
+        "text": "Nous avons longtemps vécu avec une frontière que personne n’avait dessinée et que presque tous respectaient. La nuit venue, les boutiques fermaient, la radio se taisait, les courriers attendaient. On pouvait veiller, bien sûr, et certains le payaient de leur santé ou y trouvaient leur liberté. Mais veiller était une décision, parfois une transgression. Aujourd’hui, c’est dormir qui en devient une.\n\nRegardons ce qui nous accompagne jusque sous la couette. Un épisode s’enchaîne au précédent sans rien demander. Une conversation de groupe s’anime au moment précis où l’on allait poser l’appareil. Un collègue, installé sur un autre continent, attend une réponse « quand tu peux », formule admirable qui signifie exactement le contraire. Aucun de ces solliciteurs n’est un tyran. Chacun ne réclame qu’une minute. L’ensemble réclame la nuit.\n\nIl serait naïf d’y voir un simple défaut de volonté. Des entreprises entières vivent du temps que nous leur accordons, et la soirée est leur meilleure saison : fatigués, nous choisissons moins bien et nous nous arrêtons moins facilement. Le sommeil est la seule activité pendant laquelle nous n’achetons rien, ne regardons rien, ne produisons aucune donnée intéressante, ou presque. Pour une économie qui mesure tout en attention captée, c’est un scandale comptable.\n\nLe travail n’est pas en reste. On n’ordonne plus à personne de rester au bureau ; on a fait mieux, on a installé le bureau dans la poche. La souplesse, réclamée avec raison par ceux qui voulaient conduire un enfant à l’école ou éviter les trajets aux heures de pointe, s’est retournée chez beaucoup en disponibilité sans rivage. Le rapport qu’on termine à minuit n’a été exigé par personne. Il n’en est que plus difficile à refuser.\n\nCe qui disparaît avec la nuit n’est pas seulement un repos. C’est l’un des rares états où chacun cesse de se présenter, de répondre, de se comparer. Le dormeur ne défend aucune opinion, n’entretient aucune image. Il est inutile au sens le plus noble du terme. Une société qui ne supporte plus cette inutilité dit quelque chose d’elle-même.\n\nOn me répondra qu’il suffit d’éteindre. Que chacun dispose d’un interrupteur. C’est vrai comme il est vrai que chacun peut, en ville, se boucher les oreilles contre le bruit. Lorsqu’une nuisance est organisée collectivement, renvoyer chacun à sa discipline revient à la déclarer acceptable. Nous n’avons pas demandé à chaque riverain de filtrer lui-même l’air qu’il respire ; nous avons, tant bien que mal, réglementé les cheminées. Il est temps de reconnaître que la nuit a, elle aussi, ses fumées.\n\nFaut-il pour autant interdire la nuit active ? Ce serait absurde, et d’ailleurs impossible. Il faut simplement retourner la question de la preuve. Aujourd’hui, celui qui veut se retirer doit se justifier, activer des réglages, prévenir, s’excuser au matin. Imaginons l’inverse : un monde où la nuit serait fermée par défaut et où il faudrait une bonne raison pour l’ouvrir. La liberté de veiller resterait entière. Elle redeviendrait seulement ce qu’elle était : un choix, et non la position dans laquelle on nous trouve quand nous n’avons plus la force d’en faire un."
+      },
+      {
+        "title": "Document 2 · Laissez-nous veiller",
+        "text": "Une nouvelle vertu est née, et comme toutes les vertus récentes elle est bruyante. Il faut bien dormir. Il faut se coucher tôt, bannir les écrans, tenir son journal de sommeil, porter au poignet l’instrument qui nous dira au réveil si nous sommes reposés, au cas où nous aurions la prétention de le savoir. Le dormeur exemplaire a remplacé le travailleur infatigable, mais c’est le même élève appliqué.\n\nJe me méfie de cette sollicitude. Elle commence par des conseils et finit volontiers par des reproches. Vous êtes irritable ? Vous n’avez pas soigné votre coucher. Vous échouez à un entretien ? Il fallait dormir. La fatigue d’une mère seule, d’un livreur ou d’une infirmière devient une erreur de gestion personnelle, que l’on corrigera avec une tisane et une application payante. Le repos, à peine sauvé du marché, y retourne par la grande porte : matelas intelligents, lampes qui imitent l’aube, stages pour réapprendre à fermer les yeux.\n\nIl y a plus grave. Tous les corps n’obéissent pas à la même horloge, et tous les esprits ne veulent pas la même vie. La nuit a été le refuge de ceux qui n’avaient pas le jour : l’étudiante qui travaillait pour payer son loyer et écrivait ensuite, le père qui retrouve une heure à lui quand la maison se tait, les amis qui ne se disent l’essentiel qu’après la troisième fois où quelqu’un a annoncé qu’il partait. Aucun de ces moments ne figure dans les recommandations. Beaucoup valent pourtant une matinée de somnolence.\n\nOn invoque le coût pour la collectivité : accidents, erreurs, arrêts de travail. L’argument n’est pas vide. Celui qui conduit épuisé met les autres en danger, et cela autorise des règles. Mais prenons garde à la pente. Si toute conduite qui pèse sur les dépenses communes devient l’affaire de tous, il ne restera bientôt rien de privé, ni nos repas, ni nos loisirs, ni nos chagrins, qui nuisent eux aussi à la productivité.\n\nQue la puissance publique protège ceux que l’on empêche de dormir, voilà qui me convient parfaitement : qu’elle limite les horaires absurdes, le bruit, les astreintes non payées. Qu’elle s’abstienne en revanche de border les adultes. Entre le droit de dormir et le devoir de bien dormir, il y a toute la distance qui sépare une liberté d’une surveillance. Je tiens à la première assez pour me relever, ce soir encore, finir un roman qui ne le mérite même pas.\n\nOn me dira que je défends un privilège de gens dont le métier supporte les matins difficiles. L’objection est juste, et je l’accepte à moitié. Elle vaut pour le chirurgien et pour le conducteur d’autocar. Elle ne vaut pas pour faire de chaque adulte un patient en attente de correction. Que l’on informe, que l’on soigne ceux qui le demandent, que l’on écoute ceux qui n’en peuvent plus. Mais qu’on laisse aux autres le droit de savoir ce que leur coûte une soirée et de décider qu’elle en valait la peine."
+      },
+      {
+        "title": "Document 3 · Ceux qui dorment quand nous travaillons",
+        "text": "À six heures et demie, Nadia rentre chez elle au moment où son immeuble se réveille. Aide-soignante de nuit depuis neuf ans, elle a appris ce que les autres ignorent : dormir le jour est un combat. Il y a les travaux de l’étage, le démarcheur qui sonne, l’école qui appelle. Les volets sont fermés, mais la lumière passe, et avec elle le soupçon : à onze heures, une personne en pyjama passe facilement pour oisive.\n\nElle ne se plaint pas de son métier. La nuit, dit-elle, les patients parlent autrement. On a le temps d’une main tenue, on prend des décisions à deux ou trois, loin des réunions. Ce qu’elle regrette, c’est que tout soit organisé comme si elle n’existait pas. La formation obligatoire est à quatorze heures. Le médecin du travail reçoit le matin. La cantine est fermée ; il reste un distributeur.\n\nSon voisin de palier, Julien, prépare des commandes dans un entrepôt, en horaires alternés : une semaine tôt, une semaine tard. Il décrit une sensation de décalage permanent, comme au retour d’un long voyage qui ne finirait jamais. Il pourrait, en théorie, choisir un autre emploi. La prime de nuit paie la différence entre son loyer et son salaire.\n\nDans le même immeuble, Clara, rédactrice indépendante, se couche à trois heures par goût. Elle refuse qu’on la compte parmi les victimes. Sa nuit est choisie, ses matinées sont libres, et personne ne meurt si elle rend un texte en bâillant. La différence entre Clara et Julien ne tient pas à l’heure affichée sur le réveil. Elle tient à la possibilité de la changer.\n\nLes trois voisins se croisent parfois dans l’escalier. Nadia demande un immeuble silencieux jusqu’à quinze heures ; le couple du rez-de-chaussée, qui télétravaille et rénove sa salle de bains, demande jusqu’à quand il doit attendre. Personne n’a tort. Le règlement prévoit le calme après vingt-deux heures. Il a été rédigé par des gens qui dorment la nuit.\n\nInterrogée sur ce qu’elle changerait, Nadia ne réclame ni application ni conférence sur l’hygiène du sommeil, qu’elle connaît par cœur. Elle voudrait des plannings annoncés assez tôt, des repos qui se suivent, une équipe assez nombreuse pour qu’on ne la rappelle pas le matin. Et qu’on cesse de lui demander, avec gentillesse, si elle a bien récupéré."
+      },
+      {
+        "title": "Document 4 · Note pour une politique du repos",
+        "text": "Les municipalités, les employeurs et les établissements d’enseignement pour adultes disposent de leviers plus nombreux qu’on ne le croit. Le premier concerne le temps de travail. Il s’agit moins d’ajouter des principes que d’examiner les pratiques : successions de postes trop rapprochées, modifications de dernière minute, réunions placées à des heures qui obligent certains à se lever au milieu de leur nuit. Associer les salariés à la construction des plannings permet d’arbitrer entre des préférences réellement différentes.\n\nLe deuxième touche à la ville. L’éclairage peut être adapté selon les rues et les heures, les livraisons bruyantes déplacées, les logements mieux isolés. Or ces mesures entrent en concurrence avec d’autres exigences légitimes : la sécurité de ceux qui rentrent tard, l’activité des commerces, le coût des travaux. Une concertation n’a de valeur que si les travailleurs de nuit, souvent absents des réunions du soir, y sont représentés.\n\nLe troisième concerne l’information. Des messages simples sur le repos peuvent aider, à condition de ne pas laisser entendre que chacun maîtrise ses conditions de vie. Recommander une chambre calme à une famille logée à cinq dans deux pièces ne constitue pas une politique. Les campagnes devraient orienter vers des professionnels lorsque les troubles persistent, plutôt que multiplier les injonctions.\n\nReste la question du numérique. Des réglages protecteurs activés par défaut, qu’un adulte pourrait modifier librement, inverseraient la charge de l’effort sans interdire quoi que ce soit. La fin de l’enchaînement automatique des vidéos ou le report des notifications non urgentes en sont des exemples. Leur efficacité devrait être évaluée avant toute généralisation.\n\nAucune de ces actions ne fabriquera des nuits idéales. Une politique du repos ne peut promettre le sommeil, pas plus qu’une politique du logement ne promet le bonheur chez soi. Elle peut seulement retirer des obstacles et répartir plus équitablement ceux qui restent. La nuit d’une société n’est jamais entièrement silencieuse : des soignants, des boulangers, des agents de sécurité veillent pour les autres. La question n’est donc pas de savoir comment faire dormir tout le monde à la même heure, mais comment garantir à chacun une possibilité réelle de se retirer."
+      }
+    ]
   },
   {
     "id": "fr:writing:wx1",
@@ -696,53 +713,87 @@
   },
   {
     "id": "fr:writing:wx21",
-    "prompt": "Rédigez un texte argumenté sur la place de la langue française dans un monde dominé par l'anglais. Prenez position et anticipez l'objection principale.",
+    "prompt": "« Le mérite est-il une fiction utile ? » En vous appuyant sur le dossier et sur vos connaissances, vous rédigez pour une grande revue de société un article dans lequel vous prenez clairement position : faut-il continuer à défendre l’idée de mérite ? Vous proposez des réponses concrètes et adoptez un style approprié et convaincant. (700 mots minimum)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
+    "part": "Production écrite · Article argumenté",
+    "task": "Prise de position à partir d’un dossier",
+    "genre": "Article",
     "word_min": 700,
-    "word_max": 800,
+    "word_max": 900,
     "write_minutes": 210,
     "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
+      "J’ai écrit au moins 700 mots et pris clairement position.",
+      "J’ai intégré le dossier sans le résumer et ajouté mes connaissances.",
+      "J’ai proposé des réponses concrètes dans un style adapté au lecteur."
     ],
     "follow_ups": [
-      "Quelle objection à la place du français est la plus forte ?",
-      "Comment répondez-vous à cette objection ?",
-      "Quel exemple de résistance linguistique renforce votre texte ?"
+      "Quelles définitions du mérite s’opposent ?",
+      "Quel document apporte un cas qui résiste aux thèses ?",
+      "Quelle proposition concrète pouvez-vous pousser plus loin ?"
     ],
-    "theme": "c1-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document 1 · La belle histoire du gagnant",
+        "text": "Il n’est guère de récit plus agréable à entendre que celui d’une réussite méritée. Quelqu’un a travaillé tard, renoncé aux facilités, recommencé après chaque échec, et se trouve enfin récompensé. L’histoire est souvent vraie. Son défaut est de s’arrêter là où commencent les questions.\n\nQui pouvait travailler tard sans avoir un enfant à coucher ? Qui pouvait recommencer sans perdre son logement ? Qui avait appris, sans s’en apercevoir, à prendre la parole, à écrire à un inconnu, à réclamer un second rendez-vous ? Aucune de ces conditions n’annule l’effort. Elles en changent le prix, et parfois le résultat. Deux personnes également obstinées ne courent pas sur la même piste lorsqu’une chute coûte à l’une un mois de retard et à l’autre tout son avenir.\n\nLa croyance au mérite a pourtant des vertus. Elle affirme que la naissance ne devrait pas décider de tout, qu’un titre se justifie mieux par une compétence que par un nom, que chacun peut répondre de ce qu’il fait. Contre le privilège héréditaire, ce fut une arme. Mais une arme contre les anciennes hiérarchies peut servir à en bâtir de nouvelles. Celui qui occupe la bonne place est tenté d’y voir la preuve de sa valeur, et de voir dans la place d’autrui la preuve d’une valeur moindre.\n\nCette conséquence est la plus cruelle. L’inégalité d’autrefois pouvait se vivre comme une malchance ou une injustice partagée. L’inégalité réputée méritée pénètre jusqu’au jugement que l’on porte sur soi. On n’a pas seulement un salaire faible : on aurait été insuffisant. On n’a pas seulement manqué une occasion : on n’aurait pas su la saisir.\n\nFaut-il renoncer aux concours, aux évaluations, à toute distinction ? Certainement pas. Le malade souhaite être opéré par une personne compétente, non par le candidat le plus malheureux. Il faut apprécier le travail accompli. Il faut seulement cesser de demander à cette appréciation de dire ce qu’une personne vaut, et cesser de croire que l’attribution d’un poste justifie n’importe quel écart de sécurité, de considération ou de revenu.\n\nUne société sage pourrait récompenser sans sacraliser. Elle multiplierait les occasions de reprendre, rendrait les échecs réparables et reconnaîtrait des contributions qui ne conduisent à aucune estrade. La modestie ne serait plus une politesse réservée aux vainqueurs devant les caméras. Elle serait une exactitude : personne ne sait entièrement ce qu’il doit à lui-même.\n\nPrenons le cas ordinaire d’une promotion. Deux collègues la souhaitent ; l’un a pu accepter les missions lointaines, l’autre rentrait chaque soir auprès d’un parent malade. Le premier a travaillé, personne n’en doute. Mais lorsque l’entreprise appelle « engagement » la disponibilité que les circonstances permettaient, elle transforme une situation en qualité morale. Elle pourrait distinguer ce qu’exige réellement la fonction de ce qui n’est qu’une habitude, proposer les mêmes missions à d’autres dates, expliquer son choix. Rien ne garantit que la décision changerait. Elle cesserait seulement de se présenter comme un verdict sur les personnes. Cette différence paraît mince au moment de l’annonce. Elle ne l’est plus lorsque, des années plus tard, chacun continue de se raconter sa carrière à partir de ce jour-là."
+      },
+      {
+        "title": "Document 2 · Ne retirez pas aux gens leur effort",
+        "text": "La critique du mérite est devenue une élégance. Elle a l’avantage de flatter la générosité de celui qui la prononce, surtout lorsqu’il est déjà installé. Après avoir obtenu le diplôme, le poste et le droit d’être écouté, il peut découvrir avec émotion que tout cela fut largement affaire de circonstances. La leçon est moins encourageante pour ceux qui essaient encore d’arriver.\n\nOui, les départs sont inégaux. Qui le nie n’a sans doute jamais aidé un proche à remplir un formulaire incompréhensible ou à choisir entre une formation et un salaire immédiat. Mais passer de cette vérité à l’idée que les efforts seraient secondaires ajoute une injustice à la première. Une personne qui a étudié la nuit, malgré la fatigue, n’est pas le simple produit d’une loterie. Son histoire contient des décisions. Les lui retirer au nom d’une analyse bienveillante, c’est encore parler à sa place.\n\nLe mérite ne garantit rien. Il demeure toutefois un principe de contestation. Lorsqu’un emploi revient au cousin d’un directeur, lorsque le travail d’une assistante est signé par son supérieur, nous protestons précisément parce que la contribution réelle devrait compter. Abandonner ce vocabulaire ne supprimera pas les faveurs. Cela les rendra plus difficiles à nommer.\n\nIl faut évidemment améliorer les conditions de la comparaison. Des critères connus, des recrutements ouverts, des voies de reprise et un accompagnement sérieux valent mieux que des discours sur le courage. Il faut aussi admettre plusieurs excellences. La patience auprès d’une personne âgée, l’habileté d’un réparateur ou la capacité de calmer une salle ne pèsent pas souvent lourd dans les classements. C’est le classement qu’il faut réformer, pas l’idée que le travail bien fait appelle une reconnaissance.\n\nReste le perdant. Faut-il lui dire que sa défaite ne dit rien de lui ? Parfois, c’est vrai. Parfois, il n’était pas prêt, a commis des erreurs, peut progresser. Un respect qui interdit toute remarque finit par traiter les adultes comme des êtres trop fragiles pour connaître leur situation. La délicatesse consiste à séparer un résultat de la dignité, non à prétendre que les résultats n’existent pas.\n\nJe ne défends pas une société où chacun mérite son sort. Personne ne mérite la maladie, ni une usine qui ferme, ni la perte d’un parent. Je défends un monde où ce que nous faisons puisse malgré tout modifier un peu ce qui nous arrive. Sans cette possibilité, l’égalité promise ressemblerait à une immense salle d’attente.\n\nJ’ai entendu une formatrice pour adultes dire à une élève découragée : « Vous n’êtes pas partie de loin par votre faute, mais la distance parcourue est la vôtre. » La phrase vaut mieux que les deux catéchismes qui s’affrontent. Elle reconnaît l’obstacle sans dissoudre l’action. Elle permet aussi la fierté, ce sentiment que certains critiques regardent avec une étrange sévérité. Être fier n’est pas déclarer les autres paresseux. On peut savoir ce que l’on doit à un professeur, à un conjoint, à une bourse, et se réjouir pourtant d’avoir tenu. Retirer cette joie au nom de l’égalité reviendrait à offrir à tous une dignité sans biographie. Personne ne vit ainsi. Nous avons besoin que nos actes nous appartiennent assez pour pouvoir les regretter, les améliorer ou les célébrer."
+      },
+      {
+        "title": "Document 3 · Deux candidatures",
+        "text": "Au centre culturel d’une petite ville, le poste de coordinateur a suscité une querelle. Le comité hésitait entre Samira et Thomas. La première avait une formation spécialisée, présentait un projet précis et connaissait les financements publics. Le second animait bénévolement le lieu depuis douze ans. Il savait quelle porte coinçait, quel habitant avait besoin d’un appel avant de venir et comment remplir une salle un soir de pluie.\n\nLe règlement demandait une expérience de gestion et un diplôme. Thomas n’avait pas le second, mais possédait ce que ses soutiens appelaient la preuve par les années. Samira répondait qu’une présence ancienne ne devait pas devenir une propriété. Chacun parlait de mérite et désignait une chose différente.\n\nLe comité demanda aux deux candidats de travailler une journée avec l’équipe et les bénévoles. L’exercice ne régla pas tout. Certains estimèrent que Thomas, déjà connu, partait favorisé ; d’autres que la formulation des critères avantageait l’aisance administrative de Samira. La présidente proposa alors de rendre public ce que le poste exigeait réellement, et de reconnaître autrement les savoirs acquis par la pratique.\n\nSamira fut recrutée. Thomas reçut une proposition de formation rémunérée et une responsabilité définie. Il refusa d’abord : il n’avait pas travaillé douze ans, dit-il, pour apprendre qu’il lui manquait une case. Puis il accepta à condition que son expérience soit inscrite dans le programme, et non traitée comme un joli supplément. Le désaccord n’avait pas disparu. Il avait au moins cessé d’opposer une personne compétente à une personne qui ne le serait pas.\n\nQuelques mois plus tard, l’équipe découvrit que le problème le plus difficile n’était ni de choisir un gagnant ni de consoler un perdant. Il fallait décider quelles contributions continueraient d’être gratuites. Le ménage après les fêtes, l’accueil des nouveaux, les appels aux personnes isolées n’étaient dans aucun dossier de candidature. Sans eux, pourtant, il n’y aurait bientôt plus eu de centre à coordonner.\n\nL’affaire avait divisé jusqu’à la chorale. Une ancienne institutrice soutenait que recruter à l’extérieur découragerait tous les bénévoles. Un jeune père lui répondit qu’il n’avait jamais osé s’investir précisément parce que les postes semblaient réservés aux habitués. La discussion fit apparaître deux attentes légitimes : que la fidélité ne soit pas traitée comme négligeable, et qu’elle ne devienne pas un droit de succession. Une bénévole proposa de présenter chaque année les responsabilités disponibles, avec les formations permettant de les obtenir. La proposition fut jugée bureaucratique par les uns, rassurante par les autres. Elle n’effaçait pas la déception de Thomas. Elle aurait pourtant permis à chacun de savoir, avant douze années de service, ce que ces années pouvaient et ne pouvaient pas promettre."
+      },
+      {
+        "title": "Document 4 · Recommandations pour juger moins mal",
+        "text": "Toute organisation qui distribue des places doit distinguer au moins trois questions : quelle compétence est nécessaire, comment l’observer, et quelles conséquences sont attachées à la décision. La confusion commence lorsqu’un instrument commode, note ou diplôme, finit par répondre aux trois à la fois.\n\nLes critères devraient être annoncés avec des exemples, puis réexaminés. Un entretien récompense l’aisance orale ; est-elle indispensable au poste ? Une expérience continue rassure ; que mesure-t-elle chez quelqu’un qui a interrompu son activité pour soigner un proche ? Une mise en situation paraît concrète ; laisse-t-elle assez de temps à une personne que la précipitation désavantage sans que le métier l’exige ?\n\nAucun dispositif ne sera parfaitement neutre. Cette limite n’autorise pas l’arbitraire. Plusieurs évaluateurs, une explication des refus et un recours raisonnable peuvent réduire certaines erreurs. Ils ont un coût, qu’il faut reconnaître. Il est préférable de vérifier sérieusement quelques critères que d’en accumuler une vingtaine au nom d’une précision illusoire.\n\nL’attention ne doit pas porter uniquement sur l’entrée. Des passerelles accessibles permettent de réparer une décision et d’accueillir des apprentissages tardifs. La rémunération des fonctions essentielles peut également être révisée afin que perdre un concours ne signifie pas être exclu d’une vie convenable.\n\nEnfin, les institutions devraient résister au récit exemplaire. Présenter une réussite inhabituelle peut donner de l’espoir ; en faire la preuve que tous pouvaient réussir décharge trop vite la collectivité. Les témoignages gagneraient à mentionner les aides reçues, les occasions et ce qui aurait pu mal tourner. Cela n’enlèverait rien à la personne. On verrait seulement qu’un effort devient visible parce que d’autres ont rendu son exercice possible.\n\nLa question décisive n’est peut-être pas : qui mérite d’être au sommet ? Elle est : qu’arrive-t-il à ceux qui n’y sont pas, et quelle part de leur vie avons-nous jugée négociable ?\n\nLes personnes chargées de juger méritent également une protection contre leur propre assurance. Il est utile de conserver les raisons d’une décision, de vérifier après un certain temps si les critères annonçaient bien la qualité du travail, puis d’admettre les erreurs. Une telle vérification reste incomplète : les personnes refusées n’ont pas reçu l’occasion de montrer ce qu’elles auraient accompli. Cette ignorance devrait inspirer de la prudence aux classements trop fins. Entre des candidats capables, un tirage au sort encadré peut parfois être envisagé, à condition d’être compris et débattu. Il ne conviendrait pas à toutes les fonctions. Son intérêt est de rappeler qu’une égalité réelle de compétence ne se transforme pas en inégalité de valeur simplement parce qu’un jury doit finir par prononcer un nom."
+      }
+    ]
   },
   {
     "id": "fr:writing:wx22",
-    "prompt": "La place de la culture à l'école fait débat. Rédigez un compte rendu critique des enjeux et évaluez les limites des politiques actuelles.",
+    "prompt": "« Faut-il parler simplement aux citoyens ? » En vous appuyant sur le dossier et sur vos connaissances, vous rédigez une tribune pour un grand quotidien : la simplification du langage public rend-elle les citoyens plus libres ? Vous proposez des réponses concrètes et adoptez un style approprié et convaincant. (700 mots minimum)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Compte rendu critique",
-    "genre": "Rapport",
+    "part": "Production écrite · Article argumenté",
+    "task": "Prise de position à partir d’un dossier",
+    "genre": "Article",
     "word_min": 700,
-    "word_max": 800,
+    "word_max": 900,
     "write_minutes": 210,
     "checklist": [
-      "J'ai présenté les enjeux principaux.",
-      "J'ai évalué les limites des politiques actuelles.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
+      "J’ai écrit au moins 700 mots et pris clairement position.",
+      "J’ai intégré le dossier sans le résumer et ajouté mes connaissances.",
+      "J’ai proposé des réponses concrètes dans un style adapté au lecteur."
     ],
     "follow_ups": [
-      "Quelles limites des politiques culturelles relevez-vous ?",
-      "Quelle thèse sur la culture à l’école est la plus faible ?",
-      "Quel enjeu culturel avez-vous laissé inexploré ?"
+      "Quelles formes d’opacité le dossier distingue-t-il ?",
+      "Que montre le cas de Mina que les deux tribunes ne montrent pas ?",
+      "Quelle limite de votre propre proposition reconnaîtrez-vous ?"
     ],
-    "theme": "c1-ecole"
+    "documents": [
+      {
+        "title": "Document 1 · La clarté est une forme de respect",
+        "text": "Celui qui a reçu un courrier administratif et l’a relu trois fois connaît une humiliation discrète. Les mots sont français, les phrases grammaticales, et pourtant on ignore ce qu’il faut faire, avant quelle date, et ce qui arrivera si l’on se trompe. Puis vient la honte : on demande à un voisin, à sa fille, à un agent derrière une vitre. L’obscurité d’un texte se transforme en incompétence supposée de son lecteur.\n\nIl existe une manière simple d’y remédier. Placer l’action attendue au début, expliquer un terme technique, préférer une phrase à un enchaînement de renvois, essayer le document auprès de ceux qui le recevront. Rien de cela n’interdit la précision. La précision qui ne permet pas d’agir reste une précision pour initiés.\n\nLa langue compliquée donne du pouvoir. Elle protège parfois celui qui écrit : si tout est prévu au paragraphe sept, il pourra répondre que l’information avait été transmise. Elle décourage aussi les réclamations. On ne conteste pas facilement une décision dont on comprend seulement qu’elle est défavorable. Simplifier n’est donc pas une faveur accordée aux moins instruits. Chacun peut être débordé, malade, étranger au domaine ou simplement pressé.\n\nCertains craignent que le langage clair infantilise. Le risque existe lorsqu’on remplace des explications par des slogans, ou que l’on choisit à la place du lecteur ce qu’il a le droit de savoir. La réponse n’est pas le retour au jargon. C’est une construction par niveaux : l’essentiel visible, les conditions accessibles, le texte juridique disponible. Traiter quelqu’un en adulte consiste à lui permettre d’approfondir, non à l’obliger à traverser tout le labyrinthe pour trouver la sortie.\n\nLa simplicité demande du travail. Écrire court n’est pas écrire clair ; une formule brève peut être vide. Il faut connaître les situations, anticiper les erreurs, corriger après les retours. Les administrations qui veulent vraiment être comprises devraient consacrer du temps à cette tâche et financer des personnes pour accompagner ceux que le texte, même amélioré, ne suffit pas à aider.\n\nOn reconnaît une institution démocratique à la possibilité de discuter ses décisions. Or la discussion commence par la compréhension. Si le citoyen doit engager un interprète pour entrer dans sa propre affaire, l’égalité devant la règle devient une cérémonie. Nous n’avons pas besoin d’une langue appauvrie. Nous avons besoin que ceux qui détiennent l’information cessent de se réfugier derrière la richesse de leurs formulations.\n\nLa difficulté n’est pas réservée aux documents exceptionnels. Elle se niche dans une facture, une convocation, un avis affiché dans un escalier. Faute de comprendre, on paie ce qu’on aurait pu discuter, on renonce à ce qui nous revenait, on arrive le mauvais jour. Ces petites pertes prennent du temps et abîment la confiance. Elles frappent plus lourdement celui qui ne peut pas se libérer pendant les heures d’ouverture. Une phrase ambiguë n’est alors pas une faute de style sans conséquence : elle déplace un coût de l’institution vers la personne. Faire relire les courriers par ceux qui répondent aux appels, repérer les questions qui reviennent, corriger sans attendre une grande réforme constituerait déjà un progrès. La modestie des moyens ne diminue pas la portée de ce geste."
+      },
+      {
+        "title": "Document 2 · Une autre opacité",
+        "text": "La campagne pour le langage simple est difficile à contrarier. Qui voudrait défendre les phrases interminables et les messages incompréhensibles ? Mais les évidences morales font parfois négliger une opacité plus redoutable : celle d’un texte si facile qu’on croit n’avoir plus rien à demander.\n\n« Votre situation change. Vos droits sont mis à jour. » Voilà deux phrases limpides. Elles disent presque rien. Qui a changé les données ? Que perd-on ? Peut-on contester ? La simplification retire volontiers les acteurs, les exceptions, les incertitudes. Elle présente une décision humaine comme un phénomène naturel. Plus lisse est le message, moins on sait à qui adresser son désaccord.\n\nCertaines réalités sont compliquées. Un contrat de soins, une succession, une procédure d’asile ne tiennent pas dans trois phrases sans décider quelles possibilités disparaîtront. Ce choix n’est pas neutre. Le langage accessible doit être plus exigeant envers ses auteurs, non servir d’excuse pour ne garder que le chemin le plus fréquent. Les personnes dont la situation sort de la moyenne sont précisément celles qui ont besoin de l’exception reléguée en note, ou supprimée.\n\nNous avons aussi un droit d’apprendre des mots. Un terme difficile peut désigner une distinction importante. Le remplacer toujours par une approximation enferme le lecteur dans une version réduite du débat. Expliquer « consentement », « prescription » ou « responsabilité » vaut mieux que les faire disparaître. La démocratie n’exige pas seulement que l’on puisse cocher la bonne case ; elle exige aussi que l’on puisse se demander pourquoi la case existe.\n\nJe plaide pour une clarté conflictuelle : le texte doit indiquer qui décide, sur quel fondement, avec quelles limites. Il doit annoncer ce qu’il ne sait pas et permettre de remonter à la règle. Cela rend parfois la page moins rassurante. Tant mieux, si la réalité ne l’est pas.\n\nEnfin, un document admirable ne remplace pas une présence. Une personne peut comprendre chaque mot d’un refus et être trop bouleversée pour agir. Elle peut redouter un appel, ne pas avoir de connexion ou souhaiter poser dix fois la même question. L’accompagnement ne prouve pas que l’écriture a échoué. Il reconnaît qu’un citoyen n’est pas seulement un lecteur.\n\nRegardons aussi ce qui arrive à la contradiction. Un tableau accompagné de trois flèches paraît plus honnête qu’un argument de deux pages ; il dissimule parfois les hypothèses qui permettent de tracer les flèches. Une formule familière produit une impression de proximité ; elle peut rendre le refus plus difficile, comme s’il devenait impoli de contester une administration qui vous tutoie avec bienveillance. Le ton clair ne doit pas jouer à l’amitié quand il exerce une contrainte. Qu’il dise la contrainte, qu’il donne les moyens de la discuter et qu’il supporte la réponse. La compréhension n’est pas l’adhésion. Un citoyen qui a parfaitement compris peut juger la règle absurde. Une réforme de la communication serait suspecte si elle mesurait son succès au silence obtenu après la distribution des nouveaux messages."
+      },
+      {
+        "title": "Document 3 · Au guichet",
+        "text": "Mina avait reçu un message indiquant que son aide était suspendue. La première page annonçait avec une clarté parfaite la date de suspension et le bouton à utiliser pour envoyer des justificatifs. Elle les envoya. Deux semaines plus tard, rien ne changea.\n\nAu guichet, l’agente découvrit que la difficulté venait d’un changement d’adresse enregistré deux fois. Aucun des justificatifs demandés ne pouvait la corriger. La procédure avait été simplifiée autour du cas habituel. Elle conduisait Mina, de façon très intelligible, vers une impasse.\n\nL’ancienne lettre aurait contenu plus de détails. L’agente ne la regrettait pas. « On nous appelait pour savoir quelle page lire, raconte-t-elle. Maintenant les gens avancent davantage seuls. » Mais il faut une autre porte lorsque leur histoire ne rentre pas dans les choix proposés. Cette porte existait encore, deux matins par semaine.\n\nMina travaillait à ces heures-là. Elle demanda à un proche de prendre rendez-vous, hésita à lui confier son dossier, finit par s’absenter. L’erreur réparée, on lui conseilla d’être attentive la prochaine fois. Elle avait été attentive. Elle avait suivi les instructions, précisément parce qu’elles étaient faciles à comprendre.\n\nLors de la réunion suivante, l’équipe proposa d’ajouter une phrase : « Aucune réponse ne correspond à votre situation ? » avec un numéro et une possibilité de rappel. La mesure paraissait minuscule. Elle demandait pourtant une personne capable de répondre, un accès au dossier et le temps de résoudre ce que le formulaire n’avait pas prévu. La discussion passa du style au budget.\n\nUne collègue suggéra de réunir régulièrement les difficultés rencontrées, au lieu de réécrire les lettres tous les trois ans. Les agents savaient quels mots induisaient en erreur ; les usagers savaient à quel moment ils abandonnaient. Ni les uns ni les autres ne participaient jusque-là à la rédaction. Mina accepta de venir. Elle posa une condition : qu’on ne transforme pas sa mésaventure en exemple de « parcours réussi » parce qu’elle avait fini par obtenir son dû.\n\nAutour de la table, un collègue fit remarquer qu’ajouter un numéro risquait d’attirer des appels sur tous les sujets. L’agente ne contesta pas. Il faudrait orienter, renvoyer certaines demandes, refuser parfois. Mais refuser après avoir entendu la situation n’est pas la même chose que la rendre impossible à formuler. La responsable demanda combien de cas semblables avaient été rencontrés. Personne ne le savait, puisque le logiciel classait les appels selon les procédures existantes. L’impasse de Mina apparaissait sous la rubrique « justificatif envoyé », puis comme une nouvelle demande. Elle devenait deux succès de réception et aucun problème. On décida de garder pendant trois mois une trace des situations sans réponse adaptée. Ce ne serait pas une solution. Ce serait au moins le début d’une connaissance que la lisibilité seule n’avait pas produite."
+      },
+      {
+        "title": "Document 4 · Protocole pour une clarté vérifiable",
+        "text": "L’amélioration de la communication publique devrait être évaluée par l’action qu’elle permet, et non seulement par la longueur des phrases. Les lecteurs savent-ils reconnaître leur situation, la décision, les délais, les recours ? Peuvent-ils expliquer ce qui reste incertain ? Des essais auprès de publics variés, avec des cas inhabituels, révèlent des problèmes qu’un score automatique ne voit pas.\n\nUne présentation progressive peut réunir lisibilité et précision. La première partie annonce la conséquence et le geste éventuel ; la suite expose les raisons, les exceptions et les références. Les mots techniques indispensables sont définis. Les liens ou annexes ne doivent pas cacher une condition essentielle.\n\nLes services devraient conserver plusieurs canaux d’accès. Aider par téléphone ou en personne demande des horaires praticables et des agents autorisés à traiter l’ensemble d’un problème. Une simple lecture du message à voix haute n’apporte rien si celui qui répond ne peut ni accéder au dossier ni signaler une erreur.\n\nLes traductions et formats adaptés requièrent une vérification humaine proportionnée aux risques. Ils doivent être mis à jour avec la règle principale. La participation des usagers mérite d’être préparée et, lorsqu’elle prend beaucoup de temps, indemnisée. Sinon, seuls ceux qui disposent de loisirs pourront améliorer les documents destinés à tous.\n\nEnfin, les institutions devraient publier les corrections effectuées et les obstacles qui demeurent. La clarté n’est pas un état qu’un label établirait une fois pour toutes. Une nouvelle règle, un public différent ou une panne déplacent les incompréhensions. Une organisation claire n’est pas celle qui affirme ne plus en produire ; c’est celle qui permet de les découvrir rapidement et de les réparer sans demander aux personnes concernées de porter seules la preuve que quelque chose ne fonctionne pas.\n\nLa responsabilité de ce travail doit être désignée. Lorsqu’une rédaction implique un juriste, un informaticien et un service d’accueil, chacun peut supposer qu’un autre signalera la contradiction. Une équipe doit pouvoir suspendre la diffusion d’un message manifestement trompeur et demander sa correction. Les usagers ne devraient pas subir les conséquences d’une information erronée fournie par le service lui-même sans voie de recours. Il faut enfin éviter que la promesse de clarté serve à réduire les effectifs avant toute évaluation. Une page mieux écrite peut diminuer certaines questions et en révéler de plus difficiles. L’économie éventuelle se constate ; elle ne se décrète pas. Sinon, le langage accessible devient la jolie façade d’un accès supprimé, et la critique légitime du jargon finit par profiter à ce qu’elle voulait combattre."
+      }
+    ]
   },
   {
     "id": "fr:writing:wx23",
@@ -780,28 +831,45 @@
   },
   {
     "id": "fr:writing:wx24",
-    "prompt": "L'intelligence artificielle peut-elle produire une œuvre d'art authentique ? Développez une réflexion critique et nuancée.",
+    "prompt": "« À quoi servent les lieux où l’on ne fait rien ? » En vous appuyant sur le dossier et sur vos connaissances, vous rédigez un article pour une revue consacrée à la ville : pourquoi financer des lieux où rien n’est attendu des personnes ? Vous proposez des réponses concrètes et adoptez un style approprié et convaincant. (700 mots minimum)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai",
+    "part": "Production écrite · Article argumenté",
+    "task": "Prise de position à partir d’un dossier",
+    "genre": "Article",
     "word_min": 700,
-    "word_max": 800,
+    "word_max": 900,
     "write_minutes": 210,
     "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
+      "J’ai écrit au moins 700 mots et pris clairement position.",
+      "J’ai intégré le dossier sans le résumer et ajouté mes connaissances.",
+      "J’ai proposé des réponses concrètes dans un style adapté au lecteur."
     ],
     "follow_ups": [
-      "Qu’est-ce qu’une œuvre authentique ?",
-      "Quel rôle pour l’artiste face à l’IA ?",
-      "Quelle objection à l’art produit par l’IA est la plus forte ?"
+      "Que signifie « commun » dans chaque document ?",
+      "Quelles contraintes matérielles corrigent l’idéalisation ?",
+      "Comment défendre l’inutilité sans nier les conflits ?"
     ],
-    "theme": "c1-science"
+    "documents": [
+      {
+        "title": "Document 1 · Éloge du banc",
+        "text": "On mesure volontiers une place par ce qui s’y passe : un marché, un concert, des terrasses pleines. Le banc offre moins de prise aux bilans. Quelqu’un y attend un bus qu’il ne prendra pas, mange un fruit, regarde le trottoir. Deux personnes s’assoient à distance et n’échangent aucune parole. Est-ce une rencontre ? Peut-être pas. C’est pourtant une coexistence que peu d’autres lieux rendent possible.\n\nLe banc ne demande ni inscription ni consommation. Il n’exige pas que l’on soit intéressant. L’adulte fatigué peut y interrompre sa journée sans expliquer ce qu’il fait. La personne âgée peut prolonger une promenade. Celui qui n’a pas envie de rentrer peut retarder un peu la porte à ouvrir. Retirez le banc : les statistiques économiques bougeront à peine. Quelques trajets deviendront trop longs, quelques habitants sortiront moins. Ces absences ne manifestent pas devant la mairie.\n\nDepuis quelque temps, nos villes savent produire des sièges où l’on ne peut pas s’allonger et des passages où il devient gênant de s’attarder. On invoque les nuisances. Elles existent. Des riverains subissent le bruit, les déchets ou des occupations qui les inquiètent. Il faut y répondre. Mais rendre le repos inconfortable pour tous revient à traiter la présence elle-même comme le désordre.\n\nUn espace commun supporte une part d’inutilité et d’imprévu. On y voit des âges, des allures, des fortunes que les abonnements privés séparent soigneusement. Cela ne suffit pas à fabriquer la fraternité. On peut se croiser vingt ans et rester indifférent. Mais l’existence des autres cesse d’être uniquement une information. Ils occupent le même coin d’ombre et demandent, parfois, de déplacer un sac.\n\nLa défense du banc ne doit pas devenir une nostalgie. Les places d’autrefois n’accueillaient pas toujours les femmes, les étrangers ou les pauvres avec la douceur que leur prêtent les cartes postales. L’enjeu n’est pas de restaurer une harmonie imaginaire. Il est d’aménager aujourd’hui des lieux accessibles, entretenus, assez divers pour qu’aucun groupe ne les possède entièrement. Une ville généreuse ne demande pas à chaque mètre carré de prouver son rendement. Elle accepte qu’il serve à reprendre son souffle.\n\nUne bonne place laisse plusieurs manières d’être là. Une assise à l’ombre, une autre au soleil, un passage qui n’oblige pas à traverser un groupe, des toilettes ouvertes : ces détails ne composent pas une philosophie prestigieuse. Ils décident pourtant de la possibilité de rester. On peut parler de droit à la ville avec beaucoup d’éloquence tandis qu’une personne malade calcule la distance jusqu’à son prochain appui. Il faut commencer par elle. L’aménagement accessible ne satisfera pas tous les désirs ; un enfant jouera près de celui qui voulait du calme, un accordéon agacera un lecteur. Ces frictions ne prouvent pas que la place est ratée. Elles demandent que l’on distingue la gêne que l’on peut négocier du comportement qui empêche véritablement les autres d’être présents."
+      },
+      {
+        "title": "Document 2 · Le commun n’existe pas tout seul",
+        "text": "Nous aimons parler des lieux ouverts à tous comme s’il suffisait de retirer la porte. L’expérience est moins simple. Un terrain sans règle appartient vite à celui qui parle le plus fort ; un local disponible à quiconque reste fermé à ceux qui n’ont pas entendu parler de la clé. L’absence d’organisation n’est pas l’absence de pouvoir.\n\nJe dirige un centre de quartier. Nous accueillons une chorale, des personnes qui cherchent de l’aide pour leurs papiers et un groupe qui joue aux cartes. Chacun trouve les autres un peu envahissants. La chorale chante quand les démarches exigent du calme ; les joueurs conservent leur table « habituelle » ; les nouveaux demandent pourquoi l’habitude des anciens vaudrait propriété. Nous avons dû écrire des horaires, partager les armoires, prévoir qui nettoie.\n\nLes défenseurs d’une gratuité sans programme oublient parfois que la chaise et la lumière coûtent quelque chose. Quelqu’un ouvre, écoute une plainte, appelle un réparateur. Si ce travail repose sur des bénévoles, leur fatigue finit par choisir les activités. L’institution affiche une ouverture qu’elle ne peut garantir qu’à ceux dont les besoins sont les moins difficiles.\n\nFaut-il réclamer des résultats ? Pas au sens où chaque visite devrait conduire à un emploi ou à une amélioration mesurable du moral. En revanche, on peut demander qui vient, qui ne vient pas et pourquoi. Les horaires conviennent-ils aux salariés ? Une personne seule ose-t-elle entrer ? Une femme se sent-elle en sécurité le soir ? Une question posée avec soin vaut mieux qu’un décompte des passages.\n\nCe qui rend un lieu commun, ce n’est pas la disparition des conflits. C’est la possibilité de les traiter sans que les moins puissants soient simplement invités à partir. Cela suppose des règles révisables, une présence reconnue et une limite à certaines appropriations. L’hospitalité ne consiste pas à dire oui à tout. Elle consiste à organiser une place réelle pour quelqu’un qui n’a pas encore la sienne.\n\nJe revois une femme qui était venue demander un renseignement et qui resta près de la porte, faute de savoir à qui parler. Tout était ouvert, comme nous aimions le dire. Les groupes s’appelaient par leurs prénoms et riaient de souvenirs qu’elle ignorait. Une chaleur réelle pour les habitués produisait pour elle une frontière. Depuis, une personne salue les nouveaux sans les obliger à remplir une fiche. Ce geste n’apparaît pas dans la liste des activités. Il faut pourtant le préserver, le transmettre et parfois le rémunérer. L’hospitalité ne se maintient pas par la seule bonne nature des présents. Elle consiste aussi à remarquer qu’une personne hésite, à respecter son désir de rester seule et à lui donner la possibilité de changer d’avis plus tard."
+      },
+      {
+        "title": "Document 3 · Une fin d’après-midi à la bibliothèque",
+        "text": "À seize heures, les tables près de la fenêtre sont prises. Ousmane prépare un entretien d’embauche. Une retraitée feuillette un magazine sans le lire. Au fond, un homme dort, le menton sur la poitrine. Élise, responsable de la bibliothèque, ne le réveille pas. « Il ne dérange personne », dit-elle. Puis elle corrige : certains se disent dérangés, mais pas tous pour la même raison.\n\nDepuis les travaux, le bâtiment accueille davantage de monde. On y recharge son téléphone, on demande le code du réseau, on emprunte moins qu’avant de livres. Les élus se réjouissent de la fréquentation. Une association de lecteurs regrette le silence. Une partie de l’équipe aimerait savoir jusqu’où va son métier : accompagner une démarche, apaiser une dispute, orienter une personne qui n’a nulle part où dormir ?\n\nOusmane pourrait préparer son entretien chez lui. Son studio est bruyant. La retraitée possède des magazines à domicile ; elle n’a pas, chez elle, le bruit modéré des autres. Quant au dormeur, Élise ne sait pas tout de sa situation et refuse d’inventer une histoire pour justifier sa présence. Elle connaît seulement le règlement : on peut se reposer, à condition de ne pas empêcher les usages nécessaires.\n\nCe jour-là, une nouvelle affiche annonce une heure silencieuse dans une petite salle, puis des conversations autorisées près de l’entrée. La solution contente à moitié. L’homme est parti avant qu’on la pose. La retraitée demande pourquoi elle doit choisir son humeur avant de choisir sa chaise. Un agent répond qu’il faudra essayer.\n\nÀ la fermeture, personne ne sait démontrer ce que le lieu a produit. Ousmane rassemble ses feuilles. Deux inconnus se souhaitent une bonne soirée. Élise note que le robinet fuit et qu’il faudra remplacer deux ampoules. Demain, les portes ouvriront de nouveau. Cette continuité est peut-être le service le plus difficile à voir : on peut revenir sans avoir préalablement mérité son accueil.\n\nQuelques semaines plus tôt, la même salle avait accueilli une dispute. Un visiteur parlait fort au téléphone ; une femme lui lança que la bibliothèque n’était pas une gare. Il répondit qu’il n’avait aucun autre endroit où appeler un propriétaire pendant ses horaires. Élise demanda à chacun de se déplacer : lui dans l’entrée, elle vers la petite salle. Aucun ne fut heureux. Depuis, l’équipe a installé un siège près de l’accueil pour les appels nécessaires. L’aménagement ne décide pas quels appels sont nécessaires. Il ménage un intervalle entre le silence et l’expulsion. Lorsqu’un élu visite le bâtiment, on lui montre volontiers les nouveaux ordinateurs. Élise lui montre aussi ce siège. Il le regarde poliment, comme on regarde une chose trop ordinaire pour avoir mérité une inauguration."
+      },
+      {
+        "title": "Document 4 · Une méthode sans injonction à produire",
+        "text": "Avant de transformer un lieu peu occupé, les collectivités devraient observer ses usages à plusieurs heures et parler aux personnes qui s’en tiennent à distance. La présence faible ne signifie pas toujours inutilité : manque d’ombre, trajet dangereux, réputation inquiétante ou absence de toilettes peuvent expliquer le retrait.\n\nDes aménagements réversibles permettent d’essayer des sièges, des horaires ou une médiation avant un investissement lourd. Les critères de réussite doivent rester ouverts à des expériences ordinaires : pouvoir traverser sereinement, demeurer sans dépense, rencontrer un ami, ne parler à personne. Ces usages ne sont pas interchangeables et peuvent entrer en concurrence.\n\nLa gestion demande des moyens réguliers. Entretien, accueil et résolution des nuisances comptent autant que l’inauguration. Des règles compréhensibles, construites avec différents occupants, offrent un point d’appui. Elles doivent pouvoir être modifiées lorsqu’elles excluent sans résoudre le problème visé.\n\nLes besoins sociaux graves nécessitent enfin des réponses propres. Une bibliothèque peut accueillir une personne sans logement sans devenir, à elle seule, une politique d’hébergement. Un banc peut offrir une pause sans résoudre l’isolement. Reconnaître cette limite évite de charger les lieux communs d’une mission impossible, puis de les déclarer inutiles lorsqu’ils échouent à l’accomplir.\n\nLa décision politique porte finalement sur une valeur difficile à convertir : la disponibilité. Une place inoccupée le matin peut recevoir un rassemblement le soir ; une chaise vide permet à quelqu’un d’arriver. Tout remplir reviendrait à décider à l’avance de ce que les habitants pourront faire ensemble, ou séparément.\n\nIl convient aussi de refuser la fausse alternative entre présence humaine et liberté. Une personne identifiable à l’accueil peut rassurer sans surveiller chacun. Son rôle doit être expliqué, ses limites connues, ses conditions de travail convenables. Lorsqu’une nuisance se répète, les occupants ont besoin d’un recours ; lorsqu’une règle est appliquée, la personne visée aussi. Les incidents doivent être examinés sans permettre à une rumeur de définir tout un public. La collectivité peut enfin organiser des bilans publics qui incluent les usages modestes et les absences observées. Ce travail demande d’accepter des réponses peu spectaculaires : on est venu pour attendre, on est reparti sans avoir parlé, on n’est pas entré parce que la porte semblait réservée. Ces récits éclairent un choix que la seule fréquentation ne permet pas de faire."
+      }
+    ]
   },
   {
     "id": "fr:writing:wgx1",
@@ -2340,340 +2408,44 @@
   },
   {
     "id": "fr:writing:x43",
-    "prompt": "La suppression des notes à l'université fait débat. Rédigez un texte qui évalue les arguments pour et contre et formule des recommandations.",
-    "topic": "L'école",
+    "prompt": "« Que devons-nous à ceux qui viendront ? » En vous appuyant sur le dossier et sur vos connaissances, vous rédigez pour une grande revue un article : les intérêts des générations futures doivent-ils limiter nos choix actuels ? Vous proposez des réponses concrètes et adoptez un style approprié et convaincant. (700 mots minimum)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
-    "theme": "c2-ecole",
+    "part": "Production écrite · Article argumenté",
+    "task": "Prise de position à partir d’un dossier",
+    "genre": "Article",
     "word_min": 700,
-    "word_max": 800,
+    "word_max": 900,
     "write_minutes": 210,
     "checklist": [
-      "J'ai identifié les arguments principaux.",
-      "J'ai évalué leur force et leurs limites.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
+      "J’ai écrit au moins 700 mots et pris clairement position.",
+      "J’ai intégré le dossier sans le résumer et ajouté mes connaissances.",
+      "J’ai proposé des réponses concrètes dans un style adapté au lecteur."
     ],
     "follow_ups": [
-      "Quelle objection à la suppression des notes est la plus forte ?",
-      "Quel lien entre notes et égalité des chances faites-vous ?",
-      "Quel contraste avec un autre pays éclaire le débat sur les notes ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x44",
-    "prompt": "Rédigez un texte argumenté sur la place de l'animal dans la famille contemporaine. Confrontez deux conceptions du bien-être animal et montrez ce qui les rend incompatibles.",
-    "topic": "La vie sociale et familiale",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
-    "theme": "c2-vie-sociale-familiale",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
+      "Quelles objections à la représentation de l’avenir sont fortes ?",
+      "Comment le cas local complique-t-il les principes ?",
+      "Quel renoncement votre position exigerait-elle, et de qui ?"
     ],
-    "follow_ups": [
-      "Quelles deux conceptions opposez-vous ?",
-      "Pourquoi sont-elles incompatibles ?",
-      "Quelle position défendez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x45",
-    "prompt": "Le revenu universel et la fin du plein emploi : rédigez un texte argumenté qui anticipe les conséquences sociales.",
-    "topic": "Le monde du travail",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
-    "theme": "c2-travail",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
-    ],
-    "follow_ups": [
-      "Quel exemple concret renforce votre thèse sur le revenu universel ?",
-      "Quel lien entre revenu universel et fin du plein emploi faites-vous ?",
-      "Quelle nuance sur le revenu universel ajouteriez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x46",
-    "prompt": "Rédigez un compte rendu critique des arguments sur la pollution numérique et la sobriété des usages.",
-    "topic": "Les médias et le numérique",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Compte rendu critique",
-    "genre": "Compte rendu",
-    "theme": "c2-medias-numerique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai identifié les arguments principaux.",
-      "J'ai évalué leur force et leurs limites.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
-    ],
-    "follow_ups": [
-      "Quel lien entre pollution numérique et sobriété faites-vous ?",
-      "Quel exemple de sobriété numérique rend votre argument concret ?",
-      "Quelle conséquence de la sobriété numérique faut-il nuancer ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x47",
-    "prompt": "L'éco-criminalité et les déchets radioactifs : rédigez un texte argumenté sur la responsabilité intergénérationnelle.",
-    "topic": "L'environnement",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
-    "theme": "c2-environnement",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
-    ],
-    "follow_ups": [
-      "Quelle objection à la responsabilité intergénérationnelle est la plus forte ?",
-      "Quel lien entre déchets radioactifs et justice intergénérationnelle faites-vous ?",
-      "Quelle conséquence de votre proposition faut-il nuancer ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x48",
-    "prompt": "Rédigez un compte rendu critique des arguments des antivaccins et de la confiance dans la science.",
-    "topic": "La santé",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Compte rendu critique",
-    "genre": "Compte rendu",
-    "theme": "c2-sante",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai identifié les arguments principaux.",
-      "J'ai évalué leur force et leurs limites.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
-    ],
-    "follow_ups": [
-      "Quel lien entre confiance dans la science et santé publique faites-vous ?",
-      "Quel contraste historique éclaire le débat sur les antivaccins ?",
-      "Quelle conséquence de votre analyse faut-il nuancer ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x49",
-    "prompt": "Le dopage dans le sport et l'e-sport : rédigez un texte argumenté sur les frontières de l'équité.",
-    "topic": "La culture et les loisirs",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
-    "theme": "c2-culture-loisirs",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
-    ],
-    "follow_ups": [
-      "Quelle nuance sur l’équité ajouteriez-vous ?",
-      "Quel contraste entre sport et e-sport éclaire ce débat ?",
-      "Quel critère permet de juger le dopage ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x50",
-    "prompt": "Les cryptomonnaies et les banques en ligne : rédigez un compte rendu critique des thèses opposées.",
-    "topic": "La consommation",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Compte rendu critique",
-    "genre": "Compte rendu",
-    "theme": "c2-consommation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai identifié les arguments principaux.",
-      "J'ai évalué leur force et leurs limites.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
-    ],
-    "follow_ups": [
-      "Quel exemple concret renforce votre thèse sur les cryptomonnaies ?",
-      "Quelle objection à votre position sur les cryptomonnaies est la plus forte ?",
-      "Quel lien entre cryptomonnaies et démocratie financière faites-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x51",
-    "prompt": "Les bâtiments résidentiels végétalisés et les jardins collectifs : rédigez un texte argumenté sur l'urbanisme durable.",
-    "topic": "L'urbanisme",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
-    "theme": "c2-urbanisme",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
-    ],
-    "follow_ups": [
-      "Quel exemple concret renforce votre thèse sur l’urbanisme durable ?",
-      "Quel exemple de quartier végétalisé rend votre argument concret ?",
-      "Quelle conséquence de la végétalisation faut-il nuancer ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x52",
-    "prompt": "L'anthropocène et le transhumanisme : rédigez un texte argumenté sur les limites de l'action humaine.",
-    "topic": "Les progrès et dangers de la science",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
-    "theme": "c2-science",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
-    ],
-    "follow_ups": [
-      "Quelle nuance sur l’anthropocène ajouteriez-vous ?",
-      "Quel contraste historique éclaire le débat sur l’anthropocène ?",
-      "Quel exemple d’action humaine rend votre argument concret ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x53",
-    "prompt": "La domination des GAFAM et le financement participatif : rédigez un compte rendu critique des arguments opposés.",
-    "topic": "L'économie",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Compte rendu critique",
-    "genre": "Compte rendu",
-    "theme": "c2-economie",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai identifié les arguments principaux.",
-      "J'ai évalué leur force et leurs limites.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
-    ],
-    "follow_ups": [
-      "Quel exemple concret renforce votre thèse sur les GAFAM ?",
-      "Quelle objection à votre position sur les GAFAM est la plus forte ?",
-      "Quelle nuance sur le financement participatif ajouteriez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x54",
-    "prompt": "Le surtourisme et le tourisme de proximité : rédigez un texte argumenté sur l'avenir du voyage.",
-    "topic": "Le tourisme",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Texte argumenté",
-    "genre": "Essai",
-    "theme": "c2-tourisme",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai pris position clairement sur la question posée.",
-      "J'ai confronté les documents et reformulé leurs idées sans les recopier.",
-      "J'ai proposé des solutions concrètes, illustré mes arguments et respecté le minimum de 700 mots."
-    ],
-    "follow_ups": [
-      "Quelle nuance sur le tourisme de proximité ajouteriez-vous ?",
-      "Quel contraste avec le tourisme de masse éclaire ce débat ?",
-      "Quelle conséquence du tourisme de proximité faut-il nuancer ?"
-    ]
-  },
-  {
-    "id": "fr:writing:x55",
-    "prompt": "Rédigez un compte rendu critique des arguments pour et contre le langage épicène et l'évolution de la langue française.",
-    "topic": "Les langues et la francophonie",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Compte rendu critique",
-    "genre": "Compte rendu",
-    "theme": "c2-langues-francophonie",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "J'ai identifié les arguments principaux.",
-      "J'ai évalué leur force et leurs limites.",
-      "Mon texte fait au moins 700 mots et suit une progression logique."
-    ],
-    "follow_ups": [
-      "Quelle nuance sur le langage épicène ajouteriez-vous ?",
-      "Quel critère permet de juger l’évolution de la langue ?",
-      "Quelle conséquence de l’usage du langage épicène faut-il nuancer ?"
+    "documents": [
+      {
+        "title": "Document 1 · L’héritage des absents",
+        "text": "Parmi les personnes concernées par nos décisions, certaines ne peuvent ni voter, ni manifester, ni écrire au journal. Elles ne sont pas nées. Leur silence est commode. On peut parler en leur nom ou les oublier avec la même assurance.\n\nNous transmettons des ponts, des bibliothèques, des traitements médicaux et des institutions imparfaites. Nous transmettons aussi des sols abîmés, des déchets durables, des dettes, des infrastructures qu’il faudra entretenir. Aucune génération n’arrive sur une terre vierge. La question n’est pas de laisser le monde intact : vivre, c’est transformer. Elle est de savoir quelles possibilités nous avons le droit de fermer.\n\nL’incertitude ne nous dispense pas de répondre. Nous ignorons les goûts de ceux qui vivront dans cent ans. Il est très probable qu’ils auront néanmoins besoin d’eau, d’un corps en état de vivre, de protections et d’une marge pour corriger nos erreurs. Cette dernière condition compte particulièrement. Une mauvaise politique que l’on peut défaire diffère d’une destruction irréversible.\n\nOn objecte qu’il y a des urgences présentes. Elles sont immenses, et une morale qui demanderait aux plus pauvres de se priver pour une humanité abstraite serait indécente. Mais le présent n’est pas un bloc. Les sacrifices et les profits peuvent être répartis. Une dépense qui protège demain peut aussi réduire une injustice aujourd’hui ; une économie prétendument prudente peut envoyer la facture à ceux qui auront moins de moyens de la refuser.\n\nFaut-il créer un porte-parole des générations futures ? L’idée a de la force. Une personne ou une assemblée chargée d’examiner le long terme obligerait à nommer ce qui disparaît des bilans immédiats. Elle ne devrait pas jouer au prophète. Sa tâche serait de rendre visibles les risques, les options sacrifiées et les preuves qui changeraient le jugement.\n\nIl faut se défier des grandes déclarations d’amour adressées à demain. Elles coûtent peu. Une responsabilité réelle se reconnaît à la volonté d’accepter une contrainte dont on ne verra pas soi-même tout le bénéfice. Planter l’arbre est une image trop douce. Entretenir une canalisation, financer un savoir-faire ou renoncer à une extraction rentable est moins photogénique. C’est pourtant là que commence la dette envers les absents.\n\nCette volonté doit se traduire dans les comptes. On célèbre l’inauguration d’un équipement ; on oublie de provisionner sa réparation. Ce qui sera abîmé après le mandat ne pèse pas sur la photographie du jour. Obliger les responsables à présenter le coût complet d’un choix, les incertitudes comprises, ne garantit pas leur sagesse. Cela retire au moins à la surprise son innocence. De même, une protection utile aux successeurs peut exiger de réserver de l’argent à des gestes invisibles : inspecter, nettoyer, mettre à jour des connaissances. La fidélité envers demain n’a souvent rien d’héroïque. Elle se répète chaque année, au moment précis où la dépense paraît facile à reporter. Trente reports raisonnables peuvent produire une décision qu’aucune personne n’aurait osé prendre d’un seul coup."
+      },
+      {
+        "title": "Document 2 · Qui parle pour demain ?",
+        "text": "Rien n’est plus docile qu’une génération future : elle approuve toujours l’orateur. On lui prête notre programme, notre crainte ou notre goût de la privation. Puis l’on somme les vivants d’obéir à un peuple qui ne peut démentir son représentant. Cette situation mériterait davantage de modestie.\n\nLa prospective est utile quand elle expose des scénarios. Elle devient autoritaire lorsqu’un seul récit du futur sert à interdire la discussion. Ce que des experts jugent nécessaire peut être juste sur un point et contestable sur la manière de partager le coût. Le savoir ne remplace pas l’arbitrage politique.\n\nLes personnes qui peinent à payer leur loyer entendent parfois qu’elles doivent préserver les conditions de vie de leurs petits-enfants. Elles n’y sont pas indifférentes. Elles demandent pourquoi les renoncements commencent par leur voiture indispensable ou leur chauffage, tandis que d’autres conforts semblent négociables. Une promesse de justice lointaine perd sa crédibilité si elle organise l’injustice immédiate.\n\nCréer une institution pour le long terme peut aider. Encore faut-il qu’elle ait des limites, publie ses désaccords et puisse être contredite. Sa composition compte. Des scientifiques éclairent les effets ; des habitants connaissent les conséquences locales ; des professionnels identifient les moyens de réparation. Aucun ne possède à lui seul l’avenir.\n\nJe préfère une règle de réversibilité à une prétention de prophétie. Quand les conséquences sont graves et incertaines, conserver plusieurs chemins est prudent. Mais la réversibilité absolue n’existe pas. Construire un hôpital utilise un terrain ; ne pas le construire abîme des vies. Il faudra choisir. Le respect des successeurs ne consiste pas à éviter toute empreinte.\n\nNous leur devons peut-être surtout la capacité de ne pas être d’accord avec nous. Des archives honnêtes, des institutions modifiables, des connaissances transmises et des ressources non épuisées valent davantage qu’un monument à notre clairvoyance. Qu’ils puissent nous reprocher une décision et la changer serait déjà un héritage considérable.\n\nLa morale du futur doit enfin prendre garde à ses adjectifs. Qui appelle un projet « durable » doit dire ce qui dure, grâce à quels entretiens et pour quels usagers. Un bâtiment robuste peut servir une fonction devenue inutile ; une politique provisoire peut protéger suffisamment longtemps pour qu’une meilleure solution apparaisse. La durée ne porte pas en elle sa justification. Demandons plutôt quelles pertes deviendront irréparables, quelles libertés seront diminuées et quelles possibilités de correction resteront. Ces questions ne livrent pas automatiquement une réponse. Elles obligent les défenseurs de chaque option à exposer leur part de pari. C’est moins exaltant que parler au nom de l’humanité entière. C’est aussi plus honnête envers l’humanité présente, qui devra financer, construire, entretenir et peut-être reconnaître qu’elle s’est trompée."
+      },
+      {
+        "title": "Document 3 · La salle commune",
+        "text": "Le conseil devait choisir entre deux travaux. La salle des fêtes avait une toiture fragile ; un ancien bassin, abandonné, pouvait redevenir une réserve d’eau et un lieu frais l’été. Le budget ne permettait qu’un grand chantier immédiat.\n\nLes associations réclamaient la salle. C’était là que l’on mariait, votait, dansait et pleurait ses morts. Un groupe d’habitants défendait le bassin. Les canicules et les restrictions rendaient, disait-il, cette réserve indispensable aux prochaines décennies. « On ne boit pas un plancher », lança quelqu’un. Une femme répondit qu’on ne traversait pas non plus une existence avec seulement de l’eau.\n\nLa mairie fit établir des diagnostics. Le bassin ne pouvait alimenter les maisons sans travaux supplémentaires, mais il pouvait réduire certaines pertes et soutenir des plantations. La salle pouvait recevoir une réparation provisoire, sûre pendant quelques années. Les deux camps perdirent leur argument le plus simple.\n\nUn adolescent demanda pourquoi les adultes parlaient pour lui sans l’avoir invité. On l’invita. Il ne vint qu’une fois, déclara qu’il quitterait peut-être la commune, puis ajouta que cela n’autorisait personne à en faire un désert. Une nonagénaire, qui ne verrait sans doute pas la fin des travaux, fut la plus assidue aux réunions.\n\nLe vote retint une solution en deux temps : sécuriser la salle, restaurer une partie du bassin, puis réexaminer. Personne ne connaissait le financement de la seconde étape. La maire refusa d’appeler cela un compromis historique. « C’est une dette que nous écrivons au lieu de la cacher. » On lui demanda si les conseillers suivants seraient obligés de tenir l’engagement. Elle répondit que non. Ils hériteraient des documents, des réparations et, probablement, d’une autre dispute.\n\nAu café, les arguments reprirent après le vote. Pour certains, réparer provisoirement la salle revenait à jeter de l’argent dans une toiture. Pour d’autres, attendre un projet parfait aurait privé la commune de son seul lieu couvert. Un artisan expliqua qu’il saurait démonter et réutiliser une partie des matériaux, sans pouvoir garantir le reste. Une agricultrice demanda que l’on note le niveau du bassin après chaque saison, afin que la discussion suivante ne repose pas sur les souvenirs des plus convaincus. L’adolescent avait cessé de venir. Sa mère transmit une question : qui aurait accès à la fraîcheur quand la végétation aurait poussé ? Le conseil l’ajouta au dossier. Il n’avait pas trouvé la voix des générations futures. Il avait seulement découvert qu’une personne absente pouvait encore modifier l’ordre du jour."
+      },
+      {
+        "title": "Document 4 · Instituer la révision",
+        "text": "Une délibération attentive au long terme doit d’abord identifier l’horizon des effets et leur réversibilité. Les projets présentés comme économiques devraient indiquer les frais d’entretien, les risques différés et les personnes susceptibles de les supporter. Des hypothèses explicites valent mieux qu’une certitude décorative.\n\nPlusieurs scénarios permettent d’examiner la robustesse d’une décision. Ils ne choisissent pas à la place des élus. Une instance consultative indépendante pourrait signaler les fermetures irréversibles, suivre les engagements et demander une réponse publique à ses avis. Son existence ne doit pas décharger les assemblées de leur responsabilité.\n\nLa participation des adultes d’aujourd’hui comme des plus jeunes ne fournit pas la voix de l’avenir. Elle apporte des expériences différentes de ses enjeux. Il convient de le dire, sous peine de transformer une consultation en caution morale.\n\nDes rendez-vous de révision doivent préciser quels faits, coûts ou dommages conduiront à changer de cap. La continuité n’est pas une vertu lorsque les hypothèses se sont effondrées. À l’inverse, changer à chaque alternance empêche des chantiers indispensables. Il faut distinguer les engagements de protection des choix qui doivent rester disponibles.\n\nEnfin, l’héritage comprend des compétences et des habitudes de coopération, pas seulement des objets. Une infrastructure sans personnes capables de l’entretenir est une dette déguisée. Transmettre, c’est former, documenter, partager le pouvoir avant le départ. La responsabilité envers demain commence ainsi très prosaïquement : ne pas laisser à quelqu’un une clé sans lui dire quelle porte elle ouvre, ce qui se trouve derrière et comment appeler à l’aide.\n\nLa transparence sur les désaccords compte autant que la synthèse finale. Une recommandation consensuelle peut masquer une minorité qui avait identifié un risque important. Conserver les avis divergents permettra de revenir au dossier sans imaginer que la décision allait de soi. Cela demande des documents accessibles et des responsables capables d’en expliquer les limites. La révision ne doit toutefois pas devenir un prétexte pour ajourner toute action. Certaines mesures protectrices peuvent commencer pendant que les choix plus incertains restent ouverts. Il importe alors de nommer ce qui est engagé, ce qui est seulement envisagé et ce qui n’a aucun financement. Les successeurs ne seront pas enchaînés par nos regrets. Ils disposeront d’un point de départ moins trompeur pour décider ce qu’ils veulent continuer, corriger ou abandonner."
+      }
     ]
   },
   {
@@ -11661,798 +11433,6 @@
       "Qui a du pouvoir ?",
       "Quel geste adoucit la scène ?",
       "Faut-il désigner un coupable ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e1",
-    "prompt": "Le travail doit-il être une source de sens ou seulement un moyen de vivre ? Confrontez deux réponses et proposez un dépassement argumenté.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e2",
-    "prompt": "Écrivez une lettre ouverte à un ministère pour défendre une réforme de l'accès aux études supérieures. Prenez position sans caricaturer vos adversaires.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Lettre ouverte",
-    "genre": "Lettre ouverte",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "À qui adressez-vous la lettre ?",
-      "Quelle position défendez-vous ?",
-      "Quelle objection adverse reconnaissez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e3",
-    "prompt": "La santé est-elle devenue une affaire de responsabilité individuelle ? Évaluez les présupposés de cette thèse et proposez une reformulation.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai critique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse dominante évaluez-vous ?",
-      "Quels présupposés critiquez-vous ?",
-      "Quelle reformulation proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e4",
-    "prompt": "Comment pourrait-on manger en 2050 ? Rédigez un rapport qui imagine trois avenirs et les choix éthiques qu'ils imposeraient.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Rapport prospectif",
-    "genre": "Rapport prospectif",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quels trois scénarios proposez-vous ?",
-      "Quelles conditions les rendent possibles ?",
-      "Quels risques éthiques signalez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e5",
-    "prompt": "Le sport émancipe-t-il ou discipline-t-il ? Construisez un problème, examinez deux thèses opposées et dépassez-les.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e6",
-    "prompt": "Adressez une lettre ouverte à un office de tourisme : défendez un tourisme qui ne chasse pas les habitants, en reconnaissant les intérêts des professionnels.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Lettre ouverte",
-    "genre": "Lettre ouverte",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "À qui adressez-vous la lettre ?",
-      "Quelle position défendez-vous ?",
-      "Quelle objection adverse reconnaissez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e7",
-    "prompt": "Le tourisme de masse est-il une fatalité économique ? Critiquez les présupposés de cette évidence et montrez ce qu'elle protège.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai critique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse dominante évaluez-vous ?",
-      "Quels présupposés critiquez-vous ?",
-      "Quelle reformulation proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e8",
-    "prompt": "Rédigez un rapport prospectif sur la politique environnementale de votre région. Comparez trois avenirs possibles et ce que chacun exigerait de renoncer.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Rapport prospectif",
-    "genre": "Rapport prospectif",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quels trois scénarios proposez-vous ?",
-      "Quelles conditions les rendent possibles ?",
-      "Quels risques éthiques signalez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e9",
-    "prompt": "Le recyclage est-il une solution ou un alibi ? Montrez ce que chaque réponse permet de penser et ce qu'elle occulte.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e10",
-    "prompt": "Écrivez à un élu pour défendre la gratuité des transports. Votre lettre doit répondre d'avance à l'objection du coût.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Lettre ouverte",
-    "genre": "Lettre ouverte",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "À qui adressez-vous la lettre ?",
-      "Quelle position défendez-vous ?",
-      "Quelle objection adverse reconnaissez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e11",
-    "prompt": "La technologie nous libère-t-elle ou nous rend-elle dépendants ? Examinez les présupposés des deux thèses et reformulez le problème.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai critique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse dominante évaluez-vous ?",
-      "Quels présupposés critiquez-vous ?",
-      "Quelle reformulation proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e12",
-    "prompt": "Rédigez un rapport prospectif sur l'avenir des réseaux sociaux. Comparez trois trajectoires et ce qui les rendrait plausibles ou dangereuses.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Rapport prospectif",
-    "genre": "Rapport prospectif",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quels trois scénarios proposez-vous ?",
-      "Quelles conditions les rendent possibles ?",
-      "Quels risques éthiques signalez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e13",
-    "prompt": "La vie en ligne change-t-elle ce que nous appelons présence ? Confrontez deux conceptions et proposez une synthèse critique.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e14",
-    "prompt": "Prenez la plume pour défendre l'indépendance des médias dans une lettre ouverte à une rédaction. Ne caricaturez pas les contraintes économiques.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Lettre ouverte",
-    "genre": "Lettre ouverte",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "À qui adressez-vous la lettre ?",
-      "Quelle position défendez-vous ?",
-      "Quelle objection adverse reconnaissez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e15",
-    "prompt": "La culture doit-elle être protégée de la marchandisation ? Évaluez les présupposés de cette opposition et proposez une troisième voie.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai critique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse dominante évaluez-vous ?",
-      "Quels présupposés critiquez-vous ?",
-      "Quelle reformulation proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e16",
-    "prompt": "Rédigez un rapport prospectif sur la place de la musique dans l'éducation. Proposez trois évolutions possibles et ce qui les rendrait réalistes.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Rapport prospectif",
-    "genre": "Rapport prospectif",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quels trois scénarios proposez-vous ?",
-      "Quelles conditions les rendent possibles ?",
-      "Quels risques éthiques signalez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e17",
-    "prompt": "Le cinéma est-il un art de masse ou un art moyen ? Analysez les deux positions et montrez ce qu'elles présupposent.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e18",
-    "prompt": "Adressez une lettre ouverte à une bibliothèque pour défendre le droit de lire des œuvres contestées. Distinguez le désaccord légitime de la censure.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Lettre ouverte",
-    "genre": "Lettre ouverte",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "À qui adressez-vous la lettre ?",
-      "Quelle position défendez-vous ?",
-      "Quelle objection adverse reconnaissez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e19",
-    "prompt": "Le loisir est-il un droit ou un privilège ? Critiquez les présupposés de la question et reformulez-la.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai critique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse dominante évaluez-vous ?",
-      "Quels présupposés critiquez-vous ?",
-      "Quelle reformulation proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e20",
-    "prompt": "Rédigez un rapport prospectif sur l'avenir du bénévolat. Décrivez trois avenirs possibles et les tensions éthiques qu'ils feraient apparaître.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Rapport prospectif",
-    "genre": "Rapport prospectif",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quels trois scénarios proposez-vous ?",
-      "Quelles conditions les rendent possibles ?",
-      "Quels risques éthiques signalez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e21",
-    "prompt": "La vie associative est-elle un laboratoire démocratique ou un substitut à l'État ? Construisez une problématique et dépassez l'alternative.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e22",
-    "prompt": "Écrivez à un conseil départemental pour défendre une politique familiale plus inclusive. Anticipez les objections juridiques et budgétaires.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Lettre ouverte",
-    "genre": "Lettre ouverte",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "À qui adressez-vous la lettre ?",
-      "Quelle position défendez-vous ?",
-      "Quelle objection adverse reconnaissez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e23",
-    "prompt": "L'amitié peut-elle être une relation politique ? Évaluez ce que cette thèse suppose et ce qu'elle risque d'ignorer.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai critique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse dominante évaluez-vous ?",
-      "Quels présupposés critiquez-vous ?",
-      "Quelle reformulation proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e24",
-    "prompt": "La crise du logement dans votre ville peut-elle prendre trois directions différentes ? Rédigez un rapport qui décrit chaque issue et les compromis qu'elle exigerait.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Rapport prospectif",
-    "genre": "Rapport prospectif",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quels trois scénarios proposez-vous ?",
-      "Quelles conditions les rendent possibles ?",
-      "Quels risques éthiques signalez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e25",
-    "prompt": "La ville doit-elle être pensée pour les habitants ou pour les flux ? Confrontez les deux modèles et proposez une issue argumentée.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e26",
-    "prompt": "Rédigez une lettre ouverte à un élu pour défendre les services publics en milieu rural. Répondez à l'argument de la rentabilité.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Lettre ouverte",
-    "genre": "Lettre ouverte",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "À qui adressez-vous la lettre ?",
-      "Quelle position défendez-vous ?",
-      "Quelle objection adverse reconnaissez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e27",
-    "prompt": "L'argent est-il un langage social ou une fiction collective ? Critiquez les présupposés de cette dualité et proposez une reformulation.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai critique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse dominante évaluez-vous ?",
-      "Quels présupposés critiquez-vous ?",
-      "Quelle reformulation proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e28",
-    "prompt": "Rédigez un rapport sur les trois avenirs possibles du travail dans votre secteur. Pour chacun, indiquez ce qui devrait changer dès aujourd'hui.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Rapport prospectif",
-    "genre": "Rapport prospectif",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quels trois scénarios proposez-vous ?",
-      "Quelles conditions les rendent possibles ?",
-      "Quels risques éthiques signalez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e29",
-    "prompt": "Le chômage de masse est-il une fatalité économique ou un choix politique ? Examinez les deux thèses et montrez leur point aveugle.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e30",
-    "prompt": "Adressez une lettre ouverte à une entreprise pour défendre le droit à la formation continue. Montrez ce que l'entreprise y gagne aussi.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Lettre ouverte",
-    "genre": "Lettre ouverte",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "À qui adressez-vous la lettre ?",
-      "Quelle position défendez-vous ?",
-      "Quelle objection adverse reconnaissez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e31",
-    "prompt": "L'école doit-elle transmettre un héritage ou préparer à l'avenir ? Évaluez les présupposés de cette alternative et reformulez-la.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Essai critique",
-    "genre": "Essai critique",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quelle thèse dominante évaluez-vous ?",
-      "Quels présupposés critiquez-vous ?",
-      "Quelle reformulation proposez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e32",
-    "prompt": "Quels avenirs pour les langues de votre région ? Rédigez un rapport qui distingue trois trajectoires et les dilemmes de chacune.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Rapport prospectif",
-    "genre": "Rapport prospectif",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quels trois scénarios proposez-vous ?",
-      "Quelles conditions les rendent possibles ?",
-      "Quels risques éthiques signalez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:writing:c2e33",
-    "prompt": "Les politiques migratoires doivent-elles viser l'intégration ou la diversité ? Construisez un problème et proposez un dépassement.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Production écrite · Texte structuré",
-    "task": "Dissertation",
-    "genre": "Dissertation",
-    "word_min": 700,
-    "word_max": 800,
-    "write_minutes": 210,
-    "checklist": [
-      "Chaque paragraphe développe une seule idée.",
-      "Vous avez donné une raison et un exemple pour votre opinion.",
-      "Vous avez utilisé des connecteurs comme cependant, donc et en outre."
-    ],
-    "follow_ups": [
-      "Quel problème construisez-vous ?",
-      "Quelles deux réponses opposez-vous ?",
-      "Quel dépassement proposez-vous ?"
     ]
   },
   {

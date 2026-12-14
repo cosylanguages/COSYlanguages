@@ -602,22 +602,26 @@
   },
   {
     "id": "fr:speaking:c34",
-    "prompt": "Dans quelle mesure faut-il encadrer par la loi la langue utilisée dans la publicité ?",
-    "topic": "langue et publicité",
+    "prompt": "« Se souvenir de tout, est-ce encore se souvenir ? » Rendez compte du document (5 à 10 minutes), puis proposez un développement personnel sur la question : « Une société qui conserve tout peut-elle encore construire une mémoire commune ? » (environ 10 minutes) et débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
+    "part": "Compte rendu, développement et débat",
+    "task": "Compte rendu et développement",
     "prep_seconds": 3600,
-    "speak_seconds": 600,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Où s'arrête la persuasion et où commence la manipulation ?",
-      "L'autorégulation serait-elle plus efficace ?",
-      "Quel contre-argument à l’encadrement de la publicité est le plus fort ?"
+      "L’oubli n’est-il pas toujours au service des plus forts ?",
+      "Confier le tri à un programme, est-ce si différent de laisser faire le temps ?",
+      "Qui devrait décider de ce qu’une société garde ?"
     ],
-    "theme": "c2-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document · Entretien à deux voix",
+        "text": "La journaliste. Bonsoir. Nos téléphones gardent des milliers d’images, des années de conversations, le trajet de nos vacances. Jamais nous n’avons autant conservé. Est-ce que cela fait de nous des gens qui se souviennent mieux ? Pour en parler, deux invités : Hélène Marchal, qui anime des ateliers de récits de vie, et Karim Belaïd, archiviste. Karim Belaïd, vous devriez vous réjouir.\n\nKarim Belaïd. En partie, oui. Pendant des siècles, ce qui restait d’une vie ordinaire tenait à presque rien : un acte, une photo de mariage, deux lettres sauvées d’un déménagement. Les archives ont surtout gardé la parole de ceux qui avaient le pouvoir d’écrire et de classer. Qu’une femme de ménage, un apprenti, un retraité puissent laisser aujourd’hui leur propre version des choses, c’est un changement considérable. Je ne vais pas le déplorer parce que nous photographions trop nos assiettes. L’assiette ordinaire, d’ailleurs, intéressera beaucoup un historien. Ce que personne ne jugeait digne d’être noté est souvent ce qui nous manque le plus.\n\nLa journaliste. Hélène Marchal, vous êtes moins enthousiaste.\n\nHélène Marchal. Je fais une distinction entre une trace et un souvenir. Dans mes ateliers, des personnes arrivent avec leur téléphone et me disent : tout est là. Et puis je leur demande de raconter un été. Elles font défiler les images, elles cherchent, elles s’arrêtent sur ce que l’écran leur propose. Lorsqu’elles posent l’appareil, il se passe autre chose. Une odeur revient, une dispute, la voix d’une tante, c’est-à-dire précisément ce que personne n’avait photographié. La photo ne détruit pas cela. Mais elle peut prendre toute la place, parce qu’elle est nette et que le reste est flou.\n\nKarim Belaïd. Les albums de famille faisaient déjà ce travail de sélection. On y voyait les anniversaires, jamais les silences à table.\n\nHélène Marchal. C’est juste, et je ne regrette pas un âge d’or. La différence tient à deux choses. L’album avait une fin : quelqu’un avait choisi trente images, les avait ordonnées, parfois légendées. Choisir, c’était déjà raconter. Ensuite, on l’ouvrait à plusieurs, et chacun contestait la version des autres. Aujourd’hui, on conserve sans choisir, et c’est un programme qui nous annonce le matin : voici un souvenir. Il décide de l’occasion et de la musique. Il m’est arrivé d’entendre une femme expliquer qu’on lui avait ainsi remontré, avec un air joyeux, les images d’un homme dont elle venait de se séparer.\n\nLa journaliste. Faut-il donc supprimer davantage ?\n\nKarim Belaïd. C’est la question qui inquiète les gens et qui occupe mon métier. Un archiviste détruit énormément. On imagine que nous gardons tout ; c’est l’inverse. Sans élimination, rien n’est trouvable. Mais nous éliminons selon des règles discutées, et en sachant que nous nous tromperons. Dans la vie privée, la règle manque. Les uns gardent cinquante fois la même image ; les autres perdent dix ans avec un appareil tombé dans l’eau, parce qu’ils croyaient que c’était conservé quelque part. L’abondance donne une illusion de sécurité. Or des fichiers sont fragiles, des services ferment, des formats vieillissent. Il est parfaitement possible que notre époque, si bavarde, laisse des trous énormes.\n\nHélène Marchal. Et il y a un droit à ce que certaines choses s’effacent. Se réconcilier demande parfois de ne plus avoir sous les yeux le message exact, écrit un soir de colère. La mémoire humaine arrondit. On peut appeler cela une faiblesse ; c’est aussi ce qui permet de continuer à vivre ensemble.\n\nKarim Belaïd. Là, je résiste. L’oubli arrange souvent celui qui a blessé. Pour une personne à qui l’on répète qu’elle a exagéré, pouvoir relire le message change tout. Je ne veux pas d’une indulgence obtenue par la disparition des preuves.\n\nHélène Marchal. Je vous l’accorde pour une violence, pour une injustice. Je parle de la maladresse ordinaire. Le difficile, c’est que l’outil, lui, ne fait pas la différence.\n\nLa journaliste. Hélène Marchal, dans vos ateliers, qui vient ? Des personnes âgées, j’imagine.\n\nHélène Marchal. Moins qu’on ne le pense. Beaucoup ont entre trente-cinq et cinquante-cinq ans. Ils viennent après un événement : un parent qui tombe malade, une séparation, un départ à l’étranger. Tout à coup ils se rendent compte qu’ils possèdent énormément de documents et très peu d’histoires. Un homme m’a apporté des centaines de vidéos de sa mère. Elle y souffle des bougies, elle salue depuis une plage, elle rit. Il m’a dit : je ne sais pas ce qu’elle pensait de sa vie. Il aurait fallu lui poser la question, et personne ne l’a fait parce que tout le monde filmait.\n\nKarim Belaïd. Mais on ne l’aurait pas davantage posée sans caméra. Il ne faut pas attribuer à la technique toutes les conversations que les familles évitent. Mon grand-père n’avait presque aucune photo et il ne racontait rien non plus. Le silence n’a pas attendu le téléphone.\n\nHélène Marchal. Bien sûr. Je dis seulement que l’image peut donner le sentiment que la tâche est accomplie. On a filmé, donc on a gardé. C’est une bonne conscience très commode.\n\nLa journaliste. Il y a aussi la question des autres, ceux qui figurent sur ces images.\n\nKarim Belaïd. Elle est centrale. Un souvenir n’appartient presque jamais à une seule personne. Vous publiez la photo d’une fête : pour vous, c’est une joie ; pour un invité, c’est une période où il buvait trop, ou la preuve qu’il était là alors qu’il avait dit être ailleurs. Autrefois, l’image restait dans un tiroir, et cette obscurité protégeait tout le monde. Aujourd’hui, la conservation et la diffusion se confondent facilement, alors que ce sont deux décisions différentes. Une archive sérieuse peut garder un document et en interdire la consultation pendant des années. Nous gagnerions à introduire ce délai dans nos vies : je garde, mais je ne montre pas maintenant.\n\nHélène Marchal. J’aime cette idée, parce qu’elle rend au temps son rôle. Certaines choses deviennent racontables au bout de dix ans, qui ne l’étaient pas le lendemain. D’autres cessent d’avoir la moindre importance, et c’est très bien aussi.\n\nLa journaliste. Certains services proposent désormais de reconstituer la voix d’un disparu, à partir de ses messages. Est-ce encore de la mémoire ?\n\nHélène Marchal. Je comprends le désir, et je ne me permettrais pas de juger quelqu’un en deuil. Mais une voix qui répond invente. Elle produit des phrases que la personne n’a jamais prononcées. Le risque est que la version fabriquée, toujours disponible, toujours aimable, remplace peu à peu quelqu’un qui avait ses humeurs, ses refus, ses contradictions.\n\nKarim Belaïd. Pour l’archiviste, la frontière à défendre est claire : il faut que l’on sache toujours ce qui est un document et ce qui est une reconstitution. Qu’on fabrique, soit, à condition de l’écrire dessus, et que l’intéressé ait pu s’y opposer avant.\n\nLa journaliste. Et après nous ? Que faire de ces masses d’images quand une personne meurt ?\n\nHélène Marchal. Des familles se retrouvent devant un appareil verrouillé, ou pire, ouvert. Elles ont le sentiment d’entrer dans une chambre où personne ne les avait invitées. Je conseille d’en parler de son vivant, simplement : voici ce que j’aimerais que vous gardiez.\n\nKarim Belaïd. Et d’en faire une petite chose. Cinquante images avec des noms, des dates, deux phrases chacune. Un inconnu pourrait les comprendre. Sans les noms, au bout de deux générations, ce sont des visages anonymes, aussi muets qu’une boîte de vieux portraits dans une brocante.\n\nLa journaliste. Et à l’échelle d’un pays, qu’est-ce que cela change ?\n\nKarim Belaïd. La mémoire commune ne naît pas de l’addition des mémoires privées. Des millions d’images ne disent rien tant que personne ne les rassemble, ne les compare, ne les discute. Il faut des institutions, des bénévoles, des chercheurs, et des moyens. Il faut aussi accepter les récits qui dérangent. Une ville peut collecter les témoignages de ses habitants à propos d’une usine fermée et découvrir que l’ouvrier, le patron et le commerçant n’ont pas vécu le même événement. Ce désaccord n’est pas un défaut de l’archive, c’en est la valeur.\n\nHélène Marchal. À condition qu’on les réunisse. Si chacun reste devant sa propre sélection, proposée par son propre écran, nous aurons des millions de passés parfaitement conservés qui ne se rencontrent jamais.\n\nLa journaliste. Vous seriez donc d’accord sur un point : conserver ne suffit pas.\n\nKarim Belaïd. Conserver est une condition. Transmettre est un travail.\n\nHélène Marchal. J’ajouterais que raconter est un risque, puisqu’on peut se tromper devant quelqu’un qui était là. C’est peut-être ce risque-là qui fait un souvenir."
+      }
+    ]
   },
   {
     "id": "fr:speaking:c35",
@@ -652,22 +656,26 @@
   },
   {
     "id": "fr:speaking:c36",
-    "prompt": "Évaluez l'idée que la traduction automatique rendra bientôt inutile l'apprentissage des langues.",
-    "topic": "traduction automatique",
+    "prompt": "« Voyager rend-il encore curieux ? » Rendez compte du document (5 à 10 minutes), puis proposez un développement personnel sur la question : « Voyager moins pour découvrir mieux : faut-il accepter cette formule ? » (environ 10 minutes) et débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Évaluation critique",
+    "part": "Compte rendu, développement et débat",
+    "task": "Compte rendu et développement",
     "prep_seconds": 3600,
-    "speak_seconds": 600,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Que perd-on quand on ne lit une langue qu'à travers un logiciel ?",
-      "Quels métiers seraient touchés en premier ?",
-      "Qu’est-ce qui est laissé de côté dans l’idée que la traduction automatique suffira ?"
+      "Qui peut se permettre de voyager lentement ?",
+      "La curiosité peut-elle devenir une appropriation ?",
+      "Que perd-on à ne jamais partir ?"
     ],
-    "theme": "c1-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document · Entretien avec une ancienne guide",
+        "text": "« Quand j’ai commencé à accompagner des groupes, on me demandait ce qu’il y avait à voir. Vers la fin, on me demandait surtout à quelle heure on le verrait et s’il resterait du temps pour une photo. Je ne me moque pas. Les gens avaient économisé, pris une semaine de congé, et voulaient en tirer quelque chose. La peur de gâcher un voyage est très compréhensible. Elle rend seulement difficile l’imprévu, qui ressemble d’abord à une perte de temps.\n\nUn matin, un car tomba en panne près d’un bourg dont aucun d’entre nous ne connaissait le nom. Il n’y avait rien de remarquable : une laverie, un arrêt, une femme qui vendait des fruits. Nous attendîmes quatre heures. Plusieurs voyageurs étaient furieux. Un retraité finit par demander comment on préparait l’un des légumes. La vendeuse appela sa voisine, une discussion commença, puis une invitation. Je pourrais raconter cela comme la preuve qu’il faut toujours se perdre. Ce serait mentir. Une passagère manqua une correspondance importante. L’aventure amusante des uns était pour elle un vrai problème.\n\nJ’ai longtemps opposé le voyageur au touriste. C’est très commode : on se range évidemment parmi les premiers. On cherche l’adresse secrète, le marché « authentique », les habitants qui ne jouent pas un rôle pour les visiteurs. Mais cette recherche peut devenir une nouvelle chasse au privilège. On veut être celui qui a vu ce que les autres n’ont pas vu. La personne rencontrée devient la preuve de notre sensibilité.\n\nLa curiosité me paraît commencer lorsqu’une chose vous contredit. Vous pensiez que les repas devaient être longs pour être conviviaux ; vous découvrez une autre manière de se retrouver. Vous jugiez une règle absurde ; on vous explique à quoi elle répond, sans vous convaincre entièrement. Revenir avec une question vaut mieux qu’avec une formule sur le caractère d’un peuple.\n\nFaut-il alors partir loin ? Pas nécessairement. Traverser sa ville à l’heure où l’on travaille d’habitude, écouter un voisin raconter son métier, entrer dans un lieu où l’on ne connaît pas les usages peut déjà déplacer le regard. Mais je ne veux pas transformer cette évidence en leçon adressée à ceux qui rêvent enfin de prendre l’avion. Certains ont toujours été invités à se contenter du proche. Le désir d’ailleurs n’est pas une faute.\n\nCe que j’aimerais, c’est que les vacances aient le droit d’être incomplètes. Qu’on puisse ignorer un monument célèbre sans se justifier, ou passer une heure devant le même paysage. Nous rapportons toujours des manques. La question est de savoir s’ils nous donnent envie de revenir, d’apprendre, ou seulement le sentiment d’avoir échoué à consommer tout ce qui nous avait été promis. Je n’ai pas de méthode. J’ai vu des personnes très curieuses avec un programme précis et des vagabonds qui ne parlaient que d’eux. Le mouvement aide parfois. Il ne fait pas l’écoute à notre place. »"
+      }
+    ]
   },
   {
     "id": "fr:speaking:c37",
@@ -702,22 +710,26 @@
   },
   {
     "id": "fr:speaking:c38",
-    "prompt": "Un État doit-il protéger sa langue nationale par la loi ? Pensez à l'école, aux médias et aux minorités.",
-    "topic": "politique linguistique",
+    "prompt": "« Que transmet-on avec une maison ? » Rendez compte du document (5 à 10 minutes), puis proposez un développement personnel sur la question : « Hériter impose-t-il de conserver ? » (environ 10 minutes) et débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Analyse de politique publique",
+    "part": "Compte rendu, développement et débat",
+    "task": "Compte rendu et développement",
     "prep_seconds": 3600,
-    "speak_seconds": 600,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "La protection peut-elle devenir exclusion ?",
-      "Que nous apprend l'histoire des lois linguistiques ?",
-      "Quelle preuve sur la protection légale des langues vous ferait changer d’avis ?"
+      "Comment reconnaître le travail d’aide sans donner un prix à tout ?",
+      "Les inégalités transmises peuvent-elles être corrigées ?",
+      "Que désirez-vous refuser de transmettre ?"
     ],
-    "theme": "c1-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document · Récit recueilli auprès d’un héritier",
+        "text": "« Nous étions trois pour vider la maison. Je pensais que le plus difficile serait de partager les meubles. Ce furent les objets sans valeur : une boîte de boutons, un carnet de recettes dont les quantités manquaient, des manteaux que personne ne porterait. Ma sœur voulait tout photographier. Mon frère avait déjà réservé une benne. Moi, je trouvais chaque décision soit cruelle, soit ridicule.\n\nLa table donna lieu à la première vraie dispute. Je l’avais toujours appelée “la table de famille”. Ma sœur rappela qu’elle y avait surtout appris à se taire. Ce que je présentais comme un héritage était, pour elle, la pièce où notre père corrigeait tout le monde. Nous avions vécu à la même adresse et pas dans la même maison.\n\nIl y avait aussi de l’argent. La valeur du bien aurait permis à mon frère de rembourser ses dettes. Ma sœur, qui s’était occupée de notre mère pendant ses dernières années, demandait que ce temps soit reconnu. Il répondit qu’on ne pouvait pas présenter la facture de l’amour. Elle dit qu’il était facile de parler d’amour lorsqu’on arrivait le dimanche avec des fleurs. Je voulais que nous restions une famille, ce qui, dans la pratique, signifiait peut-être que chacun cesse de formuler ses griefs.\n\nUne médiatrice nous demanda de distinguer trois choses : les droits fixés, les besoins actuels et les récits auxquels nous tenions. La séparation nous aida moins qu’elle ne l’espérait, mais elle empêcha chaque récit de se déguiser en droit. Ma sœur ne gagna pas tout ce qu’elle demandait. Elle obtint une reconnaissance écrite et une part différente, que nous avons acceptée. Mon frère vendit sa part. Je gardai la table, faute de savoir quoi garder de plus juste.\n\nChez moi, elle prenait trop de place. Ma fille la trouva laide. Cette franchise m’a blessé, puis soulagé. Transmettre un objet ne transmet pas l’émotion qui l’accompagne. Je lui ai raconté les repas, puis, après hésitation, les silences. Elle m’a demandé pourquoi je voulais conserver le meuble. Je n’avais pas de réponse héroïque. J’aimais la brûlure près du bord, qui venait du jour où ma mère avait oublié un plat et avait ri au lieu de s’excuser.\n\nJ’ai fini par raccourcir la table. Ma sœur fut horrifiée : je détruisais ce que j’avais défendu. Mon frère dit qu’elle servirait enfin. Ma fille s’y installe quelquefois. Je ne sais pas ce qu’elle transmettra. Peut-être la recette incomplète, peut-être une manière de se disputer sans quitter la pièce. J’aimerais qu’elle ne reçoive pas l’obligation de sauver toutes les traces. Une maison peut donner une sécurité, un patrimoine, une histoire. Elle peut aussi enfermer ceux qui ne s’y reconnaissent pas. Dire merci à un héritage n’empêche pas d’en refuser une partie. Le difficile est que nous ne choisissons pas tous la même partie, et que personne n’est là pour arbitrer nos souvenirs. »"
+      }
+    ]
   },
   {
     "id": "fr:speaking:c39",
@@ -752,22 +764,26 @@
   },
   {
     "id": "fr:speaking:c40",
-    "prompt": "L'IA générative produit du texte à volonté. Quelles conséquences pour l'autorité et la créativité humaines ?",
-    "topic": "intelligence artificielle",
+    "prompt": "« Faut-il que tout le monde devienne visible ? » Rendez compte du document (5 à 10 minutes), puis proposez un développement personnel sur la question : « La visibilité est-elle devenue une compétence professionnelle légitime ? » (environ 10 minutes) et débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion spéculative",
+    "part": "Compte rendu, développement et débat",
+    "task": "Compte rendu et développement",
     "prep_seconds": 3600,
-    "speak_seconds": 600,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Faut-il étiqueter les textes produits par une machine ?",
-      "Qu'est-ce qu'une voix authentique ?",
-      "Quelle hypothèse sur l’IA générative façonne votre analyse ?"
+      "Que doit-on protéger de soi pour travailler ?",
+      "Les plateformes collectives sont-elles une alternative ?",
+      "Peut-on rester invisible sans être exclu ?"
     ],
-    "theme": "c1-science"
+    "documents": [
+      {
+        "title": "Document · Le témoignage d’une artisane",
+        "text": "« On m’a expliqué que mon travail n’existerait pas si je ne le montrais pas. Je répare des chaises. Il y avait déjà des chaises, des clients et moi, mais je comprends ce que l’on voulait dire. Les anciens voisins qui recommandaient mon atelier ont déménagé ; les nouveaux cherchent sur leur téléphone. J’ai donc photographié un dossier avant et après, puis mes mains, puis le chat. Le chat a eu beaucoup de succès.\n\nLes commandes ont augmenté. Je ne vais pas raconter que les réseaux ont détruit mon métier alors qu’ils paient aujourd’hui une partie de mon loyer. Une femme installée loin d’ici m’a envoyé la photo d’une chaise identique à celle de son grand-père. Sans cette publication, nous ne nous serions pas parlé. La visibilité peut ouvrir une porte à des gens qui n’avaient pas les relations nécessaires.\n\nPuis j’ai commencé à travailler en fonction de l’image. Certaines réparations donnaient un résultat spectaculaire ; les bons collages invisibles n’intéressaient personne. Je filmais de nouveau un geste réussi parce que la première prise était mal éclairée. Le soir, je répondais à des commentaires et à des demandes qui n’aboutissaient jamais. Une cliente m’a reproché d’être moins chaleureuse en personne. Elle connaissait une version de moi qui souriait à une caméra après avoir préparé sa phrase.\n\nOn m’a conseillé de raconter davantage mon histoire. J’avais quitté un emploi de bureau après une période difficile. Le récit aurait attiré : la femme fragile sauvée par le bois. Il y avait du vrai, mais le travail manuel ne guérit pas tout, et je ne voulais pas fournir mes pires mois en échange d’une commande. J’ai raconté comment on remplace un cannage. Moins de gens ont regardé.\n\nUne association locale a créé une page commune. Au début, cela paraissait juste : moins de temps à publier, une place pour ceux qui n’aimaient pas se montrer. Il fallut ensuite décider qui apparaîtrait en premier, quelles images étaient acceptables, comment répartir les demandes. La visibilité collective ne supprima pas la concurrence ; elle la rendit discutable entre personnes qui se croisaient.\n\nJe garde mon compte. Deux jours par semaine seulement, et sans montrer les visiteurs. Ma nièce dit que cette règle est mauvaise pour l’audience. Elle a probablement raison. Je ne sais pas si je peux me permettre de continuer. Voilà ce qui manque à la phrase “il suffit de refuser” : certains refus se paient. Mais on peut réfléchir ensemble aux moyens de ne pas faire du visage de chacun une dépense obligatoire. Je veux qu’on puisse trouver un travail bien fait, même quand la personne qui le fait n’a ni récit saisissant ni goût pour se raconter. Est-ce une demande excessive, à présent ? »"
+      }
+    ]
   },
   {
     "id": "fr:speaking:g1",
@@ -1427,21 +1443,26 @@
   },
   {
     "id": "fr:speaking:c51",
-    "prompt": "« Protéger une langue, c'est protéger une façon de penser. » Discutez cette affirmation et défendez une position argumentée.",
+    "prompt": "« L’expertise peut-elle encore faire autorité ? » Rendez compte du document (5 à 10 minutes), puis proposez un développement personnel sur la question : « L’expérience personnelle peut-elle contredire un expert ? » (environ 10 minutes) et débattez avec le jury. (Préparation : 1 heure.)",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
+    "part": "Compte rendu, développement et débat",
+    "task": "Compte rendu et développement",
     "prep_seconds": 3600,
-    "speak_seconds": 600,
+    "speak_seconds": 1800,
     "follow_ups": [
-      "Quelles langues la protection légale menace-t-elle le plus ?",
-      "Que peut faire un État sans contraindre ?",
-      "Quelles implications la protection des langues a-t-elle pour les minorités ?"
+      "Comment présenter l’incertitude sans nourrir le doute sans fin ?",
+      "Qui doit répondre d’une expertise erronée ?",
+      "La participation augmente-t-elle vraiment la confiance ?"
     ],
-    "theme": "c1-langues-francophonie"
+    "documents": [
+      {
+        "title": "Document · Intervention d’une présidente d’assemblée locale",
+        "text": "« Lorsque l’ingénieur annonça que le pont devait fermer, la salle demanda à voir les preuves. C’était raisonnable. Lorsqu’il présenta les mesures, quelqu’un répondit qu’il passait sur ce pont depuis quarante ans et qu’il n’avait jamais rien remarqué. C’était également compréhensible. L’expérience quotidienne est une connaissance ; elle ne voit pas l’intérieur d’une structure. Toute la difficulté de cette soirée tenait à la confusion entre respecter une parole et lui accorder la même compétence sur tous les sujets.\n\nNous avons souvent mal expliqué nos décisions. “Selon les experts” nous servait de porte fermée. Les experts décrivaient des risques ; les élus choisissaient les déviations, les horaires et l’argent. Présenter ces choix comme des conséquences mécaniques évitait d’être interrogé. Les habitants les plus éloignés du centre supportaient presque toute la fermeture. Leur colère n’était pas une incapacité à comprendre un calcul.\n\nJe ne veux pas en déduire qu’il suffirait d’écouter. Certains orateurs demandaient une troisième étude, puis une quatrième, sans dire quel résultat pourrait les convaincre. Le doute utile précise ce qui reste à vérifier. Un autre doute entretient une réponse introuvable parce que la réponse disponible dérange. Il faut pouvoir distinguer les deux sans imaginer que notre propre camp pratique toujours le premier.\n\nL’ingénieur eut une phrase qui changea le ton : “Je peux me tromper sur la date de la rupture, pas sur le fait que je ne dois pas vous garantir la sécurité.” Il montra ce que les instruments permettaient d’affirmer et ce qu’ils ne disaient pas. Il ne devint pas sympathique pour autant. Un expert n’a pas l’obligation de plaire. Il a celle de rendre son raisonnement contrôlable, de déclarer ses intérêts et de corriger ses erreurs.\n\nNous avons ensuite invité les commerçants et les personnes à mobilité réduite à revoir le plan de circulation. Là, leur connaissance du terrain fit apparaître des obstacles que le bureau d’étude n’avait pas identifiés. La participation n’avait pas décidé de la résistance du pont. Elle avait amélioré la manière d’organiser la vie pendant sa fermeture.\n\nUne habitante m’écrivit que notre transparence l’avait rendue plus méfiante : en voyant les incertitudes, elle découvrait combien nous savions peu. Faut-il les cacher pour être obéi ? Je crois le contraire, sans être sûre que la franchise produise immédiatement de la confiance. Celle-ci se construit sur des promesses vérifiables, y compris la promesse d’annoncer un changement. Une autorité qui ne supporte aucune question se fragilise. Une démocratie qui refuse toute autorité compétente finit par confondre le volume d’une voix avec la solidité d’un pont. Entre ces deux maladresses, nous n’avons pas trouvé une recette. Nous avons commencé par dire qui savait quoi, qui décidait, et à quel moment nous pourrions reconnaître que nous avions eu tort. »"
+      }
+    ]
   },
   {
     "id": "fr:speaking:c52",
@@ -1858,24 +1879,6 @@
         "text": "« Mes amis me demandent quand je vais acheter », raconte un quadragénaire. « J’aimerais surtout savoir que je pourrai rester. Si le bail était sûr et le loyer prévisible, je n’aurais pas besoin de posséder les murs pour me sentir chez moi. »"
       }
     ]
-  },
-  {
-    "id": "fr:speaking:c63",
-    "prompt": "Analysez si l'usage croissant de l'intelligence artificielle au travail créera des emplois plus enrichissants ou déplacera simplement la main-d'œuvre qualifiée.",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Analyser une problématique",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Qui profite le plus de ce changement ?",
-      "Les pouvoirs publics doivent-ils intervenir, et comment ?",
-      "Qu’est-ce qui est laissé de côté dans l’analyse de l’IA au travail ?"
-    ],
-    "theme": "c1-travail"
   },
   {
     "id": "fr:speaking:g24",
@@ -2336,253 +2339,6 @@
       "Est-ce différent de regarder une série ?",
       "Où commence l’excès ?",
       "Un jeu peut-il être une œuvre culturelle ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x43",
-    "prompt": "Présentez un exposé de trois minutes sur les avantages et les limites de l'école numérique, puis répondez aux questions de l'examinateur.",
-    "topic": "L'école",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 1 · Compte rendu",
-    "task": "Compte rendu",
-    "theme": "c2-ecole",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "L'article surestime-t-il le rôle de la technologie ?",
-      "Quelle expérience personnelle pourriez-vous opposer ?",
-      "Quelle hypothèse sur l’école numérique façonne votre exposé ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x44",
-    "prompt": "L'enfant roi et l'éducation positive : jusqu'où l'autonomie de l'enfant doit-elle primer sur l'autorité parentale ?",
-    "topic": "La vie sociale et familiale",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-vie-sociale-familiale",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "L'éducation bienveillante a-t-elle des limites ?",
-      "Comment transmettre des règles sans autoritarisme ?",
-      "Quelle preuve sur l’éducation positive vous ferait changer d’avis ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x45",
-    "prompt": "L'ubérisation du travail est-elle une libération ou une précarisation déguisée ?",
-    "topic": "Le monde du travail",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-travail",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Faut-il un statut protecteur pour les travailleurs des plateformes ?",
-      "Quel avenir pour le salariat ?",
-      "Quelles implications l’ubérisation a-t-elle pour la protection sociale ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x46",
-    "prompt": "Présentez un compte rendu critique de la pollution numérique, puis discutez la responsabilité des usagers et des entreprises.",
-    "topic": "Les médias et le numérique",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 1 · Compte rendu",
-    "task": "Compte rendu",
-    "theme": "c2-medias-numerique",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "La sobriété numérique est-elle une contrainte réaliste ?",
-      "Qui doit payer la transition ?",
-      "Quelle idée reçue votre texte remet-il en cause ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x47",
-    "prompt": "La protection des espèces menacées peut-elle être conciliée avec les intérêts économiques locaux ?",
-    "topic": "L'environnement",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-environnement",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Faut-il indemniser les agriculteurs qui protègent la faune ?",
-      "Quel rôle pour les associations ?",
-      "Quelle preuve sur la protection des espèces vous ferait changer d’avis ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x48",
-    "prompt": "La médecine prédictive et les implants transforment le corps humain. Où placer la limite entre soin et augmentation ?",
-    "topic": "La santé",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-sante",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Faut-il interdire les implants non médicaux ?",
-      "Quelles inégalités ces technologies créent-elles ?",
-      "Quelles implications les implants ont-ils pour l’égalité ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x49",
-    "prompt": "L'art contemporain est-il encore accessible au grand public ou s'est-il enfermé dans un cercle d'initiés ?",
-    "topic": "La culture et les loisirs",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-culture-loisirs",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Faut-il réformer les institutions culturelles ?",
-      "Le marché de l'art fausse-t-il notre regard ?",
-      "Quel contre-argument à la critique de l’art contemporain est le plus fort ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x50",
-    "prompt": "La sobriété numérique est-elle compatible avec l'économie de l'attention ?",
-    "topic": "La consommation",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-consommation",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Les plateformes peuvent-elles renoncer à capter notre temps ?",
-      "Faut-il réguler la publicité en ligne ?",
-      "Quelle preuve sur la sobriété numérique vous ferait changer d’avis ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x51",
-    "prompt": "La domotique et la ville intelligente nous rendent-elles plus libres ou plus dépendants ?",
-    "topic": "L'urbanisme",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-urbanisme",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Que faire des habitants qui refusent ces technologies ?",
-      "La ville doit-elle rester un espace imprévisible ?",
-      "Quelles implications la domotique a-t-elle pour la vie privée ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x52",
-    "prompt": "Les pseudosciences prolifèrent sur les réseaux. Comment distinguer la vulgarisation de la désinformation ?",
-    "topic": "Les progrès et dangers de la science",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-science",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Faut-il réguler les contenus scientifiques en ligne ?",
-      "Quel rôle pour les scientifiques dans le débat public ?",
-      "Quel contre-argument à la régulation des contenus scientifiques est le plus fort ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x53",
-    "prompt": "Les cryptomonnaies incarnent-elles une finance plus démocratique ou une nouvelle spéculation ?",
-    "topic": "L'économie",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-economie",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Faut-il encadrer les monnaies virtuelles ?",
-      "Quels risques pour les épargnants ?",
-      "Quelle preuve sur les cryptomonnaies vous ferait changer d’avis ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x54",
-    "prompt": "Le volontourisme aide-t-il vraiment les communautés locales ou sert-il d'abord le confort moral des touristes ?",
-    "topic": "Le tourisme",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-tourisme",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelles conditions rendraient le volontourisme utile ?",
-      "Faut-il le réglementer ?",
-      "Quelles implications le volontourisme a-t-il pour les communautés ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:x55",
-    "prompt": "La francophonie peut-elle être un espace de diversité linguistique plutôt qu'un instrument de domination culturelle ?",
-    "topic": "Les langues et la francophonie",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Développement argumenté",
-    "theme": "c2-langues-francophonie",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Que faire de la place de l'anglais ?",
-      "Les institutions francophones sont-elles représentatives ?",
-      "Quel contre-argument à la francophonie comme espace de diversité est le plus fort ?"
     ]
   },
   {
@@ -8397,564 +8153,6 @@
       "Avez-vous déjà cru une telle personne ?",
       "À quoi reconnaît-on la compétence ?",
       "L’hésitation est-elle punie ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e1",
-    "prompt": "Le travail doit-il être une source de sens ou seulement un moyen de vivre ? Confrontez deux réponses et prenez position.",
-    "topic": "la vie professionnelle",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e2",
-    "prompt": "L'accès aux études supérieures relève-t-il de la justice sociale ou du mérite individuel ? Défendez une position et concédez ce qu'elle a de fragile.",
-    "topic": "les études supérieures",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e3",
-    "prompt": "La santé est-elle une responsabilité personnelle ou une responsabilité collective ? Analysez les présupposés de la question.",
-    "topic": "la santé au quotidien",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e4",
-    "prompt": "Manger est-il un acte privé ou un acte politique ? Discutez les implications de chaque réponse.",
-    "topic": "l'alimentation",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e5",
-    "prompt": "Le sport est-il un instrument d'émancipation ou de discipline sociale ? Appuyez-vous sur des exemples et nuancez.",
-    "topic": "le sport et la santé",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e6",
-    "prompt": "Voyager est-il encore une découverte ou devenu une consommation d'expériences ? Défendez une thèse et anticipez l'objection.",
-    "topic": "les voyages",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e7",
-    "prompt": "Le tourisme peut-il être juste ? Analysez les conditions auxquelles il le deviendrait.",
-    "topic": "le tourisme",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e8",
-    "prompt": "L'environnement est-il un bien commun ou une somme d'intérêts privés ? Discutez.",
-    "topic": "l'environnement",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e9",
-    "prompt": "Le recyclage est-il une solution ou un alibi ? Confrontez les deux lectures.",
-    "topic": "le recyclage",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e10",
-    "prompt": "Les transports gratuits sont-ils une mesure de justice ou une illusion d'égalité ? Défendez une position.",
-    "topic": "les transports",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e11",
-    "prompt": "La technologie nous libère-t-elle ou nous rend-elle dépendants ? Analysez les deux thèses.",
-    "topic": "la technologie",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e12",
-    "prompt": "Les réseaux sociaux sont-ils compatibles avec une vie démocratique exigeante ? Discutez.",
-    "topic": "les réseaux sociaux",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e13",
-    "prompt": "La vie en ligne transforme-t-elle ce que nous entendons par présence et par absence ?",
-    "topic": "la vie en ligne",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e14",
-    "prompt": "Les médias peuvent-ils être neutres ? Défendez une position et reconnaissez sa limite.",
-    "topic": "les médias",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e15",
-    "prompt": "La culture doit-elle être protégée de la marchandisation ou adaptée au marché ?",
-    "topic": "la culture",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e16",
-    "prompt": "La musique peut-elle être politiquement subversive dans une économie de l'attention ?",
-    "topic": "la musique",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e17",
-    "prompt": "Le cinéma est-il un art de masse ou un art moyen ? Analysez la distinction.",
-    "topic": "le cinéma",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e18",
-    "prompt": "La lecture est-elle encore une forme de résistance ? Discutez.",
-    "topic": "la lecture",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e19",
-    "prompt": "Le loisir est-il un droit ou un privilège ? Confrontez les deux réponses.",
-    "topic": "les loisirs",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e20",
-    "prompt": "Le bénévolat peut-il remplacer l'action publique sans la fragiliser ?",
-    "topic": "le bénévolat",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e21",
-    "prompt": "La vie associative est-elle un laboratoire de démocratie ou un substitut à l'État ?",
-    "topic": "la vie associative",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e22",
-    "prompt": "La famille est-elle une institution privée ou une affaire publique ?",
-    "topic": "la famille",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e23",
-    "prompt": "L'amitié peut-elle être une relation politique ? Analysez cette idée.",
-    "topic": "les amis",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e24",
-    "prompt": "Le logement est-il un droit ou un marché ? Défendez une position.",
-    "topic": "le logement",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e25",
-    "prompt": "La ville doit-elle être conçue pour les habitants ou pour les flux ?",
-    "topic": "la ville",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e26",
-    "prompt": "La campagne est-elle un refuge ou un espace oublié ? Discutez.",
-    "topic": "la campagne",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e27",
-    "prompt": "L'argent est-il un fait social ou une convention ?",
-    "topic": "l'argent",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e28",
-    "prompt": "Le travail est-il encore une source de reconnaissance ?",
-    "topic": "le travail",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e29",
-    "prompt": "Le chômage de masse résulte-t-il de mécanismes économiques ou de décisions politiques ?",
-    "topic": "le chômage",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e30",
-    "prompt": "La formation continue libère-t-elle ou adapte-t-elle les travailleurs ?",
-    "topic": "la formation",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 3 · Débat",
-    "task": "Test d'une interprétation",
-    "prep_seconds": 120,
-    "speak_seconds": 300,
-    "follow_ups": [
-      "Quelle position défendez-vous ?",
-      "Quel argument adverse concédez-vous ?",
-      "Comment déplacez-vous le débat ?"
-    ]
-  },
-  {
-    "id": "fr:speaking:c2e31",
-    "prompt": "L'école doit-elle transmettre un héritage ou préparer à l'avenir ?",
-    "topic": "l'école",
-    "level": "C2",
-    "curated": true,
-    "track": "exam",
-    "exam": "DALF C2",
-    "part": "Part 2 · Développement argumenté",
-    "task": "Discussion abstraite",
-    "prep_seconds": 3600,
-    "speak_seconds": 600,
-    "follow_ups": [
-      "Quelle thèse défendez-vous ?",
-      "Quelle objection est la plus forte ?",
-      "Comment y répondez-vous ?"
     ]
   },
   {
