@@ -510,7 +510,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Opinion and justification",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which abilities do exams measure well, and which ones do they miss?",
@@ -520,20 +520,20 @@
   },
   {
     "id": "en:speaking:c31",
-    "prompt": "Do you agree or disagree: it is better to work in a team than alone? Give reasons and examples.",
-    "topic": "teamwork",
+    "prompt": "You are taking part in an online interview for a university study about working in teams. Answer the first question in about 45 seconds: Do you prefer working in a team or on your own? Explain why.",
+    "topic": "working in teams",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Agree / disagree",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "What kind of task would you prefer to do alone rather than in a team, and why?",
-      "What example from your own experience shows the value of working in a team?",
-      "How would you answer someone who says teamwork slows decisions down?"
+      "Describe a time a team you were in worked especially well.",
+      "What do you do when a teammate does not do their share?",
+      "How has online collaboration changed teamwork for you?"
     ]
   },
   {
@@ -592,20 +592,20 @@
   },
   {
     "id": "en:speaking:c35",
-    "prompt": "How has remote work changed what people expect from a job? Support your answer with examples.",
-    "topic": "remote work",
+    "prompt": "You are taking part in an online interview for a university study about remote and hybrid work. Answer the first question in about 45 seconds: How has working or studying from home changed your daily routine?",
+    "topic": "remote and hybrid work",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 2 · Read–Listen–Speak",
-    "task": "Discussing a trend",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
+    "speak_seconds": 45,
     "follow_ups": [
-      "Which expectation about work has changed most because of remote work, and why?",
-      "What example shows a company handling remote work well?",
-      "How might remote work affect the relationship between new employees and their managers?"
+      "What do you gain from being in the same place as other people?",
+      "How do you separate work time from personal time at home?",
+      "Would you accept a job that is fully remote? Why, or why not?"
     ]
   },
   {
@@ -618,7 +618,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Argumentation",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which option would benefit more people in the town over the next ten years?",
@@ -672,7 +672,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Synthesis and position",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Does compulsory voting strengthen legitimacy or merely increase the number of uninformed ballots?",
@@ -690,7 +690,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Evaluating a claim",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which kinds of meaning does machine translation still fail to carry?",
@@ -1169,38 +1169,38 @@
   },
   {
     "id": "en:speaking:c54",
-    "prompt": "Explain the concept of planned obsolescence and give one example of a product designed to be replaced. Then say why this matters for consumers.",
-    "topic": "academic concept summary",
+    "prompt": "You are taking part in an online interview for a university study about buying and replacing products. Answer the first question in about 45 seconds: How often do you replace your phone or other electronic devices, and why?",
+    "topic": "buying and replacing products",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 3 · Read–Listen–Speak",
-    "task": "Academic concept summary",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
+    "speak_seconds": 45,
     "follow_ups": [
-      "Which product is the clearest example of planned obsolescence, and what makes it clear?",
-      "How does planned obsolescence affect the choices consumers make?",
-      "What could governments do to make products last longer without harming businesses?"
+      "Do you try to repair things before replacing them?",
+      "What would make you keep a product for longer?",
+      "Should companies be required to make products last longer? Explain."
     ]
   },
   {
     "id": "en:speaking:c55",
-    "prompt": "Describe two strategies cities can use to reduce traffic. Explain how each one works and which you think is more effective.",
-    "topic": "lecture summary",
+    "prompt": "You are taking part in an online interview for a university study about traffic and city life. Answer the first question in about 45 seconds: What is the biggest transport problem in the city or town you know best?",
+    "topic": "traffic and city life",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 4 · Listen–Speak",
-    "task": "Lecture summary",
-    "prep_seconds": 20,
-    "speak_seconds": 60,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
+    "speak_seconds": 45,
     "follow_ups": [
-      "Which of the two strategies would work faster, and which would work more fairly?",
-      "What evidence would a city need before choosing one strategy over the other?",
-      "How could the two strategies support each other instead of competing?"
+      "Which solution would reduce traffic fastest, in your view?",
+      "Would you give up your car, or your daily commute, if the alternatives were better?",
+      "Who should pay for improvements in public transport, and why?"
     ]
   },
   {
@@ -1624,7 +1624,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Structured argument",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which library services could not be replaced by a website, and why?",
@@ -1658,7 +1658,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Abstract discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "What kind of understanding does long-form journalism provide that short news cannot?",
@@ -1668,20 +1668,21 @@
   },
   {
     "id": "en:speaking:c74",
-    "prompt": "Some universities require students to study a subject outside their main field. Do you think this is a good policy? Explain why.",
+    "prompt": "You are taking part in an online interview for a university study about university education. Answer the first question in about 45 seconds: Should university students have to study some subjects outside their main field? What is your view?",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent response",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which outside subject would help most students in their main field, and why?",
-      "What problem could a university create by requiring too many outside subjects?",
-      "How would you explain the value of that policy to a student who wants to specialise immediately?"
-    ]
+      "Which outside subject has been most useful to you, or would be?",
+      "How should universities prepare students for jobs that do not exist yet?",
+      "What do you think a degree is mainly for today?"
+    ],
+    "topic": "university education"
   },
   {
     "id": "en:speaking:gx5",
@@ -1995,7 +1996,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Explaining causes and effects",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which kinds of shops are most at risk from online shopping, and why?",
@@ -2080,7 +2081,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Structured argument",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Where should the line fall between regulating recommendation systems and censoring speech?",
@@ -4774,7 +4775,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discuss a proposal",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Who would benefit most from free public transport, and who would pay for it?",
@@ -4846,7 +4847,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discuss volunteering",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "What motivates people to volunteer instead of being paid?",
@@ -4856,20 +4857,20 @@
   },
   {
     "id": "en:speaking:b2e8",
-    "prompt": "A company wants to test a four-day working week. What are the possible advantages and risks?",
-    "topic": "a four-day working week",
+    "prompt": "You are taking part in an online interview for a university study about the four-day working week. Answer the first question in about 45 seconds: A company is testing a four-day working week. What do you think are its main advantages?",
+    "topic": "the four-day working week",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Discuss a proposal",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which advantage of a four-day week would matter most to employees?",
-      "What risk would a company need to manage before trying it?",
-      "Would you prefer a four-day week with longer hours, or five shorter days?"
+      "What problems could a shorter week create for a company?",
+      "How would you use an extra free day each week?",
+      "Which jobs could not easily move to a four-day week?"
     ]
   },
   {
@@ -4900,7 +4901,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discuss tourism",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which kinds of tourism help a community most, and which cause the most damage?",
@@ -5342,7 +5343,7 @@
     "exam": "IELTS",
     "part": "Part 1 · Introduction and interview",
     "task": "Everyday questions",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "What attracts you?",
@@ -5461,7 +5462,7 @@
     "exam": "IELTS",
     "part": "Part 1 · Introduction and interview",
     "task": "Everyday questions",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "How did you become interested?",
@@ -5580,7 +5581,7 @@
     "exam": "IELTS",
     "part": "Part 1 · Introduction and interview",
     "task": "Everyday questions",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "What do you use the internet for every day?",
@@ -5699,7 +5700,7 @@
     "exam": "IELTS",
     "part": "Part 1 · Introduction and interview",
     "task": "Everyday questions",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which celebration do you remember?",
@@ -5818,7 +5819,7 @@
     "exam": "IELTS",
     "part": "Part 1 · Introduction and interview",
     "task": "Everyday questions",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "What was the event, and where was it?",
@@ -6497,7 +6498,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which local problems does tourism make worse, and which does it solve?",
@@ -6507,20 +6508,21 @@
   },
   {
     "id": "en:speaking:b2e18",
-    "prompt": "Discuss the role of social media in shaping young people's opinions.",
+    "prompt": "You are taking part in an online interview for a university study about social media and opinions. Answer the first question in about 45 seconds: How much do you think social media shapes what young people believe?",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which social media platform shapes opinions most in your country, and why?",
-      "How can young people tell reliable information from misleading posts?",
-      "What should schools teach about social media?"
-    ]
+      "Have you ever changed your mind because of something you saw online?",
+      "How can people check whether what they read online is reliable?",
+      "What responsibility do platforms have for the content they show?"
+    ],
+    "topic": "social media and opinions"
   },
   {
     "id": "en:speaking:b2e19",
@@ -6633,7 +6635,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which environmental cost of a product is hardest for customers to see?",
@@ -6643,20 +6645,21 @@
   },
   {
     "id": "en:speaking:b2e26",
-    "prompt": "Describe a cultural tradition that has changed in your lifetime. What has been gained and lost?",
+    "prompt": "You are taking part in an online interview for a university study about changing traditions. Answer the first question in about 45 seconds: Tell us about a tradition in your culture that has changed during your lifetime.",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which part of the tradition has stayed the same, and which has changed?",
-      "Who has benefited most from the change?",
-      "What would you want to keep for the next generation?"
-    ]
+      "Who decided that it should change?",
+      "What has been lost, and what has been gained?",
+      "Which tradition would you most like to keep for future generations?"
+    ],
+    "topic": "changing traditions"
   },
   {
     "id": "en:speaking:b2e27",
@@ -6769,7 +6772,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "What did each person contribute to the solution?",
@@ -6779,20 +6782,21 @@
   },
   {
     "id": "en:speaking:b2e34",
-    "prompt": "Discuss whether money can buy happiness. Give examples from your experience.",
+    "prompt": "You are taking part in an online interview for a university study about money and happiness. Answer the first question in about 45 seconds: Do you think money can make people happier? Why, or why not?",
     "level": "B2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "What is one thing money cannot make easier in daily life?",
-      "How does your answer change for people with very different incomes?",
-      "What would you spend extra money on if you had it tomorrow?"
-    ]
+      "What do you spend money on that really improves your life?",
+      "Have you ever bought something expensive and regretted it?",
+      "What matters more to you, a high salary or free time?"
+    ],
+    "topic": "money and happiness"
   },
   {
     "id": "en:speaking:b2g11",
@@ -7414,7 +7418,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which institution is least able to respond to rapid urbanisation, and why?",
@@ -7424,20 +7428,21 @@
   },
   {
     "id": "en:speaking:c1e5",
-    "prompt": "What are the main reasons companies invest in automation? Which reason do you think has the biggest effect on workers?",
+    "prompt": "You are taking part in an online interview for a university study about automation and work. Answer the first question in about 45 seconds: Why do you think companies are investing so heavily in automation?",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which factor behind automation is economic, and which is political?",
-      "Which workers are most exposed, and which are most protected?",
-      "What would a policy response look like if automation were treated as a distribution problem?"
-    ]
+      "Which kinds of jobs are most likely to change, and how?",
+      "What can workers do to stay valuable as technology develops?",
+      "Who should be responsible for retraining people whose jobs disappear?"
+    ],
+    "topic": "automation and work"
   },
   {
     "id": "en:speaking:c1e6",
@@ -7499,7 +7504,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which part of contemporary life is most shaped by mass media, and which least?",
@@ -7509,20 +7514,21 @@
   },
   {
     "id": "en:speaking:c1e10",
-    "prompt": "Is too much public attention and money given to cultural heritage? To what extent do you agree?",
+    "prompt": "You are taking part in an online interview for a university study about public money and culture. Answer the first question in about 45 seconds: Should governments spend public money to protect historic buildings and traditions? Explain your view.",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which claims about cultural heritage are genuinely important, and which are symbolic?",
-      "How should a society decide what heritage to preserve with public money?",
-      "What would be lost if heritage received less attention?"
-    ]
+      "Which heritage site or tradition near you matters most, and why?",
+      "How should limited funds be divided between heritage and other needs?",
+      "Is it acceptable to charge tourists more than residents for access?"
+    ],
+    "topic": "public money and culture"
   },
   {
     "id": "en:speaking:c1e11",
@@ -7584,7 +7590,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which social benefit of consumer culture is real, and which is manufactured?",
@@ -7594,20 +7600,21 @@
   },
   {
     "id": "en:speaking:c1e15",
-    "prompt": "What ethical questions does immigration raise for host countries? How should governments respond to them?",
+    "prompt": "You are taking part in an online interview for a university study about migration and society. Answer the first question in about 45 seconds: What do you think are the main benefits and difficulties that migration brings to a host country?",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which ethical question about immigration is hardest to answer, and why?",
-      "How should a society balance borders with obligations to people who arrive?",
-      "What would a fair immigration process look like if it were designed from scratch?"
-    ]
+      "How can newcomers be helped to feel part of a community?",
+      "What responsibilities do newcomers have toward their new country?",
+      "How has migration affected the place where you live?"
+    ],
+    "topic": "migration and society"
   },
   {
     "id": "en:speaking:c1e16",
@@ -7669,7 +7676,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which benefit of standardised testing is real, and which is a convenience for institutions?",
@@ -7679,20 +7686,21 @@
   },
   {
     "id": "en:speaking:c1e20",
-    "prompt": "Is workplace surveillance developing faster than the law can control it? Give examples.",
+    "prompt": "You are taking part in an online interview for a university study about privacy at work. Answer the first question in about 45 seconds: How comfortable are you with employers monitoring workers' computers or activity?",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which form of workplace surveillance is defensible, and which is not?",
-      "How does surveillance change trust between employers and staff?",
-      "What would a law on workplace monitoring need to include?"
-    ]
+      "Where would you draw the line between security and privacy?",
+      "Should employees always be told how they are monitored?",
+      "How might monitoring change the way people behave at work?"
+    ],
+    "topic": "privacy at work"
   },
   {
     "id": "en:speaking:c1e21",
@@ -7754,7 +7762,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which effect of youth unemployment on community life is most serious?",
@@ -7764,20 +7772,21 @@
   },
   {
     "id": "en:speaking:c1e25",
-    "prompt": "How are ageing populations changing the way societies organise work, care and family life? Support your view with examples.",
+    "prompt": "You are taking part in an online interview for a university study about ageing societies. Answer the first question in about 45 seconds: How is an ageing population changing life in your country or region?",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which aspect of contemporary life is least prepared for ageing populations?",
-      "How should work, care and housing change together?",
-      "What would a policy do if it treated older people as producers, not only dependants?"
-    ]
+      "Who should take responsibility for caring for older people?",
+      "How could workplaces adapt to people working into their seventies?",
+      "What can younger and older generations learn from each other?"
+    ],
+    "topic": "ageing societies"
   },
   {
     "id": "en:speaking:c1e26",
@@ -7839,7 +7848,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which factor behind platform economies most changes the balance of power between workers and platforms?",
@@ -7849,20 +7858,21 @@
   },
   {
     "id": "en:speaking:c1e30",
-    "prompt": "Critically assess the claim that public broadcasting is a force for social progress.",
+    "prompt": "You are taking part in an online interview for a university study about public service media. Answer the first question in about 45 seconds: Do you think public television and radio still matter in the age of streaming and social media?",
     "level": "C1",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which social benefit of public broadcasting is best evidenced?",
-      "How should public broadcasting be funded without becoming dependent on government?",
-      "What would a critic from a market tradition say, and how would you answer?"
-    ]
+      "What kind of programme do you think only public funding can support?",
+      "How can broadcasters stay independent from political pressure?",
+      "Where do you get news you trust, and why?"
+    ],
+    "topic": "public service media"
   },
   {
     "id": "en:speaking:c1e31",
@@ -7924,7 +7934,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which claim about freedom of expression is overstated, and which is underestimated?",
@@ -7934,7 +7944,7 @@
   },
   {
     "id": "en:speaking:c1g1",
-    "prompt": "What practical changes could make remote work fairer for employees and employers? Which one would you argue for first, and why?",
+    "prompt": "Remote and hybrid work has changed what employees expect from employers. Which change would make working life fairer for both sides? Argue for it and say what it would cost.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7943,14 +7953,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which practical response to remote work would help workers most?",
-      "Which response would employers resist, and why?",
-      "How would you test whether remote work improves productivity?"
+      "Which employee expectation do you think is unrealistic?",
+      "What would a manager lose or gain from your change?",
+      "How would you persuade a sceptical boss?"
     ]
   },
   {
     "id": "en:speaking:c1g2",
-    "prompt": "What are the main reasons social media companies design their platforms the way they do? Which reason is most often overlooked?",
+    "prompt": "Social media apps are designed to keep you scrolling. Which design features do you think work best on people, and which of them do we notice least?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7959,14 +7969,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which factor behind social media is most often overlooked?",
-      "How does that factor shape everyday attention?",
-      "What would a critic of your analysis say?"
+      "Which feature has caught you personally?",
+      "Who profits most when people stay longer?",
+      "What would a design that respects attention look like?"
     ]
   },
   {
     "id": "en:speaking:c1g3",
-    "prompt": "Describe how tourism has changed daily life in a place you know. What is easy to see, and what remains hidden from visitors?",
+    "prompt": "Think of a place you know that has been changed by tourism. What can a visitor see easily, and what do the people who live there experience that visitors miss?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7975,14 +7985,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is visible about tourism in your community?",
-      "What hidden costs does tourism create?",
-      "How could the community keep the benefits and reduce the costs?"
+      "Which locals gain and which lose?",
+      "What has become more expensive for residents?",
+      "How should visitors behave there?"
     ]
   },
   {
     "id": "en:speaking:c1g4",
-    "prompt": "Compare two approaches to managing urban growth: expanding the city outwards or building upwards. Which serves the public interest better, and why?",
+    "prompt": "Cities can grow outwards, with new suburbs, or upwards, with taller buildings. Compare the two for people who actually live there, and say which you would choose.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -7991,14 +8001,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which approach to urbanisation serves public health better?",
-      "What does your preferred approach imply for local government?",
-      "Which objection to your view is strongest?"
+      "Which option protects green space better?",
+      "How does each affect rent and commuting?",
+      "What would you want to see before deciding?"
     ]
   },
   {
     "id": "en:speaking:c1g5",
-    "prompt": "Some people say automation is managed badly today. What is the strongest argument against that view?",
+    "prompt": "Some people think the speed of automation at work is exaggerated and that most jobs are safe. What is the best argument against that view, and how persuasive do you find it?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8007,14 +8017,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What does 'handled badly' mean in the case of automation?",
-      "Which institution should take the lead in handling it?",
-      "What would a critic who trusts markets say?"
+      "Which job near you is most likely to change?",
+      "What evidence would settle the question?",
+      "Who should prepare workers for the change?"
     ]
   },
   {
     "id": "en:speaking:c1g6",
-    "prompt": "Tell the story of a decision someone made about their higher education. What shaped the outcome, and what did it reveal?",
+    "prompt": "Tell the story of someone you know who made a big decision about study, such as starting, changing or abandoning a course. What shaped the choice, and what did it show about them?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8023,14 +8033,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "Which factor mattered most in the outcome?",
-      "What did the story show about access to education?"
+      "What nearly stopped them?",
+      "Who influenced the decision most?",
+      "Would you have chosen the same?"
     ]
   },
   {
     "id": "en:speaking:c1g7",
-    "prompt": "You have to explain a new public health policy to a group of sceptical residents. What would you say, and how would you answer their concerns?",
+    "prompt": "You have to explain a new health measure, such as a vaccination drive or a ban on smoking in public spaces, to a group of doubtful neighbours. What would you say, and how would you answer their worries?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8039,14 +8049,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What would you say first to acknowledge their scepticism?",
-      "Which concern would be hardest to answer?",
-      "What evidence would you offer?"
+      "How would you show you understand their doubts?",
+      "Which objection would be hardest to answer?",
+      "What proof would you bring?"
     ]
   },
   {
     "id": "en:speaking:c1g8",
-    "prompt": "You are advising a regulator on how to improve advertising standards. What would you do first, and how would you measure success?",
+    "prompt": "You have been asked to improve how adverts are regulated online, especially those aimed at young people. What would you change first, and how would you know it worked?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8055,14 +8065,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is the first thing you would change about how advertising is handled?",
-      "Which group would benefit most from the change?",
-      "How would you measure whether it worked?"
+      "Who would object to your plan?",
+      "Which type of advert worries you most?",
+      "What would a successful result look like in a year?"
     ]
   },
   {
     "id": "en:speaking:c1g9",
-    "prompt": "What three questions would you ask a media analyst about the influence of mass media? Which answer would tell you most?",
+    "prompt": "You are interviewing a journalist about how the media shapes the way we see the world. Which three questions would you ask, and which answer would tell you the most?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8071,14 +8081,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which question about mass media reveals most about your priorities?",
-      "How has your trust in mass media changed?",
-      "What would a critic who distrusts regulation say?"
+      "What would you ask about advertising and money?",
+      "How would you test whether the answer is honest?",
+      "Which question might the journalist avoid?"
     ]
   },
   {
     "id": "en:speaking:c1g10",
-    "prompt": "Plan a campaign to raise awareness of cultural heritage in your area. What would you do first, and how would you know it worked?",
+    "prompt": "Plan a campaign to get people in your area interested in local history or heritage. What would you do first, and how would you tell whether it had worked?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8087,14 +8097,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What would the campaign ask people to do first?",
       "Which group would be hardest to reach?",
-      "How would you know the campaign had worked?"
+      "What would make it enjoyable rather than worthy?",
+      "What budget would you ask for?"
     ]
   },
   {
     "id": "en:speaking:c1g11",
-    "prompt": "Present the case for volunteering. What are your three strongest points, and what is the main risk?",
+    "prompt": "Make the case for volunteering to a busy adult who thinks they have no time. Give your three strongest points and the main risk of what you propose.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8103,14 +8113,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is your strongest argument for volunteering?",
-      "What is the main risk of relying on volunteers?",
-      "How should institutions support volunteers?"
+      "Which point would convince you personally?",
+      "What is the honest downside of volunteering?",
+      "How would you start small?"
     ]
   },
   {
     "id": "en:speaking:c1g12",
-    "prompt": "Identify three assumptions behind the idea of lifelong learning. Which one is most questionable, and why?",
+    "prompt": "The idea of lifelong learning rests on assumptions about time, money and motivation. Identify three and say which you find most questionable.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8119,14 +8129,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which assumption behind lifelong learning do you find most questionable?",
-      "Who benefits most from lifelong learning, and who is left out?",
-      "How would you answer someone who says learning is mainly for the young?"
+      "Who can afford to keep learning, and who cannot?",
+      "What have you learned recently outside a classroom?",
+      "How could employers make it realistic?"
     ]
   },
   {
     "id": "en:speaking:c1g13",
-    "prompt": "What practical steps could people take to protect their digital privacy? Which would you defend first, and why?",
+    "prompt": "People worry about digital privacy but rarely change their habits. What practical steps would actually work, and which would you push first?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8135,14 +8145,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which practical response to digital privacy would help most people?",
-      "Which response would companies resist, and why?",
-      "How would you measure whether privacy had improved?"
+      "Why do people ignore the advice?",
+      "Which app would you delete first?",
+      "How much convenience would you give up?"
     ]
   },
   {
     "id": "en:speaking:c1g14",
-    "prompt": "What are the main factors that drive consumer culture? Which one is most often overlooked, and why?",
+    "prompt": "Consumer culture encourages us to buy, upgrade and replace. Which forces keep it going, and which do people overlook?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8151,14 +8161,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which factor behind consumer culture is most often overlooked?",
-      "How does consumer culture shape what people value?",
-      "What would a critic who sees consumption as freedom say?"
+      "Which of your own purchases was an impulse?",
+      "What role do influencers play?",
+      "What would make you buy less?"
     ]
   },
   {
     "id": "en:speaking:c1g15",
-    "prompt": "Describe how immigration has changed daily life in a place you know. What is visible, and what is less obvious?",
+    "prompt": "Describe a neighbourhood you know that has been shaped by newcomers. What is easy to see, and what is less obvious unless you live there?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8167,14 +8177,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is visible about immigration in your community?",
-      "What hidden tensions does immigration create?",
-      "How could the community make integration easier?"
+      "Which place or tradition shows the change?",
+      "What difficulties are less talked about?",
+      "How have the locals responded?"
     ]
   },
   {
     "id": "en:speaking:c1g16",
-    "prompt": "Compare two approaches to expanding renewable energy: large national projects or small community schemes. Which serves the public interest better, and why?",
+    "prompt": "Compare two ways of expanding renewable energy: big national projects such as wind farms, or small local schemes such as community solar. Which serves the public better, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8183,14 +8193,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which approach to renewable energy serves the public interest better?",
-      "What does your preferred approach imply for energy costs?",
-      "Which objection to renewable energy policy is strongest?"
+      "Who decides where projects are built?",
+      "Which one is faster to deliver?",
+      "How would you handle local opposition?"
     ]
   },
   {
     "id": "en:speaking:c1g17",
-    "prompt": "Some people say public transport is managed badly today. What is the strongest counterargument?",
+    "prompt": "Some people say public transport in their city is hopeless and cannot be improved. What is the strongest argument against that view?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8199,14 +8209,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What does 'handled badly' mean in public transport?",
-      "Which group suffers most when public transport is poorly handled?",
-      "What would a critic who prefers private transport say?"
+      "What would make you leave the car at home?",
+      "Who is hurt most by poor service?",
+      "What example of success do you know?"
     ]
   },
   {
     "id": "en:speaking:c1g18",
-    "prompt": "Tell the story of a decision someone made about online education. What did they gain, and what did they give up?",
+    "prompt": "Tell the story of someone who switched to studying or training online. What did they gain, and what did they give up?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8215,14 +8225,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "Which factor shaped the online education decision most?",
-      "What did the story show about who benefits from online learning?"
+      "What did they miss about being in a room with others?",
+      "How did they stay motivated?",
+      "Would you advise a friend to study online?"
     ]
   },
   {
     "id": "en:speaking:c1g19",
-    "prompt": "You have to explain standardised testing to a group of sceptical parents. What would you say, and how would you answer their concerns?",
+    "prompt": "You have to explain to anxious parents why their children sit regular exams. What would you say, and how would you handle their concerns?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8231,14 +8241,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "How would you open your explanation of standardised testing?",
-      "Which criticism of standardised testing is strongest?",
-      "What assessment method would you propose instead?"
+      "What is the strongest argument for testing?",
+      "What would you admit is unfair about it?",
+      "What would you offer instead?"
     ]
   },
   {
     "id": "en:speaking:c1g20",
-    "prompt": "You are advising a company on how to make workplace monitoring fairer. What would you do first, and how would you measure success?",
+    "prompt": "A company wants to track how employees use their computers. You have been asked to advise on making it fair. What would you do first, and how would you judge success?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8247,14 +8257,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is the first thing you would change about workplace surveillance?",
-      "Which group would benefit most from surveillance reform?",
-      "How would you measure surveillance reform?"
+      "What would employees want to know?",
+      "Where would you stop the tracking, if anywhere?",
+      "What would a good policy include?"
     ]
   },
   {
     "id": "en:speaking:c1g21",
-    "prompt": "What three questions would you ask a fashion industry insider about fast fashion? Which answer would tell you most?",
+    "prompt": "You are talking to someone who works in the clothing industry. Which three questions would you ask about fast fashion, and which answer would tell you the most?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8263,14 +8273,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which question about fast fashion would tell you most about the industry?",
-      "How has fast fashion changed what people wear?",
-      "How would you answer someone who says consumers are responsible?"
+      "What would you ask about workers?",
+      "How would you check the answers?",
+      "Would you change your own shopping afterwards?"
     ]
   },
   {
     "id": "en:speaking:c1g22",
-    "prompt": "Plan a campaign to reduce food waste in your community. What would you do first, and how would you know it worked?",
+    "prompt": "Plan a campaign to cut food waste in your neighbourhood. What would you do first, and how would you know it had made a difference?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8279,14 +8289,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What would the campaign ask households to do first?",
-      "Which households would be hardest to reach about food waste?",
-      "How would you know food waste had fallen?"
+      "Who would you work with, such as shops or schools?",
+      "What is the most wasteful habit at home?",
+      "How would you keep people interested?"
     ]
   },
   {
     "id": "en:speaking:c1g23",
-    "prompt": "Present the case for more social housing. Start with the strongest objection and answer it.",
+    "prompt": "Make the case for building more social or affordable housing. Start with the strongest objection and answer it.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8295,14 +8305,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is your strongest argument for social housing?",
-      "What is the main risk of expanding it?",
-      "How should local government fund it?"
+      "Who would object, and why?",
+      "What would you build, and where?",
+      "How would you pay for it?"
     ]
   },
   {
     "id": "en:speaking:c1g24",
-    "prompt": "Identify three assumptions behind the debate about youth unemployment. Which one is most questionable, and why?",
+    "prompt": "People often talk about young adults struggling to find stable work. Identify three assumptions in that debate and say which is most questionable.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8311,14 +8321,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which assumption behind youth unemployment is most questionable?",
-      "Who benefits most from current employment policy, and who is left out?",
-      "What would a critic who blames young people say?"
+      "Which assumption comes from older generations?",
+      "What do you see among people you know?",
+      "What would help most?"
     ]
   },
   {
     "id": "en:speaking:c1g25",
-    "prompt": "What practical changes could help societies adapt to ageing populations? Which would you defend first, and why?",
+    "prompt": "As populations age, families and employers face new pressures. What practical changes could help, and which would you argue for first?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8327,14 +8337,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which practical response to ageing populations would help most?",
-      "Which response would younger workers resist, and why?",
-      "How would you measure whether the response worked?"
+      "Who looks after older relatives in your family?",
+      "How could workplaces change?",
+      "What would you want for yourself in old age?"
     ]
   },
   {
     "id": "en:speaking:c1g26",
-    "prompt": "What are the main factors behind climate policy decisions? Which one is most often overlooked, and why?",
+    "prompt": "Governments say they take climate change seriously but often act slowly. What lies behind that gap, and which reason do people overlook?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8343,14 +8353,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which factor behind climate policy is most often overlooked?",
-      "How does that factor affect public support?",
-      "What would a critic who prioritises growth say?"
+      "Which policy would you accept even if it cost you?",
+      "Who benefits from delay?",
+      "What would speed things up?"
     ]
   },
   {
     "id": "en:speaking:c1g27",
-    "prompt": "Describe how gene editing could affect daily life in the future. What is visible in the debate, and what is less obvious?",
+    "prompt": "Imagine that genetic testing could tell you about your health risks for life. What would you want to know, what would you rather not, and how might it change daily decisions?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8359,14 +8369,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is visible about gene editing in your community?",
-      "What hidden ethical questions does it raise?",
-      "How should the community decide what is acceptable?"
+      "Would you tell your family the results?",
+      "Who else should see the information?",
+      "How might insurers use it?"
     ]
   },
   {
     "id": "en:speaking:c1g28",
-    "prompt": "Compare two approaches to regulating artificial intelligence: strict rules or industry self-regulation. Which serves the public interest better, and why?",
+    "prompt": "Compare two ways of regulating AI tools: strict legal rules or letting companies police themselves. Which would better protect ordinary people, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8375,14 +8385,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which approach to AI serves the public interest better?",
-      "What does your preferred approach imply for workers?",
-      "Which objection to AI policy is strongest?"
+      "Who would enforce the rules?",
+      "What harm worries you most?",
+      "How would you deal with different countries' rules?"
     ]
   },
   {
     "id": "en:speaking:c1g29",
-    "prompt": "Some people say platform economies are handled badly today. What is the strongest counterargument?",
+    "prompt": "Many people feel that app-based services such as delivery and ride-hailing have been bad for workers. What is the best case in their defence?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8391,14 +8401,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What does 'handled badly' mean in platform economies?",
-      "Which group suffers most from poor handling?",
-      "What would a critic who sees platforms as efficient say?"
+      "Who benefits from the flexibility?",
+      "What protections would you add?",
+      "Do you use these services yourself?"
     ]
   },
   {
     "id": "en:speaking:c1g30",
-    "prompt": "Tell the story of a controversial decision at a public broadcaster. What shaped the outcome, and what did it reveal?",
+    "prompt": "Tell the story of a media story or programme that caused controversy. What shaped how people reacted, and what did it reveal about the audience?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8407,14 +8417,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What was the controversial decision, and who made it?",
-      "Which factor shaped the broadcasting decision most?",
-      "What did the story show about independence and funding?"
+      "Who was angry, and why?",
+      "What would you have done as editor?",
+      "What did you think at the time?"
     ]
   },
   {
     "id": "en:speaking:c1g31",
-    "prompt": "You have to explain the value of local journalism to a group of sceptical investors. What would you say, and how would you answer their concerns?",
+    "prompt": "You have to convince a doubtful businessperson that a local newspaper or news site is worth supporting. What would you say, and how would you answer their objections?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8423,14 +8433,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "How would you open your explanation of local journalism?",
-      "Which concern about local journalism is hardest to answer?",
-      "What would you propose to sustain it?"
+      "What does local news give a community?",
+      "What would they say about free online news?",
+      "What would persuade you to pay?"
     ]
   },
   {
     "id": "en:speaking:c1g32",
-    "prompt": "You are advising a council on how to allocate sports funding more fairly. What would you do first, and how would you measure success?",
+    "prompt": "You are advising a local council on how to share sports funding more fairly between clubs, schools and informal groups. What would you do first, and how would you measure success?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8439,14 +8449,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is the first thing you would change about sports funding?",
-      "Which group would benefit most from sports funding reform?",
-      "How would you measure sports funding reform?"
+      "Who is usually left out?",
+      "Which activity deserves more money?",
+      "How would you handle complaints?"
     ]
   },
   {
     "id": "en:speaking:c1g33",
-    "prompt": "What three questions would you ask a cultural funding expert? Which answer would tell you most?",
+    "prompt": "You are interviewing the manager of a theatre or gallery that depends on public money. Which three questions would you ask, and which answer would tell you the most?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8455,14 +8465,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which question about cultural funding would tell you most?",
-      "How should public money be divided between popular and experimental culture?",
-      "How would you answer someone who says culture should fund itself?"
+      "What would you ask about ticket prices?",
+      "How would you test the answer?",
+      "What would you ask about who attends?"
     ]
   },
   {
     "id": "en:speaking:c1g34",
-    "prompt": "Plan a campaign about freedom of expression. What would you do first, and how would you know it worked?",
+    "prompt": "Plan a campaign to encourage people to speak openly in discussions at work or online. What would you do first, and how would you tell whether it worked?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8471,14 +8481,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What would the expression campaign ask people to do first?",
-      "Which group would be hardest to reach about free expression?",
-      "How would you know the expression campaign had worked?"
+      "What stops people from speaking up now?",
+      "Who would need to lead by example?",
+      "What risks would you build in?"
     ]
   },
   {
     "id": "en:speaking:c1g35",
-    "prompt": "Present the case for stronger press regulation. What are your three strongest points, and what is the main risk?",
+    "prompt": "Make the case for stronger rules on how news is published online. Give your three best points and the main risk.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8487,14 +8497,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is your strongest argument for press regulation?",
-      "What is the main risk of regulating the press?",
-      "How should regulation protect both privacy and reporting?"
+      "Who should write the rules?",
+      "What would you worry about losing?",
+      "Which platform is hardest to regulate?"
     ]
   },
   {
     "id": "en:speaking:c1g36",
-    "prompt": "Identify three assumptions people make about data harvesting. Which one is most questionable, and why?",
+    "prompt": "People often say they have nothing to hide online. Identify three assumptions behind that idea and say which one is weakest.",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8503,14 +8513,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which assumption about data harvesting do you find most questionable?",
-      "Who benefits most from data harvesting, and who is left out?",
-      "How would you answer someone who says data sharing is harmless?"
+      "What would you hate to see public?",
+      "Who might use your data against you?",
+      "What did you share without thinking?"
     ]
   },
   {
     "id": "en:speaking:c1g37",
-    "prompt": "What practical changes could improve conditions for gig workers? Which would you defend first, and why?",
+    "prompt": "Delivery riders and freelance drivers work without many of the protections employees have. What practical changes would improve their conditions, and which would you push first?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8519,14 +8529,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which practical response to gig work would help workers most?",
-      "Which response would platforms resist, and why?",
-      "How would you measure whether gig work had improved?"
+      "Which change would cost customers most?",
+      "What would the companies say?",
+      "Would you pay more for fairer treatment?"
     ]
   },
   {
     "id": "en:speaking:c1g38",
-    "prompt": "What are the main arguments behind universal basic income? Which one is most often overlooked, and why?",
+    "prompt": "Some countries have tested paying people a basic income with no conditions. What are the strongest arguments for it, and which one is often overlooked?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8535,14 +8545,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which argument for universal basic income is most often overlooked?",
-      "How would it change the meaning of work?",
-      "How would you answer someone who says it is unaffordable?"
+      "Which argument would persuade a sceptic?",
+      "What would you do with such a payment?",
+      "What could go wrong with unconditional payments?"
     ]
   },
   {
     "id": "en:speaking:c1g39",
-    "prompt": "Describe how prison reform could affect daily life in a community. What is visible, and what is less obvious?",
+    "prompt": "Think of a community project that tries to help people rebuild their lives after difficulties, such as through training or support groups. How could it change daily life locally, and what would be less obvious?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8551,14 +8561,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is visible about prison reform in your community?",
-      "What hidden effects does prison have on families?",
-      "How could the community support people leaving prison?"
+      "Who might resist such a project?",
+      "How would you measure its success?",
+      "What would you want to see done differently?"
     ]
   },
   {
     "id": "en:speaking:c1g40",
-    "prompt": "Compare two approaches to civic education: separate lessons or whole-school practices. Which serves the public interest better, and why?",
+    "prompt": "Compare two ways of teaching young people about how society works: a separate subject or a whole-school approach. Which would work better, and why?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8567,14 +8577,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which approach to civic education serves the public interest better?",
-      "What does your preferred approach imply for schools?",
-      "Which objection to civic education is strongest?"
+      "What did your own school do?",
+      "Which topic matters most to teach?",
+      "How would you handle political disagreement in class?"
     ]
   },
   {
     "id": "en:speaking:c1g41",
-    "prompt": "Some people say heritage tourism is handled badly today. What is the strongest counterargument?",
+    "prompt": "Some say that tourists flocking to historic sites do more harm than good. What is the best argument against that view?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8583,14 +8593,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What does 'handled badly' mean in heritage tourism?",
-      "Which group suffers most from poorly handled heritage tourism?",
-      "What would a critic who sees tourism as a lifeline say?"
+      "How could tourists pay for upkeep?",
+      "What did you notice on your last trip?",
+      "Where would you limit visitors?"
     ]
   },
   {
     "id": "en:speaking:c1g42",
-    "prompt": "Tell the story of a decision a doctor or hospital made about prescribing antibiotics. What shaped the outcome, and what did it reveal?",
+    "prompt": "Tell the story of a time a doctor or a health service made a decision you did not agree with, or made one you were grateful for. What shaped it, and what did you learn?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8599,14 +8609,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "Which factor shaped the antibiotic decision most?",
-      "What did the story show about responsibility for antibiotic use?"
+      "What information was missing?",
+      "How did you feel at the time?",
+      "What would you ask differently now?"
     ]
   },
   {
     "id": "en:speaking:c1g43",
-    "prompt": "You have to explain the value of space exploration to a group of sceptical taxpayers. What would you say, and how would you answer their concerns?",
+    "prompt": "You have to explain to taxpayers why a country should spend money on space research when there are problems on Earth. What would you say, and how would you answer their doubts?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8615,14 +8625,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "How would you open your explanation of space exploration?",
-      "Which concern about space exploration is hardest to answer?",
-      "What would you say space exploration gives back?"
+      "What everyday benefits could you mention?",
+      "What would you admit is hard to justify?",
+      "Would you cut other budgets to pay for it?"
     ]
   },
   {
     "id": "en:speaking:c1g44",
-    "prompt": "You are advising a creative organisation on how to handle intellectual property more fairly. What would you do first, and how would you measure success?",
+    "prompt": "You are advising a small creative business on how to protect its work from being copied or used by AI tools without credit. What would you do first, and how would you tell it was working?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8631,14 +8641,14 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What is the first thing you would change about intellectual property?",
-      "Which group would benefit most from intellectual property reform?",
-      "How would you measure intellectual property reform?"
+      "What could they lose if they do nothing?",
+      "How would you balance sharing and protecting?",
+      "What would you tell the creators?"
     ]
   },
   {
     "id": "en:speaking:c1g45",
-    "prompt": "What three questions would you ask a doctor about remote healthcare? Which answer would tell you most?",
+    "prompt": "You are talking to a doctor who uses video appointments. Which three questions would you ask about remote healthcare, and which answer would tell you the most?",
     "level": "C1",
     "curated": true,
     "track": "general",
@@ -8647,9 +8657,9 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "Which question about remote healthcare reveals most about your priorities?",
-      "Who benefits most from remote healthcare, and who is left out?",
-      "What would a critic who prefers in-person care say?"
+      "What would you ask about safety?",
+      "Which patients might be left behind?",
+      "How would you check the doctor's view is balanced?"
     ]
   },
   {
@@ -8712,7 +8722,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which institution's loss of epistemic trust matters most, and why?",
@@ -8722,20 +8732,21 @@
   },
   {
     "id": "en:speaking:c2e5",
-    "prompt": "Does the debate about cultural appropriation reveal a deeper conflict about power and identity in contemporary society? Explain your view.",
+    "prompt": "You are taking part in an online interview for a university study about cultural borrowing. Answer the first question in about 45 seconds: Where does inspiration from another culture end and appropriation begin, in your opinion?",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which kind of cultural borrowing is harmful, and which is not?",
-      "How should intention and power imbalance be weighed against each other?",
-      "What would a critic who sees cultural exchange as mostly positive say?"
-    ]
+      "Who gets to decide what counts as respectful?",
+      "Can you think of an example that people disagree about?",
+      "How might commercial interests change the debate?"
+    ],
+    "topic": "cultural borrowing"
   },
   {
     "id": "en:speaking:c2e6",
@@ -8797,7 +8808,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which misunderstanding of universal basic services is most common?",
@@ -8807,20 +8818,21 @@
   },
   {
     "id": "en:speaking:c2e10",
-    "prompt": "What ethical and practical tensions does neurotechnology create? Which tension is hardest to resolve?",
+    "prompt": "You are taking part in an online interview for a university study about technology and the brain. Answer the first question in about 45 seconds: How do you feel about technologies that can read or influence brain activity?",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which ethical tension in neurotechnology is hardest to resolve, and why?",
-      "How should consent work when neural data can reveal more than the user intends?",
-      "What safeguard would be necessary before commercial use?"
-    ]
+      "Which uses would you welcome, and which would worry you?",
+      "Who should own the data that such devices collect?",
+      "How could the rules keep up with the technology?"
+    ],
+    "topic": "technology and the brain"
   },
   {
     "id": "en:speaking:c2e11",
@@ -8882,7 +8894,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which civic virtue is most necessary in a democracy, and why?",
@@ -8892,20 +8904,21 @@
   },
   {
     "id": "en:speaking:c2e15",
-    "prompt": "Is the meaning people find in work a personal responsibility or a collective obligation? Explain your view.",
+    "prompt": "You are taking part in an online interview for a university study about meaning in work. Answer the first question in about 45 seconds: Is finding meaning in your job mainly your own responsibility, or your employer's?",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which part of the meaning of work is personal, and which is collective?",
-      "How should society respond when paid work no longer provides meaning?",
-      "What would a critic who sees work mainly as a contract say?"
-    ]
+      "Has a job ever felt meaningful to you for reasons you did not expect?",
+      "What do organisations do that makes work feel pointless?",
+      "Is it realistic to expect everyone to find their work meaningful?"
+    ],
+    "topic": "meaning in work"
   },
   {
     "id": "en:speaking:c2e16",
@@ -8967,7 +8980,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which part of public policy would change most if care ethics shaped it?",
@@ -8977,20 +8990,21 @@
   },
   {
     "id": "en:speaking:c2e20",
-    "prompt": "How is the idea of public reason changing in contemporary politics, and which consequences matter most?",
+    "prompt": "You are taking part in an online interview for a university study about public debate. Answer the first question in about 45 seconds: Do you think people today still argue in good faith about political questions?",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which consequence of changing public reason deserves most attention, and why?",
-      "How should public institutions respond when citizens disagree on basic values?",
-      "What would a critic who rejects the ideal of public reason say?"
-    ]
+      "How have online platforms changed the way people disagree?",
+      "What would a healthier public conversation look like?",
+      "What can individuals do to improve it?"
+    ],
+    "topic": "public debate"
   },
   {
     "id": "en:speaking:c2e21",
@@ -9052,7 +9066,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which assumption about institutional trust is most fragile?",
@@ -9062,20 +9076,21 @@
   },
   {
     "id": "en:speaking:c2e25",
-    "prompt": "Are the limits of expertise widely misunderstood? What would a more accurate account of expert authority look like?",
+    "prompt": "You are taking part in an online interview for a university study about trust in experts. Answer the first question in about 45 seconds: How far should ordinary people trust expert advice, in your view?",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which misunderstanding of expertise is most dangerous?",
-      "What would a more accurate account of expertise require from experts and citizens?",
-      "What would a critic who distrusts experts say?"
-    ]
+      "When have experts turned out to be wrong, and what followed?",
+      "How can experts communicate uncertainty without losing trust?",
+      "What makes you decide whom to believe?"
+    ],
+    "topic": "trust in experts"
   },
   {
     "id": "en:speaking:c2e26",
@@ -9137,7 +9152,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which conflict in the tragedy of the commons goes deeper than resource scarcity?",
@@ -9147,20 +9162,21 @@
   },
   {
     "id": "en:speaking:c2e30",
-    "prompt": "What do identity and citizenship require of individuals and institutions? Are those demands reasonable?",
+    "prompt": "You are taking part in an online interview for a university study about belonging and citizenship. Answer the first question in about 45 seconds: What does it mean to belong to a country, beyond holding a passport?",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "What does citizenship demand of individuals that identity alone does not?",
-      "How should institutions recognise multiple identities without fragmenting citizenship?",
-      "What would a critic who prioritises national cohesion say?"
-    ]
+      "What do institutions owe people who feel they do not belong?",
+      "Can a person belong to more than one place at once?",
+      "How has your own sense of belonging changed over time?"
+    ],
+    "topic": "belonging and citizenship"
   },
   {
     "id": "en:speaking:c2e31",
@@ -9222,7 +9238,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which tension in the purpose of education is hardest to resolve, and why?",
@@ -9232,20 +9248,21 @@
   },
   {
     "id": "en:speaking:c2e35",
-    "prompt": "To what extent should the moral status of animals shape public policy? Answer the strongest objection to your view.",
+    "prompt": "You are taking part in an online interview for a university study about animals and ethics. Answer the first question in about 45 seconds: How much should the interests of animals influence laws and public policy?",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which part of the moral status of animals most justifies public policy?",
-      "How should policy balance animal welfare with human livelihoods?",
-      "How would you answer someone who says animal suffering matters less than human needs?"
-    ]
+      "Where would you draw the line between pets, farm animals and wild animals?",
+      "What would you say to someone who thinks this is a distraction from human problems?",
+      "Has your own behaviour changed because of these questions?"
+    ],
+    "topic": "animals and ethics"
   },
   {
     "id": "en:speaking:c2e36",
@@ -9307,7 +9324,7 @@
     "exam": "IELTS",
     "part": "Part 3 · Discussion",
     "task": "Discussion",
-    "prep_seconds": 5,
+    "prep_seconds": 0,
     "speak_seconds": 90,
     "follow_ups": [
       "Which part of the ethics of prediction is a personal responsibility, and which is collective?",
@@ -9317,20 +9334,21 @@
   },
   {
     "id": "en:speaking:c2e40",
-    "prompt": "Can the ownership of data be managed through better rules, or does it need a different model? Discuss.",
+    "prompt": "You are taking part in an online interview for a university study about who owns data. Answer the first question in about 45 seconds: Who do you think should own the data that people create when they use online services?",
     "level": "C2",
     "curated": true,
     "track": "exam",
     "exam": "TOEFL iBT",
-    "part": "Task 1 · Independent speaking",
-    "task": "Independent speaking",
-    "prep_seconds": 15,
+    "part": "Speaking · Take an Interview",
+    "task": "Interview",
+    "prep_seconds": 0,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which assumption about data ownership is most problematic?",
-      "How should data rights be allocated among users, platforms and the public?",
-      "How would you answer someone who says data cannot be owned like property?"
-    ]
+      "Should people be paid for their data, or is that the wrong idea?",
+      "How much do you actually know about what is collected about you?",
+      "What would better control over personal data look like in practice?"
+    ],
+    "topic": "who owns data"
   },
   {
     "id": "en:speaking:c2e41",
@@ -9351,7 +9369,7 @@
   },
   {
     "id": "en:speaking:c2g1",
-    "prompt": "Propose a reform that would make people more aware of the role of luck in success. Explain what it would change, what it would cost and who would resist it.",
+    "prompt": "Propose one small change in workplaces or schools that would make people more honest about the role of luck in success. What would it change, what would it cost, and who would resist it?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9360,14 +9378,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would the reform change?",
-      "What would it cost?",
-      "Who would resist it?"
+      "Which success of yours owes most to luck?",
+      "Who benefits from the story that success is earned?",
+      "How would you stop it from sounding like an excuse?"
     ]
   },
   {
     "id": "en:speaking:c2g2",
-    "prompt": "What assumptions about fairness and accountability lie behind algorithmic decision-making? Which assumption is most vulnerable?",
+    "prompt": "Banks, employers and landlords increasingly let algorithms screen people. What assumptions about fairness and accountability sit behind that, and which one is most vulnerable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9376,14 +9394,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which hidden assumption behind algorithmic governance is most vulnerable?",
-      "Who benefits from that assumption remaining unexamined?",
-      "What would a critic who trusts technical expertise say?"
+      "Who is accountable when an algorithm gets it wrong?",
+      "What would a person notice that the system cannot?",
+      "Would you accept being judged by one? Why?"
     ]
   },
   {
     "id": "en:speaking:c2g3",
-    "prompt": "Describe a moment when you noticed the attention economy at work in your own life. What did it reveal about how you make choices?",
+    "prompt": "Describe a moment when you noticed the attention economy at work in your own life. What did it reveal about how you really make choices?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9392,14 +9410,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What situation made the attention economy visible to you?",
-      "What did the situation show about their priorities?",
-      "What would a critic who sees attention as a private choice say?"
+      "What were you doing when you noticed?",
+      "Whose interest did the design serve?",
+      "What changed afterwards, if anything?"
     ]
   },
   {
     "id": "en:speaking:c2g4",
-    "prompt": "Compare two ways of rebuilding trust in experts: transparency and public participation. Which is more defensible, and why?",
+    "prompt": "After misleading or contradictory advice from experts, trust can collapse. Compare two ways of rebuilding it, openness about uncertainty and involving the public in decisions. Which is more defensible?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9408,14 +9426,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which response to declining epistemic trust is more defensible, and why?",
-      "What would make the other response work?",
-      "Which institution would resist your preferred response?"
+      "When did expert advice last disappoint you?",
+      "Which approach is easier to fake?",
+      "What would each cost in time and money?"
     ]
   },
   {
     "id": "en:speaking:c2g5",
-    "prompt": "Some people argue that cultural appropriation is mainly a matter of respect, not ownership. What is the strongest objection to that view?",
+    "prompt": "Many people say borrowing from other cultures in food, fashion or music is a question of respect rather than ownership. What is the strongest objection to that view?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9424,14 +9442,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Why can policy alone not resolve cultural appropriation?",
-      "What would a policy solution still need to do?",
-      "How would you answer someone who says law is the answer?"
+      "Where would you draw the line in cooking or music?",
+      "Who has the right to say when it is too far?",
+      "What about borrowing that the original community welcomes?"
     ]
   },
   {
     "id": "en:speaking:c2g6",
-    "prompt": "Tell the story of a conflict that was resolved through dialogue rather than punishment. What did it reveal about responsibility?",
+    "prompt": "Tell the story of a conflict, in a family, workplace or neighbourhood, that was settled through conversation rather than punishment. What did it reveal about responsibility?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9440,14 +9458,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What was the conflict, and who was involved?",
-      "What did the dialogue show about who accepted responsibility?",
-      "How would you answer someone who prefers punishment?"
+      "Who had to give something up?",
+      "What nearly derailed the talk?",
+      "Would punishment have worked better?"
     ]
   },
   {
     "id": "en:speaking:c2g7",
-    "prompt": "You are defending a controversial proposal on intergenerational fairness to a sceptical audience. What would you say, and how would you answer the strongest criticism?",
+    "prompt": "You are defending to a mixed-age audience a proposal that older homeowners should contribute more to housing for young people. What would you say, and how would you answer the strongest criticism?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9456,14 +9474,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your controversial position on intergenerational fairness?",
-      "Who bears the cost of your position, and who benefits?",
-      "What is the strongest criticism of it?"
+      "What would a retired homeowner say to you?",
+      "Which statistic would you use?",
+      "Where is your own argument least convincing?"
     ]
   },
   {
     "id": "en:speaking:c2g8",
-    "prompt": "You are asked to redesign the institutional rules around the right to be forgotten. What would you change first, and what would you refuse to compromise on?",
+    "prompt": "People sometimes ask for old articles or posts about them to be removed from the internet. If you had to set the rules, what would you change first and what would you refuse to compromise on?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9472,14 +9490,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would you change first?",
-      "What would you refuse to compromise on?",
-      "Why?"
+      "Who should decide what stays public?",
+      "What about public figures?",
+      "How would you protect the historical record?"
     ]
   },
   {
     "id": "en:speaking:c2g9",
-    "prompt": "Formulate three questions that would expose the assumptions behind universal basic services. Which question is the most destabilising?",
+    "prompt": "Free public services, such as transport or childcare, rest on assumptions about fairness and human behaviour. What three questions would expose them, and which is the most unsettling?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9488,14 +9506,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What assumptions do your questions target?",
-      "Which question is most destabilising?",
-      "What answer would surprise you?"
+      "Who pays and who gains most?",
+      "What does free do to how people value a service?",
+      "Which assumption would an economist challenge?"
     ]
   },
   {
     "id": "en:speaking:c2g10",
-    "prompt": "Plan a public inquiry into neurotechnology. What would you ask, and how would you avoid drawing premature conclusions?",
+    "prompt": "Plan a public inquiry into apps that track mood, sleep and stress. What would you ask, and how would you avoid reaching conclusions too early?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9504,14 +9522,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would you ask first about neurotechnology?",
-      "Which result would make you pause the inquiry?",
-      "Which ethical risk should the inquiry examine most closely?"
+      "Whom would you invite to give evidence?",
+      "What would you measure about harm and benefit?",
+      "What would make you stop and reconsider?"
     ]
   },
   {
     "id": "en:speaking:c2g11",
-    "prompt": "Make the strongest case for stricter regulation of synthetic media, then identify the point where your own argument becomes weakest.",
+    "prompt": "Make the strongest case for stricter rules on deepfakes and AI-generated media, then say where your own argument is weakest.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9520,14 +9538,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your strongest point?",
-      "Where does your argument become weakest?",
-      "How would you answer that weakness?"
+      "What harm have you seen or can you imagine?",
+      "Which freedom could the rules threaten?",
+      "Who would enforce them across borders?"
     ]
   },
   {
     "id": "en:speaking:c2g12",
-    "prompt": "Identify three assumptions behind the case for climate reparations. Which one would you challenge first, and why?",
+    "prompt": "Some argue that richer countries owe poorer ones for the damage of climate change. Identify three assumptions behind that case and say which you would challenge first.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9536,14 +9554,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which assumption behind climate reparations would you challenge first?",
-      "Who benefits from that assumption?",
-      "What would a critic who rejects climate reparations say?"
+      "Who counts as responsible, past or present?",
+      "What form could repayment take?",
+      "Which assumption would your opponents attack first?"
     ]
   },
   {
     "id": "en:speaking:c2g13",
-    "prompt": "Propose a reform that would reduce the power of platform monopolies. Explain what it would change, what it would cost and who would resist it.",
+    "prompt": "A few platforms control how small businesses, writers and sellers reach customers. Propose a reform that would reduce that power. What would it change, what would it cost, and who would resist?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9552,14 +9570,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would the reform change?",
-      "What would it cost?",
-      "Who would resist it?"
+      "Which small seller would benefit most?",
+      "How would the platforms respond?",
+      "What could go wrong for ordinary users?"
     ]
   },
   {
     "id": "en:speaking:c2g14",
-    "prompt": "What assumptions about citizenship lie behind the idea of civic virtue? Which assumption is most vulnerable?",
+    "prompt": "Good citizens are often expected to vote, volunteer and keep informed. What assumptions lie behind that ideal, and which is most vulnerable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9568,14 +9586,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which hidden assumption behind civic virtue is most vulnerable?",
-      "Who is left out by that assumption?",
-      "What would a critic who prioritises private choice over civic virtue say?"
+      "Who has time to be a model citizen?",
+      "Is it a duty or a choice?",
+      "What does your own habit look like?"
     ]
   },
   {
     "id": "en:speaking:c2g15",
-    "prompt": "Describe a workplace situation that revealed what work means to the people involved. What did it show?",
+    "prompt": "Describe a situation at work that revealed what the job really meant to the people involved, for better or worse. What did it show?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9584,14 +9602,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What situation made the meaning of work visible to you?",
-      "What did it reveal about how work is valued?",
-      "What would a critic who sees work as only a contract say?"
+      "Who surprised you in that moment?",
+      "What did the organisation say compared with what it did?",
+      "How did it change how you see your own work?"
     ]
   },
   {
     "id": "en:speaking:c2g16",
-    "prompt": "Compare two ways of strengthening deliberative democracy: citizens' assemblies and open online consultation. Which is more defensible, and why?",
+    "prompt": "Compare two ways of improving democratic decisions: randomly chosen citizens' assemblies and open online consultation. Which is more defensible, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9600,14 +9618,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which response to deliberative democracy is more defensible, and why?",
-      "What would make the rival deliberation model work?",
-      "Which group would resist your preferred response?"
+      "Who would be left out of each?",
+      "Which would you trust with a divisive issue?",
+      "How would you stop either from being ignored?"
     ]
   },
   {
     "id": "en:speaking:c2g17",
-    "prompt": "Some people argue that genetic privacy cannot be protected by policy alone. What is the strongest objection to that view?",
+    "prompt": "Home DNA tests are popular, yet the data may reach relatives, police or insurers. Some say policy alone can't protect genetic privacy. What is the strongest objection to that view?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9616,14 +9634,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Why can policy alone not resolve genetic privacy?",
-      "What would a genetic privacy policy still need to do?",
-      "How would you answer someone who says consent is enough?"
+      "Would you do a test yourself?",
+      "What if the results affect your relatives?",
+      "Which rule would you introduce first?"
     ]
   },
   {
     "id": "en:speaking:c2g18",
-    "prompt": "Tell the story of a decision to deploy an autonomous weapon system. What happened, and who was held responsible?",
+    "prompt": "Tell the story of an automated decision, such as a refused loan, a rejected application or a wrongly flagged account, that hurt someone. What happened, and who was held responsible?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9632,14 +9650,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What was the decision, and who made it?",
-      "What did it reveal about who is responsible in war?",
-      "How would you answer someone who says automation can reduce harm?"
+      "How long did it take to find a human?",
+      "Who should have stepped in?",
+      "What would have prevented it?"
     ]
   },
   {
     "id": "en:speaking:c2g19",
-    "prompt": "You are defending an ethics-of-care approach to public policy to a sceptical audience. What would you say, and how would you answer the strongest criticism?",
+    "prompt": "You are arguing that caring, paid and unpaid, should have a far bigger place in public policy. What would you say, and how would you answer the strongest criticism?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9648,14 +9666,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your controversial position on the ethics of care?",
-      "Who bears the cost of your care ethics position?",
-      "What is the strongest criticism of care ethics?"
+      "Who does most of the unpaid care you know of?",
+      "What would you cut or tax to fund care work?",
+      "Which objection worries you most?"
     ]
   },
   {
     "id": "en:speaking:c2g20",
-    "prompt": "You are asked to redesign the institutional rules around public reason in political debate. What would you change first, and what would you refuse to compromise on?",
+    "prompt": "You have to redesign the rules of a heated public forum, online or in a town hall, so disagreement stays productive. What would you change first, and what would you not compromise on?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9664,14 +9682,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would you change first?",
-      "What would you refuse to compromise on?",
-      "Why?"
+      "Who enforces the rules?",
+      "What behaviour would you ban outright?",
+      "How do you protect minority views?"
     ]
   },
   {
     "id": "en:speaking:c2g21",
-    "prompt": "Formulate three questions that would expose the assumptions behind the politics of memory. Which question is the most destabilising?",
+    "prompt": "You are interviewing a historian about how a town remembers a painful event. What three questions would expose the assumptions behind the way it is remembered, and which is the most uncomfortable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9680,14 +9698,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What assumptions do your questions target?",
-      "Which question is most destabilising?",
-      "What answer would surprise you?"
+      "Who decided what is on the plaque?",
+      "Whose story is missing?",
+      "How might the memory change in fifty years?"
     ]
   },
   {
     "id": "en:speaking:c2g22",
-    "prompt": "Plan a project to document an endangered language. What would you ask, and how would you avoid drawing premature conclusions?",
+    "prompt": "Plan a project to record a minority language spoken by an older generation. What would you ask, and how would you avoid imposing your own assumptions?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9696,14 +9714,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would you ask first about language extinction?",
-      "How would you avoid premature conclusions about language loss?",
-      "Which group's voice should the inquiry centre?"
+      "Who owns the recordings?",
+      "How would you involve young speakers?",
+      "What would success look like in ten years?"
     ]
   },
   {
     "id": "en:speaking:c2g23",
-    "prompt": "Make the strongest case for the public funding of art, then identify the point where your own argument becomes weakest.",
+    "prompt": "Make the strongest case for spending public money on art, then say where your own argument is weakest.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9712,14 +9730,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your strongest point?",
-      "Where does your argument become weakest?",
-      "How would you answer that weakness?"
+      "Which art experience mattered to you?",
+      "Who decides what gets funded?",
+      "What would you cut to pay for it?"
     ]
   },
   {
     "id": "en:speaking:c2g24",
-    "prompt": "Identify three assumptions behind the idea that institutional trust can be rebuilt. Which one would you challenge first, and why?",
+    "prompt": "People often say trust in institutions can be rebuilt. Identify three assumptions behind that idea and say which you would challenge first.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9728,14 +9746,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which assumption behind institutional trust would you challenge first?",
-      "Who benefits from the assumption behind institutional trust?",
-      "How would you answer someone who says trust is earned by performance?"
+      "What makes trust break quickly but mend slowly?",
+      "Who has to move first?",
+      "Which institution have you lost faith in?"
     ]
   },
   {
     "id": "en:speaking:c2g25",
-    "prompt": "Propose a reform that would help experts communicate uncertainty better. Explain what it would change, what it would cost and who would resist it.",
+    "prompt": "Weather forecasts, economic projections and medical advice all involve uncertainty, yet experts often sound more certain than they are. Propose a reform to improve this. What would it change, what would it cost, and who would resist?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9744,14 +9762,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would the reform change?",
-      "What would it cost?",
-      "Who would resist it?"
+      "Which forecast do you actually trust?",
+      "How could numbers replace vague words?",
+      "Who loses if experts admit doubt?"
     ]
   },
   {
     "id": "en:speaking:c2g26",
-    "prompt": "What assumptions about harm and liberty lie behind campus speech rules? Which assumption is most vulnerable?",
+    "prompt": "Rules about what people may say at work, in class or online rest on assumptions about harm and freedom. Which assumption is most vulnerable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9760,14 +9778,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which hidden assumption behind campus free speech is most vulnerable?",
-      "Who is left out by the campus speech assumption?",
-      "What would a critic who prioritises a safe campus say?"
+      "Where do you think a rule goes too far?",
+      "Where does it not go far enough?",
+      "Who should decide?"
     ]
   },
   {
     "id": "en:speaking:c2g27",
-    "prompt": "Describe a situation in which technology changed how people formed close relationships. What did it reveal?",
+    "prompt": "Describe a situation in which technology changed how people you know formed close relationships. What did it reveal?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9776,14 +9794,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What situation made the future of intimacy visible to you?",
-      "What did it reveal about how intimacy is changing?",
-      "How would you answer someone who says intimacy is private?"
+      "What is easier now, and what is harder?",
+      "What do people hide or show online?",
+      "Would you advise a friend to use it?"
     ]
   },
   {
     "id": "en:speaking:c2g28",
-    "prompt": "Compare two views of consumer power: consumers as rational choosers and consumers as manipulated targets. Which is more defensible, and why?",
+    "prompt": "Compare two views of consumer power: consumers as rational choosers, and consumers as targets of manipulation. Which is more defensible, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9792,14 +9810,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which response to consumer sovereignty is more defensible, and why?",
-      "What would make the rival consumer response work?",
-      "Which consumers would resist your preferred response?"
+      "When were you steered into a purchase?",
+      "What defence do shoppers have?",
+      "Which view do advertisers privately hold?"
     ]
   },
   {
     "id": "en:speaking:c2g29",
-    "prompt": "Some people argue that the tragedy of the commons is mainly a problem of governance, not human nature. What is the strongest objection to that view?",
+    "prompt": "It's often said shared resources, like a communal flat, a park or fishing waters, get ruined because of human nature. What is the strongest objection to the idea that it is about governance, not nature?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9808,14 +9826,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Why can policy alone not resolve the tragedy of the commons?",
-      "What would a commons policy still need to do?",
-      "How would you answer someone who says communities can self-govern?"
+      "Have you seen a shared space fall apart?",
+      "What rules saved one that survived?",
+      "When do rules fail?"
     ]
   },
   {
     "id": "en:speaking:c2g30",
-    "prompt": "How does a sense of identity shape what citizens owe one another? Use examples to explain your view.",
+    "prompt": "Do we owe more to people who share our background or to those who simply live next to us? Use examples to explain your view.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9824,14 +9842,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What example of identity and citizenship are you thinking of?",
-      "What did it reveal about belonging and duty?",
-      "How would you answer someone who prioritises shared citizenship?"
+      "Which of your obligations is hardest to justify?",
+      "Where does your identity pull you in two directions?",
+      "What would a fair rule look like?"
     ]
   },
   {
     "id": "en:speaking:c2g31",
-    "prompt": "You are defending a controversial position on the politics of nostalgia. What would you say, and how would you answer the strongest criticism?",
+    "prompt": "Nostalgia is everywhere in media and politics. Take a position on whether it is harmless comfort or a risk, and answer the strongest criticism.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9840,14 +9858,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your controversial position on the politics of nostalgia?",
-      "Who bears the cost of your nostalgia position?",
-      "What is the strongest criticism of nostalgia politics?"
+      "What are you nostalgic for?",
+      "Who sells nostalgia and why?",
+      "When does it become dangerous?"
     ]
   },
   {
     "id": "en:speaking:c2g32",
-    "prompt": "You are asked to redesign the institutional rules around ethical problems in storytelling. What would you change first, and what would you refuse to compromise on?",
+    "prompt": "A memoir writer or documentary maker wants to portray real people who have not agreed to it. If you set the rules, what would you change first and what would you refuse to compromise on?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9856,14 +9874,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would you change first?",
-      "What would you refuse to compromise on?",
-      "Why?"
+      "Who should have a say?",
+      "How would you protect vulnerable people?",
+      "What would be lost under strict rules?"
     ]
   },
   {
     "id": "en:speaking:c2g33",
-    "prompt": "Formulate three questions that would expose the assumptions behind digital sovereignty. Which question is the most destabilising?",
+    "prompt": "You are interviewing a technology lawyer about where your data is stored and who can reach it. What three questions would expose the assumptions behind national control of data, and which is the most unsettling?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9872,9 +9890,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What assumptions do your questions target?",
-      "Which question is most destabilising?",
-      "What answer would surprise you?"
+      "Who can see your messages?",
+      "What does it mean for small countries?",
+      "What would you ask about cloud companies?"
     ]
   },
   {
@@ -9888,14 +9906,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would you ask first about the purpose of education?",
-      "How would you avoid premature conclusions about education?",
-      "Whose voice should an education inquiry centre?"
+      "What did school teach you that wasn't on the timetable?",
+      "How would you measure curiosity?",
+      "What would parents object to?"
     ]
   },
   {
     "id": "en:speaking:c2g35",
-    "prompt": "Make the strongest case for giving animals stronger legal protection, then identify the point where your own argument becomes weakest.",
+    "prompt": "Make the strongest case for stronger legal protection for animals, then say where your own argument is weakest.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9904,14 +9922,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your strongest point?",
-      "Where does your argument become weakest?",
-      "How would you answer that weakness?"
+      "Which animals would you protect first?",
+      "How does it affect farmers or scientists?",
+      "What would you say to someone who finds it excessive?"
     ]
   },
   {
     "id": "en:speaking:c2g36",
-    "prompt": "Identify three assumptions behind the idea that attention is a scarce resource. Which one would you challenge first, and why?",
+    "prompt": "It is commonly said that attention is a scarce resource. Identify three assumptions behind that idea and say which you would challenge first.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9920,14 +9938,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which assumption behind the distribution of attention would you challenge first?",
-      "Who benefits from the assumption about attention?",
-      "How would you answer someone who says attention is a personal matter?"
+      "Is attention like money?",
+      "Who benefits from the idea?",
+      "When have you had attention to spare?"
     ]
   },
   {
     "id": "en:speaking:c2g37",
-    "prompt": "Propose a reform that would help people build stronger friendships in a digital age. Explain what it would change, what it would cost and who would resist it.",
+    "prompt": "Propose a reform that would help adults build and keep real friendships in a digital age. What would it change, what would it cost, and who would resist?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9936,14 +9954,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would the reform change?",
-      "What would it cost?",
-      "Who would resist it?"
+      "Where do adults meet people now?",
+      "What gets in the way for you?",
+      "What would you try this month?"
     ]
   },
   {
     "id": "en:speaking:c2g38",
-    "prompt": "What assumptions about objectivity and expertise lie behind the authority of science? Which assumption is most vulnerable?",
+    "prompt": "People say \"follow the science\". What assumptions about objectivity and expertise lie behind that authority, and which is most vulnerable?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9952,14 +9970,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which hidden assumption behind the authority of science is most vulnerable?",
-      "Who is left out by the assumption about scientific authority?",
-      "What would a critic who distrusts scientific authority say?"
+      "When did following the science get complicated?",
+      "Who decides which science counts?",
+      "What is the difference between science and scientists?"
     ]
   },
   {
     "id": "en:speaking:c2g39",
-    "prompt": "Describe a situation in which a prediction about the future shaped a decision unfairly. What did it reveal?",
+    "prompt": "Describe a situation in which a prediction, such as an exam grade or a risk score, shaped a decision about someone unfairly. What did it reveal?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9968,14 +9986,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What situation made the ethics of prediction visible to you?",
-      "What did it reveal about how predictions shape decisions?",
-      "How would you answer someone who says prediction is too unreliable?"
+      "Who made the prediction?",
+      "Could the person challenge it?",
+      "What would a fairer process look like?"
     ]
   },
   {
     "id": "en:speaking:c2g40",
-    "prompt": "Compare two models of data ownership: individual control and public trusteeship. Which is more defensible, and why?",
+    "prompt": "Compare two models of data ownership: each person controlling their own data, or a public body managing it on everyone's behalf. Which is more defensible, and why?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -9984,14 +10002,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Which response to the ownership of data is more defensible, and why?",
-      "What would make the rival data ownership response work?",
-      "Which companies would resist your preferred response?"
+      "Who would you trust to manage it?",
+      "What would you sell, if you could?",
+      "What would worry you in each model?"
     ]
   },
   {
     "id": "en:speaking:c2g41",
-    "prompt": "Some people argue that merit is mainly a social construct. What is the strongest objection to that view?",
+    "prompt": "Some argue that merit is mostly shaped by background and circumstance. What is the strongest objection to that view?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10000,14 +10018,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "Why can policy alone not resolve the meaning of merit?",
-      "What would a merit policy still need to do?",
-      "How would you answer someone who says merit is mostly inherited?"
+      "Whose success proves the point, in your view?",
+      "What would you reward instead?",
+      "How do you explain your own achievements?"
     ]
   },
   {
     "id": "en:speaking:c2g42",
-    "prompt": "What are the limits of empathy in public decision-making? Give an example of a decision where empathy was not enough.",
+    "prompt": "What are the limits of empathy in public decisions, such as allocating health funds? Give an example where empathy was not enough.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10016,14 +10034,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What was the decision, and why was empathy not enough?",
-      "What other values had to guide the decision?",
-      "How could the decision have been made better?"
+      "Who gets overlooked when we feel for one person?",
+      "What should replace empathy?",
+      "When has it misled you?"
     ]
   },
   {
     "id": "en:speaking:c2g43",
-    "prompt": "Defend a controversial position on the ethics of humour. State your case and answer the strongest criticism.",
+    "prompt": "Take a position on the ethics of humour: should some jokes be off limits? State your case and answer the strongest criticism.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10032,14 +10050,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What is your controversial position on the ethics of humour?",
-      "Who bears the cost of your humour position?",
-      "What is the strongest criticism of humour ethics?"
+      "What joke made you uncomfortable?",
+      "Who gets to decide?",
+      "Does context change anything?"
     ]
   },
   {
     "id": "en:speaking:c2g44",
-    "prompt": "You are asked to redesign the institutional rules around a contested memory. What would you change first, and what would you refuse to compromise on?",
+    "prompt": "A statue, street name or monument divides your town. If you had to redesign how such disputes are settled, what would you change first, and what would you refuse to compromise on?",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10048,14 +10066,14 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What would you change first?",
-      "What would you refuse to compromise on?",
-      "Why?"
+      "Who gets a vote?",
+      "Is moving it the same as erasing it?",
+      "What would you add instead of removing?"
     ]
   },
   {
     "id": "en:speaking:c2g45",
-    "prompt": "What assumptions lie behind the idea of progress? Pose three questions that test them, and say which is hardest to answer.",
+    "prompt": "What assumptions lie behind the idea of progress? Pose three questions that test them, and say which one is hardest to answer.",
     "level": "C2",
     "curated": true,
     "track": "general",
@@ -10064,9 +10082,9 @@
     "prep_seconds": 60,
     "speak_seconds": 240,
     "follow_ups": [
-      "What assumptions do your questions target?",
-      "Which question is most destabilising?",
-      "What answer would surprise you?"
+      "What has clearly improved in your lifetime?",
+      "What has quietly got worse?",
+      "Who defines progress?"
     ]
   }
 ]
