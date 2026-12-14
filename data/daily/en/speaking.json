@@ -202,7 +202,7 @@
   },
   {
     "id": "en:speaking:c13",
-    "prompt": "Introduce yourself: say your name, where you live, what you do, and one thing you enjoy.",
+    "prompt": "Introduce yourself to a new colleague or classmate. Say your name, your job or studies, and one thing you do after work.",
     "topic": "introductions",
     "level": "A1",
     "curated": true,
@@ -212,8 +212,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "How do you spell your name?",
-      "What do you usually do at the weekend?",
-      "What do you enjoy most about your work or studies?"
+      "What is your job or your course?",
+      "What do you do after work or class?"
     ],
     "activity": "interview"
   },
@@ -772,7 +772,7 @@
   },
   {
     "id": "en:speaking:g1",
-    "prompt": "Look around the room. Name five things. What colour are they?",
+    "prompt": "Look in your bag or pocket. Name five things you carry every day. Why do you need them?",
     "topic": "Look and name",
     "level": "A1",
     "curated": true,
@@ -782,9 +782,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which one is the biggest?",
-      "Is there anything in this room you do not like?",
-      "What is your favourite thing here?"
+      "Which one is the most important?",
+      "Which one is new?",
+      "What do you never forget?"
     ]
   },
   {
@@ -1010,7 +1010,7 @@
   },
   {
     "id": "en:speaking:c45",
-    "prompt": "Imagine a table with a cup, a book and a bag. What is on the table?",
+    "prompt": "Look at a table in your home. What is on it? Say where each thing is.",
     "topic": "say what an object is and where it is",
     "level": "A1",
     "curated": true,
@@ -1019,15 +1019,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "How many cups are on the table?",
-      "What colour is the bag?",
-      "Where is the book?"
+      "Is the table big or small?",
+      "What do you eat at this table?",
+      "Where do you put your keys?"
     ],
     "activity": "describe"
   },
   {
     "id": "en:speaking:c46",
-    "prompt": "Describe a room in your home. Who is in it? What are they doing?",
+    "prompt": "Describe the room where you eat. What furniture is there? What do you like about it?",
     "topic": "tell a simple story from pictures",
     "level": "A1",
     "curated": true,
@@ -1036,15 +1036,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What is in the room?",
-      "Is the room big or small?",
-      "What can you see from the window?"
+      "How many chairs are there?",
+      "What colour is the table?",
+      "Do you eat alone or with other people?"
     ],
     "activity": "describe"
   },
   {
     "id": "en:speaking:c47",
-    "prompt": "Here are four things: a bus, a bike, a train and a banana. Which one is different? Why?",
+    "prompt": "Here are four places: a bank, a bakery, a pharmacy and a park. Which one is different? Why?",
     "topic": "choose and explain",
     "level": "A1",
     "curated": true,
@@ -1053,9 +1053,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Is there another way to group them?",
-      "Which one do you use most?",
-      "Which of the four things is the strangest, and why?"
+      "Which place do you go to every week?",
+      "Which place is the busiest?",
+      "Which place do you like best?"
     ],
     "activity": "compare"
   },
@@ -1341,9 +1341,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which option is more practical for a short journey in bad weather, and why?",
-      "What would make the bicycle a realistic choice for more people in your area?",
-      "How do the two options affect your health and your daily schedule?"
+      "Which one costs less money?",
+      "Which one is faster when it rains?",
+      "Which one do you use at the weekend?"
     ]
   },
   {
@@ -1484,7 +1484,7 @@
   },
   {
     "id": "en:speaking:c63",
-    "prompt": "Imagine a family in a garden. Who is there? What are they doing?",
+    "prompt": "Imagine a family in a restaurant. Who is there? What are they doing?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1492,15 +1492,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Who is in the garden?",
-      "What are they doing?",
-      "What are the people in the garden wearing?"
+      "How many people are at the table?",
+      "What are they drinking?",
+      "Is the restaurant noisy?"
     ],
     "activity": "describe"
   },
   {
     "id": "en:speaking:c64",
-    "prompt": "Here are four things: a cat, a dog, a chair and a bird. Which one is different? Why?",
+    "prompt": "Here are four things: a phone, a laptop, a watch and a sandwich. Which one is different? Why?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1508,15 +1508,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Which animal do you like best?",
-      "Do you have a pet at home?",
-      "What do the four things have in common?"
+      "Which one do you use every day?",
+      "Which one is the newest?",
+      "What can you do with a phone?"
     ],
     "activity": "compare"
   },
   {
     "id": "en:speaking:c65",
-    "prompt": "Talk about your home. How many rooms are there?",
+    "prompt": "Talk about the people you live with, or say if you live alone. Do you like it?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1524,9 +1524,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Do you have your own room?",
-      "Which room is your favourite, and why?",
-      "What would you change about your home?"
+      "How many people live in your home?",
+      "Who cooks?",
+      "Who cleans?"
     ],
     "activity": "interview"
   },
@@ -2210,7 +2210,7 @@
   },
   {
     "id": "en:speaking:gx18",
-    "prompt": "You are at a café. What do you say to order a drink and something to eat?",
+    "prompt": "You are in a pharmacy. Say what is wrong and ask for medicine.",
     "topic": "role-play",
     "level": "A1",
     "curated": true,
@@ -2220,9 +2220,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Was the café busy?",
-      "How much does your order cost?",
-      "Did you leave a tip?"
+      "Say: I have a headache.",
+      "Ask how much it costs.",
+      "Say thank you and goodbye."
     ]
   },
   {
@@ -2244,7 +2244,7 @@
   },
   {
     "id": "en:speaking:gx20",
-    "prompt": "You are lost. What do you say to ask a person for directions to the train station?",
+    "prompt": "You are at a train station. Ask for a ticket to another city. Ask the price and the time of the train.",
     "topic": "role-play",
     "level": "A1",
     "curated": true,
@@ -2254,9 +2254,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Is the station far?",
-      "What do you say if you do not understand the directions?",
-      "What will you do if you get lost again?"
+      "Is it one way or return?",
+      "Which platform does the train leave from?",
+      "When is the next train?"
     ]
   },
   {
@@ -2322,9 +2322,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Why did you take the photo?",
-      "When did you take it?",
-      "Who would you show it to?"
+      "What colour are the buildings or the trees?",
+      "Is it noisy or quiet?",
+      "Do you like the view?"
     ]
   },
   {
@@ -2397,7 +2397,7 @@
   },
   {
     "id": "en:speaking:gx29",
-    "prompt": "Describe your favourite food. What is it? When do you eat it? Who cooks it?",
+    "prompt": "Talk about a dish from your country. What is in it? Do you like to cook it?",
     "topic": "describe",
     "level": "A1",
     "curated": true,
@@ -2408,8 +2408,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "What do you need to buy for it?",
-      "Where can you buy it?",
-      "Do you eat it at home or in a restaurant?"
+      "Who taught you to cook it?",
+      "Is it easy or difficult to make?"
     ]
   },
   {
@@ -2618,7 +2618,7 @@
   },
   {
     "id": "en:speaking:gx42",
-    "prompt": "Describe the weather today. What can you see? What are you wearing? What will you do later?",
+    "prompt": "Look at the weather forecast for tomorrow. What will the weather be? What will you do?",
     "topic": "describe",
     "level": "A1",
     "curated": true,
@@ -2628,9 +2628,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What is the temperature?",
-      "Do you like this weather?",
-      "What weather is best for you?"
+      "Will you take an umbrella?",
+      "What will you wear?",
+      "Do you like rain?"
     ]
   },
   {
@@ -2805,7 +2805,7 @@
   },
   {
     "id": "en:speaking:gx53",
-    "prompt": "Choose a place you want to visit. Where is it?",
+    "prompt": "You are planning a trip with a friend. Choose a day, a place and how you will travel.",
     "topic": "plan",
     "level": "A1",
     "curated": true,
@@ -2816,8 +2816,8 @@
     "speak_seconds": 45,
     "follow_ups": [
       "What time will you leave?",
-      "When will you go?",
-      "What will you take?"
+      "Will you take food?",
+      "How much will the tickets cost?"
     ]
   },
   {
@@ -2950,9 +2950,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What do you say first to ask for directions?",
-      "Is it near?",
-      "What will you do if you miss the bus?"
+      "How long does it take to walk?",
+      "Ask the person to repeat, please.",
+      "Say thank you politely."
     ],
     "activity": "role-play"
   },
@@ -2975,7 +2975,7 @@
   },
   {
     "id": "en:speaking:c92",
-    "prompt": "Talk about two cafés you know, or two cafés you can imagine. What is different?",
+    "prompt": "Compare two homes: a small flat in the centre and a big house far from the city. Which do you prefer?",
     "topic": "Find the differences",
     "level": "A1",
     "curated": true,
@@ -2984,15 +2984,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What can you drink in each café?",
-      "Which one is cheaper?",
-      "Which one is quieter?"
+      "Which home costs less?",
+      "Which one is quieter?",
+      "Where do you want to live?"
     ],
     "activity": "compare"
   },
   {
     "id": "en:speaking:c93",
-    "prompt": "You are at a restaurant. What do you say to order a drink and a meal?",
+    "prompt": "You are calling a restaurant. Book a table for two people and say the day and the time.",
     "topic": "Role-play",
     "level": "A1",
     "curated": true,
@@ -3001,9 +3001,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What is your favourite meal there?",
-      "Was the food good?",
-      "Who did you eat with?"
+      "Which day do you want the table?",
+      "Spell your name for the waiter.",
+      "Ask if they have vegetarian food."
     ],
     "activity": "role-play"
   },
@@ -3094,7 +3094,7 @@
   },
   {
     "id": "en:speaking:c99",
-    "prompt": "Describe your favourite place in your town. Where is it?",
+    "prompt": "Talk about a place you go every week. Where is it? Why do you go there?",
     "topic": "Personal questions",
     "level": "A1",
     "curated": true,
@@ -3103,15 +3103,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What is the place called?",
-      "When do you usually go?",
-      "What is near it?"
+      "Which day do you go?",
+      "Do you go alone or with a friend?",
+      "What do you do there?"
     ],
     "activity": "interview"
   },
   {
     "id": "en:speaking:c100",
-    "prompt": "Describe a street near your home. What can you see? Who is there?",
+    "prompt": "Describe a bus stop or a train station you use. What can you see? Who is there?",
     "topic": "Picture story",
     "level": "A1",
     "curated": true,
@@ -3120,15 +3120,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What is in the street?",
-      "What is the weather like?",
-      "What can you hear?"
+      "What time do you go there?",
+      "Is it busy in the morning?",
+      "How long do you wait?"
     ],
     "activity": "describe"
   },
   {
     "id": "en:speaking:c101",
-    "prompt": "Talk about your morning. What do you do first?",
+    "prompt": "Talk about your lunch. Where do you eat? What do you eat? Who do you eat with?",
     "topic": "Personal questions",
     "level": "A1",
     "curated": true,
@@ -3137,15 +3137,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What do you drink in the morning?",
-      "Do you have coffee or tea?",
-      "What do you take with you when you leave?"
+      "What time do you have lunch?",
+      "Do you bring food from home?",
+      "What do you drink at lunch?"
     ],
     "activity": "interview"
   },
   {
     "id": "en:speaking:c102",
-    "prompt": "Talk about your evening. What do you do after work? When do you sleep?",
+    "prompt": "Talk about your favourite day of the week. What do you do? Why do you like it?",
     "topic": "Personal questions",
     "level": "A1",
     "curated": true,
@@ -3154,9 +3154,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Do you cook in the evening?",
-      "Do you go out?",
-      "What time do you have dinner?"
+      "Is it a work day or a free day?",
+      "Who do you spend that day with?",
+      "What is your favourite meal that day?"
     ],
     "activity": "interview"
   },
@@ -3230,7 +3230,7 @@
   },
   {
     "id": "en:speaking:c107",
-    "prompt": "Talk about your plans for next weekend. What will you do?",
+    "prompt": "Talk about something you will do next week. Where? When? Who with?",
     "topic": "Personal questions",
     "level": "A1",
     "curated": true,
@@ -3239,15 +3239,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "Where will you go first?",
-      "Who will you spend the most time with?",
-      "What will you do on Sunday?"
+      "Which day will you do it?",
+      "Do you need to buy anything?",
+      "Are you excited?"
     ],
     "activity": "interview"
   },
   {
     "id": "en:speaking:c108",
-    "prompt": "Talk about your clothes. What do you wear at home and at work?",
+    "prompt": "Talk about what you wear for a special evening: a party, a dinner or a date.",
     "topic": "Personal questions",
     "level": "A1",
     "curated": true,
@@ -3256,15 +3256,15 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What do you wear to work or school?",
-      "Do you wear a uniform?",
-      "Where do you buy your clothes?"
+      "What colour do you wear?",
+      "Do you buy new clothes for it?",
+      "What shoes do you wear?"
     ],
     "activity": "interview"
   },
   {
     "id": "en:speaking:c109",
-    "prompt": "Talk about a shop near you. What does it sell?",
+    "prompt": "Talk about the last thing you bought, online or in a shop. What was it? How much was it?",
     "topic": "Personal questions",
     "level": "A1",
     "curated": true,
@@ -3273,9 +3273,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What is the shop's name?",
-      "What time does it open?",
-      "Who do you usually see there?"
+      "Which shop or website did you use?",
+      "Do you like it?",
+      "Was it cheap or expensive?"
     ],
     "activity": "interview"
   },
@@ -3298,7 +3298,7 @@
   },
   {
     "id": "en:speaking:c111",
-    "prompt": "Talk about a place you want to visit. Where is it?",
+    "prompt": "Talk about a city or country you want to visit. Why? What will you do there?",
     "topic": "Personal questions",
     "level": "A1",
     "curated": true,
@@ -3309,7 +3309,7 @@
     "follow_ups": [
       "Will you go alone?",
       "How will you travel?",
-      "What will you do first?"
+      "What food will you try?"
     ],
     "activity": "interview"
   },
@@ -3366,7 +3366,7 @@
   },
   {
     "id": "en:speaking:c115",
-    "prompt": "Talk about your study or work place. Where is it?",
+    "prompt": "Talk about your work day or your class. What do you do first? What do you like?",
     "topic": "Personal questions",
     "level": "A1",
     "curated": true,
@@ -3375,9 +3375,9 @@
     "prep_seconds": 15,
     "speak_seconds": 45,
     "follow_ups": [
-      "What time do you start?",
+      "What time do you finish?",
       "Who do you work or study with?",
-      "What do you do at lunchtime?"
+      "What is difficult?"
     ],
     "activity": "interview"
   },
