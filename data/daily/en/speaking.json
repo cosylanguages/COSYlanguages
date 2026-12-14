@@ -850,7 +850,7 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "What could go wrong, and how would you fix it?",
+      "Which food can your friend bring?",
       "Who will do which job?",
       "What will you wear to the celebration?"
     ]
@@ -867,9 +867,9 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "What is the first practical step you would take after realising the bag is missing?",
-      "Who would you contact, and what information would you give them?",
-      "What would you do differently on your next bus journey to prevent the same problem?"
+      "What is in the bag?",
+      "Which bus line were you on?",
+      "What do you say to the bus company?"
     ]
   },
   {
@@ -981,14 +981,14 @@
     "level": "B2",
     "curated": true,
     "track": "general",
-    "task": "Discuss school and free time",
+    "task": "Discuss free time",
     "activity": "discuss",
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
       "Which activity would you keep if you had to give one up?",
       "What would make your week easier?",
-      "Is free time or independent study more useful for learning?"
+      "What would you do with an extra free evening each week?"
     ]
   },
   {
@@ -1392,7 +1392,7 @@
     "prep_seconds": 60,
     "speak_seconds": 180,
     "follow_ups": [
-      "What would change your mind?",
+      "Which of the two arguments matters more to employers?",
       "How would you design a study to test it?",
       "Does the answer differ by job type?"
     ]
@@ -1450,7 +1450,7 @@
   },
   {
     "id": "en:speaking:g18",
-    "prompt": "Present a small change that would make your street or workplace better. What is it, who does it help, and what would it cost?",
+    "prompt": "Present a small change that would make your workplace or school better. What is it, who does it help, and what would it cost?",
     "level": "B2",
     "curated": true,
     "track": "general",
@@ -1460,7 +1460,7 @@
     "prep_seconds": 60,
     "speak_seconds": 120,
     "follow_ups": [
-      "What is the change, and who would it help most?",
+      "Who would support the change at first?",
       "What would it cost, and who should pay?",
       "How would you persuade people who oppose it?"
     ]
@@ -1747,7 +1747,7 @@
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "How do you usually plan your time?",
+      "What do you do while you wait for the bus?",
       "What do you do when you are late?",
       "What will you say to your friend when you arrive?"
     ]
@@ -1881,8 +1881,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What did you do?",
-      "Who was there?",
-      "What would you do differently?"
+      "Who came to your party?",
+      "What would you change next year?"
     ]
   },
   {
@@ -1949,8 +1949,8 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What does it sell?",
-      "Who do you go with?",
-      "What would you change?"
+      "Do you go alone or with someone?",
+      "What would make the shop better?"
     ]
   },
   {
@@ -4146,7 +4146,7 @@
     "follow_ups": [
       "What went well?",
       "What was difficult?",
-      "What would you do differently?"
+      "What would you say to a new team member?"
     ]
   },
   {
@@ -4162,7 +4162,7 @@
     "follow_ups": [
       "What was the first step you took?",
       "What was the result?",
-      "What did you learn?"
+      "What would you do the same way again?"
     ]
   },
   {
@@ -4258,7 +4258,7 @@
     "follow_ups": [
       "What can you see?",
       "What can you hear?",
-      "What would you change?"
+      "What is the best time of day on your street?"
     ]
   },
   {
@@ -4289,24 +4289,24 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What makes it good for meeting friends?",
-      "What would you change?",
-      "Who would you take there?"
+      "Is it expensive or cheap?",
+      "Which friend would you invite first?"
     ]
   },
   {
     "id": "en:speaking:gx81",
-    "prompt": "Compare travelling by bus and by bike in your town. Which is better?",
+    "prompt": "Compare travelling by train and by car for a weekend trip. Which is better?",
     "level": "A2",
     "curated": true,
     "track": "general",
     "activity": "compare",
-    "task": "Bus or bike",
+    "task": "Train or car",
     "prep_seconds": 30,
     "speak_seconds": 60,
     "follow_ups": [
-      "Which is cheaper?",
-      "Which is safer?",
-      "Which do you choose in rain?"
+      "Which is more comfortable?",
+      "Which is faster for a long trip?",
+      "Which do you choose with friends?"
     ]
   },
   {
@@ -4353,7 +4353,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Who ate it?",
-      "What went wrong?",
+      "What was the hardest part of cooking?",
       "Would you cook it again?"
     ]
   },
@@ -4370,7 +4370,7 @@
     "follow_ups": [
       "How did you feel?",
       "What did you do to get help?",
-      "How did it end?"
+      "Did you arrive on time?"
     ]
   },
   {
@@ -4385,7 +4385,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "What made it good?",
-      "Who was there?",
+      "Who did you meet that day?",
       "Would you change anything?"
     ]
   },
@@ -4497,7 +4497,7 @@
     "speak_seconds": 60,
     "follow_ups": [
       "Which three would you miss most?",
-      "Why?",
+      "Which things are easy to replace?",
       "What would you take with you?"
     ]
   },

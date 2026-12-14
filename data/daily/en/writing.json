@@ -1195,16 +1195,16 @@
     "task": "Three lines about today",
     "activity": "journal",
     "genre": "Journal",
-    "word_min": 15,
-    "word_max": 30,
-    "write_minutes": 8,
+    "word_min": 40,
+    "word_max": 60,
+    "write_minutes": 15,
     "checklist": [
       "Every sentence starts with a capital letter and ends with a full stop.",
       "You answered every part of the task.",
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "What did you do this morning?",
+      "What time did you get up today?",
       "What did you eat at lunch?",
       "How do you feel this evening?"
     ]
@@ -1319,9 +1319,9 @@
       "You started and finished the message politely."
     ],
     "follow_ups": [
-      "What is the first step?",
+      "Where does the reader start?",
       "Which landmark helps?",
-      "What warning do you give?"
+      "Which turn is difficult?"
     ]
   },
   {
