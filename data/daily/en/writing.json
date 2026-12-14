@@ -252,9 +252,9 @@
       "Check the spelling of everyday words."
     ],
     "follow_ups": [
-      "Which time would work best, and what should your friend bring?",
-      "What would you plan to do together, and why?",
-      "Which detail would your friend need first so they are not confused?"
+      "What time should your friend come?",
+      "What can your friend bring?",
+      "Where do you live?"
     ],
     "activity": "personal-message"
   },
@@ -1556,7 +1556,7 @@
   },
   {
     "id": "en:writing:wx41",
-    "prompt": "Answer five questions about you: your name, your town, your job or studies, your favourite drink and your favourite day.",
+    "prompt": "Write a short profile for a language-exchange app: your name, your town, two hobbies and the language you want to practise.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1566,9 +1566,9 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "Which answer is easiest?",
-      "Which answer needs more words?",
-      "What would you add about your town?"
+      "Which hobby do you like most?",
+      "Which language do you want to practise?",
+      "What can you teach other people?"
     ],
     "checklist": [
       "You answered all five questions.",
@@ -1579,7 +1579,7 @@
   },
   {
     "id": "en:writing:wx42",
-    "prompt": "Imagine a kitchen. Write four sentences: who is there, what they do, where the plates are.",
+    "prompt": "Imagine an office. Write four sentences: who is there, what they do and where the computers are.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1589,9 +1589,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "Who is cooking?",
-      "Which object on the table matters most in the scene?",
-      "What is missing from the kitchen?"
+      "How many people work there?",
+      "Is the office quiet?",
+      "Where do people have coffee?"
     ],
     "checklist": [
       "You wrote four complete sentences.",
@@ -1602,7 +1602,7 @@
   },
   {
     "id": "en:writing:wx43",
-    "prompt": "Write a message to a friend: you are late for dinner.",
+    "prompt": "Write a message to a friend to say thank you for a gift. Say what you like about it.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1612,9 +1612,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How late will you be?",
-      "What will you eat when you arrive?",
-      "What will you say when you arrive?"
+      "What was the gift?",
+      "When will you use it?",
+      "When will you see your friend?"
     ],
     "checklist": [
       "You said why you are late.",
@@ -1704,8 +1704,8 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How many plants do you have?",
-      "Where will you leave the key?",
+      "Who can look after your flat?",
+      "What is your phone number?",
       "When will you be back?"
     ],
     "checklist": [
@@ -1740,7 +1740,7 @@
   },
   {
     "id": "en:writing:wx49",
-    "prompt": "Write an invitation to a dinner at your home: day, time, address and what to bring.",
+    "prompt": "Write a message to invite a new neighbour for coffee. Say the day, the time and your flat number.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1750,9 +1750,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "What will you serve with the meal?",
-      "What will you buy at the shop?",
-      "How should they reply?"
+      "Which day is good for you?",
+      "What will you offer with the coffee?",
+      "How do you say hello to a neighbour?"
     ],
     "checklist": [
       "You gave the day and time.",
@@ -1786,7 +1786,7 @@
   },
   {
     "id": "en:writing:wx51",
-    "prompt": "Write the words for six things in a bathroom. Then use three of them in one sentence about your morning.",
+    "prompt": "Write the words for six things in your bag. Then write one sentence with three of them.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1797,8 +1797,8 @@
     "write_minutes": 8,
     "follow_ups": [
       "Which word is difficult to spell?",
-      "What do you use every day?",
-      "What is missing from your bathroom?"
+      "Which thing is the most useful?",
+      "What do you forget most often?"
     ],
     "checklist": [
       "You wrote six words.",
@@ -1809,7 +1809,7 @@
   },
   {
     "id": "en:writing:wx52",
-    "prompt": "Imagine a park on a sunny day. Write five sentences: what you can see, who is there and what people are doing.",
+    "prompt": "Imagine a supermarket on Saturday. Write five sentences: who is there, what people buy and what you can see.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1819,9 +1819,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "What is the weather like in the park?",
-      "Who is at the park?",
-      "What can you see?"
+      "Is the supermarket busy?",
+      "What is the cheapest thing?",
+      "How do people pay?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -1855,7 +1855,7 @@
   },
   {
     "id": "en:writing:wx54",
-    "prompt": "Write five sentences about your morning: what time you get up, what you eat, how you travel and what you do first.",
+    "prompt": "Write five sentences about your lunch break: where you go, what you eat, who you talk to and what time you go back.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1865,9 +1865,9 @@
     "word_max": 40,
     "write_minutes": 12,
     "follow_ups": [
-      "Are you busy in the morning?",
-      "What do you have with your breakfast?",
-      "What time do you leave home?"
+      "What time is your lunch break?",
+      "Do you eat alone?",
+      "What do you drink with your lunch?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -1878,7 +1878,7 @@
   },
   {
     "id": "en:writing:wx55",
-    "prompt": "Answer five questions: your favourite food, your favourite drink, your favourite colour, your favourite day and your favourite place.",
+    "prompt": "Write five sentences about what you like and do not like: food, music, weather, work and weekends.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1888,9 +1888,9 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "What do you do on your favourite day?",
-      "Where is your favourite place?",
-      "What food do you not like?"
+      "Which sentence was easiest?",
+      "What do you like most?",
+      "What do you not like at all?"
     ],
     "checklist": [
       "You answered all five questions.",
@@ -1924,7 +1924,7 @@
   },
   {
     "id": "en:writing:wx57",
-    "prompt": "Complete five sentences about your home: In my home there is ___. My favourite room is ___. Then write three more.",
+    "prompt": "Complete five sentences about your town: There is a ___ near my home. I go to the ___ by bus. Then write three more.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1934,9 +1934,9 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "Which room is busiest?",
-      "Which room do you use most?",
-      "What is outside your home?"
+      "Which place is your favourite?",
+      "Which place is far from your home?",
+      "What is missing in your town?"
     ],
     "checklist": [
       "You completed all five sentences.",
@@ -1947,7 +1947,7 @@
   },
   {
     "id": "en:writing:wx58",
-    "prompt": "Fill in a library card form: name, address, phone, email and favourite kind of book.",
+    "prompt": "Fill in a form for a language school: name, age, email, your level and the days you can come.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1957,9 +1957,9 @@
     "word_max": 25,
     "write_minutes": 8,
     "follow_ups": [
-      "How often do you read?",
-      "Who is your favourite writer?",
-      "What book would you recommend?"
+      "Which question on the form is difficult?",
+      "Which days can you come?",
+      "What is your level?"
     ],
     "checklist": [
       "You filled every line.",
@@ -1970,7 +1970,7 @@
   },
   {
     "id": "en:writing:wx59",
-    "prompt": "Write a note: you are going shopping. Say what you will buy and when you will be back.",
+    "prompt": "Write a note for your flatmate: you finished the milk. Say what you will buy and when you will be back.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -1980,9 +1980,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "What will you cook tonight?",
-      "Do you need any help?",
-      "What will you buy for yourself?"
+      "Which shop will you go to?",
+      "What else is finished in the kitchen?",
+      "When will you come back from the shop?"
     ],
     "checklist": [
       "You said where you are going.",
@@ -2016,7 +2016,7 @@
   },
   {
     "id": "en:writing:wx61",
-    "prompt": "Write an invitation to a birthday coffee: day, time, café and what to bring.",
+    "prompt": "Write a message to invite your team to lunch on Friday: the place, the time and how to book.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2026,9 +2026,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "How old is the person?",
-      "What time is the coffee?",
-      "What should they bring?"
+      "Where is the restaurant?",
+      "What time is the lunch?",
+      "How many people are coming?"
     ],
     "checklist": [
       "You gave the day and time.",
@@ -2039,7 +2039,7 @@
   },
   {
     "id": "en:writing:wx62",
-    "prompt": "Write five sentences about a person in your family: who they are, what they look like, what they do.",
+    "prompt": "Write five sentences about your boss or a teacher: name, job, what they look like and one thing you like.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2050,8 +2050,8 @@
     "write_minutes": 12,
     "follow_ups": [
       "How often do you see them?",
-      "What do they do at work?",
-      "What do you talk about?"
+      "What is their first name?",
+      "What do you like about them?"
     ],
     "checklist": [
       "You described the person.",
@@ -2062,7 +2062,7 @@
   },
   {
     "id": "en:writing:wx63",
-    "prompt": "List six things you can see in a bedroom. Then write a sentence using three of them.",
+    "prompt": "Write the names of six jobs. Then write one sentence about your job or a job you want.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2072,9 +2072,9 @@
     "word_max": 20,
     "write_minutes": 8,
     "follow_ups": [
-      "Which thing is most useful?",
-      "What colour is your bedroom?",
-      "What is under your bed?"
+      "Which job is the most interesting?",
+      "Which job is difficult to spell?",
+      "What job do your friends have?"
     ],
     "checklist": [
       "You wrote six words.",
@@ -2200,7 +2200,7 @@
   },
   {
     "id": "en:writing:wx69",
-    "prompt": "Complete five sentences about food: I like ___. I do not like ___. Then write three more.",
+    "prompt": "Complete five sentences about your phone: I use my phone to ___. I call ___. Then write three more.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2210,9 +2210,9 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "Which meal is healthiest?",
-      "Who cooks in your home?",
-      "What food do visitors like?"
+      "Who do you call most?",
+      "Which app do you use most?",
+      "When do you turn it off?"
     ],
     "checklist": [
       "You completed all five sentences.",
@@ -2246,7 +2246,7 @@
   },
   {
     "id": "en:writing:wx71",
-    "prompt": "Write a note to a colleague: you will be late for a meeting.",
+    "prompt": "Write a note to a colleague: you have a doctor's appointment tomorrow morning. Say when you will come to work.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2256,9 +2256,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "Who will start the meeting?",
-      "What should they discuss first?",
-      "How will you catch up?"
+      "What time is the appointment?",
+      "What time will you come to work?",
+      "Who can help with your work?"
     ],
     "checklist": [
       "You said why you are late.",
@@ -2315,7 +2315,7 @@
   },
   {
     "id": "en:writing:wx74",
-    "prompt": "Write five sentences about a neighbour: who they are, what they look like, what they do and how often you talk.",
+    "prompt": "Write five sentences about your ideal flatmate: what they do, what they are like and what they cook.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2325,9 +2325,9 @@
     "word_max": 40,
     "write_minutes": 12,
     "follow_ups": [
-      "How long have you known your neighbour?",
-      "Do you help each other?",
-      "What makes a good neighbour?"
+      "Is your ideal flatmate tidy?",
+      "What does your flatmate cook?",
+      "Would you like a quiet or a funny flatmate?"
     ],
     "checklist": [
       "You described the person.",
@@ -2384,7 +2384,7 @@
   },
   {
     "id": "en:writing:wx77",
-    "prompt": "Write a postcard from a mountain village: where you are, what you are doing, the weather and what you will do next.",
+    "prompt": "Write a short holiday message to a friend with a photo: where you are, what the weather is like and what you ate.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2394,9 +2394,9 @@
     "word_max": 35,
     "write_minutes": 10,
     "follow_ups": [
-      "Who is with you on the trip?",
-      "What did you visit yesterday?",
-      "What is the view like?"
+      "Which town or beach are you in?",
+      "What is in the photo?",
+      "What will you do tomorrow on holiday?"
     ],
     "checklist": [
       "You said where you are.",
@@ -2430,7 +2430,7 @@
   },
   {
     "id": "en:writing:wx79",
-    "prompt": "Answer five questions about your week: what you do on Monday, your favourite day, what you eat, what you do at the weekend and how you feel this week.",
+    "prompt": "Write about your best day of the week in five sentences. What do you do? Who are you with?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -2440,9 +2440,9 @@
     "word_max": 30,
     "write_minutes": 10,
     "follow_ups": [
-      "Why do you like that day?",
-      "What do you do on Sunday evening?",
-      "What will you do at the weekend?"
+      "Which day is it?",
+      "What is your favourite meal on that day?",
+      "What do you do after dinner on that day?"
     ],
     "checklist": [
       "You answered all five questions.",
@@ -3143,7 +3143,7 @@
   },
   {
     "id": "en:writing:gx31",
-    "prompt": "Write five sentences about an app you use. What does it do? What is good?",
+    "prompt": "Write five sentences about a website you use every week. What is it? What do you do there?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3154,9 +3154,9 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "What can you do with the app?",
-      "Is the app free?",
-      "Which feature do you like most?"
+      "What is the website called?",
+      "Which day do you use it?",
+      "Is it free or do you pay?"
     ],
     "checklist": [
       "You said what the app does.",
@@ -3166,7 +3166,7 @@
   },
   {
     "id": "en:writing:gx32",
-    "prompt": "Write five sentences about a book or film you like. What is it about?",
+    "prompt": "Write five sentences about a song you like. Who sings it? When do you listen to it? Why do you like it?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3177,9 +3177,9 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "Who gave you the book?",
-      "Was it easy to read?",
-      "Who should read it?"
+      "What is the song called?",
+      "Where do you listen to it?",
+      "Who do you share it with?"
     ],
     "checklist": [
       "You said what it is about.",
@@ -3419,7 +3419,7 @@
   },
   {
     "id": "en:writing:gx43",
-    "prompt": "Write five sentences about a person you know. Who are they? What do they do?",
+    "prompt": "Write five sentences about a famous person you like. Who are they? What do they do? Why do you like them?",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3430,9 +3430,9 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "What is their job?",
-      "What do they look like?",
-      "When do you see them?"
+      "Where are they from?",
+      "How old are they?",
+      "Which film, song or match do you like?"
     ],
     "checklist": [
       "You wrote five sentences.",
@@ -3442,7 +3442,7 @@
   },
   {
     "id": "en:writing:gx44",
-    "prompt": "Write a postcard from an imaginary island: where you are, what you can see and what you do.",
+    "prompt": "Write a short post for social media about your weekend. Write two sentences and one hashtag.",
     "level": "A1",
     "curated": true,
     "track": "general",
@@ -3453,9 +3453,9 @@
     "word_max": 45,
     "write_minutes": 12,
     "follow_ups": [
-      "Who are you writing to?",
-      "What is the weather like on the island?",
-      "What will you do next?"
+      "What did you do on Saturday?",
+      "Who spent the weekend with you?",
+      "Which hashtag will you use?"
     ],
     "checklist": [
       "You said where you are.",
