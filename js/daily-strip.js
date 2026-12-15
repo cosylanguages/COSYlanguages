@@ -218,7 +218,7 @@
 
     // Journaling belongs to this gateway, not to the exam/general writing bank.
     async function fetchJournalData(lang) {
-        const cacheKey = `cosy_journal_v13_${lang}`;
+        const cacheKey = `cosy_journal_v14_${lang}`;
         try {
             const cached = sessionStorage.getItem(cacheKey);
             if (cached) {
@@ -250,7 +250,7 @@
     // moment (weekday, month or season boundary, holiday). They are shown only
     // on the matching day, in place of the normal journal rotation.
     async function fetchJournalOccasions(lang) {
-        const cacheKey = `cosy_journal_occasions_v3_${lang}`;
+        const cacheKey = `cosy_journal_occasions_v4_${lang}`;
         try {
             const cached = sessionStorage.getItem(cacheKey);
             if (cached) {
