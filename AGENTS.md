@@ -910,14 +910,16 @@ over-long timers and short C2 writing cards.
 (`level: "all"`, `occasion`, `occasionLabel`, three follow-ups). Monday, Friday,
 Saturday, Sunday and the eight season boundaries have three variants each; the
 month/year boundaries, holidays and civic days have one. The Journal tab picks a
-variant by day of year, so a weekday or season does not repeat the same prompt
-every time. The set is Monday, Friday, Saturday and Sunday; beginning/end of month;
+variant by day of year, so a season does not repeat the same prompt
+every time. The scheduled set is beginning/end of month;
 beginning/end of year; beginning/end of spring, summer, autumn and winter;
 Halloween, Christmas, Valentine's Day, New Year's Eve, Easter, Mother's Day,
-Father's Day, Earth Day and International Women's Day. `js/journal-occasions.js`
+Father's Day, Earth Day and International Women's Day. The banks still hold Monday,
+Friday, Saturday and Sunday cards, but these are not scheduled: ordinary days show
+the learner's level card. `js/journal-occasions.js`
 owns the date rules and is loaded before `js/daily-strip.js`; it is in the service
 worker shell. Priority: movable/civic days, then holidays, then season boundaries,
-then month/year boundaries, then weekdays. Easter follows the Western calendar
+then month/year boundaries. Easter follows the Western calendar
 except `el`, `ru` and `ka` (Orthodox). Mother's Day is the second Sunday of May
 except `fr` (last Sunday of May), `es`/`pt` (first Sunday) and `ru` (last Sunday of
 November). Father's Day is the third Sunday of June except `it`/`es`/`pt` (19

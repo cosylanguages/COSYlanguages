@@ -3,7 +3,8 @@
  *
  * A date can match several occasions; the order below is the priority:
  * movable family and civic days, then fixed holidays, then season, month and
- * year boundaries, then the named weekdays. Mother's Day and Father's Day use
+ * year boundaries. Ordinary weekdays and weekends have no occasion, so the
+ * learner's level card shows. Mother's Day and Father's Day use
  * the date observed in each language's main market; Easter follows the Western
  * calendar except for Greek, Russian and Georgian, which use the Orthodox date.
  */
@@ -115,11 +116,7 @@
         { id: 'winter_start', test: (d) => d.getMonth() === 11 && d.getDate() <= 7 },
         { id: 'winter_end', test: (d) => d.getMonth() === 1 && d.getDate() >= 22 },
         { id: 'month_start', test: (d) => d.getDate() <= 3 },
-        { id: 'month_end', test: (d) => d.getDate() >= new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - 2 },
-        { id: 'monday', test: (d) => d.getDay() === 1 },
-        { id: 'friday', test: (d) => d.getDay() === 5 },
-        { id: 'saturday', test: (d) => d.getDay() === 6 },
-        { id: 'sunday', test: (d) => d.getDay() === 0 }
+        { id: 'month_end', test: (d) => d.getDate() >= new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate() - 2 }
     ];
 
     function occasionForDate(date = new Date(), lang = 'en') {

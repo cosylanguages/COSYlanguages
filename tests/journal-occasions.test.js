@@ -73,10 +73,10 @@ test('the movable and civic dates resolve for each language', () => {
         ['2026-02-24', 'en', 'winter_end'],
         ['2026-04-02', 'en', 'month_start'],
         ['2026-04-29', 'en', 'month_end'],
-        ['2026-04-06', 'en', 'monday'],
-        ['2026-04-10', 'en', 'friday'],
-        ['2026-04-11', 'en', 'saturday'],
-        ['2026-04-12', 'en', 'sunday'],
+        ['2026-04-06', 'en', ''],
+        ['2026-04-10', 'en', ''],
+        ['2026-04-11', 'en', ''],
+        ['2026-04-12', 'en', ''],
         ['2026-04-05', 'en', 'easter'],
         ['2026-04-12', 'ru', 'easter'],
         ['2026-04-12', 'el', 'easter'],
@@ -106,7 +106,8 @@ test('the strip loads the occasion module and bank', () => {
     assert.match(strip, /journal-occasions\.json/);
     assert.match(strip, /COSY_JOURNAL_OCCASIONS/);
     const module = fs.readFileSync(path.join(ROOT, 'js', 'journal-occasions.js'), 'utf8');
-    for (const occasion of OCCASIONS) {
+    // Weekday cards stay in the banks but are no longer scheduled.
+    for (const occasion of OCCASIONS.filter((id) => !['monday', 'friday', 'saturday', 'sunday'].includes(id))) {
         assert.ok(module.includes(`'${occasion}'`), `journal-occasions.js: missing ${occasion} rule`);
     }
     const shell = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
