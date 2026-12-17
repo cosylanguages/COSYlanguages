@@ -926,7 +926,7 @@ November). Father's Day is the third Sunday of June except `it`/`es`/`pt` (19
 March), `de` (Ascension) and `ru` (third Sunday of October). Seasons are
 meteorological and Northern Hemisphere; "beginning" is the first seven days and
 "end" the last seven. The base bank stays 50 cards per level; the occasion bank is
-separate. Bump `cosy_journal_v14_<lang>` when the base bank changes and
+separate. Bump `cosy_journal_v15_<lang>` when the base bank changes and
 `cosy_journal_occasions_v4_<lang>` when the occasion bank changes. Tests:
 `tests/journal-occasions.test.js`.
 

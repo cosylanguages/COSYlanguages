@@ -218,7 +218,7 @@
 
     // Journaling belongs to this gateway, not to the exam/general writing bank.
     async function fetchJournalData(lang) {
-        const cacheKey = `cosy_journal_v14_${lang}`;
+        const cacheKey = `cosy_journal_v15_${lang}`;
         try {
             const cached = sessionStorage.getItem(cacheKey);
             if (cached) {
