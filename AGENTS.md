@@ -930,11 +930,11 @@ separate. Bump `cosy_journal_v14_<lang>` when the base bank changes and
 `cosy_journal_occasions_v4_<lang>` when the occasion bank changes. Tests:
 `tests/journal-occasions.test.js`.
 
-The English, French and Russian journals (300 cards each) and their occasion banks are
-hand-written with card-specific follow-ups.
+The English, French and Russian journals (300 cards each) and their occasion banks, and the
+Spanish journal (300 cards), are hand-written with card-specific follow-ups.
 `scripts/build-journal-writing.js` skips hand-written languages (`HAND_WRITTEN`), and
 `scripts/repair-daily-templates.py` must not be run on these journals. The French journal
-uses first-person diary openings (as does the Russian one, "Дорогой дневник, …"); the English one uses second-person voice.
+uses first-person diary openings (as do the Russian one, "Дорогой дневник, …", and the Spanish one, "Querido diario, …"); the English one uses second-person voice.
 
 ## Band guide file (localized control labels, `data/daily/<lang>/band-guide.json`)
 

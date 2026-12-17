@@ -4,14 +4,14 @@
     "occasion": "monday",
     "occasionLabel": "lunes",
     "level": "all",
-    "prompt": "Querido diario, hoy es lunes. ¿Qué quiero de esta semana?",
+    "prompt": "Querido diario, hoy es lunes. ¿En qué estado empiezo la semana?",
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué le diría a un amigo sobre esto?"
+      "¿Qué me espera?",
+      "¿Qué podría hacer más agradable este lunes?",
+      "Si la semana sale bien, ¿qué habrá pasado?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -19,9 +19,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -29,14 +29,14 @@
     "occasion": "monday",
     "occasionLabel": "lunes",
     "level": "all",
-    "prompt": "Querido diario, hoy es lunes. ¿Qué quiero de esta semana? ¿Qué le diría a un amigo?",
+    "prompt": "Querido diario, hoy es lunes. ¿Qué es lo único que quiero lograr de verdad esta semana?",
     "follow_ups": [
-      "¿Qué le diría a un amigo sobre esto?",
-      "¿Qué ha cambiado en cómo lo veo?",
-      "¿Qué me sorprendió?"
+      "¿Por qué eso?",
+      "¿Cuál es el primer paso pequeño?",
+      "¿Qué puedo dejar de lado?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -44,9 +44,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -54,14 +54,14 @@
     "occasion": "monday",
     "occasionLabel": "lunes",
     "level": "all",
-    "prompt": "Querido diario, hoy es lunes. ¿Qué quiero de esta semana? ¿Qué quiero llevarme mañana?",
+    "prompt": "Querido diario, hoy es lunes. ¿Qué temo de esta semana y qué espero con ilusión?",
     "follow_ups": [
-      "¿Qué me sorprendió?",
-      "¿Qué quiero probar después?",
-      "¿Con quién podría hablar de esto?"
+      "¿Es realista mi temor?",
+      "¿Quién puede ayudarme?",
+      "¿Qué momento me voy a reservar?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -69,9 +69,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -79,14 +79,14 @@
     "occasion": "friday",
     "occasionLabel": "viernes",
     "level": "all",
-    "prompt": "Querido diario, hoy es viernes. ¿Qué fue bien esta semana, y qué quiero dejar atrás?",
+    "prompt": "Querido diario, hoy es viernes. La semana termina: ¿qué conseguí?",
     "follow_ups": [
-      "¿Qué quiero probar después?",
-      "¿Con quién podría hablar de esto?",
-      "¿Qué quiero cambiar la próxima vez?"
+      "¿Qué fue difícil?",
+      "¿Quién hizo mejor mi semana?",
+      "¿Cómo voy a celebrar el final de la semana?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -94,9 +94,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -104,14 +104,14 @@
     "occasion": "friday",
     "occasionLabel": "viernes",
     "level": "all",
-    "prompt": "Querido diario, hoy es viernes. ¿Qué fue bien esta semana, y qué quiero dejar atrás? ¿Qué quiero cambiar la próxima vez?",
+    "prompt": "Querido diario, hoy es viernes. ¿Qué no quiero llevarme al fin de semana?",
     "follow_ups": [
-      "¿Qué quiero cambiar la próxima vez?",
-      "¿Cuál es la parte más importante para mí?",
-      "¿Qué quiero guardar de esto?"
+      "¿Por qué me da vueltas en la cabeza?",
+      "¿Puedo resolverlo hoy?",
+      "¿Qué me ayuda a pensar en otra cosa?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -119,9 +119,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -129,14 +129,14 @@
     "occasion": "friday",
     "occasionLabel": "viernes",
     "level": "all",
-    "prompt": "Querido diario, hoy es viernes. ¿Qué fue bien esta semana, y qué quiero dejar atrás? ¿Cuál es la parte más importante para mí?",
+    "prompt": "Querido diario, hoy es viernes por la noche, o casi. ¿Qué me apetece de verdad?",
     "follow_ups": [
-      "¿Qué quiero guardar de esto?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Salir o quedarme en casa?",
+      "¿Con quién?",
+      "¿Qué he planeado y me gusta?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -144,9 +144,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -154,14 +154,14 @@
     "occasion": "saturday",
     "occasionLabel": "sábado",
     "level": "all",
-    "prompt": "Querido diario, hoy es sábado. ¿Qué hice hoy, y cómo me siento?",
+    "prompt": "Querido diario, hoy es sábado. ¿Cómo es mi mañana?",
     "follow_ups": [
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?"
+      "¿Qué hago más despacio que entre semana?",
+      "¿Qué tengo que hacer?",
+      "¿Qué elijo hacer?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -169,9 +169,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -179,14 +179,14 @@
     "occasion": "saturday",
     "occasionLabel": "sábado",
     "level": "all",
-    "prompt": "Querido diario, hoy es sábado. ¿Qué hice hoy, y cómo me siento? ¿Qué detalle quiero recordar?",
+    "prompt": "Querido diario, hoy es sábado. ¿Qué hago hoy solo por placer?",
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué haría de otra manera?",
-      "¿Qué detalle quiero recordar?"
+      "¿Desde cuándo me gusta?",
+      "¿Con quién lo comparto?",
+      "¿Me dedico suficiente tiempo?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -194,9 +194,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -204,14 +204,14 @@
     "occasion": "saturday",
     "occasionLabel": "sábado",
     "level": "all",
-    "prompt": "Querido diario, hoy es sábado. ¿Qué hice hoy, y cómo me siento? ¿Cómo se conecta con mi semana?",
+    "prompt": "Querido diario, hoy es sábado. Compras, limpieza, salidas: ¿cómo va el día?",
     "follow_ups": [
-      "¿Qué detalle quiero recordar?",
-      "¿Cómo se conecta con mi semana?",
-      "¿Qué quiero soltar?"
+      "¿Qué me gusta de este día?",
+      "¿Qué me aburre?",
+      "¿Qué querría hacer otro sábado?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -219,9 +219,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -229,14 +229,14 @@
     "occasion": "sunday",
     "occasionLabel": "domingo",
     "level": "all",
-    "prompt": "Querido diario, hoy es domingo. ¿Qué espero con ganas la próxima semana?",
+    "prompt": "Querido diario, hoy es domingo. ¿Es un día tranquilo, alegre o un poco triste?",
     "follow_ups": [
-      "¿Cómo se conecta con mi semana?",
-      "¿Qué quiero soltar?",
-      "¿Qué me hizo sonreír?"
+      "¿Qué como hoy?",
+      "¿Qué me descansa?",
+      "¿Cómo vivo el domingo por la noche?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -244,9 +244,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -254,14 +254,14 @@
     "occasion": "sunday",
     "occasionLabel": "domingo",
     "level": "all",
-    "prompt": "Querido diario, hoy es domingo. ¿Qué espero con ganas la próxima semana? ¿Qué estoy aprendiendo sobre mí?",
+    "prompt": "Querido diario, hoy es domingo. ¿Qué me gustaría preparar para facilitarme la semana?",
     "follow_ups": [
-      "¿Qué me hizo sonreír?",
-      "¿Qué le diría a alguien que siente lo mismo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Qué me estresa por la mañana?",
+      "¿Qué puedo hacer en quince minutos?",
+      "¿Qué me niego a preparar un domingo?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -269,9 +269,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -279,14 +279,14 @@
     "occasion": "sunday",
     "occasionLabel": "domingo",
     "level": "all",
-    "prompt": "Querido diario, hoy es domingo. ¿Qué espero con ganas la próxima semana? ¿Qué quiero recordar de esto?",
+    "prompt": "Querido diario, hoy es domingo. ¿Qué momento de la semana quiero guardar en la memoria?",
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué quiero entender mejor?",
-      "¿Qué estoy aprendiendo sobre mí?"
+      "¿Quién estaba?",
+      "¿Por qué ese momento?",
+      "¿Qué espero vivir la semana próxima?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -294,9 +294,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -304,14 +304,14 @@
     "occasion": "month_start",
     "occasionLabel": "principio del mes",
     "level": "all",
-    "prompt": "Querido diario, empieza un nuevo mes. ¿Qué quiero hacer este mes?",
+    "prompt": "Querido diario, empieza un mes nuevo. ¿Qué cosa nueva me apetece probar?",
     "follow_ups": [
-      "¿Qué quiero entender mejor?",
-      "¿Qué estoy aprendiendo sobre mí?",
-      "¿Qué quiero recordar de esto?"
+      "¿Qué me da esa ilusión?",
+      "¿Cuándo puedo hacerlo?",
+      "¿Qué quiero seguir haciendo como antes?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -319,9 +319,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -329,14 +329,14 @@
     "occasion": "month_end",
     "occasionLabel": "final del mes",
     "level": "all",
-    "prompt": "Querido diario, el mes termina. ¿Qué aprendí, y qué quiero terminar?",
+    "prompt": "Querido diario, el mes termina. Anoto un logro, un gasto y una sorpresa.",
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué le diría a un amigo sobre esto?",
-      "¿Qué ha cambiado en cómo lo veo?"
+      "¿Con qué estoy a gusto?",
+      "¿Qué haría distinto?",
+      "¿Qué debo terminar?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -344,9 +344,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -354,14 +354,14 @@
     "occasion": "year_start",
     "occasionLabel": "principio del año",
     "level": "all",
-    "prompt": "Querido diario, empieza un nuevo año. ¿Qué espero para este año?",
+    "prompt": "Querido diario, empieza un año nuevo. ¿Qué me deseo, sin presionarme?",
     "follow_ups": [
-      "¿Con quién podría hablar de esto?",
-      "¿Qué quiero cambiar la próxima vez?",
-      "¿Cuál es la parte más importante para mí?"
+      "¿Qué quiero conservar del año pasado?",
+      "¿Qué propósito es realista?",
+      "¿A quién quiero ver más a menudo?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -369,9 +369,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -379,14 +379,14 @@
     "occasion": "year_end",
     "occasionLabel": "final del año",
     "level": "all",
-    "prompt": "Querido diario, el año termina. ¿Qué quiero recordar, y qué quiero dejar atrás?",
+    "prompt": "Querido diario, el año termina. ¿Qué tres momentos recuerdo?",
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué haría de otra manera?"
+      "¿Qué cambió en mi vida?",
+      "¿Qué atravesé de difícil?",
+      "¿De qué puedo felicitarme?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -394,9 +394,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -404,14 +404,14 @@
     "occasion": "spring_start",
     "occasionLabel": "principio de la primavera",
     "level": "all",
-    "prompt": "Querido diario, empieza la primavera. ¿Qué se siente nuevo en mi vida?",
+    "prompt": "Querido diario, llega la primavera. ¿Qué noto fuera y dentro de mí?",
     "follow_ups": [
-      "¿Qué quiero soltar?",
-      "¿Qué me hizo sonreír?",
-      "¿Qué le diría a alguien que siente lo mismo?"
+      "¿Cambia mi ánimo?",
+      "¿Qué me apetece hacer al aire libre?",
+      "¿Qué me faltaba este invierno?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -419,9 +419,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -429,14 +429,14 @@
     "occasion": "spring_start",
     "occasionLabel": "principio de la primavera",
     "level": "all",
-    "prompt": "Querido diario, empieza la primavera. ¿Qué se siente nuevo en mi vida? ¿Cuál es la parte más importante para mí?",
+    "prompt": "Querido diario, empieza la primavera. ¿Qué me gustaría ordenar, tirar o regalar?",
     "follow_ups": [
-      "¿Qué le diría a alguien que siente lo mismo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué quiero entender mejor?"
+      "¿Qué guardo desde hace demasiado tiempo?",
+      "¿Qué cuesta más soltar?",
+      "¿Qué haré con el espacio libre?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -444,9 +444,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -454,14 +454,14 @@
     "occasion": "spring_start",
     "occasionLabel": "principio de la primavera",
     "level": "all",
-    "prompt": "Querido diario, empieza la primavera. ¿Qué se siente nuevo en mi vida? ¿Qué quiero guardar de esto?",
+    "prompt": "Querido diario, los días se alargan. ¿Qué proyecto me apetece empezar?",
     "follow_ups": [
-      "¿Qué quiero entender mejor?",
-      "¿Qué estoy aprendiendo sobre mí?",
-      "¿Qué quiero recordar de esto?"
+      "¿Por qué ahora?",
+      "¿Qué necesito?",
+      "¿Quién podría acompañarme?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -469,9 +469,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -479,14 +479,14 @@
     "occasion": "spring_end",
     "occasionLabel": "final de la primavera",
     "level": "all",
-    "prompt": "Querido diario, la primavera termina. ¿Qué disfruté, y qué quiero llevar al verano?",
+    "prompt": "Querido diario, la primavera termina. ¿Qué cosas buenas me ha traído?",
     "follow_ups": [
-      "¿Qué estoy aprendiendo sobre mí?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué lugar disfruté?",
+      "¿Qué no me dio tiempo a hacer?",
+      "¿Qué quiero para el verano?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -494,9 +494,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -504,14 +504,14 @@
     "occasion": "spring_end",
     "occasionLabel": "final de la primavera",
     "level": "all",
-    "prompt": "Querido diario, la primavera termina. ¿Qué disfruté, y qué quiero llevar al verano? ¿Cómo se conecta con mi semana?",
+    "prompt": "Querido diario, se acerca el verano. ¿Me apetecen mis planes de vacaciones?",
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Me voy o me quedo?",
+      "¿Cuál es mi presupuesto?",
+      "¿Qué descanso necesito?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -519,9 +519,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -529,14 +529,14 @@
     "occasion": "spring_end",
     "occasionLabel": "final de la primavera",
     "level": "all",
-    "prompt": "Querido diario, la primavera termina. ¿Qué disfruté, y qué quiero llevar al verano? ¿Qué quiero soltar?",
+    "prompt": "Querido diario, termina la primavera. ¿Cómo me siento en el cuerpo y en la cabeza?",
     "follow_ups": [
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué le diría a un amigo sobre esto?",
-      "¿Qué ha cambiado en cómo lo veo?"
+      "¿Qué me da energía?",
+      "¿Qué me cansa?",
+      "¿Qué voy a cambiar este verano?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -544,9 +544,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -554,14 +554,14 @@
     "occasion": "summer_start",
     "occasionLabel": "principio del verano",
     "level": "all",
-    "prompt": "Querido diario, empieza el verano. ¿Qué quiero hacer en los días cálidos?",
+    "prompt": "Querido diario, empieza el verano. ¿Cómo sería un buen verano para mí, aquí o en otro sitio?",
     "follow_ups": [
-      "¿Qué le diría a un amigo sobre esto?",
-      "¿Qué ha cambiado en cómo lo veo?",
-      "¿Qué me sorprendió?"
+      "¿Qué quiero hacer al menos una vez?",
+      "¿A quién quiero ver?",
+      "¿Qué quiero evitar?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -569,9 +569,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -579,14 +579,14 @@
     "occasion": "summer_start",
     "occasionLabel": "principio del verano",
     "level": "all",
-    "prompt": "Querido diario, empieza el verano. ¿Qué quiero hacer en los días cálidos? ¿Qué quiero recordar de esto?",
+    "prompt": "Querido diario, empieza el verano. ¿Qué verano de mi pasado recuerdo?",
     "follow_ups": [
-      "¿Qué me sorprendió?",
-      "¿Qué quiero probar después?",
-      "¿Con quién podría hablar de esto?"
+      "¿Dónde estaba?",
+      "¿Qué hacía con mis días?",
+      "¿Qué me gustaría recuperar?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -594,9 +594,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -604,14 +604,14 @@
     "occasion": "summer_start",
     "occasionLabel": "principio del verano",
     "level": "all",
-    "prompt": "Querido diario, empieza el verano. ¿Qué quiero hacer en los días cálidos? ¿Cómo me hizo sentir?",
+    "prompt": "Querido diario, empieza a hacer calor. ¿Cómo llevo el calor?",
     "follow_ups": [
-      "¿Con quién podría hablar de esto?",
-      "¿Qué quiero cambiar la próxima vez?",
-      "¿Cuál es la parte más importante para mí?"
+      "¿Duermo bien?",
+      "¿Dónde busco frescor?",
+      "¿Me preocupa el clima?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -619,9 +619,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -629,14 +629,14 @@
     "occasion": "summer_end",
     "occasionLabel": "final del verano",
     "level": "all",
-    "prompt": "Querido diario, el verano termina. ¿Cuál fue la mejor parte, y qué quiero guardar?",
+    "prompt": "Querido diario, el verano termina. ¿Qué imagen me quedo?",
     "follow_ups": [
-      "¿Qué quiero cambiar la próxima vez?",
-      "¿Cuál es la parte más importante para mí?",
-      "¿Qué quiero guardar de esto?"
+      "¿Dónde fue?",
+      "¿Descansé?",
+      "¿Qué haré distinto el verano próximo?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -644,9 +644,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -654,14 +654,14 @@
     "occasion": "summer_end",
     "occasionLabel": "final del verano",
     "level": "all",
-    "prompt": "Querido diario, el verano termina. ¿Cuál fue la mejor parte, y qué quiero guardar? ¿Qué quiero probar después?",
+    "prompt": "Querido diario, se acerca la vuelta a la rutina. ¿Es un nuevo comienzo para mí?",
     "follow_ups": [
-      "¿Qué quiero guardar de esto?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué vuelve a empezar?",
+      "¿Qué quiero cambiar de mi rutina?",
+      "¿Qué actividad me gustaría empezar?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -669,9 +669,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -679,14 +679,14 @@
     "occasion": "summer_end",
     "occasionLabel": "final del verano",
     "level": "all",
-    "prompt": "Querido diario, el verano termina. ¿Cuál fue la mejor parte, y qué quiero guardar? ¿Con quién podría hablar de esto?",
+    "prompt": "Querido diario, el verano acaba. ¿Qué costumbre veraniega quiero conservar?",
     "follow_ups": [
-      "¿Por qué estoy agradecido hoy?",
-      "¿Qué aprendí sobre mí?",
-      "¿Qué haría de otra manera?"
+      "¿Qué la hace agradable?",
+      "¿Qué puede hacerla desaparecer?",
+      "¿Cómo protegerla?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -694,9 +694,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -704,14 +704,14 @@
     "occasion": "autumn_start",
     "occasionLabel": "principio del otoño",
     "level": "all",
-    "prompt": "Querido diario, empieza el otoño. ¿Qué está cambiando a mi alrededor?",
+    "prompt": "Querido diario, empieza el otoño. ¿Qué me gusta y qué no me gusta de esta estación?",
     "follow_ups": [
-      "¿Qué aprendí sobre mí?",
-      "¿Qué haría de otra manera?",
-      "¿Qué detalle quiero recordar?"
+      "¿Qué me pongo?",
+      "¿Qué cocino?",
+      "¿Qué hace agradables mis tardes?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -719,9 +719,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -729,14 +729,14 @@
     "occasion": "autumn_start",
     "occasionLabel": "principio del otoño",
     "level": "all",
-    "prompt": "Querido diario, empieza el otoño. ¿Qué está cambiando a mi alrededor? ¿Qué aprendí sobre mí?",
+    "prompt": "Querido diario, empieza el otoño. ¿Qué me apetece aprender en los próximos meses?",
     "follow_ups": [
-      "¿Qué detalle quiero recordar?",
-      "¿Cómo se conecta con mi semana?",
-      "¿Qué quiero soltar?"
+      "¿Por qué ese tema?",
+      "¿Cuánto tiempo tengo?",
+      "¿Cómo sabré que avanzo?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -744,9 +744,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -754,14 +754,14 @@
     "occasion": "autumn_start",
     "occasionLabel": "principio del otoño",
     "level": "all",
-    "prompt": "Querido diario, empieza el otoño. ¿Qué está cambiando a mi alrededor? ¿Qué haría de otra manera?",
+    "prompt": "Querido diario, caen las hojas. ¿Qué estoy dejando o terminando?",
     "follow_ups": [
-      "¿Qué quiero soltar?",
-      "¿Qué me hizo sonreír?",
-      "¿Qué le diría a alguien que siente lo mismo?"
+      "¿Es una decisión mía?",
+      "¿Qué siento?",
+      "¿Qué empieza en su lugar?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -769,9 +769,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -779,14 +779,14 @@
     "occasion": "autumn_end",
     "occasionLabel": "final del otoño",
     "level": "all",
-    "prompt": "Querido diario, el otoño termina. ¿Por qué estoy agradecido antes del invierno?",
+    "prompt": "Querido diario, el otoño termina. ¿Qué me ha hecho bien estos meses?",
     "follow_ups": [
-      "¿Qué me hizo sonreír?",
-      "¿Qué le diría a alguien que siente lo mismo?",
-      "¿Qué pequeño detalle no quiero olvidar?"
+      "¿Quién estuvo cerca?",
+      "¿Qué pequeño placer descubrí?",
+      "¿A quién quiero dar las gracias?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -794,9 +794,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -804,14 +804,14 @@
     "occasion": "autumn_end",
     "occasionLabel": "final del otoño",
     "level": "all",
-    "prompt": "Querido diario, el otoño termina. ¿Por qué estoy agradecido antes del invierno? ¿Qué pequeño detalle no quiero olvidar?",
+    "prompt": "Querido diario, los días son cortos. ¿Cómo está mi ánimo?",
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué quiero entender mejor?",
-      "¿Qué estoy aprendiendo sobre mí?"
+      "¿Qué me pesa?",
+      "¿Qué me aporta luz?",
+      "¿A quién puedo proponer que nos veamos?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -819,9 +819,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -829,14 +829,14 @@
     "occasion": "autumn_end",
     "occasionLabel": "final del otoño",
     "level": "all",
-    "prompt": "Querido diario, el otoño termina. ¿Por qué estoy agradecido antes del invierno? ¿Qué quiero entender mejor?",
+    "prompt": "Querido diario, antes del invierno, ¿qué necesito para sentirme bien?",
     "follow_ups": [
-      "¿Qué estoy aprendiendo sobre mí?",
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?"
+      "¿Qué falta en casa?",
+      "¿Qué cita tengo que pedir?",
+      "¿Qué puedo hacer de forma sencilla?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -844,9 +844,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -854,14 +854,14 @@
     "occasion": "winter_start",
     "occasionLabel": "principio del invierno",
     "level": "all",
-    "prompt": "Querido diario, empieza el invierno. ¿Qué quiero hacer en los meses tranquilos?",
+    "prompt": "Querido diario, empieza el invierno. ¿Me apetece ir más despacio o salir?",
     "follow_ups": [
-      "¿Qué quiero recordar de esto?",
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?"
+      "¿Qué hago por las tardes?",
+      "¿Qué me da calor?",
+      "¿Qué quiero rechazar este mes?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -869,9 +869,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -879,14 +879,14 @@
     "occasion": "winter_start",
     "occasionLabel": "principio del invierno",
     "level": "all",
-    "prompt": "Querido diario, empieza el invierno. ¿Qué quiero hacer en los meses tranquilos? ¿Qué le diría a un amigo sobre esto?",
+    "prompt": "Querido diario, empieza el invierno. ¿Cómo veo las fiestas?",
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué le diría a un amigo sobre esto?"
+      "¿Qué espero?",
+      "¿Qué me estresa?",
+      "¿Qué límite me gustaría poner?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -894,9 +894,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -904,14 +904,14 @@
     "occasion": "winter_start",
     "occasionLabel": "principio del invierno",
     "level": "all",
-    "prompt": "Querido diario, empieza el invierno. ¿Qué quiero hacer en los meses tranquilos? ¿Qué ha cambiado en cómo lo veo?",
+    "prompt": "Querido diario, hace frío y anochece pronto. ¿Cómo sería mi noche ideal?",
     "follow_ups": [
-      "¿Qué le diría a un amigo sobre esto?",
-      "¿Qué ha cambiado en cómo lo veo?",
-      "¿Qué me sorprendió?"
+      "¿Sola, solo o con otras personas?",
+      "¿Qué como?",
+      "¿Qué dejo para mañana?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -919,9 +919,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -929,14 +929,14 @@
     "occasion": "winter_end",
     "occasionLabel": "final del invierno",
     "level": "all",
-    "prompt": "Querido diario, el invierno termina. ¿Qué estoy listo para dejar atrás?",
+    "prompt": "Querido diario, el invierno termina. ¿Cómo lo he pasado?",
     "follow_ups": [
-      "¿Qué ha cambiado en cómo lo veo?",
-      "¿Qué me sorprendió?",
-      "¿Qué quiero probar después?"
+      "¿Qué momento fue el más duro?",
+      "¿Qué me ayudó a aguantar?",
+      "¿Qué espero de la primavera?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -944,9 +944,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -954,14 +954,14 @@
     "occasion": "winter_end",
     "occasionLabel": "final del invierno",
     "level": "all",
-    "prompt": "Querido diario, el invierno termina. ¿Qué estoy listo para dejar atrás? ¿Qué quiero guardar de esto?",
+    "prompt": "Querido diario, se acaba el invierno. ¿Qué proyecto sigue dormido?",
     "follow_ups": [
-      "¿Qué quiero probar después?",
-      "¿Con quién podría hablar de esto?",
-      "¿Qué quiero cambiar la próxima vez?"
+      "¿Me interesa todavía?",
+      "¿Qué lo detuvo?",
+      "¿Qué puedo hacer esta semana?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -969,9 +969,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -979,14 +979,14 @@
     "occasion": "winter_end",
     "occasionLabel": "final del invierno",
     "level": "all",
-    "prompt": "Querido diario, el invierno termina. ¿Qué estoy listo para dejar atrás? ¿Qué haría diferente la próxima vez?",
+    "prompt": "Querido diario, pronto llega la primavera. ¿Qué quiero cambiar en casa o en mis costumbres?",
     "follow_ups": [
-      "¿Qué quiero cambiar la próxima vez?",
-      "¿Cuál es la parte más importante para mí?",
-      "¿Qué quiero guardar de esto?"
+      "¿Qué ya no me conviene?",
+      "¿Qué me conviene muy bien?",
+      "¿Por dónde empiezo?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -994,9 +994,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1004,14 +1004,14 @@
     "occasion": "halloween",
     "occasionLabel": "Halloween",
     "level": "all",
-    "prompt": "Querido diario, hoy es Halloween. ¿Qué miedo quiero enfrentar, o qué recuerdo me hace sonreír?",
+    "prompt": "Querido diario, hoy es Halloween. ¿Qué me da miedo, de verdad o de broma?",
     "follow_ups": [
-      "¿Cuál es la parte más importante para mí?",
-      "¿Qué quiero guardar de esto?",
-      "¿Qué haría diferente la próxima vez?"
+      "¿Me gustan las películas de terror?",
+      "¿Celebro esta noche?",
+      "¿Qué miedo he superado?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1019,9 +1019,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1029,14 +1029,14 @@
     "occasion": "christmas",
     "occasionLabel": "Navidad",
     "level": "all",
-    "prompt": "Querido diario, hoy es Navidad. ¿A quién quiero dar las gracias, y qué hace especial este día?",
+    "prompt": "Querido diario, hoy es Navidad. ¿Cómo paso este día, lo celebre o no?",
     "follow_ups": [
-      "¿Qué haría de otra manera?",
-      "¿Qué detalle quiero recordar?",
-      "¿Cómo se conecta con mi semana?"
+      "¿Con quién estoy, o a quién echo de menos?",
+      "¿Qué me hace ilusión?",
+      "¿Qué tradición quiero conservar o cambiar?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1044,9 +1044,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1054,14 +1054,14 @@
     "occasion": "valentines",
     "occasionLabel": "San Valentín",
     "level": "all",
-    "prompt": "Querido diario, hoy es San Valentín. ¿A quién o qué amo, y cómo lo demuestro?",
+    "prompt": "Querido diario, hoy es San Valentín. Con pareja o sin ella, ¿qué me provoca este día?",
     "follow_ups": [
-      "¿Qué le diría a alguien que siente lo mismo?",
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué quiero entender mejor?"
+      "¿Cómo muestro mi cariño?",
+      "¿Qué espero de una relación?",
+      "¿Qué puedo hacer de bueno por mí?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1069,9 +1069,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1079,14 +1079,14 @@
     "occasion": "new_years_eve",
     "occasionLabel": "Nochevieja",
     "level": "all",
-    "prompt": "Querido diario, hoy es Nochevieja. ¿Qué quiero recordar de este año, y qué espero para el próximo?",
+    "prompt": "Querido diario, hoy es Nochevieja. ¿Qué quiero decirle a este año antes de despedirlo?",
     "follow_ups": [
-      "¿Cómo me hizo sentir?",
-      "¿Qué le diría a un amigo?",
-      "¿Qué quiero llevarme mañana?"
+      "¿Dónde paso la noche?",
+      "¿Qué recuerdo me hace sonreír?",
+      "¿Qué espero para mañana?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1094,9 +1094,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1104,14 +1104,14 @@
     "occasion": "easter",
     "occasionLabel": "Pascua",
     "level": "all",
-    "prompt": "Querido diario, hoy es Pascua. ¿Qué significa este día para mí, y qué quiero celebrar?",
+    "prompt": "Querido diario, hoy es Pascua, un fin de semana largo para mucha gente. ¿Qué hago con él?",
     "follow_ups": [
-      "¿Qué me sorprendió?",
-      "¿Qué quiero probar después?",
-      "¿Con quién podría hablar de esto?"
+      "¿Tiene este día algún significado para mí?",
+      "¿Qué como?",
+      "¿Con quién paso el tiempo?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1119,9 +1119,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1129,14 +1129,14 @@
     "occasion": "mothers_day",
     "occasionLabel": "Día de la Madre",
     "level": "all",
-    "prompt": "Querido diario, hoy es el Día de la Madre. ¿Por qué quiero dar las gracias a mi madre, o qué significa para mí la maternidad?",
+    "prompt": "Querido diario, hoy es el Día de la Madre. ¿En qué o en quién me hace pensar este día?",
     "follow_ups": [
-      "¿Qué quiero guardar de esto?",
-      "¿Qué haría diferente la próxima vez?",
-      "¿Por qué estoy agradecido hoy?"
+      "¿Qué querría decirle a esa persona?",
+      "¿Es un día alegre o difícil?",
+      "¿Qué necesito hoy?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1144,9 +1144,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1154,14 +1154,14 @@
     "occasion": "fathers_day",
     "occasionLabel": "Día del Padre",
     "level": "all",
-    "prompt": "Querido diario, hoy es el Día del Padre. ¿Por qué quiero dar las gracias a mi padre, o qué significa para mí la paternidad?",
+    "prompt": "Querido diario, hoy es el Día del Padre. ¿Qué recuerdo o pensamiento me viene?",
     "follow_ups": [
-      "¿Qué detalle quiero recordar?",
-      "¿Cómo se conecta con mi semana?",
-      "¿Qué quiero soltar?"
+      "¿Quién ha tenido un papel paterno en mi vida?",
+      "¿Qué no he dicho nunca?",
+      "¿Qué elijo transmitir o no?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1169,9 +1169,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1179,14 +1179,14 @@
     "occasion": "earth_day",
     "occasionLabel": "Día de la Tierra",
     "level": "all",
-    "prompt": "Querido diario, hoy es el Día de la Tierra. ¿Qué quiero hacer por el planeta, y qué aprecio en la naturaleza?",
+    "prompt": "Querido diario, hoy es el Día de la Tierra. ¿Qué lugar natural no quisiera perder?",
     "follow_ups": [
-      "¿Qué pequeño detalle no quiero olvidar?",
-      "¿Qué quiero entender mejor?",
-      "¿Qué estoy aprendiendo sobre mí?"
+      "¿Qué hago ya por el medio ambiente?",
+      "¿Qué me parece difícil?",
+      "¿Qué me da esperanza o me preocupa?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1194,9 +1194,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   },
   {
@@ -1204,14 +1204,14 @@
     "occasion": "womens_day",
     "occasionLabel": "Día Internacional de la Mujer",
     "level": "all",
-    "prompt": "Querido diario, hoy es el Día Internacional de la Mujer. ¿Qué mujeres han marcado mi vida, y qué quiero celebrar?",
+    "prompt": "Querido diario, hoy es el Día Internacional de la Mujer. ¿Qué representa esta fecha para mí?",
     "follow_ups": [
-      "¿Qué le diría a un amigo?",
-      "¿Qué quiero llevarme mañana?",
-      "¿Qué le diría a un amigo sobre esto?"
+      "¿Qué mujer me ha inspirado?",
+      "¿Qué ha cambiado desde la generación anterior?",
+      "¿Qué queda por cambiar a mi alrededor?"
     ],
-    "word_min": 40,
-    "word_max": 70,
+    "word_min": 30,
+    "word_max": 150,
     "write_minutes": 15,
     "track": "journal",
     "activity": "journal",
@@ -1219,9 +1219,9 @@
     "task": "Entrada de diario",
     "genre": "Diario",
     "checklist": [
-      "Escribí en primera persona.",
-      "Incluí qué pasó y cómo me sentí.",
-      "Revisé los tiempos pasados y presentes."
+      "Respondí con mis propias palabras.",
+      "Di un detalle concreto.",
+      "Releí mi texto una vez."
     ]
   }
 ]
