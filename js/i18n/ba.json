@@ -11,7 +11,7 @@
     "login": "Log in",
     "courses": "Courses",
     "calculator": "Calculator",
-    "blog": "Blog",
+    "blog": "Журнал",
     "placement_quiz": "Placement check"
   },
   "footer": {
@@ -53,7 +53,7 @@
     "hint": "Hint 💡"
   },
   "blog": {
-    "back_to_hub": "← Блог үҙәгенә ҡайтыу",
+    "back_to_hub": "← Журнал үҙәгенә ҡайтыу",
     "script_mode": "📜 Сценарий режимы",
     "stage_mode": "📺 Презентация режимы",
     "script_view": "📜 Script View",
@@ -61,7 +61,7 @@
     "read_in": "Уҡырға:",
     "written_by": "Авторы:",
     "min_read": "мин уҡыу",
-    "return_to_index": "← Блог индексына ҡайтыу",
+    "return_to_index": "← Журнал индексына ҡайтыу",
     "back_to_home": "← Back to COSYlanguages Home",
     "founder_deck_title": "🎙️ Вөхтә сығышы",
     "expand_deck": "Асырға ▼",

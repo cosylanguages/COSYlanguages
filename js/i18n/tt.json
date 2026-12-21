@@ -11,7 +11,7 @@
     "login": "Log in",
     "courses": "Courses",
     "calculator": "Calculator",
-    "blog": "Blog",
+    "blog": "Журнал",
     "placement_quiz": "Placement check"
   },
   "footer": {
@@ -53,7 +53,7 @@
     "hint": "Hint 💡"
   },
   "blog": {
-    "back_to_hub": "← Блог үзәгенә кайту",
+    "back_to_hub": "← Журнал үзәгенә кайту",
     "script_mode": "📜 Сценарий режимы",
     "stage_mode": "📺 Презентация режимы",
     "script_view": "📜 Script View",
@@ -61,7 +61,7 @@
     "read_in": "Укырга:",
     "written_by": "Авторы:",
     "min_read": "мин уку",
-    "return_to_index": "← Блог индексына кайту",
+    "return_to_index": "← Журнал индексына кайту",
     "back_to_home": "← Back to COSYlanguages Home",
     "founder_deck_title": "🎙️ Нигезләүче бүлмәсе",
     "expand_deck": "Ачарга ▼",
