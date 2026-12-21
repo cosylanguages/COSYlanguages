@@ -1,5 +1,6 @@
 {
   "name": "cosylanguages",
+  "license": "UNLICENSED",
   "version": "0.1.0",
   "private": true,
   "description": "COSYlanguages hub: shared daily strip and daily directory components",
