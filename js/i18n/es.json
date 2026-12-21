@@ -11,7 +11,7 @@
     "login": "Iniciar sesión",
     "courses": "Cursos",
     "calculator": "Calculadora",
-    "blog": "Blog",
+    "blog": "Revista",
     "placement_quiz": "Test de nivel"
   },
   "footer": {
@@ -138,7 +138,7 @@
     "read_in": "Leer en:",
     "written_by": "Escrito por",
     "min_read": "min de lectura",
-    "return_to_index": "← Volver al índice del blog",
+    "return_to_index": "← Volver al índice de la revista",
     "back_to_home": "← Volver a Inicio COSYlanguages",
     "founder_deck_title": "🎙️ Editorial del Fundador",
     "expand_deck": "Desplegar ▼",

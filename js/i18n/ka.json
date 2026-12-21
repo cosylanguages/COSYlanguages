@@ -11,7 +11,7 @@
     "login": "Log in",
     "courses": "Courses",
     "calculator": "Calculator",
-    "blog": "Blog",
+    "blog": "ჟურნალი",
     "placement_quiz": "Placement check"
   },
   "footer": {
@@ -53,7 +53,7 @@
     "hint": "Hint 💡"
   },
   "blog": {
-    "back_to_hub": "← ბლოგის ცენტრში დაბრუნება",
+    "back_to_hub": "← ჟურნალის ცენტრში დაბრუნება",
     "script_mode": "📜 სცენარის რეჟიმი",
     "stage_mode": "📺 პრეზენტაციის რეჟიმი",
     "script_view": "📜 Script View",
@@ -61,7 +61,7 @@
     "read_in": "წაიკითხეთ:",
     "written_by": "ავტორი:",
     "min_read": "წთ კითხვა",
-    "return_to_index": "← ბლოგის ინდექსში დაბრუნება",
+    "return_to_index": "← ჟურნალის ინდექსში დაბრუნება",
     "back_to_home": "← Back to COSYlanguages Home",
     "founder_deck_title": "🎙️ დამფუძნებლის ოთახი",
     "expand_deck": "გაშლა ▼",

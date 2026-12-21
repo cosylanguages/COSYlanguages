@@ -11,7 +11,7 @@
     "login": "Log in",
     "courses": "Courses",
     "calculator": "Calculator",
-    "blog": "Blog",
+    "blog": "Magazin",
     "placement_quiz": "Placement check"
   },
   "footer": {
@@ -61,7 +61,7 @@
     "read_in": "Lesen auf:",
     "written_by": "Geschrieben von",
     "min_read": "Min. Lesezeit",
-    "return_to_index": "← Zurück zum Blog-Index",
+    "return_to_index": "← Zurück zum Magazin-Index",
     "back_to_home": "← Back to COSYlanguages Home",
     "founder_deck_title": "🎙️ Gründer-Editorial",
     "expand_deck": "Ausklappen ▼",
