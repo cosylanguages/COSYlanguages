@@ -284,7 +284,7 @@ test('Daily Strip dictionary-backed idiom calendar', async (t) => {
 
         const got = await helpers.fetchCalendarDay('en', 'idiom', '2026-11-10');
         assert.equal(got.B1.word, 'Piece of cake');
-        assert.ok(calls[0].endsWith('/COSYdata/daily/en/calendar/idiom/2026-11.json'));
+        assert.ok(calls[0].endsWith('/COSYdictionary/daily/en/calendar/idiom/2026-11.json'));
         await helpers.fetchCalendarDay('en', 'idiom', '2026-11-11');
         assert.equal(calls.length, 1, 'second call for the same month must hit the session cache');
 
@@ -461,7 +461,7 @@ test('Daily Strip word-of-the-day slot and configurable tabs', async (t) => {
         assert.ok(wordPanel.html.includes('<svg'), 'icon is inline SVG, not an emoji glyph');
         assert.ok(wordPanel.html.includes('daily-strip-definition'), 'definition visible by default');
         assert.ok(wordPanel.html.includes('data-level="a1"'), 'level bar offered for calendar cards');
-        assert.ok(urls.some(u => u.endsWith('/COSYdata/daily/fr/calendar/word/' + todayKey.slice(0, 7) + '.json')));
+        assert.ok(urls.some(u => u.endsWith('/COSYdictionary/daily/fr/calendar/word/' + todayKey.slice(0, 7) + '.json')));
 
         urls.length = 0;
         await comp.setLang('it');
@@ -564,7 +564,7 @@ test('Daily Strip reads each daily file from its single owner', async (t) => {
         assert.deepEqual(Array.from(src.speaking), [HUB]);
         assert.deepEqual(Array.from(src.writing), [HUB]);
         assert.deepEqual(Array.from(src.facts), [HUB]);
-        assert.equal(src.idioms, undefined, 'idioms live in COSYdata, not here');
+        assert.equal(src.idioms, undefined, 'idioms live in COSYdictionary, not here');
     });
 
     await t.test('journaling is fetched from this gateway, not COSYpractice', async () => {
@@ -676,7 +676,7 @@ test('Daily Strip phrasal-verb-of-the-day tab', async (t) => {
         assert.equal(comp.activeTab, 'phrasal-verb');
         const panel = nodes[`#${comp.uniqueId}_panel_phrasal-verb`];
         assert.ok(panel && panel.html.includes('splash out') && panel.html.includes('daily-strip-definition'));
-        assert.ok(urls.some(u => u.includes('/COSYdata/daily/en/calendar/phrasal-verb/')));
+        assert.ok(urls.some(u => u.includes('/COSYdictionary/daily/en/calendar/phrasal-verb/')));
     });
 });
 
@@ -717,7 +717,7 @@ test('Daily Strip idiom-of-the-day tab', async (t) => {
         assert.equal(comp.activeTab, 'idiom');
         const panel = nodes[`#${comp.uniqueId}_panel_idiom`];
         assert.ok(panel && panel.html.includes('break a leg') && panel.html.includes('daily-strip-definition'));
-        assert.ok(urls.some(u => u.includes('/COSYdata/daily/en/calendar/idiom/')));
+        assert.ok(urls.some(u => u.includes('/COSYdictionary/daily/en/calendar/idiom/')));
     });
 });
 

@@ -1,7 +1,7 @@
 'use strict';
 
 /**
- * Print Studio reads COSYdata vocabulary by topic. The topic list is repeated in
+ * Print Studio reads COSYdictionary vocabulary by topic. The topic list is repeated in
  * three standalone pages, so a stale option is invisible until a teacher prints
  * an empty sheet. Keep the contract static: every select offers a topic that the
  * data actually has, and every control asks the page to reload.
@@ -24,7 +24,7 @@ const TOPICS = [
 ];
 
 for (const page of PAGES) {
-    test(`${page} offers only topics that exist in COSYdata`, () => {
+    test(`${page} offers only topics that exist in COSYdictionary`, () => {
         const html = fs.readFileSync(path.join(ROOT, 'print-studio', page), 'utf8');
         const select = html.match(/<select id="sel-topic"[^>]*>([\s\S]*?)<\/select>/);
         assert.ok(select, `${page} must have a topic select`);

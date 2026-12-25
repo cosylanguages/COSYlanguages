@@ -34,7 +34,7 @@ This keeps three things true:
 | Practice library, drills, spaced repetition, Daily Challenge | COSYpractice | Link; separate daily product, not fetched by the gateway strip |
 | Daily strip speaking, writing, journaling and fun-fact cards | COSYlanguages | Owns `data/daily/<lang>/{speaking,writing,journal,facts}.json`; A2–C2 has 50 general + 50 exam speaking and 50 general + 50 exam writing per level in the eight exam languages; the six general-only languages carry 50 general speaking and writing cards per level; journaling has 50 cards per level, balanced as 30 writing-sourced + 20 speaking-sourced with `scripts/build-journal-writing.js` |
 | Textbooks, grammar manuals, structured long-form courses | COSYmanuals | Link; may show a public sample |
-| Vocabulary, verbs, examples, translations | COSYdata | Link; fetch at runtime, never store a second copy |
+| Vocabulary, verbs, examples, translations | COSYdictionary | Link; fetch at runtime, never store a second copy |
 | Reference engines, conjugation, gender, case, comparative tools | COSYtools | Link; the Comparative Atlas may stay in the gateway for now |
 | Speaking clubs, live events, schedules, hosts, signup, reviews, club safety | COSYevents | One teaser and a link |
 | Articles, podcast, issues, zine, editorials, contributor bios | COSYmagazine | One teaser card and language-hub links |
@@ -116,7 +116,7 @@ Public product names are identifiers, not translated phrases:
 - `COSYplatform`
 - `COSYpractice`
 - `COSYmanuals`
-- `COSYdata`
+- `COSYdictionary`
 - `COSYtools`
 - `COSYgames`
 - `COSYstudio`

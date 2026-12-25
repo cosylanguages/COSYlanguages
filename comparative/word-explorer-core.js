@@ -1,6 +1,6 @@
 /**
  * Word Explorer core: pure functions (no DOM), usable in the browser and in node tests.
- * Data comes from COSYdata (comparative/concepts, comparative/linguistics, comparative/languages).
+ * Data comes from COSYdictionary (comparative/concepts, comparative/linguistics, comparative/languages).
  */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();

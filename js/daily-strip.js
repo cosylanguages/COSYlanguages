@@ -21,7 +21,7 @@
         return value || fallback;
     };
 
-    const COSY_DATA_DAILY_BASE = 'https://cosylanguages.github.io/COSYdata/daily/';
+    const COSY_DICTIONARY_DAILY_BASE = 'https://cosylanguages.github.io/COSYdictionary/daily/';
 
     // Inline line-art icons keep the strip independent of emoji fonts.
     const ICON_SVG = {
@@ -68,7 +68,7 @@
     };
 
     // Every tab a strip can show. A host picks and orders them with data-slots="word,phrasal-verb";
-    // without it a strip shows the default four below. `calendar` names the COSYdata calendar slot a tab reads.
+    // without it a strip shows the default four below. `calendar` names the COSYdictionary calendar slot a tab reads.
     const TAB_REGISTRY = {
         speaking: { id: 'speaking', label: 'Speaking prompt', labelKey: 'strip_tab_speaking', icon: 'speak' },
         writing: { id: 'writing', label: 'Writing prompt', labelKey: 'strip_tab_writing', icon: 'write' },
@@ -194,7 +194,7 @@
         }
 
         const remoteCategory = category === 'fact' ? 'facts' : category;
-        const bases = DAILY_SOURCES[remoteCategory] || [COSY_DATA_DAILY_BASE];
+        const bases = DAILY_SOURCES[remoteCategory] || [COSY_DICTIONARY_DAILY_BASE];
 
         for (const base of bases) {
             try {
@@ -351,7 +351,7 @@
         }
     }
 
-    // ---- Dictionary-backed calendar (COSYdata/daily/<lang>/calendar/<slot>/YYYY-MM.json) ----
+    // ---- Dictionary-backed calendar (COSYdictionary/daily/<lang>/calendar/<slot>/YYYY-MM.json) ----
     const CALENDAR_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
     // Calendar levels to try for a strip level band, most wanted first. Each of the six
@@ -396,7 +396,7 @@
         if (!cal) {
             if (missingCalendarKeys.has(cacheKey)) return null;
             try {
-                const res = await fetch(`${COSY_DATA_DAILY_BASE}${lang}/calendar/${slot}/${month}.json`, { cache: 'no-store' });
+                const res = await fetch(`${COSY_DICTIONARY_DAILY_BASE}${lang}/calendar/${slot}/${month}.json`, { cache: 'no-store' });
                 if (!res.ok) throw new Error(`HTTP ${res.status}`);
                 cal = await res.json();
             } catch (err) {
@@ -675,7 +675,7 @@
     }
 
     // Last-resort content when no data file could be fetched. Real content comes from the data files
-    // (this gateway for daily prompts and facts, COSYdata for vocabulary), never from this function.
+    // (this gateway for daily prompts and facts, COSYdictionary for vocabulary), never from this function.
     function getLocalFallback(lang, category, selectedLevel, dayIdx) {
         const lvl = normalizeBand(selectedLevel) || 'a1';
         if (category === 'fact') {
@@ -1150,7 +1150,7 @@
                     }
                 }
 
-                // Data files first (local gateway prompts and facts, COSYdata vocabulary), built-in last resort after
+                // Data files first (local gateway prompts and facts, COSYdictionary vocabulary), built-in last resort after
                 const isPrompt = config.id === 'speaking' || config.id === 'writing';
                 const levelAware = isPrompt;
                 const pickFrom = (list) => {

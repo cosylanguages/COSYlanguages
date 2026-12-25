@@ -1,5 +1,5 @@
 /**
- * Word Explorer UI. Data: COSYdata (comparative/*). Logic: word-explorer-core.js.
+ * Word Explorer UI. Data: COSYdictionary (comparative/*). Logic: word-explorer-core.js.
  * Override the data location for testing with ?data=<base url ending in />.
  * Unreviewed (reviewed:false) linguistic data is shown with a visible "Draft" label.
  * All text is inserted with textContent; data values are never parsed as HTML.
@@ -7,7 +7,7 @@
 (function () {
   'use strict';
   const Core = window.WordExplorerCore;
-  const DEFAULT_BASE = 'https://cosylanguages.github.io/COSYdata/';
+  const DEFAULT_BASE = 'https://cosylanguages.github.io/COSYdictionary/';
   const params = new URLSearchParams(location.search);
   const BASE = (params.get('data') || DEFAULT_BASE).replace(/\/?$/, '/');
 

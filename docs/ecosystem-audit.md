@@ -1,7 +1,7 @@
 # COSYlanguages Ecosystem Architectural Consistency & Security Audit
 
 **Repository:** `cosylanguages/COSYlanguages`
-**Scope:** Interconnected Ecosystem (`COSYlanguages`, `COSYpractice`, `COSYmagazine`, `COSYtools`, `COSYgames`, `COSYevents`, `COSYplatform`, `COSYmanuals`, `COSYdata`)
+**Scope:** Interconnected Ecosystem (`COSYlanguages`, `COSYpractice`, `COSYmagazine`, `COSYtools`, `COSYgames`, `COSYevents`, `COSYplatform`, `COSYmanuals`, `COSYdictionary`)
 **Date:** October 2026
 **Auditor:** Jules (Senior Software Engineer)
 
@@ -14,7 +14,7 @@
 As a static frontend application deployed via GitHub Pages, `COSYlanguages` achieves exceptional performance and zero-cost scaling. However, as the ecosystem expanded, shared responsibilities—such as cross-domain navigation, single sign-on (SSO), internationalization (i18n), design tokens, and linguistic data fetching—were implemented across individual repositories using copied scripts, duplicated configurations, and client-side access control.
 
 This audit evaluates:
-1. **Communication Patterns**: External data stores (Supabase), static JSON data delivery (COSYdata), and GitHub Raw cross-repo fetches (COSYplatform).
+1. **Communication Patterns**: External data stores (Supabase), static JSON data delivery (COSYdictionary), and GitHub Raw cross-repo fetches (COSYplatform).
 2. **Redundancies & Overlapping Components**: Duplicate routing configs, repeated navigation components, redundant i18n fallback dictionaries, and unbundled design tokens.
 3. **Security Posture**: API key exposure risks, `localStorage` state tampering, client-side gatekeeping, and strict client/server boundaries.
 
@@ -39,13 +39,13 @@ This audit evaluates:
   [LocalStorage (cosy_user)] <--- [js/core/auth-sso.js] <--- [Redirect to COSYplatform / COSYmanuals]
   ```
 
-### 1.2 Centralized Vocabulary & Data Delivery (`COSYdata`)
+### 1.2 Centralized Vocabulary & Data Delivery (`COSYdictionary`)
 - **Implementation**: In `js/core/engine.js` via `COSY.loadLanguageData()`.
 - **Mechanism**:
-  - `COSYlanguages` attempts to load vocabulary index files directly from `https://cosylanguages.github.io/COSYdata/vocabulary/<lang>/index.json`.
+  - `COSYlanguages` attempts to load vocabulary index files directly from `https://cosylanguages.github.io/COSYdictionary/vocabulary/<lang>/index.json`.
   - Fetch requests use `AbortController` with a 1500ms timeout threshold.
-  - If `COSYdata` is reachable, thematic JSON files are fetched in parallel and merged into global window state (`window.vocabularyData`, `window.verbsData`, etc.).
-  - If `COSYdata` fails or times out the loader returns whatever COSYdata already delivered. There is no local `vocabulary/` copy: vocabulary has exactly one owner (COSYdata), and this repository ships no word lists.
+  - If `COSYdictionary` is reachable, thematic JSON files are fetched in parallel and merged into global window state (`window.vocabularyData`, `window.verbsData`, etc.).
+  - If `COSYdictionary` fails or times out the loader returns whatever COSYdictionary already delivered. There is no local `vocabulary/` copy: vocabulary has exactly one owner (COSYdictionary), and this repository ships no word lists.
 - **Architectural Strengths**: Single source of truth — a vocabulary edit lands in one repository and cannot drift between two copies.
 
 ### 1.3 Platform Curriculum Integrations (`COSYplatform`)
@@ -139,7 +139,7 @@ USING (auth.uid() = id);
 ```
 
 ### Recommendation 4: Cross-Repository Automated Testing via GitHub Actions
-Add a lightweight CI workflow in `COSYlanguages` and connected repositories to validate that cross-repository endpoints (`COSYdata` vocabulary schemas, `COSYplatform` curriculums) adhere to expected JSON schemas upon PR creation.
+Add a lightweight CI workflow in `COSYlanguages` and connected repositories to validate that cross-repository endpoints (`COSYdictionary` vocabulary schemas, `COSYplatform` curriculums) adhere to expected JSON schemas upon PR creation.
 
 ---
 
@@ -148,7 +148,7 @@ Add a lightweight CI workflow in `COSYlanguages` and connected repositories to v
 | Audit Area | Current State | Risk Level | Target State |
 |---|---|---|---|
 | **Ecosystem Routing** | Duplicated `config.js` in 5 repos | Low | Single CDN / NPM module `@cosylanguages/core` |
-| **Data Fetching** | Non-blocking fetch, single owner per dataset | Low (Good) | Keep the `COSYdata` fetch model; no local duplicate |
+| **Data Fetching** | Non-blocking fetch, single owner per dataset | Low (Good) | Keep the `COSYdictionary` fetch model; no local duplicate |
 | **Authentication** | Supabase SSO with `localStorage` | Medium | Verify Supabase RLS policies |
 | **Client/Server Boundary**| Pure static frontend | Low (Good) | Maintain zero-secret static architecture |
 | **i18n Translations** | Three sources, two engines | Resolved | Single engine over `data/ui/*.json` + `js/i18n/*.json` |

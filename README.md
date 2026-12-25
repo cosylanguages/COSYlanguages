@@ -17,7 +17,7 @@ Static site, no backend, no visitor-facing build step. Serve the folder with any
 | [COSYworld](https://github.com/cosylanguages/COSYworld) | Dialogue-engine language game |
 | [COSYplatform](https://github.com/cosylanguages/COSYplatform) | Courses, classroom and student accounts |
 | [COSYmanuals](https://github.com/cosylanguages/COSYmanuals) | Grammar manuals and textbooks (public) |
-| [COSYdata](https://github.com/cosylanguages/COSYdata) | Shared linguistic data |
+| [COSYdictionary](https://github.com/cosylanguages/COSYdictionary) | Shared linguistic data |
 | [COSYstudio](https://github.com/cosylanguages/COSYstudio) | Content OS specification; print tools remain in `print-studio/` |
 
 Ecosystem URLs are defined once, in `js/core/config.js`.
@@ -45,13 +45,13 @@ Every daily element stays in the repository that owns it; the pages link out to 
 
 | Element | Owner |
 |---|---|
-| Word, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdata](https://github.com/cosylanguages/COSYdata) |
+| Word, verb, verb + preposition, phrasal verb and idiom of the day | [COSYdictionary](https://github.com/cosylanguages/COSYdictionary) |
 | Speaking and writing prompts, Daily Challenge | [COSYpractice](https://github.com/cosylanguages/COSYpractice) |
 | Fun fact and the hub daily strip | COSYlanguages (`data/daily/<lang>/facts.json`) |
 | Cultural spotlights (holiday, science, music, film & TV) | [COSYevents](https://github.com/cosylanguages/COSYevents) |
 
 - `js/daily-strip.js` + `css/daily-strip.css` – the hub daily strip. It reads the fact file above and
-  pulls word, verb, verb + preposition and idiom data from COSYdata and prompts from COSYpractice,
+  pulls word, verb, verb + preposition and idiom data from COSYdictionary and prompts from COSYpractice,
   rotating by day of year.
   The speaking tab shows the speaking timer and follow-up questions; the writing tab shows
   the word target, time limit and follow-ups. Exam, part, task, genre and checklist fields

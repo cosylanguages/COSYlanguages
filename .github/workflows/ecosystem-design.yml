@@ -25,7 +25,7 @@ jobs:
       - name: Clone sibling repos
         run: |
           mkdir -p repos
-          for r in COSYdata COSYevents COSYgames COSYmagazine COSYmanuals \
+          for r in COSYdictionary COSYevents COSYgames COSYmagazine COSYmanuals \
                    COSYplatform COSYplatform-source COSYpractice COSYstudio \
                    COSYtools COSYworld; do
             git clone --depth 1 "https://github.com/cosylanguages/$r.git" "repos/$r" \

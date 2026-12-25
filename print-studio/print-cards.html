@@ -232,8 +232,8 @@
 </main>
 
 <script type="module">
-    import { resolveVocab, hydrateVocabElements } from 'https://cosylanguages.github.io/COSYdata/shared/vocab-resolver.js';
-    window.COSYdataResolver = { resolveVocab, hydrateVocabElements };
+    import { resolveVocab, hydrateVocabElements } from 'https://cosylanguages.github.io/COSYdictionary/shared/vocab-resolver.js';
+    window.COSYdictionaryResolver = { resolveVocab, hydrateVocabElements };
 </script>
 
 <script>
@@ -277,14 +277,14 @@
         const topic = document.getElementById('sel-topic').value;
 
         try {
-            // Fetch remote dataset from COSYdata repository
-            // COSYdata stores vocabulary under vocabulary/<lang>/<level>/<topic>.json;
+            // Fetch remote dataset from COSYdictionary repository
+            // COSYdictionary stores vocabulary under vocabulary/<lang>/<level>/<topic>.json;
             // try the selected level first, then fall back to the shared a1 base set.
             const levelDirs = { A1: 'a1', A2: 'a2', B1: 'b1', B2: 'b2', C1: 'c1', C2: 'c2' };
             const candidateDirs = [...new Set([levelDirs[level] || 'a1', 'a1'])];
             let response = null;
             for (const dir of candidateDirs) {
-                response = await fetch(`https://cosylanguages.github.io/COSYdata/vocabulary/${lang}/${dir}/${topic}.json`);
+                response = await fetch(`https://cosylanguages.github.io/COSYdictionary/vocabulary/${lang}/${dir}/${topic}.json`);
                 if (response.ok) break;
             }
             if (response.ok) {
@@ -296,18 +296,18 @@
                     currentCards = finalList.slice(0, 6);
                 } else {
                     currentCards = [
-                        { word: printT('print_category_empty_title', 'Category empty'), emoji: "⚠️", definitions: [printT('print_category_empty_desc', 'No vocabulary entries found for this category in COSYdata.')] }
+                        { word: printT('print_category_empty_title', 'Category empty'), emoji: "⚠️", definitions: [printT('print_category_empty_desc', 'No vocabulary entries found for this category in COSYdictionary.')] }
                     ];
                 }
             } else {
                 currentCards = [
-                    { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_unavailable_desc', "Category '{topic}' is not yet available in COSYdata for {lang}.").replace('{topic}', topic).replace('{lang}', lang.toUpperCase())] }
+                    { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_unavailable_desc', "Category '{topic}' is not yet available in COSYdictionary for {lang}.").replace('{topic}', topic).replace('{lang}', lang.toUpperCase())] }
                 ];
             }
         } catch (err) {
-            console.warn('[COSYdata] Error loading category data from COSYdata:', err);
+            console.warn('[COSYdictionary] Error loading category data from COSYdictionary:', err);
             currentCards = [
-                { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_load_error', 'Unable to load data from COSYdata endpoint.')] }
+                { word: printT('print_data_unavailable_title', 'Data not available'), emoji: "⚠️", definitions: [printT('print_data_load_error', 'Unable to load data from COSYdictionary endpoint.')] }
             ];
         }
 
