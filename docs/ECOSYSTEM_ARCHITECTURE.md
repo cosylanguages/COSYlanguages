@@ -74,14 +74,14 @@ Once standalone sub-products are extracted into their own repositories, **`COSYl
 ### 1. Unified Multi-Product Ecosystem Gateway
 * **Central Directory & Hub:** Serves as the landing portal introducing the COSYlanguages philosophy ("Slow-Tech", privacy-first, zero translation fallback).
 * **Ecosystem Navigator:** One destination map, two visible tiers, and one entry surface per page:
-  - **Free & open:** COSYlanguages, COSYdata, COSYtools, COSYpractice, COSYmanuals, COSYevents, COSYgames, COSYmagazine and COSYworld. Every visitor can open these without an account.
+  - **Free & open:** COSYlanguages, COSYdictionary, COSYtools, COSYpractice, COSYmanuals, COSYevents, COSYgames, COSYmagazine and COSYworld. Every visitor can open these without an account.
   - **Students & teachers:** COSYplatform (hub/workspace) and the COSYevents live classroom. These cards stay visible to signed-out visitors with a lock and a sign-in link, and unlock from the shared `cosy-auth` session. The destination pages still enforce role and RLS; the strip is a signpost, not an authorisation boundary.
   - **Top-bar trigger:** Pages with a header render one `[data-ecosystem-links]` placeholder. The strip fills it with a single **🌐 Ecosystem** button and hides the fixed dock on desktop. On mobile the button is hidden and the dock becomes the bottom sheet. Pages without a header keep the dock. This removes the old duplicate four-link quick bar without removing access to the map.
   - **Hub mega-menu:** Hover or focus the COSYlanguages wordmark to open the grouped map (Learn & explore, Live & play, Your space). It is the hub's primary ecosystem surface.
   - **Sibling dock:** Every companion site without a top-bar trigger mounts a small fixed bottom-right **🌐 Ecosystem** launcher. It stays out of the page flow, opens on hover, focus, click or tap, and includes the shared theme toggle when the page opts in with `data-theme-toggle`. The host's own site is removed from its own list.
   - 🌐 **COSYlanguages:** Core hub, courses and CEFR textbooks
   - 🎉 **COSYevents:** Speaking clubs and multimedia nights
-  - 📊 **COSYdata:** Vocabulary and machine-readable data
+  - 📊 **COSYdictionary:** Vocabulary and machine-readable data
   - 🔎 **COSYtools:** Dictionaries, conjugation, gender and case
   - 🗣️ **COSYpractice:** Daily speaking and writing practice
   - 🎮 **COSYgames:** Practice minigames hub
@@ -99,7 +99,7 @@ Once standalone sub-products are extracted into their own repositories, **`COSYl
 * **Language Portal Hubs (`languages/{iso}/index.html`):** Dedicated entry points for each language featuring daily word/verb cards, speaking and writing prompts, a fun fact, and topic roadmaps.
 
 ### 4. Open Language Data Standard & Cross-Reference Index
-* Cross-references grammar topics, vocabulary and exercises through the owning repositories (`COSYmanuals`, `COSYdata`, `COSYpractice`); this repo keeps no local search index.
+* Cross-references grammar topics, vocabulary and exercises through the owning repositories (`COSYmanuals`, `COSYdictionary`, `COSYpractice`); this repo keeps no local search index.
 
 ---
 

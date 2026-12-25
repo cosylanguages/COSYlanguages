@@ -25,7 +25,7 @@ CANON = os.path.join("COSYlanguages", "shared", "css", "tokens.css")
 #  COSYplatform, COSYworld — are intentionally not listed; they extend the
 #  canonical contract and are covered by the token-drift check instead.)
 COPIES = [
-    "COSYdata/shared/vendor/tokens.css",
+    "COSYdictionary/shared/vendor/tokens.css",
     "COSYevents/shared/vendor/cosylanguages/shared/css/tokens.css",
     "COSYpractice/css/vendor/tokens.css",
     "COSYtools/shared/css/cosy-tokens.css",

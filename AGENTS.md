@@ -10,15 +10,15 @@ HTML/CSS/JS served directly from `main`. There is no bundler, no framework, and 
 server runtime — treat every change as "edit files, push, Pages redeploys".
 
 - Deployed at `https://cosylanguages.github.io/COSYlanguages/`.
-- Shared runtime data lives in the sibling `COSYdata` repo and is fetched at
-  runtime, e.g. `https://cosylanguages.github.io/COSYdata/comparative/*`.
+- Shared runtime data lives in the sibling `COSYdictionary` repo and is fetched at
+  runtime, e.g. `https://cosylanguages.github.io/COSYdictionary/comparative/*`.
 - Runtime URLs are absolute `cosylanguages.github.io` paths, so cross-repo links
   break if a repo is renamed.
 
 ## Ecosystem map (13 repos under the `cosylanguages` account)
 
 Core: `COSYlanguages` (gateway), `COSYplatform` (app: auth, classroom, studio),
-`COSYdata` (datasets + generators), `COSYworld` (dialogue engine game),
+`COSYdictionary` (datasets + generators), `COSYworld` (dialogue engine game),
 `COSYtools` (reference tools), `COSYevents`, `COSYmanuals`, `COSYmagazine`,
 `COSYpractice`, `COSYgames`, `COSYstudio`.
 
@@ -59,7 +59,7 @@ five languages we teach. Adding a language here never adds it to the picker.
 
 The page renders one card per entry — code badge, native name, English name,
 "Lessons in preparation", a free-vocabulary link to COSYpractice (all nine have
-COSYdata vocabulary) and the notify form. Cards do not link to `languages/<code>/`
+COSYdictionary vocabulary) and the notify form. Cards do not link to `languages/<code>/`
 because those pages do not exist; only the free vocabulary is reachable. The line
 "our teachers are already learning them" is a single hero paragraph
 (`coming_hero_sub`), not a caption repeated on every card. Tests:
@@ -94,7 +94,7 @@ fetches it at runtime; it never stores a second copy.
 
 | Content | Owner | How this repo reaches it |
 |---|---|---|
-| Vocabulary, word lists, verbs, idioms, daily word/verb/idiom | COSYdata | `COSY.loadLanguageData()` → `COSYdata/vocabulary/<lang>/index.json` (no local fallback) |
+| Vocabulary, word lists, verbs, idioms, daily word/verb/idiom | COSYdictionary | `COSY.loadLanguageData()` → `COSYdictionary/vocabulary/<lang>/index.json` (no local fallback) |
 | Curriculum units, lessons, level syllabi, course-type schema | COSYplatform | `COSY.loadCurriculum()` → `COSYplatform/curriculums/<lang>/general/<LEVEL>.json` |
 | Grammar points, morphology, manuals | COSYmanuals | `shared/js/grammar-embed.js`, link-outs |
 | French pronunciation marathon, A1–C2 | COSYmanuals | `marathons/pronunciation-bootcamp/`; gateway routes are redirect stubs |
@@ -231,7 +231,7 @@ standing between an edit and a 404 or an off-palette page. Run the whole suite w
 `node --test tests/*.test.js`.
 
 Other repos in the org have their own runners (`npm test` in `COSYplatform`,
-`COSYtools`, `COSYmagazine`, `COSYdata`; `node --test tests/*.test.mjs` in
+`COSYtools`, `COSYmagazine`, `COSYdictionary`; `node --test tests/*.test.mjs` in
 `COSYworld`/`COSYmanuals`). Supabase/RLS tests require the Supabase CLI + Docker
 and only run in CI.
 
@@ -255,7 +255,7 @@ dictionaries. Cases settled so far:
   zine title is not reintroduced.
 - Gamification labels use the short form: `CL Points`, "10 CL points for each
   correct answer".
-- Sub-site names (`COSYdata`, `COSYtools`, `COSYmagazine`, `COSYevents`,
+- Sub-site names (`COSYdictionary`, `COSYtools`, `COSYmagazine`, `COSYevents`,
   `COSYplatform`, `COSYpractice`, `COSYmanuals`, `COSYgames`, `COSYstudio`,
   `COSYworld`) are identifiers, not the bare word, and stay. They are not
   translated: write `COSYevents`, not "Cosy Events" or "Événements Cosy".
@@ -610,7 +610,7 @@ daily content into another repo — link out instead.
 
 | Element | Owning repo | Where |
 |---|---|---|
-| Noun, verb, adjective and idiom of the day (plus the word, verb + preposition and phrasal verb slots other hosts use) | COSYdata | `daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json` (prebuilt monthly by `scripts/build-daily-calendar.cjs`) |
+| Noun, verb, adjective and idiom of the day (plus the word, verb + preposition and phrasal verb slots other hosts use) | COSYdictionary | `daily/<lang>/calendar/<slot>/YYYY-MM.json`, `daily/<lang>/idioms.json` (prebuilt monthly by `scripts/build-daily-calendar.cjs`) |
 | Practice library, Daily Challenge | COSYpractice | `data/daily/<lang>/speaking.json`, `writing.json`, `hub.js`; a separate daily product, not fetched by the gateway strip |
 | Speaking, writing and journaling cards for the daily strip | COSYlanguages | `data/daily/<lang>/speaking.json`, `writing.json`, `journal.json`; A2–C2 has 50 general + 50 exam speaking and 50 general + 50 exam writing per level in the eight exam languages; the six general-only languages carry 50 general speaking and writing cards per level; journaling is 50 cards per level, rebuilt with `scripts/build-journal-writing.js` |
 
@@ -982,7 +982,7 @@ load it cross-origin and mount it with `<div data-ecosystem-strip data-self="eve
 `data-self` (the repo's key) drops the host's own link and `data-lang` localises
 the chrome. The map has two visible tiers:
 
-- **Free & open:** COSYlanguages · COSYdata · COSYtools · COSYpractice ·
+- **Free & open:** COSYlanguages · COSYdictionary · COSYtools · COSYpractice ·
   COSYmanuals · COSYevents · COSYgames · COSYmagazine · COSYworld.
 - **Students & teachers:** COSYplatform (hub/workspace) and the COSYevents live
   classroom. Both stay visible to signed-out visitors as locked cards that lead to
@@ -1127,7 +1127,7 @@ link to the source of truth instead of copying it.
 | Content | Owning repo | Id / data | Embed |
 |---|---|---|---|
 | Grammar point | COSYmanuals | `<main id="<lang>-<level>-<slug>" data-grammar-point="…">`; registry `data/grammar-points.json` + `.index.json` (built by `scripts/assign_grammar_ids.py`) | `shared/js/grammar-embed.js` → `<div data-grammar-embed="en-a1-adjectives"></div>` |
-| Verb conjugation table | COSYdata | `conj:<lang>:<verb-slug>:<form>` (e.g. `conj:fr:etre:present`); `shared/conjugation-registry.json` + `shared/conjugation-index.json` (built by `scripts/build-conjugation-registry.mjs`) | `shared/conjugation-embed.js` → `<div data-conjugation-embed="conj:fr:etre:present"></div>` |
+| Verb conjugation table | COSYdictionary | `conj:<lang>:<verb-slug>:<form>` (e.g. `conj:fr:etre:present`); `shared/conjugation-registry.json` + `shared/conjugation-index.json` (built by `scripts/build-conjugation-registry.mjs`) | `shared/conjugation-embed.js` → `<div data-conjugation-embed="conj:fr:etre:present"></div>` |
 | Speaking-club review | COSYevents | hand-authored `data/club-reviews.json` | `shared/js/club-reviews.js` → `<div data-club-reviews></div>` (all) or `data-club-reviews="<club-slug>"` (one club) |
 
 Both embeds render into an isolated shadow root and fetch cross-origin, so a host
@@ -1136,7 +1136,7 @@ name a single language (`conj:fr:etre:present`) or every language for one verb
 (`conj:be:present`, limited with `data-conjugation-embed-langs="en,fr"`).
 Grammar points also have an offline edition: `manuals/<lang>/print/full.html`
 (booklet) and `full.pdf`, wired into each print hub. Tests:
-`COSYmanuals/tests/grammar-embed.test.mjs`, `COSYdata/tests/conjugation-embed.test.mjs`,
+`COSYmanuals/tests/grammar-embed.test.mjs`, `COSYdictionary/tests/conjugation-embed.test.mjs`,
 `COSYevents/scripts/test_club_reviews.js`.
 
 
@@ -1181,7 +1181,7 @@ Grammar points also have an offline edition: `manuals/<lang>/print/full.html`
 ## Naming rule: "COSYlanguages" or "CL"
 
 The standalone word "COSY" must not appear in user-visible copy. Compounds
-(`COSYlanguages`, `COSYdata`, `COSYtools`, `COSYpractice`, `COSYevents`, `COSYgames`,
+(`COSYlanguages`, `COSYdictionary`, `COSYtools`, `COSYpractice`, `COSYevents`, `COSYgames`,
 `COSYmagazine`, `COSYplatform`, `COSYmanuals`, `COSYworld`) and code identifiers
 (`window.COSY`, `COSY_LANGUAGES`, storage keys, CSS classes, repo and page paths) are
 fine. Audit with:
@@ -1239,7 +1239,7 @@ button `id`/`aria-controls`, its `role="tabpanel"` and extend
 
 ## Data ownership: no vocabulary in this repo
 
-Vocabulary lives in COSYdata (`vocabulary/<lang>/…`); practice prompts live in
+Vocabulary lives in COSYdictionary (`vocabulary/<lang>/…`); practice prompts live in
 COSYpractice (`data/daily/<lang>/speaking.json`, `writing.json`); cultural spotlights in
 COSYevents. This repo keeps only what it renders itself: `data/daily/<lang>/facts.json`
 (fun fact + `band-guide.json` chrome labels) and `data/ui/<lang>.json` (interface

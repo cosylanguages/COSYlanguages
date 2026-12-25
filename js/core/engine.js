@@ -188,7 +188,7 @@ const COSY_ECOSYSTEM_MENU = [
                 title: 'Dictionary',
                 icon: 'book',
                 promise: 'Rich vocabulary & example sentences',
-                href: 'https://cosylanguages.github.io/COSYdata/'
+                href: 'https://cosylanguages.github.io/COSYdictionary/'
             },
             {
                 key: 'manuals',
@@ -709,7 +709,7 @@ function mobileMenuHTML (mode) {
           <a href="${homeUrl}" class="cosy-mobile-eco-link active" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYlanguages</a>
           <a href="https://cosylanguages.github.io/COSYevents/" target="_blank" rel="noopener noreferrer" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYevents</a>
           <a href="https://cosylanguages.github.io/COSYgames/" target="_blank" rel="noopener noreferrer" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYgames</a>
-          <a href="https://cosylanguages.github.io/COSYdata/" target="_blank" rel="noopener noreferrer" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYdata</a>
+          <a href="https://cosylanguages.github.io/COSYdictionary/" target="_blank" rel="noopener noreferrer" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYdictionary</a>
           <a href="https://cosylanguages.github.io/COSYtools/" target="_blank" rel="noopener noreferrer" class="cosy-mobile-eco-link" style="font-size: 0.88rem; min-height: 44px; display: inline-flex; align-items: center;">COSYtools</a>
         </div>
       </div>
@@ -1200,7 +1200,7 @@ const COSY = window.COSY = {
 
 
     async loadLanguageData(lang, levelId) {
-        const COSYDATA_BASE = 'https://cosylanguages.github.io/COSYdata/';
+        const COSYDICTIONARY_BASE = 'https://cosylanguages.github.io/COSYdictionary/';
         let levelsToLoad = (levelId === 'all')
             ? (window.COSY_LEVELS ? window.COSY_LEVELS.map(l => l.id) : ['starter', 'elementary', 'intermediate', 'upper-intermediate', 'advanced', 'proficiency'])
             : [levelId];
@@ -1212,17 +1212,17 @@ const COSY = window.COSY = {
             window[key][lang] = window[key][lang] || [];
         });
 
-        // Attempt remote COSYdata fetch first for centralized vocabulary
+        // Attempt remote COSYdictionary fetch first for centralized vocabulary
         try {
             const controller = new AbortController();
             const timeoutId = setTimeout(() => controller.abort(), 1500);
-            const indexRes = await fetch(`${COSYDATA_BASE}vocabulary/${lang}/index.json`, { signal: controller.signal });
+            const indexRes = await fetch(`${COSYDICTIONARY_BASE}vocabulary/${lang}/index.json`, { signal: controller.signal });
             clearTimeout(timeoutId);
             if (indexRes.ok) {
                 const indexData = await indexRes.json();
                 const themeFiles = [...new Set(Object.values(indexData))];
                 const themeFetches = themeFiles.map(tf =>
-                    fetch(`${COSYDATA_BASE}vocabulary/${lang}/${tf}`, { signal: controller.signal })
+                    fetch(`${COSYDICTIONARY_BASE}vocabulary/${lang}/${tf}`, { signal: controller.signal })
                         .then(r => r.ok ? r.json() : null)
                         .catch(() => null)
                 );
@@ -1283,9 +1283,9 @@ const COSY = window.COSY = {
                 }
             }
         } catch (err) {
-            // Vocabulary is owned by COSYdata; this repository deliberately ships no
+            // Vocabulary is owned by COSYdictionary; this repository deliberately ships no
             // local vocabulary files, so a failed fetch means "no data", not "fall back".
-            console.warn(`[COSYdata] vocabulary fetch failed for ${lang}:`, err);
+            console.warn(`[COSYdictionary] vocabulary fetch failed for ${lang}:`, err);
         }
 
         return remoteEntries;

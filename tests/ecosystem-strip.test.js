@@ -198,7 +198,7 @@ test('Ecosystem Dock Suite', async (t) => {
         assert.ok(host.innerHTML.includes('aria-expanded="false"'));
         assert.ok(host.innerHTML.includes('data-key="world"'));
         assert.ok(host.innerHTML.includes('You are here'));
-        assert.ok(host.innerHTML.includes('COSYdata'));
+        assert.ok(host.innerHTML.includes('COSYdictionary'));
         assert.ok(host._classes.includes('cosy-ecosystem-strip'));
         assert.equal(host.getAttribute('role'), 'navigation');
     });

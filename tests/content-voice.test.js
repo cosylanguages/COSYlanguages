@@ -2,7 +2,7 @@
  * tests/content-voice.test.js
  * The public copy should welcome adults, describe level in CEFR
  * terms, and avoid mastery language. Interface dictionaries also must not carry
- * vocabulary topic labels: those belong to COSYdata.
+ * vocabulary topic labels: those belong to COSYdictionary.
  */
 
 const test = require('node:test');

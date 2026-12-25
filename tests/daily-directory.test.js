@@ -45,7 +45,7 @@ test('Daily Directory Suite', async (t) => {
     await t.test('1. Directory covers every daily surface this gateway links', () => {
         const dir = load();
         const repos = dir.destinations().map(d => d.repo);
-        for (const repo of ['COSYdata', 'COSYpractice', 'COSYlanguages', 'COSYevents', 'COSYtools']) {
+        for (const repo of ['COSYdictionary', 'COSYpractice', 'COSYlanguages', 'COSYevents', 'COSYtools']) {
             assert.ok(repos.includes(repo), `directory should include ${repo}`);
         }
     });
@@ -63,8 +63,8 @@ test('Daily Directory Suite', async (t) => {
     await t.test('3. Vocabulary, prompts, facts and spotlights keep their documented homes', () => {
         const dir = load();
         const byRepo = Object.fromEntries(dir.destinations().map(d => [d.repo, d]));
-        assert.match(byRepo.COSYdata.url, /\/COSYdata\/$/, 'vocabulary points at COSYdata');
-        assert.ok(byRepo.COSYdata.slots.some(s => /Noun of the Day/.test(s.label)), 'COSYdata lists Noun of the Day');
+        assert.match(byRepo.COSYdictionary.url, /\/COSYdictionary\/$/, 'vocabulary points at COSYdictionary');
+        assert.ok(byRepo.COSYdictionary.slots.some(s => /Noun of the Day/.test(s.label)), 'COSYdictionary lists Noun of the Day');
         assert.ok(byRepo.COSYpractice.url.includes('#daily-challenge'), 'practice points at the Daily Challenge');
         assert.ok(byRepo.COSYlanguages.slots.some(s => /Fun Fact/.test(s.label)), 'COSYlanguages lists the Fun Fact');
         assert.ok(byRepo.COSYevents.slots.some(s => /Science/.test(s.label)), 'COSYevents lists a science spotlight');
@@ -77,7 +77,7 @@ test('Daily Directory Suite', async (t) => {
         assert.ok(host.innerHTML.includes('daily-directory-badge'), 'the host\'s own card shows a badge');
         assert.equal((host.innerHTML.match(/daily-directory-link/g) || []).length, 4, 'the four other repositories get links');
         assert.ok(host.innerHTML.includes('https://cosylanguages.github.io/COSYpractice/'), 'links out to COSYpractice');
-        assert.ok(!host.innerHTML.includes('>Open COSYdata<'), 'the host does not link out to itself');
+        assert.ok(!host.innerHTML.includes('>Open COSYdictionary<'), 'the host does not link out to itself');
     });
 
     await t.test('5. Localised headings render for each supported language', () => {
@@ -137,7 +137,7 @@ test('Daily Directory registry adoption', async (t) => {
                 { id: 'speaking', title: 'Speaking Prompt', icon: '🗣️' }
             ],
             directory: [
-                { key: 'data', repo: 'COSYdata', icon: '📖', title: 'Vocabulary of the Day', url: 'https://example.test/COSYdata/', description: 'Word and verb of the day.', slots: ['word'] },
+                { key: 'data', repo: 'COSYdictionary', icon: '📖', title: 'Vocabulary of the Day', url: 'https://example.test/COSYdictionary/', description: 'Word and verb of the day.', slots: ['word'] },
                 { key: 'practice', repo: 'COSYpractice', icon: '🗣️', title: 'Speaking & Writing', url: 'https://example.test/COSYpractice/', description: 'Prompts and challenge.', slots: ['speaking', 'unknown-slot'] },
                 { key: 'platform', repo: 'COSYplatform', icon: '👅', title: 'Tongue Twister & Pronunciation', url: 'https://example.test/COSYplatform/profile.html', description: 'Tongue twister.', slots: ['speaking'] }
             ]
@@ -191,7 +191,7 @@ test('Daily Directory follows the interface language, not the language being pra
     await t.test('every localised card keeps its owner and its link', () => {
         const host = fakeNode({ 'data-lang': 'ru' });
         load(host);
-        ['COSYdata', 'COSYpractice', 'COSYevents', 'COSYtools'].forEach((repo) => {
+        ['COSYdictionary', 'COSYpractice', 'COSYevents', 'COSYtools'].forEach((repo) => {
             assert.ok(host.innerHTML.includes(repo), `${repo} still named`);
         });
         assert.ok(host.innerHTML.includes('Слово дня'), 'Russian card title');

@@ -34,7 +34,7 @@ DEFAULT_ROOT = "/workspace/repos"
 ARCHIVED = {"COSYplatform-source"}
 
 BUTTON_TARGETS = {
-    "COSYdata":            [("shared/handmade.css", ".dh-btn")],
+    "COSYdictionary":            [("shared/handmade.css", ".dh-btn")],
     "COSYevents":          [("shared/css/calendar.css", ".btn-primary")],
     "COSYgames":           [("shared/css/games.css", ".btn-start-game")],
     "COSYlanguages":       [("css/components.css", ".btn-primary")],
@@ -49,7 +49,7 @@ BUTTON_TARGETS = {
 }
 
 TAG_TARGETS = {
-    "COSYdata":       [("shared/handmade.css", ".pill-btn")],
+    "COSYdictionary":       [("shared/handmade.css", ".pill-btn")],
     "COSYevents":     [("shared/css/calendar.css", ".pill-sm"),
                        ("shared/css/clubs/the-greatest-quotes.css", ".quotes-card .tag-a1")],
     "COSYgames":      [("this-or-that/this-or-that.css", ".tag-pill")],
@@ -122,7 +122,7 @@ CATEGORIES = [
 # can look aligned while a repo is still missing --cosy-color-accent or
 # --cosy-color-surface-raised, or drifts the ink/font scale — this catches that.
 PALETTE = {
-    "COSYdata":            "shared/vendor/tokens.css",
+    "COSYdictionary":            "shared/vendor/tokens.css",
     "COSYevents":          "shared/vendor/cosylanguages/shared/css/tokens.css",
     "COSYgames":           "shared/css/tokens.css",
     "COSYlanguages":       "shared/css/tokens.css",

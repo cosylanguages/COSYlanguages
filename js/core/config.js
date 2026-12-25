@@ -21,7 +21,7 @@
     COSYlanguages: "https://cosylanguages.github.io/COSYlanguages/",
     COSYmagazine: "https://cosylanguages.github.io/COSYmagazine/",
     COSYpractice: "https://cosylanguages.github.io/COSYpractice/",
-    COSYdata: "https://cosylanguages.github.io/COSYdata/",
+    COSYdictionary: "https://cosylanguages.github.io/COSYdictionary/",
     COSYplatform: "https://cosylanguages.github.io/COSYplatform/",
     COSYmanuals: "https://cosylanguages.github.io/COSYmanuals/",
     COSYevents: "https://cosylanguages.github.io/COSYevents/",
@@ -38,7 +38,7 @@
     COSYtools: "http://localhost:3005/",
     COSYmagazine: "http://localhost:3006/",
     COSYpractice: "http://localhost:3007/",
-    COSYdata: "http://localhost:3008/",
+    COSYdictionary: "http://localhost:3008/",
     COSYplatform: "http://localhost:3009/"
   };
 
@@ -51,7 +51,7 @@
     COSYtools: "https://preview-tools.cosylanguages.com/",
     COSYmagazine: "https://preview-magazine.cosylanguages.com/",
     COSYpractice: "https://preview-practice.cosylanguages.com/",
-    COSYdata: "https://preview-data.cosylanguages.com/",
+    COSYdictionary: "https://preview-data.cosylanguages.com/",
     COSYplatform: "https://preview-platform.cosylanguages.com/"
   };
 
@@ -109,7 +109,7 @@
       if (process.env.COSY_MAGAZINE_URL) baseSet.COSYmagazine = process.env.COSY_MAGAZINE_URL;
       else if (process.env.COSY_BLOG_URL) baseSet.COSYmagazine = process.env.COSY_BLOG_URL;
       if (process.env.COSY_PRACTICE_URL) baseSet.COSYpractice = process.env.COSY_PRACTICE_URL;
-      if (process.env.COSY_DATA_URL) baseSet.COSYdata = process.env.COSY_DATA_URL;
+      if (process.env.COSY_DICTIONARY_URL) baseSet.COSYdictionary = process.env.COSY_DICTIONARY_URL;
       if (process.env.COSY_PLATFORM_URL) baseSet.COSYplatform = process.env.COSY_PLATFORM_URL;
     }
 
